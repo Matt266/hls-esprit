@@ -1,0 +1,11 @@
+{
+  "workspaceRoot": "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit",
+  "mapping": {
+    "esprit\\main.cpp": "esprit",
+    "esprit\\test_covariance.hpp": "esprit",
+    "esprit\\test_covariance_data.hpp": "esprit",
+    "esprit\\test_covariance.cpp": "esprit",
+    "esprit\\welford_covariance.hpp": "esprit",
+    "esprit\\top.cpp": "esprit"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "13",
+    "file": "top.cpp",
+    "fileloc": 12,
+    "instructions": 11,
+    "loads": {
+      "T": 1
+    },
+    "name": "top",
+    "total_instructions": 670
+  },
+  "1": {
+    "basicblocks": 1,
+    "calls": "2 7 7 2 14",
+    "file": "hls_x_complex.h",
+    "fileloc": 96,
+    "instructions": 57,
+    "loads": {
+      "L": 11
+    },
+    "name": "operator*=",
+    "stores": {
+      "L": 5
+    },
+    "total_instructions": 72
+  },
+  "10": {
+    "basicblocks": 1,
+    "calls": "8",
+    "file": "hls_x_complex.h",
+    "fileloc": 201,
+    "instructions": 9,
+    "loads": {
+      "L": 1
+    },
+    "name": "operator+",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 44
+  },
+  "11": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_x_complex.h",
+    "fileloc": 131,
+    "instructions": 20,
+    "loads": {
+      "L": 6
+    },
+    "name": "operator/=",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 20
+  },
+  "12": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_x_complex.h",
+    "fileloc": 72,
+    "instructions": 4,
+    "loads": {
+      "L": 1
+    },
+    "name": "imag",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 4
+  },
+  "13": {
+    "basicblocks": 61,
+    "calls": "6 6 6 6 5 15 10 5 5 4 3 10 15",
+    "file": "welford_covariance.hpp",
+    "fileloc": 17,
+    "instructions": 283,
+    "loads": {
+      "L": 4
+    },
+    "name": "welford_covariance<4>",
+    "stores": {
+      "L": 10
+    },
+    "total_instructions": 659
+  },
+  "14": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_x_complex.h",
+    "fileloc": 48,
+    "instructions": 7,
+    "loads": {
+      "L": 2
+    },
+    "name": "x_complex",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 7
+  },
+  "15": {
+    "basicblocks": 1,
+    "calls": "11",
+    "file": "hls_x_complex.h",
+    "fileloc": 155,
+    "instructions": 4,
+    "loads": {
+      "L": 1
+    },
+    "name": "operator/",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 24
+  },
+  "2": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_x_complex.h",
+    "fileloc": 65,
+    "instructions": 2,
+    "name": "real",
+    "total_instructions": 2
+  },
+  "3": {
+    "basicblocks": 1,
+    "calls": "1",
+    "file": "hls_x_complex.h",
+    "fileloc": 119,
+    "instructions": 4,
+    "loads": {
+      "L": 1
+    },
+    "name": "operator*",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 76
+  },
+  "4": {
+    "basicblocks": 1,
+    "calls": "7 12",
+    "file": "hls_x_complex.h",
+    "fileloc": 343,
+    "instructions": 13,
+    "loads": {
+      "L": 2
+    },
+    "name": "x_conj<float>",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 19
+  },
+  "5": {
+    "basicblocks": 1,
+    "calls": "9",
+    "file": "hls_x_complex.h",
+    "fileloc": 244,
+    "instructions": 4,
+    "loads": {
+      "L": 1
+    },
+    "name": "operator-",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 37
+  },
+  "6": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_x_complex.h",
+    "fileloc": 50,
+    "instructions": 6,
+    "loads": {
+      "L": 1
+    },
+    "name": "x_complex",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 6
+  },
+  "7": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_x_complex.h",
+    "fileloc": 70,
+    "instructions": 2,
+    "name": "imag",
+    "total_instructions": 2
+  },
+  "8": {
+    "basicblocks": 1,
+    "calls": "2 7",
+    "file": "hls_x_complex.h",
+    "fileloc": 177,
+    "instructions": 31,
+    "loads": {
+      "L": 8
+    },
+    "name": "operator+=",
+    "stores": {
+      "L": 6
+    },
+    "total_instructions": 35
+  },
+  "9": {
+    "basicblocks": 1,
+    "calls": "2 7",
+    "file": "hls_x_complex.h",
+    "fileloc": 220,
+    "instructions": 29,
+    "loads": {
+      "L": 7
+    },
+    "name": "operator-=",
+    "stores": {
+      "L": 5
+    },
+    "total_instructions": 33
+  }
+}

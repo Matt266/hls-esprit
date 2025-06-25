@@ -1,0 +1,84 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./welford_covariance.hpp:27:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="welford_covariance" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./welford_covariance.hpp:33:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="welford_covariance" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./welford_covariance.hpp:40:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="welford_covariance" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./welford_covariance.hpp:47:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="welford_covariance" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./welford_covariance.hpp:55:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="welford_covariance" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="directive:1:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="top" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=top" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="top.cpp:13:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="top" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=s_axilite port=return" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="top.cpp:14:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="top" ARG_PragmaIsValid="1" ARG_PragmaOptions="port=return mode=ap_ctrl_hs" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="top.cpp:16:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="top" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=s_axilite port=args" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="top.cpp:18:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="top" ARG_PragmaIsValid="1" ARG_PragmaType="dataflow" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INTERFACE" msg_id="214-366" msg_severity="WARNING" msg_loc="./welford_covariance.hpp:34:43" msg_body="Duplicating function 'hls::x_complex&lt;float&gt;::operator/(float const&amp;) (.12)' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.">
+        <args Name="hls::x_complex&lt;float&gt;::operator/(float const&amp;) (.12)"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:244:0" msg_body="Inlining function 'hls::x_complex&lt;float&gt;::operator-=(hls::x_complex&lt;float&gt; const&amp;) (.22.55)' into 'hls::x_complex&lt;float&gt;::operator-(hls::x_complex&lt;float&gt; const&amp;)'">
+        <args Callee="hls::x_complex&lt;float&gt;::operator-=(hls::x_complex&lt;float&gt; const&amp;) (.22.55)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 220 Column 0" Caller="hls::x_complex&lt;float&gt;::operator-(hls::x_complex&lt;float&gt; const&amp;)" Caller-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 244 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:155:0" msg_body="Inlining function 'hls::x_complex&lt;float&gt;::operator/=(float const&amp;) (.15)' into 'hls::x_complex&lt;float&gt;::operator/(float const&amp;) (.12.77)'">
+        <args Callee="hls::x_complex&lt;float&gt;::operator/=(float const&amp;) (.15)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 131 Column 0" Caller="hls::x_complex&lt;float&gt;::operator/(float const&amp;) (.12.77)" Caller-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 155 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:201:0" msg_body="Inlining function 'hls::x_complex&lt;float&gt;::operator+=(hls::x_complex&lt;float&gt; const&amp;) (.36.42)' into 'hls::x_complex&lt;float&gt;::operator+(hls::x_complex&lt;float&gt; const&amp;)'">
+        <args Callee="hls::x_complex&lt;float&gt;::operator+=(hls::x_complex&lt;float&gt; const&amp;) (.36.42)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 177 Column 0" Caller="hls::x_complex&lt;float&gt;::operator+(hls::x_complex&lt;float&gt; const&amp;)" Caller-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 201 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:343:0" msg_body="Inlining function 'hls::x_complex&lt;float&gt;::imag(float const&amp;)' into 'hls::x_complex&lt;float&gt; hls::x_conj&lt;float&gt;(hls::x_complex&lt;float&gt; const&amp;)'">
+        <args Callee="hls::x_complex&lt;float&gt;::imag(float const&amp;)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 72 Column 0" Caller="hls::x_complex&lt;float&gt; hls::x_conj&lt;float&gt;(hls::x_complex&lt;float&gt; const&amp;)" Caller-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 343 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:96:0" msg_body="Inlining function 'hls::x_complex&lt;float&gt;::x_complex(float const&amp;, float const&amp;)' into 'hls::x_complex&lt;float&gt;::operator*=(hls::x_complex&lt;float&gt; const&amp;)'">
+        <args Callee="hls::x_complex&lt;float&gt;::x_complex(float const&amp;, float const&amp;)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 48 Column 0" Caller="hls::x_complex&lt;float&gt;::operator*=(hls::x_complex&lt;float&gt; const&amp;)" Caller-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 96 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:119:0" msg_body="Inlining function 'hls::x_complex&lt;float&gt;::operator*=(hls::x_complex&lt;float&gt; const&amp;)' into 'hls::x_complex&lt;float&gt;::operator*(hls::x_complex&lt;float&gt; const&amp;)'">
+        <args Callee="hls::x_complex&lt;float&gt;::operator*=(hls::x_complex&lt;float&gt; const&amp;)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 96 Column 0" Caller="hls::x_complex&lt;float&gt;::operator*(hls::x_complex&lt;float&gt; const&amp;)" Caller-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 119 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:155:0" msg_body="Inlining function 'hls::x_complex&lt;float&gt;::operator/=(float const&amp;) (.15)' into 'hls::x_complex&lt;float&gt;::operator/(float const&amp;) (.12)'">
+        <args Callee="hls::x_complex&lt;float&gt;::operator/=(float const&amp;) (.15)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 131 Column 0" Caller="hls::x_complex&lt;float&gt;::operator/(float const&amp;) (.12)" Caller-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 155 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="./welford_covariance.hpp:17:0" msg_body="Inlining function 'hls::x_complex&lt;float&gt;::x_complex(float const&amp;)' into 'void welford_covariance&lt;4&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;)'">
+        <args Callee="hls::x_complex&lt;float&gt;::x_complex(float const&amp;)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 50 Column 0" Caller="void welford_covariance&lt;4&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;)" Caller-DebugLoc="File ./welford_covariance.hpp Line 17 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="./welford_covariance.hpp:17:0" msg_body="Inlining function 'hls::x_complex&lt;float&gt;::operator-(hls::x_complex&lt;float&gt; const&amp;)' into 'void welford_covariance&lt;4&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;)'">
+        <args Callee="hls::x_complex&lt;float&gt;::operator-(hls::x_complex&lt;float&gt; const&amp;)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 244 Column 0" Caller="void welford_covariance&lt;4&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;)" Caller-DebugLoc="File ./welford_covariance.hpp Line 17 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="./welford_covariance.hpp:17:0" msg_body="Inlining function 'hls::x_complex&lt;float&gt;::operator/(float const&amp;) (.12.77)' into 'void welford_covariance&lt;4&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;)'">
+        <args Callee="hls::x_complex&lt;float&gt;::operator/(float const&amp;) (.12.77)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 155 Column 0" Caller="void welford_covariance&lt;4&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;)" Caller-DebugLoc="File ./welford_covariance.hpp Line 17 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="./welford_covariance.hpp:17:0" msg_body="Inlining function 'hls::x_complex&lt;float&gt;::operator+(hls::x_complex&lt;float&gt; const&amp;)' into 'void welford_covariance&lt;4&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;)'">
+        <args Callee="hls::x_complex&lt;float&gt;::operator+(hls::x_complex&lt;float&gt; const&amp;)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 201 Column 0" Caller="void welford_covariance&lt;4&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;)" Caller-DebugLoc="File ./welford_covariance.hpp Line 17 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="./welford_covariance.hpp:17:0" msg_body="Inlining function 'hls::x_complex&lt;float&gt; hls::x_conj&lt;float&gt;(hls::x_complex&lt;float&gt; const&amp;)' into 'void welford_covariance&lt;4&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;)'">
+        <args Callee="hls::x_complex&lt;float&gt; hls::x_conj&lt;float&gt;(hls::x_complex&lt;float&gt; const&amp;)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 343 Column 0" Caller="void welford_covariance&lt;4&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;)" Caller-DebugLoc="File ./welford_covariance.hpp Line 17 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="./welford_covariance.hpp:17:0" msg_body="Inlining function 'hls::x_complex&lt;float&gt;::operator*(hls::x_complex&lt;float&gt; const&amp;)' into 'void welford_covariance&lt;4&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;)'">
+        <args Callee="hls::x_complex&lt;float&gt;::operator*(hls::x_complex&lt;float&gt; const&amp;)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 119 Column 0" Caller="void welford_covariance&lt;4&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;)" Caller-DebugLoc="File ./welford_covariance.hpp Line 17 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="./welford_covariance.hpp:17:0" msg_body="Inlining function 'hls::x_complex&lt;float&gt;::operator/(float const&amp;) (.12)' into 'void welford_covariance&lt;4&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;)'">
+        <args Callee="hls::x_complex&lt;float&gt;::operator/(float const&amp;) (.12)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 155 Column 0" Caller="void welford_covariance&lt;4&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;)" Caller-DebugLoc="File ./welford_covariance.hpp Line 17 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="top.cpp:12:0" msg_body="Aggregating fifo (hls::stream) variable 'matrixRStrm' with compact=bit mode in 64-bits">
+        <args AggregateTypeName="compact=bit" Bitwidth="64" HwTyName="fifo (hls::stream)" Name="matrixRStrm"/>
+    </msg>
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="top.cpp:12:0" msg_body="Aggregating fifo (hls::stream) variable 'vectorXStrm' with compact=bit mode in 64-bits">
+        <args AggregateTypeName="compact=bit" Bitwidth="64" HwTyName="fifo (hls::stream)" Name="vectorXStrm"/>
+    </msg>
+</xilinx:hls_fe_msgs>
+

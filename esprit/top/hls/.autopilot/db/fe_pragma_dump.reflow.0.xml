@@ -1,0 +1,14 @@
+<pragmas>
+<pragma file="" line="0" pragmaType="inline" parentfunction="read" off="0" region="0" recursive="0"/>
+<pragma file="./welford_covariance.hpp" line="55" pragmaType="pipeline" parentfunction="welford_covariance" off="0" ii="-1" rewind="0" style=""/>
+<pragma file="./welford_covariance.hpp" line="27" pragmaType="pipeline" parentfunction="welford_covariance" off="0" ii="-1" rewind="0" style=""/>
+<pragma file="./welford_covariance.hpp" line="33" pragmaType="pipeline" parentfunction="welford_covariance" off="0" ii="-1" rewind="0" style=""/>
+<pragma file="./welford_covariance.hpp" line="47" pragmaType="pipeline" parentfunction="welford_covariance" off="0" ii="-1" rewind="0" style=""/>
+<pragma file="./welford_covariance.hpp" line="40" pragmaType="pipeline" parentfunction="welford_covariance" off="0" ii="-1" rewind="0" style=""/>
+<pragma file="top.cpp" line="18" pragmaType="dataflow" parentfunction="top" disable_start_propagation="0"/>
+<pragma file="top.cpp" line="13" pragmaType="interface" parentfunction="top" mode="s_axilite" port="" bundle="" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="top.cpp" line="14" pragmaType="interface" parentfunction="top" mode="ap_ctrl_hs" port="return" name=""/>
+<pragma file="top.cpp" line="16" pragmaType="interface" parentfunction="top" mode="s_axilite" port="args" bundle="" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="write" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="read" off="0" region="0" recursive="0"/>
+</pragmas>

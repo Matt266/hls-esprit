@@ -1,0 +1,29 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "1",
+    "file": "top.cpp",
+    "fileloc": 12,
+    "instructions": 8,
+    "loads": {
+      "T": 1
+    },
+    "name": "top",
+    "total_instructions": 225
+  },
+  "1": {
+    "basicblocks": 31,
+    "calls": "",
+    "file": "welford_covariance.hpp",
+    "fileloc": 17,
+    "instructions": 217,
+    "loads": {
+      "L": 18
+    },
+    "name": "welford_covariance<4>",
+    "stores": {
+      "L": 26
+    },
+    "total_instructions": 217
+  }
+}

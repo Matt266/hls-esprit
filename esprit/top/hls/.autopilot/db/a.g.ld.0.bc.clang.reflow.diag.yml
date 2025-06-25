@@ -1,0 +1,316 @@
+--- !Failure
+Pass:            reflow-function-uniquification
+Name:            FunctionUniquification
+DebugLoc:        { File: ./welford_covariance.hpp, Line: 34, Column: 43 }
+Function:        _Z18welford_covarianceILi4EEviRN3hls6streamINS0_9x_complexIfEELi0EEES5_
+Args:            
+  - String:          'Duplicating function '''
+  - Name:            'hls::x_complex<float>::operator/(float const&) (.12)'
+  - String:          ''' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.'
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                   Line: 244, Column: 0 }
+Function:        _ZN3hls9x_complexIfEmiERKS1_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::x_complex<float>::operator-=(hls::x_complex<float> const&) (.22.55)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 220, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'hls::x_complex<float>::operator-(hls::x_complex<float> const&)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 244, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                   Line: 155, Column: 0 }
+Function:        _ZN3hls9x_complexIfEdvERKf.12.77
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::x_complex<float>::operator/=(float const&) (.15)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 131, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'hls::x_complex<float>::operator/(float const&) (.12.77)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 155, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                   Line: 201, Column: 0 }
+Function:        _ZN3hls9x_complexIfEplERKS1_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::x_complex<float>::operator+=(hls::x_complex<float> const&) (.36.42)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 177, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'hls::x_complex<float>::operator+(hls::x_complex<float> const&)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 201, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                   Line: 343, Column: 0 }
+Function:        _ZN3hls6x_conjIfEENS_9x_complexIT_EERKS3_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::x_complex<float>::imag(float const&)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 72, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'hls::x_complex<float> hls::x_conj<float>(hls::x_complex<float> const&)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 343, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                   Line: 96, Column: 0 }
+Function:        _ZN3hls9x_complexIfEmLERKS1_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::x_complex<float>::x_complex(float const&, float const&)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 48, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'hls::x_complex<float>::operator*=(hls::x_complex<float> const&)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 96, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                   Line: 119, Column: 0 }
+Function:        _ZN3hls9x_complexIfEmlERKS1_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::x_complex<float>::operator*=(hls::x_complex<float> const&)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 96, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'hls::x_complex<float>::operator*(hls::x_complex<float> const&)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 119, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                   Line: 155, Column: 0 }
+Function:        _ZN3hls9x_complexIfEdvERKf.12
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::x_complex<float>::operator/=(float const&) (.15)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 131, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'hls::x_complex<float>::operator/(float const&) (.12)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 155, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: ./welford_covariance.hpp, Line: 17, Column: 0 }
+Function:        _Z18welford_covarianceILi4EEviRN3hls6streamINS0_9x_complexIfEELi0EEES5_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::x_complex<float>::x_complex(float const&)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 50, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void welford_covariance<4>(int, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)'
+    DebugLoc:        { File: ./welford_covariance.hpp, Line: 17, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: ./welford_covariance.hpp, Line: 17, Column: 0 }
+Function:        _Z18welford_covarianceILi4EEviRN3hls6streamINS0_9x_complexIfEELi0EEES5_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::x_complex<float>::operator-(hls::x_complex<float> const&)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 244, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void welford_covariance<4>(int, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)'
+    DebugLoc:        { File: ./welford_covariance.hpp, Line: 17, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: ./welford_covariance.hpp, Line: 17, Column: 0 }
+Function:        _Z18welford_covarianceILi4EEviRN3hls6streamINS0_9x_complexIfEELi0EEES5_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::x_complex<float>::operator/(float const&) (.12.77)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 155, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void welford_covariance<4>(int, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)'
+    DebugLoc:        { File: ./welford_covariance.hpp, Line: 17, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: ./welford_covariance.hpp, Line: 17, Column: 0 }
+Function:        _Z18welford_covarianceILi4EEviRN3hls6streamINS0_9x_complexIfEELi0EEES5_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::x_complex<float>::operator+(hls::x_complex<float> const&)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 201, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void welford_covariance<4>(int, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)'
+    DebugLoc:        { File: ./welford_covariance.hpp, Line: 17, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: ./welford_covariance.hpp, Line: 17, Column: 0 }
+Function:        _Z18welford_covarianceILi4EEviRN3hls6streamINS0_9x_complexIfEELi0EEES5_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::x_complex<float> hls::x_conj<float>(hls::x_complex<float> const&)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 343, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void welford_covariance<4>(int, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)'
+    DebugLoc:        { File: ./welford_covariance.hpp, Line: 17, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: ./welford_covariance.hpp, Line: 17, Column: 0 }
+Function:        _Z18welford_covarianceILi4EEviRN3hls6streamINS0_9x_complexIfEELi0EEES5_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::x_complex<float>::operator*(hls::x_complex<float> const&)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 119, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void welford_covariance<4>(int, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)'
+    DebugLoc:        { File: ./welford_covariance.hpp, Line: 17, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: ./welford_covariance.hpp, Line: 17, Column: 0 }
+Function:        _Z18welford_covarianceILi4EEviRN3hls6streamINS0_9x_complexIfEELi0EEES5_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::x_complex<float>::operator/(float const&) (.12)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 155, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void welford_covariance<4>(int, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)'
+    DebugLoc:        { File: ./welford_covariance.hpp, Line: 17, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: top.cpp, Line: 12, Column: 0 }
+Function:        _Z3topP13top_axil_argsRN3hls6streamINS1_9x_complexIfEELi0EEES6_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            matrixRStrm
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '64'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: top.cpp, Line: 12, Column: 0 }
+Function:        _Z3topP13top_axil_argsRN3hls6streamINS1_9x_complexIfEELi0EEES6_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            vectorXStrm
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '64'
+  - String:          '-bits'
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        unknown
+  - String:          '> at '
+  - LoopLoc:         './welford_covariance.hpp:18:34'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        unknown
+  - String:          '> at '
+  - LoopLoc:         './welford_covariance.hpp:19:38'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        unknown
+  - String:          '> at '
+  - LoopLoc:         './welford_covariance.hpp:19:39'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        unknown
+  - String:          '> at '
+  - LoopLoc:         './welford_covariance.hpp:20:37'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        unknown
+  - String:          '> at '
+  - LoopLoc:         './welford_covariance.hpp:21:42'
+  - String:          ' '
+...

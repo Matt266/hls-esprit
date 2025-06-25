@@ -1,0 +1,247 @@
+; ModuleID = 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/.autopilot/db/a.g.ld.5.gdce.bc'
+source_filename = "llvm-link"
+target datalayout = "e-m:e-i64:64-i128:128-i256:256-i512:512-i1024:1024-i2048:2048-i4096:4096-n8:16:32:64-S128-v16:16-v24:32-v32:32-v48:64-v96:128-v192:256-v256:256-v512:512-v1024:1024"
+target triple = "fpga64-xilinx-none"
+
+%struct.top_axil_args = type { i32 }
+%"class.hls::stream<hls::x_complex<float>, 0>" = type { %"class.hls::x_complex<float>" }
+%"class.hls::x_complex<float>" = type { float, float }
+
+; Function Attrs: inaccessiblememonly nounwind willreturn
+declare void @llvm.sideeffect() #0
+
+; Function Attrs: noinline
+define void @apatb_top_ir(%struct.top_axil_args* noalias nocapture nonnull readonly %args, %"class.hls::stream<hls::x_complex<float>, 0>"* noalias nocapture nonnull dereferenceable(8) %vectorXStrm, %"class.hls::stream<hls::x_complex<float>, 0>"* noalias nocapture nonnull dereferenceable(8) %matrixRStrm) local_unnamed_addr #1 {
+entry:
+  %args_copy = alloca i32, align 512
+  %vectorXStrm_copy = alloca i64, align 512
+  call void @llvm.sideeffect() #9 [ "stream_interface"(i64* %vectorXStrm_copy, i32 0) ]
+  %matrixRStrm_copy = alloca i64, align 512
+  call void @llvm.sideeffect() #9 [ "stream_interface"(i64* %matrixRStrm_copy, i32 0) ]
+  call fastcc void @copy_in(%struct.top_axil_args* nonnull %args, i32* nonnull align 512 %args_copy, %"class.hls::stream<hls::x_complex<float>, 0>"* nonnull %vectorXStrm, i64* nonnull align 512 %vectorXStrm_copy, %"class.hls::stream<hls::x_complex<float>, 0>"* nonnull %matrixRStrm, i64* nonnull align 512 %matrixRStrm_copy)
+  call void @apatb_top_hw(i32* %args_copy, i64* %vectorXStrm_copy, i64* %matrixRStrm_copy)
+  call void @copy_back(%struct.top_axil_args* %args, i32* %args_copy, %"class.hls::stream<hls::x_complex<float>, 0>"* %vectorXStrm, i64* %vectorXStrm_copy, %"class.hls::stream<hls::x_complex<float>, 0>"* %matrixRStrm, i64* %matrixRStrm_copy)
+  ret void
+}
+
+; Function Attrs: argmemonly noinline willreturn
+define internal fastcc void @copy_in(%struct.top_axil_args* noalias readonly "unpacked"="0", i32* noalias nocapture align 512 "unpacked"="1.0", %"class.hls::stream<hls::x_complex<float>, 0>"* noalias "unpacked"="2", i64* noalias align 512 "unpacked"="3", %"class.hls::stream<hls::x_complex<float>, 0>"* noalias "unpacked"="4", i64* noalias align 512 "unpacked"="5") unnamed_addr #2 {
+entry:
+  call fastcc void @onebyonecpy_hls.p0struct.top_axil_args(i32* align 512 %1, %struct.top_axil_args* %0)
+  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>"(i64* align 512 %3, %"class.hls::stream<hls::x_complex<float>, 0>"* %2)
+  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>"(i64* align 512 %5, %"class.hls::stream<hls::x_complex<float>, 0>"* %4)
+  ret void
+}
+
+; Function Attrs: argmemonly noinline norecurse willreturn
+define internal fastcc void @onebyonecpy_hls.p0struct.top_axil_args(i32* noalias nocapture align 512 "unpacked"="0.0" %dst, %struct.top_axil_args* noalias readonly "unpacked"="1" %src) unnamed_addr #3 {
+entry:
+  %0 = icmp eq %struct.top_axil_args* %src, null
+  br i1 %0, label %ret, label %copy
+
+copy:                                             ; preds = %entry
+  %src.0 = getelementptr %struct.top_axil_args, %struct.top_axil_args* %src, i64 0, i32 0
+  %1 = load i32, i32* %src.0, align 4
+  store i32 %1, i32* %dst, align 512
+  br label %ret
+
+ret:                                              ; preds = %copy, %entry
+  ret void
+}
+
+; Function Attrs: argmemonly noinline willreturn
+define internal fastcc void @copy_out(%struct.top_axil_args* noalias "unpacked"="0", i32* noalias nocapture readonly align 512 "unpacked"="1.0", %"class.hls::stream<hls::x_complex<float>, 0>"* noalias "unpacked"="2", i64* noalias align 512 "unpacked"="3", %"class.hls::stream<hls::x_complex<float>, 0>"* noalias "unpacked"="4", i64* noalias align 512 "unpacked"="5") unnamed_addr #4 {
+entry:
+  call fastcc void @onebyonecpy_hls.p0struct.top_axil_args.73(%struct.top_axil_args* %0, i32* align 512 %1)
+  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.90"(%"class.hls::stream<hls::x_complex<float>, 0>"* %2, i64* align 512 %3)
+  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.90"(%"class.hls::stream<hls::x_complex<float>, 0>"* %4, i64* align 512 %5)
+  ret void
+}
+
+; Function Attrs: argmemonly noinline norecurse willreturn
+define internal fastcc void @onebyonecpy_hls.p0struct.top_axil_args.73(%struct.top_axil_args* noalias "unpacked"="0" %dst, i32* noalias nocapture readonly align 512 "unpacked"="1.0" %src) unnamed_addr #3 {
+entry:
+  %0 = icmp eq %struct.top_axil_args* %dst, null
+  br i1 %0, label %ret, label %copy
+
+copy:                                             ; preds = %entry
+  %dst.0 = getelementptr %struct.top_axil_args, %struct.top_axil_args* %dst, i64 0, i32 0
+  %1 = load i32, i32* %src, align 512
+  store i32 %1, i32* %dst.0, align 4
+  br label %ret
+
+ret:                                              ; preds = %copy, %entry
+  ret void
+}
+
+; Function Attrs: argmemonly noinline willreturn
+define internal fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>"(i64* noalias align 512 %dst, %"class.hls::stream<hls::x_complex<float>, 0>"* noalias %src) unnamed_addr #5 {
+entry:
+  %0 = icmp eq i64* %dst, null
+  %1 = icmp eq %"class.hls::stream<hls::x_complex<float>, 0>"* %src, null
+  %2 = or i1 %0, %1
+  br i1 %2, label %ret, label %copy
+
+copy:                                             ; preds = %entry
+  call fastcc void @"streamcpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.84"(i64* nonnull align 512 %dst, %"class.hls::stream<hls::x_complex<float>, 0>"* nonnull %src)
+  br label %ret
+
+ret:                                              ; preds = %copy, %entry
+  ret void
+}
+
+; Function Attrs: argmemonly noinline willreturn
+define internal fastcc void @"streamcpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.84"(i64* noalias nocapture align 512, %"class.hls::stream<hls::x_complex<float>, 0>"* noalias nocapture) unnamed_addr #6 {
+entry:
+  %2 = alloca %"class.hls::stream<hls::x_complex<float>, 0>"
+  %3 = alloca i64
+  br label %empty
+
+empty:                                            ; preds = %push, %entry
+  %4 = bitcast %"class.hls::stream<hls::x_complex<float>, 0>"* %1 to i8*
+  %5 = call i1 @fpga_fifo_not_empty_8(i8* %4)
+  br i1 %5, label %push, label %ret
+
+push:                                             ; preds = %empty
+  %6 = bitcast %"class.hls::stream<hls::x_complex<float>, 0>"* %2 to i8*
+  %7 = bitcast %"class.hls::stream<hls::x_complex<float>, 0>"* %1 to i8*
+  call void @fpga_fifo_pop_8(i8* %6, i8* %7)
+  %8 = load volatile %"class.hls::stream<hls::x_complex<float>, 0>", %"class.hls::stream<hls::x_complex<float>, 0>"* %2
+  %9 = call i64 @"_llvm.fpga.pack.bits.i64.s_class.hls::stream<hls::x_complex<float>, 0>s"(%"class.hls::stream<hls::x_complex<float>, 0>" %8)
+  store i64 %9, i64* %3
+  %10 = bitcast i64* %3 to i8*
+  %11 = bitcast i64* %0 to i8*
+  call void @fpga_fifo_push_8(i8* %10, i8* %11)
+  br label %empty, !llvm.loop !5
+
+ret:                                              ; preds = %empty
+  ret void
+}
+
+; Function Attrs: alwaysinline nounwind readnone willreturn
+define internal i64 @"_llvm.fpga.pack.bits.i64.s_class.hls::stream<hls::x_complex<float>, 0>s"(%"class.hls::stream<hls::x_complex<float>, 0>" %A) #7 {
+  %A.0 = extractvalue %"class.hls::stream<hls::x_complex<float>, 0>" %A, 0
+  %A.0.0 = extractvalue %"class.hls::x_complex<float>" %A.0, 0
+  %A.0.0.cast = bitcast float %A.0.0 to i32
+  %1 = zext i32 %A.0.0.cast to i64
+  %A.0.1 = extractvalue %"class.hls::x_complex<float>" %A.0, 1
+  %A.0.1.cast = bitcast float %A.0.1 to i32
+  %2 = zext i32 %A.0.1.cast to i64
+  %3 = shl nuw i64 %2, 32
+  %4 = or i64 %3, %1
+  ret i64 %4
+}
+
+; Function Attrs: argmemonly noinline willreturn
+define internal fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.90"(%"class.hls::stream<hls::x_complex<float>, 0>"* noalias %dst, i64* noalias align 512 %src) unnamed_addr #5 {
+entry:
+  %0 = icmp eq %"class.hls::stream<hls::x_complex<float>, 0>"* %dst, null
+  %1 = icmp eq i64* %src, null
+  %2 = or i1 %0, %1
+  br i1 %2, label %ret, label %copy
+
+copy:                                             ; preds = %entry
+  call fastcc void @"streamcpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.93"(%"class.hls::stream<hls::x_complex<float>, 0>"* nonnull %dst, i64* nonnull align 512 %src)
+  br label %ret
+
+ret:                                              ; preds = %copy, %entry
+  ret void
+}
+
+; Function Attrs: argmemonly noinline willreturn
+define internal fastcc void @"streamcpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.93"(%"class.hls::stream<hls::x_complex<float>, 0>"* noalias nocapture, i64* noalias nocapture align 512) unnamed_addr #6 {
+entry:
+  %2 = alloca i64
+  %3 = alloca %"class.hls::stream<hls::x_complex<float>, 0>"
+  br label %empty
+
+empty:                                            ; preds = %push, %entry
+  %4 = bitcast i64* %1 to i8*
+  %5 = call i1 @fpga_fifo_not_empty_8(i8* %4)
+  br i1 %5, label %push, label %ret
+
+push:                                             ; preds = %empty
+  %6 = bitcast i64* %2 to i8*
+  %7 = bitcast i64* %1 to i8*
+  call void @fpga_fifo_pop_8(i8* %6, i8* %7)
+  %8 = load volatile i64, i64* %2
+  %9 = call { float, float } @"_llvm.fpga.unpack.bits.s_class.hls::stream<hls::x_complex<float>, 0>s.i64"(i64 %8)
+  %newret = extractvalue { float, float } %9, 0
+  %oldret1 = insertvalue %"class.hls::x_complex<float>" undef, float %newret, 0
+  %newret2 = extractvalue { float, float } %9, 1
+  %oldret3 = insertvalue %"class.hls::x_complex<float>" %oldret1, float %newret2, 1
+  %oldret = insertvalue %"class.hls::stream<hls::x_complex<float>, 0>" undef, %"class.hls::x_complex<float>" %oldret3, 0
+  store %"class.hls::stream<hls::x_complex<float>, 0>" %oldret, %"class.hls::stream<hls::x_complex<float>, 0>"* %3
+  %10 = bitcast %"class.hls::stream<hls::x_complex<float>, 0>"* %3 to i8*
+  %11 = bitcast %"class.hls::stream<hls::x_complex<float>, 0>"* %0 to i8*
+  call void @fpga_fifo_push_8(i8* %10, i8* %11)
+  br label %empty, !llvm.loop !5
+
+ret:                                              ; preds = %empty
+  ret void
+}
+
+; Function Attrs: alwaysinline nounwind readnone willreturn
+define internal { float, float } @"_llvm.fpga.unpack.bits.s_class.hls::stream<hls::x_complex<float>, 0>s.i64"(i64 %A) #7 {
+  %1 = trunc i64 %A to i32
+  %.0.cast = bitcast i32 %1 to float
+  %2 = lshr i64 %A, 32
+  %3 = trunc i64 %2 to i32
+  %.1.cast = bitcast i32 %3 to float
+  %newret = insertvalue { float, float } undef, float %.0.cast, 0
+  %newret2 = insertvalue { float, float } %newret, float %.1.cast, 1
+  ret { float, float } %newret2
+}
+
+declare void @apatb_top_hw(i32*, i64*, i64*)
+
+; Function Attrs: argmemonly noinline willreturn
+define internal fastcc void @copy_back(%struct.top_axil_args* noalias "unpacked"="0", i32* noalias nocapture readonly align 512 "unpacked"="1.0", %"class.hls::stream<hls::x_complex<float>, 0>"* noalias "unpacked"="2", i64* noalias align 512 "unpacked"="3", %"class.hls::stream<hls::x_complex<float>, 0>"* noalias "unpacked"="4", i64* noalias align 512 "unpacked"="5") unnamed_addr #4 {
+entry:
+  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.90"(%"class.hls::stream<hls::x_complex<float>, 0>"* %2, i64* align 512 %3)
+  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.90"(%"class.hls::stream<hls::x_complex<float>, 0>"* %4, i64* align 512 %5)
+  ret void
+}
+
+define void @top_hw_stub_wrapper(i32*, i64*, i64*) #8 {
+entry:
+  %3 = alloca %struct.top_axil_args
+  %4 = alloca %"class.hls::stream<hls::x_complex<float>, 0>"
+  %5 = alloca %"class.hls::stream<hls::x_complex<float>, 0>"
+  call void @copy_out(%struct.top_axil_args* %3, i32* %0, %"class.hls::stream<hls::x_complex<float>, 0>"* %4, i64* %1, %"class.hls::stream<hls::x_complex<float>, 0>"* %5, i64* %2)
+  call void @top_hw_stub(%struct.top_axil_args* %3, %"class.hls::stream<hls::x_complex<float>, 0>"* %4, %"class.hls::stream<hls::x_complex<float>, 0>"* %5)
+  call void @copy_in(%struct.top_axil_args* %3, i32* %0, %"class.hls::stream<hls::x_complex<float>, 0>"* %4, i64* %1, %"class.hls::stream<hls::x_complex<float>, 0>"* %5, i64* %2)
+  ret void
+}
+
+declare void @top_hw_stub(%struct.top_axil_args* noalias nocapture nonnull readonly, %"class.hls::stream<hls::x_complex<float>, 0>"* noalias nocapture nonnull, %"class.hls::stream<hls::x_complex<float>, 0>"* noalias nocapture nonnull)
+
+declare i1 @fpga_fifo_not_empty_8(i8*)
+
+declare void @fpga_fifo_pop_8(i8*, i8*)
+
+declare void @fpga_fifo_push_8(i8*, i8*)
+
+attributes #0 = { inaccessiblememonly nounwind willreturn }
+attributes #1 = { noinline "fpga.wrapper.func"="wrapper" }
+attributes #2 = { argmemonly noinline willreturn "fpga.wrapper.func"="copyin" }
+attributes #3 = { argmemonly noinline norecurse willreturn "fpga.wrapper.func"="onebyonecpy_hls" }
+attributes #4 = { argmemonly noinline willreturn "fpga.wrapper.func"="copyout" }
+attributes #5 = { argmemonly noinline willreturn "fpga.wrapper.func"="onebyonecpy_hls" }
+attributes #6 = { argmemonly noinline willreturn "fpga.wrapper.func"="streamcpy_hls" }
+attributes #7 = { alwaysinline nounwind readnone willreturn }
+attributes #8 = { "fpga.wrapper.func"="stub" }
+attributes #9 = { inaccessiblememonly nounwind willreturn "xlx.port.bitwidth"="64" "xlx.source"="user" }
+
+!llvm.dbg.cu = !{}
+!llvm.ident = !{!0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0, !0}
+!llvm.module.flags = !{!1, !2, !3}
+!blackbox_cfg = !{!4}
+
+!0 = !{!"clang version 7.0.0 "}
+!1 = !{i32 2, !"Dwarf Version", i32 4}
+!2 = !{i32 2, !"Debug Info Version", i32 3}
+!3 = !{i32 1, !"wchar_size", i32 4}
+!4 = !{}
+!5 = distinct !{!5, !6}
+!6 = !{!"llvm.loop.rotate.disable"}

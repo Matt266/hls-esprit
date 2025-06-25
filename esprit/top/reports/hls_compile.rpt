@@ -1,0 +1,220 @@
+
+
+================================================================
+== Synthesis Summary Report of 'top'
+================================================================
++ General Information: 
+    * Date:           Tue Jun 24 14:17:39 2025
+    * Version:        2024.1 (Build 5069499 on May 21 2024)
+    * Project:        top
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: zynquplusRFSOC
+    * Target device:  xczu48dr-ffvg1517-2-e
+    
+
++ Performance & Resource Estimates: 
+    
+    PS: '+' for module; 'o' for loop; '*' for dataflow
+    +----------------------------------------------------------------------------+------+-------+---------+---------+----------+---------+------+----------+------+----------+------------+------------+-----+
+    |                                   Modules                                  | Issue|       | Latency | Latency | Iteration|         | Trip |          |      |          |            |            |     |
+    |                                   & Loops                                  | Type | Slack | (cycles)|   (ns)  |  Latency | Interval| Count| Pipelined| BRAM |    DSP   |     FF     |     LUT    | URAM|
+    +----------------------------------------------------------------------------+------+-------+---------+---------+----------+---------+------+----------+------+----------+------------+------------+-----+
+    |+ top*                                                                      |     -|   0.96|        -|        -|         -|        -|     -|  dataflow|     -|  28 (~0%)|  3418 (~0%)|   4310 (1%)|    -|
+    | + welford_covariance_4_s                                                   |     -|   0.96|        -|        -|         -|        -|     -|        no|     -|  28 (~0%)|  3344 (~0%)|  4204 (~0%)|    -|
+    |  + welford_covariance_4_Pipeline_1                                         |     -|  13.20|        4|   80.000|         -|        4|     -|        no|     -|         -|     4 (~0%)|    45 (~0%)|    -|
+    |   o Loop 1                                                                 |     -|  14.60|        2|   40.000|         1|        1|     3|       yes|     -|         -|           -|           -|    -|
+    |  + welford_covariance_4_Pipeline_2                                         |     -|  13.20|        4|   80.000|         -|        4|     -|        no|     -|         -|     4 (~0%)|    45 (~0%)|    -|
+    |   o Loop 1                                                                 |     -|  14.60|        2|   40.000|         1|        1|     3|       yes|     -|         -|           -|           -|    -|
+    |  + welford_covariance_4_Pipeline_4                                         |     -|  13.20|        4|   80.000|         -|        4|     -|        no|     -|         -|     4 (~0%)|    45 (~0%)|    -|
+    |   o Loop 1                                                                 |     -|  14.60|        2|   40.000|         1|        1|     3|       yes|     -|         -|           -|           -|    -|
+    |  + welford_covariance_4_Pipeline_5                                         |     -|  13.20|        4|   80.000|         -|        4|     -|        no|     -|         -|     4 (~0%)|    45 (~0%)|    -|
+    |   o Loop 1                                                                 |     -|  14.60|        2|   40.000|         1|        1|     3|       yes|     -|         -|           -|           -|    -|
+    |  + welford_covariance_4_Pipeline_output_row_output_col                     |     -|   0.96|       23|  460.000|         -|       23|     -|        no|     -|         -|    24 (~0%)|   160 (~0%)|    -|
+    |   o output_row_output_col                                                  |     -|  14.60|       21|  420.000|         7|        1|    16|       yes|     -|         -|           -|           -|    -|
+    |  o Loop 1                                                                  |     -|  14.60|       20|  400.000|         7|        -|     3|        no|     -|         -|           -|           -|    -|
+    |   + welford_covariance_4_Pipeline_3                                        |     -|  13.20|        5|  100.000|         -|        5|     -|        no|     -|         -|     4 (~0%)|    45 (~0%)|    -|
+    |    o Loop 1                                                                |     -|  14.60|        3|   60.000|         1|        1|     4|       yes|     -|         -|           -|           -|    -|
+    |  o accumulate_variance                                                     |     -|  14.60|        -|        -|        60|        -|     -|        no|     -|         -|           -|           -|    -|
+    |   + welford_covariance_4_Pipeline_read_data_vector                         |     -|  12.29|        6|  120.000|         -|        6|     -|        no|     -|         -|     9 (~0%)|    71 (~0%)|    -|
+    |    o read_data_vector                                                      |     -|  14.60|        4|   80.000|         2|        1|     4|       yes|     -|         -|           -|           -|    -|
+    |   + welford_covariance_4_Pipeline_calc_mean_next                           |     -|   1.27|       15|  300.000|         -|       15|     -|        no|     -|         -|   411 (~0%)|   156 (~0%)|    -|
+    |    o calc_mean_next                                                        |     -|  14.60|       13|  260.000|        11|        1|     4|       yes|     -|         -|           -|           -|    -|
+    |   + welford_covariance_4_Pipeline_update_variance_row_update_variance_col  |     -|   1.27|       25|  500.000|         -|       25|     -|        no|     -|  20 (~0%)|  1652 (~0%)|  1499 (~0%)|    -|
+    |    o update_variance_row_update_variance_col                               |     -|  14.60|       23|  460.000|         9|        1|    16|       yes|     -|         -|           -|           -|    -|
+    |   + welford_covariance_4_Pipeline_update_mean                              |     -|  13.07|        6|  120.000|         -|        6|     -|        no|     -|         -|     9 (~0%)|    60 (~0%)|    -|
+    |    o update_mean                                                           |     -|  14.60|        4|   80.000|         2|        1|     4|       yes|     -|         -|           -|           -|    -|
+    +----------------------------------------------------------------------------+------+-------+---------+---------+----------+---------+------+----------+------+----------+------------+------------+-----+
+
+
+================================================================
+== HW Interfaces
+================================================================
+* S_AXILITE Interfaces
++---------------+------------+---------------+--------+----------+
+| Interface     | Data Width | Address Width | Offset | Register |
++---------------+------------+---------------+--------+----------+
+| s_axi_control | 32         | 5             | 20     | 0        |
++---------------+------------+---------------+--------+----------+
+
+* S_AXILITE Registers
++---------------+------------------------+--------+-------+--------+-------------------------------------+---------------------------------------------------------------------------------+
+| Interface     | Register               | Offset | Width | Access | Description                         | Bit Fields                                                                      |
++---------------+------------------------+--------+-------+--------+-------------------------------------+---------------------------------------------------------------------------------+
+| s_axi_control | CTRL                   | 0x00   | 32    | RW     | Control signals                     | 0=AP_START 1=AP_DONE 2=AP_IDLE 3=AP_READY 7=AUTO_RESTART 8=SW_RESET 9=INTERRUPT |
+| s_axi_control | GIER                   | 0x04   | 32    | RW     | Global Interrupt Enable Register    | 0=Enable                                                                        |
+| s_axi_control | IP_IER                 | 0x08   | 32    | RW     | IP Interrupt Enable Register        | 0=CHAN0_INT_EN 1=CHAN1_INT_EN                                                   |
+| s_axi_control | IP_ISR                 | 0x0c   | 32    | RW     | IP Interrupt Status Register        | 0=CHAN0_INT_ST 1=CHAN1_INT_ST                                                   |
+| s_axi_control | args                   | 0x14   | 32    | W      | Data signal of args                 |                                                                                 |
+| s_axi_control | auto_restart_counter_0 | 0x10   | 32    | RW     | Register for auto restart counter 0 | 0:32=auto_restart_counter_0                                                     |
++---------------+------------------------+--------+-------+--------+-------------------------------------+---------------------------------------------------------------------------------+
+
+* AP_FIFO
++-------------+-----------+------------+
+| Interface   | Direction | Data Width |
++-------------+-----------+------------+
+| matrixRStrm | out       | 64         |
+| vectorXStrm | in        | 64         |
++-------------+-----------+------------+
+
+* TOP LEVEL CONTROL
++-----------+------------+-----------+
+| Interface | Type       | Ports     |
++-----------+------------+-----------+
+| ap_clk    | clock      | ap_clk    |
+| ap_rst_n  | reset      | ap_rst_n  |
+| interrupt | interrupt  | interrupt |
+| ap_ctrl   | ap_ctrl_hs |           |
++-----------+------------+-----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++-------------+-----------+-----------------------------------+
+| Argument    | Direction | Datatype                          |
++-------------+-----------+-----------------------------------+
+| args        | in        | top_axil_args*                    |
+| vectorXStrm | in        | stream<hls::x_complex<float>, 0>& |
+| matrixRStrm | out       | stream<hls::x_complex<float>, 0>& |
++-------------+-----------+-----------------------------------+
+
+* SW-to-HW Mapping
++-------------+---------------+-----------+--------------------------------+
+| Argument    | HW Interface  | HW Type   | HW Info                        |
++-------------+---------------+-----------+--------------------------------+
+| args        | s_axi_control | register  | name=args offset=0x14 range=32 |
+| vectorXStrm | vectorXStrm   | interface |                                |
+| matrixRStrm | matrixRStrm   | interface |                                |
++-------------+---------------+-----------+--------------------------------+
+
+
+================================================================
+== Bind Op Report
+================================================================
++---------------------------------------------------------------------------+-----+--------+----------------------+--------+----------+---------+
+| Name                                                                      | DSP | Pragma | Variable             | Op     | Impl     | Latency |
++---------------------------------------------------------------------------+-----+--------+----------------------+--------+----------+---------+
+| + top                                                                     | 28  |        |                      |        |          |         |
+|  + welford_covariance_4_s                                                 | 28  |        |                      |        |          |         |
+|    fdiv_32ns_32ns_32_6_no_dsp_1_U65                                       |     |        | add_ln19             | add    | fabric   | 0       |
+|    fdiv_32ns_32ns_32_6_no_dsp_1_U66                                       |     |        | icmp_ln19            | seteq  | auto     | 0       |
+|    fsub_32ns_32ns_32_2_full_dsp_1_U61                                     |     |        | this_im_5_write_ln50 | ram    | auto     | 1       |
+|    icmp_ln23_fu_354_p2                                                    |     |        | icmp_ln23            | setlt  | auto     | 0       |
+|    m_1_fu_359_p2                                                          |     |        | m_1                  | add    | fabric   | 0       |
+|    sitofp_32ns_32_2_no_dsp_1_U60                                          |     |        | conv_i               | sitofp | auto     | 1       |
+|    sitofp_32ns_32_2_no_dsp_1_U60                                          |     |        | conv1_i              | sitofp | auto     | 1       |
+|   + welford_covariance_4_Pipeline_1                                       | 0   |        |                      |        |          |         |
+|     add_ln18_fu_72_p2                                                     |     |        | add_ln18             | add    | fabric   | 0       |
+|     icmp_ln18_fu_78_p2                                                    |     |        | icmp_ln18            | seteq  | auto     | 0       |
+|   + welford_covariance_4_Pipeline_2                                       | 0   |        |                      |        |          |         |
+|     add_ln19_fu_72_p2                                                     |     |        | add_ln19             | add    | fabric   | 0       |
+|     icmp_ln19_fu_78_p2                                                    |     |        | icmp_ln19            | seteq  | auto     | 0       |
+|   + welford_covariance_4_Pipeline_3                                       | 0   |        |                      |        |          |         |
+|     add_ln19_fu_94_p2                                                     |     |        | add_ln19             | add    | fabric   | 0       |
+|     icmp_ln19_fu_100_p2                                                   |     |        | icmp_ln19            | seteq  | auto     | 0       |
+|   + welford_covariance_4_Pipeline_4                                       | 0   |        |                      |        |          |         |
+|     add_ln20_fu_72_p2                                                     |     |        | add_ln20             | add    | fabric   | 0       |
+|     icmp_ln20_fu_78_p2                                                    |     |        | icmp_ln20            | seteq  | auto     | 0       |
+|   + welford_covariance_4_Pipeline_5                                       | 0   |        |                      |        |          |         |
+|     add_ln21_fu_72_p2                                                     |     |        | add_ln21             | add    | fabric   | 0       |
+|     icmp_ln21_fu_78_p2                                                    |     |        | icmp_ln21            | seteq  | auto     | 0       |
+|   + welford_covariance_4_Pipeline_read_data_vector                        | 0   |        |                      |        |          |         |
+|     icmp_ln26_fu_88_p2                                                    |     |        | icmp_ln26            | seteq  | auto     | 0       |
+|     add_ln26_fu_94_p2                                                     |     |        | add_ln26             | add    | fabric   | 0       |
+|   + welford_covariance_4_Pipeline_calc_mean_next                          | 0   |        |                      |        |          |         |
+|     icmp_ln32_fu_168_p2                                                   |     |        | icmp_ln32            | seteq  | auto     | 0       |
+|     add_ln32_fu_174_p2                                                    |     |        | add_ln32             | add    | fabric   | 0       |
+|   + welford_covariance_4_Pipeline_update_variance_row_update_variance_col | 20  |        |                      |        |          |         |
+|     icmp_ln38_fu_286_p2                                                   |     |        | icmp_ln38            | seteq  | auto     | 0       |
+|     add_ln38_1_fu_292_p2                                                  |     |        | add_ln38_1           | add    | fabric   | 0       |
+|     add_ln38_fu_304_p2                                                    |     |        | add_ln38             | add    | fabric   | 0       |
+|     icmp_ln39_fu_310_p2                                                   |     |        | icmp_ln39            | seteq  | auto     | 0       |
+|     select_ln38_fu_316_p3                                                 |     |        | select_ln38          | select | auto_sel | 0       |
+|     select_ln38_1_fu_324_p3                                               |     |        | select_ln38_1        | select | auto_sel | 0       |
+|     add_ln41_fu_364_p2                                                    |     |        | add_ln41             | add    | fabric   | 0       |
+|     xor_ln345_fu_402_p2                                                   |     |        | xor_ln345            | xor    | auto     | 0       |
+|     fmul_32ns_32ns_32_2_max_dsp_1_U36                                     | 3   |        | tmp1                 | fmul   | maxdsp   | 1       |
+|     fmul_32ns_32ns_32_2_max_dsp_1_U37                                     | 3   |        | tmp2                 | fmul   | maxdsp   | 1       |
+|     fmul_32ns_32ns_32_2_max_dsp_1_U38                                     | 3   |        | tmp3                 | fmul   | maxdsp   | 1       |
+|     fmul_32ns_32ns_32_2_max_dsp_1_U39                                     | 3   |        | tmp4                 | fmul   | maxdsp   | 1       |
+|     fsub_32ns_32ns_32_2_full_dsp_1_U32                                    | 2   |        | tmp5_re              | fsub   | fulldsp  | 1       |
+|     fadd_32ns_32ns_32_2_full_dsp_1_U33                                    | 2   |        | tmp5_im              | fadd   | fulldsp  | 1       |
+|     fadd_32ns_32ns_32_2_full_dsp_1_U34                                    | 2   |        | tmp2_re_6            | fadd   | fulldsp  | 1       |
+|     fadd_32ns_32ns_32_2_full_dsp_1_U35                                    | 2   |        | tmp2_im_6            | fadd   | fulldsp  | 1       |
+|     add_ln39_fu_370_p2                                                    |     |        | add_ln39             | add    | fabric   | 0       |
+|   + welford_covariance_4_Pipeline_update_mean                             | 0   |        |                      |        |          |         |
+|     icmp_ln46_fu_100_p2                                                   |     |        | icmp_ln46            | seteq  | auto     | 0       |
+|     add_ln46_fu_106_p2                                                    |     |        | add_ln46             | add    | fabric   | 0       |
+|   + welford_covariance_4_Pipeline_output_row_output_col                   | 0   |        |                      |        |          |         |
+|     icmp_ln53_fu_133_p2                                                   |     |        | icmp_ln53            | seteq  | auto     | 0       |
+|     add_ln53_1_fu_139_p2                                                  |     |        | add_ln53_1           | add    | fabric   | 0       |
+|     add_ln53_fu_151_p2                                                    |     |        | add_ln53             | add    | fabric   | 0       |
+|     icmp_ln54_fu_157_p2                                                   |     |        | icmp_ln54            | seteq  | auto     | 0       |
+|     select_ln53_fu_163_p3                                                 |     |        | select_ln53          | select | auto_sel | 0       |
+|     select_ln53_1_fu_171_p3                                               |     |        | select_ln53_1        | select | auto_sel | 0       |
+|     add_ln56_fu_195_p2                                                    |     |        | add_ln56             | add    | fabric   | 0       |
+|     add_ln54_fu_207_p2                                                    |     |        | add_ln54             | add    | fabric   | 0       |
++---------------------------------------------------------------------------+-----+--------+----------------------+--------+----------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
++---------------------------+---------------+-----------+------+------+--------+--------------+------+---------+------------------+
+| Name                      | Usage         | Type      | BRAM | URAM | Pragma | Variable     | Impl | Latency | Bitwidth, Depth, |
+|                           |               |           |      |      |        |              |      |         | Banks            |
++---------------------------+---------------+-----------+------+------+--------+--------------+------+---------+------------------+
+| + top                     |               |           | 0    | 0    |        |              |      |         |                  |
+|   control_s_axi_U         | interface     | s_axilite |      |      |        |              |      |         |                  |
+|  + welford_covariance_4_s |               |           | 0    | 0    |        |              |      |         |                  |
+|    X_re_U                 | ram_s2p array |           |      |      |        | X_re         | auto | 1       | 32, 4, 1         |
+|    X_im_U                 | ram_s2p array |           |      |      |        | X_im         | auto | 1       | 32, 4, 1         |
+|    R_re_U                 | ram_s2p array |           |      |      |        | R_re         | auto | 1       | 32, 16, 1        |
+|    R_im_U                 | ram_s2p array |           |      |      |        | R_im         | auto | 1       | 32, 16, 1        |
+|    mean_re_U              | ram_1p array  |           |      |      |        | mean_re      | auto | 1       | 32, 4, 1         |
+|    mean_im_U              | ram_1p array  |           |      |      |        | mean_im      | auto | 1       | 32, 4, 1         |
+|    mean_next_re_U         | ram_1p array  |           |      |      |        | mean_next_re | auto | 1       | 32, 4, 1         |
+|    mean_next_im_U         | ram_1p array  |           |      |      |        | mean_next_im | auto | 1       | 32, 4, 1         |
++---------------------------+---------------+-----------+------+------+--------+--------------+------+---------+------------------+
+
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------+-----------------------------+---------------------------------------------------+
+| Type      | Options                     | Location                                          |
++-----------+-----------------------------+---------------------------------------------------+
+| pipeline  |                             | ./welford_covariance.hpp:27 in welford_covariance |
+| pipeline  |                             | ./welford_covariance.hpp:33 in welford_covariance |
+| pipeline  |                             | ./welford_covariance.hpp:40 in welford_covariance |
+| pipeline  |                             | ./welford_covariance.hpp:47 in welford_covariance |
+| pipeline  |                             | ./welford_covariance.hpp:55 in welford_covariance |
+| interface | mode=s_axilite port=return  | top.cpp:13 in top, return                         |
+| interface | port=return mode=ap_ctrl_hs | top.cpp:14 in top, return                         |
+| interface | mode=s_axilite port=args    | top.cpp:16 in top, args                           |
+| dataflow  |                             | top.cpp:18 in top                                 |
++-----------+-----------------------------+---------------------------------------------------+
+
+
