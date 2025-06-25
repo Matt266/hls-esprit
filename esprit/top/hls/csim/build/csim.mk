@@ -23,7 +23,7 @@ __USE_VCXX_CLANG__ = 1
 
 ObjDir = obj
 
-HLS_SOURCES = ../../../../test_covariance.cpp ../../../../main.cpp ../../../../top.cpp
+HLS_SOURCES = ../../../../test_evd.cpp ../../../../test_covariance.cpp ../../../../main.cpp ../../../../top.cpp
 
 override TARGET := csim.exe
 
@@ -83,6 +83,12 @@ include ./Makefile.rules
 all: $(TARGET)
 
 
+
+$(ObjDir)/test_evd.o: ../../../../test_evd.cpp $(ObjDir)/.dir
+	$(Echo) "   Compiling ../../../../test_evd.cpp in $(BuildMode) mode" $(AVE_DIR_DLOG)
+	$(Verb)  $(CXX) -std=gnu++14 ${CCFLAG} -c -MMD -Wno-unknown-pragmas -Wno-unknown-pragmas  $(IFLAG) $(DFLAG) $< -o $@ ; \
+
+-include $(ObjDir)/test_evd.d
 
 $(ObjDir)/test_covariance.o: ../../../../test_covariance.cpp $(ObjDir)/.dir
 	$(Echo) "   Compiling ../../../../test_covariance.cpp in $(BuildMode) mode" $(AVE_DIR_DLOG)

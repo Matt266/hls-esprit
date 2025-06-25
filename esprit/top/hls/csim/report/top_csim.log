@@ -1,5 +1,6 @@
 INFO: [SIM 2] *************** CSIM start ***************
 INFO: [SIM 4] CSIM will launch CLANG as the compiler.
+   Compiling ../../../../test_evd.cpp in debug mode
    Compiling ../../../../test_covariance.cpp in debug mode
    Compiling ../../../../main.cpp in debug mode
    Compiling ../../../../top.cpp in debug mode

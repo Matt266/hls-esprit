@@ -17,7 +17,7 @@
       "C:\\Xilinx\\Vitis_HLS\\2024.1\\vcxx\\libexec\\clang++.exe",
       "-fhls-tb",
       "-hls-sim-headers-dir=C:\\Xilinx\\Vitis_HLS\\2024.1\\include",
-      "",
+      "-IC:\\Users\\matt\\.Xilinx\\Vitis\\2024.1\\vitis_libraries\\solver\\L1\\include\\hw",
       "-c",
       "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\test_covariance.cpp"
     ],
@@ -29,10 +29,22 @@
       "C:\\Xilinx\\Vitis_HLS\\2024.1\\vcxx\\libexec\\clang++.exe",
       "-fhls-tb",
       "-hls-sim-headers-dir=C:\\Xilinx\\Vitis_HLS\\2024.1\\include",
-      "",
+      "-IC:\\Users\\matt\\.Xilinx\\Vitis\\2024.1\\vitis_libraries\\solver\\L1\\include\\hw",
       "-c",
       "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\main.cpp"
     ],
     "file": "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\main.cpp"
+  },
+  {
+    "directory": "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit",
+    "arguments": [
+      "C:\\Xilinx\\Vitis_HLS\\2024.1\\vcxx\\libexec\\clang++.exe",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=C:\\Xilinx\\Vitis_HLS\\2024.1\\include",
+      "-IC:\\Users\\matt\\.Xilinx\\Vitis\\2024.1\\vitis_libraries\\solver\\L1\\include\\hw",
+      "-c",
+      "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\test_evd.cpp"
+    ],
+    "file": "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\test_evd.cpp"
   }
 ]
