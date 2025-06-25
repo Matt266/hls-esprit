@@ -3,33 +3,6 @@ using LinearAlgebra
 using JSON
 using Format
 
-#######################################################
-#  Generate Test Data for Welford welford_covariance  #
-#######################################################
-function welford_covariance(X; assume_zero_mean = false) 
-    N, M = size(X)
-    μ = zeros(eltype(X), N)
-    R = zeros(eltype(X), N, N)
-    for k = 1:size(X, 2)
-        if assume_zero_mean
-            μ_next = zeros(eltype(X), N)
-        else
-            μ_next = μ + 1/k * (X[:, k] - μ)
-        end
-        R = R + (X[:, k]-μ)*(X[:, k]-μ_next)'
-        μ = μ_next
-    end
-    return R/M
-end
-
-P = [1 0.5 0.2
-     0.5 1.3 0.5
-     0.2 0.5 1.0]
-N = size(P, 1)
-M = Int(500)
-s = ComplexF32.(unconditional_signals(P, M, norm=false))
-Rss = welford_covariance(s)
-
 function format_cpp_array(V::AbstractVector)
     return "{" * join(V, ", ") * "}"
 end
@@ -69,6 +42,34 @@ function wrap_long_line(input_str; limit=100)
     return input_str  # Return unchanged if no wrapping occurred
 end
 
+if  "--cov" in ARGS || "--all" in ARGS
+#######################################################
+#  Generate Test Data for Welford welford_covariance  #
+#######################################################
+function welford_covariance(X; assume_zero_mean = false) 
+    N, M = size(X)
+    μ = zeros(eltype(X), N)
+    R = zeros(eltype(X), N, N)
+    for k = 1:size(X, 2)
+        if assume_zero_mean
+            μ_next = zeros(eltype(X), N)
+        else
+            μ_next = μ + 1/k * (X[:, k] - μ)
+        end
+        R = R + (X[:, k]-μ)*(X[:, k]-μ_next)'
+        μ = μ_next
+    end
+    return R/M
+end
+
+P = [1 0.5 0.2
+     0.5 1.3 0.5
+     0.2 0.5 1.0]
+N = size(P, 1)
+M = Int(500)
+s = ComplexF32.(unconditional_signals(P, M, norm=false))
+Rss = welford_covariance(s)
+
 fmt = 
 raw"#ifndef __TEST_COVARIANCE_DATA_HPP__
 #define __TEST_COVARIANCE_DATA_HPP__
@@ -95,4 +96,58 @@ content = format(fmt,
 
 open(joinpath(@__DIR__,"test_covariance_data.hpp"), "w") do file
     write(file, content)
+end
+
+end
+
+if "--evd" in ARGS || "--all" in ARGS
+#########################################################
+# Generate Test Data for Eigenvalue Decomposition (EVD) #
+#########################################################
+function generate_evd_test_matrix(size, range)
+    max = maximum(range)
+    min = minimum(range)
+
+    # random sorted eigenvalues
+    vals = complex.(rand(min:max, size), rand(min:max, size))
+    sort!(vals, by=abs, rev=true)
+
+    # orthonormal random eigenvectors
+    vecs = Matrix(qr(complex.(rand(min:max, size, size), rand(min:max, size, size))).Q)
+
+    # random matrix with our generated eigenvalues and vectors
+    A = vecs*diagm(vals)*vecs'
+
+    return A, vals
+end
+
+N = 5
+A, Avals = generate_evd_test_matrix(N, [-10 10])
+
+fmt = 
+raw"#ifndef __TEST_EVD_DATA_HPP__
+#define __TEST_EVD_DATA_HPP__
+
+constexpr int N = {:d};
+
+constexpr float A_real[N][N] = {:s};
+constexpr float A_imag[N][N] = {:s};
+
+constexpr float Avals_real[N] = {:s};
+constexpr float Avals_imag[N] = {:s};
+
+#endif //__TEST_EVD_DATA_HPP__"
+
+content = format(fmt, 
+    N,
+    wrap_long_line(format_cpp_array(real.(A))),
+    wrap_long_line(format_cpp_array(imag.(A))),
+    wrap_long_line(format_cpp_array(real.(Avals))),
+    wrap_long_line(format_cpp_array(imag.(Avals))),
+)
+
+open(joinpath(@__DIR__,"test_evd_data.hpp"), "w") do file
+    write(file, content)
+end
+
 end
