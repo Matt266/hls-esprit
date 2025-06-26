@@ -1,10 +1,5 @@
 INFO: [SIM 2] *************** CSIM start ***************
 INFO: [SIM 4] CSIM will launch CLANG as the compiler.
-   Compiling ../../../../test_evd.cpp in debug mode
-   Compiling ../../../../test_covariance.cpp in debug mode
-   Compiling ../../../../main.cpp in debug mode
-   Compiling ../../../../top.cpp in debug mode
-   Generating csim.exe
-INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 1500
-INFO: [SIM 1] CSim done with 0 errors.
+ERR: [SIM 107] error deleting "csim/build": permission denied
+ERR: [SIM 100] CSim failed with errors.
 INFO: [SIM 3] *************** CSIM finish ***************
