@@ -54884,19 +54884,19 @@ void qr_iteration (int iters, hls::stream<hls::x_complex<float>> &matrixAStrm, h
         }
     }
 
-    VITIS_LOOP_31_3: for(unsigned int i = 0; i < iters; i++){
+    iteration_loop: for(unsigned int i = 0; i < iters; i++){
         xf::solver::qrf
             <false, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qrf_traits>
             (matrixTStrm, matrixQStrm, matrixRStrm);
 
-#pragma HLS PIPELINE
+#pragma HLS PIPELINE II=4
  xf::solver::matrixMultiply
             <xf::solver::NoTranspose, xf::solver::NoTranspose, N, N, N, N, N, N, hls::x_complex<float>, hls::x_complex<float>>
             (matrixRStrm, matrixQStrm, matrixTStrm);
     }
 
-    VITIS_LOOP_42_4: for(int r = 0; r < N; r++){
-        VITIS_LOOP_43_5: for(int c = 0; c < N; c++){
+    VITIS_LOOP_42_3: for(int r = 0; r < N; r++){
+        VITIS_LOOP_43_4: for(int c = 0; c < N; c++){
 #pragma HLS PIPELINE
  hls::x_complex<float> val = matrixTStrm.read();
             if(r==c){

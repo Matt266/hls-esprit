@@ -119,7 +119,7 @@ attribute shreg_extract : string;
 
 
 begin
-    fsub_32ns_32ns_32_2_full_dsp_1_U215 : component top_fsub_32ns_32ns_32_2_full_dsp_1
+    fsub_32ns_32ns_32_2_full_dsp_1_U82 : component top_fsub_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -134,7 +134,7 @@ begin
         ce => grp_fu_36_ce,
         dout => grp_fu_36_p2);
 
-    fadd_32ns_32ns_32_2_full_dsp_1_U216 : component top_fadd_32ns_32ns_32_2_full_dsp_1
+    fadd_32ns_32ns_32_2_full_dsp_1_U83 : component top_fadd_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -149,7 +149,7 @@ begin
         ce => grp_fu_40_ce,
         dout => grp_fu_40_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U217 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_2_max_dsp_1_U84 : component top_fmul_32ns_32ns_32_2_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -164,7 +164,7 @@ begin
         ce => grp_fu_44_ce,
         dout => grp_fu_44_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U218 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_2_max_dsp_1_U85 : component top_fmul_32ns_32ns_32_2_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -179,7 +179,7 @@ begin
         ce => grp_fu_51_ce,
         dout => grp_fu_51_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U219 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_2_max_dsp_1_U86 : component top_fmul_32ns_32ns_32_2_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -194,7 +194,7 @@ begin
         ce => grp_fu_58_ce,
         dout => grp_fu_58_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U220 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_2_max_dsp_1_U87 : component top_fmul_32ns_32ns_32_2_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,

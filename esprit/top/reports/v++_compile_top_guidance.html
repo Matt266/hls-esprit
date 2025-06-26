@@ -3407,7 +3407,7 @@ window.onload = function () { addSorting(); }
 <center><h1>Design Guidance Report</h1></center><center><table class="header" border="0">
 <tr><td><b>Copyright</b></td><td>Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.</td></tr>
 <tr><td><b>Tool Version</b></td><td>xcd v.2024.1 (win64) Build 0 </td></tr>
-<tr><td><b>Date</b></td><td>Thu Jun 26 18:59:00 2025</td></tr>
+<tr><td><b>Date</b></td><td>Thu Jun 26 20:20:32 2025</td></tr>
 <tr><td><b>Host</b></td><td>Laptop-Matt running 64-bit major release  (build 9200)</td></tr>
 <tr><td><b>Command</b></td><td>C:/Xilinx/Vitis/2024.1/bin/unwrapped/win64.o/v++.exe  -c --mode hls --config C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\hls_config.cfg --work_dir top </td></tr>
 </table></center><br>
@@ -3416,7 +3416,7 @@ window.onload = function () { addSorting(); }
 <tr><td><a href="#VIOLATION DETAILS">2 VIOLATION DETAILS</a></tr></td>
 </table>
 <a name="REPORT SUMMARY"></a><h1>1 REPORT SUMMARY</h1>
-<pre>Violations found: 81
+<pre>Violations found: 38
 </pre>
 <pre>Rule Specs Violated: 3
 </pre>
@@ -3434,552 +3434,13 @@ window.onload = function () { addSorting(); }
 <th align="left" width="380">Resolution</th>
 </tr>
 <tr>
-<td align="left">55</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 170 is infeasible due to multiple pipeline iteration latency = 185 and incompatible II = 165 of 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%2!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">4</td>
-<td align="left">Throughput</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'Loop 1'
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">45</td>
-<td align="left">Kernel</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Kernel Related</td>
-<td align="left">Accelerator.top.Kernel</td>
-<td align="left">The II Violation in module 'matrixMultiply' (function 'matrixMultiply'): Unable to schedule 'store' operation 0 bit ('A_re_addr_1_write_ln662', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662) of variable 'empty_75', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662 on array 'A.re', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:655 due to limited memory ports (II = 41). Please consider using a memory core with more ports or partitioning the array 'A_re'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">40</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 36 is infeasible due to multiple pipeline iteration latency = 39 and incompatible II = 32 of 'call' operation 1024 bit ('call_ret1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:554->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:671) to 'matrixMultiplyAlt2'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">51</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 166 is infeasible due to multiple pipeline iteration latency = 185 and incompatible II = 165 of 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%2!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
 <td align="left">8</td>
-<td align="left">Throughput</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 10, loop 'calc_mean_next'
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">65</td>
-<td align="left">Throughput</td>
+<td align="left">Latency</td>
 <td align="left">WARNING</td>
 <td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 180 is infeasible due to multiple pipeline iteration latency = 185 and incompatible II = 165 of 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%2!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">2</td>
-<td align="left">Throughput</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'Loop 1'
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">80</td>
-<td align="left">Kernel</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Kernel Related</td>
-<td align="left">Accelerator.top.Kernel</td>
-<td align="left">**** Loop Constraint Status: All loop constraints were satisfied.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">24</td>
-<td align="left">Throughput</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">Pipelining result : Target II = NA, Final II = 165, Depth = 185, function 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">34</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'matrixMultiplyAlt2' (function 'matrixMultiplyAlt2'): Unable to enforce a carried dependence constraint (II = 31, distance = 1, offset = 1) between 'call' operation 64 bit ('call_ret197', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:372) to 'GetMatrixElement<NoTranspose, 4, 4, x_complex<float> >' and 'call' operation 64 bit ('call_ret', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:372) to 'GetMatrixElement<NoTranspose, 4, 4, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">19</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s' (function 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'): Unable to enforce a carried dependence constraint (II = 4, distance = 1, offset = 0) between 'load' operation 32 bit ('tmp.im', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:746) on array 'q_i.im', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:717 and 'store' operation 0 bit ('q_i_im_addr_write_ln77', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:77->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:746) of constant 0 on array 'q_i.im', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:717.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">17</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s' (function 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'): Unable to enforce a carried dependence constraint (II = 2, distance = 1, offset = 0) between 'load' operation 32 bit ('tmp.im', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:746) on array 'q_i.im', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:717 and 'store' operation 0 bit ('q_i_im_addr_write_ln77', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:77->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:746) of constant 0 on array 'q_i.im', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:717.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">33</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'matrixMultiplyAlt2' (function 'matrixMultiplyAlt2'): Unable to enforce a carried dependence constraint (II = 27, distance = 1, offset = 1) between 'call' operation 64 bit ('call_ret179', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:372) to 'GetMatrixElement<NoTranspose, 4, 4, x_complex<float> >' and 'call' operation 64 bit ('call_ret', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:372) to 'GetMatrixElement<NoTranspose, 4, 4, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">44</td>
-<td align="left">Kernel</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Kernel Related</td>
-<td align="left">Accelerator.top.Kernel</td>
-<td align="left">The II Violation in module 'matrixMultiply' (function 'matrixMultiply'): Unable to schedule 'store' operation 0 bit ('A_re_addr_2_write_ln662', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662) of variable 'empty_77', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662 on array 'A.re', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:655 due to limited memory ports (II = 40). Please consider using a memory core with more ports or partitioning the array 'A_re'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">61</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 176 is infeasible due to multiple pipeline iteration latency = 185 and incompatible II = 165 of 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%2!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">11</td>
-<td align="left">Throughput</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 6, loop 'output_row_output_col'
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">52</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 167 is infeasible due to multiple pipeline iteration latency = 185 and incompatible II = 165 of 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%2!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">50</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'qr_iteration_Pipeline_VITIS_LOOP_31_3' (loop 'VITIS_LOOP_31_3'): Unable to enforce a carried dependence constraint (II = 165, distance = 1, offset = 1) between 'call' operation 0 bit ('_ln37', <a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=37">qr_iteration.cpp</a>) to 'matrixMultiply' and 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%3!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">47</td>
-<td align="left">Kernel</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Kernel Related</td>
-<td align="left">Accelerator.top.Kernel</td>
-<td align="left">The II Violation in module 'matrixMultiply' (function 'matrixMultiply'): Unable to schedule 'store' operation 0 bit ('A_re_addr_1_write_ln662', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662) of variable 'empty_75', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662 on array 'A.re', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:655 due to limited memory ports (II = 45). Please consider using a memory core with more ports or partitioning the array 'A_re'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">76</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'qr_iteration_Pipeline_VITIS_LOOP_31_3' (loop 'VITIS_LOOP_31_3'): Unable to enforce a carried dependence constraint (II = 252, distance = 1, offset = 1) between 'call' operation 0 bit ('_ln37', <a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=37">qr_iteration.cpp</a>) to 'matrixMultiply' and 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%3!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">14</td>
-<td align="left">Throughput</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 4, function 'qrf_mm_or_mag<x_complex<float> >'
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">35</td>
-<td align="left">Throughput</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">Pipelining result : Target II = NA, Final II = 32, Depth = 39, function 'matrixMultiplyAlt2'
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">69</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 184 is infeasible due to multiple pipeline iteration latency = 185 and incompatible II = 165 of 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%2!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">58</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 173 is infeasible due to multiple pipeline iteration latency = 185 and incompatible II = 165 of 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%2!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">63</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 178 is infeasible due to multiple pipeline iteration latency = 185 and incompatible II = 165 of 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%2!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">23</td>
-<td align="left">Kernel</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Kernel Related</td>
-<td align="left">Accelerator.top.Kernel</td>
-<td align="left">The II Violation in module 'qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s' (function 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'): Unable to schedule 'store' operation 0 bit ('r_i_re_addr_66_write_ln813', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:813) of variable 'r_i_re_addr_66_ret', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:813 on array 'r_i.re', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:718 due to limited memory ports (II = 164). Please consider using a memory core with more ports or partitioning the array 'r_i_re'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">27</td>
-<td align="left">Throughput</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 2, function 'operator+'
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">71</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'qr_iteration_Pipeline_VITIS_LOOP_31_3' (loop 'VITIS_LOOP_31_3'): Unable to enforce a carried dependence constraint (II = 186, distance = 1, offset = 1) between 'call' operation 0 bit ('_ln37', <a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=37">qr_iteration.cpp</a>) to 'matrixMultiply' and 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%3!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">7</td>
-<td align="left">Throughput</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'read_data_vector'
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">73</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'qr_iteration_Pipeline_VITIS_LOOP_31_3' (loop 'VITIS_LOOP_31_3'): Unable to enforce a carried dependence constraint (II = 222, distance = 1, offset = 1) between 'call' operation 0 bit ('_ln37', <a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=37">qr_iteration.cpp</a>) to 'matrixMultiply' and 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%3!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">70</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'qr_iteration_Pipeline_VITIS_LOOP_31_3' (loop 'VITIS_LOOP_31_3'): Unable to enforce a carried dependence constraint (II = 185, distance = 1, offset = 1) between 'call' operation 0 bit ('_ln37', <a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=37">qr_iteration.cpp</a>) to 'matrixMultiply' and 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%3!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">53</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 168 is infeasible due to multiple pipeline iteration latency = 185 and incompatible II = 165 of 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%2!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">81</td>
-<td align="left">Kernel</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Kernel Related</td>
-<td align="left">Accelerator.top.Kernel</td>
-<td align="left">**** Estimated Fmax: 35.98 MHz
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">26</td>
-<td align="left">Throughput</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 3, function 'operator*'
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">67</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 182 is infeasible due to multiple pipeline iteration latency = 185 and incompatible II = 165 of 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%2!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">77</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'qr_iteration_Pipeline_VITIS_LOOP_31_3' (loop 'VITIS_LOOP_31_3'): Unable to enforce a carried dependence constraint (II = 254, distance = 1, offset = 1) between 'call' operation 0 bit ('_ln37', <a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=37">qr_iteration.cpp</a>) to 'matrixMultiply' and 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%3!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">56</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 171 is infeasible due to multiple pipeline iteration latency = 185 and incompatible II = 165 of 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%2!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">36</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'matrixMultiply' (function 'matrixMultiply'): Unable to enforce a carried dependence constraint (II = 32, distance = 1, offset = 1) between 'call' operation 1024 bit ('call_ret1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:554->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:671) to 'matrixMultiplyAlt2' and 'store' operation 0 bit ('A_im_addr_write_ln662', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662) of variable 'empty_74', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662 on array 'A.im', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:655.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">79</td>
-<td align="left">Throughput</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_42_4_VITIS_LOOP_43_5'
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">37</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 33 is infeasible due to multiple pipeline iteration latency = 39 and incompatible II = 32 of 'call' operation 1024 bit ('call_ret1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:554->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:671) to 'matrixMultiplyAlt2'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">62</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 177 is infeasible due to multiple pipeline iteration latency = 185 and incompatible II = 165 of 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%2!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">43</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'matrixMultiply' (function 'matrixMultiply'): Unable to enforce a carried dependence constraint (II = 39, distance = 1, offset = 1) between 'call' operation 1024 bit ('call_ret1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:554->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:671) to 'matrixMultiplyAlt2' and 'store' operation 0 bit ('A_im_addr_write_ln662', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662) of variable 'empty_74', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662 on array 'A.im', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:655.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">10</td>
-<td align="left">Throughput</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'update_mean'
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">31</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'matrixMultiplyAlt2' (function 'matrixMultiplyAlt2'): Unable to enforce a carried dependence constraint (II = 4, distance = 1, offset = 1) between 'call' operation 64 bit ('call_ret76', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:372) to 'GetMatrixElement<NoTranspose, 4, 4, x_complex<float> >' and 'call' operation 64 bit ('call_ret', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:372) to 'GetMatrixElement<NoTranspose, 4, 4, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">72</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'qr_iteration_Pipeline_VITIS_LOOP_31_3' (loop 'VITIS_LOOP_31_3'): Unable to enforce a carried dependence constraint (II = 187, distance = 1, offset = 1) between 'call' operation 0 bit ('_ln37', <a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=37">qr_iteration.cpp</a>) to 'matrixMultiply' and 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%3!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">12</td>
-<td align="left">Throughput</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_24_1_VITIS_LOOP_25_2'
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">32</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'matrixMultiplyAlt2' (function 'matrixMultiplyAlt2'): Unable to enforce a carried dependence constraint (II = 19, distance = 1, offset = 1) between 'call' operation 64 bit ('call_ret139', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:372) to 'GetMatrixElement<NoTranspose, 4, 4, x_complex<float> >' and 'call' operation 64 bit ('call_ret', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:372) to 'GetMatrixElement<NoTranspose, 4, 4, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">78</td>
-<td align="left">Throughput</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">Pipelining result : Target II = NA, Final II = 255, Depth = 256, loop 'VITIS_LOOP_31_3'
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">20</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s' (function 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'): Unable to enforce a carried dependence constraint (II = 130, distance = 1, offset = 0) between 'load' operation 32 bit ('r_i_im_load_11', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:839) on array 'r_i.im', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:718 and 'store' operation 0 bit ('r_i_im_addr_1_write_ln754', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:754) of variable 'empty_34', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:754 on array 'r_i.im', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:718.
+<td align="left">HLS Latency Related</td>
+<td align="left">Accelerator.top.Latency</td>
+<td align="left">Cannot merge loops in region 'qr_iteration': loop not a 'for' loop.
 </td>
 <td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
 </tr>
@@ -3995,29 +3456,265 @@ window.onload = function () { addSorting(); }
 <td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
 </tr>
 <tr>
-<td align="left">60</td>
+<td align="left">4</td>
+<td align="left">Latency</td>
+<td align="left">WARNING</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Latency Related</td>
+<td align="left">Accelerator.top.Latency</td>
+<td align="left">Cannot merge loops in region 'qr_iteration': loop not a 'for' loop.
+</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">27</td>
 <td align="left">Throughput</td>
 <td align="left">WARNING</td>
 <td align="left"><undefined></td>
 <td align="left">HLS Throughput Related</td>
 <td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 175 is infeasible due to multiple pipeline iteration latency = 185 and incompatible II = 165 of 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%2!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
+<td align="left">%s</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">2</td>
+<td align="left">Latency</td>
+<td align="left">WARNING</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Latency Related</td>
+<td align="left">Accelerator.top.Latency</td>
+<td align="left">Cannot merge loops in region 'qr_iteration': loop not a 'for' loop.
 </td>
 <td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
 </tr>
 <tr>
-<td align="left">57</td>
+<td align="left">14</td>
+<td align="left">Throughput</td>
+<td align="left">ADVISORY</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Throughput Related</td>
+<td align="left">Accelerator.top.Throughput</td>
+<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'Loop 1'
+</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">5</td>
+<td align="left">Latency</td>
+<td align="left">WARNING</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Latency Related</td>
+<td align="left">Accelerator.top.Latency</td>
+<td align="left">Cannot merge loops in region 'qr_iteration': loop not a 'for' loop.
+</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">23</td>
+<td align="left">Throughput</td>
+<td align="left">ADVISORY</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Throughput Related</td>
+<td align="left">Accelerator.top.Throughput</td>
+<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 6, loop 'output_row_output_col'
+</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">19</td>
+<td align="left">Throughput</td>
+<td align="left">ADVISORY</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Throughput Related</td>
+<td align="left">Accelerator.top.Throughput</td>
+<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'read_data_vector'
+</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">37</td>
+<td align="left">Kernel</td>
+<td align="left">ADVISORY</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Kernel Related</td>
+<td align="left">Accelerator.top.Kernel</td>
+<td align="left">**** Loop Constraint Status: All loop constraints were NOT satisfied.
+</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">34</td>
 <td align="left">Throughput</td>
 <td align="left">WARNING</td>
 <td align="left"><undefined></td>
 <td align="left">HLS Throughput Related</td>
 <td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 172 is infeasible due to multiple pipeline iteration latency = 185 and incompatible II = 165 of 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%2!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
+<td align="left">%s</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">32</td>
+<td align="left">Throughput</td>
+<td align="left">WARNING</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Throughput Related</td>
+<td align="left">Accelerator.top.Throughput</td>
+<td align="left">%s</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">6</td>
+<td align="left">Latency</td>
+<td align="left">WARNING</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Latency Related</td>
+<td align="left">Accelerator.top.Latency</td>
+<td align="left">Cannot merge loops in region 'qr_iteration': loop not a 'for' loop.
 </td>
 <td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
 </tr>
 <tr>
-<td align="left">9</td>
+<td align="left">25</td>
+<td align="left">Throughput</td>
+<td align="left">ADVISORY</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Throughput Related</td>
+<td align="left">Accelerator.top.Throughput</td>
+<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 3, function 'operator*'
+</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">12</td>
+<td align="left">Latency</td>
+<td align="left">WARNING</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Latency Related</td>
+<td align="left">Accelerator.top.Latency</td>
+<td align="left">Cannot merge loops in region 'qr_iteration': loop not a 'for' loop.
+</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">36</td>
+<td align="left">Throughput</td>
+<td align="left">ADVISORY</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Throughput Related</td>
+<td align="left">Accelerator.top.Throughput</td>
+<td align="left">Pipelining result : Target II = NA, Final II = 229, Depth = 232, loop 'VITIS_LOOP_24_1_VITIS_LOOP_25_2'
+</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">31</td>
+<td align="left">Throughput</td>
+<td align="left">WARNING</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Throughput Related</td>
+<td align="left">Accelerator.top.Throughput</td>
+<td align="left">%s</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">30</td>
+<td align="left">Throughput</td>
+<td align="left">WARNING</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Throughput Related</td>
+<td align="left">Accelerator.top.Throughput</td>
+<td align="left">%s</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">17</td>
+<td align="left">Throughput</td>
+<td align="left">ADVISORY</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Throughput Related</td>
+<td align="left">Accelerator.top.Throughput</td>
+<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'Loop 1'
+</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">20</td>
+<td align="left">Throughput</td>
+<td align="left">ADVISORY</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Throughput Related</td>
+<td align="left">Accelerator.top.Throughput</td>
+<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 10, loop 'calc_mean_next'
+</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">38</td>
+<td align="left">Kernel</td>
+<td align="left">ADVISORY</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Kernel Related</td>
+<td align="left">Accelerator.top.Kernel</td>
+<td align="left">**** Estimated Fmax: 36.10 MHz
+</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">28</td>
+<td align="left">Throughput</td>
+<td align="left">WARNING</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Throughput Related</td>
+<td align="left">Accelerator.top.Throughput</td>
+<td align="left">%s</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">24</td>
+<td align="left">Throughput</td>
+<td align="left">ADVISORY</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Throughput Related</td>
+<td align="left">Accelerator.top.Throughput</td>
+<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 2, function 'GetMatrixElement<NoTranspose, 4, 4, x_complex<float> >'
+</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">7</td>
+<td align="left">Latency</td>
+<td align="left">WARNING</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Latency Related</td>
+<td align="left">Accelerator.top.Latency</td>
+<td align="left">Cannot merge loops in region 'qr_iteration': loop not a 'for' loop.
+</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">10</td>
+<td align="left">Latency</td>
+<td align="left">WARNING</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Latency Related</td>
+<td align="left">Accelerator.top.Latency</td>
+<td align="left">Cannot merge loops in region 'qr_iteration': loop not a 'for' loop.
+</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">13</td>
+<td align="left">Latency</td>
+<td align="left">WARNING</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Latency Related</td>
+<td align="left">Accelerator.top.Latency</td>
+<td align="left">Cannot merge loops in region 'qr_iteration': loop not a 'for' loop.
+</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">21</td>
 <td align="left">Throughput</td>
 <td align="left">ADVISORY</td>
 <td align="left"><undefined></td>
@@ -4028,24 +3725,34 @@ window.onload = function () { addSorting(); }
 <td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
 </tr>
 <tr>
-<td align="left">66</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 181 is infeasible due to multiple pipeline iteration latency = 185 and incompatible II = 165 of 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%2!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">21</td>
+<td align="left">35</td>
 <td align="left">Kernel</td>
 <td align="left">WARNING</td>
 <td align="left"><undefined></td>
 <td align="left">HLS Kernel Related</td>
 <td align="left">Accelerator.top.Kernel</td>
-<td align="left">The II Violation in module 'qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s' (function 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'): Unable to schedule 'load' operation 32 bit ('r_i_re_load_1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:773) on array 'r_i.re', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:718 due to limited memory ports (II = 161). Please consider using a memory core with more ports or partitioning the array 'r_i_re'.
+<td align="left">%s</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">3</td>
+<td align="left">Latency</td>
+<td align="left">WARNING</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Latency Related</td>
+<td align="left">Accelerator.top.Latency</td>
+<td align="left">Cannot merge loops in region 'qr_iteration': loop not a 'for' loop.
+</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">11</td>
+<td align="left">Latency</td>
+<td align="left">WARNING</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Latency Related</td>
+<td align="left">Accelerator.top.Latency</td>
+<td align="left">Cannot merge loops in region 'qr_iteration': loop not a 'for' loop.
 </td>
 <td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
 </tr>
@@ -4056,34 +3763,33 @@ window.onload = function () { addSorting(); }
 <td align="left"><undefined></td>
 <td align="left">HLS Throughput Related</td>
 <td align="left">Accelerator.top.Throughput</td>
-<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 4, function 'qrf_mm<x_complex<float> >'
+<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'Loop 1'
 </td>
 <td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
 </tr>
 <tr>
-<td align="left">54</td>
+<td align="left">26</td>
+<td align="left">Throughput</td>
+<td align="left">ADVISORY</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Throughput Related</td>
+<td align="left">Accelerator.top.Throughput</td>
+<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 2, function 'operator+'
+</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">29</td>
 <td align="left">Throughput</td>
 <td align="left">WARNING</td>
 <td align="left"><undefined></td>
 <td align="left">HLS Throughput Related</td>
 <td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 169 is infeasible due to multiple pipeline iteration latency = 185 and incompatible II = 165 of 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%2!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
+<td align="left">%s</td>
 <td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
 </tr>
 <tr>
-<td align="left">38</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 34 is infeasible due to multiple pipeline iteration latency = 39 and incompatible II = 32 of 'call' operation 1024 bit ('call_ret1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:554->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:671) to 'matrixMultiplyAlt2'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">5</td>
+<td align="left">16</td>
 <td align="left">Throughput</td>
 <td align="left">ADVISORY</td>
 <td align="left"><undefined></td>
@@ -4095,161 +3801,18 @@ window.onload = function () { addSorting(); }
 </tr>
 <tr>
 <td align="left">22</td>
-<td align="left">Kernel</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Kernel Related</td>
-<td align="left">Accelerator.top.Kernel</td>
-<td align="left">The II Violation in module 'qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s' (function 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'): Unable to schedule 'load' operation 32 bit ('r_i_im_load_16', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:839) on array 'r_i.im', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:718 due to limited memory ports (II = 163). Please consider using a memory core with more ports or partitioning the array 'r_i_im'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">46</td>
-<td align="left">Kernel</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Kernel Related</td>
-<td align="left">Accelerator.top.Kernel</td>
-<td align="left">The II Violation in module 'matrixMultiply' (function 'matrixMultiply'): Unable to schedule 'store' operation 0 bit ('A_re_addr_2_write_ln662', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662) of variable 'empty_77', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662 on array 'A.re', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:655 due to limited memory ports (II = 44). Please consider using a memory core with more ports or partitioning the array 'A_re'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">68</td>
 <td align="left">Throughput</td>
-<td align="left">WARNING</td>
+<td align="left">ADVISORY</td>
 <td align="left"><undefined></td>
 <td align="left">HLS Throughput Related</td>
 <td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 183 is infeasible due to multiple pipeline iteration latency = 185 and incompatible II = 165 of 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%2!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
+<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'update_mean'
 </td>
 <td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
 </tr>
 <tr>
 <td align="left">18</td>
 <td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s' (function 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'): Unable to enforce a carried dependence constraint (II = 3, distance = 1, offset = 0) between 'load' operation 32 bit ('tmp.im', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:746) on array 'q_i.im', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:717 and 'store' operation 0 bit ('q_i_im_addr_write_ln77', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:77->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:746) of constant 0 on array 'q_i.im', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:717.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">41</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 37 is infeasible due to multiple pipeline iteration latency = 39 and incompatible II = 32 of 'call' operation 1024 bit ('call_ret1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:554->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:671) to 'matrixMultiplyAlt2'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">75</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'qr_iteration_Pipeline_VITIS_LOOP_31_3' (loop 'VITIS_LOOP_31_3'): Unable to enforce a carried dependence constraint (II = 248, distance = 1, offset = 1) between 'call' operation 0 bit ('_ln37', <a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=37">qr_iteration.cpp</a>) to 'matrixMultiply' and 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%3!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">74</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'qr_iteration_Pipeline_VITIS_LOOP_31_3' (loop 'VITIS_LOOP_31_3'): Unable to enforce a carried dependence constraint (II = 239, distance = 1, offset = 1) between 'call' operation 0 bit ('_ln37', <a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=37">qr_iteration.cpp</a>) to 'matrixMultiply' and 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%3!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">59</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 174 is infeasible due to multiple pipeline iteration latency = 185 and incompatible II = 165 of 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%2!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">48</td>
-<td align="left">Kernel</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Kernel Related</td>
-<td align="left">Accelerator.top.Kernel</td>
-<td align="left">The II Violation in module 'matrixMultiply' (function 'matrixMultiply'): Unable to schedule 'store' operation 0 bit ('A_re_addr_11_write_ln662', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662) of variable 'empty_95', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662 on array 'A.re', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:655 due to limited memory ports (II = 46). Please consider using a memory core with more ports or partitioning the array 'A_re'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">49</td>
-<td align="left">Throughput</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">Pipelining result : Target II = NA, Final II = 47, Depth = 70, function 'matrixMultiply'
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">25</td>
-<td align="left">Throughput</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 2, function 'GetMatrixElement<NoTranspose, 4, 4, x_complex<float> >'
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">64</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 179 is infeasible due to multiple pipeline iteration latency = 185 and incompatible II = 165 of 'call' operation 0 bit ('_ln876', C:<a href="file:///C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit\qr_iteration.cpp#line=32">qr_iteration.cpp</a>->!%2!) to 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">13</td>
-<td align="left">Throughput</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 19, function 'qrf_givens<float>'
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">16</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s' (function 'qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >'): Unable to enforce a carried dependence constraint (II = 1, distance = 1, offset = 0) between 'load' operation 32 bit ('tmp.im', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:746) on array 'q_i.im', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:717 and 'store' operation 0 bit ('q_i_im_addr_write_ln77', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:77->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:746) of constant 0 on array 'q_i.im', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:717.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">6</td>
-<td align="left">Throughput</td>
 <td align="left">ADVISORY</td>
 <td align="left"><undefined></td>
 <td align="left">HLS Throughput Related</td>
@@ -4259,69 +3822,24 @@ window.onload = function () { addSorting(); }
 <td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
 </tr>
 <tr>
-<td align="left">42</td>
+<td align="left">9</td>
+<td align="left">Latency</td>
+<td align="left">WARNING</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Latency Related</td>
+<td align="left">Accelerator.top.Latency</td>
+<td align="left">Cannot merge loops in region 'qr_iteration': loop not a 'for' loop.
+</td>
+<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
+<td align="left">33</td>
 <td align="left">Throughput</td>
 <td align="left">WARNING</td>
 <td align="left"><undefined></td>
 <td align="left">HLS Throughput Related</td>
 <td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 38 is infeasible due to multiple pipeline iteration latency = 39 and incompatible II = 32 of 'call' operation 1024 bit ('call_ret1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:554->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:671) to 'matrixMultiplyAlt2'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">29</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'matrixMultiplyAlt2' (function 'matrixMultiplyAlt2'): Unable to enforce a carried dependence constraint (II = 2, distance = 1, offset = 1) between 'call' operation 64 bit ('call_ret71', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:372) to 'GetMatrixElement<NoTranspose, 4, 4, x_complex<float> >' and 'call' operation 64 bit ('call_ret', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:372) to 'GetMatrixElement<NoTranspose, 4, 4, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">3</td>
-<td align="left">Throughput</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'Loop 1'
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">30</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'matrixMultiplyAlt2' (function 'matrixMultiplyAlt2'): Unable to enforce a carried dependence constraint (II = 3, distance = 1, offset = 1) between 'call' operation 64 bit ('call_ret71', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:372) to 'GetMatrixElement<NoTranspose, 4, 4, x_complex<float> >' and 'call' operation 64 bit ('call_ret', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:372) to 'GetMatrixElement<NoTranspose, 4, 4, x_complex<float> >'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">39</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">II = 35 is infeasible due to multiple pipeline iteration latency = 39 and incompatible II = 32 of 'call' operation 1024 bit ('call_ret1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:554->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:671) to 'matrixMultiplyAlt2'.
-</td>
-<td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">28</td>
-<td align="left">Throughput</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Throughput Related</td>
-<td align="left">Accelerator.top.Throughput</td>
-<td align="left">The II Violation in module 'matrixMultiplyAlt2' (function 'matrixMultiplyAlt2'): Unable to enforce a carried dependence constraint (II = 1, distance = 1, offset = 1) between 'call' operation 64 bit ('call_ret71', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:372) to 'GetMatrixElement<NoTranspose, 4, 4, x_complex<float> >' and 'call' operation 64 bit ('call_ret', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:372) to 'GetMatrixElement<NoTranspose, 4, 4, x_complex<float> >'.
-</td>
+<td align="left">%s</td>
 <td align="left"><a href="http:///docs.xilinx.com/access/sources/dita/map?Doc_Version=2024.1%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
 </tr>
 </table>

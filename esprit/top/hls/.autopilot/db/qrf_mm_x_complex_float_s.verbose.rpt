@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_mm_x_complex_float_s'
 ================================================================
-* Date:           Thu Jun 26 18:58:31 2025
+* Date:           Thu Jun 26 20:04:14 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -68,14 +68,16 @@
     +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
     |               Instance              |             Module             | BRAM_18K| DSP|  FF | LUT | URAM|
     +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+    |fadd_32ns_32ns_32_2_full_dsp_1_U158  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
     |fadd_32ns_32ns_32_2_full_dsp_1_U160  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
     |fadd_32ns_32ns_32_2_full_dsp_1_U162  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
     |fadd_32ns_32ns_32_2_full_dsp_1_U164  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fadd_32ns_32ns_32_2_full_dsp_1_U165  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
     |fadd_32ns_32ns_32_2_full_dsp_1_U166  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
     |fadd_32ns_32ns_32_2_full_dsp_1_U167  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
     |fadd_32ns_32ns_32_2_full_dsp_1_U168  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
-    |fadd_32ns_32ns_32_2_full_dsp_1_U169  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
-    |fadd_32ns_32ns_32_2_full_dsp_1_U170  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U169   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U170   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
     |fmul_32ns_32ns_32_2_max_dsp_1_U171   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
     |fmul_32ns_32ns_32_2_max_dsp_1_U172   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
     |fmul_32ns_32ns_32_2_max_dsp_1_U173   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
@@ -90,12 +92,10 @@
     |fmul_32ns_32ns_32_2_max_dsp_1_U182   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
     |fmul_32ns_32ns_32_2_max_dsp_1_U183   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
     |fmul_32ns_32ns_32_2_max_dsp_1_U184   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U185   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U186   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fsub_32ns_32ns_32_2_full_dsp_1_U157  |fsub_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
     |fsub_32ns_32ns_32_2_full_dsp_1_U159  |fsub_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
     |fsub_32ns_32ns_32_2_full_dsp_1_U161  |fsub_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
     |fsub_32ns_32ns_32_2_full_dsp_1_U163  |fsub_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
-    |fsub_32ns_32ns_32_2_full_dsp_1_U165  |fsub_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
     +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
     |Total                                |                                |        0|  72| 4172| 4488|    0|
     +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+

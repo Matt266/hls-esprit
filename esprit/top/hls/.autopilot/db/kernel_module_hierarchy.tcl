@@ -39,33 +39,12 @@ set ModuleHierarchy {[{
 				"SubLoops" : [
 				{"Name" : "update_mean","ID" : "23","Type" : "pipeline"},]},]},]},
 	{"Name" : "qr_iteration_U0","ID" : "24","Type" : "sequential",
+		"SubLoops" : [
+		{"Name" : "VITIS_LOOP_24_1_VITIS_LOOP_25_2","ID" : "25","Type" : "pipeline",
 		"SubInsts" : [
-		{"Name" : "grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38","ID" : "25","Type" : "sequential",
-			"SubLoops" : [
-			{"Name" : "VITIS_LOOP_24_1_VITIS_LOOP_25_2","ID" : "26","Type" : "pipeline"},]},
-		{"Name" : "grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45","ID" : "27","Type" : "sequential",
-			"SubLoops" : [
-			{"Name" : "VITIS_LOOP_31_3","ID" : "28","Type" : "pipeline",
-			"SubInsts" : [
-			{"Name" : "grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s_fu_58","ID" : "29","Type" : "pipeline",
-					"SubInsts" : [
-					{"Name" : "grp_qrf_givens_float_s_fu_2316","ID" : "30","Type" : "pipeline"},
-					{"Name" : "grp_qrf_mm_or_mag_x_complex_float_s_fu_2333","ID" : "31","Type" : "pipeline"},
-					{"Name" : "grp_qrf_mm_or_mag_x_complex_float_s_fu_2355","ID" : "32","Type" : "pipeline"},
-					{"Name" : "grp_qrf_mm_x_complex_float_s_fu_2387","ID" : "33","Type" : "pipeline"},
-					{"Name" : "grp_qrf_mm_x_complex_float_s_fu_2403","ID" : "34","Type" : "pipeline"},
-					{"Name" : "grp_qrf_mm_x_complex_float_s_fu_2419","ID" : "35","Type" : "pipeline"},
-					{"Name" : "grp_qrf_mm_x_complex_float_s_fu_2435","ID" : "36","Type" : "pipeline"},]},
-			{"Name" : "grp_matrixMultiply_fu_66","ID" : "37","Type" : "pipeline",
-					"SubInsts" : [
-					{"Name" : "grp_matrixMultiplyAlt2_fu_645","ID" : "38","Type" : "pipeline",
-						"SubInsts" : [
-						{"Name" : "grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24","ID" : "39","Type" : "pipeline"},
-						{"Name" : "grp_operator_mul_fu_44","ID" : "40","Type" : "pipeline"},
-						{"Name" : "grp_operator_mul_fu_52","ID" : "41","Type" : "pipeline"},
-						{"Name" : "grp_operator_add_fu_60","ID" : "42","Type" : "pipeline"},
-						{"Name" : "grp_operator_add_fu_68","ID" : "43","Type" : "pipeline"},]},]},]},]},
-		{"Name" : "grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50","ID" : "44","Type" : "sequential",
-			"SubLoops" : [
-			{"Name" : "VITIS_LOOP_42_4_VITIS_LOOP_43_5","ID" : "45","Type" : "pipeline"},]},]},]
+		{"Name" : "grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_3395","ID" : "26","Type" : "pipeline"},
+		{"Name" : "grp_operator_mul_fu_3411","ID" : "27","Type" : "pipeline"},
+		{"Name" : "grp_operator_mul_fu_3419","ID" : "28","Type" : "pipeline"},
+		{"Name" : "grp_operator_add_fu_3427","ID" : "29","Type" : "pipeline"},
+		{"Name" : "grp_operator_add_fu_3435","ID" : "30","Type" : "pipeline"},]},]},]
 }]}

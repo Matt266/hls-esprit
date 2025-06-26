@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_Pipeline_read_data_vector'
 ================================================================
-* Date:           Thu Jun 26 18:53:10 2025
+* Date:           Thu Jun 26 20:14:12 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -105,11 +105,11 @@ ST_2 : Operation 18 [1/1] (1.63ns)   --->   "%vectorXStrm_read = read i64 @_ssdm
 ST_2 : Operation 19 [1/1] (0.00ns)   --->   "%trunc_ln14 = trunc i64 %vectorXStrm_read" [welford_covariance.cpp:14]   --->   Operation 19 'trunc' 'trunc_ln14' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 20 [1/1] (0.00ns)   --->   "%trunc_ln14_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %vectorXStrm_read, i32 32, i32 63" [welford_covariance.cpp:14]   --->   Operation 20 'partselect' 'trunc_ln14_1' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 21 [1/1] (0.00ns)   --->   "%empty = bitcast i32 %trunc_ln14" [welford_covariance.cpp:14]   --->   Operation 21 'bitcast' 'empty' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 22 [1/1] (0.00ns)   --->   "%empty_22 = bitcast i32 %trunc_ln14_1" [welford_covariance.cpp:14]   --->   Operation 22 'bitcast' 'empty_22' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 22 [1/1] (0.00ns)   --->   "%empty_24 = bitcast i32 %trunc_ln14_1" [welford_covariance.cpp:14]   --->   Operation 22 'bitcast' 'empty_24' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 23 [1/1] (0.00ns)   --->   "%X_re_addr = getelementptr i32 %X_re, i64 0, i64 %zext_ln12" [welford_covariance.cpp:14]   --->   Operation 23 'getelementptr' 'X_re_addr' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 24 [1/1] (0.00ns)   --->   "%X_im_addr = getelementptr i32 %X_im, i64 0, i64 %zext_ln12" [welford_covariance.cpp:14]   --->   Operation 24 'getelementptr' 'X_im_addr' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 25 [1/1] (0.67ns)   --->   "%store_ln14 = store i32 %empty, i2 %X_re_addr" [welford_covariance.cpp:14]   --->   Operation 25 'store' 'store_ln14' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
-ST_2 : Operation 26 [1/1] (0.67ns)   --->   "%store_ln14 = store i32 %empty_22, i2 %X_im_addr" [welford_covariance.cpp:14]   --->   Operation 26 'store' 'store_ln14' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_2 : Operation 26 [1/1] (0.67ns)   --->   "%store_ln14 = store i32 %empty_24, i2 %X_im_addr" [welford_covariance.cpp:14]   --->   Operation 26 'store' 'store_ln14' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
 ST_2 : Operation 27 [1/1] (0.00ns)   --->   "%br_ln12 = br void %for.inc" [welford_covariance.cpp:12]   --->   Operation 27 'br' 'br_ln12' <Predicate = true> <Delay = 0.00>
 
 
@@ -150,7 +150,7 @@ vectorXStrm_read       (read             ) [ 000]
 trunc_ln14             (trunc            ) [ 000]
 trunc_ln14_1           (partselect       ) [ 000]
 empty                  (bitcast          ) [ 000]
-empty_22               (bitcast          ) [ 000]
+empty_24               (bitcast          ) [ 000]
 X_re_addr              (getelementptr    ) [ 000]
 X_im_addr              (getelementptr    ) [ 000]
 store_ln14             (store            ) [ 000]
@@ -543,14 +543,14 @@ ret_ln0                (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="129" class="1004" name="empty_22_fu_129">
+<comp id="129" class="1004" name="empty_24_fu_129">
 <pin_list>
 <pin id="130" dir="0" index="0" bw="32" slack="0"/>
 <pin id="131" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="bitcast(44) " fcode="bitcast"/>
-<opset="empty_22/2 "/>
+<opset="empty_24/2 "/>
 </bind>
 </comp>
 
@@ -662,7 +662,7 @@ ret_ln0                (ret              ) [ 000]
 		store_ln12 : 3
 	State 2
 		empty : 1
-		empty_22 : 1
+		empty_24 : 1
 		X_re_addr : 1
 		X_im_addr : 1
 		store_ln14 : 2

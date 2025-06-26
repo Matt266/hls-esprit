@@ -73,7 +73,7 @@ top_fadd_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fadd_32ns_32ns_32_2_full_dsp_1_U225(
+fadd_32ns_32ns_32_2_full_dsp_1_U92(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(this_re_val),
@@ -88,7 +88,7 @@ top_fadd_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fadd_32ns_32ns_32_2_full_dsp_1_U226(
+fadd_32ns_32ns_32_2_full_dsp_1_U93(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(this_im_val),

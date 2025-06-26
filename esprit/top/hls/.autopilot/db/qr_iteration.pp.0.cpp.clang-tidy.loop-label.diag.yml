@@ -1410,30 +1410,21 @@ Diagnostics:
         Length:          0
         ReplacementText: 'VITIS_LOOP_25_2: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_31_3:  '
-    FileOffset:      31
-    FilePath:        qr_iteration.cpp
-    Replacements:    
-      - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\qr_iteration.pp.0.cpp'
-        Offset:          2467904
-        Length:          0
-        ReplacementText: 'VITIS_LOOP_31_3: '
-  - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_42_4:  '
+    Message:         'Added loop label VITIS_LOOP_42_3:  '
     FileOffset:      42
     FilePath:        qr_iteration.cpp
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\qr_iteration.pp.0.cpp'
-        Offset:          2468350
+        Offset:          2468371
         Length:          0
-        ReplacementText: 'VITIS_LOOP_42_4: '
+        ReplacementText: 'VITIS_LOOP_42_3: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_43_5:  '
+    Message:         'Added loop label VITIS_LOOP_43_4:  '
     FileOffset:      43
     FilePath:        qr_iteration.cpp
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\qr_iteration.pp.0.cpp'
-        Offset:          2468386
+        Offset:          2468407
         Length:          0
-        ReplacementText: 'VITIS_LOOP_43_5: '
+        ReplacementText: 'VITIS_LOOP_43_4: '
 ...

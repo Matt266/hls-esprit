@@ -937,10 +937,10 @@ read_data_vector:3 %br_ln11 = br i1 %icmp_ln11, void %read_data_vector.split, vo
 
 <Node id="56" bw="32" op_0_bw="32">
 <![CDATA[
-read_data_vector.split:2 %empty_23 = wait i32 @_ssdm_op_Wait
+read_data_vector.split:2 %empty_25 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_23"/></StgValue>
+<StgValue><ssdm name="empty_25"/></StgValue>
 </operation>
 
 <operation id="70" st_id="8" stage="2" lat="2">

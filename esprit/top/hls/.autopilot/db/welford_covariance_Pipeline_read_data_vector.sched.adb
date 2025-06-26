@@ -810,7 +810,7 @@
 					<Obj>
 						<type>0</type>
 						<id>22</id>
-						<name>empty_22</name>
+						<name>empty_24</name>
 						<fileName>welford_covariance.cpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>14</lineNumber>

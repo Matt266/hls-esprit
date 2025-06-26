@@ -18,19 +18,19 @@
 <PipelineType>dataflow</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>27.791</EstimatedClockPeriod>
+<EstimatedClockPeriod>27.701</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>45955</Best-caseLatency>
-<Average-caseLatency>45955</Average-caseLatency>
-<Worst-caseLatency>45955</Worst-caseLatency>
-<Best-caseRealTimeLatency>1.838 ms</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>1.838 ms</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>1.838 ms</Worst-caseRealTimeLatency>
-<DataflowPipelineThroughput>45944</DataflowPipelineThroughput>
-<Interval-min>45944</Interval-min>
-<Interval-max>45944</Interval-max>
+<Best-caseLatency>41236</Best-caseLatency>
+<Average-caseLatency>41236</Average-caseLatency>
+<Worst-caseLatency>41236</Worst-caseLatency>
+<Best-caseRealTimeLatency>1.649 ms</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>1.649 ms</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>1.649 ms</Worst-caseRealTimeLatency>
+<DataflowPipelineThroughput>41223</DataflowPipelineThroughput>
+<Interval-min>41223</Interval-min>
+<Interval-max>41223</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
@@ -42,9 +42,9 @@
 <AreaEstimates>
 <Resources>
 <BRAM_18K>0</BRAM_18K>
-<DSP>518</DSP>
-<FF>54126</FF>
-<LUT>51580</LUT>
+<DSP>120</DSP>
+<FF>22269</FF>
+<LUT>33272</LUT>
 <URAM>0</URAM>
 </Resources>
 <AvailableResources>

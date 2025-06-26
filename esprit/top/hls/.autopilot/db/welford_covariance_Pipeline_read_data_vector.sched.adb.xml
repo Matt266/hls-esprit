@@ -300,10 +300,10 @@ for.inc.split:7 %empty = bitcast i32 %trunc_ln14
 
 <Node id="22" bw="32" op_0_bw="32">
 <![CDATA[
-for.inc.split:8 %empty_22 = bitcast i32 %trunc_ln14_1
+for.inc.split:8 %empty_24 = bitcast i32 %trunc_ln14_1
 
 ]]></Node>
-<StgValue><ssdm name="empty_22"/></StgValue>
+<StgValue><ssdm name="empty_24"/></StgValue>
 </operation>
 
 <operation id="23" st_id="2" stage="1" lat="1">
@@ -360,7 +360,7 @@ for.inc.split:11 %store_ln14 = store i32 %empty, i2 %X_re_addr
 
 <Node id="26" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-for.inc.split:12 %store_ln14 = store i32 %empty_22, i2 %X_im_addr
+for.inc.split:12 %store_ln14 = store i32 %empty_24, i2 %X_im_addr
 
 ]]></Node>
 <StgValue><ssdm name="store_ln14"/></StgValue>

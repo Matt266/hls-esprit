@@ -452,7 +452,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>tmp2.re</originalName>
-              <rtlName>fadd_32ns_32ns_32_2_full_dsp_1_U225</rtlName>
+              <rtlName>fadd_32ns_32ns_32_2_full_dsp_1_U92</rtlName>
               <control>auto</control>
               <opType>fadd</opType>
               <implIndex>fulldsp</implIndex>
@@ -516,7 +516,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>tmp2.im</originalName>
-              <rtlName>fadd_32ns_32ns_32_2_full_dsp_1_U226</rtlName>
+              <rtlName>fadd_32ns_32ns_32_2_full_dsp_1_U93</rtlName>
               <control>auto</control>
               <opType>fadd</opType>
               <implIndex>fulldsp</implIndex>
@@ -1014,7 +1014,7 @@
         <count>2</count>
         <item_version>0</item_version>
         <item class_id="36" tracking_level="0" version="0">
-          <first>fadd_32ns_32ns_32_2_full_dsp_1_U225 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U92 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
           <second class_id="37" tracking_level="0" version="0">
             <count>3</count>
             <item_version>0</item_version>
@@ -1033,7 +1033,7 @@
           </second>
         </item>
         <item>
-          <first>fadd_32ns_32ns_32_2_full_dsp_1_U226 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U93 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -1137,14 +1137,14 @@
         <count>2</count>
         <item_version>0</item_version>
         <item>
-          <first>fadd_32ns_32ns_32_2_full_dsp_1_U225</first>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U92</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fadd_32ns_32ns_32_2_full_dsp_1_U226</first>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U93</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -1155,7 +1155,7 @@
         <count>2</count>
         <item_version>0</item_version>
         <item class_id="40" tracking_level="0" version="0">
-          <first>fadd_32ns_32ns_32_2_full_dsp_1_U225 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U92 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -1163,7 +1163,7 @@
           </second>
         </item>
         <item>
-          <first>fadd_32ns_32ns_32_2_full_dsp_1_U226 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U93 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>

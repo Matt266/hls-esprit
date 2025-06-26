@@ -15,35 +15,55 @@
 </UserAssignments>
 
 <PerformanceEstimates>
-<PipelineType>no</PipelineType>
+<PipelineType>loop auto-rewind stp(delay=0 clock cycles(s))</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>27.791</EstimatedClockPeriod>
+<EstimatedClockPeriod>27.701</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>45943</Best-caseLatency>
-<Average-caseLatency>45943</Average-caseLatency>
-<Worst-caseLatency>45943</Worst-caseLatency>
-<Best-caseRealTimeLatency>1.838 ms</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>1.838 ms</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>1.838 ms</Worst-caseRealTimeLatency>
-<Interval-min>45943</Interval-min>
-<Interval-max>45943</Interval-max>
+<Best-caseLatency>41224</Best-caseLatency>
+<Average-caseLatency>41224</Average-caseLatency>
+<Worst-caseLatency>41224</Worst-caseLatency>
+<Best-caseRealTimeLatency>1.649 ms</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>1.649 ms</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>1.649 ms</Worst-caseRealTimeLatency>
+<Interval-min>41223</Interval-min>
+<Interval-max>41223</Interval-max>
 </SummaryOfOverallLatency>
+<SummaryOfLoopLatency>
+<VITIS_LOOP_24_1_VITIS_LOOP_25_2>
+<Slack>29.20</Slack>
+<TripCount>180</TripCount>
+<Latency>41222</Latency>
+<AbsoluteTimeLatency>1648880</AbsoluteTimeLatency>
+<PipelineII>229</PipelineII>
+<PipelineDepth>232</PipelineDepth>
+<InstanceList>
+</InstanceList>
+</VITIS_LOOP_24_1_VITIS_LOOP_25_2>
+</SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>qr_iteration.cpp:51</SourceLocation>
+<SourceLocation>qr_iteration.cpp:31</SourceLocation>
+<SummaryOfLoopViolations>
+<VITIS_LOOP_24_1_VITIS_LOOP_25_2>
+<Name>VITIS_LOOP_24_1_VITIS_LOOP_25_2</Name>
+<IssueType>II Violation</IssueType>
+<ViolationType>Resource Limitation</ViolationType>
+<SourceLocation>qr_iteration.cpp:24</SourceLocation>
+</VITIS_LOOP_24_1_VITIS_LOOP_25_2>
+</SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
 
 <AreaEstimates>
 <Resources>
 <BRAM_18K>0</BRAM_18K>
-<DSP>490</DSP>
-<FF>50951</FF>
-<LUT>47195</LUT>
+<DSP>92</DSP>
+<FF>19094</FF>
+<LUT>28887</LUT>
 <URAM>0</URAM>
 </Resources>
 <AvailableResources>
@@ -134,6 +154,39 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
+<name>vectorEigvalsStrm_din</name>
+<Object>vectorEigvalsStrm</Object>
+<Type>pointer</Type>
+<Scope></Scope>
+<IOProtocol>ap_fifo</IOProtocol>
+<IOConfig></IOConfig>
+<Dir>out</Dir>
+<Bits>64</Bits>
+<Attribute>control</Attribute>
+</RtlPorts>
+<RtlPorts>
+<name>vectorEigvalsStrm_full_n</name>
+<Object>vectorEigvalsStrm</Object>
+<Type>pointer</Type>
+<Scope></Scope>
+<IOProtocol>ap_fifo</IOProtocol>
+<IOConfig></IOConfig>
+<Dir>in</Dir>
+<Bits>1</Bits>
+<Attribute>control</Attribute>
+</RtlPorts>
+<RtlPorts>
+<name>vectorEigvalsStrm_write</name>
+<Object>vectorEigvalsStrm</Object>
+<Type>pointer</Type>
+<Scope></Scope>
+<IOProtocol>ap_fifo</IOProtocol>
+<IOConfig></IOConfig>
+<Dir>out</Dir>
+<Bits>1</Bits>
+<Attribute>control</Attribute>
+</RtlPorts>
+<RtlPorts>
 <name>matrixRStrm_dout</name>
 <Object>matrixRStrm</Object>
 <Type>pointer</Type>
@@ -180,39 +233,6 @@
 <RtlPorts>
 <name>matrixRStrm_read</name>
 <Object>matrixRStrm</Object>
-<Type>pointer</Type>
-<Scope></Scope>
-<IOProtocol>ap_fifo</IOProtocol>
-<IOConfig></IOConfig>
-<Dir>out</Dir>
-<Bits>1</Bits>
-<Attribute>control</Attribute>
-</RtlPorts>
-<RtlPorts>
-<name>vectorEigvalsStrm_din</name>
-<Object>vectorEigvalsStrm</Object>
-<Type>pointer</Type>
-<Scope></Scope>
-<IOProtocol>ap_fifo</IOProtocol>
-<IOConfig></IOConfig>
-<Dir>out</Dir>
-<Bits>64</Bits>
-<Attribute>control</Attribute>
-</RtlPorts>
-<RtlPorts>
-<name>vectorEigvalsStrm_full_n</name>
-<Object>vectorEigvalsStrm</Object>
-<Type>pointer</Type>
-<Scope></Scope>
-<IOProtocol>ap_fifo</IOProtocol>
-<IOConfig></IOConfig>
-<Dir>in</Dir>
-<Bits>1</Bits>
-<Attribute>control</Attribute>
-</RtlPorts>
-<RtlPorts>
-<name>vectorEigvalsStrm_write</name>
-<Object>vectorEigvalsStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>

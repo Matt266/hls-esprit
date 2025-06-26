@@ -147,7 +147,7 @@
               <isStorage>1</isStorage>
               <storageDepth>16</storageDepth>
               <coreId>80</coreId>
-              <rtlModuleName>top_fifo_w64_d16_S_x0</rtlModuleName>
+              <rtlModuleName>top_fifo_w64_d16_S_x</rtlModuleName>
             </Obj>
             <bitwidth>64</bitwidth>
           </Value>
@@ -563,8 +563,8 @@
         <mDepth>-1</mDepth>
         <mMinTripCount>-1</mMinTripCount>
         <mMaxTripCount>-1</mMaxTripCount>
-        <mMinLatency>45955</mMinLatency>
-        <mMaxLatency>45955</mMaxLatency>
+        <mMinLatency>41236</mMinLatency>
+        <mMaxLatency>41236</mMaxLatency>
         <mIsDfPipe>1</mIsDfPipe>
         <mDfPipe class_id="23" tracking_level="1" version="0" object_id="_22">
           <port_list class_id="24" tracking_level="0" version="0">
@@ -923,15 +923,15 @@
             </item>
             <item>
               <first>DSP</first>
-              <second>490</second>
+              <second>92</second>
             </item>
             <item>
               <first>FF</first>
-              <second>50951</second>
+              <second>19094</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>47195</second>
+              <second>28887</second>
             </item>
             <item>
               <first>URAM</first>

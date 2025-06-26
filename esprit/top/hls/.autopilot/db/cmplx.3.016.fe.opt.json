@@ -1,56 +1,14 @@
 {
   "0": {
     "basicblocks": 1,
-    "calls": "2 9",
+    "calls": "5 3",
     "file": "top.cpp",
     "fileloc": 6,
     "instructions": 20,
     "name": "top",
-    "total_instructions": 11883
+    "total_instructions": 8978
   },
   "1": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "hls_x_complex.h",
-    "fileloc": 351,
-    "instructions": 4,
-    "name": "x_conj<float>",
-    "stores": {
-      "L": 2
-    },
-    "total_instructions": 4
-  },
-  "10": {
-    "basicblocks": 1,
-    "calls": "14",
-    "file": "matrix_multiply.hpp",
-    "fileloc": 652,
-    "instructions": 832,
-    "loads": {
-      "L": 64
-    },
-    "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float>, xf::solver::matrixMultiplyTraits<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float> > >",
-    "stores": {
-      "L": 80
-    },
-    "total_instructions": 3595
-  },
-  "11": {
-    "basicblocks": 1,
-    "calls": "5 5 4 4 4 4 8 8 8 8 4 4 4 4 8 8 8 8 5 5 4 4 4 4 8 8 8 8 4 4 4 4 8 8 8 8 5 4 4 4 4 8 8 8 8 5 4 4 4 4 8 8 8 8 5 4 4 4 4 8 8 8 8 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
-    "file": "qrf.hpp",
-    "fileloc": 702,
-    "instructions": 2414,
-    "loads": {
-      "L": 251
-    },
-    "name": "qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >",
-    "stores": {
-      "L": 209
-    },
-    "total_instructions": 7945
-  },
-  "12": {
     "basicblocks": 1,
     "calls": "",
     "file": "absfloat.cpp",
@@ -59,7 +17,37 @@
     "name": "abs",
     "total_instructions": 8
   },
-  "13": {
+  "2": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_matrix_utils.hpp",
+    "fileloc": 68,
+    "instructions": 9,
+    "loads": {
+      "L": 2
+    },
+    "name": "GetMatrixElement<xf::solver::NoTranspose, 4, 4, hls::x_complex<float> >",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 9
+  },
+  "3": {
+    "basicblocks": 172,
+    "calls": "1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6",
+    "file": "qr_iteration.cpp",
+    "fileloc": 15,
+    "instructions": 6457,
+    "loads": {
+      "L": 924
+    },
+    "name": "qr_iteration",
+    "stores": {
+      "L": 562
+    },
+    "total_instructions": 8705
+  },
+  "4": {
     "basicblocks": 1,
     "calls": "",
     "file": "hls_x_complex.h",
@@ -71,22 +59,7 @@
     },
     "total_instructions": 9
   },
-  "14": {
-    "basicblocks": 1,
-    "calls": "7 7 13 7 7 13 7 7 13 7 7 13 7 7 13 7 7 13 7 7 13 7 7 13 7 7 13 7 7 13 7 7 13 7 7 13 7 7 13 7 7 13 7 7 13 7 7 13 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6 7 7 13 6",
-    "file": "matrix_multiply.hpp",
-    "fileloc": 345,
-    "instructions": 795,
-    "loads": {
-      "L": 480
-    },
-    "name": "matrixMultiplyAlt2<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, xf::solver::matrixMultiplyTraits<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float> >, hls::x_complex<float>, hls::x_complex<float> >",
-    "stores": {
-      "L": 32
-    },
-    "total_instructions": 2763
-  },
-  "2": {
+  "5": {
     "basicblocks": 37,
     "calls": "",
     "file": "welford_covariance.cpp",
@@ -100,45 +73,6 @@
       "L": 27
     },
     "total_instructions": 253
-  },
-  "3": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "qrf.hpp",
-    "fileloc": 124,
-    "instructions": 17,
-    "name": "qrf_vm<hls::x_complex<float> >",
-    "stores": {
-      "L": 2
-    },
-    "total_instructions": 17
-  },
-  "4": {
-    "basicblocks": 7,
-    "calls": "3 3",
-    "file": "qrf.hpp",
-    "fileloc": 140,
-    "instructions": 49,
-    "loads": {
-      "L": 16
-    },
-    "name": "qrf_mm_or_mag<hls::x_complex<float> >",
-    "stores": {
-      "L": 10
-    },
-    "total_instructions": 83
-  },
-  "5": {
-    "basicblocks": 19,
-    "calls": "12 12 12 12 12",
-    "file": "qrf.hpp",
-    "fileloc": 353,
-    "instructions": 133,
-    "name": "qrf_givens<float>",
-    "stores": {
-      "L": 18
-    },
-    "total_instructions": 173
   },
   "6": {
     "basicblocks": 1,
@@ -155,46 +89,13 @@
   "7": {
     "basicblocks": 1,
     "calls": "",
-    "file": "x_matrix_utils.hpp",
-    "fileloc": 68,
-    "instructions": 9,
-    "loads": {
-      "L": 2
-    },
-    "name": "GetMatrixElement<xf::solver::NoTranspose, 4, 4, hls::x_complex<float> >",
+    "file": "hls_x_complex.h",
+    "fileloc": 351,
+    "instructions": 4,
+    "name": "x_conj<float>",
     "stores": {
       "L": 2
     },
-    "total_instructions": 9
-  },
-  "8": {
-    "basicblocks": 1,
-    "calls": "3 3",
-    "file": "qrf.hpp",
-    "fileloc": 130,
-    "instructions": 35,
-    "loads": {
-      "L": 16
-    },
-    "name": "qrf_mm<hls::x_complex<float> >",
-    "stores": {
-      "L": 4
-    },
-    "total_instructions": 69
-  },
-  "9": {
-    "basicblocks": 18,
-    "calls": "11 10",
-    "file": "qr_iteration.cpp",
-    "fileloc": 15,
-    "instructions": 70,
-    "loads": {
-      "L": 2
-    },
-    "name": "qr_iteration",
-    "stores": {
-      "L": 2
-    },
-    "total_instructions": 11610
+    "total_instructions": 4
   }
 }

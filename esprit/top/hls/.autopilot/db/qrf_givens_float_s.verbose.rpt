@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_givens_float_s'
 ================================================================
-* Date:           Thu Jun 26 18:58:29 2025
+* Date:           Thu Jun 26 20:04:11 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -68,9 +68,11 @@
     +------------------------------------+--------------------------------+---------+----+-----+-----+-----+
     |              Instance              |             Module             | BRAM_18K| DSP|  FF | LUT | URAM|
     +------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+    |fadd_32ns_32ns_32_2_full_dsp_1_U78  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fadd_32ns_32ns_32_2_full_dsp_1_U79  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
     |fadd_32ns_32ns_32_2_full_dsp_1_U80  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
-    |fadd_32ns_32ns_32_2_full_dsp_1_U81  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
-    |fadd_32ns_32ns_32_2_full_dsp_1_U82  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fcmp_32ns_32ns_1_1_no_dsp_0_U92     |fcmp_32ns_32ns_1_1_no_dsp_0     |        0|   0|    0|    0|    0|
+    |fcmp_32ns_32ns_1_1_no_dsp_0_U93     |fcmp_32ns_32ns_1_1_no_dsp_0     |        0|   0|    0|    0|    0|
     |fcmp_32ns_32ns_1_1_no_dsp_0_U94     |fcmp_32ns_32ns_1_1_no_dsp_0     |        0|   0|    0|    0|    0|
     |fcmp_32ns_32ns_1_1_no_dsp_0_U95     |fcmp_32ns_32ns_1_1_no_dsp_0     |        0|   0|    0|    0|    0|
     |fcmp_32ns_32ns_1_1_no_dsp_0_U96     |fcmp_32ns_32ns_1_1_no_dsp_0     |        0|   0|    0|    0|    0|
@@ -79,21 +81,19 @@
     |fcmp_32ns_32ns_1_1_no_dsp_0_U99     |fcmp_32ns_32ns_1_1_no_dsp_0     |        0|   0|    0|    0|    0|
     |fcmp_32ns_32ns_1_1_no_dsp_0_U100    |fcmp_32ns_32ns_1_1_no_dsp_0     |        0|   0|    0|    0|    0|
     |fcmp_32ns_32ns_1_1_no_dsp_0_U101    |fcmp_32ns_32ns_1_1_no_dsp_0     |        0|   0|    0|    0|    0|
-    |fcmp_32ns_32ns_1_1_no_dsp_0_U102    |fcmp_32ns_32ns_1_1_no_dsp_0     |        0|   0|    0|    0|    0|
-    |fcmp_32ns_32ns_1_1_no_dsp_0_U103    |fcmp_32ns_32ns_1_1_no_dsp_0     |        0|   0|    0|    0|    0|
+    |fdiv_32ns_32ns_32_5_no_dsp_1_U85    |fdiv_32ns_32ns_32_5_no_dsp_1    |        0|   0|    0|    0|    0|
+    |fdiv_32ns_32ns_32_5_no_dsp_1_U86    |fdiv_32ns_32ns_32_5_no_dsp_1    |        0|   0|    0|    0|    0|
     |fdiv_32ns_32ns_32_5_no_dsp_1_U87    |fdiv_32ns_32ns_32_5_no_dsp_1    |        0|   0|    0|    0|    0|
     |fdiv_32ns_32ns_32_5_no_dsp_1_U88    |fdiv_32ns_32ns_32_5_no_dsp_1    |        0|   0|    0|    0|    0|
     |fdiv_32ns_32ns_32_5_no_dsp_1_U89    |fdiv_32ns_32ns_32_5_no_dsp_1    |        0|   0|    0|    0|    0|
     |fdiv_32ns_32ns_32_5_no_dsp_1_U90    |fdiv_32ns_32ns_32_5_no_dsp_1    |        0|   0|    0|    0|    0|
     |fdiv_32ns_32ns_32_5_no_dsp_1_U91    |fdiv_32ns_32ns_32_5_no_dsp_1    |        0|   0|    0|    0|    0|
-    |fdiv_32ns_32ns_32_5_no_dsp_1_U92    |fdiv_32ns_32ns_32_5_no_dsp_1    |        0|   0|    0|    0|    0|
-    |fdiv_32ns_32ns_32_5_no_dsp_1_U93    |fdiv_32ns_32ns_32_5_no_dsp_1    |        0|   0|    0|    0|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U81   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U82   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
     |fmul_32ns_32ns_32_2_max_dsp_1_U83   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
     |fmul_32ns_32ns_32_2_max_dsp_1_U84   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U85   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U86   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fsqrt_32ns_32ns_32_4_no_dsp_0_U104  |fsqrt_32ns_32ns_32_4_no_dsp_0   |        0|   0|    0|    0|    0|
-    |sparsemux_7_2_32_1_0_U105           |sparsemux_7_2_32_1_0            |        0|   0|    0|    9|    0|
+    |fsqrt_32ns_32ns_32_4_no_dsp_0_U102  |fsqrt_32ns_32ns_32_4_no_dsp_0   |        0|   0|    0|    0|    0|
+    |sparsemux_7_2_32_1_0_U103           |sparsemux_7_2_32_1_0            |        0|   0|    0|    9|    0|
     +------------------------------------+--------------------------------+---------+----+-----+-----+-----+
     |Total                               |                                |        0|  18| 1043| 1131|    0|
     +------------------------------------+--------------------------------+---------+----+-----+-----+-----+

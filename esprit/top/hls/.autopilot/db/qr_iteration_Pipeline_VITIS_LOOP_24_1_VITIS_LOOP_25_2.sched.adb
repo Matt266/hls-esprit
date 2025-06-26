@@ -965,7 +965,7 @@
 				<Obj>
 					<type>3</type>
 					<id>23</id>
-					<name>for.inc12.preheader.exitStub</name>
+					<name>for.inc12.0.split.preheader.exitStub</name>
 					<fileName></fileName>
 					<fileDirectory></fileDirectory>
 					<lineNumber>0</lineNumber>

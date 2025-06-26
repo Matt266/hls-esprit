@@ -1,0 +1,120 @@
+
+
+================================================================
+== Vitis HLS Report for 'x_conj_float_s'
+================================================================
+* Date:           Thu Jun 26 19:36:20 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        top
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu48dr-ffvg1517-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  40.00 ns|  0.287 ns|    10.80 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |        0|        0|      0 ns|      0 ns|    1|    1|      yes|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 2
+HasVarLatency: 0
+IsPipeline: 1
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
++ Individual pipeline summary: 
+  * Pipeline-0: initiation interval (II) = 1, depth = 1
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 1
+* Pipeline : 1
+  Pipeline-0 : II = 1, D = 1, States = { 1 }
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 0.28>
+ST_1 : Operation 2 [1/1] (0.00ns)   --->   "%din_im_val_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %din_im_val" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:352]   --->   Operation 2 'read' 'din_im_val_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 3 [1/1] (0.00ns)   --->   "%din_re_val_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %din_re_val" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:352]   --->   Operation 3 'read' 'din_re_val_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%bitcast_ln345 = bitcast i32 %din_im_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:353]   --->   Operation 4 'bitcast' 'bitcast_ln345' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%bit_sel = bitselect i1 @_ssdm_op_BitSelect.i1.i32.i32, i32 %bitcast_ln345, i32 31" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:353]   --->   Operation 5 'bitselect' 'bit_sel' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (0.28ns)   --->   "%xor_ln345 = xor i1 %bit_sel, i1 1" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:353]   --->   Operation 6 'xor' 'xor_ln345' <Predicate = true> <Delay = 0.28> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%trunc_ln345 = trunc i32 %bitcast_ln345" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:353]   --->   Operation 7 'trunc' 'trunc_ln345' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%xor_ln = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i1.i31, i1 %xor_ln345, i31 %trunc_ln345" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:353]   --->   Operation 8 'bitconcatenate' 'xor_ln' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%bitcast_ln345_1 = bitcast i32 %xor_ln" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:353]   --->   Operation 9 'bitcast' 'bitcast_ln345_1' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%mrv = insertvalue i64 <undef>, i32 %din_re_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:354]   --->   Operation 10 'insertvalue' 'mrv' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%mrv_1 = insertvalue i64 %mrv, i32 %bitcast_ln345_1" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:354]   --->   Operation 11 'insertvalue' 'mrv_1' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%ret_ln354 = ret i64 %mrv_1" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:354]   --->   Operation 12 'ret' 'ret_ln354' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 40.000ns, clock uncertainty: 10.800ns.
+
+ <State 1>: 0.287ns
+The critical path consists of the following:
+	wire read operation ('din_im_val_read', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:352) on port 'din_im_val' (C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:352) [3]  (0.000 ns)
+	'xor' operation 1 bit ('xor_ln345', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:353) [7]  (0.287 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

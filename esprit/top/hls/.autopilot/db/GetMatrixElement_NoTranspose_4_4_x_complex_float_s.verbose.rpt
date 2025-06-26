@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'GetMatrixElement_NoTranspose_4_4_x_complex_float_s'
 ================================================================
-* Date:           Thu Jun 26 18:58:43 2025
+* Date:           Thu Jun 26 20:19:41 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -497,8 +497,6 @@ ret_ln70  (ret           ) [ 000]
 
 * FSMD analyzer results:
   - Output states:
-	Port: A_re | {}
-	Port: A_im | {}
  - Input state : 
 	Port: GetMatrixElement<NoTranspose, 4, 4, x_complex<float> > : A_re | {1 2 }
 	Port: GetMatrixElement<NoTranspose, 4, 4, x_complex<float> > : A_im | {1 2 }

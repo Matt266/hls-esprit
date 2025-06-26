@@ -73,7 +73,7 @@ reg    X_re_we0_local;
 wire   [31:0] empty_fu_124_p1;
 reg    X_re_ce0_local;
 reg    X_im_we0_local;
-wire   [31:0] empty_22_fu_129_p1;
+wire   [31:0] empty_24_fu_129_p1;
 reg    X_im_ce0_local;
 wire   [31:0] trunc_ln14_fu_110_p1;
 wire   [31:0] trunc_ln14_1_fu_114_p4;
@@ -269,7 +269,7 @@ assign X_im_address0 = zext_ln12_fu_105_p1;
 
 assign X_im_ce0 = X_im_ce0_local;
 
-assign X_im_d0 = empty_22_fu_129_p1;
+assign X_im_d0 = empty_24_fu_129_p1;
 
 assign X_im_we0 = X_im_we0_local;
 
@@ -309,7 +309,7 @@ assign ap_loop_exit_ready = ap_condition_exit_pp0_iter0_stage0;
 
 assign ap_ready = ap_ready_sig;
 
-assign empty_22_fu_129_p1 = trunc_ln14_1_fu_114_p4;
+assign empty_24_fu_129_p1 = trunc_ln14_1_fu_114_p4;
 
 assign empty_fu_124_p1 = trunc_ln14_fu_110_p1;
 
