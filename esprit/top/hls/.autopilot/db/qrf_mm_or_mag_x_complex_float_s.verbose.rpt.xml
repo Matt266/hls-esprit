@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qrf_mm_or_mag_x_complex_float_s'" level="0">
-<item name = "Date">Thu Jun 26 16:09:55 2025
+<item name = "Date">Thu Jun 26 18:58:30 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">20.00 ns, 13.102 ns, 5.40 ns</column>
+<column name="ap_clk">40.00 ns, 25.306 ns, 10.80 ns</column>
 </table>
 </item>
 </section>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">5, 5, 0.100 us, 0.100 us, 1, 1, yes</column>
+<column name="">3, 3, 0.120 us, 0.120 us, 1, 1, yes</column>
 </table>
 </item>
 <item name = "Detail">
@@ -52,7 +52,7 @@
 <column name="Instance">-, 72, 4172, 4488, -</column>
 <column name="Memory">-, -, -, -, -</column>
 <column name="Multiplexer">-, -, 0, 56, -</column>
-<column name="Register">-, -, 1797, 160, -</column>
+<column name="Register">-, -, 1029, 160, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
 <specialColumn name="Utilization (%)">0, 1, ~0, 1, 0</specialColumn>
 </table>
@@ -105,13 +105,13 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="b_im_0_fu_326_p3">select, 0, 0, 32, 1, 1</column>
-<column name="b_re_0_fu_319_p3">select, 0, 0, 32, 1, 32</column>
-<column name="phi_ln156_1_fu_312_p3">select, 0, 0, 32, 1, 32</column>
-<column name="phi_ln156_fu_305_p3">select, 0, 0, 32, 1, 32</column>
-<column name="select_ln148_1_fu_294_p3">select, 0, 0, 32, 1, 32</column>
-<column name="select_ln148_2_fu_299_p3">select, 0, 0, 32, 1, 32</column>
-<column name="select_ln148_fu_288_p3">select, 0, 0, 32, 1, 32</column>
+<column name="b_im_0_fu_350_p3">select, 0, 0, 32, 1, 1</column>
+<column name="b_re_0_fu_343_p3">select, 0, 0, 32, 1, 32</column>
+<column name="phi_ln156_1_fu_336_p3">select, 0, 0, 32, 1, 32</column>
+<column name="phi_ln156_fu_329_p3">select, 0, 0, 32, 1, 32</column>
+<column name="select_ln148_1_fu_318_p3">select, 0, 0, 32, 1, 32</column>
+<column name="select_ln148_2_fu_323_p3">select, 0, 0, 32, 1, 32</column>
+<column name="select_ln148_fu_312_p3">select, 0, 0, 32, 1, 32</column>
 </table>
 </item>
 <item name = "Multiplexer"><table name="" hasTotal="1">
@@ -134,9 +134,9 @@
 <column name="b_im_read_int_reg">32, 0, 32, 0</column>
 <column name="b_re_read_int_reg">32, 0, 32, 0</column>
 <column name="extra_pass_int_reg">1, 0, 1, 0</column>
-<column name="extra_pass_read_reg_357">1, 0, 1, 0</column>
+<column name="extra_pass_read_reg_381">1, 0, 1, 0</column>
 <column name="mag_re_int_reg">32, 0, 32, 0</column>
-<column name="mag_re_read_reg_372">32, 0, 32, 0</column>
+<column name="mag_re_read_reg_396">32, 0, 32, 0</column>
 <column name="p_read19_int_reg">32, 0, 32, 0</column>
 <column name="p_read1_int_reg">32, 0, 32, 0</column>
 <column name="p_read2_int_reg">32, 0, 32, 0</column>
@@ -146,40 +146,16 @@
 <column name="p_read6_int_reg">32, 0, 32, 0</column>
 <column name="p_read7_int_reg">32, 0, 32, 0</column>
 <column name="p_read8_int_reg">32, 0, 32, 0</column>
-<column name="p_read_1_reg_402">32, 0, 32, 0</column>
-<column name="p_read_2_reg_415">32, 0, 32, 0</column>
+<column name="p_read_1_reg_426">32, 0, 32, 0</column>
+<column name="p_read_2_reg_439">32, 0, 32, 0</column>
 <column name="p_read_int_reg">32, 0, 32, 0</column>
-<column name="tmp1_1_reg_488">32, 0, 32, 0</column>
-<column name="tmp1_2_reg_508">32, 0, 32, 0</column>
-<column name="tmp1_3_reg_528">32, 0, 32, 0</column>
-<column name="tmp1_reg_468">32, 0, 32, 0</column>
-<column name="tmp2_1_reg_493">32, 0, 32, 0</column>
-<column name="tmp2_2_reg_513">32, 0, 32, 0</column>
-<column name="tmp2_3_reg_533">32, 0, 32, 0</column>
-<column name="tmp2_reg_473">32, 0, 32, 0</column>
-<column name="tmp3_1_reg_498">32, 0, 32, 0</column>
-<column name="tmp3_2_reg_518">32, 0, 32, 0</column>
-<column name="tmp3_3_reg_538">32, 0, 32, 0</column>
-<column name="tmp3_reg_478">32, 0, 32, 0</column>
-<column name="tmp4_1_reg_503">32, 0, 32, 0</column>
-<column name="tmp4_2_reg_523">32, 0, 32, 0</column>
-<column name="tmp4_3_reg_543">32, 0, 32, 0</column>
-<column name="tmp4_reg_483">32, 0, 32, 0</column>
-<column name="tmp5_im_1_reg_563">32, 0, 32, 0</column>
-<column name="tmp5_im_2_reg_573">32, 0, 32, 0</column>
-<column name="tmp5_im_3_reg_583">32, 0, 32, 0</column>
-<column name="tmp5_im_reg_553">32, 0, 32, 0</column>
-<column name="tmp5_re_1_reg_558">32, 0, 32, 0</column>
-<column name="tmp5_re_2_reg_568">32, 0, 32, 0</column>
-<column name="tmp5_re_3_reg_578">32, 0, 32, 0</column>
-<column name="tmp5_re_reg_548">32, 0, 32, 0</column>
 <column name="use_mag_int_reg">1, 0, 1, 0</column>
-<column name="use_mag_read_reg_364">1, 0, 1, 0</column>
-<column name="extra_pass_read_reg_357">64, 32, 1, 0</column>
-<column name="mag_re_read_reg_372">64, 32, 32, 0</column>
-<column name="p_read_1_reg_402">64, 32, 32, 0</column>
-<column name="p_read_2_reg_415">64, 32, 32, 0</column>
-<column name="use_mag_read_reg_364">64, 32, 1, 0</column>
+<column name="use_mag_read_reg_388">1, 0, 1, 0</column>
+<column name="extra_pass_read_reg_381">64, 32, 1, 0</column>
+<column name="mag_re_read_reg_396">64, 32, 32, 0</column>
+<column name="p_read_1_reg_426">64, 32, 32, 0</column>
+<column name="p_read_2_reg_439">64, 32, 32, 0</column>
+<column name="use_mag_read_reg_388">64, 32, 1, 0</column>
 </table>
 </item>
 </section>

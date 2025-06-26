@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'welford_covariance_Pipeline_calc_mean_next'" level="0">
-<item name = "Date">Thu Jun 26 16:09:49 2025
+<item name = "Date">Thu Jun 26 18:58:24 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">20.00 ns, 13.330 ns, 5.40 ns</column>
+<column name="ap_clk">40.00 ns, 17.621 ns, 10.80 ns</column>
 </table>
 </item>
 </section>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">15, 15, 0.300 us, 0.300 us, 5, 5, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="">14, 14, 0.560 us, 0.560 us, 5, 5, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Detail">
@@ -35,7 +35,7 @@
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- calc_mean_next">13, 13, 11, 1, 1, 4, yes</column>
+<column name="- calc_mean_next">12, 12, 10, 1, 1, 4, yes</column>
 </table>
 </item>
 </section>
@@ -53,7 +53,7 @@
 <column name="Instance">-, -, -, -, -</column>
 <column name="Memory">-, -, -, -, -</column>
 <column name="Multiplexer">-, -, 0, 36, -</column>
-<column name="Register">-, -, 411, 96, -</column>
+<column name="Register">-, -, 409, 96, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
 <specialColumn name="Utilization (%)">0, 0, ~0, ~0, 0</specialColumn>
 </table>
@@ -96,7 +96,6 @@
 <column name="ap_CS_fsm">1, 0, 1, 0</column>
 <column name="ap_done_reg">1, 0, 1, 0</column>
 <column name="ap_enable_reg_pp0_iter1">1, 0, 1, 0</column>
-<column name="ap_enable_reg_pp0_iter10">1, 0, 1, 0</column>
 <column name="ap_enable_reg_pp0_iter2">1, 0, 1, 0</column>
 <column name="ap_enable_reg_pp0_iter3">1, 0, 1, 0</column>
 <column name="ap_enable_reg_pp0_iter4">1, 0, 1, 0</column>
@@ -113,7 +112,6 @@
 <column name="ap_loop_exit_ready_pp0_iter6_reg">1, 0, 1, 0</column>
 <column name="ap_loop_exit_ready_pp0_iter7_reg">1, 0, 1, 0</column>
 <column name="ap_loop_exit_ready_pp0_iter8_reg">1, 0, 1, 0</column>
-<column name="ap_loop_exit_ready_pp0_iter9_reg">1, 0, 1, 0</column>
 <column name="n_1_fu_42">3, 0, 3, 0</column>
 <column name="tmp2_im_10_reg_263">32, 0, 32, 0</column>
 <column name="tmp2_re_10_reg_258">32, 0, 32, 0</column>

@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu48dr-ffvg1517-2-e</Part>
 <TopModelName>welford_covariance_Pipeline_calc_mean_next</TopModelName>
-<TargetClockPeriod>20.00</TargetClockPeriod>
-<ClockUncertainty>5.40</ClockUncertainty>
+<TargetClockPeriod>40.00</TargetClockPeriod>
+<ClockUncertainty>10.80</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -18,27 +18,27 @@
 <PipelineType>loop auto-rewind stp(delay=0 clock cycles(s))</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>13.330</EstimatedClockPeriod>
+<EstimatedClockPeriod>17.621</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>15</Best-caseLatency>
-<Average-caseLatency>15</Average-caseLatency>
-<Worst-caseLatency>15</Worst-caseLatency>
-<Best-caseRealTimeLatency>0.300 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>0.300 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>0.300 us</Worst-caseRealTimeLatency>
+<Best-caseLatency>14</Best-caseLatency>
+<Average-caseLatency>14</Average-caseLatency>
+<Worst-caseLatency>14</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.560 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.560 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.560 us</Worst-caseRealTimeLatency>
 <Interval-min>5</Interval-min>
 <Interval-max>5</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
 <calc_mean_next>
-<Slack>14.60</Slack>
+<Slack>29.20</Slack>
 <TripCount>4</TripCount>
-<Latency>13</Latency>
-<AbsoluteTimeLatency>260</AbsoluteTimeLatency>
+<Latency>12</Latency>
+<AbsoluteTimeLatency>480</AbsoluteTimeLatency>
 <PipelineII>1</PipelineII>
-<PipelineDepth>11</PipelineDepth>
+<PipelineDepth>10</PipelineDepth>
 <InstanceList>
 </InstanceList>
 </calc_mean_next>
@@ -60,7 +60,7 @@
 
 <AreaEstimates>
 <Resources>
-<FF>411</FF>
+<FF>409</FF>
 <LUT>156</LUT>
 <BRAM_18K>0</BRAM_18K>
 <DSP>0</DSP>

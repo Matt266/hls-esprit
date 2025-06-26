@@ -1641,7 +1641,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>12.0</m_delay>
+				<m_delay>17.6</m_delay>
 				<m_topoIndex>31</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -1712,7 +1712,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>12.0</m_delay>
+				<m_delay>17.6</m_delay>
 				<m_topoIndex>32</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -2587,7 +2587,7 @@
 					<bitwidth>32</bitwidth>
 				</Value>
 				<const_type>1</const_type>
-				<content>180</content>
+				<content>500</content>
 			</item>
 		</consts>
 		<blocks class_id="17" tracking_level="0" version="0">
@@ -3319,8 +3319,8 @@
 			<mDepth>-1</mDepth>
 			<mMinTripCount>-1</mMinTripCount>
 			<mMaxTripCount>-1</mMaxTripCount>
-			<mMinLatency>23</mMinLatency>
-			<mMaxLatency>23</mMaxLatency>
+			<mMinLatency>22</mMinLatency>
+			<mMaxLatency>22</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
@@ -3363,11 +3363,11 @@
 				<item>47</item>
 			</basic_blocks>
 			<mII>1</mII>
-			<mDepth>7</mDepth>
+			<mDepth>6</mDepth>
 			<mMinTripCount>16</mMinTripCount>
 			<mMaxTripCount>16</mMaxTripCount>
-			<mMinLatency>21</mMinLatency>
-			<mMaxLatency>21</mMaxLatency>
+			<mMinLatency>20</mMinLatency>
+			<mMaxLatency>20</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
@@ -3586,41 +3586,41 @@
 			<first>36</first>
 			<second>
 				<first>1</first>
-				<second>5</second>
+				<second>4</second>
 			</second>
 		</item>
 		<item>
 			<first>37</first>
 			<second>
 				<first>1</first>
-				<second>5</second>
+				<second>4</second>
 			</second>
 		</item>
 		<item>
 			<first>38</first>
 			<second>
-				<first>6</first>
+				<first>5</first>
 				<second>0</second>
 			</second>
 		</item>
 		<item>
 			<first>39</first>
 			<second>
-				<first>6</first>
+				<first>5</first>
 				<second>0</second>
 			</second>
 		</item>
 		<item>
 			<first>40</first>
 			<second>
-				<first>6</first>
+				<first>5</first>
 				<second>0</second>
 			</second>
 		</item>
 		<item>
 			<first>41</first>
 			<second>
-				<first>6</first>
+				<first>5</first>
 				<second>0</second>
 			</second>
 		</item>
@@ -3655,14 +3655,14 @@
 		<item>
 			<first>46</first>
 			<second>
-				<first>6</first>
+				<first>5</first>
 				<second>0</second>
 			</second>
 		</item>
 		<item>
 			<first>48</first>
 			<second>
-				<first>5</first>
+				<first>4</first>
 				<second>0</second>
 			</second>
 		</item>
@@ -3688,7 +3688,7 @@
 			<first>47</first>
 			<second>
 				<first>1</first>
-				<second>7</second>
+				<second>6</second>
 			</second>
 		</item>
 		<item>
@@ -3717,7 +3717,7 @@
 			<anchor_node>-1</anchor_node>
 			<region_type>8</region_type>
 			<interval>1</interval>
-			<pipe_depth>7</pipe_depth>
+			<pipe_depth>6</pipe_depth>
 			<mDBIIViolationVec class_id="34" tracking_level="0" version="0">
 				<count>0</count>
 				<item_version>0</item_version>

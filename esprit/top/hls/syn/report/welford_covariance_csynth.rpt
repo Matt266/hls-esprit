@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance'
 ================================================================
-* Date:           Thu Jun 26 16:09:51 2025
+* Date:           Thu Jun 26 18:58:27 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+-----------+------------+
     |  Clock |  Target  | Estimated | Uncertainty|
     +--------+----------+-----------+------------+
-    |ap_clk  |  20.00 ns|  14.048 ns|     5.40 ns|
+    |ap_clk  |  40.00 ns|  25.306 ns|    10.80 ns|
     +--------+----------+-----------+------------+
 
 + Latency: 
@@ -29,26 +29,26 @@
     |  Latency (cycles) |  Latency (absolute) |    Interval   | Pipeline|
     |   min   |   max   |    min   |    max   |  min  |  max  |   Type  |
     +---------+---------+----------+----------+-------+-------+---------+
-    |    10858|    10858|  0.217 ms|  0.217 ms|  10858|  10858|       no|
+    |    28057|    28057|  1.122 ms|  1.122 ms|  28057|  28057|       no|
     +---------+---------+----------+----------+-------+-------+---------+
 
     + Detail: 
         * Instance: 
-        +--------------------------------------------------------------------------------+---------------------------------------------------------------------+---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
-        |                                                                                |                                                                     |  Latency (cycles) |   Latency (absolute)  |  Interval |                    Pipeline                   |
-        |                                    Instance                                    |                                Module                               |   min   |   max   |    min    |    max    | min | max |                      Type                     |
-        +--------------------------------------------------------------------------------+---------------------------------------------------------------------+---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
-        |grp_welford_covariance_Pipeline_1_fu_220                                        |welford_covariance_Pipeline_1                                        |        4|        4|  80.000 ns|  80.000 ns|    3|    3|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_welford_covariance_Pipeline_2_fu_226                                        |welford_covariance_Pipeline_2                                        |        4|        4|  80.000 ns|  80.000 ns|    3|    3|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_welford_covariance_Pipeline_3_fu_232                                        |welford_covariance_Pipeline_3                                        |        5|        5|   0.100 us|   0.100 us|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_welford_covariance_Pipeline_4_fu_239                                        |welford_covariance_Pipeline_4                                        |        4|        4|  80.000 ns|  80.000 ns|    3|    3|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_welford_covariance_Pipeline_5_fu_245                                        |welford_covariance_Pipeline_5                                        |        4|        4|  80.000 ns|  80.000 ns|    3|    3|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_welford_covariance_Pipeline_read_data_vector_fu_251                         |welford_covariance_Pipeline_read_data_vector                         |        6|        6|   0.120 us|   0.120 us|    5|    5|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_welford_covariance_Pipeline_output_row_output_col_fu_259                    |welford_covariance_Pipeline_output_row_output_col                    |       23|       23|   0.460 us|   0.460 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_welford_covariance_Pipeline_calc_mean_next_fu_267                           |welford_covariance_Pipeline_calc_mean_next                           |       15|       15|   0.300 us|   0.300 us|    5|    5|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278  |welford_covariance_Pipeline_update_variance_row_update_variance_col  |       25|       25|   0.500 us|   0.500 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_welford_covariance_Pipeline_update_mean_fu_290                              |welford_covariance_Pipeline_update_mean                              |        6|        6|   0.120 us|   0.120 us|    5|    5|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        +--------------------------------------------------------------------------------+---------------------------------------------------------------------+---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
+        +--------------------------------------------------------------------------------+---------------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+        |                                                                                |                                                                     |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
+        |                                    Instance                                    |                                Module                               |   min   |   max   |    min   |    max   | min | max |                      Type                     |
+        +--------------------------------------------------------------------------------+---------------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+        |grp_welford_covariance_Pipeline_1_fu_220                                        |welford_covariance_Pipeline_1                                        |        4|        4|  0.160 us|  0.160 us|    3|    3|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_welford_covariance_Pipeline_2_fu_226                                        |welford_covariance_Pipeline_2                                        |        4|        4|  0.160 us|  0.160 us|    3|    3|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_welford_covariance_Pipeline_3_fu_232                                        |welford_covariance_Pipeline_3                                        |        5|        5|  0.200 us|  0.200 us|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_welford_covariance_Pipeline_4_fu_239                                        |welford_covariance_Pipeline_4                                        |        4|        4|  0.160 us|  0.160 us|    3|    3|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_welford_covariance_Pipeline_5_fu_245                                        |welford_covariance_Pipeline_5                                        |        4|        4|  0.160 us|  0.160 us|    3|    3|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_welford_covariance_Pipeline_read_data_vector_fu_251                         |welford_covariance_Pipeline_read_data_vector                         |        6|        6|  0.240 us|  0.240 us|    5|    5|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_welford_covariance_Pipeline_output_row_output_col_fu_259                    |welford_covariance_Pipeline_output_row_output_col                    |       22|       22|  0.880 us|  0.880 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_welford_covariance_Pipeline_calc_mean_next_fu_267                           |welford_covariance_Pipeline_calc_mean_next                           |       14|       14|  0.560 us|  0.560 us|    5|    5|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278  |welford_covariance_Pipeline_update_variance_row_update_variance_col  |       22|       22|  0.880 us|  0.880 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_welford_covariance_Pipeline_update_mean_fu_290                              |welford_covariance_Pipeline_update_mean                              |        6|        6|  0.240 us|  0.240 us|    5|    5|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        +--------------------------------------------------------------------------------+---------------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
 
         * Loop: 
         +-----------------------+---------+---------+----------+-----------+-----------+------+----------+
@@ -56,7 +56,7 @@
         |       Loop Name       |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
         +-----------------------+---------+---------+----------+-----------+-----------+------+----------+
         |- Loop 1               |       20|       20|         7|          -|          -|     3|        no|
-        |- accumulate_variance  |    10800|    10800|        60|          -|          -|   180|        no|
+        |- accumulate_variance  |    28000|    28000|        56|          -|          -|   500|        no|
         +-----------------------+---------+---------+----------+-----------+-----------+------+----------+
 
 
@@ -69,14 +69,14 @@
 |       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
 +-----------------+---------+------+--------+--------+-----+
 |DSP              |        -|     -|       -|       -|    -|
-|Expression       |        -|     -|       0|      54|    -|
+|Expression       |        -|     -|       0|      56|    -|
 |FIFO             |        -|     -|       -|       -|    -|
-|Instance         |        -|    28|    2833|    2947|    -|
+|Instance         |        -|    28|    2503|    2947|    -|
 |Memory           |        0|     -|     384|      28|    0|
 |Multiplexer      |        -|     -|       0|    1115|    -|
-|Register         |        -|     -|      81|       -|    -|
+|Register         |        -|     -|      83|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|    28|    3298|    4144|    0|
+|Total            |        0|    28|    2970|    4146|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
@@ -90,8 +90,8 @@
     +--------------------------------------------------------------------------------+---------------------------------------------------------------------+---------+----+------+------+-----+
     |faddfsub_32ns_32ns_32_2_full_dsp_1_U62                                          |faddfsub_32ns_32ns_32_2_full_dsp_1                                   |        0|   2|   177|   194|    0|
     |faddfsub_32ns_32ns_32_2_full_dsp_1_U63                                          |faddfsub_32ns_32ns_32_2_full_dsp_1                                   |        0|   2|   177|   194|    0|
-    |fdiv_32ns_32ns_32_6_no_dsp_1_U64                                                |fdiv_32ns_32ns_32_6_no_dsp_1                                         |        0|   0|     0|     0|    0|
-    |fdiv_32ns_32ns_32_6_no_dsp_1_U65                                                |fdiv_32ns_32ns_32_6_no_dsp_1                                         |        0|   0|     0|     0|    0|
+    |fdiv_32ns_32ns_32_5_no_dsp_1_U64                                                |fdiv_32ns_32ns_32_5_no_dsp_1                                         |        0|   0|     0|     0|    0|
+    |fdiv_32ns_32ns_32_5_no_dsp_1_U65                                                |fdiv_32ns_32ns_32_5_no_dsp_1                                         |        0|   0|     0|     0|    0|
     |fsub_32ns_32ns_32_2_full_dsp_1_U60                                              |fsub_32ns_32ns_32_2_full_dsp_1                                       |        0|   2|   177|   194|    0|
     |fsub_32ns_32ns_32_2_full_dsp_1_U61                                              |fsub_32ns_32ns_32_2_full_dsp_1                                       |        0|   2|   177|   194|    0|
     |sitofp_32ns_32_2_no_dsp_1_U59                                                   |sitofp_32ns_32_2_no_dsp_1                                            |        0|   0|     0|     0|    0|
@@ -100,13 +100,13 @@
     |grp_welford_covariance_Pipeline_3_fu_232                                        |welford_covariance_Pipeline_3                                        |        0|   0|     4|    45|    0|
     |grp_welford_covariance_Pipeline_4_fu_239                                        |welford_covariance_Pipeline_4                                        |        0|   0|     4|    45|    0|
     |grp_welford_covariance_Pipeline_5_fu_245                                        |welford_covariance_Pipeline_5                                        |        0|   0|     4|    45|    0|
-    |grp_welford_covariance_Pipeline_calc_mean_next_fu_267                           |welford_covariance_Pipeline_calc_mean_next                           |        0|   0|   411|   156|    0|
-    |grp_welford_covariance_Pipeline_output_row_output_col_fu_259                    |welford_covariance_Pipeline_output_row_output_col                    |        0|   0|    24|   160|    0|
+    |grp_welford_covariance_Pipeline_calc_mean_next_fu_267                           |welford_covariance_Pipeline_calc_mean_next                           |        0|   0|   409|   156|    0|
+    |grp_welford_covariance_Pipeline_output_row_output_col_fu_259                    |welford_covariance_Pipeline_output_row_output_col                    |        0|   0|    22|   160|    0|
     |grp_welford_covariance_Pipeline_read_data_vector_fu_251                         |welford_covariance_Pipeline_read_data_vector                         |        0|   0|     9|    71|    0|
     |grp_welford_covariance_Pipeline_update_mean_fu_290                              |welford_covariance_Pipeline_update_mean                              |        0|   0|     9|    60|    0|
-    |grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278  |welford_covariance_Pipeline_update_variance_row_update_variance_col  |        0|  20|  1652|  1499|    0|
+    |grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278  |welford_covariance_Pipeline_update_variance_row_update_variance_col  |        0|  20|  1326|  1499|    0|
     +--------------------------------------------------------------------------------+---------------------------------------------------------------------+---------+----+------+------+-----+
-    |Total                                                                           |                                                                     |        0|  28|  2833|  2947|    0|
+    |Total                                                                           |                                                                     |        0|  28|  2503|  2947|    0|
     +--------------------------------------------------------------------------------+---------------------------------------------------------------------+---------+----+------+------+-----+
 
     * DSP: 
@@ -136,14 +136,14 @@
     |          Variable Name          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
     +---------------------------------+----------+----+---+----+------------+------------+
     |add_ln7_fu_311_p2                |         +|   0|  0|   9|           2|           1|
-    |m_1_fu_342_p2                    |         +|   0|  0|  15|           8|           1|
-    |icmp_ln11_fu_336_p2              |      icmp|   0|  0|  15|           8|           8|
+    |m_1_fu_342_p2                    |         +|   0|  0|  16|           9|           1|
+    |icmp_ln11_fu_336_p2              |      icmp|   0|  0|  16|           9|           5|
     |icmp_ln7_fu_317_p2               |      icmp|   0|  0|   9|           2|           2|
     |ap_block_state1                  |        or|   0|  0|   2|           1|           1|
     |ap_block_state3_on_subcall_done  |        or|   0|  0|   2|           1|           1|
     |ap_block_state7_on_subcall_done  |        or|   0|  0|   2|           1|           1|
     +---------------------------------+----------+----+---+----+------------+------------+
-    |Total                            |          |   0|  0|  54|          23|          15|
+    |Total                            |          |   0|  0|  56|          25|          12|
     +---------------------------------+----------+----+---+----+------------+------------+
 
     * Multiplexer: 
@@ -193,7 +193,7 @@
     |grp_fu_418_ce             |  14|          3|    1|          3|
     |grp_fu_418_p0             |  14|          3|   32|         96|
     |grp_fu_418_p1             |  14|          3|   32|         96|
-    |m_fu_100                  |   9|          2|    8|         16|
+    |m_fu_100                  |   9|          2|    9|         18|
     |matrixRStrm_write         |   9|          2|    1|          2|
     |mean_im_address0          |  26|          5|    2|         10|
     |mean_im_ce0               |  26|          5|    1|          5|
@@ -214,7 +214,7 @@
     |real_start                |   9|          2|    1|          2|
     |vectorXStrm_read          |   9|          2|    1|          2|
     +--------------------------+----+-----------+-----+-----------+
-    |Total                     |1115|        229|  705|       2233|
+    |Total                     |1115|        229|  706|       2235|
     +--------------------------+----+-----------+-----+-----------+
 
     * Register: 
@@ -237,11 +237,11 @@
     |grp_welford_covariance_Pipeline_update_mean_fu_290_ap_start_reg                              |   1|   0|    1|          0|
     |grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278_ap_start_reg  |   1|   0|    1|          0|
     |icmp_ln7_reg_369                                                                             |   1|   0|    1|          0|
-    |m_1_reg_383                                                                                  |   8|   0|    8|          0|
-    |m_fu_100                                                                                     |   8|   0|    8|          0|
+    |m_1_reg_383                                                                                  |   9|   0|    9|          0|
+    |m_fu_100                                                                                     |   9|   0|    9|          0|
     |start_once_reg                                                                               |   1|   0|    1|          0|
     +---------------------------------------------------------------------------------------------+----+----+-----+-----------+
-    |Total                                                                                        |  81|   0|   81|          0|
+    |Total                                                                                        |  83|   0|   83|          0|
     +---------------------------------------------------------------------------------------------+----+----+-----+-----------+
 
 

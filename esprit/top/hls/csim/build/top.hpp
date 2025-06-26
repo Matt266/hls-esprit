@@ -5,7 +5,10 @@
 #include "hls_x_complex.h"
 
 // due to template specialization in "qrf.hpp" (is_zero) I have to use a fixed N. 
-constexpr int N = 4;  
+constexpr int N = 4;
+
+constexpr int num_snapshots = 500;
+constexpr int eigvec_iters = 180;
 
 struct top_axil_args{
     int num_snapshots;

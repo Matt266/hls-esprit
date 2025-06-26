@@ -79,8 +79,8 @@ reg   [1:0] arrayinit_curidx11_load_reg_364;
 wire    ap_CS_fsm_state4;
 wire   [0:0] icmp_ln7_fu_317_p2;
 reg   [0:0] icmp_ln7_reg_369;
-wire   [7:0] m_1_fu_342_p2;
-reg   [7:0] m_1_reg_383;
+wire   [8:0] m_1_fu_342_p2;
+reg   [8:0] m_1_reg_383;
 wire    ap_CS_fsm_state8;
 wire    ap_CS_fsm_state9;
 wire    grp_welford_covariance_Pipeline_read_data_vector_fu_251_ap_done;
@@ -354,7 +354,7 @@ wire    ap_CS_fsm_state15;
 reg   [1:0] arrayinit_curidx11_fu_64;
 wire   [1:0] add_ln7_fu_311_p2;
 reg    ap_block_state1;
-reg   [7:0] m_fu_100;
+reg   [8:0] m_fu_100;
 reg    X_re_we0_local;
 reg    X_re_ce0_local;
 reg    X_im_we0_local;
@@ -436,7 +436,7 @@ initial begin
 #0 grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278_ap_start_reg = 1'b0;
 #0 grp_welford_covariance_Pipeline_update_mean_fu_290_ap_start_reg = 1'b0;
 #0 arrayinit_curidx11_fu_64 = 2'd0;
-#0 m_fu_100 = 8'd0;
+#0 m_fu_100 = 9'd0;
 end
 
 top_welford_covariance_X_re_RAM_AUTO_1R1W #(
@@ -920,13 +920,13 @@ faddfsub_32ns_32ns_32_2_full_dsp_1_U63(
     .dout(grp_fu_410_p2)
 );
 
-top_fdiv_32ns_32ns_32_6_no_dsp_1 #(
+top_fdiv_32ns_32ns_32_5_no_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 6 ),
+    .NUM_STAGE( 5 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fdiv_32ns_32ns_32_6_no_dsp_1_U64(
+fdiv_32ns_32ns_32_5_no_dsp_1_U64(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_414_p0),
@@ -935,13 +935,13 @@ fdiv_32ns_32ns_32_6_no_dsp_1_U64(
     .dout(grp_fu_414_p2)
 );
 
-top_fdiv_32ns_32ns_32_6_no_dsp_1 #(
+top_fdiv_32ns_32ns_32_5_no_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 6 ),
+    .NUM_STAGE( 5 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fdiv_32ns_32ns_32_6_no_dsp_1_U65(
+fdiv_32ns_32ns_32_5_no_dsp_1_U65(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_418_p0),
@@ -1112,7 +1112,7 @@ end
 
 always @ (posedge ap_clk) begin
     if (((icmp_ln7_reg_369 == 1'd1) & (grp_welford_covariance_Pipeline_3_fu_232_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state5))) begin
-        m_fu_100 <= 8'd0;
+        m_fu_100 <= 9'd0;
     end else if (((icmp_ln11_fu_336_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state8))) begin
         m_fu_100 <= m_1_fu_342_p2;
     end
@@ -2207,11 +2207,11 @@ assign grp_welford_covariance_Pipeline_update_mean_fu_290_ap_start = grp_welford
 
 assign grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278_ap_start = grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278_ap_start_reg;
 
-assign icmp_ln11_fu_336_p2 = ((m_fu_100 == 8'd180) ? 1'b1 : 1'b0);
+assign icmp_ln11_fu_336_p2 = ((m_fu_100 == 9'd500) ? 1'b1 : 1'b0);
 
 assign icmp_ln7_fu_317_p2 = ((arrayinit_curidx11_fu_64 == 2'd3) ? 1'b1 : 1'b0);
 
-assign m_1_fu_342_p2 = (m_fu_100 + 8'd1);
+assign m_1_fu_342_p2 = (m_fu_100 + 9'd1);
 
 assign matrixRStrm_din = grp_welford_covariance_Pipeline_output_row_output_col_fu_259_matrixRStrm_din;
 

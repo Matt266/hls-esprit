@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'welford_covariance_Pipeline_update_variance_row_update_variance_col'" level="0">
-<item name = "Date">Thu Jun 26 16:09:50 2025
+<item name = "Date">Thu Jun 26 18:58:25 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">20.00 ns, 13.330 ns, 5.40 ns</column>
+<column name="ap_clk">40.00 ns, 25.306 ns, 10.80 ns</column>
 </table>
 </item>
 </section>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">25, 25, 0.500 us, 0.500 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="">22, 22, 0.880 us, 0.880 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Detail">
@@ -35,7 +35,7 @@
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- update_variance_row_update_variance_col">23, 23, 9, 1, 1, 16, yes</column>
+<column name="- update_variance_row_update_variance_col">20, 20, 6, 1, 1, 16, yes</column>
 </table>
 </item>
 </section>
@@ -53,7 +53,7 @@
 <column name="Instance">-, 20, 1220, 1316, -</column>
 <column name="Memory">-, -, -, -, -</column>
 <column name="Multiplexer">-, -, 0, 72, -</column>
-<column name="Register">-, -, 432, 32, -</column>
+<column name="Register">-, -, 106, 32, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
 <specialColumn name="Utilization (%)">0, ~0, ~0, ~0, 0</specialColumn>
 </table>
@@ -86,16 +86,16 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="add_ln22_1_fu_292_p2">+, 0, 0, 12, 5, 1</column>
-<column name="add_ln22_fu_304_p2">+, 0, 0, 10, 3, 1</column>
-<column name="add_ln23_fu_370_p2">+, 0, 0, 10, 3, 1</column>
-<column name="add_ln25_fu_364_p2">+, 0, 0, 12, 4, 4</column>
-<column name="icmp_ln22_fu_286_p2">icmp, 0, 0, 13, 5, 6</column>
-<column name="icmp_ln23_fu_310_p2">icmp, 0, 0, 12, 3, 4</column>
-<column name="select_ln22_1_fu_324_p3">select, 0, 0, 3, 1, 3</column>
-<column name="select_ln22_fu_316_p3">select, 0, 0, 3, 1, 1</column>
+<column name="add_ln22_1_fu_304_p2">+, 0, 0, 12, 5, 1</column>
+<column name="add_ln22_fu_316_p2">+, 0, 0, 10, 3, 1</column>
+<column name="add_ln23_fu_382_p2">+, 0, 0, 10, 3, 1</column>
+<column name="add_ln25_fu_376_p2">+, 0, 0, 12, 4, 4</column>
+<column name="icmp_ln22_fu_298_p2">icmp, 0, 0, 13, 5, 6</column>
+<column name="icmp_ln23_fu_322_p2">icmp, 0, 0, 12, 3, 4</column>
+<column name="select_ln22_1_fu_336_p3">select, 0, 0, 3, 1, 3</column>
+<column name="select_ln22_fu_328_p3">select, 0, 0, 3, 1, 1</column>
 <column name="ap_enable_pp0">xor, 0, 0, 2, 1, 2</column>
-<column name="xor_ln345_fu_402_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln345_fu_415_p2">xor, 0, 0, 2, 1, 2</column>
 </table>
 </item>
 <item name = "Multiplexer"><table name="" hasTotal="1">
@@ -112,7 +112,7 @@
 </item>
 <item name = "Register"><table name="" hasTotal="1">
 <keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
-<column name="add_ln25_reg_476">4, 0, 4, 0</column>
+<column name="add_ln25_reg_489">4, 0, 4, 0</column>
 <column name="ap_CS_fsm">1, 0, 1, 0</column>
 <column name="ap_done_reg">1, 0, 1, 0</column>
 <column name="ap_enable_reg_pp0_iter1">1, 0, 1, 0</column>
@@ -120,34 +120,18 @@
 <column name="ap_enable_reg_pp0_iter3">1, 0, 1, 0</column>
 <column name="ap_enable_reg_pp0_iter4">1, 0, 1, 0</column>
 <column name="ap_enable_reg_pp0_iter5">1, 0, 1, 0</column>
-<column name="ap_enable_reg_pp0_iter6">1, 0, 1, 0</column>
-<column name="ap_enable_reg_pp0_iter7">1, 0, 1, 0</column>
-<column name="ap_enable_reg_pp0_iter8">1, 0, 1, 0</column>
 <column name="ap_loop_exit_ready_pp0_iter1_reg">1, 0, 1, 0</column>
 <column name="ap_loop_exit_ready_pp0_iter2_reg">1, 0, 1, 0</column>
 <column name="ap_loop_exit_ready_pp0_iter3_reg">1, 0, 1, 0</column>
 <column name="ap_loop_exit_ready_pp0_iter4_reg">1, 0, 1, 0</column>
-<column name="ap_loop_exit_ready_pp0_iter5_reg">1, 0, 1, 0</column>
-<column name="ap_loop_exit_ready_pp0_iter6_reg">1, 0, 1, 0</column>
-<column name="ap_loop_exit_ready_pp0_iter7_reg">1, 0, 1, 0</column>
 <column name="c_fu_60">3, 0, 3, 0</column>
 <column name="indvar_flatten_fu_68">5, 0, 5, 0</column>
 <column name="r_fu_64">3, 0, 3, 0</column>
-<column name="this_im_2_reg_596">4, 0, 4, 0</column>
-<column name="this_im_2_reg_596_pp0_iter7_reg">4, 0, 4, 0</column>
-<column name="this_re_2_reg_590">4, 0, 4, 0</column>
-<column name="this_re_2_reg_590_pp0_iter7_reg">4, 0, 4, 0</column>
-<column name="tmp1_reg_570">32, 0, 32, 0</column>
-<column name="tmp2_im_6_reg_559">32, 0, 32, 0</column>
-<column name="tmp2_im_reg_547">32, 0, 32, 0</column>
-<column name="tmp2_re_6_reg_553">32, 0, 32, 0</column>
-<column name="tmp2_re_reg_541">32, 0, 32, 0</column>
-<column name="tmp2_reg_575">32, 0, 32, 0</column>
-<column name="tmp3_reg_580">32, 0, 32, 0</column>
-<column name="tmp4_reg_585">32, 0, 32, 0</column>
-<column name="tmp5_im_reg_607">32, 0, 32, 0</column>
-<column name="tmp5_re_reg_602">32, 0, 32, 0</column>
-<column name="add_ln25_reg_476">64, 32, 4, 0</column>
+<column name="this_im_2_reg_584">4, 0, 4, 0</column>
+<column name="this_im_2_reg_584_pp0_iter4_reg">4, 0, 4, 0</column>
+<column name="this_re_2_reg_578">4, 0, 4, 0</column>
+<column name="this_re_2_reg_578_pp0_iter4_reg">4, 0, 4, 0</column>
+<column name="add_ln25_reg_489">64, 32, 4, 0</column>
 </table>
 </item>
 </section>

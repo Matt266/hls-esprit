@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'operator_mul'
 ================================================================
-* Date:           Thu Jun 26 16:09:26 2025
+* Date:           Thu Jun 26 18:58:01 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+-----------+------------+
     |  Clock |  Target  | Estimated | Uncertainty|
     +--------+----------+-----------+------------+
-    |ap_clk  |  20.00 ns|  12.653 ns|     5.40 ns|
+    |ap_clk  |  40.00 ns|  21.072 ns|    10.80 ns|
     +--------+----------+-----------+------------+
 
 + Latency: 
@@ -29,7 +29,7 @@
     |  Latency (cycles) |   Latency (absolute)  |  Interval | Pipeline|
     |   min   |   max   |    min    |    max    | min | max |   Type  |
     +---------+---------+-----------+-----------+-----+-----+---------+
-    |        3|        3|  60.000 ns|  60.000 ns|    1|    1|      yes|
+    |        2|        2|  80.000 ns|  80.000 ns|    1|    1|      yes|
     +---------+---------+-----------+-----------+-----+-----+---------+
 
     + Detail: 
@@ -62,72 +62,66 @@ HasImplIP: 0
 IsGatedGlobalClock: 0
 
 + Individual pipeline summary: 
-  * Pipeline-0: initiation interval (II) = 1, depth = 4
+  * Pipeline-0: initiation interval (II) = 1, depth = 3
 
 
 ============================================================
 + Verbose Summary: Schedule
 ============================================================
-* Number of FSM states : 4
+* Number of FSM states : 3
 * Pipeline : 1
-  Pipeline-0 : II = 1, D = 4, States = { 1 2 3 4 }
+  Pipeline-0 : II = 1, D = 3, States = { 1 2 3 }
 * Dataflow Pipeline: 0
 
 * FSM state transitions: 
 1 --> 2 
 2 --> 3 
-3 --> 4 
-4 --> 
+3 --> 
 
 * FSM state operations: 
 
 State 1 <SV = 0> <Delay = 8.41>
-ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%rhs_im_val_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %rhs_im_val" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:98->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 5 'read' 'rhs_im_val_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%rhs_re_val_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %rhs_re_val" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:98->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 6 'read' 'rhs_re_val_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%this_im_val_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %this_im_val" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:98->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 7 'read' 'this_im_val_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%this_re_val_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %this_re_val" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:98->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 8 'read' 'this_re_val_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 9 [2/2] (8.41ns)   --->   "%tmp1 = fmul i32 %this_re_val_read, i32 %rhs_re_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:99->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 9 'fmul' 'tmp1' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 10 [2/2] (8.41ns)   --->   "%tmp2 = fmul i32 %this_im_val_read, i32 %rhs_im_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:100->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 10 'fmul' 'tmp2' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 11 [2/2] (8.41ns)   --->   "%tmp3 = fmul i32 %this_re_val_read, i32 %rhs_im_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:101->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 11 'fmul' 'tmp3' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 12 [2/2] (8.41ns)   --->   "%tmp4 = fmul i32 %this_im_val_read, i32 %rhs_re_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:102->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 12 'fmul' 'tmp4' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%rhs_im_val_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %rhs_im_val" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:98->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 4 'read' 'rhs_im_val_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%rhs_re_val_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %rhs_re_val" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:98->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 5 'read' 'rhs_re_val_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%this_im_val_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %this_im_val" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:98->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 6 'read' 'this_im_val_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%this_re_val_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %this_re_val" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:98->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 7 'read' 'this_re_val_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [2/2] (8.41ns)   --->   "%tmp1 = fmul i32 %this_re_val_read, i32 %rhs_re_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:99->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 8 'fmul' 'tmp1' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 9 [2/2] (8.41ns)   --->   "%tmp2 = fmul i32 %this_im_val_read, i32 %rhs_im_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:100->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 9 'fmul' 'tmp2' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 10 [2/2] (8.41ns)   --->   "%tmp3 = fmul i32 %this_re_val_read, i32 %rhs_im_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:101->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 10 'fmul' 'tmp3' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 11 [2/2] (8.41ns)   --->   "%tmp4 = fmul i32 %this_im_val_read, i32 %rhs_re_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:102->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 11 'fmul' 'tmp4' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
 
-State 2 <SV = 1> <Delay = 8.41>
-ST_2 : Operation 13 [1/2] (8.41ns)   --->   "%tmp1 = fmul i32 %this_re_val_read, i32 %rhs_re_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:99->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 13 'fmul' 'tmp1' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 14 [1/2] (8.41ns)   --->   "%tmp2 = fmul i32 %this_im_val_read, i32 %rhs_im_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:100->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 14 'fmul' 'tmp2' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 15 [1/2] (8.41ns)   --->   "%tmp3 = fmul i32 %this_re_val_read, i32 %rhs_im_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:101->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 15 'fmul' 'tmp3' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 16 [1/2] (8.41ns)   --->   "%tmp4 = fmul i32 %this_im_val_read, i32 %rhs_re_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:102->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 16 'fmul' 'tmp4' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+State 2 <SV = 1> <Delay = 21.0>
+ST_2 : Operation 12 [1/2] (8.41ns)   --->   "%tmp1 = fmul i32 %this_re_val_read, i32 %rhs_re_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:99->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 12 'fmul' 'tmp1' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 13 [1/2] (8.41ns)   --->   "%tmp2 = fmul i32 %this_im_val_read, i32 %rhs_im_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:100->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 13 'fmul' 'tmp2' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 14 [1/2] (8.41ns)   --->   "%tmp3 = fmul i32 %this_re_val_read, i32 %rhs_im_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:101->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 14 'fmul' 'tmp3' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 15 [1/2] (8.41ns)   --->   "%tmp4 = fmul i32 %this_im_val_read, i32 %rhs_re_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:102->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 15 'fmul' 'tmp4' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 16 [2/2] (12.6ns)   --->   "%tmp5_re = fsub i32 %tmp1, i32 %tmp2" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:103->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 16 'fsub' 'tmp5_re' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 17 [2/2] (12.6ns)   --->   "%tmp5_im = fadd i32 %tmp3, i32 %tmp4" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:103->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 17 'fadd' 'tmp5_im' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
 
 State 3 <SV = 2> <Delay = 12.6>
-ST_3 : Operation 17 [2/2] (12.6ns)   --->   "%tmp5_re = fsub i32 %tmp1, i32 %tmp2" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:103->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 17 'fsub' 'tmp5_re' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
-ST_3 : Operation 18 [2/2] (12.6ns)   --->   "%tmp5_im = fadd i32 %tmp3, i32 %tmp4" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:103->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 18 'fadd' 'tmp5_im' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
-
-State 4 <SV = 3> <Delay = 12.6>
-ST_4 : Operation 19 [1/2] (12.6ns)   --->   "%tmp5_re = fsub i32 %tmp1, i32 %tmp2" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:103->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 19 'fsub' 'tmp5_re' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
-ST_4 : Operation 20 [1/2] (12.6ns)   --->   "%tmp5_im = fadd i32 %tmp3, i32 %tmp4" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:103->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 20 'fadd' 'tmp5_im' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
-ST_4 : Operation 21 [1/1] (0.00ns)   --->   "%mrv = insertvalue i64 <undef>, i32 %tmp5_re" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:122]   --->   Operation 21 'insertvalue' 'mrv' <Predicate = true> <Delay = 0.00>
-ST_4 : Operation 22 [1/1] (0.00ns)   --->   "%mrv_1 = insertvalue i64 %mrv, i32 %tmp5_im" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:122]   --->   Operation 22 'insertvalue' 'mrv_1' <Predicate = true> <Delay = 0.00>
-ST_4 : Operation 23 [1/1] (0.00ns)   --->   "%ret_ln122 = ret i64 %mrv_1" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:122]   --->   Operation 23 'ret' 'ret_ln122' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 18 [1/2] (12.6ns)   --->   "%tmp5_re = fsub i32 %tmp1, i32 %tmp2" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:103->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 18 'fsub' 'tmp5_re' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 19 [1/2] (12.6ns)   --->   "%tmp5_im = fadd i32 %tmp3, i32 %tmp4" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:103->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 19 'fadd' 'tmp5_im' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 20 [1/1] (0.00ns)   --->   "%mrv = insertvalue i64 <undef>, i32 %tmp5_re" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:122]   --->   Operation 20 'insertvalue' 'mrv' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 21 [1/1] (0.00ns)   --->   "%mrv_1 = insertvalue i64 %mrv, i32 %tmp5_im" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:122]   --->   Operation 21 'insertvalue' 'mrv_1' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 22 [1/1] (0.00ns)   --->   "%ret_ln122 = ret i64 %mrv_1" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:122]   --->   Operation 22 'ret' 'ret_ln122' <Predicate = true> <Delay = 0.00>
 
 
 ============================================================
 + Verbose Summary: Timing violations
 ============================================================
-Target clock period: 20.000ns, clock uncertainty: 5.400ns.
+Target clock period: 40.000ns, clock uncertainty: 10.800ns.
 
  <State 1>: 8.419ns
 The critical path consists of the following:
 	wire read operation ('rhs_re_val_read', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:98->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121) on port 'rhs_re_val' (C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:98->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121) [6]  (0.000 ns)
 	'fmul' operation 32 bit ('tmp1', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:99->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121) [9]  (8.419 ns)
 
- <State 2>: 8.419ns
+ <State 2>: 21.072ns
 The critical path consists of the following:
 	'fmul' operation 32 bit ('tmp1', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:99->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121) [9]  (8.419 ns)
-
- <State 3>: 12.653ns
-The critical path consists of the following:
 	'fsub' operation 32 bit ('tmp5.re', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:103->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121) [13]  (12.653 ns)
 
- <State 4>: 12.653ns
+ <State 3>: 12.653ns
 The critical path consists of the following:
 	'fsub' operation 32 bit ('tmp5.re', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:103->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121) [13]  (12.653 ns)
 
@@ -143,7 +137,6 @@ N/A
 	State 1
 	State 2
 	State 3
-	State 4
 
 
 ============================================================

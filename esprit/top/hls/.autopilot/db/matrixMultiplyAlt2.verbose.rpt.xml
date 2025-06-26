@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'matrixMultiplyAlt2'" level="0">
-<item name = "Date">Thu Jun 26 16:10:05 2025
+<item name = "Date">Thu Jun 26 18:58:45 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">20.00 ns, 13.312 ns, 5.40 ns</column>
+<column name="ap_clk">40.00 ns, 25.965 ns, 10.80 ns</column>
 </table>
 </item>
 </section>
@@ -24,18 +24,18 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">41, 41, 0.820 us, 0.820 us, 32, 32, yes</column>
+<column name="">38, 38, 1.520 us, 1.520 us, 32, 32, yes</column>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24">GetMatrixElement_NoTranspose_4_4_x_complex_float_s, 1, 1, 20.000 ns, 20.000 ns, 1, 1, yes</column>
-<column name="grp_operator_mul_fu_44">operator_mul, 3, 3, 60.000 ns, 60.000 ns, 1, 1, yes</column>
-<column name="grp_operator_mul_fu_52">operator_mul, 3, 3, 60.000 ns, 60.000 ns, 1, 1, yes</column>
-<column name="grp_operator_add_fu_60">operator_add, 1, 1, 20.000 ns, 20.000 ns, 1, 1, yes</column>
-<column name="grp_operator_add_fu_68">operator_add, 1, 1, 20.000 ns, 20.000 ns, 1, 1, yes</column>
+<column name="grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24">GetMatrixElement_NoTranspose_4_4_x_complex_float_s, 1, 1, 40.000 ns, 40.000 ns, 1, 1, yes</column>
+<column name="grp_operator_mul_fu_44">operator_mul, 2, 2, 80.000 ns, 80.000 ns, 1, 1, yes</column>
+<column name="grp_operator_mul_fu_52">operator_mul, 2, 2, 80.000 ns, 80.000 ns, 1, 1, yes</column>
+<column name="grp_operator_add_fu_60">operator_add, 1, 1, 40.000 ns, 40.000 ns, 1, 1, yes</column>
+<column name="grp_operator_add_fu_68">operator_add, 1, 1, 40.000 ns, 40.000 ns, 1, 1, yes</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
@@ -54,10 +54,10 @@
 <column name="DSP">-, -, -, -, -</column>
 <column name="Expression">-, -, 0, 2, -</column>
 <column name="FIFO">-, -, -, -, -</column>
-<column name="Instance">-, 40, 3088, 2694, -</column>
+<column name="Instance">-, 40, 2452, 2642, -</column>
 <column name="Memory">-, -, -, -, -</column>
-<column name="Multiplexer">-, -, 0, 1131, -</column>
-<column name="Register">-, -, 3045, -, -</column>
+<column name="Multiplexer">-, -, 0, 875, -</column>
+<column name="Register">-, -, 2535, -, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
 <specialColumn name="Utilization (%)">0, ~0, ~0, ~0, 0</specialColumn>
 </table>
@@ -69,8 +69,8 @@
 <column name="grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24">GetMatrixElement_NoTranspose_4_4_x_complex_float_s, 0, 0, 2, 2, 0</column>
 <column name="grp_operator_add_fu_60">operator_add, 0, 4, 356, 390, 0</column>
 <column name="grp_operator_add_fu_68">operator_add, 0, 4, 356, 390, 0</column>
-<column name="grp_operator_mul_fu_44">operator_mul, 0, 16, 1187, 956, 0</column>
-<column name="grp_operator_mul_fu_52">operator_mul, 0, 16, 1187, 956, 0</column>
+<column name="grp_operator_mul_fu_44">operator_mul, 0, 16, 869, 930, 0</column>
+<column name="grp_operator_mul_fu_52">operator_mul, 0, 16, 869, 930, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -104,126 +104,110 @@
 <column name="grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24_Col">26, 5, 2, 10</column>
 <column name="grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24_Row">26, 5, 2, 10</column>
 <column name="grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24_ap_start">9, 2, 1, 2</column>
-<column name="grp_operator_add_fu_60_rhs_im_val">20, 4, 32, 128</column>
-<column name="grp_operator_add_fu_60_rhs_re_val">20, 4, 32, 128</column>
+<column name="grp_operator_add_fu_60_rhs_im_val">14, 3, 32, 96</column>
+<column name="grp_operator_add_fu_60_rhs_re_val">14, 3, 32, 96</column>
 <column name="grp_operator_add_fu_60_this_im_val">81, 17, 32, 544</column>
 <column name="grp_operator_add_fu_60_this_re_val">81, 17, 32, 544</column>
-<column name="grp_operator_add_fu_68_rhs_im_val">14, 3, 32, 96</column>
-<column name="grp_operator_add_fu_68_rhs_re_val">14, 3, 32, 96</column>
 <column name="grp_operator_add_fu_68_this_im_val">65, 16, 32, 512</column>
 <column name="grp_operator_add_fu_68_this_re_val">65, 16, 32, 512</column>
-<column name="grp_operator_mul_fu_44_rhs_im_val">65, 12, 32, 384</column>
-<column name="grp_operator_mul_fu_44_rhs_re_val">65, 12, 32, 384</column>
-<column name="grp_operator_mul_fu_44_this_im_val">54, 10, 32, 320</column>
-<column name="grp_operator_mul_fu_44_this_re_val">54, 10, 32, 320</column>
-<column name="grp_operator_mul_fu_52_rhs_im_val">65, 13, 32, 416</column>
-<column name="grp_operator_mul_fu_52_rhs_re_val">65, 13, 32, 416</column>
-<column name="grp_operator_mul_fu_52_this_im_val">54, 10, 32, 320</column>
-<column name="grp_operator_mul_fu_52_this_re_val">54, 10, 32, 320</column>
+<column name="grp_operator_mul_fu_44_rhs_im_val">31, 6, 32, 192</column>
+<column name="grp_operator_mul_fu_44_rhs_re_val">31, 6, 32, 192</column>
+<column name="grp_operator_mul_fu_44_this_im_val">31, 6, 32, 192</column>
+<column name="grp_operator_mul_fu_44_this_re_val">31, 6, 32, 192</column>
+<column name="grp_operator_mul_fu_52_rhs_im_val">37, 7, 32, 224</column>
+<column name="grp_operator_mul_fu_52_rhs_re_val">37, 7, 32, 224</column>
+<column name="grp_operator_mul_fu_52_this_im_val">31, 6, 32, 192</column>
+<column name="grp_operator_mul_fu_52_this_re_val">31, 6, 32, 192</column>
 </table>
 </item>
 <item name = "Register"><table name="" hasTotal="1">
 <keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
-<column name="C_im_3_1_reg_831">32, 0, 32, 0</column>
-<column name="C_im_3_2_reg_841">32, 0, 32, 0</column>
-<column name="C_re_3_1_reg_826">32, 0, 32, 0</column>
-<column name="C_re_3_2_reg_836">32, 0, 32, 0</column>
+<column name="C_im_3_1_reg_719">32, 0, 32, 0</column>
+<column name="C_im_3_2_reg_729">32, 0, 32, 0</column>
+<column name="C_re_3_1_reg_714">32, 0, 32, 0</column>
+<column name="C_re_3_2_reg_724">32, 0, 32, 0</column>
 <column name="ap_CS_fsm">32, 0, 32, 0</column>
 <column name="ap_enable_reg_pp0_iter0_reg">1, 0, 1, 0</column>
 <column name="ap_enable_reg_pp0_iter1">1, 0, 1, 0</column>
-<column name="cast_in_a_im_15_reg_809">32, 0, 32, 0</column>
-<column name="cast_in_a_re_15_reg_804">32, 0, 32, 0</column>
-<column name="cast_in_b_im_14_reg_798">32, 0, 32, 0</column>
-<column name="cast_in_b_im_15_reg_820">32, 0, 32, 0</column>
-<column name="cast_in_b_re_14_reg_792">32, 0, 32, 0</column>
-<column name="cast_in_b_re_15_reg_814">32, 0, 32, 0</column>
+<column name="cast_in_a_im_15_reg_709">32, 0, 32, 0</column>
+<column name="cast_in_a_re_15_reg_704">32, 0, 32, 0</column>
 <column name="grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24_ap_start_reg">1, 0, 1, 0</column>
 <column name="grp_operator_add_fu_60_ap_start_reg">1, 0, 1, 0</column>
 <column name="grp_operator_add_fu_68_ap_start_reg">1, 0, 1, 0</column>
-<column name="recast_mult_im_reg_787">32, 0, 32, 0</column>
-<column name="recast_mult_re_reg_782">32, 0, 32, 0</column>
-<column name="ref_tmp12_026_assign_10_reg_702">32, 0, 32, 0</column>
-<column name="ref_tmp12_026_assign_11_reg_742">32, 0, 32, 0</column>
-<column name="ref_tmp12_026_assign_12_reg_712">32, 0, 32, 0</column>
-<column name="ref_tmp12_026_assign_13_reg_752">32, 0, 32, 0</column>
-<column name="ref_tmp12_026_assign_14_reg_762">32, 0, 32, 0</column>
-<column name="ref_tmp12_026_assign_15_reg_772">32, 0, 32, 0</column>
-<column name="ref_tmp12_026_assign_1_reg_652">32, 0, 32, 0</column>
-<column name="ref_tmp12_026_assign_2_reg_682">32, 0, 32, 0</column>
-<column name="ref_tmp12_026_assign_3_reg_722">32, 0, 32, 0</column>
-<column name="ref_tmp12_026_assign_4_reg_642">32, 0, 32, 0</column>
-<column name="ref_tmp12_026_assign_6_reg_692">32, 0, 32, 0</column>
-<column name="ref_tmp12_026_assign_7_reg_732">32, 0, 32, 0</column>
-<column name="ref_tmp12_026_assign_8_reg_662">32, 0, 32, 0</column>
-<column name="ref_tmp12_026_assign_9_reg_672">32, 0, 32, 0</column>
-<column name="ref_tmp12_127_assign_10_reg_707">32, 0, 32, 0</column>
-<column name="ref_tmp12_127_assign_11_reg_747">32, 0, 32, 0</column>
-<column name="ref_tmp12_127_assign_12_reg_717">32, 0, 32, 0</column>
-<column name="ref_tmp12_127_assign_13_reg_757">32, 0, 32, 0</column>
-<column name="ref_tmp12_127_assign_14_reg_767">32, 0, 32, 0</column>
-<column name="ref_tmp12_127_assign_15_reg_777">32, 0, 32, 0</column>
-<column name="ref_tmp12_127_assign_1_reg_657">32, 0, 32, 0</column>
-<column name="ref_tmp12_127_assign_2_reg_687">32, 0, 32, 0</column>
-<column name="ref_tmp12_127_assign_3_reg_727">32, 0, 32, 0</column>
-<column name="ref_tmp12_127_assign_4_reg_647">32, 0, 32, 0</column>
-<column name="ref_tmp12_127_assign_6_reg_697">32, 0, 32, 0</column>
-<column name="ref_tmp12_127_assign_7_reg_737">32, 0, 32, 0</column>
-<column name="ref_tmp12_127_assign_8_reg_667">32, 0, 32, 0</column>
-<column name="ref_tmp12_127_assign_9_reg_677">32, 0, 32, 0</column>
-<column name="reg_124">32, 0, 32, 0</column>
-<column name="reg_132">32, 0, 32, 0</column>
-<column name="reg_140">32, 0, 32, 0</column>
-<column name="reg_147">32, 0, 32, 0</column>
+<column name="grp_operator_mul_fu_44_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_operator_mul_fu_52_ap_start_reg">1, 0, 1, 0</column>
+<column name="ref_tmp12_026_assign_10_reg_624">32, 0, 32, 0</column>
+<column name="ref_tmp12_026_assign_11_reg_664">32, 0, 32, 0</column>
+<column name="ref_tmp12_026_assign_12_reg_634">32, 0, 32, 0</column>
+<column name="ref_tmp12_026_assign_13_reg_674">32, 0, 32, 0</column>
+<column name="ref_tmp12_026_assign_14_reg_684">32, 0, 32, 0</column>
+<column name="ref_tmp12_026_assign_15_reg_694">32, 0, 32, 0</column>
+<column name="ref_tmp12_026_assign_1_reg_564">32, 0, 32, 0</column>
+<column name="ref_tmp12_026_assign_2_reg_604">32, 0, 32, 0</column>
+<column name="ref_tmp12_026_assign_3_reg_644">32, 0, 32, 0</column>
+<column name="ref_tmp12_026_assign_4_reg_554">32, 0, 32, 0</column>
+<column name="ref_tmp12_026_assign_5_reg_574">32, 0, 32, 0</column>
+<column name="ref_tmp12_026_assign_6_reg_614">32, 0, 32, 0</column>
+<column name="ref_tmp12_026_assign_7_reg_654">32, 0, 32, 0</column>
+<column name="ref_tmp12_026_assign_8_reg_584">32, 0, 32, 0</column>
+<column name="ref_tmp12_026_assign_9_reg_594">32, 0, 32, 0</column>
+<column name="ref_tmp12_026_assign_s_reg_544">32, 0, 32, 0</column>
+<column name="ref_tmp12_127_assign_10_reg_629">32, 0, 32, 0</column>
+<column name="ref_tmp12_127_assign_11_reg_669">32, 0, 32, 0</column>
+<column name="ref_tmp12_127_assign_12_reg_639">32, 0, 32, 0</column>
+<column name="ref_tmp12_127_assign_13_reg_679">32, 0, 32, 0</column>
+<column name="ref_tmp12_127_assign_14_reg_689">32, 0, 32, 0</column>
+<column name="ref_tmp12_127_assign_15_reg_699">32, 0, 32, 0</column>
+<column name="ref_tmp12_127_assign_1_reg_569">32, 0, 32, 0</column>
+<column name="ref_tmp12_127_assign_2_reg_609">32, 0, 32, 0</column>
+<column name="ref_tmp12_127_assign_3_reg_649">32, 0, 32, 0</column>
+<column name="ref_tmp12_127_assign_4_reg_559">32, 0, 32, 0</column>
+<column name="ref_tmp12_127_assign_5_reg_579">32, 0, 32, 0</column>
+<column name="ref_tmp12_127_assign_6_reg_619">32, 0, 32, 0</column>
+<column name="ref_tmp12_127_assign_7_reg_659">32, 0, 32, 0</column>
+<column name="ref_tmp12_127_assign_8_reg_589">32, 0, 32, 0</column>
+<column name="ref_tmp12_127_assign_9_reg_599">32, 0, 32, 0</column>
+<column name="ref_tmp12_127_assign_s_reg_549">32, 0, 32, 0</column>
+<column name="reg_130">32, 0, 32, 0</column>
+<column name="reg_138">32, 0, 32, 0</column>
+<column name="reg_146">32, 0, 32, 0</column>
 <column name="reg_154">32, 0, 32, 0</column>
 <column name="reg_162">32, 0, 32, 0</column>
 <column name="reg_170">32, 0, 32, 0</column>
 <column name="reg_178">32, 0, 32, 0</column>
-<column name="reg_186">32, 0, 32, 0</column>
-<column name="reg_194">32, 0, 32, 0</column>
+<column name="reg_184">32, 0, 32, 0</column>
+<column name="reg_190">32, 0, 32, 0</column>
+<column name="reg_196">32, 0, 32, 0</column>
 <column name="reg_202">32, 0, 32, 0</column>
 <column name="reg_208">32, 0, 32, 0</column>
 <column name="reg_214">32, 0, 32, 0</column>
-<column name="reg_221">32, 0, 32, 0</column>
-<column name="reg_228">32, 0, 32, 0</column>
-<column name="reg_236">32, 0, 32, 0</column>
+<column name="reg_219">32, 0, 32, 0</column>
+<column name="reg_224">32, 0, 32, 0</column>
+<column name="reg_229">32, 0, 32, 0</column>
+<column name="reg_234">32, 0, 32, 0</column>
+<column name="reg_239">32, 0, 32, 0</column>
 <column name="reg_244">32, 0, 32, 0</column>
-<column name="reg_251">32, 0, 32, 0</column>
-<column name="reg_258">32, 0, 32, 0</column>
-<column name="reg_265">32, 0, 32, 0</column>
-<column name="reg_272">32, 0, 32, 0</column>
-<column name="reg_279">32, 0, 32, 0</column>
+<column name="reg_250">32, 0, 32, 0</column>
+<column name="reg_256">32, 0, 32, 0</column>
+<column name="reg_261">32, 0, 32, 0</column>
+<column name="reg_266">32, 0, 32, 0</column>
+<column name="reg_271">32, 0, 32, 0</column>
+<column name="reg_276">32, 0, 32, 0</column>
+<column name="reg_281">32, 0, 32, 0</column>
 <column name="reg_286">32, 0, 32, 0</column>
-<column name="reg_294">32, 0, 32, 0</column>
-<column name="reg_302">32, 0, 32, 0</column>
-<column name="reg_307">32, 0, 32, 0</column>
-<column name="reg_312">32, 0, 32, 0</column>
-<column name="reg_317">32, 0, 32, 0</column>
-<column name="reg_322">32, 0, 32, 0</column>
-<column name="reg_327">32, 0, 32, 0</column>
-<column name="reg_332">32, 0, 32, 0</column>
-<column name="reg_337">32, 0, 32, 0</column>
-<column name="reg_342">32, 0, 32, 0</column>
-<column name="reg_348">32, 0, 32, 0</column>
-<column name="reg_354">32, 0, 32, 0</column>
-<column name="reg_359">32, 0, 32, 0</column>
-<column name="reg_364">32, 0, 32, 0</column>
-<column name="reg_369">32, 0, 32, 0</column>
-<column name="reg_374">32, 0, 32, 0</column>
-<column name="reg_379">32, 0, 32, 0</column>
-<column name="reg_384">32, 0, 32, 0</column>
-<column name="reg_389">32, 0, 32, 0</column>
-<column name="reg_394">32, 0, 32, 0</column>
-<column name="reg_399">32, 0, 32, 0</column>
-<column name="reg_404">32, 0, 32, 0</column>
-<column name="reg_409">32, 0, 32, 0</column>
-<column name="reg_414">32, 0, 32, 0</column>
-<column name="reg_419">32, 0, 32, 0</column>
-<column name="reg_424">32, 0, 32, 0</column>
-<column name="reg_429">32, 0, 32, 0</column>
-<column name="reg_434">32, 0, 32, 0</column>
-<column name="reg_439">32, 0, 32, 0</column>
-<column name="reg_444">32, 0, 32, 0</column>
-<column name="reg_449">32, 0, 32, 0</column>
+<column name="reg_291">32, 0, 32, 0</column>
+<column name="reg_296">32, 0, 32, 0</column>
+<column name="reg_301">32, 0, 32, 0</column>
+<column name="reg_306">32, 0, 32, 0</column>
+<column name="reg_311">32, 0, 32, 0</column>
+<column name="reg_316">32, 0, 32, 0</column>
+<column name="reg_321">32, 0, 32, 0</column>
+<column name="reg_326">32, 0, 32, 0</column>
+<column name="reg_331">32, 0, 32, 0</column>
+<column name="reg_336">32, 0, 32, 0</column>
+<column name="reg_341">32, 0, 32, 0</column>
+<column name="reg_346">32, 0, 32, 0</column>
+<column name="reg_351">32, 0, 32, 0</column>
 </table>
 </item>
 </section>

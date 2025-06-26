@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'operator_mul'
 ================================================================
-* Date:           Thu Jun 26 16:10:04 2025
+* Date:           Thu Jun 26 18:58:44 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+-----------+------------+
     |  Clock |  Target  | Estimated | Uncertainty|
     +--------+----------+-----------+------------+
-    |ap_clk  |  20.00 ns|  12.653 ns|     5.40 ns|
+    |ap_clk  |  40.00 ns|  21.072 ns|    10.80 ns|
     +--------+----------+-----------+------------+
 
 + Latency: 
@@ -29,7 +29,7 @@
     |  Latency (cycles) |   Latency (absolute)  |  Interval | Pipeline|
     |   min   |   max   |    min    |    max    | min | max |   Type  |
     +---------+---------+-----------+-----------+-----+-----+---------+
-    |        3|        3|  60.000 ns|  60.000 ns|    1|    1|      yes|
+    |        2|        2|  80.000 ns|  80.000 ns|    1|    1|      yes|
     +---------+---------+-----------+-----------+-----+-----+---------+
 
     + Detail: 
@@ -49,14 +49,14 @@
 |       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
 +-----------------+---------+------+--------+--------+-----+
 |DSP              |        -|     -|       -|       -|    -|
-|Expression       |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       0|       2|    -|
 |FIFO             |        -|     -|       -|       -|    -|
 |Instance         |        -|    16|     866|     928|    -|
 |Memory           |        -|     -|       -|       -|    -|
-|Multiplexer      |        -|     -|       0|      28|    -|
-|Register         |        -|     -|     321|       -|    -|
+|Multiplexer      |        -|     -|       -|       -|    -|
+|Register         |        -|     -|       3|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|    16|    1187|     956|    0|
+|Total            |        0|    16|     869|     930|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
@@ -88,36 +88,27 @@
     N/A
 
     * Expression: 
-    N/A
+    +---------------+----------+----+---+----+------------+------------+
+    | Variable Name | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +---------------+----------+----+---+----+------------+------------+
+    |ap_enable_pp0  |       xor|   0|  0|   2|           1|           2|
+    +---------------+----------+----+---+----+------------+------------+
+    |Total          |          |   0|  0|   2|           1|           2|
+    +---------------+----------+----+---+----+------------+------------+
 
     * Multiplexer: 
-    +-------------+----+-----------+-----+-----------+
-    |     Name    | LUT| Input Size| Bits| Total Bits|
-    +-------------+----+-----------+-----+-----------+
-    |ap_return_0  |  14|          3|   32|         96|
-    |ap_return_1  |  14|          3|   32|         96|
-    +-------------+----+-----------+-----+-----------+
-    |Total        |  28|          6|   64|        192|
-    +-------------+----+-----------+-----+-----------+
+    N/A
 
     * Register: 
-    +---------------------+----+----+-----+-----------+
-    |         Name        | FF | LUT| Bits| Const Bits|
-    +---------------------+----+----+-----+-----------+
-    |ap_ce_reg            |   1|   0|    1|          0|
-    |ap_return_0_int_reg  |  32|   0|   32|          0|
-    |ap_return_1_int_reg  |  32|   0|   32|          0|
-    |rhs_im_val_int_reg   |  32|   0|   32|          0|
-    |rhs_re_val_int_reg   |  32|   0|   32|          0|
-    |this_im_val_int_reg  |  32|   0|   32|          0|
-    |this_re_val_int_reg  |  32|   0|   32|          0|
-    |tmp1_reg_104         |  32|   0|   32|          0|
-    |tmp2_reg_109         |  32|   0|   32|          0|
-    |tmp3_reg_114         |  32|   0|   32|          0|
-    |tmp4_reg_119         |  32|   0|   32|          0|
-    +---------------------+----+----+-----+-----------+
-    |Total                | 321|   0|  321|          0|
-    +---------------------+----+----+-----+-----------+
+    +-------------------------+---+----+-----+-----------+
+    |           Name          | FF| LUT| Bits| Const Bits|
+    +-------------------------+---+----+-----+-----------+
+    |ap_CS_fsm                |  1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1  |  1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter2  |  1|   0|    1|          0|
+    +-------------------------+---+----+-----+-----------+
+    |Total                    |  3|   0|    3|          0|
+    +-------------------------+---+----+-----+-----------+
 
 
 
@@ -130,9 +121,13 @@
 +-------------+-----+-----+------------+--------------+--------------+
 |ap_clk       |   in|    1|  ap_ctrl_hs|     operator*|  return value|
 |ap_rst       |   in|    1|  ap_ctrl_hs|     operator*|  return value|
+|ap_start     |   in|    1|  ap_ctrl_hs|     operator*|  return value|
+|ap_done      |  out|    1|  ap_ctrl_hs|     operator*|  return value|
+|ap_idle      |  out|    1|  ap_ctrl_hs|     operator*|  return value|
+|ap_ready     |  out|    1|  ap_ctrl_hs|     operator*|  return value|
+|ap_ce        |   in|    1|  ap_ctrl_hs|     operator*|  return value|
 |ap_return_0  |  out|   32|  ap_ctrl_hs|     operator*|  return value|
 |ap_return_1  |  out|   32|  ap_ctrl_hs|     operator*|  return value|
-|ap_ce        |   in|    1|  ap_ctrl_hs|     operator*|  return value|
 |this_re_val  |   in|   32|     ap_none|   this_re_val|        scalar|
 |this_im_val  |   in|   32|     ap_none|   this_im_val|        scalar|
 |rhs_re_val   |   in|   32|     ap_none|    rhs_re_val|        scalar|

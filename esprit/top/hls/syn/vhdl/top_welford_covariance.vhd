@@ -72,10 +72,10 @@ architecture behav of top_welford_covariance is
     constant ap_const_lv64_0 : STD_LOGIC_VECTOR (63 downto 0) := "0000000000000000000000000000000000000000000000000000000000000000";
     constant ap_const_lv2_1 : STD_LOGIC_VECTOR (1 downto 0) := "01";
     constant ap_const_boolean_0 : BOOLEAN := false;
-    constant ap_const_lv8_0 : STD_LOGIC_VECTOR (7 downto 0) := "00000000";
+    constant ap_const_lv9_0 : STD_LOGIC_VECTOR (8 downto 0) := "000000000";
     constant ap_const_lv2_3 : STD_LOGIC_VECTOR (1 downto 0) := "11";
-    constant ap_const_lv8_B4 : STD_LOGIC_VECTOR (7 downto 0) := "10110100";
-    constant ap_const_lv8_1 : STD_LOGIC_VECTOR (7 downto 0) := "00000001";
+    constant ap_const_lv9_1F4 : STD_LOGIC_VECTOR (8 downto 0) := "111110100";
+    constant ap_const_lv9_1 : STD_LOGIC_VECTOR (8 downto 0) := "000000001";
     constant ap_const_lv5_0 : STD_LOGIC_VECTOR (4 downto 0) := "00000";
 
 attribute shreg_extract : string;
@@ -93,8 +93,8 @@ attribute shreg_extract : string;
     attribute fsm_encoding of ap_CS_fsm_state4 : signal is "none";
     signal icmp_ln7_fu_317_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal icmp_ln7_reg_369 : STD_LOGIC_VECTOR (0 downto 0);
-    signal m_1_fu_342_p2 : STD_LOGIC_VECTOR (7 downto 0);
-    signal m_1_reg_383 : STD_LOGIC_VECTOR (7 downto 0);
+    signal m_1_fu_342_p2 : STD_LOGIC_VECTOR (8 downto 0);
+    signal m_1_reg_383 : STD_LOGIC_VECTOR (8 downto 0);
     signal ap_CS_fsm_state8 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state8 : signal is "none";
     signal ap_CS_fsm_state9 : STD_LOGIC;
@@ -382,7 +382,7 @@ attribute shreg_extract : string;
     signal arrayinit_curidx11_fu_64 : STD_LOGIC_VECTOR (1 downto 0) := "00";
     signal add_ln7_fu_311_p2 : STD_LOGIC_VECTOR (1 downto 0);
     signal ap_block_state1 : BOOLEAN;
-    signal m_fu_100 : STD_LOGIC_VECTOR (7 downto 0) := "00000000";
+    signal m_fu_100 : STD_LOGIC_VECTOR (8 downto 0) := "000000000";
     signal X_re_we0_local : STD_LOGIC;
     signal X_re_ce0_local : STD_LOGIC;
     signal X_im_we0_local : STD_LOGIC;
@@ -800,7 +800,7 @@ attribute shreg_extract : string;
     end component;
 
 
-    component top_fdiv_32ns_32ns_32_6_no_dsp_1 IS
+    component top_fdiv_32ns_32ns_32_5_no_dsp_1 IS
     generic (
         ID : INTEGER;
         NUM_STAGE : INTEGER;
@@ -1354,10 +1354,10 @@ begin
         ce => grp_fu_410_ce,
         dout => grp_fu_410_p2);
 
-    fdiv_32ns_32ns_32_6_no_dsp_1_U64 : component top_fdiv_32ns_32ns_32_6_no_dsp_1
+    fdiv_32ns_32ns_32_5_no_dsp_1_U64 : component top_fdiv_32ns_32ns_32_5_no_dsp_1
     generic map (
         ID => 1,
-        NUM_STAGE => 6,
+        NUM_STAGE => 5,
         din0_WIDTH => 32,
         din1_WIDTH => 32,
         dout_WIDTH => 32)
@@ -1369,10 +1369,10 @@ begin
         ce => grp_fu_414_ce,
         dout => grp_fu_414_p2);
 
-    fdiv_32ns_32ns_32_6_no_dsp_1_U65 : component top_fdiv_32ns_32ns_32_6_no_dsp_1
+    fdiv_32ns_32ns_32_5_no_dsp_1_U65 : component top_fdiv_32ns_32ns_32_5_no_dsp_1
     generic map (
         ID => 1,
-        NUM_STAGE => 6,
+        NUM_STAGE => 5,
         din0_WIDTH => 32,
         din1_WIDTH => 32,
         dout_WIDTH => 32)
@@ -1607,7 +1607,7 @@ begin
     begin
         if (ap_clk'event and ap_clk = '1') then
             if (((icmp_ln7_reg_369 = ap_const_lv1_1) and (grp_welford_covariance_Pipeline_3_fu_232_ap_done = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state5))) then 
-                m_fu_100 <= ap_const_lv8_0;
+                m_fu_100 <= ap_const_lv9_0;
             elsif (((icmp_ln11_fu_336_p2 = ap_const_lv1_0) and (ap_const_logic_1 = ap_CS_fsm_state8))) then 
                 m_fu_100 <= m_1_fu_342_p2;
             end if; 
@@ -2486,7 +2486,7 @@ begin
     grp_welford_covariance_Pipeline_read_data_vector_fu_251_ap_start <= grp_welford_covariance_Pipeline_read_data_vector_fu_251_ap_start_reg;
     grp_welford_covariance_Pipeline_update_mean_fu_290_ap_start <= grp_welford_covariance_Pipeline_update_mean_fu_290_ap_start_reg;
     grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278_ap_start <= grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278_ap_start_reg;
-    icmp_ln11_fu_336_p2 <= "1" when (m_fu_100 = ap_const_lv8_B4) else "0";
+    icmp_ln11_fu_336_p2 <= "1" when (m_fu_100 = ap_const_lv9_1F4) else "0";
     icmp_ln7_fu_317_p2 <= "1" when (arrayinit_curidx11_fu_64 = ap_const_lv2_3) else "0";
 
     internal_ap_ready_assign_proc : process(grp_welford_covariance_Pipeline_output_row_output_col_fu_259_ap_done, ap_CS_fsm_state16)
@@ -2498,7 +2498,7 @@ begin
         end if; 
     end process;
 
-    m_1_fu_342_p2 <= std_logic_vector(unsigned(m_fu_100) + unsigned(ap_const_lv8_1));
+    m_1_fu_342_p2 <= std_logic_vector(unsigned(m_fu_100) + unsigned(ap_const_lv9_1));
     matrixRStrm_din <= grp_welford_covariance_Pipeline_output_row_output_col_fu_259_matrixRStrm_din;
 
     matrixRStrm_write_assign_proc : process(grp_welford_covariance_Pipeline_output_row_output_col_fu_259_matrixRStrm_write, ap_CS_fsm_state16)

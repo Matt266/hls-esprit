@@ -6191,12 +6191,22 @@ typename x_complex<T1>::MULT_RT operator*(const T1 &lhs, x_complex<T1> &rhs) {
 
 constexpr int N = 4;
 
+constexpr int num_snapshots = 500;
+constexpr int eigvec_iters = 180;
+
 struct top_axil_args{
     int num_snapshots;
     int vec_iterations;
 };
 
 void top(top_axil_args *args, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm);
+
+struct my_qrf_traits {
+    static const int ARCH = 1;
+    static const int CALC_ROT_II = 1;
+    static const int UPDATE_II = 4;
+    static const int UNROLL_FACTOR = 1;
+};
 # 4 "qr_iteration.cpp" 2
 
 # 1 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\\matrix_multiply.hpp" 1
@@ -54876,7 +54886,7 @@ void qr_iteration (int iters, hls::stream<hls::x_complex<float>> &matrixAStrm, h
 
     VITIS_LOOP_31_3: for(unsigned int i = 0; i < iters; i++){
         xf::solver::qrf
-            <false, N, N, hls::x_complex<float>, hls::x_complex<float>>
+            <false, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qrf_traits>
             (matrixTStrm, matrixQStrm, matrixRStrm);
 
 #pragma HLS PIPELINE

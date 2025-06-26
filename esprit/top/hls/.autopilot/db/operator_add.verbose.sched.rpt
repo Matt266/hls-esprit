@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'operator_add'
 ================================================================
-* Date:           Thu Jun 26 16:09:26 2025
+* Date:           Thu Jun 26 18:58:01 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+-----------+------------+
     |  Clock |  Target  | Estimated | Uncertainty|
     +--------+----------+-----------+------------+
-    |ap_clk  |  20.00 ns|  12.653 ns|     5.40 ns|
+    |ap_clk  |  40.00 ns|  12.653 ns|    10.80 ns|
     +--------+----------+-----------+------------+
 
 + Latency: 
@@ -29,7 +29,7 @@
     |  Latency (cycles) |   Latency (absolute)  |  Interval | Pipeline|
     |   min   |   max   |    min    |    max    | min | max |   Type  |
     +---------+---------+-----------+-----------+-----+-----+---------+
-    |        1|        1|  20.000 ns|  20.000 ns|    1|    1|      yes|
+    |        1|        1|  40.000 ns|  40.000 ns|    1|    1|      yes|
     +---------+---------+-----------+-----------+-----+-----+---------+
 
     + Detail: 
@@ -98,7 +98,7 @@ ST_2 : Operation 13 [1/1] (0.00ns)   --->   "%ret_ln205 = ret i64 %mrv_1" [C:/Xi
 ============================================================
 + Verbose Summary: Timing violations
 ============================================================
-Target clock period: 20.000ns, clock uncertainty: 5.400ns.
+Target clock period: 40.000ns, clock uncertainty: 10.800ns.
 
  <State 1>: 12.653ns
 The critical path consists of the following:

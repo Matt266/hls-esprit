@@ -6189,12 +6189,22 @@ typename x_complex<T1>::MULT_RT operator*(const T1 &lhs, x_complex<T1> &rhs) {
 
 constexpr int N = 4;
 
+constexpr int num_snapshots = 500;
+constexpr int eigvec_iters = 180;
+
 struct top_axil_args{
     int num_snapshots;
     int vec_iterations;
 };
 
 __attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm);
+
+struct my_qrf_traits {
+    static const int ARCH = 1;
+    static const int CALC_ROT_II = 1;
+    static const int UPDATE_II = 4;
+    static const int UNROLL_FACTOR = 1;
+};
 # 2 "top.cpp" 2
 
 # 1 "./welford_covariance.hpp" 1
@@ -6231,6 +6241,6 @@ __attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args, hls::stream<
  hls::stream<hls::x_complex<float>> matrixRStrm;
 #pragma HLS STREAM variable = matrixRStrm depth = 16
 
- welford_covariance(180, vectorXStrm, matrixRStrm);
-    qr_iteration(180, matrixRStrm, vectorEigvalsStrm);
+ welford_covariance(num_snapshots, vectorXStrm, matrixRStrm);
+    qr_iteration(eigvec_iters, matrixRStrm, vectorEigvalsStrm);
 }

@@ -30,7 +30,7 @@ void qr_iteration (int iters, hls::stream<hls::x_complex<float>> &matrixAStrm, h
 
     for(unsigned int i = 0; i < iters; i++){
         xf::solver::qrf
-            <false, N, N, hls::x_complex<float>, hls::x_complex<float>>
+            <false, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qrf_traits>
             (matrixTStrm, matrixQStrm, matrixRStrm);
 
         #pragma HLS PIPELINE

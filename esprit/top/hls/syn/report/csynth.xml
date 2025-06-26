@@ -7,27 +7,27 @@
         <ProductFamily>zynquplusRFSOC</ProductFamily>
         <Part>xczu48dr-ffvg1517-2-e</Part>
         <TopModelName>top</TopModelName>
-        <TargetClockPeriod>20.00</TargetClockPeriod>
-        <ClockUncertainty>5.40</ClockUncertainty>
+        <TargetClockPeriod>40.00</TargetClockPeriod>
+        <ClockUncertainty>10.80</ClockUncertainty>
         <FlowTarget>vivado</FlowTarget>
     </UserAssignments>
     <PerformanceEstimates>
         <PipelineType>dataflow</PipelineType>
         <SummaryOfTimingAnalysis>
             <unit>ns</unit>
-            <EstimatedClockPeriod>14.751</EstimatedClockPeriod>
+            <EstimatedClockPeriod>27.791</EstimatedClockPeriod>
         </SummaryOfTimingAnalysis>
         <SummaryOfOverallLatency>
             <unit>clock cycles</unit>
-            <Best-caseLatency>103195</Best-caseLatency>
-            <Average-caseLatency>103195</Average-caseLatency>
-            <Worst-caseLatency>103195</Worst-caseLatency>
-            <Best-caseRealTimeLatency>2.064 ms</Best-caseRealTimeLatency>
-            <Average-caseRealTimeLatency>2.064 ms</Average-caseRealTimeLatency>
-            <Worst-caseRealTimeLatency>2.064 ms</Worst-caseRealTimeLatency>
-            <DataflowPipelineThroughput>103183</DataflowPipelineThroughput>
-            <Interval-min>103183</Interval-min>
-            <Interval-max>103183</Interval-max>
+            <Best-caseLatency>45955</Best-caseLatency>
+            <Average-caseLatency>45955</Average-caseLatency>
+            <Worst-caseLatency>45955</Worst-caseLatency>
+            <Best-caseRealTimeLatency>1.838 ms</Best-caseRealTimeLatency>
+            <Average-caseRealTimeLatency>1.838 ms</Average-caseRealTimeLatency>
+            <Worst-caseRealTimeLatency>1.838 ms</Worst-caseRealTimeLatency>
+            <DataflowPipelineThroughput>45944</DataflowPipelineThroughput>
+            <Interval-min>45944</Interval-min>
+            <Interval-max>45944</Interval-max>
         </SummaryOfOverallLatency>
         <SummaryOfViolations>
             <IssueType>-</IssueType>
@@ -39,8 +39,8 @@
         <Resources>
             <BRAM_18K>0</BRAM_18K>
             <DSP>518</DSP>
-            <FF>63245</FF>
-            <LUT>53070</LUT>
+            <FF>54126</FF>
+            <LUT>51580</LUT>
             <URAM>0</URAM>
         </Resources>
         <AvailableResources>
@@ -416,7 +416,7 @@
                             <ModuleName>welford_covariance_Pipeline_update_variance_row_update_variance_col</ModuleName>
                             <IsCompInst>true</IsCompInst>
                             <ID>278</ID>
-                            <BindInstances>icmp_ln22_fu_286_p2 add_ln22_1_fu_292_p2 add_ln22_fu_304_p2 icmp_ln23_fu_310_p2 select_ln22_fu_316_p3 select_ln22_1_fu_324_p3 add_ln25_fu_364_p2 xor_ln345_fu_402_p2 fmul_32ns_32ns_32_2_max_dsp_1_U36 fmul_32ns_32ns_32_2_max_dsp_1_U37 fmul_32ns_32ns_32_2_max_dsp_1_U38 fmul_32ns_32ns_32_2_max_dsp_1_U39 fsub_32ns_32ns_32_2_full_dsp_1_U32 fadd_32ns_32ns_32_2_full_dsp_1_U33 fadd_32ns_32ns_32_2_full_dsp_1_U34 fadd_32ns_32ns_32_2_full_dsp_1_U35 add_ln23_fu_370_p2</BindInstances>
+                            <BindInstances>icmp_ln22_fu_298_p2 add_ln22_1_fu_304_p2 add_ln22_fu_316_p2 icmp_ln23_fu_322_p2 select_ln22_fu_328_p3 select_ln22_1_fu_336_p3 add_ln25_fu_376_p2 xor_ln345_fu_415_p2 fmul_32ns_32ns_32_2_max_dsp_1_U36 fmul_32ns_32ns_32_2_max_dsp_1_U37 fmul_32ns_32ns_32_2_max_dsp_1_U38 fmul_32ns_32ns_32_2_max_dsp_1_U39 fsub_32ns_32ns_32_2_full_dsp_1_U32 fadd_32ns_32ns_32_2_full_dsp_1_U33 fadd_32ns_32ns_32_2_full_dsp_1_U34 fadd_32ns_32ns_32_2_full_dsp_1_U35 add_ln23_fu_382_p2</BindInstances>
                         </Instance>
                         <Instance>
                             <InstName>grp_welford_covariance_Pipeline_update_mean_fu_290</InstName>
@@ -448,62 +448,62 @@
                             <ID>45</ID>
                             <InstancesList>
                                 <Instance>
-                                    <InstName>grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58</InstName>
-                                    <ModuleName>qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s</ModuleName>
+                                    <InstName>grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s_fu_58</InstName>
+                                    <ModuleName>qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s</ModuleName>
                                     <IsCompInst>true</IsCompInst>
                                     <ID>58</ID>
                                     <InstancesList>
                                         <Instance>
-                                            <InstName>grp_qrf_givens_float_s_fu_2318</InstName>
+                                            <InstName>grp_qrf_givens_float_s_fu_2316</InstName>
                                             <ModuleName>qrf_givens_float_s</ModuleName>
                                             <IsCompInst>true</IsCompInst>
-                                            <ID>2318</ID>
-                                            <BindInstances>icmp_ln200_fu_624_p2 icmp_ln200_1_fu_630_p2 or_ln200_fu_636_p2 icmp_ln200_2_fu_642_p2 icmp_ln200_3_fu_648_p2 or_ln200_1_fu_654_p2 and_ln200_fu_660_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U94 and_ln200_2_fu_666_p2 grp_fu_388_p2 grp_fu_394_p2 grp_fu_399_p2 and_ln200_3_fu_672_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U95 and_ln200_4_fu_678_p2 grp_fu_414_p2 grp_fu_420_p2 grp_fu_425_p2 and_ln200_5_fu_684_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U96 and_ln200_6_fu_690_p2 and_ln200_7_fu_696_p2 and_ln200_1_fu_702_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U97 and_ln205_fu_708_p2 and_ln205_2_fu_714_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U98 and_ln205_3_fu_720_p2 and_ln205_4_fu_726_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U99 and_ln205_5_fu_732_p2 and_ln205_6_fu_738_p2 and_ln205_1_fu_744_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U100 and_ln210_4_fu_750_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U101 and_ln210_5_fu_756_p2 and_ln210_6_fu_762_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U102 and_ln210_7_fu_768_p2 and_ln210_8_fu_774_p2 and_ln210_2_fu_780_p2 d3_2_fu_854_p3 largest_3_fu_906_p6 v_fu_864_p3 or_ln205_fu_870_p2 v_5_fu_874_p3 grp_fu_297_p0 xor_ln200_fu_889_p2 and_ln205_7_fu_894_p2 sparsemux_7_2_32_1_0_U105 icmp_ln222_2_fu_946_p2 icmp_ln222_3_fu_952_p2 or_ln222_1_fu_958_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U103 and_ln222_1_fu_964_p2 fdiv_32ns_32ns_32_6_no_dsp_1_U87 fdiv_32ns_32ns_32_6_no_dsp_1_U88 fdiv_32ns_32ns_32_6_no_dsp_1_U89 fmul_32ns_32ns_32_2_max_dsp_1_U83 fmul_32ns_32ns_32_2_max_dsp_1_U84 fmul_32ns_32ns_32_2_max_dsp_1_U85 fadd_32ns_32ns_32_2_full_dsp_1_U80 fadd_32ns_32ns_32_2_full_dsp_1_U81 fadd_32ns_32ns_32_2_full_dsp_1_U82 fsqrt_32ns_32ns_32_6_no_dsp_0_U104 fmul_32ns_32ns_32_2_max_dsp_1_U86 or_ln371_fu_786_p2 or_ln371_1_fu_792_p2 or_ln371_2_fu_798_p2 icmp_ln371_fu_804_p2 fdiv_32ns_32ns_32_6_no_dsp_1_U90 fdiv_32ns_32ns_32_6_no_dsp_1_U91 fdiv_32ns_32ns_32_6_no_dsp_1_U92 fdiv_32ns_32ns_32_6_no_dsp_1_U93 xor_ln345_fu_1049_p2 xor_ln345_4_fu_1084_p2 xor_ln260_fu_1119_p2 grp_fu_388_p2 grp_fu_394_p2 grp_fu_399_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U94 grp_fu_414_p2 grp_fu_420_p2 grp_fu_425_p2 and_ln210_1_fu_818_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U95 and_ln210_3_fu_824_p2 and_ln210_fu_830_p2 d3_1_fu_970_p3 largest_1_fu_976_p3 icmp_ln222_fu_1002_p2 icmp_ln222_1_fu_1008_p2 or_ln222_fu_1014_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U103 and_ln222_fu_1020_p2 fdiv_32ns_32ns_32_6_no_dsp_1_U87 fdiv_32ns_32ns_32_6_no_dsp_1_U88 fmul_32ns_32ns_32_2_max_dsp_1_U83 fmul_32ns_32ns_32_2_max_dsp_1_U84 fadd_32ns_32ns_32_2_full_dsp_1_U80 fadd_32ns_32ns_32_2_full_dsp_1_U81 fadd_32ns_32ns_32_2_full_dsp_1_U82 fsqrt_32ns_32ns_32_6_no_dsp_0_U104 fmul_32ns_32ns_32_2_max_dsp_1_U86 fcmp_32ns_32ns_1_1_no_dsp_0_U96 and_ln391_1_fu_836_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U97 and_ln392_fu_842_p2 and_ln391_fu_848_p2 fdiv_32ns_32ns_32_6_no_dsp_1_U90 fdiv_32ns_32ns_32_6_no_dsp_1_U91 xor_ln345_3_fu_1154_p2</BindInstances>
+                                            <ID>2316</ID>
+                                            <BindInstances>icmp_ln200_fu_634_p2 icmp_ln200_1_fu_640_p2 or_ln200_fu_646_p2 icmp_ln200_2_fu_652_p2 icmp_ln200_3_fu_658_p2 or_ln200_1_fu_664_p2 and_ln200_fu_670_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U94 and_ln200_2_fu_676_p2 grp_fu_404_p2 grp_fu_410_p2 grp_fu_415_p2 and_ln200_3_fu_682_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U95 and_ln200_4_fu_688_p2 grp_fu_430_p2 grp_fu_436_p2 grp_fu_441_p2 and_ln200_5_fu_694_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U96 and_ln200_6_fu_700_p2 and_ln200_7_fu_706_p2 and_ln200_1_fu_712_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U97 and_ln205_fu_718_p2 and_ln205_2_fu_724_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U98 and_ln205_3_fu_730_p2 and_ln205_4_fu_736_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U99 and_ln205_5_fu_742_p2 and_ln205_6_fu_748_p2 and_ln205_1_fu_754_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U100 and_ln210_4_fu_760_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U101 and_ln210_5_fu_766_p2 and_ln210_6_fu_772_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U102 and_ln210_7_fu_778_p2 and_ln210_8_fu_784_p2 and_ln210_2_fu_790_p2 d3_2_fu_796_p3 largest_3_fu_862_p6 v_fu_812_p3 or_ln205_fu_820_p2 v_5_fu_826_p3 d3_3_fu_834_p3 xor_ln200_fu_842_p2 and_ln205_7_fu_848_p2 sparsemux_7_2_32_1_0_U105 icmp_ln222_2_fu_901_p2 icmp_ln222_3_fu_907_p2 or_ln222_1_fu_913_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U103 and_ln222_1_fu_919_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U87 fdiv_32ns_32ns_32_5_no_dsp_1_U88 fdiv_32ns_32ns_32_5_no_dsp_1_U89 fmul_32ns_32ns_32_2_max_dsp_1_U83 fmul_32ns_32ns_32_2_max_dsp_1_U84 fmul_32ns_32ns_32_2_max_dsp_1_U85 fadd_32ns_32ns_32_2_full_dsp_1_U80 fadd_32ns_32ns_32_2_full_dsp_1_U81 fadd_32ns_32ns_32_2_full_dsp_1_U82 fsqrt_32ns_32ns_32_4_no_dsp_0_U104 fmul_32ns_32ns_32_2_max_dsp_1_U86 or_ln371_fu_925_p2 or_ln371_1_fu_931_p2 or_ln371_2_fu_937_p2 icmp_ln371_fu_943_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U90 fdiv_32ns_32ns_32_5_no_dsp_1_U91 fdiv_32ns_32ns_32_5_no_dsp_1_U92 fdiv_32ns_32ns_32_5_no_dsp_1_U93 xor_ln345_fu_1075_p2 xor_ln345_4_fu_1110_p2 xor_ln260_fu_1145_p2 grp_fu_404_p2 grp_fu_410_p2 grp_fu_415_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U94 grp_fu_430_p2 grp_fu_436_p2 grp_fu_441_p2 and_ln210_1_fu_957_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U95 and_ln210_3_fu_963_p2 and_ln210_fu_969_p2 d3_1_fu_975_p3 largest_1_fu_983_p3 icmp_ln222_fu_1010_p2 icmp_ln222_1_fu_1016_p2 or_ln222_fu_1022_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U96 and_ln222_fu_1028_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U87 fdiv_32ns_32ns_32_5_no_dsp_1_U88 fmul_32ns_32ns_32_2_max_dsp_1_U83 fmul_32ns_32ns_32_2_max_dsp_1_U84 fadd_32ns_32ns_32_2_full_dsp_1_U80 fadd_32ns_32ns_32_2_full_dsp_1_U81 fadd_32ns_32ns_32_2_full_dsp_1_U82 fsqrt_32ns_32ns_32_4_no_dsp_0_U104 fmul_32ns_32ns_32_2_max_dsp_1_U86 fcmp_32ns_32ns_1_1_no_dsp_0_U97 and_ln391_1_fu_1034_p2 fcmp_32ns_32ns_1_1_no_dsp_0_U98 and_ln392_fu_1040_p2 and_ln391_fu_1046_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U90 fdiv_32ns_32ns_32_5_no_dsp_1_U91 xor_ln345_3_fu_1180_p2</BindInstances>
                                         </Instance>
                                         <Instance>
-                                            <InstName>grp_qrf_mm_or_mag_x_complex_float_s_fu_2337</InstName>
+                                            <InstName>grp_qrf_mm_or_mag_x_complex_float_s_fu_2333</InstName>
                                             <ModuleName>qrf_mm_or_mag_x_complex_float_s</ModuleName>
                                             <IsCompInst>true</IsCompInst>
-                                            <ID>2337</ID>
-                                            <BindInstances>fmul_32ns_32ns_32_2_max_dsp_1_U126 fmul_32ns_32ns_32_2_max_dsp_1_U127 fmul_32ns_32ns_32_2_max_dsp_1_U128 fmul_32ns_32ns_32_2_max_dsp_1_U129 fsub_32ns_32ns_32_2_full_dsp_1_U114 fadd_32ns_32ns_32_2_full_dsp_1_U115 fmul_32ns_32ns_32_2_max_dsp_1_U130 fmul_32ns_32ns_32_2_max_dsp_1_U131 fmul_32ns_32ns_32_2_max_dsp_1_U132 fmul_32ns_32ns_32_2_max_dsp_1_U133 fsub_32ns_32ns_32_2_full_dsp_1_U116 fadd_32ns_32ns_32_2_full_dsp_1_U117 fadd_32ns_32ns_32_2_full_dsp_1_U122 fadd_32ns_32ns_32_2_full_dsp_1_U123 fmul_32ns_32ns_32_2_max_dsp_1_U134 fmul_32ns_32ns_32_2_max_dsp_1_U135 fmul_32ns_32ns_32_2_max_dsp_1_U136 fmul_32ns_32ns_32_2_max_dsp_1_U137 fsub_32ns_32ns_32_2_full_dsp_1_U118 fadd_32ns_32ns_32_2_full_dsp_1_U119 fmul_32ns_32ns_32_2_max_dsp_1_U138 fmul_32ns_32ns_32_2_max_dsp_1_U139 fmul_32ns_32ns_32_2_max_dsp_1_U140 fmul_32ns_32ns_32_2_max_dsp_1_U141 fsub_32ns_32ns_32_2_full_dsp_1_U120 fadd_32ns_32ns_32_2_full_dsp_1_U121 fadd_32ns_32ns_32_2_full_dsp_1_U124 fadd_32ns_32ns_32_2_full_dsp_1_U125 select_ln148_fu_288_p3 select_ln148_1_fu_294_p3 select_ln148_2_fu_299_p3 phi_ln156_fu_305_p3 phi_ln156_1_fu_312_p3 b_re_0_fu_319_p3 b_im_0_fu_326_p3</BindInstances>
+                                            <ID>2333</ID>
+                                            <BindInstances>fmul_32ns_32ns_32_2_max_dsp_1_U126 fmul_32ns_32ns_32_2_max_dsp_1_U127 fmul_32ns_32ns_32_2_max_dsp_1_U128 fmul_32ns_32ns_32_2_max_dsp_1_U129 fsub_32ns_32ns_32_2_full_dsp_1_U114 fadd_32ns_32ns_32_2_full_dsp_1_U115 fmul_32ns_32ns_32_2_max_dsp_1_U130 fmul_32ns_32ns_32_2_max_dsp_1_U131 fmul_32ns_32ns_32_2_max_dsp_1_U132 fmul_32ns_32ns_32_2_max_dsp_1_U133 fsub_32ns_32ns_32_2_full_dsp_1_U116 fadd_32ns_32ns_32_2_full_dsp_1_U117 fadd_32ns_32ns_32_2_full_dsp_1_U122 fadd_32ns_32ns_32_2_full_dsp_1_U123 fmul_32ns_32ns_32_2_max_dsp_1_U134 fmul_32ns_32ns_32_2_max_dsp_1_U135 fmul_32ns_32ns_32_2_max_dsp_1_U136 fmul_32ns_32ns_32_2_max_dsp_1_U137 fsub_32ns_32ns_32_2_full_dsp_1_U118 fadd_32ns_32ns_32_2_full_dsp_1_U119 fmul_32ns_32ns_32_2_max_dsp_1_U138 fmul_32ns_32ns_32_2_max_dsp_1_U139 fmul_32ns_32ns_32_2_max_dsp_1_U140 fmul_32ns_32ns_32_2_max_dsp_1_U141 fsub_32ns_32ns_32_2_full_dsp_1_U120 fadd_32ns_32ns_32_2_full_dsp_1_U121 fadd_32ns_32ns_32_2_full_dsp_1_U124 fadd_32ns_32ns_32_2_full_dsp_1_U125 select_ln148_fu_312_p3 select_ln148_1_fu_318_p3 select_ln148_2_fu_323_p3 phi_ln156_fu_329_p3 phi_ln156_1_fu_336_p3 b_re_0_fu_343_p3 b_im_0_fu_350_p3</BindInstances>
                                         </Instance>
                                         <Instance>
-                                            <InstName>grp_qrf_mm_or_mag_x_complex_float_s_fu_2359</InstName>
+                                            <InstName>grp_qrf_mm_or_mag_x_complex_float_s_fu_2355</InstName>
                                             <ModuleName>qrf_mm_or_mag_x_complex_float_s</ModuleName>
                                             <IsCompInst>true</IsCompInst>
-                                            <ID>2359</ID>
-                                            <BindInstances>fmul_32ns_32ns_32_2_max_dsp_1_U126 fmul_32ns_32ns_32_2_max_dsp_1_U127 fmul_32ns_32ns_32_2_max_dsp_1_U128 fmul_32ns_32ns_32_2_max_dsp_1_U129 fsub_32ns_32ns_32_2_full_dsp_1_U114 fadd_32ns_32ns_32_2_full_dsp_1_U115 fmul_32ns_32ns_32_2_max_dsp_1_U130 fmul_32ns_32ns_32_2_max_dsp_1_U131 fmul_32ns_32ns_32_2_max_dsp_1_U132 fmul_32ns_32ns_32_2_max_dsp_1_U133 fsub_32ns_32ns_32_2_full_dsp_1_U116 fadd_32ns_32ns_32_2_full_dsp_1_U117 fadd_32ns_32ns_32_2_full_dsp_1_U122 fadd_32ns_32ns_32_2_full_dsp_1_U123 fmul_32ns_32ns_32_2_max_dsp_1_U134 fmul_32ns_32ns_32_2_max_dsp_1_U135 fmul_32ns_32ns_32_2_max_dsp_1_U136 fmul_32ns_32ns_32_2_max_dsp_1_U137 fsub_32ns_32ns_32_2_full_dsp_1_U118 fadd_32ns_32ns_32_2_full_dsp_1_U119 fmul_32ns_32ns_32_2_max_dsp_1_U138 fmul_32ns_32ns_32_2_max_dsp_1_U139 fmul_32ns_32ns_32_2_max_dsp_1_U140 fmul_32ns_32ns_32_2_max_dsp_1_U141 fsub_32ns_32ns_32_2_full_dsp_1_U120 fadd_32ns_32ns_32_2_full_dsp_1_U121 fadd_32ns_32ns_32_2_full_dsp_1_U124 fadd_32ns_32ns_32_2_full_dsp_1_U125 select_ln148_fu_288_p3 select_ln148_1_fu_294_p3 select_ln148_2_fu_299_p3 phi_ln156_fu_305_p3 phi_ln156_1_fu_312_p3 b_re_0_fu_319_p3 b_im_0_fu_326_p3</BindInstances>
+                                            <ID>2355</ID>
+                                            <BindInstances>fmul_32ns_32ns_32_2_max_dsp_1_U126 fmul_32ns_32ns_32_2_max_dsp_1_U127 fmul_32ns_32ns_32_2_max_dsp_1_U128 fmul_32ns_32ns_32_2_max_dsp_1_U129 fsub_32ns_32ns_32_2_full_dsp_1_U114 fadd_32ns_32ns_32_2_full_dsp_1_U115 fmul_32ns_32ns_32_2_max_dsp_1_U130 fmul_32ns_32ns_32_2_max_dsp_1_U131 fmul_32ns_32ns_32_2_max_dsp_1_U132 fmul_32ns_32ns_32_2_max_dsp_1_U133 fsub_32ns_32ns_32_2_full_dsp_1_U116 fadd_32ns_32ns_32_2_full_dsp_1_U117 fadd_32ns_32ns_32_2_full_dsp_1_U122 fadd_32ns_32ns_32_2_full_dsp_1_U123 fmul_32ns_32ns_32_2_max_dsp_1_U134 fmul_32ns_32ns_32_2_max_dsp_1_U135 fmul_32ns_32ns_32_2_max_dsp_1_U136 fmul_32ns_32ns_32_2_max_dsp_1_U137 fsub_32ns_32ns_32_2_full_dsp_1_U118 fadd_32ns_32ns_32_2_full_dsp_1_U119 fmul_32ns_32ns_32_2_max_dsp_1_U138 fmul_32ns_32ns_32_2_max_dsp_1_U139 fmul_32ns_32ns_32_2_max_dsp_1_U140 fmul_32ns_32ns_32_2_max_dsp_1_U141 fsub_32ns_32ns_32_2_full_dsp_1_U120 fadd_32ns_32ns_32_2_full_dsp_1_U121 fadd_32ns_32ns_32_2_full_dsp_1_U124 fadd_32ns_32ns_32_2_full_dsp_1_U125 select_ln148_fu_312_p3 select_ln148_1_fu_318_p3 select_ln148_2_fu_323_p3 phi_ln156_fu_329_p3 phi_ln156_1_fu_336_p3 b_re_0_fu_343_p3 b_im_0_fu_350_p3</BindInstances>
                                         </Instance>
                                         <Instance>
-                                            <InstName>grp_qrf_mm_x_complex_float_s_fu_2389</InstName>
+                                            <InstName>grp_qrf_mm_x_complex_float_s_fu_2387</InstName>
                                             <ModuleName>qrf_mm_x_complex_float_s</ModuleName>
                                             <IsCompInst>true</IsCompInst>
-                                            <ID>2389</ID>
+                                            <ID>2387</ID>
                                             <BindInstances>fmul_32ns_32ns_32_2_max_dsp_1_U171 fmul_32ns_32ns_32_2_max_dsp_1_U172 fmul_32ns_32ns_32_2_max_dsp_1_U173 fmul_32ns_32ns_32_2_max_dsp_1_U174 fsub_32ns_32ns_32_2_full_dsp_1_U159 fadd_32ns_32ns_32_2_full_dsp_1_U160 fmul_32ns_32ns_32_2_max_dsp_1_U175 fmul_32ns_32ns_32_2_max_dsp_1_U176 fmul_32ns_32ns_32_2_max_dsp_1_U177 fmul_32ns_32ns_32_2_max_dsp_1_U178 fsub_32ns_32ns_32_2_full_dsp_1_U161 fadd_32ns_32ns_32_2_full_dsp_1_U162 fadd_32ns_32ns_32_2_full_dsp_1_U167 fadd_32ns_32ns_32_2_full_dsp_1_U168 fmul_32ns_32ns_32_2_max_dsp_1_U179 fmul_32ns_32ns_32_2_max_dsp_1_U180 fmul_32ns_32ns_32_2_max_dsp_1_U181 fmul_32ns_32ns_32_2_max_dsp_1_U182 fsub_32ns_32ns_32_2_full_dsp_1_U163 fadd_32ns_32ns_32_2_full_dsp_1_U164 fmul_32ns_32ns_32_2_max_dsp_1_U183 fmul_32ns_32ns_32_2_max_dsp_1_U184 fmul_32ns_32ns_32_2_max_dsp_1_U185 fmul_32ns_32ns_32_2_max_dsp_1_U186 fsub_32ns_32ns_32_2_full_dsp_1_U165 fadd_32ns_32ns_32_2_full_dsp_1_U166 fadd_32ns_32ns_32_2_full_dsp_1_U169 fadd_32ns_32ns_32_2_full_dsp_1_U170</BindInstances>
                                         </Instance>
                                         <Instance>
-                                            <InstName>grp_qrf_mm_x_complex_float_s_fu_2405</InstName>
+                                            <InstName>grp_qrf_mm_x_complex_float_s_fu_2403</InstName>
                                             <ModuleName>qrf_mm_x_complex_float_s</ModuleName>
                                             <IsCompInst>true</IsCompInst>
-                                            <ID>2405</ID>
+                                            <ID>2403</ID>
                                             <BindInstances>fmul_32ns_32ns_32_2_max_dsp_1_U171 fmul_32ns_32ns_32_2_max_dsp_1_U172 fmul_32ns_32ns_32_2_max_dsp_1_U173 fmul_32ns_32ns_32_2_max_dsp_1_U174 fsub_32ns_32ns_32_2_full_dsp_1_U159 fadd_32ns_32ns_32_2_full_dsp_1_U160 fmul_32ns_32ns_32_2_max_dsp_1_U175 fmul_32ns_32ns_32_2_max_dsp_1_U176 fmul_32ns_32ns_32_2_max_dsp_1_U177 fmul_32ns_32ns_32_2_max_dsp_1_U178 fsub_32ns_32ns_32_2_full_dsp_1_U161 fadd_32ns_32ns_32_2_full_dsp_1_U162 fadd_32ns_32ns_32_2_full_dsp_1_U167 fadd_32ns_32ns_32_2_full_dsp_1_U168 fmul_32ns_32ns_32_2_max_dsp_1_U179 fmul_32ns_32ns_32_2_max_dsp_1_U180 fmul_32ns_32ns_32_2_max_dsp_1_U181 fmul_32ns_32ns_32_2_max_dsp_1_U182 fsub_32ns_32ns_32_2_full_dsp_1_U163 fadd_32ns_32ns_32_2_full_dsp_1_U164 fmul_32ns_32ns_32_2_max_dsp_1_U183 fmul_32ns_32ns_32_2_max_dsp_1_U184 fmul_32ns_32ns_32_2_max_dsp_1_U185 fmul_32ns_32ns_32_2_max_dsp_1_U186 fsub_32ns_32ns_32_2_full_dsp_1_U165 fadd_32ns_32ns_32_2_full_dsp_1_U166 fadd_32ns_32ns_32_2_full_dsp_1_U169 fadd_32ns_32ns_32_2_full_dsp_1_U170</BindInstances>
                                         </Instance>
                                         <Instance>
-                                            <InstName>grp_qrf_mm_x_complex_float_s_fu_2421</InstName>
+                                            <InstName>grp_qrf_mm_x_complex_float_s_fu_2419</InstName>
                                             <ModuleName>qrf_mm_x_complex_float_s</ModuleName>
                                             <IsCompInst>true</IsCompInst>
-                                            <ID>2421</ID>
+                                            <ID>2419</ID>
                                             <BindInstances>fmul_32ns_32ns_32_2_max_dsp_1_U171 fmul_32ns_32ns_32_2_max_dsp_1_U172 fmul_32ns_32ns_32_2_max_dsp_1_U173 fmul_32ns_32ns_32_2_max_dsp_1_U174 fsub_32ns_32ns_32_2_full_dsp_1_U159 fadd_32ns_32ns_32_2_full_dsp_1_U160 fmul_32ns_32ns_32_2_max_dsp_1_U175 fmul_32ns_32ns_32_2_max_dsp_1_U176 fmul_32ns_32ns_32_2_max_dsp_1_U177 fmul_32ns_32ns_32_2_max_dsp_1_U178 fsub_32ns_32ns_32_2_full_dsp_1_U161 fadd_32ns_32ns_32_2_full_dsp_1_U162 fadd_32ns_32ns_32_2_full_dsp_1_U167 fadd_32ns_32ns_32_2_full_dsp_1_U168 fmul_32ns_32ns_32_2_max_dsp_1_U179 fmul_32ns_32ns_32_2_max_dsp_1_U180 fmul_32ns_32ns_32_2_max_dsp_1_U181 fmul_32ns_32ns_32_2_max_dsp_1_U182 fsub_32ns_32ns_32_2_full_dsp_1_U163 fadd_32ns_32ns_32_2_full_dsp_1_U164 fmul_32ns_32ns_32_2_max_dsp_1_U183 fmul_32ns_32ns_32_2_max_dsp_1_U184 fmul_32ns_32ns_32_2_max_dsp_1_U185 fmul_32ns_32ns_32_2_max_dsp_1_U186 fsub_32ns_32ns_32_2_full_dsp_1_U165 fadd_32ns_32ns_32_2_full_dsp_1_U166 fadd_32ns_32ns_32_2_full_dsp_1_U169 fadd_32ns_32ns_32_2_full_dsp_1_U170</BindInstances>
                                         </Instance>
                                         <Instance>
-                                            <InstName>grp_qrf_mm_x_complex_float_s_fu_2437</InstName>
+                                            <InstName>grp_qrf_mm_x_complex_float_s_fu_2435</InstName>
                                             <ModuleName>qrf_mm_x_complex_float_s</ModuleName>
                                             <IsCompInst>true</IsCompInst>
-                                            <ID>2437</ID>
+                                            <ID>2435</ID>
                                             <BindInstances>fmul_32ns_32ns_32_2_max_dsp_1_U171 fmul_32ns_32ns_32_2_max_dsp_1_U172 fmul_32ns_32ns_32_2_max_dsp_1_U173 fmul_32ns_32ns_32_2_max_dsp_1_U174 fsub_32ns_32ns_32_2_full_dsp_1_U159 fadd_32ns_32ns_32_2_full_dsp_1_U160 fmul_32ns_32ns_32_2_max_dsp_1_U175 fmul_32ns_32ns_32_2_max_dsp_1_U176 fmul_32ns_32ns_32_2_max_dsp_1_U177 fmul_32ns_32ns_32_2_max_dsp_1_U178 fsub_32ns_32ns_32_2_full_dsp_1_U161 fadd_32ns_32ns_32_2_full_dsp_1_U162 fadd_32ns_32ns_32_2_full_dsp_1_U167 fadd_32ns_32ns_32_2_full_dsp_1_U168 fmul_32ns_32ns_32_2_max_dsp_1_U179 fmul_32ns_32ns_32_2_max_dsp_1_U180 fmul_32ns_32ns_32_2_max_dsp_1_U181 fmul_32ns_32ns_32_2_max_dsp_1_U182 fsub_32ns_32ns_32_2_full_dsp_1_U163 fadd_32ns_32ns_32_2_full_dsp_1_U164 fmul_32ns_32ns_32_2_max_dsp_1_U183 fmul_32ns_32ns_32_2_max_dsp_1_U184 fmul_32ns_32ns_32_2_max_dsp_1_U185 fmul_32ns_32ns_32_2_max_dsp_1_U186 fsub_32ns_32ns_32_2_full_dsp_1_U165 fadd_32ns_32ns_32_2_full_dsp_1_U166 fadd_32ns_32ns_32_2_full_dsp_1_U169 fadd_32ns_32ns_32_2_full_dsp_1_U170</BindInstances>
                                         </Instance>
                                     </InstancesList>
-                                    <BindInstances>to_rot_fifo_U to_rot_1_fifo_U to_rot_2_fifo_U rotations_0_fifo_U rotations_1_fifo_U rotations_2_fifo_U rotations_3_fifo_U rotations_4_fifo_U q_i_re_U q_i_im_U r_i_re_U r_i_im_U grp_fu_2467_p2 grp_fu_2473_p2 grp_fu_2479_p2 grp_fu_2485_p2 grp_fu_2467_p2 grp_fu_2473_p2 grp_fu_2479_p2 grp_fu_2485_p2 grp_fu_2467_p2 grp_fu_2473_p2 grp_fu_2479_p2 grp_fu_2485_p2 grp_fu_2467_p2 grp_fu_2473_p2 grp_fu_2479_p2 grp_fu_2485_p2 grp_fu_2467_p2 grp_fu_2473_p2 grp_fu_2479_p2 grp_fu_2485_p2 grp_fu_2467_p2 grp_fu_2473_p2 grp_fu_2479_p2 grp_fu_2485_p2 grp_fu_2467_p2 grp_fu_2473_p2 grp_fu_2479_p2 grp_fu_2485_p2 xor_ln345_fu_5544_p2 xor_ln345_5_fu_5598_p2 xor_ln345_6_fu_5652_p2 xor_ln345_7_fu_5706_p2 xor_ln345_8_fu_5759_p2 xor_ln345_9_fu_5812_p2 xor_ln345_10_fu_5866_p2 xor_ln345_11_fu_5919_p2 xor_ln345_12_fu_5972_p2 xor_ln345_13_fu_6026_p2 xor_ln345_14_fu_6079_p2 xor_ln345_15_fu_6132_p2 xor_ln345_16_fu_6186_p2 xor_ln345_17_fu_6240_p2 xor_ln345_18_fu_6294_p2 xor_ln345_19_fu_6348_p2</BindInstances>
+                                    <BindInstances>to_rot_fifo_U to_rot_1_fifo_U to_rot_2_fifo_U rotations_0_fifo_U rotations_1_fifo_U rotations_2_fifo_U rotations_3_fifo_U rotations_4_fifo_U q_i_re_U q_i_im_U r_i_re_U r_i_im_U grp_fu_2467_p2 grp_fu_2473_p2 grp_fu_2479_p2 grp_fu_2485_p2 grp_fu_2467_p2 grp_fu_2473_p2 grp_fu_2479_p2 grp_fu_2485_p2 grp_fu_2467_p2 grp_fu_2473_p2 grp_fu_2479_p2 grp_fu_2485_p2 grp_fu_2467_p2 grp_fu_2473_p2 grp_fu_2479_p2 grp_fu_2485_p2 grp_fu_2467_p2 grp_fu_2473_p2 grp_fu_2479_p2 grp_fu_2485_p2 grp_fu_2467_p2 grp_fu_2473_p2 grp_fu_2479_p2 grp_fu_2485_p2 grp_fu_2467_p2 grp_fu_2473_p2 grp_fu_2479_p2 grp_fu_2485_p2 xor_ln345_fu_5494_p2 xor_ln345_5_fu_5548_p2 xor_ln345_6_fu_5602_p2 xor_ln345_7_fu_5656_p2 xor_ln345_8_fu_5709_p2 xor_ln345_9_fu_5762_p2 xor_ln345_10_fu_5816_p2 xor_ln345_11_fu_5869_p2 xor_ln345_12_fu_5922_p2 xor_ln345_13_fu_5976_p2 xor_ln345_14_fu_6029_p2 xor_ln345_15_fu_6082_p2 xor_ln345_16_fu_6136_p2 xor_ln345_17_fu_6190_p2 xor_ln345_18_fu_6244_p2 xor_ln345_19_fu_6298_p2</BindInstances>
                                 </Instance>
                                 <Instance>
                                     <InstName>grp_matrixMultiply_fu_66</InstName>
@@ -581,27 +581,27 @@
             </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
                     <EstimatedClockPeriod>1.402</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
                     <Best-caseLatency>4</Best-caseLatency>
                     <Average-caseLatency>4</Average-caseLatency>
                     <Worst-caseLatency>4</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>80.000 ns</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>80.000 ns</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>80.000 ns</Worst-caseRealTimeLatency>
+                    <Best-caseRealTimeLatency>0.160 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.160 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.160 us</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>3</PipelineInitiationInterval>
                     <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfLoopLatency>
                     <Loop1>
                         <Name>Loop 1</Name>
-                        <Slack>14.60</Slack>
+                        <Slack>29.20</Slack>
                         <TripCount>3</TripCount>
                         <Latency>2</Latency>
-                        <AbsoluteTimeLatency>40.000 ns</AbsoluteTimeLatency>
+                        <AbsoluteTimeLatency>80.000 ns</AbsoluteTimeLatency>
                         <PipelineII>1</PipelineII>
                         <PipelineDepth>1</PipelineDepth>
                         <PipelineType>yes</PipelineType>
@@ -653,27 +653,27 @@
             </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
                     <EstimatedClockPeriod>1.402</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
                     <Best-caseLatency>4</Best-caseLatency>
                     <Average-caseLatency>4</Average-caseLatency>
                     <Worst-caseLatency>4</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>80.000 ns</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>80.000 ns</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>80.000 ns</Worst-caseRealTimeLatency>
+                    <Best-caseRealTimeLatency>0.160 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.160 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.160 us</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>3</PipelineInitiationInterval>
                     <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfLoopLatency>
                     <Loop1>
                         <Name>Loop 1</Name>
-                        <Slack>14.60</Slack>
+                        <Slack>29.20</Slack>
                         <TripCount>3</TripCount>
                         <Latency>2</Latency>
-                        <AbsoluteTimeLatency>40.000 ns</AbsoluteTimeLatency>
+                        <AbsoluteTimeLatency>80.000 ns</AbsoluteTimeLatency>
                         <PipelineII>1</PipelineII>
                         <PipelineDepth>1</PipelineDepth>
                         <PipelineType>yes</PipelineType>
@@ -725,27 +725,27 @@
             </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
                     <EstimatedClockPeriod>1.402</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
                     <Best-caseLatency>5</Best-caseLatency>
                     <Average-caseLatency>5</Average-caseLatency>
                     <Worst-caseLatency>5</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>0.100 us</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>0.100 us</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>0.100 us</Worst-caseRealTimeLatency>
+                    <Best-caseRealTimeLatency>0.200 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.200 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.200 us</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>4</PipelineInitiationInterval>
                     <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfLoopLatency>
                     <Loop1>
                         <Name>Loop 1</Name>
-                        <Slack>14.60</Slack>
+                        <Slack>29.20</Slack>
                         <TripCount>4</TripCount>
                         <Latency>3</Latency>
-                        <AbsoluteTimeLatency>60.000 ns</AbsoluteTimeLatency>
+                        <AbsoluteTimeLatency>0.120 us</AbsoluteTimeLatency>
                         <PipelineII>1</PipelineII>
                         <PipelineDepth>1</PipelineDepth>
                         <PipelineType>yes</PipelineType>
@@ -797,27 +797,27 @@
             </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
                     <EstimatedClockPeriod>1.402</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
                     <Best-caseLatency>4</Best-caseLatency>
                     <Average-caseLatency>4</Average-caseLatency>
                     <Worst-caseLatency>4</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>80.000 ns</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>80.000 ns</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>80.000 ns</Worst-caseRealTimeLatency>
+                    <Best-caseRealTimeLatency>0.160 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.160 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.160 us</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>3</PipelineInitiationInterval>
                     <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfLoopLatency>
                     <Loop1>
                         <Name>Loop 1</Name>
-                        <Slack>14.60</Slack>
+                        <Slack>29.20</Slack>
                         <TripCount>3</TripCount>
                         <Latency>2</Latency>
-                        <AbsoluteTimeLatency>40.000 ns</AbsoluteTimeLatency>
+                        <AbsoluteTimeLatency>80.000 ns</AbsoluteTimeLatency>
                         <PipelineII>1</PipelineII>
                         <PipelineDepth>1</PipelineDepth>
                         <PipelineType>yes</PipelineType>
@@ -869,27 +869,27 @@
             </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
                     <EstimatedClockPeriod>1.402</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
                     <Best-caseLatency>4</Best-caseLatency>
                     <Average-caseLatency>4</Average-caseLatency>
                     <Worst-caseLatency>4</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>80.000 ns</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>80.000 ns</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>80.000 ns</Worst-caseRealTimeLatency>
+                    <Best-caseRealTimeLatency>0.160 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.160 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.160 us</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>3</PipelineInitiationInterval>
                     <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfLoopLatency>
                     <Loop1>
                         <Name>Loop 1</Name>
-                        <Slack>14.60</Slack>
+                        <Slack>29.20</Slack>
                         <TripCount>3</TripCount>
                         <Latency>2</Latency>
-                        <AbsoluteTimeLatency>40.000 ns</AbsoluteTimeLatency>
+                        <AbsoluteTimeLatency>80.000 ns</AbsoluteTimeLatency>
                         <PipelineII>1</PipelineII>
                         <PipelineDepth>1</PipelineDepth>
                         <PipelineType>yes</PipelineType>
@@ -941,27 +941,27 @@
             </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
                     <EstimatedClockPeriod>2.313</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
                     <Best-caseLatency>6</Best-caseLatency>
                     <Average-caseLatency>6</Average-caseLatency>
                     <Worst-caseLatency>6</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>0.120 us</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>0.120 us</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>0.120 us</Worst-caseRealTimeLatency>
+                    <Best-caseRealTimeLatency>0.240 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.240 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.240 us</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>5</PipelineInitiationInterval>
                     <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfLoopLatency>
                     <read_data_vector>
                         <Name>read_data_vector</Name>
-                        <Slack>14.60</Slack>
+                        <Slack>29.20</Slack>
                         <TripCount>4</TripCount>
                         <Latency>4</Latency>
-                        <AbsoluteTimeLatency>80.000 ns</AbsoluteTimeLatency>
+                        <AbsoluteTimeLatency>0.160 us</AbsoluteTimeLatency>
                         <PipelineII>1</PipelineII>
                         <PipelineDepth>2</PipelineDepth>
                         <PipelineType>yes</PipelineType>
@@ -1013,29 +1013,29 @@
             </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
-                    <EstimatedClockPeriod>13.330</EstimatedClockPeriod>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
+                    <EstimatedClockPeriod>17.621</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
-                    <Best-caseLatency>15</Best-caseLatency>
-                    <Average-caseLatency>15</Average-caseLatency>
-                    <Worst-caseLatency>15</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>0.300 us</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>0.300 us</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>0.300 us</Worst-caseRealTimeLatency>
+                    <Best-caseLatency>14</Best-caseLatency>
+                    <Average-caseLatency>14</Average-caseLatency>
+                    <Worst-caseLatency>14</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>0.560 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.560 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.560 us</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>5</PipelineInitiationInterval>
                     <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfLoopLatency>
                     <calc_mean_next>
                         <Name>calc_mean_next</Name>
-                        <Slack>14.60</Slack>
+                        <Slack>29.20</Slack>
                         <TripCount>4</TripCount>
-                        <Latency>13</Latency>
-                        <AbsoluteTimeLatency>0.260 us</AbsoluteTimeLatency>
+                        <Latency>12</Latency>
+                        <AbsoluteTimeLatency>0.480 us</AbsoluteTimeLatency>
                         <PipelineII>1</PipelineII>
-                        <PipelineDepth>11</PipelineDepth>
+                        <PipelineDepth>10</PipelineDepth>
                         <PipelineType>yes</PipelineType>
                         <InstanceList/>
                     </calc_mean_next>
@@ -1056,7 +1056,7 @@
             </PerformanceEstimates>
             <AreaEstimates>
                 <Resources>
-                    <FF>411</FF>
+                    <FF>409</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
                     <UTIL_FF>~0</UTIL_FF>
                     <LUT>156</LUT>
@@ -1085,29 +1085,29 @@
             </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
-                    <EstimatedClockPeriod>13.330</EstimatedClockPeriod>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
+                    <EstimatedClockPeriod>25.306</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
-                    <Best-caseLatency>25</Best-caseLatency>
-                    <Average-caseLatency>25</Average-caseLatency>
-                    <Worst-caseLatency>25</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>0.500 us</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>0.500 us</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>0.500 us</Worst-caseRealTimeLatency>
+                    <Best-caseLatency>22</Best-caseLatency>
+                    <Average-caseLatency>22</Average-caseLatency>
+                    <Worst-caseLatency>22</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>0.880 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.880 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.880 us</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>17</PipelineInitiationInterval>
                     <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfLoopLatency>
                     <update_variance_row_update_variance_col>
                         <Name>update_variance_row_update_variance_col</Name>
-                        <Slack>14.60</Slack>
+                        <Slack>29.20</Slack>
                         <TripCount>16</TripCount>
-                        <Latency>23</Latency>
-                        <AbsoluteTimeLatency>0.460 us</AbsoluteTimeLatency>
+                        <Latency>20</Latency>
+                        <AbsoluteTimeLatency>0.800 us</AbsoluteTimeLatency>
                         <PipelineII>1</PipelineII>
-                        <PipelineDepth>9</PipelineDepth>
+                        <PipelineDepth>6</PipelineDepth>
                         <PipelineType>yes</PipelineType>
                         <InstanceList/>
                     </update_variance_row_update_variance_col>
@@ -1131,7 +1131,7 @@
                     <DSP>20</DSP>
                     <AVAIL_DSP>4272</AVAIL_DSP>
                     <UTIL_DSP>~0</UTIL_DSP>
-                    <FF>1652</FF>
+                    <FF>1326</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
                     <UTIL_FF>~0</UTIL_FF>
                     <LUT>1499</LUT>
@@ -1146,14 +1146,14 @@
                 </Resources>
             </AreaEstimates>
             <BindNodes>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln22_fu_286_p2" SOURCE="welford_covariance.cpp:22" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln22" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln22_1_fu_292_p2" SOURCE="welford_covariance.cpp:22" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln22_1" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln22_fu_304_p2" SOURCE="welford_covariance.cpp:22" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln22" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln23_fu_310_p2" SOURCE="welford_covariance.cpp:23" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln23" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="select" PRAGMA="" RTLNAME="select_ln22_fu_316_p3" SOURCE="welford_covariance.cpp:22" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln22" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="select" PRAGMA="" RTLNAME="select_ln22_1_fu_324_p3" SOURCE="welford_covariance.cpp:22" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln22_1" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln25_fu_364_p2" SOURCE="welford_covariance.cpp:25" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln25" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_fu_402_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln22_fu_298_p2" SOURCE="welford_covariance.cpp:22" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln22" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln22_1_fu_304_p2" SOURCE="welford_covariance.cpp:22" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln22_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln22_fu_316_p2" SOURCE="welford_covariance.cpp:22" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln22" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln23_fu_322_p2" SOURCE="welford_covariance.cpp:23" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln23" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="select" PRAGMA="" RTLNAME="select_ln22_fu_328_p3" SOURCE="welford_covariance.cpp:22" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln22" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="select" PRAGMA="" RTLNAME="select_ln22_1_fu_336_p3" SOURCE="welford_covariance.cpp:22" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln22_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln25_fu_376_p2" SOURCE="welford_covariance.cpp:25" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln25" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_fu_415_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="update_variance_row_update_variance_col" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U36" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:99" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp1" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="update_variance_row_update_variance_col" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U37" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:100" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp2" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="update_variance_row_update_variance_col" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U38" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:101" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp3" VISIBLE="true"/>
@@ -1162,7 +1162,7 @@
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="update_variance_row_update_variance_col" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U33" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:103" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp5_im" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="update_variance_row_update_variance_col" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U34" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp2_re_7" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="update_variance_row_update_variance_col" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U35" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp2_im_7" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln23_fu_370_p2" SOURCE="welford_covariance.cpp:23" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln23" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln23_fu_382_p2" SOURCE="welford_covariance.cpp:23" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln23" VISIBLE="true"/>
             </BindNodes>
         </Module>
         <Module>
@@ -1172,27 +1172,27 @@
             </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
                     <EstimatedClockPeriod>1.527</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
                     <Best-caseLatency>6</Best-caseLatency>
                     <Average-caseLatency>6</Average-caseLatency>
                     <Worst-caseLatency>6</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>0.120 us</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>0.120 us</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>0.120 us</Worst-caseRealTimeLatency>
+                    <Best-caseRealTimeLatency>0.240 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.240 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.240 us</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>5</PipelineInitiationInterval>
                     <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfLoopLatency>
                     <update_mean>
                         <Name>update_mean</Name>
-                        <Slack>14.60</Slack>
+                        <Slack>29.20</Slack>
                         <TripCount>4</TripCount>
                         <Latency>4</Latency>
-                        <AbsoluteTimeLatency>80.000 ns</AbsoluteTimeLatency>
+                        <AbsoluteTimeLatency>0.160 us</AbsoluteTimeLatency>
                         <PipelineII>1</PipelineII>
                         <PipelineDepth>2</PipelineDepth>
                         <PipelineType>yes</PipelineType>
@@ -1244,29 +1244,29 @@
             </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
-                    <EstimatedClockPeriod>14.048</EstimatedClockPeriod>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
+                    <EstimatedClockPeriod>19.665</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
-                    <Best-caseLatency>23</Best-caseLatency>
-                    <Average-caseLatency>23</Average-caseLatency>
-                    <Worst-caseLatency>23</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>0.460 us</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>0.460 us</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>0.460 us</Worst-caseRealTimeLatency>
+                    <Best-caseLatency>22</Best-caseLatency>
+                    <Average-caseLatency>22</Average-caseLatency>
+                    <Worst-caseLatency>22</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>0.880 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.880 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.880 us</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>17</PipelineInitiationInterval>
                     <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfLoopLatency>
                     <output_row_output_col>
                         <Name>output_row_output_col</Name>
-                        <Slack>14.60</Slack>
+                        <Slack>29.20</Slack>
                         <TripCount>16</TripCount>
-                        <Latency>21</Latency>
-                        <AbsoluteTimeLatency>0.420 us</AbsoluteTimeLatency>
+                        <Latency>20</Latency>
+                        <AbsoluteTimeLatency>0.800 us</AbsoluteTimeLatency>
                         <PipelineII>1</PipelineII>
-                        <PipelineDepth>7</PipelineDepth>
+                        <PipelineDepth>6</PipelineDepth>
                         <PipelineType>yes</PipelineType>
                         <InstanceList/>
                     </output_row_output_col>
@@ -1287,7 +1287,7 @@
             </PerformanceEstimates>
             <AreaEstimates>
                 <Resources>
-                    <FF>24</FF>
+                    <FF>22</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
                     <UTIL_FF>~0</UTIL_FF>
                     <LUT>160</LUT>
@@ -1323,27 +1323,27 @@
             </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
-                    <EstimatedClockPeriod>14.048</EstimatedClockPeriod>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
+                    <EstimatedClockPeriod>25.306</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
-                    <Best-caseLatency>10858</Best-caseLatency>
-                    <Average-caseLatency>10858</Average-caseLatency>
-                    <Worst-caseLatency>10858</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>0.217 ms</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>0.217 ms</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>0.217 ms</Worst-caseRealTimeLatency>
-                    <PipelineInitiationInterval>10858</PipelineInitiationInterval>
+                    <Best-caseLatency>28057</Best-caseLatency>
+                    <Average-caseLatency>28057</Average-caseLatency>
+                    <Worst-caseLatency>28057</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>1.122 ms</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>1.122 ms</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>1.122 ms</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>28057</PipelineInitiationInterval>
                     <PipelineType>no</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfLoopLatency>
                     <Loop1>
                         <Name>Loop 1</Name>
-                        <Slack>14.60</Slack>
+                        <Slack>29.20</Slack>
                         <TripCount>3</TripCount>
                         <Latency>20</Latency>
-                        <AbsoluteTimeLatency>0.400 us</AbsoluteTimeLatency>
+                        <AbsoluteTimeLatency>0.800 us</AbsoluteTimeLatency>
                         <IterationLatency>7</IterationLatency>
                         <PipelineDepth>7</PipelineDepth>
                         <PipelineType>no</PipelineType>
@@ -1353,12 +1353,12 @@
                     </Loop1>
                     <accumulate_variance>
                         <Name>accumulate_variance</Name>
-                        <Slack>14.60</Slack>
-                        <TripCount>180</TripCount>
-                        <Latency>10800</Latency>
-                        <AbsoluteTimeLatency>0.216 ms</AbsoluteTimeLatency>
-                        <IterationLatency>60</IterationLatency>
-                        <PipelineDepth>60</PipelineDepth>
+                        <Slack>29.20</Slack>
+                        <TripCount>500</TripCount>
+                        <Latency>28000</Latency>
+                        <AbsoluteTimeLatency>1.120 ms</AbsoluteTimeLatency>
+                        <IterationLatency>56</IterationLatency>
+                        <PipelineDepth>56</PipelineDepth>
                         <PipelineType>no</PipelineType>
                         <InstanceList>
                             <Instance>grp_welford_covariance_Pipeline_read_data_vector_fu_251</Instance>
@@ -1396,10 +1396,10 @@
                     <DSP>28</DSP>
                     <AVAIL_DSP>4272</AVAIL_DSP>
                     <UTIL_DSP>~0</UTIL_DSP>
-                    <FF>3298</FF>
+                    <FF>2970</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
                     <UTIL_FF>~0</UTIL_FF>
-                    <LUT>4144</LUT>
+                    <LUT>4146</LUT>
                     <AVAIL_LUT>425280</AVAIL_LUT>
                     <UTIL_LUT>~0</UTIL_LUT>
                     <URAM>0</URAM>
@@ -1430,27 +1430,27 @@
             </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
                     <EstimatedClockPeriod>4.088</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
                     <Best-caseLatency>18</Best-caseLatency>
                     <Average-caseLatency>18</Average-caseLatency>
                     <Worst-caseLatency>18</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>0.360 us</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>0.360 us</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>0.360 us</Worst-caseRealTimeLatency>
+                    <Best-caseRealTimeLatency>0.720 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.720 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.720 us</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>17</PipelineInitiationInterval>
                     <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfLoopLatency>
                     <VITIS_LOOP_24_1_VITIS_LOOP_25_2>
                         <Name>VITIS_LOOP_24_1_VITIS_LOOP_25_2</Name>
-                        <Slack>14.60</Slack>
+                        <Slack>29.20</Slack>
                         <TripCount>16</TripCount>
                         <Latency>16</Latency>
-                        <AbsoluteTimeLatency>0.320 us</AbsoluteTimeLatency>
+                        <AbsoluteTimeLatency>0.640 us</AbsoluteTimeLatency>
                         <PipelineII>1</PipelineII>
                         <PipelineDepth>2</PipelineDepth>
                         <PipelineType>yes</PipelineType>
@@ -1499,20 +1499,20 @@
             <Name>qrf_givens_float_s</Name>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
                     <TargetInitiationInterval>4294967295</TargetInitiationInterval>
-                    <EstimatedClockPeriod>13.180</EstimatedClockPeriod>
+                    <EstimatedClockPeriod>27.701</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
-                    <Best-caseLatency>26</Best-caseLatency>
-                    <Average-caseLatency>26</Average-caseLatency>
-                    <Worst-caseLatency>26</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>0.520 us</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>0.520 us</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>0.520 us</Worst-caseRealTimeLatency>
+                    <Best-caseLatency>18</Best-caseLatency>
+                    <Average-caseLatency>18</Average-caseLatency>
+                    <Worst-caseLatency>18</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>0.720 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.720 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.720 us</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>1</PipelineInitiationInterval>
-                    <PipelineDepth>27</PipelineDepth>
+                    <PipelineDepth>19</PipelineDepth>
                     <PipelineType>yes</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfViolations>
@@ -1526,10 +1526,10 @@
                     <DSP>18</DSP>
                     <AVAIL_DSP>4272</AVAIL_DSP>
                     <UTIL_DSP>~0</UTIL_DSP>
-                    <FF>9402</FF>
+                    <FF>7158</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
-                    <UTIL_FF>1</UTIL_FF>
-                    <LUT>2982</LUT>
+                    <UTIL_FF>~0</UTIL_FF>
+                    <LUT>3028</LUT>
                     <AVAIL_LUT>425280</AVAIL_LUT>
                     <UTIL_LUT>~0</UTIL_LUT>
                     <BRAM_18K>0</BRAM_18K>
@@ -1541,139 +1541,139 @@
                 </Resources>
             </AreaEstimates>
             <BindNodes>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setne" PRAGMA="" RTLNAME="icmp_ln200_fu_624_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln200" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln200_1_fu_630_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln200_1" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="or_ln200_fu_636_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln200" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setne" PRAGMA="" RTLNAME="icmp_ln200_2_fu_642_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln200_2" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln200_3_fu_648_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln200_3" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="or_ln200_1_fu_654_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln200_1" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln200_fu_660_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln200" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setne" PRAGMA="" RTLNAME="icmp_ln200_fu_634_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln200" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln200_1_fu_640_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln200_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="or_ln200_fu_646_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln200" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setne" PRAGMA="" RTLNAME="icmp_ln200_2_fu_652_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln200_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln200_3_fu_658_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln200_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="or_ln200_1_fu_664_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln200_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln200_fu_670_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln200" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_0_U94" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_6" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln200_2_fu_666_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln200_2" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setne" PRAGMA="" RTLNAME="grp_fu_388_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln200_4" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="grp_fu_394_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln200_5" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="grp_fu_399_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln200_2" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln200_3_fu_672_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln200_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln200_2_fu_676_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln200_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setne" PRAGMA="" RTLNAME="grp_fu_404_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln200_4" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="grp_fu_410_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln200_5" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="grp_fu_415_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln200_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln200_3_fu_682_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln200_3" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_0_U95" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_11" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln200_4_fu_678_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln200_4" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setne" PRAGMA="" RTLNAME="grp_fu_414_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln200_6" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="grp_fu_420_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln200_7" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="grp_fu_425_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln200_3" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln200_5_fu_684_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln200_5" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln200_4_fu_688_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln200_4" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setne" PRAGMA="" RTLNAME="grp_fu_430_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln200_6" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="grp_fu_436_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln200_7" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="grp_fu_441_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln200_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln200_5_fu_694_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln200_5" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_0_U96" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_13" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln200_6_fu_690_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln200_6" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln200_7_fu_696_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln200_7" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln200_1_fu_702_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln200_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln200_6_fu_700_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln200_6" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln200_7_fu_706_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln200_7" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln200_1_fu_712_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln200_1" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_0_U97" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_14" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln205_fu_708_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln205" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln205_2_fu_714_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln205_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln205_fu_718_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln205" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln205_2_fu_724_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln205_2" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_0_U98" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_15" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln205_3_fu_720_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln205_3" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln205_4_fu_726_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln205_4" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln205_3_fu_730_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln205_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln205_4_fu_736_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln205_4" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_0_U99" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_16" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln205_5_fu_732_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln205_5" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln205_6_fu_738_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln205_6" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln205_1_fu_744_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln205_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln205_5_fu_742_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln205_5" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln205_6_fu_748_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln205_6" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln205_1_fu_754_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln205_1" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_0_U100" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_17" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln210_4_fu_750_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln210_4" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln210_4_fu_760_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln210_4" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_0_U101" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_18" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln210_5_fu_756_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln210_5" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln210_6_fu_762_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln210_6" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln210_5_fu_766_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln210_5" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln210_6_fu_772_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln210_6" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_0_U102" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_19" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln210_7_fu_768_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln210_7" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln210_8_fu_774_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln210_8" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln210_2_fu_780_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln210_2" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="d3_2_fu_854_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="d3_2" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="largest_3_fu_906_p6" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="largest_2" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="v_fu_864_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="v" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="or_ln205_fu_870_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln205" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="v_5_fu_874_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="v_5" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="grp_fu_297_p0" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="d3_3" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln200_fu_889_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln200" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln205_7_fu_894_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln205_7" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln210_7_fu_778_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln210_7" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln210_8_fu_784_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln210_8" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln210_2_fu_790_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln210_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="d3_2_fu_796_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="d3_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="largest_3_fu_862_p6" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="largest_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="v_fu_812_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="v" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="or_ln205_fu_820_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln205" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="v_5_fu_826_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="v_5" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="d3_3_fu_834_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="d3_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln200_fu_842_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:200" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln200" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln205_7_fu_848_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:205" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln205_7" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_7_2_32_1_0_U105" SOURCE="C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h:327" STORAGESUBTYPE="" URAM="0" VARIABLE="largest_3" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setne" PRAGMA="" RTLNAME="icmp_ln222_2_fu_946_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln222_2" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln222_3_fu_952_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln222_3" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="or_ln222_1_fu_958_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln222_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setne" PRAGMA="" RTLNAME="icmp_ln222_2_fu_901_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln222_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln222_3_fu_907_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln222_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="or_ln222_1_fu_913_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln222_1" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_0_U103" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_21" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln222_1_fu_964_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln222_1" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="5" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_6_no_dsp_1_U87" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:225" STORAGESUBTYPE="" URAM="0" VARIABLE="x1" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="5" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_6_no_dsp_1_U88" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:226" STORAGESUBTYPE="" URAM="0" VARIABLE="x2_1" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="5" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_6_no_dsp_1_U89" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:227" STORAGESUBTYPE="" URAM="0" VARIABLE="x3_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln222_1_fu_919_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln222_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U87" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:225" STORAGESUBTYPE="" URAM="0" VARIABLE="x1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U88" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:226" STORAGESUBTYPE="" URAM="0" VARIABLE="x2_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U89" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:227" STORAGESUBTYPE="" URAM="0" VARIABLE="x3_1" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U83" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:228" STORAGESUBTYPE="" URAM="0" VARIABLE="x1_sqd" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U84" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:229" STORAGESUBTYPE="" URAM="0" VARIABLE="x2_sqd_1" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U85" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:230" STORAGESUBTYPE="" URAM="0" VARIABLE="x3_sqd_1" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U80" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:232" STORAGESUBTYPE="" URAM="0" VARIABLE="s1_1" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U81" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:233" STORAGESUBTYPE="" URAM="0" VARIABLE="s2_1" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U82" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:234" STORAGESUBTYPE="" URAM="0" VARIABLE="s3" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fsqrt" DSP="0" ID="" IMPL="fabric" LATENCY="5" LOOP="" OPTYPE="fsqrt" PRAGMA="" RTLNAME="fsqrt_32ns_32ns_32_6_no_dsp_0_U104" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw/utils/x_matrix_utils.hpp:81" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_4" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fsqrt" DSP="0" ID="" IMPL="fabric" LATENCY="3" LOOP="" OPTYPE="fsqrt" PRAGMA="" RTLNAME="fsqrt_32ns_32ns_32_4_no_dsp_0_U104" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw/utils/x_matrix_utils.hpp:81" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_4" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U86" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:236" STORAGESUBTYPE="" URAM="0" VARIABLE="mul37_i" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="or_ln371_fu_786_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:371" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln371" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="or_ln371_1_fu_792_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:371" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln371_1" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="or_ln371_2_fu_798_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:371" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln371_2" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln371_fu_804_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:371" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln371" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="5" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_6_no_dsp_1_U90" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_re_20" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="5" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_6_no_dsp_1_U91" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:134" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_im_23" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="5" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_6_no_dsp_1_U92" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_re_21" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="5" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_6_no_dsp_1_U93" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:134" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_im_24" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_fu_1049_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_4_fu_1084_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_4" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln260_fu_1119_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:260" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln260" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setne" PRAGMA="" RTLNAME="grp_fu_388_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln210" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="grp_fu_394_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln210_1" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="grp_fu_399_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln210" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="or_ln371_fu_925_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:371" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln371" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="or_ln371_1_fu_931_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:371" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln371_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="or_ln371_2_fu_937_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:371" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln371_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln371_fu_943_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:371" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln371" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U90" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_re_20" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U91" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:134" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_im_23" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U92" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_re_21" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U93" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:134" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_im_24" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_fu_1075_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_4_fu_1110_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_4" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln260_fu_1145_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:260" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln260" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setne" PRAGMA="" RTLNAME="grp_fu_404_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln210" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="grp_fu_410_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln210_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="grp_fu_415_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln210" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_0_U94" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_2" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setne" PRAGMA="" RTLNAME="grp_fu_414_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln210_2" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="grp_fu_420_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln210_3" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="grp_fu_425_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln210_1" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln210_1_fu_818_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln210_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setne" PRAGMA="" RTLNAME="grp_fu_430_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln210_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="grp_fu_436_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln210_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="grp_fu_441_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln210_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln210_1_fu_957_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln210_1" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_0_U95" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_7" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln210_3_fu_824_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln210_3" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln210_fu_830_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln210" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="d3_1_fu_970_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="d3_1" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="largest_1_fu_976_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="largest_1" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setne" PRAGMA="" RTLNAME="icmp_ln222_fu_1002_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln222" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln222_1_fu_1008_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln222_1" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="or_ln222_fu_1014_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln222" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_0_U103" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_9" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln222_fu_1020_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln222" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="5" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_6_no_dsp_1_U87" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:225" STORAGESUBTYPE="" URAM="0" VARIABLE="x1_2" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="5" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_6_no_dsp_1_U88" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:227" STORAGESUBTYPE="" URAM="0" VARIABLE="x3" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln210_3_fu_963_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln210_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln210_fu_969_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln210" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="d3_1_fu_975_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="d3_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="largest_1_fu_983_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:210" STORAGESUBTYPE="" URAM="0" VARIABLE="largest_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setne" PRAGMA="" RTLNAME="icmp_ln222_fu_1010_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln222" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln222_1_fu_1016_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln222_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="or_ln222_fu_1022_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln222" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_0_U96" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_9" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln222_fu_1028_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln222" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U87" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:225" STORAGESUBTYPE="" URAM="0" VARIABLE="x1_2" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U88" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:227" STORAGESUBTYPE="" URAM="0" VARIABLE="x3" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U83" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:228" STORAGESUBTYPE="" URAM="0" VARIABLE="x1_sqd_2" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U84" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:230" STORAGESUBTYPE="" URAM="0" VARIABLE="x3_sqd" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U80" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:232" STORAGESUBTYPE="" URAM="0" VARIABLE="s1" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U81" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:233" STORAGESUBTYPE="" URAM="0" VARIABLE="s2" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U82" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:234" STORAGESUBTYPE="" URAM="0" VARIABLE="s3_1" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fsqrt" DSP="0" ID="" IMPL="fabric" LATENCY="5" LOOP="" OPTYPE="fsqrt" PRAGMA="" RTLNAME="fsqrt_32ns_32ns_32_6_no_dsp_0_U104" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw/utils/x_matrix_utils.hpp:81" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fsqrt" DSP="0" ID="" IMPL="fabric" LATENCY="3" LOOP="" OPTYPE="fsqrt" PRAGMA="" RTLNAME="fsqrt_32ns_32ns_32_4_no_dsp_0_U104" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw/utils/x_matrix_utils.hpp:81" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U86" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:236" STORAGESUBTYPE="" URAM="0" VARIABLE="mul37_i1" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_0_U96" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:391" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_22" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln391_1_fu_836_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:391" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln391_1" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_0_U97" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:392" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_23" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln392_fu_842_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:392" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln392" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln391_fu_848_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:391" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln391" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="5" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_6_no_dsp_1_U90" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_re_22" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="5" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_6_no_dsp_1_U91" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:134" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_im_25" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_3_fu_1154_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_0_U97" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:391" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_22" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln391_1_fu_1034_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:391" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln391_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_0_U98" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:392" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_23" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln392_fu_1040_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:392" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln392" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln391_fu_1046_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:391" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln391" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U90" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_re_22" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U91" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:134" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_im_25" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_3_fu_1180_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_3" VISIBLE="false"/>
             </BindNodes>
         </Module>
         <Module>
             <Name>qrf_mm_or_mag_x_complex_float_s</Name>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
                     <TargetInitiationInterval>4294967295</TargetInitiationInterval>
-                    <EstimatedClockPeriod>13.102</EstimatedClockPeriod>
+                    <EstimatedClockPeriod>25.306</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
-                    <Best-caseLatency>5</Best-caseLatency>
-                    <Average-caseLatency>5</Average-caseLatency>
-                    <Worst-caseLatency>5</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>0.100 us</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>0.100 us</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>0.100 us</Worst-caseRealTimeLatency>
+                    <Best-caseLatency>3</Best-caseLatency>
+                    <Average-caseLatency>3</Average-caseLatency>
+                    <Worst-caseLatency>3</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>0.120 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.120 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.120 us</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>1</PipelineInitiationInterval>
-                    <PipelineDepth>6</PipelineDepth>
+                    <PipelineDepth>4</PipelineDepth>
                     <PipelineType>yes</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfViolations>
@@ -1687,7 +1687,7 @@
                     <DSP>72</DSP>
                     <AVAIL_DSP>4272</AVAIL_DSP>
                     <UTIL_DSP>1</UTIL_DSP>
-                    <FF>5969</FF>
+                    <FF>5201</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
                     <UTIL_FF>~0</UTIL_FF>
                     <LUT>4928</LUT>
@@ -1730,33 +1730,33 @@
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U121" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:103" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp5_im_3" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U124" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp2_re" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U125" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp2_im" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="select_ln148_fu_288_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:148" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln148" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="select_ln148_1_fu_294_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:148" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln148_1" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="select_ln148_2_fu_299_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:148" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln148_2" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="phi_ln156_fu_305_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:142" STORAGESUBTYPE="" URAM="0" VARIABLE="phi_ln156" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="phi_ln156_1_fu_312_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:142" STORAGESUBTYPE="" URAM="0" VARIABLE="phi_ln156_1" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="b_re_0_fu_319_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:142" STORAGESUBTYPE="" URAM="0" VARIABLE="b_re_0" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="b_im_0_fu_326_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:142" STORAGESUBTYPE="" URAM="0" VARIABLE="b_im_0" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="select_ln148_fu_312_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:148" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln148" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="select_ln148_1_fu_318_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:148" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln148_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="select_ln148_2_fu_323_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:148" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln148_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="phi_ln156_fu_329_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:142" STORAGESUBTYPE="" URAM="0" VARIABLE="phi_ln156" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="phi_ln156_1_fu_336_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:142" STORAGESUBTYPE="" URAM="0" VARIABLE="phi_ln156_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="b_re_0_fu_343_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:142" STORAGESUBTYPE="" URAM="0" VARIABLE="b_re_0" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="b_im_0_fu_350_p3" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:142" STORAGESUBTYPE="" URAM="0" VARIABLE="b_im_0" VISIBLE="false"/>
             </BindNodes>
         </Module>
         <Module>
             <Name>qrf_mm_x_complex_float_s</Name>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
                     <TargetInitiationInterval>4294967295</TargetInitiationInterval>
-                    <EstimatedClockPeriod>12.653</EstimatedClockPeriod>
+                    <EstimatedClockPeriod>25.306</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
-                    <Best-caseLatency>5</Best-caseLatency>
-                    <Average-caseLatency>5</Average-caseLatency>
-                    <Worst-caseLatency>5</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>0.100 us</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>0.100 us</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>0.100 us</Worst-caseRealTimeLatency>
+                    <Best-caseLatency>3</Best-caseLatency>
+                    <Average-caseLatency>3</Average-caseLatency>
+                    <Worst-caseLatency>3</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>0.120 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.120 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.120 us</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>1</PipelineInitiationInterval>
-                    <PipelineDepth>6</PipelineDepth>
+                    <PipelineDepth>4</PipelineDepth>
                     <PipelineType>yes</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfViolations>
@@ -1770,7 +1770,7 @@
                     <DSP>72</DSP>
                     <AVAIL_DSP>4272</AVAIL_DSP>
                     <UTIL_DSP>1</UTIL_DSP>
-                    <FF>5453</FF>
+                    <FF>4685</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
                     <UTIL_FF>~0</UTIL_FF>
                     <LUT>4544</LUT>
@@ -1816,23 +1816,23 @@
             </BindNodes>
         </Module>
         <Module>
-            <Name>qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s</Name>
+            <Name>qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s</Name>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
                     <TargetInitiationInterval>4294967295</TargetInitiationInterval>
-                    <EstimatedClockPeriod>14.751</EstimatedClockPeriod>
+                    <EstimatedClockPeriod>27.791</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
-                    <Best-caseLatency>243</Best-caseLatency>
-                    <Average-caseLatency>243</Average-caseLatency>
-                    <Worst-caseLatency>243</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>4.860 us</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>4.860 us</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>4.860 us</Worst-caseRealTimeLatency>
-                    <PipelineInitiationInterval>224</PipelineInitiationInterval>
-                    <PipelineDepth>244</PipelineDepth>
+                    <Best-caseLatency>184</Best-caseLatency>
+                    <Average-caseLatency>184</Average-caseLatency>
+                    <Worst-caseLatency>184</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>7.360 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>7.360 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>7.360 us</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>165</PipelineInitiationInterval>
+                    <PipelineDepth>185</PipelineDepth>
                     <PipelineType>yes</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfViolations>
@@ -1849,10 +1849,10 @@
                     <DSP>450</DSP>
                     <AVAIL_DSP>4272</AVAIL_DSP>
                     <UTIL_DSP>10</UTIL_DSP>
-                    <FF>49890</FF>
+                    <FF>42627</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
                     <UTIL_FF>5</UTIL_FF>
-                    <LUT>40175</LUT>
+                    <LUT>40083</LUT>
                     <AVAIL_LUT>425280</AVAIL_LUT>
                     <UTIL_LUT>9</UTIL_LUT>
                     <URAM>0</URAM>
@@ -1901,30 +1901,30 @@
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="grp_fu_2473_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:810" STORAGESUBTYPE="" URAM="0" VARIABLE="use_mag_25" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="grp_fu_2479_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:810" STORAGESUBTYPE="" URAM="0" VARIABLE="use_mag_26" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="grp_fu_2485_p2" SOURCE="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:810" STORAGESUBTYPE="" URAM="0" VARIABLE="use_mag_27" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_fu_5544_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_5_fu_5598_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_5" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_6_fu_5652_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_6" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_7_fu_5706_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_7" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_8_fu_5759_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_8" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_9_fu_5812_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_9" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_10_fu_5866_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_10" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_11_fu_5919_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_11" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_12_fu_5972_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_12" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_13_fu_6026_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_13" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_14_fu_6079_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_14" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_15_fu_6132_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_15" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_16_fu_6186_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_16" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_17_fu_6240_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_17" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_18_fu_6294_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_18" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_19_fu_6348_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_19" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_fu_5494_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_5_fu_5548_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_5" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_6_fu_5602_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_6" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_7_fu_5656_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_7" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_8_fu_5709_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_8" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_9_fu_5762_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_9" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_10_fu_5816_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_10" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_11_fu_5869_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_11" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_12_fu_5922_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_12" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_13_fu_5976_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_13" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_14_fu_6029_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_14" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_15_fu_6082_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_15" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_16_fu_6136_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_16" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_17_fu_6190_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_17" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_18_fu_6244_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_18" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln345_19_fu_6298_p2" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln345_19" VISIBLE="false"/>
             </BindNodes>
         </Module>
         <Module>
             <Name>GetMatrixElement_NoTranspose_4_4_x_complex_float_s</Name>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
                     <TargetInitiationInterval>4294967295</TargetInitiationInterval>
                     <EstimatedClockPeriod>0.677</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
@@ -1932,9 +1932,9 @@
                     <Best-caseLatency>1</Best-caseLatency>
                     <Average-caseLatency>1</Average-caseLatency>
                     <Worst-caseLatency>1</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>20.000 ns</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>20.000 ns</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>20.000 ns</Worst-caseRealTimeLatency>
+                    <Best-caseRealTimeLatency>40.000 ns</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>40.000 ns</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>40.000 ns</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>1</PipelineInitiationInterval>
                     <PipelineDepth>2</PipelineDepth>
                     <PipelineType>yes</PipelineType>
@@ -1969,20 +1969,20 @@
             <Name>operator_mul</Name>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
                     <TargetInitiationInterval>4294967295</TargetInitiationInterval>
-                    <EstimatedClockPeriod>12.653</EstimatedClockPeriod>
+                    <EstimatedClockPeriod>21.072</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
-                    <Best-caseLatency>3</Best-caseLatency>
-                    <Average-caseLatency>3</Average-caseLatency>
-                    <Worst-caseLatency>3</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>60.000 ns</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>60.000 ns</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>60.000 ns</Worst-caseRealTimeLatency>
+                    <Best-caseLatency>2</Best-caseLatency>
+                    <Average-caseLatency>2</Average-caseLatency>
+                    <Worst-caseLatency>2</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>80.000 ns</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>80.000 ns</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>80.000 ns</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>1</PipelineInitiationInterval>
-                    <PipelineDepth>4</PipelineDepth>
+                    <PipelineDepth>3</PipelineDepth>
                     <PipelineType>yes</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfViolations>
@@ -1996,10 +1996,10 @@
                     <DSP>16</DSP>
                     <AVAIL_DSP>4272</AVAIL_DSP>
                     <UTIL_DSP>~0</UTIL_DSP>
-                    <FF>1187</FF>
+                    <FF>869</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
                     <UTIL_FF>~0</UTIL_FF>
-                    <LUT>956</LUT>
+                    <LUT>930</LUT>
                     <AVAIL_LUT>425280</AVAIL_LUT>
                     <UTIL_LUT>~0</UTIL_LUT>
                     <BRAM_18K>0</BRAM_18K>
@@ -2023,8 +2023,8 @@
             <Name>operator_add</Name>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
                     <TargetInitiationInterval>4294967295</TargetInitiationInterval>
                     <EstimatedClockPeriod>12.653</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
@@ -2032,9 +2032,9 @@
                     <Best-caseLatency>1</Best-caseLatency>
                     <Average-caseLatency>1</Average-caseLatency>
                     <Worst-caseLatency>1</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>20.000 ns</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>20.000 ns</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>20.000 ns</Worst-caseRealTimeLatency>
+                    <Best-caseRealTimeLatency>40.000 ns</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>40.000 ns</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>40.000 ns</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>1</PipelineInitiationInterval>
                     <PipelineDepth>2</PipelineDepth>
                     <PipelineType>yes</PipelineType>
@@ -2073,20 +2073,20 @@
             <Name>matrixMultiplyAlt2</Name>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
                     <TargetInitiationInterval>4294967295</TargetInitiationInterval>
-                    <EstimatedClockPeriod>13.312</EstimatedClockPeriod>
+                    <EstimatedClockPeriod>25.965</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
-                    <Best-caseLatency>41</Best-caseLatency>
-                    <Average-caseLatency>41</Average-caseLatency>
-                    <Worst-caseLatency>41</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>0.820 us</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>0.820 us</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>0.820 us</Worst-caseRealTimeLatency>
+                    <Best-caseLatency>38</Best-caseLatency>
+                    <Average-caseLatency>38</Average-caseLatency>
+                    <Worst-caseLatency>38</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>1.520 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>1.520 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>1.520 us</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>32</PipelineInitiationInterval>
-                    <PipelineDepth>42</PipelineDepth>
+                    <PipelineDepth>39</PipelineDepth>
                     <PipelineType>yes</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfViolations>
@@ -2100,10 +2100,10 @@
                     <DSP>40</DSP>
                     <AVAIL_DSP>4272</AVAIL_DSP>
                     <UTIL_DSP>~0</UTIL_DSP>
-                    <FF>6133</FF>
+                    <FF>4987</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
                     <UTIL_FF>~0</UTIL_FF>
-                    <LUT>3827</LUT>
+                    <LUT>3519</LUT>
                     <AVAIL_LUT>425280</AVAIL_LUT>
                     <UTIL_LUT>~0</UTIL_LUT>
                     <BRAM_18K>0</BRAM_18K>
@@ -2119,20 +2119,20 @@
             <Name>matrixMultiply</Name>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
                     <TargetInitiationInterval>4294967295</TargetInitiationInterval>
-                    <EstimatedClockPeriod>13.312</EstimatedClockPeriod>
+                    <EstimatedClockPeriod>25.965</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
-                    <Best-caseLatency>73</Best-caseLatency>
-                    <Average-caseLatency>73</Average-caseLatency>
-                    <Worst-caseLatency>73</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>1.460 us</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>1.460 us</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>1.460 us</Worst-caseRealTimeLatency>
-                    <PipelineInitiationInterval>50</PipelineInitiationInterval>
-                    <PipelineDepth>74</PipelineDepth>
+                    <Best-caseLatency>69</Best-caseLatency>
+                    <Average-caseLatency>69</Average-caseLatency>
+                    <Worst-caseLatency>69</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>2.760 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>2.760 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>2.760 us</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>47</PipelineInitiationInterval>
+                    <PipelineDepth>70</PipelineDepth>
                     <PipelineType>yes</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfViolations>
@@ -2149,10 +2149,10 @@
                     <DSP>40</DSP>
                     <AVAIL_DSP>4272</AVAIL_DSP>
                     <UTIL_DSP>~0</UTIL_DSP>
-                    <FF>8938</FF>
+                    <FF>7725</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
-                    <UTIL_FF>1</UTIL_FF>
-                    <LUT>5154</LUT>
+                    <UTIL_FF>~0</UTIL_FF>
+                    <LUT>4878</LUT>
                     <AVAIL_LUT>425280</AVAIL_LUT>
                     <UTIL_LUT>1</UTIL_LUT>
                     <URAM>0</URAM>
@@ -2174,32 +2174,32 @@
             </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
-                    <EstimatedClockPeriod>14.751</EstimatedClockPeriod>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
+                    <EstimatedClockPeriod>27.791</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
-                    <Best-caseLatency>103141</Best-caseLatency>
-                    <Average-caseLatency>103141</Average-caseLatency>
-                    <Worst-caseLatency>103141</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>2.063 ms</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>2.063 ms</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>2.063 ms</Worst-caseRealTimeLatency>
-                    <PipelineInitiationInterval>103141</PipelineInitiationInterval>
-                    <PipelineType>no</PipelineType>
+                    <Best-caseLatency>45902</Best-caseLatency>
+                    <Average-caseLatency>45902</Average-caseLatency>
+                    <Worst-caseLatency>45902</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>1.836 ms</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>1.836 ms</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>1.836 ms</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>45901</PipelineInitiationInterval>
+                    <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfLoopLatency>
                     <VITIS_LOOP_31_3>
                         <Name>VITIS_LOOP_31_3</Name>
-                        <Slack>14.60</Slack>
+                        <Slack>29.20</Slack>
                         <TripCount>180</TripCount>
-                        <Latency>103140</Latency>
-                        <AbsoluteTimeLatency>2.063 ms</AbsoluteTimeLatency>
-                        <IterationLatency>573</IterationLatency>
-                        <PipelineDepth>573</PipelineDepth>
-                        <PipelineType>no</PipelineType>
+                        <Latency>45900</Latency>
+                        <AbsoluteTimeLatency>1.836 ms</AbsoluteTimeLatency>
+                        <PipelineII>255</PipelineII>
+                        <PipelineDepth>256</PipelineDepth>
+                        <PipelineType>yes</PipelineType>
                         <InstanceList>
-                            <Instance>grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58</Instance>
+                            <Instance>grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s_fu_58</Instance>
                             <Instance>grp_matrixMultiply_fu_66</Instance>
                         </InstanceList>
                     </VITIS_LOOP_31_3>
@@ -2211,8 +2211,9 @@
                     <SummaryOfLoopViolations>
                         <VITIS_LOOP_31_3>
                             <Name>VITIS_LOOP_31_3</Name>
-                            <IssueType>-</IssueType>
-                            <ViolationType>-</ViolationType>
+                            <IssueType>II Violation</IssueType>
+                            <ViolationType>Memory Dependency</ViolationType>
+                            <IterationDistance>1</IterationDistance>
                             <SourceLocation>qr_iteration.cpp:31</SourceLocation>
                         </VITIS_LOOP_31_3>
                     </SummaryOfLoopViolations>
@@ -2226,12 +2227,12 @@
                     <DSP>490</DSP>
                     <AVAIL_DSP>4272</AVAIL_DSP>
                     <UTIL_DSP>11</UTIL_DSP>
-                    <FF>59610</FF>
+                    <FF>50819</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
-                    <UTIL_FF>7</UTIL_FF>
-                    <LUT>48263</LUT>
+                    <UTIL_FF>5</UTIL_FF>
+                    <LUT>46771</LUT>
                     <AVAIL_LUT>425280</AVAIL_LUT>
-                    <UTIL_LUT>11</UTIL_LUT>
+                    <UTIL_LUT>10</UTIL_LUT>
                     <URAM>0</URAM>
                     <AVAIL_URAM>80</AVAIL_URAM>
                     <UTIL_URAM>0</UTIL_URAM>
@@ -2251,27 +2252,27 @@
             </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
                     <EstimatedClockPeriod>3.680</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
                     <Best-caseLatency>18</Best-caseLatency>
                     <Average-caseLatency>18</Average-caseLatency>
                     <Worst-caseLatency>18</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>0.360 us</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>0.360 us</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>0.360 us</Worst-caseRealTimeLatency>
+                    <Best-caseRealTimeLatency>0.720 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.720 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.720 us</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>17</PipelineInitiationInterval>
                     <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfLoopLatency>
                     <VITIS_LOOP_42_4_VITIS_LOOP_43_5>
                         <Name>VITIS_LOOP_42_4_VITIS_LOOP_43_5</Name>
-                        <Slack>14.60</Slack>
+                        <Slack>29.20</Slack>
                         <TripCount>16</TripCount>
                         <Latency>16</Latency>
-                        <AbsoluteTimeLatency>0.320 us</AbsoluteTimeLatency>
+                        <AbsoluteTimeLatency>0.640 us</AbsoluteTimeLatency>
                         <PipelineII>1</PipelineII>
                         <PipelineDepth>2</PipelineDepth>
                         <PipelineType>yes</PipelineType>
@@ -2326,18 +2327,18 @@
             <Name>qr_iteration</Name>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
-                    <EstimatedClockPeriod>14.751</EstimatedClockPeriod>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
+                    <EstimatedClockPeriod>27.791</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
-                    <Best-caseLatency>103182</Best-caseLatency>
-                    <Average-caseLatency>103182</Average-caseLatency>
-                    <Worst-caseLatency>103182</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>2.064 ms</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>2.064 ms</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>2.064 ms</Worst-caseRealTimeLatency>
-                    <PipelineInitiationInterval>103182</PipelineInitiationInterval>
+                    <Best-caseLatency>45943</Best-caseLatency>
+                    <Average-caseLatency>45943</Average-caseLatency>
+                    <Worst-caseLatency>45943</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>1.838 ms</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>1.838 ms</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>1.838 ms</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>45943</PipelineInitiationInterval>
                     <PipelineType>no</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfViolations>
@@ -2354,10 +2355,10 @@
                     <DSP>490</DSP>
                     <AVAIL_DSP>4272</AVAIL_DSP>
                     <UTIL_DSP>11</UTIL_DSP>
-                    <FF>59742</FF>
+                    <FF>50951</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
-                    <UTIL_FF>7</UTIL_FF>
-                    <LUT>48687</LUT>
+                    <UTIL_FF>5</UTIL_FF>
+                    <LUT>47195</LUT>
                     <AVAIL_LUT>425280</AVAIL_LUT>
                     <UTIL_LUT>11</UTIL_LUT>
                     <URAM>0</URAM>
@@ -2373,19 +2374,19 @@
             <Name>top</Name>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
-                    <EstimatedClockPeriod>14.751</EstimatedClockPeriod>
+                    <TargetClockPeriod>40.00</TargetClockPeriod>
+                    <ClockUncertainty>10.80</ClockUncertainty>
+                    <EstimatedClockPeriod>27.791</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
-                    <Best-caseLatency>103195</Best-caseLatency>
-                    <Average-caseLatency>103195</Average-caseLatency>
-                    <Worst-caseLatency>103195</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>2.064 ms</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>2.064 ms</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>2.064 ms</Worst-caseRealTimeLatency>
-                    <DataflowPipelineThroughput>103183</DataflowPipelineThroughput>
-                    <PipelineInitiationInterval>103183</PipelineInitiationInterval>
+                    <Best-caseLatency>45955</Best-caseLatency>
+                    <Average-caseLatency>45955</Average-caseLatency>
+                    <Worst-caseLatency>45955</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>1.838 ms</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>1.838 ms</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>1.838 ms</Worst-caseRealTimeLatency>
+                    <DataflowPipelineThroughput>45944</DataflowPipelineThroughput>
+                    <PipelineInitiationInterval>45944</PipelineInitiationInterval>
                     <PipelineType>dataflow</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfViolations>
@@ -2402,10 +2403,10 @@
                     <DSP>518</DSP>
                     <AVAIL_DSP>4272</AVAIL_DSP>
                     <UTIL_DSP>12</UTIL_DSP>
-                    <FF>63245</FF>
+                    <FF>54126</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
-                    <UTIL_FF>7</UTIL_FF>
-                    <LUT>53070</LUT>
+                    <UTIL_FF>6</UTIL_FF>
+                    <LUT>51580</LUT>
                     <AVAIL_LUT>425280</AVAIL_LUT>
                     <UTIL_LUT>12</UTIL_LUT>
                     <URAM>0</URAM>

@@ -23,7 +23,7 @@ set SynModuleInfo {
       {MODELNAME top_sitofp_32ns_32_2_no_dsp_1 RTLNAME top_sitofp_32ns_32_2_no_dsp_1 BINDTYPE op TYPE sitofp IMPL auto LATENCY 1 ALLOW_PRAGMA 1}
       {MODELNAME top_fsub_32ns_32ns_32_2_full_dsp_1 RTLNAME top_fsub_32ns_32ns_32_2_full_dsp_1 BINDTYPE op TYPE fsub IMPL fulldsp LATENCY 1 ALLOW_PRAGMA 1}
       {MODELNAME top_faddfsub_32ns_32ns_32_2_full_dsp_1 RTLNAME top_faddfsub_32ns_32ns_32_2_full_dsp_1 BINDTYPE op TYPE fadd IMPL fulldsp LATENCY 1 ALLOW_PRAGMA 1}
-      {MODELNAME top_fdiv_32ns_32ns_32_6_no_dsp_1 RTLNAME top_fdiv_32ns_32ns_32_6_no_dsp_1 BINDTYPE op TYPE fdiv IMPL fabric LATENCY 5 ALLOW_PRAGMA 1}
+      {MODELNAME top_fdiv_32ns_32ns_32_5_no_dsp_1 RTLNAME top_fdiv_32ns_32ns_32_5_no_dsp_1 BINDTYPE op TYPE fdiv IMPL fabric LATENCY 4 ALLOW_PRAGMA 1}
       {MODELNAME top_welford_covariance_X_re_RAM_AUTO_1R1W RTLNAME top_welford_covariance_X_re_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
       {MODELNAME top_welford_covariance_R_re_RAM_AUTO_1R1W RTLNAME top_welford_covariance_R_re_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
       {MODELNAME top_welford_covariance_mean_re_RAM_AUTO_1R1W RTLNAME top_welford_covariance_mean_re_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
@@ -33,15 +33,15 @@ set SynModuleInfo {
   {SRCNAME qrf_givens<float> MODELNAME qrf_givens_float_s RTLNAME top_qrf_givens_float_s
     SUBMODULES {
       {MODELNAME top_fcmp_32ns_32ns_1_1_no_dsp_0 RTLNAME top_fcmp_32ns_32ns_1_1_no_dsp_0 BINDTYPE op TYPE fcmp IMPL auto LATENCY 0 ALLOW_PRAGMA 1}
-      {MODELNAME top_fsqrt_32ns_32ns_32_6_no_dsp_0 RTLNAME top_fsqrt_32ns_32ns_32_6_no_dsp_0 BINDTYPE op TYPE fsqrt IMPL fabric LATENCY 5 ALLOW_PRAGMA 1}
+      {MODELNAME top_fsqrt_32ns_32ns_32_4_no_dsp_0 RTLNAME top_fsqrt_32ns_32ns_32_4_no_dsp_0 BINDTYPE op TYPE fsqrt IMPL fabric LATENCY 3 ALLOW_PRAGMA 1}
       {MODELNAME top_sparsemux_7_2_32_1_0 RTLNAME top_sparsemux_7_2_32_1_0 BINDTYPE op TYPE sparsemux IMPL auto}
     }
   }
   {SRCNAME {qrf_mm_or_mag<x_complex<float> >} MODELNAME qrf_mm_or_mag_x_complex_float_s RTLNAME top_qrf_mm_or_mag_x_complex_float_s}
   {SRCNAME {qrf_mm<x_complex<float> >} MODELNAME qrf_mm_x_complex_float_s RTLNAME top_qrf_mm_x_complex_float_s}
-  {SRCNAME {qrf_alt<false, 4, 4, qrfTraits, x_complex<float>, x_complex<float> >} MODELNAME qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s RTLNAME top_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s
+  {SRCNAME {qrf_alt<false, 4, 4, my_qrf_traits, x_complex<float>, x_complex<float> >} MODELNAME qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s RTLNAME top_qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s
     SUBMODULES {
-      {MODELNAME top_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_q_i_re_RAM_AUTObkb RTLNAME top_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_q_i_re_RAM_AUTObkb BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
+      {MODELNAME top_qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s_q_i_re_RAM_bkb RTLNAME top_qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s_q_i_re_RAM_bkb BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
       {MODELNAME top_fifo_w32_d2_S RTLNAME top_fifo_w32_d2_S BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME to_rot_U}
       {MODELNAME top_fifo_w32_d2_S RTLNAME top_fifo_w32_d2_S BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME to_rot_1_U}
       {MODELNAME top_fifo_w32_d2_S RTLNAME top_fifo_w32_d2_S BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME to_rot_2_U}

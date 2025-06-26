@@ -30,15 +30,15 @@ if {${::AESL::PGuard_rtl_comp_handler}} {
 }
 
 
-set name top_fdiv_32ns_32ns_32_6_no_dsp_1
+set name top_fdiv_32ns_32ns_32_5_no_dsp_1
 if {${::AESL::PGuard_rtl_comp_handler}} {
-	::AP::rtl_comp_handler $name BINDTYPE {op} TYPE {fdiv} IMPL {fabric} LATENCY 5 ALLOW_PRAGMA 1
+	::AP::rtl_comp_handler $name BINDTYPE {op} TYPE {fdiv} IMPL {fabric} LATENCY 4 ALLOW_PRAGMA 1
 }
 
 
-set name top_fdiv_32ns_32ns_32_6_no_dsp_1
+set name top_fdiv_32ns_32ns_32_5_no_dsp_1
 if {${::AESL::PGuard_rtl_comp_handler}} {
-	::AP::rtl_comp_handler $name BINDTYPE {op} TYPE {fdiv} IMPL {fabric} LATENCY 5 ALLOW_PRAGMA 1
+	::AP::rtl_comp_handler $name BINDTYPE {op} TYPE {fdiv} IMPL {fabric} LATENCY 4 ALLOW_PRAGMA 1
 }
 
 

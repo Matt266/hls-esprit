@@ -1,6 +1,8 @@
 #include "test_covariance.hpp"
 #include "test_evd.hpp"
 
+#include "top.hpp"
+
 int test_covariance(float tol);
 
 int main () {
@@ -10,7 +12,7 @@ int main () {
 
     if (ret != 0) return ret+10;
 
-    ret = test_evd(180, 1e-4);
+    ret = test_evd(eigvec_iters, 1e-4);
 
     if (ret != 0) return ret+20;
 

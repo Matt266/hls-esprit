@@ -1457,7 +1457,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>12.0</m_delay>
+				<m_delay>17.6</m_delay>
 				<m_topoIndex>21</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -1528,7 +1528,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>12.0</m_delay>
+				<m_delay>17.6</m_delay>
 				<m_topoIndex>22</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -2836,8 +2836,8 @@
 			<mDepth>-1</mDepth>
 			<mMinTripCount>-1</mMinTripCount>
 			<mMaxTripCount>-1</mMaxTripCount>
-			<mMinLatency>15</mMinLatency>
-			<mMaxLatency>15</mMaxLatency>
+			<mMinLatency>14</mMinLatency>
+			<mMaxLatency>14</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
@@ -2880,11 +2880,11 @@
 				<item>42</item>
 			</basic_blocks>
 			<mII>1</mII>
-			<mDepth>11</mDepth>
+			<mDepth>10</mDepth>
 			<mMinTripCount>4</mMinTripCount>
 			<mMaxTripCount>4</mMaxTripCount>
-			<mMinLatency>13</mMinLatency>
-			<mMaxLatency>13</mMaxLatency>
+			<mMinLatency>12</mMinLatency>
+			<mMaxLatency>12</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
@@ -2914,7 +2914,7 @@
 	</cdfg_regions>
 	<fsm class_id="24" tracking_level="1" version="0" object_id="_113">
 		<states class_id="25" tracking_level="0" version="0">
-			<count>11</count>
+			<count>10</count>
 			<item_version>0</item_version>
 			<item class_id="26" tracking_level="1" version="0" object_id="_114">
 				<id>1</id>
@@ -3074,13 +3074,13 @@
 					<item_version>0</item_version>
 					<item class_id_reference="28" object_id="_144">
 						<id>32</id>
-						<stage>6</stage>
-						<latency>6</latency>
+						<stage>5</stage>
+						<latency>5</latency>
 					</item>
 					<item class_id_reference="28" object_id="_145">
 						<id>33</id>
-						<stage>6</stage>
-						<latency>6</latency>
+						<stage>5</stage>
+						<latency>5</latency>
 					</item>
 				</operations>
 			</item>
@@ -3091,13 +3091,13 @@
 					<item_version>0</item_version>
 					<item class_id_reference="28" object_id="_147">
 						<id>32</id>
-						<stage>5</stage>
-						<latency>6</latency>
+						<stage>4</stage>
+						<latency>5</latency>
 					</item>
 					<item class_id_reference="28" object_id="_148">
 						<id>33</id>
-						<stage>5</stage>
-						<latency>6</latency>
+						<stage>4</stage>
+						<latency>5</latency>
 					</item>
 				</operations>
 			</item>
@@ -3108,13 +3108,13 @@
 					<item_version>0</item_version>
 					<item class_id_reference="28" object_id="_150">
 						<id>32</id>
-						<stage>4</stage>
-						<latency>6</latency>
+						<stage>3</stage>
+						<latency>5</latency>
 					</item>
 					<item class_id_reference="28" object_id="_151">
 						<id>33</id>
-						<stage>4</stage>
-						<latency>6</latency>
+						<stage>3</stage>
+						<latency>5</latency>
 					</item>
 				</operations>
 			</item>
@@ -3125,13 +3125,13 @@
 					<item_version>0</item_version>
 					<item class_id_reference="28" object_id="_153">
 						<id>32</id>
-						<stage>3</stage>
-						<latency>6</latency>
+						<stage>2</stage>
+						<latency>5</latency>
 					</item>
 					<item class_id_reference="28" object_id="_154">
 						<id>33</id>
-						<stage>3</stage>
-						<latency>6</latency>
+						<stage>2</stage>
+						<latency>5</latency>
 					</item>
 				</operations>
 			</item>
@@ -3142,106 +3142,89 @@
 					<item_version>0</item_version>
 					<item class_id_reference="28" object_id="_156">
 						<id>32</id>
-						<stage>2</stage>
-						<latency>6</latency>
+						<stage>1</stage>
+						<latency>5</latency>
 					</item>
 					<item class_id_reference="28" object_id="_157">
 						<id>33</id>
-						<stage>2</stage>
-						<latency>6</latency>
+						<stage>1</stage>
+						<latency>5</latency>
 					</item>
 				</operations>
 			</item>
 			<item class_id_reference="26" object_id="_158">
 				<id>9</id>
 				<operations>
-					<count>2</count>
-					<item_version>0</item_version>
-					<item class_id_reference="28" object_id="_159">
-						<id>32</id>
-						<stage>1</stage>
-						<latency>6</latency>
-					</item>
-					<item class_id_reference="28" object_id="_160">
-						<id>33</id>
-						<stage>1</stage>
-						<latency>6</latency>
-					</item>
-				</operations>
-			</item>
-			<item class_id_reference="26" object_id="_161">
-				<id>10</id>
-				<operations>
 					<count>3</count>
 					<item_version>0</item_version>
-					<item class_id_reference="28" object_id="_162">
+					<item class_id_reference="28" object_id="_159">
 						<id>34</id>
 						<stage>2</stage>
 						<latency>2</latency>
 					</item>
-					<item class_id_reference="28" object_id="_163">
+					<item class_id_reference="28" object_id="_160">
 						<id>35</id>
 						<stage>2</stage>
 						<latency>2</latency>
 					</item>
-					<item class_id_reference="28" object_id="_164">
+					<item class_id_reference="28" object_id="_161">
 						<id>43</id>
 						<stage>1</stage>
 						<latency>1</latency>
 					</item>
 				</operations>
 			</item>
-			<item class_id_reference="26" object_id="_165">
-				<id>11</id>
+			<item class_id_reference="26" object_id="_162">
+				<id>10</id>
 				<operations>
 					<count>10</count>
 					<item_version>0</item_version>
-					<item class_id_reference="28" object_id="_166">
+					<item class_id_reference="28" object_id="_163">
 						<id>19</id>
 						<stage>1</stage>
 						<latency>1</latency>
 					</item>
-					<item class_id_reference="28" object_id="_167">
+					<item class_id_reference="28" object_id="_164">
 						<id>20</id>
 						<stage>1</stage>
 						<latency>1</latency>
 					</item>
-					<item class_id_reference="28" object_id="_168">
+					<item class_id_reference="28" object_id="_165">
 						<id>21</id>
 						<stage>1</stage>
 						<latency>1</latency>
 					</item>
-					<item class_id_reference="28" object_id="_169">
+					<item class_id_reference="28" object_id="_166">
 						<id>34</id>
 						<stage>1</stage>
 						<latency>2</latency>
 					</item>
-					<item class_id_reference="28" object_id="_170">
+					<item class_id_reference="28" object_id="_167">
 						<id>35</id>
 						<stage>1</stage>
 						<latency>2</latency>
 					</item>
-					<item class_id_reference="28" object_id="_171">
+					<item class_id_reference="28" object_id="_168">
 						<id>36</id>
 						<stage>1</stage>
 						<latency>1</latency>
 					</item>
-					<item class_id_reference="28" object_id="_172">
+					<item class_id_reference="28" object_id="_169">
 						<id>37</id>
 						<stage>1</stage>
 						<latency>1</latency>
 					</item>
-					<item class_id_reference="28" object_id="_173">
+					<item class_id_reference="28" object_id="_170">
 						<id>38</id>
 						<stage>1</stage>
 						<latency>1</latency>
 					</item>
-					<item class_id_reference="28" object_id="_174">
+					<item class_id_reference="28" object_id="_171">
 						<id>39</id>
 						<stage>1</stage>
 						<latency>1</latency>
 					</item>
-					<item class_id_reference="28" object_id="_175">
+					<item class_id_reference="28" object_id="_172">
 						<id>41</id>
 						<stage>1</stage>
 						<latency>1</latency>
@@ -3250,9 +3233,9 @@
 			</item>
 		</states>
 		<transitions class_id="29" tracking_level="0" version="0">
-			<count>10</count>
+			<count>9</count>
 			<item_version>0</item_version>
-			<item class_id="30" tracking_level="1" version="0" object_id="_176">
+			<item class_id="30" tracking_level="1" version="0" object_id="_173">
 				<inState>2</inState>
 				<outState>3</outState>
 				<condition class_id="31" tracking_level="0" version="0">
@@ -3267,7 +3250,7 @@
 					</sop>
 				</condition>
 			</item>
-			<item class_id_reference="30" object_id="_177">
+			<item class_id_reference="30" object_id="_174">
 				<inState>3</inState>
 				<outState>4</outState>
 				<condition>
@@ -3282,7 +3265,7 @@
 					</sop>
 				</condition>
 			</item>
-			<item class_id_reference="30" object_id="_178">
+			<item class_id_reference="30" object_id="_175">
 				<inState>4</inState>
 				<outState>5</outState>
 				<condition>
@@ -3297,7 +3280,7 @@
 					</sop>
 				</condition>
 			</item>
-			<item class_id_reference="30" object_id="_179">
+			<item class_id_reference="30" object_id="_176">
 				<inState>5</inState>
 				<outState>6</outState>
 				<condition>
@@ -3312,7 +3295,7 @@
 					</sop>
 				</condition>
 			</item>
-			<item class_id_reference="30" object_id="_180">
+			<item class_id_reference="30" object_id="_177">
 				<inState>6</inState>
 				<outState>7</outState>
 				<condition>
@@ -3327,7 +3310,7 @@
 					</sop>
 				</condition>
 			</item>
-			<item class_id_reference="30" object_id="_181">
+			<item class_id_reference="30" object_id="_178">
 				<inState>7</inState>
 				<outState>8</outState>
 				<condition>
@@ -3342,7 +3325,7 @@
 					</sop>
 				</condition>
 			</item>
-			<item class_id_reference="30" object_id="_182">
+			<item class_id_reference="30" object_id="_179">
 				<inState>8</inState>
 				<outState>9</outState>
 				<condition>
@@ -3357,7 +3340,7 @@
 					</sop>
 				</condition>
 			</item>
-			<item class_id_reference="30" object_id="_183">
+			<item class_id_reference="30" object_id="_180">
 				<inState>9</inState>
 				<outState>10</outState>
 				<condition>
@@ -3372,22 +3355,7 @@
 					</sop>
 				</condition>
 			</item>
-			<item class_id_reference="30" object_id="_184">
-				<inState>10</inState>
-				<outState>11</outState>
-				<condition>
-					<id>-1</id>
-					<sop>
-						<count>1</count>
-						<item_version>0</item_version>
-						<item>
-							<count>0</count>
-							<item_version>0</item_version>
-						</item>
-					</sop>
-				</condition>
-			</item>
-			<item class_id_reference="30" object_id="_185">
+			<item class_id_reference="30" object_id="_181">
 				<inState>1</inState>
 				<outState>2</outState>
 				<condition>
@@ -3545,55 +3513,55 @@
 			<first>32</first>
 			<second>
 				<first>3</first>
-				<second>5</second>
+				<second>4</second>
 			</second>
 		</item>
 		<item>
 			<first>33</first>
 			<second>
 				<first>3</first>
-				<second>5</second>
+				<second>4</second>
 			</second>
 		</item>
 		<item>
 			<first>34</first>
 			<second>
-				<first>9</first>
+				<first>8</first>
 				<second>1</second>
 			</second>
 		</item>
 		<item>
 			<first>35</first>
 			<second>
-				<first>9</first>
+				<first>8</first>
 				<second>1</second>
 			</second>
 		</item>
 		<item>
 			<first>36</first>
 			<second>
-				<first>10</first>
+				<first>9</first>
 				<second>0</second>
 			</second>
 		</item>
 		<item>
 			<first>37</first>
 			<second>
-				<first>10</first>
+				<first>9</first>
 				<second>0</second>
 			</second>
 		</item>
 		<item>
 			<first>38</first>
 			<second>
-				<first>10</first>
+				<first>9</first>
 				<second>0</second>
 			</second>
 		</item>
 		<item>
 			<first>39</first>
 			<second>
-				<first>10</first>
+				<first>9</first>
 				<second>0</second>
 			</second>
 		</item>
@@ -3607,14 +3575,14 @@
 		<item>
 			<first>41</first>
 			<second>
-				<first>10</first>
+				<first>9</first>
 				<second>0</second>
 			</second>
 		</item>
 		<item>
 			<first>43</first>
 			<second>
-				<first>9</first>
+				<first>8</first>
 				<second>0</second>
 			</second>
 		</item>
@@ -3640,7 +3608,7 @@
 			<first>42</first>
 			<second>
 				<first>1</first>
-				<second>11</second>
+				<second>10</second>
 			</second>
 		</item>
 		<item>
@@ -3654,7 +3622,7 @@
 	<regions class_id="41" tracking_level="0" version="0">
 		<count>1</count>
 		<item_version>0</item_version>
-		<item class_id="42" tracking_level="1" version="0" object_id="_186">
+		<item class_id="42" tracking_level="1" version="0" object_id="_182">
 			<region_name>calc_mean_next</region_name>
 			<basic_blocks>
 				<count>2</count>
@@ -3669,7 +3637,7 @@
 			<anchor_node>-1</anchor_node>
 			<region_type>8</region_type>
 			<interval>1</interval>
-			<pipe_depth>11</pipe_depth>
+			<pipe_depth>10</pipe_depth>
 			<mDBIIViolationVec class_id="43" tracking_level="0" version="0">
 				<count>0</count>
 				<item_version>0</item_version>
@@ -3834,9 +3802,8 @@
 		<item>
 			<first>152</first>
 			<second>
-				<count>6</count>
+				<count>5</count>
 				<item_version>0</item_version>
-				<item>32</item>
 				<item>32</item>
 				<item>32</item>
 				<item>32</item>
@@ -3847,9 +3814,8 @@
 		<item>
 			<first>156</first>
 			<second>
-				<count>6</count>
+				<count>5</count>
 				<item_version>0</item_version>
-				<item>33</item>
 				<item>33</item>
 				<item>33</item>
 				<item>33</item>
@@ -4032,9 +3998,8 @@
 		<item>
 			<first>grp_fu_152</first>
 			<second>
-				<count>6</count>
+				<count>5</count>
 				<item_version>0</item_version>
-				<item>32</item>
 				<item>32</item>
 				<item>32</item>
 				<item>32</item>
@@ -4045,9 +4010,8 @@
 		<item>
 			<first>grp_fu_156</first>
 			<second>
-				<count>6</count>
+				<count>5</count>
 				<item_version>0</item_version>
-				<item>33</item>
 				<item>33</item>
 				<item>33</item>
 				<item>33</item>

@@ -9,54 +9,73 @@
 module top_operator_mul (
         ap_clk,
         ap_rst,
+        ap_start,
+        ap_done,
+        ap_idle,
+        ap_ready,
+        ap_ce,
         this_re_val,
         this_im_val,
         rhs_re_val,
         rhs_im_val,
         ap_return_0,
-        ap_return_1,
-        ap_ce
+        ap_return_1
 );
 
+parameter    ap_ST_fsm_pp0_stage0 = 1'd1;
 
 input   ap_clk;
 input   ap_rst;
+input   ap_start;
+output   ap_done;
+output   ap_idle;
+output   ap_ready;
+input   ap_ce;
 input  [31:0] this_re_val;
 input  [31:0] this_im_val;
 input  [31:0] rhs_re_val;
 input  [31:0] rhs_im_val;
 output  [31:0] ap_return_0;
 output  [31:0] ap_return_1;
-input   ap_ce;
 
-reg[31:0] ap_return_0;
-reg[31:0] ap_return_1;
+reg ap_done;
+reg ap_idle;
+reg ap_ready;
 
+(* fsm_encoding = "none" *) reg   [0:0] ap_CS_fsm;
+wire    ap_CS_fsm_pp0_stage0;
+wire    ap_enable_reg_pp0_iter0;
+reg    ap_enable_reg_pp0_iter1;
+reg    ap_enable_reg_pp0_iter2;
+reg    ap_idle_pp0;
+reg    ap_block_pp0_stage0_subdone;
 wire    ap_block_pp0_stage0_11001;
 wire   [31:0] grp_fu_44_p2;
-reg   [31:0] tmp1_reg_104;
-wire   [31:0] grp_fu_50_p2;
-reg   [31:0] tmp2_reg_109;
-wire   [31:0] grp_fu_56_p2;
-reg   [31:0] tmp3_reg_114;
-wire   [31:0] grp_fu_62_p2;
-reg   [31:0] tmp4_reg_119;
+wire   [31:0] grp_fu_51_p2;
+wire   [31:0] grp_fu_58_p2;
+wire   [31:0] grp_fu_65_p2;
 wire    ap_block_pp0_stage0;
 wire   [31:0] grp_fu_36_p2;
 wire   [31:0] grp_fu_40_p2;
 reg    grp_fu_36_ce;
 reg    grp_fu_40_ce;
 reg    grp_fu_44_ce;
-reg    grp_fu_50_ce;
-reg    grp_fu_56_ce;
-reg    grp_fu_62_ce;
-reg    ap_ce_reg;
-reg   [31:0] this_re_val_int_reg;
-reg   [31:0] this_im_val_int_reg;
-reg   [31:0] rhs_re_val_int_reg;
-reg   [31:0] rhs_im_val_int_reg;
-reg   [31:0] ap_return_0_int_reg;
-reg   [31:0] ap_return_1_int_reg;
+reg    grp_fu_51_ce;
+reg    grp_fu_58_ce;
+reg    grp_fu_65_ce;
+reg   [0:0] ap_NS_fsm;
+reg    ap_idle_pp0_0to1;
+reg    ap_reset_idle_pp0;
+reg    ap_reset_start_pp0;
+wire    ap_enable_pp0;
+wire    ap_ce_reg;
+
+// power-on initialization
+initial begin
+#0 ap_CS_fsm = 1'd1;
+#0 ap_enable_reg_pp0_iter1 = 1'b0;
+#0 ap_enable_reg_pp0_iter2 = 1'b0;
+end
 
 top_fsub_32ns_32ns_32_2_full_dsp_1 #(
     .ID( 1 ),
@@ -67,8 +86,8 @@ top_fsub_32ns_32ns_32_2_full_dsp_1 #(
 fsub_32ns_32ns_32_2_full_dsp_1_U215(
     .clk(ap_clk),
     .reset(ap_rst),
-    .din0(tmp1_reg_104),
-    .din1(tmp2_reg_109),
+    .din0(grp_fu_44_p2),
+    .din1(grp_fu_51_p2),
     .ce(grp_fu_36_ce),
     .dout(grp_fu_36_p2)
 );
@@ -82,8 +101,8 @@ top_fadd_32ns_32ns_32_2_full_dsp_1 #(
 fadd_32ns_32ns_32_2_full_dsp_1_U216(
     .clk(ap_clk),
     .reset(ap_rst),
-    .din0(tmp3_reg_114),
-    .din1(tmp4_reg_119),
+    .din0(grp_fu_58_p2),
+    .din1(grp_fu_65_p2),
     .ce(grp_fu_40_ce),
     .dout(grp_fu_40_p2)
 );
@@ -97,8 +116,8 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
 fmul_32ns_32ns_32_2_max_dsp_1_U217(
     .clk(ap_clk),
     .reset(ap_rst),
-    .din0(this_re_val_int_reg),
-    .din1(rhs_re_val_int_reg),
+    .din0(this_re_val),
+    .din1(rhs_re_val),
     .ce(grp_fu_44_ce),
     .dout(grp_fu_44_p2)
 );
@@ -112,10 +131,10 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
 fmul_32ns_32ns_32_2_max_dsp_1_U218(
     .clk(ap_clk),
     .reset(ap_rst),
-    .din0(this_im_val_int_reg),
-    .din1(rhs_im_val_int_reg),
-    .ce(grp_fu_50_ce),
-    .dout(grp_fu_50_p2)
+    .din0(this_im_val),
+    .din1(rhs_im_val),
+    .ce(grp_fu_51_ce),
+    .dout(grp_fu_51_p2)
 );
 
 top_fmul_32ns_32ns_32_2_max_dsp_1 #(
@@ -127,10 +146,10 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
 fmul_32ns_32ns_32_2_max_dsp_1_U219(
     .clk(ap_clk),
     .reset(ap_rst),
-    .din0(this_re_val_int_reg),
-    .din1(rhs_im_val_int_reg),
-    .ce(grp_fu_56_ce),
-    .dout(grp_fu_56_p2)
+    .din0(this_re_val),
+    .din1(rhs_im_val),
+    .ce(grp_fu_58_ce),
+    .dout(grp_fu_58_p2)
 );
 
 top_fmul_32ns_32ns_32_2_max_dsp_1 #(
@@ -142,63 +161,98 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
 fmul_32ns_32ns_32_2_max_dsp_1_U220(
     .clk(ap_clk),
     .reset(ap_rst),
-    .din0(this_im_val_int_reg),
-    .din1(rhs_re_val_int_reg),
-    .ce(grp_fu_62_ce),
-    .dout(grp_fu_62_p2)
+    .din0(this_im_val),
+    .din1(rhs_re_val),
+    .ce(grp_fu_65_ce),
+    .dout(grp_fu_65_p2)
 );
 
 always @ (posedge ap_clk) begin
-    ap_ce_reg <= ap_ce;
-end
-
-always @ (posedge ap_clk) begin
-    if ((1'b1 == ap_ce_reg)) begin
-        ap_return_0_int_reg <= grp_fu_36_p2;
-        ap_return_1_int_reg <= grp_fu_40_p2;
-    end
-end
-
-always @ (posedge ap_clk) begin
-    if ((1'b1 == ap_ce)) begin
-        rhs_im_val_int_reg <= rhs_im_val;
-        rhs_re_val_int_reg <= rhs_re_val;
-        this_im_val_int_reg <= this_im_val;
-        this_re_val_int_reg <= this_re_val;
-    end
-end
-
-always @ (posedge ap_clk) begin
-    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_ce_reg))) begin
-        tmp1_reg_104 <= grp_fu_44_p2;
-        tmp2_reg_109 <= grp_fu_50_p2;
-        tmp3_reg_114 <= grp_fu_56_p2;
-        tmp4_reg_119 <= grp_fu_62_p2;
-    end
-end
-
-always @ (*) begin
-    if ((1'b0 == ap_ce_reg)) begin
-        ap_return_0 = ap_return_0_int_reg;
-    end else if ((1'b1 == ap_ce_reg)) begin
-        ap_return_0 = grp_fu_36_p2;
+    if (ap_rst == 1'b1) begin
+        ap_CS_fsm <= ap_ST_fsm_pp0_stage0;
     end else begin
-        ap_return_0 = 'bx;
+        ap_CS_fsm <= ap_NS_fsm;
     end
 end
 
-always @ (*) begin
-    if ((1'b0 == ap_ce_reg)) begin
-        ap_return_1 = ap_return_1_int_reg;
-    end else if ((1'b1 == ap_ce_reg)) begin
-        ap_return_1 = grp_fu_40_p2;
+always @ (posedge ap_clk) begin
+    if (ap_rst == 1'b1) begin
+        ap_enable_reg_pp0_iter1 <= 1'b0;
     end else begin
-        ap_return_1 = 'bx;
+        if (((1'b0 == ap_block_pp0_stage0_subdone) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+            ap_enable_reg_pp0_iter1 <= ap_start;
+        end
+    end
+end
+
+always @ (posedge ap_clk) begin
+    if (ap_rst == 1'b1) begin
+        ap_enable_reg_pp0_iter2 <= 1'b0;
+    end else begin
+        if ((1'b0 == ap_block_pp0_stage0_subdone)) begin
+            ap_enable_reg_pp0_iter2 <= ap_enable_reg_pp0_iter1;
+        end
     end
 end
 
 always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_ce_reg))) begin
+    if (((1'b0 == ap_block_pp0_stage0_subdone) & (ap_enable_reg_pp0_iter2 == 1'b1))) begin
+        ap_done = 1'b1;
+    end else begin
+        ap_done = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if (((ap_start == 1'b0) & (ap_idle_pp0 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        ap_idle = 1'b1;
+    end else begin
+        ap_idle = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if (((ap_enable_reg_pp0_iter2 == 1'b0) & (ap_enable_reg_pp0_iter1 == 1'b0) & (ap_enable_reg_pp0_iter0 == 1'b0))) begin
+        ap_idle_pp0 = 1'b1;
+    end else begin
+        ap_idle_pp0 = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if (((ap_enable_reg_pp0_iter1 == 1'b0) & (ap_enable_reg_pp0_iter0 == 1'b0))) begin
+        ap_idle_pp0_0to1 = 1'b1;
+    end else begin
+        ap_idle_pp0_0to1 = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if (((1'b0 == ap_block_pp0_stage0_subdone) & (ap_enable_reg_pp0_iter0 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        ap_ready = 1'b1;
+    end else begin
+        ap_ready = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if (((ap_start == 1'b0) & (ap_idle_pp0_0to1 == 1'b1))) begin
+        ap_reset_idle_pp0 = 1'b1;
+    end else begin
+        ap_reset_idle_pp0 = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if (((ap_start == 1'b1) & (ap_idle_pp0_0to1 == 1'b1))) begin
+        ap_reset_start_pp0 = 1'b1;
+    end else begin
+        ap_reset_start_pp0 = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_ce) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         grp_fu_36_ce = 1'b1;
     end else begin
         grp_fu_36_ce = 1'b0;
@@ -206,7 +260,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_ce_reg))) begin
+    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_ce) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         grp_fu_40_ce = 1'b1;
     end else begin
         grp_fu_40_ce = 1'b0;
@@ -214,7 +268,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_ce_reg))) begin
+    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_ce) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         grp_fu_44_ce = 1'b1;
     end else begin
         grp_fu_44_ce = 1'b0;
@@ -222,31 +276,56 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_ce_reg))) begin
-        grp_fu_50_ce = 1'b1;
+    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_ce) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        grp_fu_51_ce = 1'b1;
     end else begin
-        grp_fu_50_ce = 1'b0;
+        grp_fu_51_ce = 1'b0;
     end
 end
 
 always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_ce_reg))) begin
-        grp_fu_56_ce = 1'b1;
+    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_ce) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        grp_fu_58_ce = 1'b1;
     end else begin
-        grp_fu_56_ce = 1'b0;
+        grp_fu_58_ce = 1'b0;
     end
 end
 
 always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_ce_reg))) begin
-        grp_fu_62_ce = 1'b1;
+    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_ce) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        grp_fu_65_ce = 1'b1;
     end else begin
-        grp_fu_62_ce = 1'b0;
+        grp_fu_65_ce = 1'b0;
     end
 end
+
+always @ (*) begin
+    case (ap_CS_fsm)
+        ap_ST_fsm_pp0_stage0 : begin
+            ap_NS_fsm = ap_ST_fsm_pp0_stage0;
+        end
+        default : begin
+            ap_NS_fsm = 'bx;
+        end
+    endcase
+end
+
+assign ap_CS_fsm_pp0_stage0 = ap_CS_fsm[32'd0];
 
 assign ap_block_pp0_stage0 = ~(1'b1 == 1'b1);
 
 assign ap_block_pp0_stage0_11001 = ~(1'b1 == 1'b1);
+
+always @ (*) begin
+    ap_block_pp0_stage0_subdone = (1'b0 == ap_ce);
+end
+
+assign ap_enable_pp0 = (ap_idle_pp0 ^ 1'b1);
+
+assign ap_enable_reg_pp0_iter0 = ap_start;
+
+assign ap_return_0 = grp_fu_36_p2;
+
+assign ap_return_1 = grp_fu_40_p2;
 
 endmodule //top_operator_mul

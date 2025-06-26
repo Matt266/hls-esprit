@@ -631,7 +631,7 @@ arrayinit.body10:6 %br_ln7 = br i1 %icmp_ln7, void %arrayinit.body10, void %arra
 </and_exp></or_exp>
 </condition>
 
-<Node id="35" bw="8" op_0_bw="32">
+<Node id="35" bw="9" op_0_bw="32">
 <![CDATA[
 arrayinit.end22:0 %m = alloca i32 1
 
@@ -775,9 +775,9 @@ arrayinit.end22:9 %store_ln50 = store i32 0, i2 %this_im_6
 </and_exp></or_exp>
 </condition>
 
-<Node id="46" bw="0" op_0_bw="8" op_1_bw="8">
+<Node id="46" bw="0" op_0_bw="9" op_1_bw="9">
 <![CDATA[
-arrayinit.end22:11 %store_ln11 = store i8 0, i8 %m
+arrayinit.end22:11 %store_ln11 = store i9 0, i9 %m
 
 ]]></Node>
 <StgValue><ssdm name="store_ln11"/></StgValue>
@@ -874,9 +874,9 @@ arrayinit.end22:12 %br_ln11 = br void %read_data_vector
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="49" bw="8" op_0_bw="8" op_1_bw="0">
+<Node id="49" bw="9" op_0_bw="9" op_1_bw="0">
 <![CDATA[
-read_data_vector:0 %m_2 = load i8 %m
+read_data_vector:0 %m_2 = load i9 %m
 
 ]]></Node>
 <StgValue><ssdm name="m_2"/></StgValue>
@@ -889,9 +889,9 @@ read_data_vector:0 %m_2 = load i8 %m
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="50" bw="1" op_0_bw="8" op_1_bw="8">
+<Node id="50" bw="1" op_0_bw="9" op_1_bw="9">
 <![CDATA[
-read_data_vector:1 %icmp_ln11 = icmp_eq  i8 %m_2, i8 180
+read_data_vector:1 %icmp_ln11 = icmp_eq  i9 %m_2, i9 500
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln11"/></StgValue>
@@ -904,9 +904,9 @@ read_data_vector:1 %icmp_ln11 = icmp_eq  i8 %m_2, i8 180
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="51" bw="8" op_0_bw="8" op_1_bw="8">
+<Node id="51" bw="9" op_0_bw="9" op_1_bw="9">
 <![CDATA[
-read_data_vector:2 %m_1 = add i8 %m_2, i8 1
+read_data_vector:2 %m_1 = add i9 %m_2, i9 1
 
 ]]></Node>
 <StgValue><ssdm name="m_1"/></StgValue>
@@ -967,9 +967,9 @@ read_data_vector.split:3 %call_ln0 = call void @welford_covariance_Pipeline_read
 </and_exp></or_exp>
 </condition>
 
-<Node id="63" bw="0" op_0_bw="8" op_1_bw="8" op_2_bw="0" op_3_bw="0">
+<Node id="63" bw="0" op_0_bw="9" op_1_bw="9" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-read_data_vector.split:9 %store_ln11 = store i8 %m_1, i8 %m
+read_data_vector.split:9 %store_ln11 = store i9 %m_1, i9 %m
 
 ]]></Node>
 <StgValue><ssdm name="store_ln11"/></StgValue>
@@ -1032,9 +1032,9 @@ read_data_vector.split:3 %call_ln0 = call void @welford_covariance_Pipeline_read
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="58" bw="32" op_0_bw="8">
+<Node id="58" bw="32" op_0_bw="9">
 <![CDATA[
-read_data_vector.split:4 %m_1_cast = zext i8 %m_1
+read_data_vector.split:4 %m_1_cast = zext i9 %m_1
 
 ]]></Node>
 <StgValue><ssdm name="m_1_cast"/></StgValue>
@@ -1172,7 +1172,7 @@ read_data_vector.split:8 %call_ln0 = call void @welford_covariance_Pipeline_upda
 
 <Node id="54" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64">
 <![CDATA[
-read_data_vector.split:0 %speclooptripcount_ln11 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 180, i64 180, i64 180
+read_data_vector.split:0 %speclooptripcount_ln11 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 500, i64 500, i64 500
 
 ]]></Node>
 <StgValue><ssdm name="speclooptripcount_ln11"/></StgValue>

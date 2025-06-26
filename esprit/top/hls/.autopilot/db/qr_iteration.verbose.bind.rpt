@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qr_iteration'
 ================================================================
-* Date:           Thu Jun 26 16:09:46 2025
+* Date:           Thu Jun 26 18:58:20 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,28 +20,28 @@
     +--------+----------+-----------+------------+
     |  Clock |  Target  | Estimated | Uncertainty|
     +--------+----------+-----------+------------+
-    |ap_clk  |  20.00 ns|  14.751 ns|     5.40 ns|
+    |ap_clk  |  40.00 ns|  27.791 ns|    10.80 ns|
     +--------+----------+-----------+------------+
 
 + Latency: 
     * Summary: 
-    +---------+---------+----------+----------+--------+--------+---------+
-    |  Latency (cycles) |  Latency (absolute) |     Interval    | Pipeline|
-    |   min   |   max   |    min   |    max   |   min  |   max  |   Type  |
-    +---------+---------+----------+----------+--------+--------+---------+
-    |   103182|   103182|  2.064 ms|  2.064 ms|  103182|  103182|       no|
-    +---------+---------+----------+----------+--------+--------+---------+
+    +---------+---------+----------+----------+-------+-------+---------+
+    |  Latency (cycles) |  Latency (absolute) |    Interval   | Pipeline|
+    |   min   |   max   |    min   |    max   |  min  |  max  |   Type  |
+    +---------+---------+----------+----------+-------+-------+---------+
+    |    45943|    45943|  1.838 ms|  1.838 ms|  45943|  45943|       no|
+    +---------+---------+----------+----------+-------+-------+---------+
 
     + Detail: 
         * Instance: 
-        +-----------------------------------------------------------------+-------------------------------------------------------+---------+---------+----------+----------+--------+--------+-----------------------------------------------+
-        |                                                                 |                                                       |  Latency (cycles) |  Latency (absolute) |     Interval    |                    Pipeline                   |
-        |                             Instance                            |                         Module                        |   min   |   max   |    min   |    max   |   min  |   max  |                      Type                     |
-        +-----------------------------------------------------------------+-------------------------------------------------------+---------+---------+----------+----------+--------+--------+-----------------------------------------------+
-        |grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38  |qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2  |       18|       18|  0.360 us|  0.360 us|      17|      17|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45                  |qr_iteration_Pipeline_VITIS_LOOP_31_3                  |   103141|   103141|  2.063 ms|  2.063 ms|  103141|  103141|                                             no|
-        |grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50  |qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5  |       18|       18|  0.360 us|  0.360 us|      17|      17|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        +-----------------------------------------------------------------+-------------------------------------------------------+---------+---------+----------+----------+--------+--------+-----------------------------------------------+
+        +-----------------------------------------------------------------+-------------------------------------------------------+---------+---------+----------+----------+-------+-------+-----------------------------------------------+
+        |                                                                 |                                                       |  Latency (cycles) |  Latency (absolute) |    Interval   |                    Pipeline                   |
+        |                             Instance                            |                         Module                        |   min   |   max   |    min   |    max   |  min  |  max  |                      Type                     |
+        +-----------------------------------------------------------------+-------------------------------------------------------+---------+---------+----------+----------+-------+-------+-----------------------------------------------+
+        |grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38  |qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2  |       18|       18|  0.720 us|  0.720 us|     17|     17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45                  |qr_iteration_Pipeline_VITIS_LOOP_31_3                  |    45902|    45902|  1.836 ms|  1.836 ms|  45901|  45901|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50  |qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5  |       18|       18|  0.720 us|  0.720 us|     17|     17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        +-----------------------------------------------------------------+-------------------------------------------------------+---------+---------+----------+----------+-------+-------+-----------------------------------------------+
 
         * Loop: 
         N/A
@@ -98,8 +98,8 @@ State 3 <SV = 2> <Delay = 0.00>
 ST_3 : Operation 11 [1/1] (0.00ns)   --->   "%empty_72 = wait i32 @_ssdm_op_Wait"   --->   Operation 11 'wait' 'empty_72' <Predicate = true> <Delay = 0.00>
 ST_3 : Operation 12 [2/2] (0.00ns)   --->   "%call_ln0 = call void @qr_iteration_Pipeline_VITIS_LOOP_31_3, i64 %matrixTStrm"   --->   Operation 12 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
-State 4 <SV = 3> <Delay = 1.19>
-ST_4 : Operation 13 [1/2] (1.19ns)   --->   "%call_ln0 = call void @qr_iteration_Pipeline_VITIS_LOOP_31_3, i64 %matrixTStrm"   --->   Operation 13 'call' 'call_ln0' <Predicate = true> <Delay = 1.19> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+State 4 <SV = 3> <Delay = 1.61>
+ST_4 : Operation 13 [1/2] (1.61ns)   --->   "%call_ln0 = call void @qr_iteration_Pipeline_VITIS_LOOP_31_3, i64 %matrixTStrm"   --->   Operation 13 'call' 'call_ln0' <Predicate = true> <Delay = 1.61> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 5 <SV = 4> <Delay = 0.00>
 ST_5 : Operation 14 [1/1] (0.00ns)   --->   "%empty_73 = wait i32 @_ssdm_op_Wait"   --->   Operation 14 'wait' 'empty_73' <Predicate = true> <Delay = 0.00>
@@ -414,10 +414,10 @@ ret_ln51          (ret          ) [ 0000000]
 | Operation|                         Functional Unit                         |   BRAM  |   DSP   |  Delay  |    FF   |   LUT   |   URAM  |
 |----------|-----------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
 |          | grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38 |    0    |    0    |    0    |    5    |    24   |    0    |
-|   call   |         grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45         |    0    |   490   | 209.833 |  50617  |  43785  |    0    |
+|   call   |         grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45         |    0    |   490   | 278.587 |  49526  |  44989  |    0    |
 |          | grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50 |    0    |    0    |    0    |    12   |    70   |    0    |
 |----------|-----------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
-|   Total  |                                                                 |    0    |   490   | 209.833 |  50634  |  43879  |    0    |
+|   Total  |                                                                 |    0    |   490   | 278.587 |  49543  |  45083  |    0    |
 |----------|-----------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
 
 Memories:
@@ -445,10 +445,10 @@ N/A
 +-----------+--------+--------+--------+--------+--------+--------+
 |           |  BRAM  |   DSP  |  Delay |   FF   |   LUT  |  URAM  |
 +-----------+--------+--------+--------+--------+--------+--------+
-|  Function |    0   |   490  |   209  |  50634 |  43879 |    0   |
+|  Function |    0   |   490  |   278  |  49543 |  45083 |    0   |
 |   Memory  |    -   |    -   |    -   |    -   |    -   |    -   |
 |Multiplexer|    -   |    -   |    -   |    -   |    -   |    -   |
 |  Register |    -   |    -   |    -   |   64   |    -   |    -   |
 +-----------+--------+--------+--------+--------+--------+--------+
-|   Total   |    0   |   490  |   209  |  50698 |  43879 |    0   |
+|   Total   |    0   |   490  |   278  |  49607 |  45083 |    0   |
 +-----------+--------+--------+--------+--------+--------+--------+

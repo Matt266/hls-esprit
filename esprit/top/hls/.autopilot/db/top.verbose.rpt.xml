@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'top'" level="0">
-<item name = "Date">Thu Jun 26 16:10:13 2025
+<item name = "Date">Thu Jun 26 18:58:53 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">20.00 ns, 14.751 ns, 5.40 ns</column>
+<column name="ap_clk">40.00 ns, 27.791 ns, 10.80 ns</column>
 </table>
 </item>
 </section>
@@ -24,15 +24,15 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">103195, 103195, 2.064 ms, 2.064 ms, 103183, 103183, dataflow</column>
+<column name="">45955, 45955, 1.838 ms, 1.838 ms, 45944, 45944, dataflow</column>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="welford_covariance_U0">welford_covariance, 10858, 10858, 0.217 ms, 0.217 ms, 10858, 10858, no</column>
-<column name="qr_iteration_U0">qr_iteration, 103182, 103182, 2.064 ms, 2.064 ms, 103182, 103182, no</column>
+<column name="welford_covariance_U0">welford_covariance, 28057, 28057, 1.122 ms, 1.122 ms, 28057, 28057, no</column>
+<column name="qr_iteration_U0">qr_iteration, 45943, 45943, 1.838 ms, 1.838 ms, 45943, 45943, no</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
@@ -51,12 +51,12 @@
 <column name="DSP">-, -, -, -, -</column>
 <column name="Expression">-, -, 0, 4, -</column>
 <column name="FIFO">-, -, 99, 67, -</column>
-<column name="Instance">0, 518, 63146, 52999, 0</column>
+<column name="Instance">0, 518, 54027, 51509, 0</column>
 <column name="Memory">-, -, -, -, -</column>
 <column name="Multiplexer">-, -, -, -, -</column>
 <column name="Register">-, -, -, -, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
-<specialColumn name="Utilization (%)">0, 12, 7, 12, 0</specialColumn>
+<specialColumn name="Utilization (%)">0, 12, 6, 12, 0</specialColumn>
 </table>
 </item>
 <item name = "Detail">
@@ -64,8 +64,8 @@
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
 <column name="control_s_axi_U">control_s_axi, 0, 0, 106, 168, 0</column>
-<column name="qr_iteration_U0">qr_iteration, 0, 490, 59742, 48687, 0</column>
-<column name="welford_covariance_U0">welford_covariance, 0, 28, 3298, 4144, 0</column>
+<column name="qr_iteration_U0">qr_iteration, 0, 490, 50951, 47195, 0</column>
+<column name="welford_covariance_U0">welford_covariance, 0, 28, 2970, 4146, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">

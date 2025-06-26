@@ -136,7 +136,6 @@ reg    ap_enable_reg_pp0_iter6;
 reg    ap_enable_reg_pp0_iter7;
 reg    ap_enable_reg_pp0_iter8;
 reg    ap_enable_reg_pp0_iter9;
-reg    ap_enable_reg_pp0_iter10;
 reg    ap_idle_pp0;
 wire    ap_block_pp0_stage0_subdone;
 wire   [0:0] icmp_ln17_fu_168_p2;
@@ -154,7 +153,6 @@ reg   [63:0] zext_ln17_reg_210_pp0_iter5_reg;
 reg   [63:0] zext_ln17_reg_210_pp0_iter6_reg;
 reg   [63:0] zext_ln17_reg_210_pp0_iter7_reg;
 reg   [63:0] zext_ln17_reg_210_pp0_iter8_reg;
-reg   [63:0] zext_ln17_reg_210_pp0_iter9_reg;
 reg   [31:0] tmp_re_reg_246;
 reg   [31:0] tmp_re_reg_246_pp0_iter2_reg;
 reg   [31:0] tmp_re_reg_246_pp0_iter3_reg;
@@ -162,7 +160,6 @@ reg   [31:0] tmp_re_reg_246_pp0_iter4_reg;
 reg   [31:0] tmp_re_reg_246_pp0_iter5_reg;
 reg   [31:0] tmp_re_reg_246_pp0_iter6_reg;
 reg   [31:0] tmp_re_reg_246_pp0_iter7_reg;
-reg   [31:0] tmp_re_reg_246_pp0_iter8_reg;
 reg   [31:0] tmp_im_reg_252;
 reg   [31:0] tmp_im_reg_252_pp0_iter2_reg;
 reg   [31:0] tmp_im_reg_252_pp0_iter3_reg;
@@ -170,7 +167,6 @@ reg   [31:0] tmp_im_reg_252_pp0_iter4_reg;
 reg   [31:0] tmp_im_reg_252_pp0_iter5_reg;
 reg   [31:0] tmp_im_reg_252_pp0_iter6_reg;
 reg   [31:0] tmp_im_reg_252_pp0_iter7_reg;
-reg   [31:0] tmp_im_reg_252_pp0_iter8_reg;
 reg   [31:0] tmp2_re_10_reg_258;
 reg   [31:0] tmp2_im_10_reg_263;
 reg   [31:0] tmp_re_4_reg_268;
@@ -200,7 +196,6 @@ reg    ap_loop_exit_ready_pp0_iter5_reg;
 reg    ap_loop_exit_ready_pp0_iter6_reg;
 reg    ap_loop_exit_ready_pp0_iter7_reg;
 reg    ap_loop_exit_ready_pp0_iter8_reg;
-reg    ap_loop_exit_ready_pp0_iter9_reg;
 reg   [0:0] ap_NS_fsm;
 wire    ap_enable_pp0;
 wire    ap_start_int;
@@ -220,7 +215,6 @@ initial begin
 #0 ap_enable_reg_pp0_iter7 = 1'b0;
 #0 ap_enable_reg_pp0_iter8 = 1'b0;
 #0 ap_enable_reg_pp0_iter9 = 1'b0;
-#0 ap_enable_reg_pp0_iter10 = 1'b0;
 #0 n_1_fu_42 = 3'd0;
 #0 ap_done_reg = 1'b0;
 end
@@ -254,7 +248,7 @@ always @ (posedge ap_clk) begin
     end else begin
         if ((ap_continue_int == 1'b1)) begin
             ap_done_reg <= 1'b0;
-        end else if (((1'b0 == ap_block_pp0_stage0_subdone) & (ap_loop_exit_ready_pp0_iter9_reg == 1'b1))) begin
+        end else if (((1'b0 == ap_block_pp0_stage0_subdone) & (ap_loop_exit_ready_pp0_iter8_reg == 1'b1))) begin
             ap_done_reg <= 1'b1;
         end
     end
@@ -268,16 +262,6 @@ always @ (posedge ap_clk) begin
             ap_enable_reg_pp0_iter1 <= 1'b0;
         end else if (((1'b0 == ap_block_pp0_stage0_subdone) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
             ap_enable_reg_pp0_iter1 <= ap_start_int;
-        end
-    end
-end
-
-always @ (posedge ap_clk) begin
-    if (ap_rst == 1'b1) begin
-        ap_enable_reg_pp0_iter10 <= 1'b0;
-    end else begin
-        if ((1'b0 == ap_block_pp0_stage0_subdone)) begin
-            ap_enable_reg_pp0_iter10 <= ap_enable_reg_pp0_iter9;
         end
     end
 end
@@ -391,7 +375,6 @@ always @ (posedge ap_clk) begin
         ap_loop_exit_ready_pp0_iter6_reg <= ap_loop_exit_ready_pp0_iter5_reg;
         ap_loop_exit_ready_pp0_iter7_reg <= ap_loop_exit_ready_pp0_iter6_reg;
         ap_loop_exit_ready_pp0_iter8_reg <= ap_loop_exit_ready_pp0_iter7_reg;
-        ap_loop_exit_ready_pp0_iter9_reg <= ap_loop_exit_ready_pp0_iter8_reg;
         tmp2_im_10_reg_263 <= grp_fu_402_p_dout0;
         tmp2_re_10_reg_258 <= grp_fu_398_p_dout0;
         tmp_im_4_reg_273 <= grp_fu_418_p_dout0;
@@ -401,7 +384,6 @@ always @ (posedge ap_clk) begin
         tmp_im_reg_252_pp0_iter5_reg <= tmp_im_reg_252_pp0_iter4_reg;
         tmp_im_reg_252_pp0_iter6_reg <= tmp_im_reg_252_pp0_iter5_reg;
         tmp_im_reg_252_pp0_iter7_reg <= tmp_im_reg_252_pp0_iter6_reg;
-        tmp_im_reg_252_pp0_iter8_reg <= tmp_im_reg_252_pp0_iter7_reg;
         tmp_re_4_reg_268 <= grp_fu_414_p_dout0;
         tmp_re_reg_246_pp0_iter2_reg <= tmp_re_reg_246;
         tmp_re_reg_246_pp0_iter3_reg <= tmp_re_reg_246_pp0_iter2_reg;
@@ -409,7 +391,6 @@ always @ (posedge ap_clk) begin
         tmp_re_reg_246_pp0_iter5_reg <= tmp_re_reg_246_pp0_iter4_reg;
         tmp_re_reg_246_pp0_iter6_reg <= tmp_re_reg_246_pp0_iter5_reg;
         tmp_re_reg_246_pp0_iter7_reg <= tmp_re_reg_246_pp0_iter6_reg;
-        tmp_re_reg_246_pp0_iter8_reg <= tmp_re_reg_246_pp0_iter7_reg;
         zext_ln17_reg_210_pp0_iter2_reg[2 : 0] <= zext_ln17_reg_210_pp0_iter1_reg[2 : 0];
         zext_ln17_reg_210_pp0_iter3_reg[2 : 0] <= zext_ln17_reg_210_pp0_iter2_reg[2 : 0];
         zext_ln17_reg_210_pp0_iter4_reg[2 : 0] <= zext_ln17_reg_210_pp0_iter3_reg[2 : 0];
@@ -417,7 +398,6 @@ always @ (posedge ap_clk) begin
         zext_ln17_reg_210_pp0_iter6_reg[2 : 0] <= zext_ln17_reg_210_pp0_iter5_reg[2 : 0];
         zext_ln17_reg_210_pp0_iter7_reg[2 : 0] <= zext_ln17_reg_210_pp0_iter6_reg[2 : 0];
         zext_ln17_reg_210_pp0_iter8_reg[2 : 0] <= zext_ln17_reg_210_pp0_iter7_reg[2 : 0];
-        zext_ln17_reg_210_pp0_iter9_reg[2 : 0] <= zext_ln17_reg_210_pp0_iter8_reg[2 : 0];
     end
 end
 
@@ -446,7 +426,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0_subdone) & (ap_loop_exit_ready_pp0_iter9_reg == 1'b1))) begin
+    if (((1'b0 == ap_block_pp0_stage0_subdone) & (ap_loop_exit_ready_pp0_iter8_reg == 1'b1))) begin
         ap_done_int = 1'b1;
     end else begin
         ap_done_int = ap_done_reg;
@@ -462,7 +442,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((ap_enable_reg_pp0_iter10 == 1'b0) & (ap_enable_reg_pp0_iter9 == 1'b0) & (ap_enable_reg_pp0_iter8 == 1'b0) & (ap_enable_reg_pp0_iter7 == 1'b0) & (ap_enable_reg_pp0_iter6 == 1'b0) & (ap_enable_reg_pp0_iter5 == 1'b0) & (ap_enable_reg_pp0_iter4 == 1'b0) & (ap_enable_reg_pp0_iter3 == 1'b0) & (ap_enable_reg_pp0_iter2 == 1'b0) & (ap_enable_reg_pp0_iter1 == 1'b0) & (ap_enable_reg_pp0_iter0 == 1'b0))) begin
+    if (((ap_enable_reg_pp0_iter9 == 1'b0) & (ap_enable_reg_pp0_iter8 == 1'b0) & (ap_enable_reg_pp0_iter7 == 1'b0) & (ap_enable_reg_pp0_iter6 == 1'b0) & (ap_enable_reg_pp0_iter5 == 1'b0) & (ap_enable_reg_pp0_iter4 == 1'b0) & (ap_enable_reg_pp0_iter3 == 1'b0) & (ap_enable_reg_pp0_iter2 == 1'b0) & (ap_enable_reg_pp0_iter1 == 1'b0) & (ap_enable_reg_pp0_iter0 == 1'b0))) begin
         ap_idle_pp0 = 1'b1;
     end else begin
         ap_idle_pp0 = 1'b0;
@@ -494,7 +474,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0_11001) & (ap_enable_reg_pp0_iter10 == 1'b1))) begin
+    if (((1'b0 == ap_block_pp0_stage0_11001) & (ap_enable_reg_pp0_iter9 == 1'b1))) begin
         mean_next_im_ce0_local = 1'b1;
     end else begin
         mean_next_im_ce0_local = 1'b0;
@@ -502,7 +482,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0_11001) & (ap_enable_reg_pp0_iter10 == 1'b1))) begin
+    if (((1'b0 == ap_block_pp0_stage0_11001) & (ap_enable_reg_pp0_iter9 == 1'b1))) begin
         mean_next_im_we0_local = 1'b1;
     end else begin
         mean_next_im_we0_local = 1'b0;
@@ -510,7 +490,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0_11001) & (ap_enable_reg_pp0_iter10 == 1'b1))) begin
+    if (((1'b0 == ap_block_pp0_stage0_11001) & (ap_enable_reg_pp0_iter9 == 1'b1))) begin
         mean_next_re_ce0_local = 1'b1;
     end else begin
         mean_next_re_ce0_local = 1'b0;
@@ -518,7 +498,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0_11001) & (ap_enable_reg_pp0_iter10 == 1'b1))) begin
+    if (((1'b0 == ap_block_pp0_stage0_11001) & (ap_enable_reg_pp0_iter9 == 1'b1))) begin
         mean_next_re_we0_local = 1'b1;
     end else begin
         mean_next_re_we0_local = 1'b0;
@@ -592,7 +572,7 @@ assign grp_fu_402_p_opcode = 2'd1;
 
 assign grp_fu_406_p_ce = 1'b1;
 
-assign grp_fu_406_p_din0 = tmp_re_reg_246_pp0_iter8_reg;
+assign grp_fu_406_p_din0 = tmp_re_reg_246_pp0_iter7_reg;
 
 assign grp_fu_406_p_din1 = tmp_re_4_reg_268;
 
@@ -600,7 +580,7 @@ assign grp_fu_406_p_opcode = 2'd0;
 
 assign grp_fu_410_p_ce = 1'b1;
 
-assign grp_fu_410_p_din0 = tmp_im_reg_252_pp0_iter8_reg;
+assign grp_fu_410_p_din0 = tmp_im_reg_252_pp0_iter7_reg;
 
 assign grp_fu_410_p_din1 = tmp_im_4_reg_273;
 
@@ -624,7 +604,7 @@ assign mean_im_address0 = zext_ln17_fu_180_p1;
 
 assign mean_im_ce0 = mean_im_ce0_local;
 
-assign mean_next_im_address0 = zext_ln17_reg_210_pp0_iter9_reg;
+assign mean_next_im_address0 = zext_ln17_reg_210_pp0_iter8_reg;
 
 assign mean_next_im_ce0 = mean_next_im_ce0_local;
 
@@ -632,7 +612,7 @@ assign mean_next_im_d0 = grp_fu_410_p_dout0;
 
 assign mean_next_im_we0 = mean_next_im_we0_local;
 
-assign mean_next_re_address0 = zext_ln17_reg_210_pp0_iter9_reg;
+assign mean_next_re_address0 = zext_ln17_reg_210_pp0_iter8_reg;
 
 assign mean_next_re_ce0 = mean_next_re_ce0_local;
 
@@ -656,7 +636,6 @@ always @ (posedge ap_clk) begin
     zext_ln17_reg_210_pp0_iter6_reg[63:3] <= 61'b0000000000000000000000000000000000000000000000000000000000000;
     zext_ln17_reg_210_pp0_iter7_reg[63:3] <= 61'b0000000000000000000000000000000000000000000000000000000000000;
     zext_ln17_reg_210_pp0_iter8_reg[63:3] <= 61'b0000000000000000000000000000000000000000000000000000000000000;
-    zext_ln17_reg_210_pp0_iter9_reg[63:3] <= 61'b0000000000000000000000000000000000000000000000000000000000000;
 end
 
 endmodule //top_welford_covariance_Pipeline_calc_mean_next

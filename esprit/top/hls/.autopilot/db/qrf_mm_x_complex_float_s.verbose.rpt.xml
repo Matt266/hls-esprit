@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qrf_mm_x_complex_float_s'" level="0">
-<item name = "Date">Thu Jun 26 16:09:55 2025
+<item name = "Date">Thu Jun 26 18:58:31 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">20.00 ns, 12.653 ns, 5.40 ns</column>
+<column name="ap_clk">40.00 ns, 25.306 ns, 10.80 ns</column>
 </table>
 </item>
 </section>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">5, 5, 0.100 us, 0.100 us, 1, 1, yes</column>
+<column name="">3, 3, 0.120 us, 0.120 us, 1, 1, yes</column>
 </table>
 </item>
 <item name = "Detail">
@@ -52,7 +52,7 @@
 <column name="Instance">-, 72, 4172, 4488, -</column>
 <column name="Memory">-, -, -, -, -</column>
 <column name="Multiplexer">-, -, 0, 56, -</column>
-<column name="Register">-, -, 1281, -, -</column>
+<column name="Register">-, -, 513, -, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
 <specialColumn name="Utilization (%)">0, 1, ~0, 1, 0</specialColumn>
 </table>
@@ -134,30 +134,6 @@
 <column name="p_read6_int_reg">32, 0, 32, 0</column>
 <column name="p_read7_int_reg">32, 0, 32, 0</column>
 <column name="p_read_int_reg">32, 0, 32, 0</column>
-<column name="tmp1_4_reg_368">32, 0, 32, 0</column>
-<column name="tmp1_5_reg_388">32, 0, 32, 0</column>
-<column name="tmp1_6_reg_408">32, 0, 32, 0</column>
-<column name="tmp1_reg_348">32, 0, 32, 0</column>
-<column name="tmp2_4_reg_373">32, 0, 32, 0</column>
-<column name="tmp2_5_reg_393">32, 0, 32, 0</column>
-<column name="tmp2_6_reg_413">32, 0, 32, 0</column>
-<column name="tmp2_reg_353">32, 0, 32, 0</column>
-<column name="tmp3_4_reg_378">32, 0, 32, 0</column>
-<column name="tmp3_5_reg_398">32, 0, 32, 0</column>
-<column name="tmp3_6_reg_418">32, 0, 32, 0</column>
-<column name="tmp3_reg_358">32, 0, 32, 0</column>
-<column name="tmp4_4_reg_383">32, 0, 32, 0</column>
-<column name="tmp4_5_reg_403">32, 0, 32, 0</column>
-<column name="tmp4_6_reg_423">32, 0, 32, 0</column>
-<column name="tmp4_reg_363">32, 0, 32, 0</column>
-<column name="tmp5_im_4_reg_443">32, 0, 32, 0</column>
-<column name="tmp5_im_5_reg_453">32, 0, 32, 0</column>
-<column name="tmp5_im_6_reg_463">32, 0, 32, 0</column>
-<column name="tmp5_im_reg_433">32, 0, 32, 0</column>
-<column name="tmp5_re_4_reg_438">32, 0, 32, 0</column>
-<column name="tmp5_re_5_reg_448">32, 0, 32, 0</column>
-<column name="tmp5_re_6_reg_458">32, 0, 32, 0</column>
-<column name="tmp5_re_reg_428">32, 0, 32, 0</column>
 </table>
 </item>
 </section>

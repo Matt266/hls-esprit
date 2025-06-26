@@ -542,8 +542,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>876</lineNumber>
-						<contextFuncName>qrf&amp;lt;false, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::qrfTraits&amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_false_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_qrfTraits_s</contextNormFuncName>
+						<contextFuncName>qrf&amp;lt;false, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_qrf_traits&amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_false_4_4_hls_x_complex_float_hls_x_complex_float_my_qrf_traits_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -555,7 +555,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp</first>
-											<second>qrf&amp;lt;false, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::qrfTraits&amp;gt;</second>
+											<second>qrf&amp;lt;false, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_qrf_traits&amp;gt;</second>
 										</first>
 										<second>876</second>
 									</item>
@@ -591,10 +591,10 @@
 					<item>51</item>
 				</oprand_edges>
 				<opcode>call</opcode>
-				<m_Display>0</m_Display>
+				<m_Display>1</m_Display>
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
-				<m_isLCDNode>0</m_isLCDNode>
-				<m_isStartOfPath>0</m_isStartOfPath>
+				<m_isLCDNode>1</m_isLCDNode>
+				<m_isStartOfPath>1</m_isStartOfPath>
 				<m_delay>0.00</m_delay>
 				<m_topoIndex>12</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
@@ -642,7 +642,7 @@
 					<bitwidth>0</bitwidth>
 				</Value>
 				<oprand_edges>
-					<count>6</count>
+					<count>7</count>
 					<item_version>0</item_version>
 					<item>53</item>
 					<item>54</item>
@@ -650,11 +650,12 @@
 					<item>56</item>
 					<item>169</item>
 					<item>173</item>
+					<item>2147483647</item>
 				</oprand_edges>
 				<opcode>call</opcode>
-				<m_Display>0</m_Display>
+				<m_Display>1</m_Display>
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
-				<m_isLCDNode>0</m_isLCDNode>
+				<m_isLCDNode>1</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
 				<m_delay>0.00</m_delay>
 				<m_topoIndex>13</m_topoIndex>
@@ -980,7 +981,7 @@
 					<Obj>
 						<type>2</type>
 						<id>47</id>
-						<name>qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s</name>
+						<name>qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -1004,7 +1005,7 @@
 					<bitwidth>0</bitwidth>
 				</Value>
 				<const_type>6</const_type>
-				<content>&lt;constant:qrf_alt&lt;false, 4, 4, qrfTraits, x_complex&lt;float&gt;, x_complex&lt;float&gt; &gt;&gt;</content>
+				<content>&lt;constant:qrf_alt&lt;false, 4, 4, my_qrf_traits, x_complex&lt;float&gt;, x_complex&lt;float&gt; &gt;&gt;</content>
 			</item>
 			<item class_id_reference="16" object_id="_22">
 				<Value>
@@ -1177,7 +1178,7 @@
 			</item>
 		</blocks>
 		<edges class_id="19" tracking_level="0" version="0">
-			<count>34</count>
+			<count>35</count>
 			<item_version>0</item_version>
 			<item class_id="20" tracking_level="1" version="0" object_id="_27">
 				<id>29</id>
@@ -1417,12 +1418,19 @@
 				<sink_obj>22</sink_obj>
 				<is_back_edge>0</is_back_edge>
 			</item>
+			<item class_id_reference="20" object_id="_61">
+				<id>2147483647</id>
+				<edge_type>1</edge_type>
+				<source_obj>22</source_obj>
+				<sink_obj>21</sink_obj>
+				<is_back_edge>1</is_back_edge>
+			</item>
 		</edges>
 	</cdfg>
 	<cdfg_regions class_id="21" tracking_level="0" version="0">
 		<count>4</count>
 		<item_version>0</item_version>
-		<item class_id="22" tracking_level="1" version="0" object_id="_61">
+		<item class_id="22" tracking_level="1" version="0" object_id="_62">
 			<mId>1</mId>
 			<mTag>qr_iteration_Pipeline_VITIS_LOOP_31_3</mTag>
 			<mNormTag>qr_iteration_Pipeline_VITIS_LOOP_31_3</mNormTag>
@@ -1442,12 +1450,12 @@
 			<mDepth>-1</mDepth>
 			<mMinTripCount>-1</mMinTripCount>
 			<mMaxTripCount>-1</mMaxTripCount>
-			<mMinLatency>103141</mMinLatency>
-			<mMaxLatency>103141</mMaxLatency>
+			<mMinLatency>45902</mMinLatency>
+			<mMaxLatency>45902</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
-		<item class_id_reference="22" object_id="_62">
+		<item class_id_reference="22" object_id="_63">
 			<mId>2</mId>
 			<mTag>Entry</mTag>
 			<mNormTag>Entry</mNormTag>
@@ -1470,7 +1478,7 @@
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
-		<item class_id_reference="22" object_id="_63">
+		<item class_id_reference="22" object_id="_64">
 			<mId>3</mId>
 			<mTag>VITIS_LOOP_31_3</mTag>
 			<mNormTag>VITIS_LOOP_31_3</mNormTag>
@@ -1485,16 +1493,16 @@
 				<item>17</item>
 				<item>25</item>
 			</basic_blocks>
-			<mII>-1</mII>
-			<mDepth>-1</mDepth>
+			<mII>255</mII>
+			<mDepth>256</mDepth>
 			<mMinTripCount>180</mMinTripCount>
 			<mMaxTripCount>180</mMaxTripCount>
-			<mMinLatency>103140</mMinLatency>
-			<mMaxLatency>103140</mMaxLatency>
+			<mMinLatency>45900</mMinLatency>
+			<mMaxLatency>45900</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
-		<item class_id_reference="22" object_id="_64">
+		<item class_id_reference="22" object_id="_65">
 			<mId>4</mId>
 			<mTag>Return</mTag>
 			<mNormTag>Return</mNormTag>
@@ -1561,63 +1569,63 @@
 		<item>
 			<first>13</first>
 			<second>
-				<first>1</first>
+				<first>0</first>
 				<second>0</second>
 			</second>
 		</item>
 		<item>
 			<first>14</first>
 			<second>
-				<first>1</first>
+				<first>0</first>
 				<second>0</second>
 			</second>
 		</item>
 		<item>
 			<first>15</first>
 			<second>
-				<first>1</first>
+				<first>0</first>
 				<second>0</second>
 			</second>
 		</item>
 		<item>
 			<first>16</first>
 			<second>
-				<first>1</first>
+				<first>0</first>
 				<second>0</second>
 			</second>
 		</item>
 		<item>
 			<first>21</first>
 			<second>
-				<first>224</first>
-				<second>243</second>
+				<first>1</first>
+				<second>184</second>
 			</second>
 		</item>
 		<item>
 			<first>22</first>
 			<second>
-				<first>500</first>
-				<second>73</second>
+				<first>186</first>
+				<second>69</second>
 			</second>
 		</item>
 		<item>
 			<first>23</first>
 			<second>
-				<first>1</first>
+				<first>0</first>
 				<second>0</second>
 			</second>
 		</item>
 		<item>
 			<first>24</first>
 			<second>
-				<first>573</first>
+				<first>255</first>
 				<second>0</second>
 			</second>
 		</item>
 		<item>
 			<first>26</first>
 			<second>
-				<first>1</first>
+				<first>0</first>
 				<second>0</second>
 			</second>
 		</item>
@@ -1643,26 +1651,299 @@
 			<first>25</first>
 			<second>
 				<first>1</first>
-				<second>573</second>
+				<second>256</second>
 			</second>
 		</item>
 		<item>
 			<first>27</first>
 			<second>
-				<first>1</first>
-				<second>1</second>
+				<first>2</first>
+				<second>2</second>
 			</second>
 		</item>
 	</bblk_ent_exit>
 	<regions class_id="32" tracking_level="0" version="0">
-		<count>0</count>
+		<count>1</count>
 		<item_version>0</item_version>
+		<item class_id="33" tracking_level="1" version="0" object_id="_66">
+			<region_name>VITIS_LOOP_31_3</region_name>
+			<basic_blocks>
+				<count>2</count>
+				<item_version>0</item_version>
+				<item>17</item>
+				<item>25</item>
+			</basic_blocks>
+			<nodes>
+				<count>0</count>
+				<item_version>0</item_version>
+			</nodes>
+			<anchor_node>-1</anchor_node>
+			<region_type>8</region_type>
+			<interval>255</interval>
+			<pipe_depth>256</pipe_depth>
+			<mDBIIViolationVec class_id="34" tracking_level="0" version="0">
+				<count>9</count>
+				<item_version>0</item_version>
+				<item class_id="35" tracking_level="1" version="0" object_id="_67">
+					<mType>0</mType>
+					<mFailedII>165</mFailedII>
+					<mDependenceDistance>1</mDependenceDistance>
+					<mNumPorts>-1</mNumPorts>
+					<mLimitedResource class_id="36" tracking_level="0" version="0">
+						<first class_id="-1"></first>
+						<second>0</second>
+					</mLimitedResource>
+					<mNodesInfo class_id="37" tracking_level="0" version="0">
+						<count>2</count>
+						<item_version>0</item_version>
+						<item class_id="38" tracking_level="0" version="0">
+							<first class_id="39" tracking_level="0" version="0">
+								<first class_id_reference="9" object_id_reference="_12"></first>
+								<second></second>
+							</first>
+							<second>22</second>
+						</item>
+						<item>
+							<first>
+								<first class_id_reference="9" object_id_reference="_11"></first>
+								<second></second>
+							</first>
+							<second>21</second>
+						</item>
+					</mNodesInfo>
+				</item>
+				<item class_id_reference="35" object_id="_68">
+					<mType>0</mType>
+					<mFailedII>185</mFailedII>
+					<mDependenceDistance>1</mDependenceDistance>
+					<mNumPorts>-1</mNumPorts>
+					<mLimitedResource>
+						<first class_id="-1"></first>
+						<second>0</second>
+					</mLimitedResource>
+					<mNodesInfo>
+						<count>2</count>
+						<item_version>0</item_version>
+						<item>
+							<first>
+								<first class_id_reference="9" object_id_reference="_12"></first>
+								<second></second>
+							</first>
+							<second>22</second>
+						</item>
+						<item>
+							<first>
+								<first class_id_reference="9" object_id_reference="_11"></first>
+								<second></second>
+							</first>
+							<second>21</second>
+						</item>
+					</mNodesInfo>
+				</item>
+				<item class_id_reference="35" object_id="_69">
+					<mType>0</mType>
+					<mFailedII>186</mFailedII>
+					<mDependenceDistance>1</mDependenceDistance>
+					<mNumPorts>-1</mNumPorts>
+					<mLimitedResource>
+						<first class_id="-1"></first>
+						<second>0</second>
+					</mLimitedResource>
+					<mNodesInfo>
+						<count>2</count>
+						<item_version>0</item_version>
+						<item>
+							<first>
+								<first class_id_reference="9" object_id_reference="_12"></first>
+								<second></second>
+							</first>
+							<second>22</second>
+						</item>
+						<item>
+							<first>
+								<first class_id_reference="9" object_id_reference="_11"></first>
+								<second></second>
+							</first>
+							<second>21</second>
+						</item>
+					</mNodesInfo>
+				</item>
+				<item class_id_reference="35" object_id="_70">
+					<mType>0</mType>
+					<mFailedII>187</mFailedII>
+					<mDependenceDistance>1</mDependenceDistance>
+					<mNumPorts>-1</mNumPorts>
+					<mLimitedResource>
+						<first class_id="-1"></first>
+						<second>0</second>
+					</mLimitedResource>
+					<mNodesInfo>
+						<count>2</count>
+						<item_version>0</item_version>
+						<item>
+							<first>
+								<first class_id_reference="9" object_id_reference="_12"></first>
+								<second></second>
+							</first>
+							<second>22</second>
+						</item>
+						<item>
+							<first>
+								<first class_id_reference="9" object_id_reference="_11"></first>
+								<second></second>
+							</first>
+							<second>21</second>
+						</item>
+					</mNodesInfo>
+				</item>
+				<item class_id_reference="35" object_id="_71">
+					<mType>0</mType>
+					<mFailedII>222</mFailedII>
+					<mDependenceDistance>1</mDependenceDistance>
+					<mNumPorts>-1</mNumPorts>
+					<mLimitedResource>
+						<first class_id="-1"></first>
+						<second>0</second>
+					</mLimitedResource>
+					<mNodesInfo>
+						<count>2</count>
+						<item_version>0</item_version>
+						<item>
+							<first>
+								<first class_id_reference="9" object_id_reference="_12"></first>
+								<second></second>
+							</first>
+							<second>22</second>
+						</item>
+						<item>
+							<first>
+								<first class_id_reference="9" object_id_reference="_11"></first>
+								<second></second>
+							</first>
+							<second>21</second>
+						</item>
+					</mNodesInfo>
+				</item>
+				<item class_id_reference="35" object_id="_72">
+					<mType>0</mType>
+					<mFailedII>239</mFailedII>
+					<mDependenceDistance>1</mDependenceDistance>
+					<mNumPorts>-1</mNumPorts>
+					<mLimitedResource>
+						<first class_id="-1"></first>
+						<second>0</second>
+					</mLimitedResource>
+					<mNodesInfo>
+						<count>2</count>
+						<item_version>0</item_version>
+						<item>
+							<first>
+								<first class_id_reference="9" object_id_reference="_12"></first>
+								<second></second>
+							</first>
+							<second>22</second>
+						</item>
+						<item>
+							<first>
+								<first class_id_reference="9" object_id_reference="_11"></first>
+								<second></second>
+							</first>
+							<second>21</second>
+						</item>
+					</mNodesInfo>
+				</item>
+				<item class_id_reference="35" object_id="_73">
+					<mType>0</mType>
+					<mFailedII>248</mFailedII>
+					<mDependenceDistance>1</mDependenceDistance>
+					<mNumPorts>-1</mNumPorts>
+					<mLimitedResource>
+						<first class_id="-1"></first>
+						<second>0</second>
+					</mLimitedResource>
+					<mNodesInfo>
+						<count>2</count>
+						<item_version>0</item_version>
+						<item>
+							<first>
+								<first class_id_reference="9" object_id_reference="_12"></first>
+								<second></second>
+							</first>
+							<second>22</second>
+						</item>
+						<item>
+							<first>
+								<first class_id_reference="9" object_id_reference="_11"></first>
+								<second></second>
+							</first>
+							<second>21</second>
+						</item>
+					</mNodesInfo>
+				</item>
+				<item class_id_reference="35" object_id="_74">
+					<mType>0</mType>
+					<mFailedII>252</mFailedII>
+					<mDependenceDistance>1</mDependenceDistance>
+					<mNumPorts>-1</mNumPorts>
+					<mLimitedResource>
+						<first class_id="-1"></first>
+						<second>0</second>
+					</mLimitedResource>
+					<mNodesInfo>
+						<count>2</count>
+						<item_version>0</item_version>
+						<item>
+							<first>
+								<first class_id_reference="9" object_id_reference="_12"></first>
+								<second></second>
+							</first>
+							<second>22</second>
+						</item>
+						<item>
+							<first>
+								<first class_id_reference="9" object_id_reference="_11"></first>
+								<second></second>
+							</first>
+							<second>21</second>
+						</item>
+					</mNodesInfo>
+				</item>
+				<item class_id_reference="35" object_id="_75">
+					<mType>0</mType>
+					<mFailedII>254</mFailedII>
+					<mDependenceDistance>1</mDependenceDistance>
+					<mNumPorts>-1</mNumPorts>
+					<mLimitedResource>
+						<first class_id="-1"></first>
+						<second>0</second>
+					</mLimitedResource>
+					<mNodesInfo>
+						<count>2</count>
+						<item_version>0</item_version>
+						<item>
+							<first>
+								<first class_id_reference="9" object_id_reference="_12"></first>
+								<second></second>
+							</first>
+							<second>22</second>
+						</item>
+						<item>
+							<first>
+								<first class_id_reference="9" object_id_reference="_11"></first>
+								<second></second>
+							</first>
+							<second>21</second>
+						</item>
+					</mNodesInfo>
+				</item>
+			</mDBIIViolationVec>
+		</item>
 	</regions>
-	<dp_fu_nodes class_id="33" tracking_level="0" version="0">
+	<dp_fu_nodes class_id="40" tracking_level="0" version="0">
 		<count>0</count>
 		<item_version>0</item_version>
 	</dp_fu_nodes>
-	<dp_fu_nodes_expression class_id="34" tracking_level="0" version="0">
+	<dp_fu_nodes_expression class_id="41" tracking_level="0" version="0">
 		<count>0</count>
 		<item_version>0</item_version>
 	</dp_fu_nodes_expression>
@@ -1678,7 +1959,7 @@
 		<count>0</count>
 		<item_version>0</item_version>
 	</return_ports>
-	<dp_mem_port_nodes class_id="35" tracking_level="0" version="0">
+	<dp_mem_port_nodes class_id="42" tracking_level="0" version="0">
 		<count>0</count>
 		<item_version>0</item_version>
 	</dp_mem_port_nodes>
@@ -1698,7 +1979,7 @@
 		<count>0</count>
 		<item_version>0</item_version>
 	</dp_regname_phi>
-	<dp_port_io_nodes class_id="36" tracking_level="0" version="0">
+	<dp_port_io_nodes class_id="43" tracking_level="0" version="0">
 		<count>0</count>
 		<item_version>0</item_version>
 	</dp_port_io_nodes>

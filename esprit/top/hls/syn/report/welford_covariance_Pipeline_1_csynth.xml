@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu48dr-ffvg1517-2-e</Part>
 <TopModelName>welford_covariance_Pipeline_1</TopModelName>
-<TargetClockPeriod>20.00</TargetClockPeriod>
-<ClockUncertainty>5.40</ClockUncertainty>
+<TargetClockPeriod>40.00</TargetClockPeriod>
+<ClockUncertainty>10.80</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -25,18 +25,18 @@
 <Best-caseLatency>4</Best-caseLatency>
 <Average-caseLatency>4</Average-caseLatency>
 <Worst-caseLatency>4</Worst-caseLatency>
-<Best-caseRealTimeLatency>80.000 ns</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>80.000 ns</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>80.000 ns</Worst-caseRealTimeLatency>
+<Best-caseRealTimeLatency>0.160 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.160 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.160 us</Worst-caseRealTimeLatency>
 <Interval-min>3</Interval-min>
 <Interval-max>3</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
 <Loop1>
-<Slack>14.60</Slack>
+<Slack>29.20</Slack>
 <TripCount>3</TripCount>
 <Latency>2</Latency>
-<AbsoluteTimeLatency>40</AbsoluteTimeLatency>
+<AbsoluteTimeLatency>80</AbsoluteTimeLatency>
 <PipelineII>1</PipelineII>
 <PipelineDepth>1</PipelineDepth>
 <InstanceList>

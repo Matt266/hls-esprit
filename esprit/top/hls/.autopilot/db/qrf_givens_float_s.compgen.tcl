@@ -6,9 +6,9 @@ if {${::AESL::PGuard_rtl_comp_handler}} {
 }
 
 
-set name top_fsqrt_32ns_32ns_32_6_no_dsp_0
+set name top_fsqrt_32ns_32ns_32_4_no_dsp_0
 if {${::AESL::PGuard_rtl_comp_handler}} {
-	::AP::rtl_comp_handler $name BINDTYPE {op} TYPE {fsqrt} IMPL {fabric} LATENCY 5 ALLOW_PRAGMA 1
+	::AP::rtl_comp_handler $name BINDTYPE {op} TYPE {fsqrt} IMPL {fabric} LATENCY 3 ALLOW_PRAGMA 1
 }
 
 

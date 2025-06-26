@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu48dr-ffvg1517-2-e</Part>
 <TopModelName>welford_covariance_Pipeline_update_variance_row_update_variance_col</TopModelName>
-<TargetClockPeriod>20.00</TargetClockPeriod>
-<ClockUncertainty>5.40</ClockUncertainty>
+<TargetClockPeriod>40.00</TargetClockPeriod>
+<ClockUncertainty>10.80</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -18,27 +18,27 @@
 <PipelineType>loop auto-rewind stp(delay=0 clock cycles(s))</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>13.330</EstimatedClockPeriod>
+<EstimatedClockPeriod>25.306</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>25</Best-caseLatency>
-<Average-caseLatency>25</Average-caseLatency>
-<Worst-caseLatency>25</Worst-caseLatency>
-<Best-caseRealTimeLatency>0.500 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>0.500 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>0.500 us</Worst-caseRealTimeLatency>
+<Best-caseLatency>22</Best-caseLatency>
+<Average-caseLatency>22</Average-caseLatency>
+<Worst-caseLatency>22</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.880 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.880 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.880 us</Worst-caseRealTimeLatency>
 <Interval-min>17</Interval-min>
 <Interval-max>17</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
 <update_variance_row_update_variance_col>
-<Slack>14.60</Slack>
+<Slack>29.20</Slack>
 <TripCount>16</TripCount>
-<Latency>23</Latency>
-<AbsoluteTimeLatency>460</AbsoluteTimeLatency>
+<Latency>20</Latency>
+<AbsoluteTimeLatency>800</AbsoluteTimeLatency>
 <PipelineII>1</PipelineII>
-<PipelineDepth>9</PipelineDepth>
+<PipelineDepth>6</PipelineDepth>
 <InstanceList>
 </InstanceList>
 </update_variance_row_update_variance_col>
@@ -61,7 +61,7 @@
 <AreaEstimates>
 <Resources>
 <DSP>20</DSP>
-<FF>1652</FF>
+<FF>1326</FF>
 <LUT>1499</LUT>
 <BRAM_18K>0</BRAM_18K>
 <URAM>0</URAM>

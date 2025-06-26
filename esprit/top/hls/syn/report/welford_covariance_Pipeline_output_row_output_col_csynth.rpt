@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_Pipeline_output_row_output_col'
 ================================================================
-* Date:           Thu Jun 26 16:09:51 2025
+* Date:           Thu Jun 26 18:58:26 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+-----------+------------+
     |  Clock |  Target  | Estimated | Uncertainty|
     +--------+----------+-----------+------------+
-    |ap_clk  |  20.00 ns|  14.048 ns|     5.40 ns|
+    |ap_clk  |  40.00 ns|  19.665 ns|    10.80 ns|
     +--------+----------+-----------+------------+
 
 + Latency: 
@@ -29,7 +29,7 @@
     |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
     |   min   |   max   |    min   |    max   | min | max |                      Type                     |
     +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-    |       23|       23|  0.460 us|  0.460 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+    |       22|       22|  0.880 us|  0.880 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
     +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
 
     + Detail: 
@@ -41,7 +41,7 @@
         |                         |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
         |        Loop Name        |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
         +-------------------------+---------+---------+----------+-----------+-----------+------+----------+
-        |- output_row_output_col  |       21|       21|         7|          1|          1|    16|       yes|
+        |- output_row_output_col  |       20|       20|         6|          1|          1|    16|       yes|
         +-------------------------+---------+---------+----------+-----------+-----------+------+----------+
 
 
@@ -59,9 +59,9 @@
 |Instance         |        -|     -|       -|       -|    -|
 |Memory           |        -|     -|       -|       -|    -|
 |Multiplexer      |        -|     -|       0|      81|    -|
-|Register         |        -|     -|      24|       -|    -|
+|Register         |        -|     -|      22|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|     0|      24|     160|    0|
+|Total            |        0|     0|      22|     160|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
@@ -127,17 +127,15 @@
     |ap_enable_reg_pp0_iter3           |  1|   0|    1|          0|
     |ap_enable_reg_pp0_iter4           |  1|   0|    1|          0|
     |ap_enable_reg_pp0_iter5           |  1|   0|    1|          0|
-    |ap_enable_reg_pp0_iter6           |  1|   0|    1|          0|
     |ap_loop_exit_ready_pp0_iter1_reg  |  1|   0|    1|          0|
     |ap_loop_exit_ready_pp0_iter2_reg  |  1|   0|    1|          0|
     |ap_loop_exit_ready_pp0_iter3_reg  |  1|   0|    1|          0|
     |ap_loop_exit_ready_pp0_iter4_reg  |  1|   0|    1|          0|
-    |ap_loop_exit_ready_pp0_iter5_reg  |  1|   0|    1|          0|
     |c_fu_52                           |  3|   0|    3|          0|
     |indvar_flatten6_fu_60             |  5|   0|    5|          0|
     |r_fu_56                           |  3|   0|    3|          0|
     +----------------------------------+---+----+-----+-----------+
-    |Total                             | 24|   0|   24|          0|
+    |Total                             | 22|   0|   22|          0|
     +----------------------------------+---+----+-----+-----------+
 
 

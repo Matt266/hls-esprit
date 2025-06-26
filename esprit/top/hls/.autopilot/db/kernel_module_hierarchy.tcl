@@ -45,17 +45,17 @@ set ModuleHierarchy {[{
 			{"Name" : "VITIS_LOOP_24_1_VITIS_LOOP_25_2","ID" : "26","Type" : "pipeline"},]},
 		{"Name" : "grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45","ID" : "27","Type" : "sequential",
 			"SubLoops" : [
-			{"Name" : "VITIS_LOOP_31_3","ID" : "28","Type" : "no",
+			{"Name" : "VITIS_LOOP_31_3","ID" : "28","Type" : "pipeline",
 			"SubInsts" : [
-			{"Name" : "grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58","ID" : "29","Type" : "pipeline",
+			{"Name" : "grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s_fu_58","ID" : "29","Type" : "pipeline",
 					"SubInsts" : [
-					{"Name" : "grp_qrf_givens_float_s_fu_2318","ID" : "30","Type" : "pipeline"},
-					{"Name" : "grp_qrf_mm_or_mag_x_complex_float_s_fu_2337","ID" : "31","Type" : "pipeline"},
-					{"Name" : "grp_qrf_mm_or_mag_x_complex_float_s_fu_2359","ID" : "32","Type" : "pipeline"},
-					{"Name" : "grp_qrf_mm_x_complex_float_s_fu_2389","ID" : "33","Type" : "pipeline"},
-					{"Name" : "grp_qrf_mm_x_complex_float_s_fu_2405","ID" : "34","Type" : "pipeline"},
-					{"Name" : "grp_qrf_mm_x_complex_float_s_fu_2421","ID" : "35","Type" : "pipeline"},
-					{"Name" : "grp_qrf_mm_x_complex_float_s_fu_2437","ID" : "36","Type" : "pipeline"},]},
+					{"Name" : "grp_qrf_givens_float_s_fu_2316","ID" : "30","Type" : "pipeline"},
+					{"Name" : "grp_qrf_mm_or_mag_x_complex_float_s_fu_2333","ID" : "31","Type" : "pipeline"},
+					{"Name" : "grp_qrf_mm_or_mag_x_complex_float_s_fu_2355","ID" : "32","Type" : "pipeline"},
+					{"Name" : "grp_qrf_mm_x_complex_float_s_fu_2387","ID" : "33","Type" : "pipeline"},
+					{"Name" : "grp_qrf_mm_x_complex_float_s_fu_2403","ID" : "34","Type" : "pipeline"},
+					{"Name" : "grp_qrf_mm_x_complex_float_s_fu_2419","ID" : "35","Type" : "pipeline"},
+					{"Name" : "grp_qrf_mm_x_complex_float_s_fu_2435","ID" : "36","Type" : "pipeline"},]},
 			{"Name" : "grp_matrixMultiply_fu_66","ID" : "37","Type" : "pipeline",
 					"SubInsts" : [
 					{"Name" : "grp_matrixMultiplyAlt2_fu_645","ID" : "38","Type" : "pipeline",

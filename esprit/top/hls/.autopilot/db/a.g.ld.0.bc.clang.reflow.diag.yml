@@ -102,7 +102,7 @@ Pass:            reflow-infer-unroll
 Name:            ImplicitUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 826, Column: 5 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Loop '''
   - LoopName:        row_assign_loop
@@ -113,7 +113,7 @@ Pass:            reflow-infer-unroll
 Name:            ImplicitUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 830, Column: 9 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Loop '''
   - LoopName:        col_assign_loop
@@ -124,7 +124,7 @@ Pass:            reflow-infer-unroll
 Name:            ImplicitUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 760, Column: 5 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Loop '''
   - LoopName:        px
@@ -135,7 +135,7 @@ Pass:            reflow-infer-unroll
 Name:            ImplicitUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 762, Column: 9 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Loop '''
   - LoopName:        calc_rotations
@@ -146,7 +146,7 @@ Pass:            reflow-infer-unroll
 Name:            ImplicitUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 786, Column: 9 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Loop '''
   - LoopName:        rotate
@@ -157,7 +157,7 @@ Pass:            reflow-infer-unroll
 Name:            ImplicitUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 806, Column: 13 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Loop '''
   - LoopName:        update_r
@@ -168,7 +168,7 @@ Pass:            reflow-infer-unroll
 Name:            ImplicitUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 816, Column: 13 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Loop '''
   - LoopName:        update_q
@@ -179,7 +179,7 @@ Pass:            reflow-infer-unroll
 Name:            ImplicitUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 739, Column: 5 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Loop '''
   - LoopName:        row_copy
@@ -190,7 +190,7 @@ Pass:            reflow-infer-unroll
 Name:            ImplicitUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 743, Column: 9 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Loop '''
   - LoopName:        col_copy_q_i
@@ -201,7 +201,7 @@ Pass:            reflow-infer-unroll
 Name:            ImplicitUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 752, Column: 9 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Loop '''
   - LoopName:        col_copy_r_i
@@ -1128,7 +1128,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        row_assign_loop
@@ -1136,7 +1136,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:826:5'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -1145,7 +1145,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        col_assign_loop
@@ -1153,7 +1153,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:830:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -1162,7 +1162,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        col_assign_loop
@@ -1170,7 +1170,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:830:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1178,7 +1178,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        col_assign_loop
@@ -1186,7 +1186,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:830:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -1195,7 +1195,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        col_assign_loop
@@ -1203,7 +1203,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:830:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1211,7 +1211,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        col_assign_loop
@@ -1219,7 +1219,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:830:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -1228,7 +1228,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        col_assign_loop
@@ -1236,7 +1236,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:830:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1244,7 +1244,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        col_assign_loop
@@ -1252,7 +1252,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:830:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -1261,7 +1261,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        col_assign_loop
@@ -1269,7 +1269,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:830:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1277,7 +1277,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        px
@@ -1285,7 +1285,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:760:5'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '5'
 ...
@@ -1294,7 +1294,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        rotate
@@ -1302,7 +1302,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:786:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '1'
 ...
@@ -1311,7 +1311,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        update_q
@@ -1319,7 +1319,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:816:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -1328,7 +1328,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        update_q
@@ -1336,7 +1336,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:816:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1344,7 +1344,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        update_r
@@ -1352,7 +1352,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:806:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -1361,7 +1361,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        update_r
@@ -1369,7 +1369,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:806:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1377,7 +1377,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        calc_rotations
@@ -1385,7 +1385,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:762:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '1'
 ...
@@ -1394,7 +1394,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        calc_rotations
@@ -1402,7 +1402,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:762:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1410,7 +1410,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        rotate
@@ -1418,7 +1418,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:786:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '1'
 ...
@@ -1427,7 +1427,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        update_q
@@ -1435,7 +1435,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:816:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -1444,7 +1444,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        update_q
@@ -1452,7 +1452,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:816:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1460,7 +1460,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        update_r
@@ -1468,7 +1468,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:806:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -1477,7 +1477,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        update_r
@@ -1485,7 +1485,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:806:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1493,7 +1493,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        calc_rotations
@@ -1501,7 +1501,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:762:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '1'
 ...
@@ -1510,7 +1510,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        calc_rotations
@@ -1518,7 +1518,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:762:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1526,7 +1526,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        rotate
@@ -1534,7 +1534,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:786:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '1'
 ...
@@ -1543,7 +1543,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        update_q
@@ -1551,7 +1551,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:816:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -1560,7 +1560,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        update_q
@@ -1568,7 +1568,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:816:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1576,7 +1576,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        update_r
@@ -1584,7 +1584,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:806:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -1593,7 +1593,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        update_r
@@ -1601,7 +1601,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:806:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1609,7 +1609,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        calc_rotations
@@ -1617,7 +1617,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:762:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '1'
 ...
@@ -1626,7 +1626,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        calc_rotations
@@ -1634,7 +1634,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:762:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1642,7 +1642,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        rotate
@@ -1650,7 +1650,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:786:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '2'
 ...
@@ -1659,7 +1659,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        update_q
@@ -1667,7 +1667,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:816:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -1676,7 +1676,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        update_q
@@ -1684,7 +1684,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:816:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1692,7 +1692,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        update_r
@@ -1700,7 +1700,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:806:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -1709,7 +1709,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        update_r
@@ -1717,7 +1717,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:806:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1725,7 +1725,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        update_q
@@ -1733,7 +1733,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:816:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -1742,7 +1742,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        update_q
@@ -1750,7 +1750,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:816:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1758,7 +1758,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        update_r
@@ -1766,7 +1766,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:806:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -1775,7 +1775,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        update_r
@@ -1783,7 +1783,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:806:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1791,7 +1791,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        calc_rotations
@@ -1799,7 +1799,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:762:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '2'
 ...
@@ -1808,7 +1808,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        calc_rotations
@@ -1816,7 +1816,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:762:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1824,7 +1824,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        rotate
@@ -1832,7 +1832,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:786:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '2'
 ...
@@ -1841,7 +1841,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        update_q
@@ -1849,7 +1849,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:816:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -1858,7 +1858,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        update_q
@@ -1866,7 +1866,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:816:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1874,7 +1874,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        update_r
@@ -1882,7 +1882,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:806:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -1891,7 +1891,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        update_r
@@ -1899,7 +1899,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:806:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1907,7 +1907,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        update_q
@@ -1915,7 +1915,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:816:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -1924,7 +1924,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        update_q
@@ -1932,7 +1932,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:816:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1940,7 +1940,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        update_r
@@ -1948,7 +1948,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:806:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -1957,7 +1957,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        update_r
@@ -1965,7 +1965,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:806:13'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -1973,7 +1973,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        calc_rotations
@@ -1981,7 +1981,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:762:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '2'
 ...
@@ -1990,7 +1990,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        calc_rotations
@@ -1998,7 +1998,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:762:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -2006,7 +2006,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        row_copy
@@ -2014,7 +2014,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:739:5'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -2023,7 +2023,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        col_copy_r_i
@@ -2031,7 +2031,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:752:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -2040,7 +2040,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        col_copy_r_i
@@ -2048,7 +2048,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:752:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -2056,7 +2056,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        col_copy_q_i
@@ -2064,7 +2064,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:743:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -2073,7 +2073,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        col_copy_q_i
@@ -2081,7 +2081,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:743:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -2089,7 +2089,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        col_copy_r_i
@@ -2097,7 +2097,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:752:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -2106,7 +2106,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        col_copy_r_i
@@ -2114,7 +2114,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:752:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -2122,7 +2122,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        col_copy_q_i
@@ -2130,7 +2130,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:743:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -2139,7 +2139,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        col_copy_q_i
@@ -2147,7 +2147,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:743:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -2155,7 +2155,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        col_copy_r_i
@@ -2163,7 +2163,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:752:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -2172,7 +2172,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        col_copy_r_i
@@ -2180,7 +2180,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:752:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -2188,7 +2188,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        col_copy_q_i
@@ -2196,7 +2196,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:743:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -2205,7 +2205,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        col_copy_q_i
@@ -2213,7 +2213,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:743:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -2221,7 +2221,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        col_copy_r_i
@@ -2229,7 +2229,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:752:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -2238,7 +2238,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        col_copy_r_i
@@ -2246,7 +2246,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:752:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Passed
@@ -2254,7 +2254,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Unrolling loop '''
   - LoopName:        col_copy_q_i
@@ -2262,7 +2262,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:743:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -2271,7 +2271,7 @@ Pass:            reflow-pragma-loop-unroll
 Name:            PipelineRemovedByUnroll
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Pipeline directive for loop '''
   - LoopName:        col_copy_q_i
@@ -2279,7 +2279,7 @@ Args:
   - LoopLoc:         'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:743:9'
   - String:          ') '
   - String:          'in function '''
-  - String:          'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'
+  - String:          'xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >'
   - String:          ''' has been removed because the loop is unrolled completely'
 ...
 --- !Failure
@@ -3176,14 +3176,14 @@ Pass:            reflow-inliner
 Name:            Inline
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::x_complex<float>::x_complex(float const&)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 50, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'void xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)'
+  - Caller:          'void xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)'
     DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                        Line: 704, Column: 0 }
   - String:          ''''
@@ -3193,14 +3193,14 @@ Pass:            reflow-inliner
 Name:            Inline
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 704, Column: 0 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::x_complex<float>::operator=(float const&)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 75, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'void xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)'
+  - Caller:          'void xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)'
     DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                        Line: 704, Column: 0 }
   - String:          ''''
@@ -3246,7 +3246,7 @@ DebugLoc:        { File: qr_iteration.cpp, Line: 15, Column: 0 }
 Function:        _Z12qr_iterationiRN3hls6streamINS_9x_complexIfEELi0EEES4_
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'void xf::solver::qrf<false, 4, 4, hls::x_complex<float>, hls::x_complex<float>, xf::solver::qrfTraits>(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)'
+  - Callee:          'void xf::solver::qrf<false, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_qrf_traits>(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)'
     DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                        Line: 869, Column: 0 }
   - String:          ''' into '''
@@ -3259,7 +3259,7 @@ Pass:            reflow-array-partition
 Name:            ArrayXform
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 723, Column: 19 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Applying '
   - String:          array_partition
@@ -3278,7 +3278,7 @@ Pass:            reflow-array-partition
 Name:            ArrayXform
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 732, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Applying '
   - String:          array_partition
@@ -3361,7 +3361,7 @@ Pass:            reflow-aggr
 Name:            AggrSucc
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 732, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -3378,7 +3378,7 @@ Pass:            reflow-aggr
 Name:            AggrSucc
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 732, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -3395,7 +3395,7 @@ Pass:            reflow-aggr
 Name:            AggrSucc
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 732, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -3412,7 +3412,7 @@ Pass:            reflow-aggr
 Name:            AggrSucc
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 732, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -3429,7 +3429,7 @@ Pass:            reflow-aggr
 Name:            AggrSucc
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp', 
                    Line: 732, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'

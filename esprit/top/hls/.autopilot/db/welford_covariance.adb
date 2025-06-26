@@ -1517,7 +1517,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fdiv_32ns_32ns_32_6_no_dsp_1_U64</rtlName>
+              <rtlName>fdiv_32ns_32ns_32_5_no_dsp_1_U64</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1576,7 +1576,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fdiv_32ns_32ns_32_6_no_dsp_1_U65</rtlName>
+              <rtlName>fdiv_32ns_32ns_32_5_no_dsp_1_U65</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1644,7 +1644,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName/>
             </Obj>
-            <bitwidth>8</bitwidth>
+            <bitwidth>9</bitwidth>
           </Value>
           <oprand_edges>
             <count>1</count>
@@ -1690,7 +1690,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>this.re</originalName>
-              <rtlName>fdiv_32ns_32ns_32_6_no_dsp_1_U65</rtlName>
+              <rtlName>fdiv_32ns_32ns_32_5_no_dsp_1_U65</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1748,7 +1748,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>this.im</originalName>
-              <rtlName>fdiv_32ns_32ns_32_6_no_dsp_1_U64</rtlName>
+              <rtlName>fdiv_32ns_32ns_32_5_no_dsp_1_U64</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -2379,7 +2379,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName/>
             </Obj>
-            <bitwidth>8</bitwidth>
+            <bitwidth>9</bitwidth>
           </Value>
           <oprand_edges>
             <count>2</count>
@@ -2449,7 +2449,7 @@
           <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.76</m_delay>
+          <m_delay>0.77</m_delay>
           <m_topoIndex>42</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -2479,7 +2479,7 @@
               <coreId>1</coreId>
               <rtlModuleName/>
             </Obj>
-            <bitwidth>8</bitwidth>
+            <bitwidth>9</bitwidth>
           </Value>
           <oprand_edges>
             <count>2</count>
@@ -2492,7 +2492,7 @@
           <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.76</m_delay>
+          <m_delay>0.77</m_delay>
           <m_topoIndex>43</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -3522,7 +3522,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName/>
             </Obj>
-            <bitwidth>8</bitwidth>
+            <bitwidth>9</bitwidth>
           </Value>
           <const_type>0</const_type>
           <content>0</content>
@@ -3553,10 +3553,10 @@
               <coreId>4294967295</coreId>
               <rtlModuleName/>
             </Obj>
-            <bitwidth>8</bitwidth>
+            <bitwidth>9</bitwidth>
           </Value>
           <const_type>0</const_type>
-          <content>180</content>
+          <content>500</content>
         </item>
         <item class_id_reference="16" object_id="_72">
           <Value>
@@ -3584,7 +3584,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName/>
             </Obj>
-            <bitwidth>8</bitwidth>
+            <bitwidth>9</bitwidth>
           </Value>
           <const_type>0</const_type>
           <content>1</content>
@@ -5212,8 +5212,8 @@
         <mDepth>-1</mDepth>
         <mMinTripCount>-1</mMinTripCount>
         <mMaxTripCount>-1</mMaxTripCount>
-        <mMinLatency>10858</mMinLatency>
-        <mMaxLatency>10858</mMaxLatency>
+        <mMinLatency>28057</mMinLatency>
+        <mMaxLatency>28057</mMaxLatency>
         <mIsDfPipe>0</mIsDfPipe>
         <mDfPipe class_id="-1"/>
       </item>
@@ -5303,10 +5303,10 @@
         </basic_blocks>
         <mII>-1</mII>
         <mDepth>-1</mDepth>
-        <mMinTripCount>180</mMinTripCount>
-        <mMaxTripCount>180</mMaxTripCount>
-        <mMinLatency>10800</mMinLatency>
-        <mMaxLatency>10800</mMaxLatency>
+        <mMinTripCount>500</mMinTripCount>
+        <mMaxTripCount>500</mMaxTripCount>
+        <mMinLatency>28000</mMinLatency>
+        <mMaxLatency>28000</mMaxLatency>
         <mIsDfPipe>0</mIsDfPipe>
         <mDfPipe class_id="-1"/>
       </item>
@@ -5328,8 +5328,8 @@
         <mDepth>-1</mDepth>
         <mMinTripCount>-1</mMinTripCount>
         <mMaxTripCount>-1</mMaxTripCount>
-        <mMinLatency>24</mMinLatency>
-        <mMaxLatency>24</mMaxLatency>
+        <mMinLatency>23</mMinLatency>
+        <mMaxLatency>23</mMaxLatency>
         <mIsDfPipe>0</mIsDfPipe>
         <mDfPipe class_id="-1"/>
       </item>
@@ -6142,14 +6142,14 @@
           </second>
         </item>
         <item>
-          <first>fdiv_32ns_32ns_32_6_no_dsp_1_U64 (fdiv_32ns_32ns_32_6_no_dsp_1)</first>
+          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U64 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fdiv_32ns_32ns_32_6_no_dsp_1_U65 (fdiv_32ns_32ns_32_6_no_dsp_1)</first>
+          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U65 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -6275,7 +6275,7 @@
             <item_version>0</item_version>
             <item>
               <first>FF</first>
-              <second>411</second>
+              <second>409</second>
             </item>
             <item>
               <first>LUT</first>
@@ -6290,7 +6290,7 @@
             <item_version>0</item_version>
             <item>
               <first>FF</first>
-              <second>24</second>
+              <second>22</second>
             </item>
             <item>
               <first>LUT</first>
@@ -6339,7 +6339,7 @@
             </item>
             <item>
               <first>FF</first>
-              <second>1652</second>
+              <second>1326</second>
             </item>
             <item>
               <first>LUT</first>
@@ -6457,11 +6457,11 @@
             <item_version>0</item_version>
             <item>
               <first>(0P0)</first>
-              <second>8</second>
+              <second>9</second>
             </item>
             <item>
               <first>(1P1)</first>
-              <second>8</second>
+              <second>5</second>
             </item>
             <item>
               <first>FF</first>
@@ -6469,7 +6469,7 @@
             </item>
             <item>
               <first>LUT</first>
-              <second>15</second>
+              <second>16</second>
             </item>
           </second>
         </item>
@@ -6503,7 +6503,7 @@
             <item_version>0</item_version>
             <item>
               <first>(0P0)</first>
-              <second>8</second>
+              <second>9</second>
             </item>
             <item>
               <first>(1P1)</first>
@@ -6515,7 +6515,7 @@
             </item>
             <item>
               <first>LUT</first>
-              <second>15</second>
+              <second>16</second>
             </item>
           </second>
         </item>
@@ -8015,11 +8015,11 @@
             </item>
             <item>
               <first>(1Bits)</first>
-              <second>8</second>
+              <second>9</second>
             </item>
             <item>
               <first>(2Count)</first>
-              <second>16</second>
+              <second>18</second>
             </item>
             <item>
               <first>FF</first>
@@ -8859,7 +8859,7 @@
             <item_version>0</item_version>
             <item>
               <first>(Bits)</first>
-              <second>8</second>
+              <second>9</second>
             </item>
             <item>
               <first>(Consts)</first>
@@ -8867,7 +8867,7 @@
             </item>
             <item>
               <first>FF</first>
-              <second>8</second>
+              <second>9</second>
             </item>
           </second>
         </item>
@@ -8878,7 +8878,7 @@
             <item_version>0</item_version>
             <item>
               <first>(Bits)</first>
-              <second>8</second>
+              <second>9</second>
             </item>
             <item>
               <first>(Consts)</first>
@@ -8886,7 +8886,7 @@
             </item>
             <item>
               <first>FF</first>
-              <second>8</second>
+              <second>9</second>
             </item>
           </second>
         </item>
@@ -8928,14 +8928,14 @@
           </second>
         </item>
         <item>
-          <first>fdiv_32ns_32ns_32_6_no_dsp_1_U64</first>
+          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U64</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fdiv_32ns_32ns_32_6_no_dsp_1_U65</first>
+          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U65</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -9055,7 +9055,7 @@
           </second>
         </item>
         <item>
-          <first>fdiv_32ns_32ns_32_6_no_dsp_1_U64 (fdiv_32ns_32ns_32_6_no_dsp_1)</first>
+          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U64 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -9064,7 +9064,7 @@
           </second>
         </item>
         <item>
-          <first>fdiv_32ns_32ns_32_6_no_dsp_1_U65 (fdiv_32ns_32ns_32_6_no_dsp_1)</first>
+          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U65 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
