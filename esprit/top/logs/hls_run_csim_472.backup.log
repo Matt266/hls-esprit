@@ -1,0 +1,62 @@
+INFO: [vitis-run 60-1548] Creating build summary session with primary output C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top\top.hlsrun_csim_summary, at 06/26/25 10:28:37
+INFO: [vitis-run 82-31] Launching vitis_hls: vitis_hls -nolog -run csim -work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top -config C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg -cmdlineconfig C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/config.cmdline
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2024.1 (64-bit)
+  **** SW Build 5069499 on May 21 2024
+  **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+  **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+  **** Start of session at: Thu Jun 26 10:28:41 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source C:/Xilinx/Vitis_HLS/2024.1/scripts/vitis_hls/hls.tcl -notrace
+INFO: [HLS 200-10] For user 'matt' on host 'laptop-matt' (Windows NT_amd64 version 10.0) on Thu Jun 26 10:28:42 +0200 2025
+INFO: [HLS 200-10] In directory 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit'
+INFO: [HLS 200-2005] Using work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(23)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(24)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=qr_iteration.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(25)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.cflags=-IVitis_Libraries/solver/L1/include/hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(8)
+INFO: [HLS 200-1465] Applying ini 'tb.file=main.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(16)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(22)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.cflags=-IVitis_Libraries/solver/L1/include/hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(26)
+INFO: [HLS 200-1465] Applying ini 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7)
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'part=xczu48dr-ffvg1517-2-e' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xczu48dr-ffvg1517-2-e'
+INFO: [HLS 200-1465] Applying ini 'clock=50MHz' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(9)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 20ns.
+INFO: [HLS 200-1465] Applying ini 'cosim.rtl=vhdl' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15)
+INFO: [HLS 200-1465] Applying ini 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13)
+INFO: [HLS 200-1465] Applying ini 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(14)
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5)
+INFO: [HLS 200-1465] Applying ini 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(12)
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_auto_restart_counter=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(10)
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_sw_reset=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11)
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+ERROR: [SIM 211-107] error deleting "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/csim/build\env.json": permission denied
+ERROR: [SIM 211-100] CSim failed with errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+ERROR: 4
+INFO: [HLS 200-112] Total CPU user time: 2 seconds. Total CPU system time: 1 seconds. Total elapsed time: 7.59 seconds; peak allocated memory: 230.590 MB.

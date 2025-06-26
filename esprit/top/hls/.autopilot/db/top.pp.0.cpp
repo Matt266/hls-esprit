@@ -153,10 +153,7 @@ extern "C" {
 }
 # 2 "<built-in>" 2
 # 1 "top.cpp" 2
-
-
-
-# 1 "./welford_covariance.hpp" 1
+# 1 "./top.hpp" 1
 
 
 
@@ -289,7 +286,7 @@ class stream : public stream<__STREAM_T__, 0> {
 };
 }
 # 13 "C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\\hls_stream.h" 2
-# 5 "./welford_covariance.hpp" 2
+# 5 "./top.hpp" 2
 # 1 "C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\\hls_x_complex.h" 1
 # 13 "C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\\hls_x_complex.h"
 # 1 "C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/ap_fixed.h" 1
@@ -6187,64 +6184,42 @@ typename x_complex<T1>::MULT_RT operator*(const T1 &lhs, x_complex<T1> &rhs) {
 }
 
 }
-# 6 "./welford_covariance.hpp" 2
-# 16 "./welford_covariance.hpp"
-template <int N>
-void welford_covariance(int M, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<hls::x_complex<float>> &matrixRStrm){
-    hls::x_complex<float> X[N] = {0};
-    hls::x_complex<float> R[N][N] = {0};
-    hls::x_complex<float> mean[N] = {0};
-    hls::x_complex<float> mean_next[N] = {0};
-
-    accumulate_variance: for (int m=0; m<M; m++){
+# 6 "./top.hpp" 2
 
 
-        read_data_vector: for(int n=0; n<N; n++){
-#pragma HLS PIPELINE
- X[n] = vectorXStrm.read();
-        }
+constexpr int N = 4;
 
-
-        calc_mean_next: for(int n=0; n<N; n++){
-#pragma HLS PIPELINE
- mean_next[n] = mean[n] + (X[n] - mean[n])/(m+1);
-        }
-
-
-        update_variance_row: for (int r = 0; r < N; r++){
-            update_variance_col: for(int c = 0; c < N; c++){
-#pragma HLS PIPELINE
- R[r][c] = R[r][c] + (X[r]-mean[r])*hls::x_conj(X[c]-mean_next[c]);
-            }
-        }
-
-
-        update_mean: for(int n=0; n<N; n++){
-#pragma HLS PIPELINE
- mean[n] = mean_next[n];
-        }
-    }
-
-
-    output_row: for (int r = 0; r < N; r++){
-        output_col: for(int c = 0; c < N; c++){
-#pragma HLS PIPELINE
- matrixRStrm.write(R[r][c]/M);
-        }
-    }
-}
-# 5 "top.cpp" 2
-
-
-const int N = 4;
 struct top_axil_args{
     int num_snapshots;
+    int vec_iterations;
 };
 
-__attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<hls::x_complex<float>> &matrixRStrm){
+__attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm);
+# 2 "top.cpp" 2
+
+# 1 "./welford_covariance.hpp" 1
+
+
+
+
+
+
+void welford_covariance(int M, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<hls::x_complex<float>> &matrixRStrm);
+# 4 "top.cpp" 2
+# 1 "./qr_iteration.hpp" 1
+
+
+
+
+
+
+void qr_iteration (int iters, hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm);
+# 5 "top.cpp" 2
+
+__attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm){
 #line 1 "directive"
 #pragma HLSDIRECTIVE TOP name=top
-# 12 "top.cpp"
+# 6 "top.cpp"
 
 #pragma HLS INTERFACE mode=s_axilite port=return
 #pragma HLS INTERFACE port=return mode=ap_ctrl_hs
@@ -6252,5 +6227,10 @@ __attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args, hls::stream<
 #pragma HLS INTERFACE mode=s_axilite port=args
 
 #pragma HLS DATAFLOW
- welford_covariance<N>(args->num_snapshots, vectorXStrm, matrixRStrm);
+
+ hls::stream<hls::x_complex<float>> matrixRStrm;
+#pragma HLS STREAM variable = matrixRStrm depth = 16
+
+ welford_covariance(180, vectorXStrm, matrixRStrm);
+    qr_iteration(180, matrixRStrm, vectorEigvalsStrm);
 }

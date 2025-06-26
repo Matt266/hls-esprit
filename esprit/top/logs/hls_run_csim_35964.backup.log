@@ -1,0 +1,324 @@
+INFO: [vitis-run 60-1548] Creating build summary session with primary output C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top\top.hlsrun_csim_summary, at 06/26/25 10:07:13
+INFO: [vitis-run 82-31] Launching vitis_hls: vitis_hls -nolog -run csim -work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top -config C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg -cmdlineconfig C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/config.cmdline
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2024.1 (64-bit)
+  **** SW Build 5069499 on May 21 2024
+  **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+  **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+  **** Start of session at: Thu Jun 26 10:07:16 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source C:/Xilinx/Vitis_HLS/2024.1/scripts/vitis_hls/hls.tcl -notrace
+INFO: [HLS 200-10] For user 'matt' on host 'laptop-matt' (Windows NT_amd64 version 10.0) on Thu Jun 26 10:07:17 +0200 2025
+INFO: [HLS 200-10] In directory 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit'
+INFO: [HLS 200-2005] Using work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(23)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(24)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=qr_iteration.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(25)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.cflags=-IVitis_Libraries/solver/L1/include/hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(8)
+INFO: [HLS 200-1465] Applying ini 'tb.file=main.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(16)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(22)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.cflags=-IVitis_Libraries/solver/L1/include/hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(26)
+INFO: [HLS 200-1465] Applying ini 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7)
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'part=xczu48dr-ffvg1517-2-e' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xczu48dr-ffvg1517-2-e'
+INFO: [HLS 200-1465] Applying ini 'clock=50MHz' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(9)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 20ns.
+INFO: [HLS 200-1465] Applying ini 'cosim.rtl=vhdl' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15)
+INFO: [HLS 200-1465] Applying ini 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13)
+INFO: [HLS 200-1465] Applying ini 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(14)
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5)
+INFO: [HLS 200-1465] Applying ini 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(12)
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_auto_restart_counter=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(10)
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_sw_reset=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11)
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+   Compiling ../../../../test_evd.cpp in debug mode
+   Compiling ../../../../test_covariance.cpp in debug mode
+   Compiling ../../../../main.cpp in debug mode
+   Compiling ../../../../top.cpp in debug mode
+   Generating csim.exe
+In file included from ../../../../test_evd.cpp:1:
+In file included from ../../../../qr_iteration.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../test_covariance.cpp:1:
+In file included from ../../../../welford_covariance.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../top.cpp:4:
+In file included from ../../../../welford_covariance.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+T[0][0] re:2.337420 im: -1.452787
+T[0][1] re:-0.603244 im: -2.525419
+T[0][2] re:-0.581579 im: -1.068183
+T[0][3] re:0.246515 im: -2.823014
+T[0][4] re:-0.304096 im: -1.899970
+T[1][0] re:-2.348400 im: 1.401441
+T[1][1] re:0.322653 im: -2.244877
+T[1][2] re:-0.125195 im: 1.958681
+T[1][3] re:1.545360 im: 1.237916
+T[1][4] re:0.472713 im: 1.154427
+T[2][0] re:-1.232846 im: 0.174429
+T[2][1] re:1.738477 im: -1.232959
+T[2][2] re:-1.752436 im: -3.890923
+T[2][3] re:1.759482 im: 1.355221
+T[2][4] re:-0.675325 im: 3.023394
+T[3][0] re:-2.525037 im: 1.229325
+T[3][1] re:2.117508 im: 0.587915
+T[3][2] re:1.912616 im: 0.850770
+T[3][3] re:0.629457 im: -2.875919
+T[3][4] re:1.013973 im: 0.272735
+T[4][0] re:-1.415630 im: 1.016377
+T[4][1] re:0.799535 im: 0.234488
+T[4][2] re:2.708670 im: -1.889985
+T[4][3] re:0.970077 im: 0.613808
+T[4][4] re:-1.537094 im: -3.535494
+Q[0][0] re:0.445505 im: -0.276897
+Q[0][1] re:0.124924 im: -0.604920
+Q[0][2] re:0.367480 im: 0.029849
+Q[0][3] re:0.216301 im: -0.392057
+Q[0][4] re:-0.060875 im: -0.056447
+Q[1][0] re:-0.447598 im: 0.267111
+Q[1][1] re:-0.190502 im: -0.544769
+Q[1][2] re:0.166719 im: 0.284052
+Q[1][3] re:0.110667 im: 0.350260
+Q[1][4] re:-0.347863 im: 0.175570
+Q[2][0] re:-0.234977 im: 0.033246
+Q[2][1] re:0.305808 im: -0.345650
+Q[2][2] re:-0.240334 im: -0.580630
+Q[2][3] re:0.229916 im: 0.087457
+Q[2][4] re:0.427284 im: 0.304491
+Q[3][0] re:-0.481265 im: 0.234306
+Q[3][1] re:0.234561 im: 0.111603
+Q[3][2] re:0.121114 im: 0.194608
+Q[3][3] re:-0.062178 im: -0.746290
+Q[3][4] re:0.031486 im: 0.177945
+Q[4][0] re:-0.269815 im: 0.193718
+Q[4][1] re:0.021433 im: 0.066898
+Q[4][2] re:0.382983 im: -0.401844
+Q[4][3] re:0.207371 im: 0.015788
+Q[4][4] re:-0.050981 im: -0.728514
+T[0][0] re:4.816280 im: -0.182111
+T[0][1] re:-0.324615 im: -2.592381
+T[0][2] re:1.039949 im: -0.618277
+T[0][3] re:0.102806 im: -2.684231
+T[0][4] re:-0.204628 im: -1.278503
+T[1][0] re:-2.278788 im: 1.459484
+T[1][1] re:-1.503984 im: -3.278736
+T[1][2] re:-1.467481 im: 2.094266
+T[1][3] re:1.147958 im: 0.313907
+T[1][4] re:-0.038014 im: 0.477291
+T[2][0] re:0.191496 im: 1.135326
+T[2][1] re:1.656017 im: -2.098105
+T[2][2] re:-2.967708 im: -4.584434
+T[2][3] re:0.917064 im: 0.377976
+T[2][4] re:-0.560404 im: 1.840378
+T[3][0] re:-2.421543 im: 1.137555
+T[3][1] re:1.078754 im: 0.559060
+T[3][2] re:0.876276 im: 0.736820
+T[3][3] re:-0.164599 im: -3.382688
+T[3][4] re:0.272360 im: 0.368649
+T[4][0] re:-0.952587 im: 0.683927
+T[4][1] re:0.075670 im: 0.236184
+T[4][2] re:1.352129 im: -1.418718
+T[4][3] re:0.732129 im: 0.055740
+T[4][4] re:-0.179990 im: -2.572035
+Q[0][0] re:0.757635 im: -0.028647
+Q[0][1] re:0.093190 im: -0.327196
+Q[0][2] re:0.405004 im: 0.098491
+Q[0][3] re:0.179797 im: -0.318819
+Q[0][4] re:-0.030467 im: -0.028250
+Q[1][0] re:-0.358469 im: 0.229587
+Q[1][1] re:-0.423222 im: -0.687461
+Q[1][2] re:0.263644 im: 0.051826
+Q[1][3] re:0.096662 im: 0.128269
+Q[1][4] re:-0.240211 im: 0.106667
+Q[2][0] re:0.030124 im: 0.178595
+Q[2][1] re:0.287012 im: -0.369354
+Q[2][2] re:-0.342600 im: -0.655100
+Q[2][3] re:0.159208 im: -0.082991
+Q[2][4] re:0.303260 im: 0.278685
+Q[3][0] re:-0.380926 im: 0.178945
+Q[3][1] re:0.092225 im: 0.050839
+Q[3][2] re:0.122310 im: 0.138411
+Q[3][3] re:-0.157724 im: -0.855834
+Q[3][4] re:0.113490 im: 0.086364
+Q[4][0] re:-0.149849 im: 0.107586
+Q[4][1] re:-0.041430 im: 0.030550
+Q[4][2] re:0.235918 im: -0.343178
+Q[4][3] re:0.222407 im: -0.034694
+Q[4][4] re:0.196152 im: -0.837107
+T[0][0] re:6.221677 im: 0.567976
+T[0][1] re:-0.033899 im: -1.347958
+T[0][2] re:1.549188 im: -0.156277
+T[0][3] re:0.152870 im: -1.770935
+T[0][4] re:-0.084525 im: -0.528103
+T[1][0] re:-1.126195 im: 0.823786
+T[1][1] re:-3.516580 im: -4.738111
+T[1][2] re:-1.620870 im: 1.763732
+T[1][3] re:0.506871 im: -0.142333
+T[1][4] re:-0.167166 im: 0.162674
+T[2][0] re:0.850204 im: 1.321961
+T[2][1] re:1.505599 im: -1.922520
+T[2][2] re:-2.513018 im: -3.933509
+T[2][3] re:0.183403 im: -0.066026
+T[2][4] re:-0.229815 im: 1.113267
+T[3][0] re:-1.546728 im: 0.802372
+T[3][1] re:0.406713 im: 0.227500
+T[3][2] re:0.349819 im: 0.531943
+T[3][3] re:-0.707143 im: -3.698245
+T[3][4] re:0.119433 im: 0.388818
+T[4][0] re:-0.393479 im: 0.282505
+T[4][1] re:-0.108790 im: 0.080219
+T[4][2] re:0.619483 im: -0.901133
+T[4][3] re:0.584007 im: -0.091102
+T[4][4] re:0.515064 im: -2.198113
+Q[0][0] re:0.910240 im: 0.083096
+Q[0][1] re:0.038961 im: -0.111630
+Q[0][2] re:0.291571 im: 0.094815
+Q[0][3] re:0.118554 im: -0.205623
+Q[0][4] re:-0.011346 im: -0.010521
+Q[1][0] re:-0.164764 im: 0.120521
+Q[1][1] re:-0.562417 im: -0.738272
+Q[1][2] re:0.272927 im: -0.057012
+Q[1][3] re:0.054897 im: 0.009798
+Q[1][4] re:-0.116564 im: 0.050337
+Q[2][0] re:0.124386 im: 0.193405
+Q[2][1] re:0.219429 im: -0.272129
+Q[2][2] re:-0.417407 im: -0.744071
+Q[2][3] re:0.053650 im: -0.107431
+Q[2][4] re:0.186327 im: 0.218888
+Q[3][0] re:-0.226288 im: 0.117388
+Q[3][1] re:0.037787 im: 0.019159
+Q[3][2] re:0.088205 im: 0.108643
+Q[3][3] re:-0.222435 im: -0.919826
+Q[3][4] re:0.127417 im: 0.042927
+Q[4][0] re:-0.057567 im: 0.041331
+Q[4][1] re:-0.024179 im: 0.008972
+Q[4][2] re:0.143605 im: -0.245318
+Q[4][3] re:0.171929 im: -0.031899
+Q[4][4] re:0.340221 im: -0.875889
+T[0][0] re:6.746898 im: 0.856490
+T[0][1] re:0.019316 im: -0.457162
+T[0][2] re:1.160922 im: 0.011195
+T[0][3] re:0.123504 im: -1.043175
+T[0][4] re:-0.029277 im: -0.182918
+T[1][0] re:-0.370426 im: 0.295823
+T[1][1] re:-4.573076 im: -5.624703
+T[1][2] re:-1.031315 im: 1.060790
+T[1][3] re:0.219171 im: -0.178212
+T[1][4] re:-0.080828 im: 0.051615
+T[2][0] re:0.720217 im: 0.939788
+T[2][1] re:0.945369 im: -1.166872
+T[2][2] re:-2.012287 im: -3.342350
+T[2][3] re:-0.209515 im: -0.166042
+T[2][4] re:-0.097489 im: 0.716055
+T[3][0] re:-0.894327 im: 0.490311
+T[3][1] re:0.164259 im: 0.084937
+T[3][2] re:0.230932 im: 0.456011
+T[3][3] re:-0.967010 im: -3.815777
+T[3][4] re:0.103943 im: 0.282160
+T[4][0] re:-0.136289 im: 0.097851
+T[4][1] re:-0.057244 im: 0.021241
+T[4][2] re:0.339985 im: -0.580791
+T[4][3] re:0.407042 im: -0.075521
+T[4][4] re:0.805473 im: -2.073664
+Q[0][0] re:0.964342 im: 0.122419
+Q[0][1] re:0.012751 im: -0.031138
+Q[0][2] re:0.172322 im: 0.065285
+Q[0][3] re:0.071062 im: -0.122032
+Q[0][4] re:-0.003792 im: -0.003517
+Q[1][0] re:-0.052945 im: 0.042282
+Q[1][1] re:-0.618692 im: -0.759459
+Q[1][2] re:0.173002 im: -0.053684
+Q[1][3] re:0.028258 im: -0.014031
+Q[1][4] re:-0.041529 im: 0.017864
+Q[2][0] re:0.102942 im: 0.134325
+Q[2][1] re:0.124949 im: -0.152360
+Q[2][2] re:-0.470818 im: -0.813122
+Q[2][3] re:-0.010298 im: -0.113685
+Q[2][4] re:0.116770 im: 0.151762
+Q[3][0] re:-0.127827 im: 0.070081
+Q[3][1] re:0.018231 im: 0.008644
+Q[3][2] re:0.068377 im: 0.109555
+Q[3][3] re:-0.260370 im: -0.940207
+Q[3][4] re:0.097235 im: 0.020666
+Q[4][0] re:-0.019480 im: 0.013986
+Q[4][1] re:-0.008415 im: 0.002483
+Q[4][2] re:0.089636 im: -0.160256
+Q[4][3] re:0.117864 im: -0.018934
+Q[4][4] re:0.404375 im: -0.887616
+re:6.919182 im: 0.953339
+re:-4.897799 im: -5.910650
+re:-1.858894 im: -3.178631
+re:-1.086321 im: -3.836226
+re:0.923830 im: -2.027837
+INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 1500
+@E Simulation failed: Function 'main' returns nonzero value '1'.
+ERROR: [SIM 211-100] 'csim_design' failed: nonzero return value.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+ERROR: 4
+INFO: [HLS 200-112] Total CPU user time: 2 seconds. Total CPU system time: 1 seconds. Total elapsed time: 26.182 seconds; peak allocated memory: 230.871 MB.

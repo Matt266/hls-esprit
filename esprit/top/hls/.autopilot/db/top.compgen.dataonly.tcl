@@ -4,11 +4,11 @@ set axilite_register_dict [dict create]
 set port_control {
 args { 
 	dir I
-	width 32
+	width 64
 	depth 1
 	mode ap_none
 	offset 20
-	offset_end 27
+	offset_end 31
 }
 ap_start { }
 ap_done { }

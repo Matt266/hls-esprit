@@ -1,0 +1,712 @@
+
+
+================================================================
+== Vitis HLS Report for 'operator_mul'
+================================================================
+* Date:           Thu Jun 26 16:10:04 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        top
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu48dr-ffvg1517-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  20.00 ns|  12.653 ns|     5.40 ns|
+    +--------+----------+-----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+-----+-----+---------+
+    |  Latency (cycles) |   Latency (absolute)  |  Interval | Pipeline|
+    |   min   |   max   |    min    |    max    | min | max |   Type  |
+    +---------+---------+-----------+-----------+-----+-----+---------+
+    |        3|        3|  60.000 ns|  60.000 ns|    1|    1|      yes|
+    +---------+---------+-----------+-----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+------+--------+--------+-----+
+|       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
++-----------------+---------+------+--------+--------+-----+
+|DSP              |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       -|       -|    -|
+|FIFO             |        -|     -|       -|       -|    -|
+|Instance         |        -|    16|     866|     928|    -|
+|Memory           |        -|     -|       -|       -|    -|
+|Multiplexer      |        -|     -|       0|      28|    -|
+|Register         |        -|     -|     321|       -|    -|
++-----------------+---------+------+--------+--------+-----+
+|Total            |        0|    16|    1187|     956|    0|
++-----------------+---------+------+--------+--------+-----+
+|Available        |     2160|  4272|  850560|  425280|   80|
++-----------------+---------+------+--------+--------+-----+
+|Utilization (%)  |        0|    ~0|      ~0|      ~0|    0|
++-----------------+---------+------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+    |               Instance              |             Module             | BRAM_18K| DSP|  FF | LUT | URAM|
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+    |fadd_32ns_32ns_32_2_full_dsp_1_U216  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U217   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U218   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U219   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U220   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fsub_32ns_32ns_32_2_full_dsp_1_U215  |fsub_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+    |Total                                |                                |        0|  16|  866|  928|    0|
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    N/A
+
+    * Multiplexer: 
+    +-------------+----+-----------+-----+-----------+
+    |     Name    | LUT| Input Size| Bits| Total Bits|
+    +-------------+----+-----------+-----+-----------+
+    |ap_return_0  |  14|          3|   32|         96|
+    |ap_return_1  |  14|          3|   32|         96|
+    +-------------+----+-----------+-----+-----------+
+    |Total        |  28|          6|   64|        192|
+    +-------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +---------------------+----+----+-----+-----------+
+    |         Name        | FF | LUT| Bits| Const Bits|
+    +---------------------+----+----+-----+-----------+
+    |ap_ce_reg            |   1|   0|    1|          0|
+    |ap_return_0_int_reg  |  32|   0|   32|          0|
+    |ap_return_1_int_reg  |  32|   0|   32|          0|
+    |rhs_im_val_int_reg   |  32|   0|   32|          0|
+    |rhs_re_val_int_reg   |  32|   0|   32|          0|
+    |this_im_val_int_reg  |  32|   0|   32|          0|
+    |this_re_val_int_reg  |  32|   0|   32|          0|
+    |tmp1_reg_104         |  32|   0|   32|          0|
+    |tmp2_reg_109         |  32|   0|   32|          0|
+    |tmp3_reg_114         |  32|   0|   32|          0|
+    |tmp4_reg_119         |  32|   0|   32|          0|
+    +---------------------+----+----+-----+-----------+
+    |Total                | 321|   0|  321|          0|
+    +---------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-------------+-----+-----+------------+--------------+--------------+
+|  RTL Ports  | Dir | Bits|  Protocol  | Source Object|    C Type    |
++-------------+-----+-----+------------+--------------+--------------+
+|ap_clk       |   in|    1|  ap_ctrl_hs|     operator*|  return value|
+|ap_rst       |   in|    1|  ap_ctrl_hs|     operator*|  return value|
+|ap_return_0  |  out|   32|  ap_ctrl_hs|     operator*|  return value|
+|ap_return_1  |  out|   32|  ap_ctrl_hs|     operator*|  return value|
+|ap_ce        |   in|    1|  ap_ctrl_hs|     operator*|  return value|
+|this_re_val  |   in|   32|     ap_none|   this_re_val|        scalar|
+|this_im_val  |   in|   32|     ap_none|   this_im_val|        scalar|
+|rhs_re_val   |   in|   32|     ap_none|    rhs_re_val|        scalar|
+|rhs_im_val   |   in|   32|     ap_none|    rhs_im_val|        scalar|
++-------------+-----+-----+------------+--------------+--------------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 2
+IsDatapathOnly: 1
+HasWiredReturn: 1
+HasMFsm: 2
+HasVarLatency: 0
+IsPipeline: 1
+IsRtlPipelined: 1
+IsInstanceOverlapped: 1
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
++ Individual pipeline summary: 
+  * Pipeline-0: initiation interval (II) = 1, depth = 4
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 4
+* Pipeline : 1
+  Pipeline-0 : II = 1, D = 4, States = { 1 2 3 4 }
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 8.41>
+ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%rhs_im_val_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %rhs_im_val" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:98->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 5 'read' 'rhs_im_val_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%rhs_re_val_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %rhs_re_val" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:98->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 6 'read' 'rhs_re_val_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%this_im_val_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %this_im_val" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:98->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 7 'read' 'this_im_val_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%this_re_val_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %this_re_val" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:98->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 8 'read' 'this_re_val_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [2/2] (8.41ns)   --->   "%tmp1 = fmul i32 %this_re_val_read, i32 %rhs_re_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:99->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 9 'fmul' 'tmp1' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 10 [2/2] (8.41ns)   --->   "%tmp2 = fmul i32 %this_im_val_read, i32 %rhs_im_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:100->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 10 'fmul' 'tmp2' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 11 [2/2] (8.41ns)   --->   "%tmp3 = fmul i32 %this_re_val_read, i32 %rhs_im_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:101->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 11 'fmul' 'tmp3' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 12 [2/2] (8.41ns)   --->   "%tmp4 = fmul i32 %this_im_val_read, i32 %rhs_re_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:102->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 12 'fmul' 'tmp4' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+
+State 2 <SV = 1> <Delay = 8.41>
+ST_2 : Operation 13 [1/2] (8.41ns)   --->   "%tmp1 = fmul i32 %this_re_val_read, i32 %rhs_re_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:99->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 13 'fmul' 'tmp1' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 14 [1/2] (8.41ns)   --->   "%tmp2 = fmul i32 %this_im_val_read, i32 %rhs_im_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:100->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 14 'fmul' 'tmp2' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 15 [1/2] (8.41ns)   --->   "%tmp3 = fmul i32 %this_re_val_read, i32 %rhs_im_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:101->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 15 'fmul' 'tmp3' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 16 [1/2] (8.41ns)   --->   "%tmp4 = fmul i32 %this_im_val_read, i32 %rhs_re_val_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:102->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 16 'fmul' 'tmp4' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+
+State 3 <SV = 2> <Delay = 12.6>
+ST_3 : Operation 17 [2/2] (12.6ns)   --->   "%tmp5_re = fsub i32 %tmp1, i32 %tmp2" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:103->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 17 'fsub' 'tmp5_re' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 18 [2/2] (12.6ns)   --->   "%tmp5_im = fadd i32 %tmp3, i32 %tmp4" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:103->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 18 'fadd' 'tmp5_im' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+
+State 4 <SV = 3> <Delay = 12.6>
+ST_4 : Operation 19 [1/2] (12.6ns)   --->   "%tmp5_re = fsub i32 %tmp1, i32 %tmp2" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:103->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 19 'fsub' 'tmp5_re' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 20 [1/2] (12.6ns)   --->   "%tmp5_im = fadd i32 %tmp3, i32 %tmp4" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:103->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:121]   --->   Operation 20 'fadd' 'tmp5_im' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 21 [1/1] (0.00ns)   --->   "%mrv = insertvalue i64 <undef>, i32 %tmp5_re" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:122]   --->   Operation 21 'insertvalue' 'mrv' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 22 [1/1] (0.00ns)   --->   "%mrv_1 = insertvalue i64 %mrv, i32 %tmp5_im" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:122]   --->   Operation 22 'insertvalue' 'mrv_1' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 23 [1/1] (0.00ns)   --->   "%ret_ln122 = ret i64 %mrv_1" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:122]   --->   Operation 23 'ret' 'ret_ln122' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+STG Binding: 
+---------------- STG Properties BEGIN ----------------
+- Is combinational: 0
+- Is one-state seq: 0
+- Is datapath-only: 1
+- Is pipelined: 1
+- Is top level: 0
+Port [ Return ] is wired: 1; IO mode=ap_ctrl_hs:ce=0
+Port [ this_re_val]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ this_im_val]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ rhs_re_val]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ rhs_im_val]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+---------------- STG Properties END ------------------
+
+---------------- Datapath Model BEGIN ----------------
+
+<LifeTime>
+<method=bitvector/>
+rhs_im_val_read  (read       ) [ 01100]
+rhs_re_val_read  (read       ) [ 01100]
+this_im_val_read (read       ) [ 01100]
+this_re_val_read (read       ) [ 01100]
+tmp1             (fmul       ) [ 01011]
+tmp2             (fmul       ) [ 01011]
+tmp3             (fmul       ) [ 01011]
+tmp4             (fmul       ) [ 01011]
+tmp5_re          (fsub       ) [ 00000]
+tmp5_im          (fadd       ) [ 00000]
+mrv              (insertvalue) [ 00000]
+mrv_1            (insertvalue) [ 00000]
+ret_ln122        (ret        ) [ 00000]
+</LifeTime>
+
+<model>
+
+<comp_list>
+<comp id="0" class="1000" name="this_re_val">
+<pin_list>
+<pin id="1" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="this_re_val"/></StgValue>
+</bind>
+</comp>
+
+<comp id="2" class="1000" name="this_im_val">
+<pin_list>
+<pin id="3" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="this_im_val"/></StgValue>
+</bind>
+</comp>
+
+<comp id="4" class="1000" name="rhs_re_val">
+<pin_list>
+<pin id="5" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="rhs_re_val"/></StgValue>
+</bind>
+</comp>
+
+<comp id="6" class="1000" name="rhs_im_val">
+<pin_list>
+<pin id="7" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="rhs_im_val"/></StgValue>
+</bind>
+</comp>
+
+<comp id="8" class="1001" name="const_8">
+<pin_list>
+<pin id="9" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_Read.ap_auto.float"/></StgValue>
+</bind>
+</comp>
+
+<comp id="10" class="1001" name="const_10">
+<pin_list>
+<pin id="11" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="12" class="1004" name="rhs_im_val_read_read_fu_12">
+<pin_list>
+<pin id="13" dir="0" index="0" bw="32" slack="0"/>
+<pin id="14" dir="0" index="1" bw="32" slack="0"/>
+<pin id="15" dir="1" index="2" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="rhs_im_val_read/1 "/>
+</bind>
+</comp>
+
+<comp id="18" class="1004" name="rhs_re_val_read_read_fu_18">
+<pin_list>
+<pin id="19" dir="0" index="0" bw="32" slack="0"/>
+<pin id="20" dir="0" index="1" bw="32" slack="0"/>
+<pin id="21" dir="1" index="2" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="rhs_re_val_read/1 "/>
+</bind>
+</comp>
+
+<comp id="24" class="1004" name="this_im_val_read_read_fu_24">
+<pin_list>
+<pin id="25" dir="0" index="0" bw="32" slack="0"/>
+<pin id="26" dir="0" index="1" bw="32" slack="0"/>
+<pin id="27" dir="1" index="2" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="this_im_val_read/1 "/>
+</bind>
+</comp>
+
+<comp id="30" class="1004" name="this_re_val_read_read_fu_30">
+<pin_list>
+<pin id="31" dir="0" index="0" bw="32" slack="0"/>
+<pin id="32" dir="0" index="1" bw="32" slack="0"/>
+<pin id="33" dir="1" index="2" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="this_re_val_read/1 "/>
+</bind>
+</comp>
+
+<comp id="36" class="1004" name="grp_fu_36">
+<pin_list>
+<pin id="37" dir="0" index="0" bw="32" slack="1"/>
+<pin id="38" dir="0" index="1" bw="32" slack="1"/>
+<pin id="39" dir="1" index="2" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="fsub(11) " fcode="fadd"/>
+<opset="tmp5_re/3 "/>
+</bind>
+</comp>
+
+<comp id="40" class="1004" name="grp_fu_40">
+<pin_list>
+<pin id="41" dir="0" index="0" bw="32" slack="1"/>
+<pin id="42" dir="0" index="1" bw="32" slack="1"/>
+<pin id="43" dir="1" index="2" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="fadd(9) " fcode="fadd"/>
+<opset="tmp5_im/3 "/>
+</bind>
+</comp>
+
+<comp id="44" class="1004" name="grp_fu_44">
+<pin_list>
+<pin id="45" dir="0" index="0" bw="32" slack="0"/>
+<pin id="46" dir="0" index="1" bw="32" slack="0"/>
+<pin id="47" dir="1" index="2" bw="32" slack="1"/>
+</pin_list>
+<bind>
+<opcode="fmul(13) " fcode="fmul"/>
+<opset="tmp1/1 "/>
+</bind>
+</comp>
+
+<comp id="50" class="1004" name="grp_fu_50">
+<pin_list>
+<pin id="51" dir="0" index="0" bw="32" slack="0"/>
+<pin id="52" dir="0" index="1" bw="32" slack="0"/>
+<pin id="53" dir="1" index="2" bw="32" slack="1"/>
+</pin_list>
+<bind>
+<opcode="fmul(13) " fcode="fmul"/>
+<opset="tmp2/1 "/>
+</bind>
+</comp>
+
+<comp id="56" class="1004" name="grp_fu_56">
+<pin_list>
+<pin id="57" dir="0" index="0" bw="32" slack="0"/>
+<pin id="58" dir="0" index="1" bw="32" slack="0"/>
+<pin id="59" dir="1" index="2" bw="32" slack="1"/>
+</pin_list>
+<bind>
+<opcode="fmul(13) " fcode="fmul"/>
+<opset="tmp3/1 "/>
+</bind>
+</comp>
+
+<comp id="62" class="1004" name="grp_fu_62">
+<pin_list>
+<pin id="63" dir="0" index="0" bw="32" slack="0"/>
+<pin id="64" dir="0" index="1" bw="32" slack="0"/>
+<pin id="65" dir="1" index="2" bw="32" slack="1"/>
+</pin_list>
+<bind>
+<opcode="fmul(13) " fcode="fmul"/>
+<opset="tmp4/1 "/>
+</bind>
+</comp>
+
+<comp id="68" class="1004" name="mrv_fu_68">
+<pin_list>
+<pin id="69" dir="0" index="0" bw="64" slack="0"/>
+<pin id="70" dir="0" index="1" bw="32" slack="0"/>
+<pin id="71" dir="1" index="2" bw="64" slack="0"/>
+</pin_list>
+<bind>
+<opcode="insertvalue(57) " fcode="insertvalue"/>
+<opset="mrv/4 "/>
+</bind>
+</comp>
+
+<comp id="74" class="1004" name="mrv_1_fu_74">
+<pin_list>
+<pin id="75" dir="0" index="0" bw="64" slack="0"/>
+<pin id="76" dir="0" index="1" bw="32" slack="0"/>
+<pin id="77" dir="1" index="2" bw="64" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="insertvalue(57) " fcode="insertvalue"/>
+<opset="mrv_1/4 "/>
+</bind>
+</comp>
+
+<comp id="80" class="1005" name="rhs_im_val_read_reg_80">
+<pin_list>
+<pin id="81" dir="0" index="0" bw="32" slack="1"/>
+<pin id="82" dir="1" index="1" bw="32" slack="1"/>
+</pin_list>
+<bind>
+<opset="rhs_im_val_read "/>
+</bind>
+</comp>
+
+<comp id="86" class="1005" name="rhs_re_val_read_reg_86">
+<pin_list>
+<pin id="87" dir="0" index="0" bw="32" slack="1"/>
+<pin id="88" dir="1" index="1" bw="32" slack="1"/>
+</pin_list>
+<bind>
+<opset="rhs_re_val_read "/>
+</bind>
+</comp>
+
+<comp id="92" class="1005" name="this_im_val_read_reg_92">
+<pin_list>
+<pin id="93" dir="0" index="0" bw="32" slack="1"/>
+<pin id="94" dir="1" index="1" bw="32" slack="1"/>
+</pin_list>
+<bind>
+<opset="this_im_val_read "/>
+</bind>
+</comp>
+
+<comp id="98" class="1005" name="this_re_val_read_reg_98">
+<pin_list>
+<pin id="99" dir="0" index="0" bw="32" slack="1"/>
+<pin id="100" dir="1" index="1" bw="32" slack="1"/>
+</pin_list>
+<bind>
+<opset="this_re_val_read "/>
+</bind>
+</comp>
+
+<comp id="104" class="1005" name="tmp1_reg_104">
+<pin_list>
+<pin id="105" dir="0" index="0" bw="32" slack="1"/>
+<pin id="106" dir="1" index="1" bw="32" slack="1"/>
+</pin_list>
+<bind>
+<opset="tmp1 "/>
+</bind>
+</comp>
+
+<comp id="109" class="1005" name="tmp2_reg_109">
+<pin_list>
+<pin id="110" dir="0" index="0" bw="32" slack="1"/>
+<pin id="111" dir="1" index="1" bw="32" slack="1"/>
+</pin_list>
+<bind>
+<opset="tmp2 "/>
+</bind>
+</comp>
+
+<comp id="114" class="1005" name="tmp3_reg_114">
+<pin_list>
+<pin id="115" dir="0" index="0" bw="32" slack="1"/>
+<pin id="116" dir="1" index="1" bw="32" slack="1"/>
+</pin_list>
+<bind>
+<opset="tmp3 "/>
+</bind>
+</comp>
+
+<comp id="119" class="1005" name="tmp4_reg_119">
+<pin_list>
+<pin id="120" dir="0" index="0" bw="32" slack="1"/>
+<pin id="121" dir="1" index="1" bw="32" slack="1"/>
+</pin_list>
+<bind>
+<opset="tmp4 "/>
+</bind>
+</comp>
+
+</comp_list>
+
+<net_list>
+<net id="16"><net_src comp="8" pin="0"/><net_sink comp="12" pin=0"/></net>
+
+<net id="17"><net_src comp="6" pin="0"/><net_sink comp="12" pin=1"/></net>
+
+<net id="22"><net_src comp="8" pin="0"/><net_sink comp="18" pin=0"/></net>
+
+<net id="23"><net_src comp="4" pin="0"/><net_sink comp="18" pin=1"/></net>
+
+<net id="28"><net_src comp="8" pin="0"/><net_sink comp="24" pin=0"/></net>
+
+<net id="29"><net_src comp="2" pin="0"/><net_sink comp="24" pin=1"/></net>
+
+<net id="34"><net_src comp="8" pin="0"/><net_sink comp="30" pin=0"/></net>
+
+<net id="35"><net_src comp="0" pin="0"/><net_sink comp="30" pin=1"/></net>
+
+<net id="48"><net_src comp="30" pin="2"/><net_sink comp="44" pin=0"/></net>
+
+<net id="49"><net_src comp="18" pin="2"/><net_sink comp="44" pin=1"/></net>
+
+<net id="54"><net_src comp="24" pin="2"/><net_sink comp="50" pin=0"/></net>
+
+<net id="55"><net_src comp="12" pin="2"/><net_sink comp="50" pin=1"/></net>
+
+<net id="60"><net_src comp="30" pin="2"/><net_sink comp="56" pin=0"/></net>
+
+<net id="61"><net_src comp="12" pin="2"/><net_sink comp="56" pin=1"/></net>
+
+<net id="66"><net_src comp="24" pin="2"/><net_sink comp="62" pin=0"/></net>
+
+<net id="67"><net_src comp="18" pin="2"/><net_sink comp="62" pin=1"/></net>
+
+<net id="72"><net_src comp="10" pin="0"/><net_sink comp="68" pin=0"/></net>
+
+<net id="73"><net_src comp="36" pin="2"/><net_sink comp="68" pin=1"/></net>
+
+<net id="78"><net_src comp="68" pin="2"/><net_sink comp="74" pin=0"/></net>
+
+<net id="79"><net_src comp="40" pin="2"/><net_sink comp="74" pin=1"/></net>
+
+<net id="83"><net_src comp="12" pin="2"/><net_sink comp="80" pin=0"/></net>
+
+<net id="84"><net_src comp="80" pin="1"/><net_sink comp="50" pin=1"/></net>
+
+<net id="85"><net_src comp="80" pin="1"/><net_sink comp="56" pin=1"/></net>
+
+<net id="89"><net_src comp="18" pin="2"/><net_sink comp="86" pin=0"/></net>
+
+<net id="90"><net_src comp="86" pin="1"/><net_sink comp="44" pin=1"/></net>
+
+<net id="91"><net_src comp="86" pin="1"/><net_sink comp="62" pin=1"/></net>
+
+<net id="95"><net_src comp="24" pin="2"/><net_sink comp="92" pin=0"/></net>
+
+<net id="96"><net_src comp="92" pin="1"/><net_sink comp="50" pin=0"/></net>
+
+<net id="97"><net_src comp="92" pin="1"/><net_sink comp="62" pin=0"/></net>
+
+<net id="101"><net_src comp="30" pin="2"/><net_sink comp="98" pin=0"/></net>
+
+<net id="102"><net_src comp="98" pin="1"/><net_sink comp="44" pin=0"/></net>
+
+<net id="103"><net_src comp="98" pin="1"/><net_sink comp="56" pin=0"/></net>
+
+<net id="107"><net_src comp="44" pin="2"/><net_sink comp="104" pin=0"/></net>
+
+<net id="108"><net_src comp="104" pin="1"/><net_sink comp="36" pin=0"/></net>
+
+<net id="112"><net_src comp="50" pin="2"/><net_sink comp="109" pin=0"/></net>
+
+<net id="113"><net_src comp="109" pin="1"/><net_sink comp="36" pin=1"/></net>
+
+<net id="117"><net_src comp="56" pin="2"/><net_sink comp="114" pin=0"/></net>
+
+<net id="118"><net_src comp="114" pin="1"/><net_sink comp="40" pin=0"/></net>
+
+<net id="122"><net_src comp="62" pin="2"/><net_sink comp="119" pin=0"/></net>
+
+<net id="123"><net_src comp="119" pin="1"/><net_sink comp="40" pin=1"/></net>
+
+</net_list>
+
+</model> 
+---------------- Datapath Model END ------------------
+
+* FSMD analyzer results:
+  - Output states:
+	Port: this_re_val | {}
+	Port: this_im_val | {}
+	Port: rhs_re_val | {}
+	Port: rhs_im_val | {}
+ - Input state : 
+	Port: operator* : this_re_val | {1 }
+	Port: operator* : this_im_val | {1 }
+	Port: operator* : rhs_re_val | {1 }
+	Port: operator* : rhs_im_val | {1 }
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+		mrv : 1
+		mrv_1 : 2
+		ret_ln122 : 3
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+
+* Functional unit list:
+|----------|-----------------------------|---------|---------|---------|
+| Operation|       Functional Unit       |   DSP   |    FF   |   LUT   |
+|----------|-----------------------------|---------|---------|---------|
+|          |          grp_fu_44          |    3    |   128   |   135   |
+|   fmul   |          grp_fu_50          |    3    |   128   |   135   |
+|          |          grp_fu_56          |    3    |   128   |   135   |
+|          |          grp_fu_62          |    3    |   128   |   135   |
+|----------|-----------------------------|---------|---------|---------|
+|   fadd   |          grp_fu_36          |    2    |   177   |   194   |
+|          |          grp_fu_40          |    2    |   177   |   194   |
+|----------|-----------------------------|---------|---------|---------|
+|          |  rhs_im_val_read_read_fu_12 |    0    |    0    |    0    |
+|   read   |  rhs_re_val_read_read_fu_18 |    0    |    0    |    0    |
+|          | this_im_val_read_read_fu_24 |    0    |    0    |    0    |
+|          | this_re_val_read_read_fu_30 |    0    |    0    |    0    |
+|----------|-----------------------------|---------|---------|---------|
+|insertvalue|          mrv_fu_68          |    0    |    0    |    0    |
+|          |         mrv_1_fu_74         |    0    |    0    |    0    |
+|----------|-----------------------------|---------|---------|---------|
+|   Total  |                             |    16   |   866   |   928   |
+|----------|-----------------------------|---------|---------|---------|
+
+Memories:
+N/A
+
+* Register list:
++-----------------------+--------+
+|                       |   FF   |
++-----------------------+--------+
+| rhs_im_val_read_reg_80|   32   |
+| rhs_re_val_read_reg_86|   32   |
+|this_im_val_read_reg_92|   32   |
+|this_re_val_read_reg_98|   32   |
+|      tmp1_reg_104     |   32   |
+|      tmp2_reg_109     |   32   |
+|      tmp3_reg_114     |   32   |
+|      tmp4_reg_119     |   32   |
++-----------------------+--------+
+|         Total         |   256  |
++-----------------------+--------+
+
+* Multiplexer (MUX) list: 
+|-----------|------|------|------|--------||---------||---------||---------|
+|    Comp   |  Pin | Size |  BW  | S x BW ||  Delay  ||    FF   ||   LUT   |
+|-----------|------|------|------|--------||---------||---------||---------|
+| grp_fu_44 |  p0  |   2  |  32  |   64   ||    0    ||    9    |
+| grp_fu_44 |  p1  |   2  |  32  |   64   ||    0    ||    9    |
+| grp_fu_50 |  p0  |   2  |  32  |   64   ||    0    ||    9    |
+| grp_fu_50 |  p1  |   2  |  32  |   64   ||    0    ||    9    |
+| grp_fu_56 |  p0  |   2  |  32  |   64   ||    0    ||    9    |
+| grp_fu_56 |  p1  |   2  |  32  |   64   ||    0    ||    9    |
+| grp_fu_62 |  p0  |   2  |  32  |   64   ||    0    ||    9    |
+| grp_fu_62 |  p1  |   2  |  32  |   64   ||    0    ||    9    |
+|-----------|------|------|------|--------||---------||---------||---------|
+|   Total   |      |      |      |   512  ||  3.416  ||    0    ||    72   |
+|-----------|------|------|------|--------||---------||---------||---------|
+
+
+
+* Summary:
++-----------+--------+--------+--------+--------+
+|           |   DSP  |  Delay |   FF   |   LUT  |
++-----------+--------+--------+--------+--------+
+|  Function |   16   |    -   |   866  |   928  |
+|   Memory  |    -   |    -   |    -   |    -   |
+|Multiplexer|    -   |    3   |    0   |   72   |
+|  Register |    -   |    -   |   256  |    -   |
++-----------+--------+--------+--------+--------+
+|   Total   |   16   |    3   |  1122  |  1000  |
++-----------+--------+--------+--------+--------+

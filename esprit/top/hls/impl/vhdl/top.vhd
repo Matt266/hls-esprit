@@ -36,16 +36,16 @@ port (
     vectorXStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
     vectorXStrm_empty_n : IN STD_LOGIC;
     vectorXStrm_read : OUT STD_LOGIC;
-    matrixRStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
-    matrixRStrm_full_n : IN STD_LOGIC;
-    matrixRStrm_write : OUT STD_LOGIC );
+    vectorEigvalsStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
+    vectorEigvalsStrm_full_n : IN STD_LOGIC;
+    vectorEigvalsStrm_write : OUT STD_LOGIC );
 end;
 
 
 architecture behav of top is 
     attribute CORE_GENERATION_INFO : STRING;
     attribute CORE_GENERATION_INFO of behav : architecture is
-    "top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=20.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=13.640000,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=3418,HLS_SYN_LUT=4310,HLS_VERSION=2024_1}";
+    "top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=20.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=14.751200,HLS_SYN_LAT=103195,HLS_SYN_TPT=103183,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=63245,HLS_SYN_LUT=53070,HLS_VERSION=2024_1}";
     constant C_S_AXI_DATA_WIDTH : INTEGER := 32;
     constant ap_const_logic_1 : STD_LOGIC := '1';
     constant ap_const_logic_0 : STD_LOGIC := '0';
@@ -53,21 +53,63 @@ architecture behav of top is
     signal ap_rst_int : STD_LOGIC;
     signal ap_rst_sw : STD_LOGIC;
     signal ap_rst_n_inv : STD_LOGIC;
-    signal args : STD_LOGIC_VECTOR (31 downto 0);
+    signal args : STD_LOGIC_VECTOR (63 downto 0);
     signal ap_start : STD_LOGIC;
     signal ap_ready : STD_LOGIC;
     signal ap_done : STD_LOGIC;
     signal ap_idle : STD_LOGIC;
-    signal welford_covariance_4_U0_ap_start : STD_LOGIC;
-    signal welford_covariance_4_U0_ap_done : STD_LOGIC;
-    signal welford_covariance_4_U0_ap_continue : STD_LOGIC;
-    signal welford_covariance_4_U0_ap_idle : STD_LOGIC;
-    signal welford_covariance_4_U0_ap_ready : STD_LOGIC;
-    signal welford_covariance_4_U0_vectorXStrm_read : STD_LOGIC;
-    signal welford_covariance_4_U0_matrixRStrm_din : STD_LOGIC_VECTOR (63 downto 0);
-    signal welford_covariance_4_U0_matrixRStrm_write : STD_LOGIC;
+    signal welford_covariance_U0_ap_start : STD_LOGIC;
+    signal welford_covariance_U0_ap_done : STD_LOGIC;
+    signal welford_covariance_U0_ap_continue : STD_LOGIC;
+    signal welford_covariance_U0_ap_idle : STD_LOGIC;
+    signal welford_covariance_U0_ap_ready : STD_LOGIC;
+    signal welford_covariance_U0_start_out : STD_LOGIC;
+    signal welford_covariance_U0_start_write : STD_LOGIC;
+    signal welford_covariance_U0_vectorXStrm_read : STD_LOGIC;
+    signal welford_covariance_U0_matrixRStrm_din : STD_LOGIC_VECTOR (63 downto 0);
+    signal welford_covariance_U0_matrixRStrm_write : STD_LOGIC;
+    signal qr_iteration_U0_ap_start : STD_LOGIC;
+    signal qr_iteration_U0_ap_done : STD_LOGIC;
+    signal qr_iteration_U0_ap_continue : STD_LOGIC;
+    signal qr_iteration_U0_ap_idle : STD_LOGIC;
+    signal qr_iteration_U0_ap_ready : STD_LOGIC;
+    signal qr_iteration_U0_matrixRStrm_read : STD_LOGIC;
+    signal qr_iteration_U0_vectorEigvalsStrm_din : STD_LOGIC_VECTOR (63 downto 0);
+    signal qr_iteration_U0_vectorEigvalsStrm_write : STD_LOGIC;
+    signal matrixRStrm_full_n : STD_LOGIC;
+    signal matrixRStrm_dout : STD_LOGIC_VECTOR (63 downto 0);
+    signal matrixRStrm_num_data_valid : STD_LOGIC_VECTOR (4 downto 0);
+    signal matrixRStrm_fifo_cap : STD_LOGIC_VECTOR (4 downto 0);
+    signal matrixRStrm_empty_n : STD_LOGIC;
+    signal start_for_qr_iteration_U0_din : STD_LOGIC_VECTOR (0 downto 0);
+    signal start_for_qr_iteration_U0_full_n : STD_LOGIC;
+    signal start_for_qr_iteration_U0_dout : STD_LOGIC_VECTOR (0 downto 0);
+    signal start_for_qr_iteration_U0_empty_n : STD_LOGIC;
 
-    component top_welford_covariance_4_s IS
+    component top_welford_covariance IS
+    port (
+        ap_clk : IN STD_LOGIC;
+        ap_rst : IN STD_LOGIC;
+        ap_start : IN STD_LOGIC;
+        start_full_n : IN STD_LOGIC;
+        ap_done : OUT STD_LOGIC;
+        ap_continue : IN STD_LOGIC;
+        ap_idle : OUT STD_LOGIC;
+        ap_ready : OUT STD_LOGIC;
+        start_out : OUT STD_LOGIC;
+        start_write : OUT STD_LOGIC;
+        vectorXStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
+        vectorXStrm_empty_n : IN STD_LOGIC;
+        vectorXStrm_read : OUT STD_LOGIC;
+        matrixRStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
+        matrixRStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
+        matrixRStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
+        matrixRStrm_full_n : IN STD_LOGIC;
+        matrixRStrm_write : OUT STD_LOGIC );
+    end component;
+
+
+    component top_qr_iteration IS
     port (
         ap_clk : IN STD_LOGIC;
         ap_rst : IN STD_LOGIC;
@@ -76,13 +118,46 @@ architecture behav of top is
         ap_continue : IN STD_LOGIC;
         ap_idle : OUT STD_LOGIC;
         ap_ready : OUT STD_LOGIC;
-        args : IN STD_LOGIC_VECTOR (31 downto 0);
-        vectorXStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
-        vectorXStrm_empty_n : IN STD_LOGIC;
-        vectorXStrm_read : OUT STD_LOGIC;
-        matrixRStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
-        matrixRStrm_full_n : IN STD_LOGIC;
-        matrixRStrm_write : OUT STD_LOGIC );
+        matrixRStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
+        matrixRStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
+        matrixRStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
+        matrixRStrm_empty_n : IN STD_LOGIC;
+        matrixRStrm_read : OUT STD_LOGIC;
+        vectorEigvalsStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
+        vectorEigvalsStrm_full_n : IN STD_LOGIC;
+        vectorEigvalsStrm_write : OUT STD_LOGIC );
+    end component;
+
+
+    component top_fifo_w64_d16_S_x0 IS
+    port (
+        clk : IN STD_LOGIC;
+        reset : IN STD_LOGIC;
+        if_read_ce : IN STD_LOGIC;
+        if_write_ce : IN STD_LOGIC;
+        if_din : IN STD_LOGIC_VECTOR (63 downto 0);
+        if_full_n : OUT STD_LOGIC;
+        if_write : IN STD_LOGIC;
+        if_dout : OUT STD_LOGIC_VECTOR (63 downto 0);
+        if_num_data_valid : OUT STD_LOGIC_VECTOR (4 downto 0);
+        if_fifo_cap : OUT STD_LOGIC_VECTOR (4 downto 0);
+        if_empty_n : OUT STD_LOGIC;
+        if_read : IN STD_LOGIC );
+    end component;
+
+
+    component top_start_for_qr_iteration_U0 IS
+    port (
+        clk : IN STD_LOGIC;
+        reset : IN STD_LOGIC;
+        if_read_ce : IN STD_LOGIC;
+        if_write_ce : IN STD_LOGIC;
+        if_din : IN STD_LOGIC_VECTOR (0 downto 0);
+        if_full_n : OUT STD_LOGIC;
+        if_write : IN STD_LOGIC;
+        if_dout : OUT STD_LOGIC_VECTOR (0 downto 0);
+        if_empty_n : OUT STD_LOGIC;
+        if_read : IN STD_LOGIC );
     end component;
 
 
@@ -112,7 +187,7 @@ architecture behav of top is
         ARESET : IN STD_LOGIC;
         sw_reset : OUT STD_LOGIC;
         ACLK_EN : IN STD_LOGIC;
-        args : OUT STD_LOGIC_VECTOR (31 downto 0);
+        args : OUT STD_LOGIC_VECTOR (63 downto 0);
         ap_start : OUT STD_LOGIC;
         interrupt : OUT STD_LOGIC;
         ap_ready : IN STD_LOGIC;
@@ -156,29 +231,79 @@ begin
         ap_done => ap_done,
         ap_idle => ap_idle);
 
-    welford_covariance_4_U0 : component top_welford_covariance_4_s
+    welford_covariance_U0 : component top_welford_covariance
     port map (
         ap_clk => ap_clk,
         ap_rst => ap_rst_int,
-        ap_start => welford_covariance_4_U0_ap_start,
-        ap_done => welford_covariance_4_U0_ap_done,
-        ap_continue => welford_covariance_4_U0_ap_continue,
-        ap_idle => welford_covariance_4_U0_ap_idle,
-        ap_ready => welford_covariance_4_U0_ap_ready,
-        args => args,
+        ap_start => welford_covariance_U0_ap_start,
+        start_full_n => start_for_qr_iteration_U0_full_n,
+        ap_done => welford_covariance_U0_ap_done,
+        ap_continue => welford_covariance_U0_ap_continue,
+        ap_idle => welford_covariance_U0_ap_idle,
+        ap_ready => welford_covariance_U0_ap_ready,
+        start_out => welford_covariance_U0_start_out,
+        start_write => welford_covariance_U0_start_write,
         vectorXStrm_dout => vectorXStrm_dout,
         vectorXStrm_empty_n => vectorXStrm_empty_n,
-        vectorXStrm_read => welford_covariance_4_U0_vectorXStrm_read,
-        matrixRStrm_din => welford_covariance_4_U0_matrixRStrm_din,
+        vectorXStrm_read => welford_covariance_U0_vectorXStrm_read,
+        matrixRStrm_din => welford_covariance_U0_matrixRStrm_din,
+        matrixRStrm_num_data_valid => matrixRStrm_num_data_valid,
+        matrixRStrm_fifo_cap => matrixRStrm_fifo_cap,
         matrixRStrm_full_n => matrixRStrm_full_n,
-        matrixRStrm_write => welford_covariance_4_U0_matrixRStrm_write);
+        matrixRStrm_write => welford_covariance_U0_matrixRStrm_write);
+
+    qr_iteration_U0 : component top_qr_iteration
+    port map (
+        ap_clk => ap_clk,
+        ap_rst => ap_rst_int,
+        ap_start => qr_iteration_U0_ap_start,
+        ap_done => qr_iteration_U0_ap_done,
+        ap_continue => qr_iteration_U0_ap_continue,
+        ap_idle => qr_iteration_U0_ap_idle,
+        ap_ready => qr_iteration_U0_ap_ready,
+        matrixRStrm_dout => matrixRStrm_dout,
+        matrixRStrm_num_data_valid => matrixRStrm_num_data_valid,
+        matrixRStrm_fifo_cap => matrixRStrm_fifo_cap,
+        matrixRStrm_empty_n => matrixRStrm_empty_n,
+        matrixRStrm_read => qr_iteration_U0_matrixRStrm_read,
+        vectorEigvalsStrm_din => qr_iteration_U0_vectorEigvalsStrm_din,
+        vectorEigvalsStrm_full_n => vectorEigvalsStrm_full_n,
+        vectorEigvalsStrm_write => qr_iteration_U0_vectorEigvalsStrm_write);
+
+    matrixRStrm_U : component top_fifo_w64_d16_S_x0
+    port map (
+        clk => ap_clk,
+        reset => ap_rst_int,
+        if_read_ce => ap_const_logic_1,
+        if_write_ce => ap_const_logic_1,
+        if_din => welford_covariance_U0_matrixRStrm_din,
+        if_full_n => matrixRStrm_full_n,
+        if_write => welford_covariance_U0_matrixRStrm_write,
+        if_dout => matrixRStrm_dout,
+        if_num_data_valid => matrixRStrm_num_data_valid,
+        if_fifo_cap => matrixRStrm_fifo_cap,
+        if_empty_n => matrixRStrm_empty_n,
+        if_read => qr_iteration_U0_matrixRStrm_read);
+
+    start_for_qr_iteration_U0_U : component top_start_for_qr_iteration_U0
+    port map (
+        clk => ap_clk,
+        reset => ap_rst_int,
+        if_read_ce => ap_const_logic_1,
+        if_write_ce => ap_const_logic_1,
+        if_din => start_for_qr_iteration_U0_din,
+        if_full_n => start_for_qr_iteration_U0_full_n,
+        if_write => welford_covariance_U0_start_write,
+        if_dout => start_for_qr_iteration_U0_dout,
+        if_empty_n => start_for_qr_iteration_U0_empty_n,
+        if_read => qr_iteration_U0_ap_ready);
 
 
 
 
-    ap_done <= welford_covariance_4_U0_ap_done;
-    ap_idle <= welford_covariance_4_U0_ap_idle;
-    ap_ready <= welford_covariance_4_U0_ap_ready;
+    ap_done <= qr_iteration_U0_ap_done;
+    ap_idle <= (welford_covariance_U0_ap_idle and qr_iteration_U0_ap_idle);
+    ap_ready <= welford_covariance_U0_ap_ready;
 
     ap_rst_int_assign_proc : process(ap_rst_n, ap_rst_sw)
     begin
@@ -186,9 +311,12 @@ begin
     end process;
 
     ap_rst_n_inv <= ap_rst_int;
-    matrixRStrm_din <= welford_covariance_4_U0_matrixRStrm_din;
-    matrixRStrm_write <= welford_covariance_4_U0_matrixRStrm_write;
-    vectorXStrm_read <= welford_covariance_4_U0_vectorXStrm_read;
-    welford_covariance_4_U0_ap_continue <= ap_const_logic_1;
-    welford_covariance_4_U0_ap_start <= ap_start;
+    qr_iteration_U0_ap_continue <= ap_const_logic_1;
+    qr_iteration_U0_ap_start <= start_for_qr_iteration_U0_empty_n;
+    start_for_qr_iteration_U0_din <= (0=>ap_const_logic_1, others=>'-');
+    vectorEigvalsStrm_din <= qr_iteration_U0_vectorEigvalsStrm_din;
+    vectorEigvalsStrm_write <= qr_iteration_U0_vectorEigvalsStrm_write;
+    vectorXStrm_read <= welford_covariance_U0_vectorXStrm_read;
+    welford_covariance_U0_ap_continue <= ap_const_logic_1;
+    welford_covariance_U0_ap_start <= ap_start;
 end behav;

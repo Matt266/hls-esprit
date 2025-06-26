@@ -1,0 +1,820 @@
+INFO: [v++ 60-1548] Creating build summary session with primary output C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top\top.hlscompile_summary, at 06/26/25 11:37:44
+INFO: [v++ 82-31] Launching vitis_hls: vitis_hls -nolog -run csynth -work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top -config C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg -cmdlineconfig C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/config.cmdline
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2024.1 (64-bit)
+  **** SW Build 5069499 on May 21 2024
+  **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+  **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+  **** Start of session at: Thu Jun 26 11:37:48 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source C:/Xilinx/Vitis_HLS/2024.1/scripts/vitis_hls/hls.tcl -notrace
+INFO: [HLS 200-10] For user 'matt' on host 'laptop-matt' (Windows NT_amd64 version 10.0) on Thu Jun 26 11:37:49 +0200 2025
+INFO: [HLS 200-10] In directory 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit'
+INFO: [HLS 200-2005] Using work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(23)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(24)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=qr_iteration.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(25)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.cflags=-IVitis_Libraries/solver/L1/include/hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(8)
+INFO: [HLS 200-1465] Applying ini 'tb.file=main.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(16)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(22)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.cflags=-IVitis_Libraries/solver/L1/include/hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(26)
+INFO: [HLS 200-1465] Applying ini 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7)
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'part=xczu48dr-ffvg1517-2-e' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xczu48dr-ffvg1517-2-e'
+INFO: [HLS 200-1465] Applying ini 'clock=50MHz' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(9)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 20ns.
+INFO: [HLS 200-1465] Applying ini 'cosim.rtl=vhdl' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15)
+INFO: [HLS 200-1465] Applying ini 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13)
+INFO: [HLS 200-1465] Applying ini 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(14)
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5)
+INFO: [HLS 200-1465] Applying ini 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(12)
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_auto_restart_counter=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(10)
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_sw_reset=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11)
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 2 seconds. CPU system time: 1 seconds. Elapsed time: 6.803 seconds; current allocated memory: 230.746 MB.
+INFO: [HLS 200-10] Analyzing design file 'top.cpp' ... 
+WARNING: [HLS 207-5589] '#pragma HLS loop_tripcount' can only be applied inside loop body (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:787:9)
+WARNING: [HLS 207-5292] unused parameter 'rows' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:70:38)
+WARNING: [HLS 207-5292] unused parameter 'cols' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:70:54)
+WARNING: [HLS 207-5292] unused parameter 'x' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:70:62)
+WARNING: [HLS 207-5292] unused parameter 'x' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:76:78)
+WARNING: [HLS 207-5292] unused parameter 'x' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:87:76)
+WARNING: [HLS 207-5292] unused parameter 'extra_pass' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:306:21)
+WARNING: [HLS 207-5292] unused parameter 'iters' (./qr_iteration.hpp:19:24)
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 35.922 seconds; current allocated memory: 238.781 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 200-1995] There were 18,298 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 3,659 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 2,994 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 3,160 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,071 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,137 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,117 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,154 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,356 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,358 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,358 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,319 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,413 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,294 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,349 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,385 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_675_6' is marked as complete unroll implied by the pipeline pragma (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:675:20)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_667_4' is marked as complete unroll implied by the pipeline pragma (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:667:20)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_661_2' is marked as complete unroll implied by the pipeline pragma (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:661:20)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_675_6' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:675:20) in function 'xf::solver::matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float>, xf::solver::matrixMultiplyTraits<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float> > >' completely with a factor of 4 (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:654:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_667_4' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:667:20) in function 'xf::solver::matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float>, xf::solver::matrixMultiplyTraits<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float> > >' completely with a factor of 4 (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:654:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_661_2' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:661:20) in function 'xf::solver::matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float>, xf::solver::matrixMultiplyTraits<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float> > >' completely with a factor of 4 (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:654:0)
+WARNING: [HLS 214-366] Duplicating function 'hls::x_complex<float> hls::x_conj<float>(hls::x_complex<float>&)' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design. (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:379:13)
+WARNING: [HLS 214-366] Duplicating function 'hls::x_complex<float> hls::x_conj<float>(hls::x_complex<float>&)' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design. (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:399:14)
+WARNING: [HLS 214-366] Duplicating function 'hls::x_complex<float> hls::x_conj<float>(hls::x_complex<float>&)' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design. (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:381:13)
+WARNING: [HLS 214-366] Duplicating function 'hls::x_complex<float>::operator=(float const&)' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design. (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:389:15)
+WARNING: [HLS 214-366] Duplicating function 'hls::x_complex<float>::operator=(float const&)' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design. (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:373:19)
+WARNING: [HLS 214-366] Duplicating function 'hls::x_complex<float>::operator=(float const&)' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design. (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:393:19)
+WARNING: [HLS 214-366] Duplicating function 'hls::x_complex<float>::operator=(float const&)' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design. (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:374:19)
+WARNING: [HLS 214-366] Duplicating function 'hls::x_complex<float>::operator+(hls::x_complex<float> const&)' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design. (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:125:18)
+WARNING: [HLS 214-366] Duplicating function 'hls::x_complex<float>::operator/(float const&)' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design. (./welford_covariance.hpp:56:27)
+WARNING: [HLS 214-366] Duplicating function 'hls::x_complex<float>::x_complex(float const&)' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design. (./welford_covariance.hpp:18:35)
+WARNING: [HLS 214-366] Duplicating function 'hls::x_complex<float>::x_complex(float const&)' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design. (./welford_covariance.hpp:19:38)
+WARNING: [HLS 214-366] Duplicating function 'hls::x_complex<float>::x_complex(float const&)' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design. (./welford_covariance.hpp:20:38)
+WARNING: [HLS 214-366] Duplicating function 'hls::x_complex<float>::x_complex(float const&)' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design. (./welford_covariance.hpp:21:43)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator-=(hls::x_complex<float> const&) (.28.75)' into 'hls::x_complex<float>::operator-(hls::x_complex<float> const&)' (C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:244:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator/=(float const&) (.19)' into 'hls::x_complex<float>::operator/(float const&)' (C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:155:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator+=(hls::x_complex<float> const&) (.55.61)' into 'hls::x_complex<float>::operator+(hls::x_complex<float> const&)' (C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:201:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::imag(float const&) (.34)' into 'hls::x_complex<float> hls::x_conj<float>(hls::x_complex<float> const&) (.22)' (C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:343:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::x_complex(float const&, float const&)' into 'hls::x_complex<float>::operator*=(hls::x_complex<float> const&) (.40.49)' (C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:96:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator*=(hls::x_complex<float> const&) (.40.49)' into 'hls::x_complex<float>::operator*(hls::x_complex<float> const&) (.37)' (C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:119:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator/=(float const&) (.19)' into 'hls::x_complex<float>::operator/(float const&) (.244)' (C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:155:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::x_complex(float const&) (.245)' into 'void welford_covariance<4>(int, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (./welford_covariance.hpp:17:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator-(hls::x_complex<float> const&)' into 'void welford_covariance<4>(int, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (./welford_covariance.hpp:17:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator/(float const&)' into 'void welford_covariance<4>(int, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (./welford_covariance.hpp:17:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator+(hls::x_complex<float> const&)' into 'void welford_covariance<4>(int, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (./welford_covariance.hpp:17:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float> hls::x_conj<float>(hls::x_complex<float> const&) (.22)' into 'void welford_covariance<4>(int, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (./welford_covariance.hpp:17:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator*(hls::x_complex<float> const&) (.37)' into 'void welford_covariance<4>(int, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (./welford_covariance.hpp:17:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator/(float const&) (.244)' into 'void welford_covariance<4>(int, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (./welford_covariance.hpp:17:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::x_complex(float const&, float const&)' into 'hls::x_complex<float>::operator=(float const&)' (C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:75:0)
+INFO: [HLS 214-178] Inlining function 'fp_struct<float>::data() const' into 'fp_struct<float>::to_float() const' (C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h:322:0)
+INFO: [HLS 214-178] Inlining function 'fp_struct<float>::to_float() const' into 'fp_struct<float>::to_ieee() const' (C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h:346:0)
+INFO: [HLS 214-178] Inlining function 'fp_struct<float>::fp_struct(float)' into 'float generic_copysign<float>(float, float)' (C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint/hls_copysign.h:10:0)
+INFO: [HLS 214-178] Inlining function 'fp_struct<float>::to_ieee() const' into 'float generic_copysign<float>(float, float)' (C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint/hls_copysign.h:10:0)
+INFO: [HLS 214-178] Inlining function 'float generic_copysign<float>(float, float)' into 'float generic_fabs<float>(float)' (C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint/hls_fabs.h:12:0)
+INFO: [HLS 214-178] Inlining function 'float generic_fabs<float>(float)' into 'hls::abs(float)' (C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\absfloat.cpp:6:0)
+INFO: [HLS 214-178] Inlining function 'xf::solver::x_sqrt(float)' into 'float xf::solver::qrf_magnitude<float>(hls::x_complex<float>, hls::x_complex<float>)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:187:0)
+INFO: [HLS 214-178] Inlining function 'float generic_copysign<float>(float, float)' into 'copysignf' (C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c\copysignfloat.cpp:6:0)
+INFO: [HLS 214-178] Inlining function 'copysignf' into 'xf::solver::x_copysign(float, float)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw/utils/x_matrix_utils.hpp:92:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::x_complex(float const&, float const&)' into 'hls::x_complex<float>::operator=(float const&) (.242)' (C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:75:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float> hls::x_conj<float>(hls::x_complex<float> const&) (.22)' into 'hls::x_complex<float> hls::x_conj<float>(hls::x_complex<float>&) (.241)' (C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:351:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::real(float const&)' into 'hls::x_complex<float>::operator-()' (C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:258:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::imag(float const&) (.34)' into 'hls::x_complex<float>::operator-()' (C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:258:0)
+INFO: [HLS 214-178] Inlining function 'float xf::solver::qrf_magnitude<float>(hls::x_complex<float>, hls::x_complex<float>)' into 'void xf::solver::qrf_givens<float>(int, hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:360:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::real() (.9)' into 'void xf::solver::qrf_givens<float>(int, hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:360:0)
+INFO: [HLS 214-178] Inlining function 'bool xf::solver::is_zero<float>(float)' into 'void xf::solver::qrf_givens<float>(int, hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:360:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::imag() (.6)' into 'void xf::solver::qrf_givens<float>(int, hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:360:0)
+INFO: [HLS 214-178] Inlining function 'xf::solver::x_copysign(float, float)' into 'void xf::solver::qrf_givens<float>(int, hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:360:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator=(float const&) (.242)' into 'void xf::solver::qrf_givens<float>(int, hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:360:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator/(float const&)' into 'void xf::solver::qrf_givens<float>(int, hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:360:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float> hls::x_conj<float>(hls::x_complex<float>&) (.241)' into 'void xf::solver::qrf_givens<float>(int, hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:360:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator-()' into 'void xf::solver::qrf_givens<float>(int, hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:360:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator=(float const&)' into 'void xf::solver::qrf_givens<float>(int, hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:360:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator+=(hls::x_complex<float> const&) (.55.61)' into 'hls::x_complex<float>::operator+(hls::x_complex<float> const&) (.243)' (C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:201:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator*(hls::x_complex<float> const&) (.37)' into 'hls::x_complex<float> xf::solver::qrf_vm<hls::x_complex<float> >(hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:124:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator+(hls::x_complex<float> const&) (.243)' into 'hls::x_complex<float> xf::solver::qrf_vm<hls::x_complex<float> >(hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:124:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::real() const (.189)' into 'float hls::x_real<float>(hls::x_complex<float> const&)' (C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:363:0)
+INFO: [HLS 214-178] Inlining function 'float hls::x_real<float>(hls::x_complex<float> const&)' into 'void xf::solver::qrf_mm_or_mag<hls::x_complex<float> >(hls::x_complex<float> const (*) [2], hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>, int, int)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:140:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator=(float const&)' into 'void xf::solver::qrf_mm_or_mag<hls::x_complex<float> >(hls::x_complex<float> const (*) [2], hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>, int, int)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:140:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float> hls::x_conj<float>(hls::x_complex<float> const&) (.22)' into 'hls::x_complex<float> hls::x_conj<float>(hls::x_complex<float>&)' (C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:351:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::x_complex(float const&)' into 'void xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:704:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator=(float const&)' into 'void xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:704:0)
+INFO: [HLS 214-178] Inlining function 'void xf::solver::qrf_mm<hls::x_complex<float> >(hls::x_complex<float> const (*) [2], hls::x_complex<float>&, hls::x_complex<float>&)' into 'void xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:704:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float> hls::x_conj<float>(hls::x_complex<float>&)' into 'void xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:704:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float> xf::solver::NoTranspose::GetElement<4, 4, hls::x_complex<float> >(hls::x_complex<float> const (*) [4], unsigned int, unsigned int) (.221.237)' into 'hls::x_complex<float> xf::solver::GetMatrixElement<xf::solver::NoTranspose, 4, 4, hls::x_complex<float> >(hls::x_complex<float> const (*) [4], unsigned int, unsigned int)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw/utils/x_matrix_utils.hpp:68:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float> xf::solver::GetMatrixElement<xf::solver::NoTranspose, 4, 4, hls::x_complex<float> >(hls::x_complex<float> const (*) [4], unsigned int, unsigned int)' into 'void xf::solver::matrixMultiplyAlt2<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, xf::solver::matrixMultiplyTraits<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float> >, hls::x_complex<float>, hls::x_complex<float> >(hls::x_complex<float> const (*) [4], hls::x_complex<float> const (*) [4], hls::x_complex<float> (*) [4])' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:345:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator*(hls::x_complex<float> const&) (.37)' into 'void xf::solver::matrixMultiplyAlt2<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, xf::solver::matrixMultiplyTraits<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float> >, hls::x_complex<float>, hls::x_complex<float> >(hls::x_complex<float> const (*) [4], hls::x_complex<float> const (*) [4], hls::x_complex<float> (*) [4])' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:345:0)
+INFO: [HLS 214-178] Inlining function 'hls::x_complex<float>::operator+(hls::x_complex<float> const&)' into 'void xf::solver::matrixMultiplyAlt2<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, xf::solver::matrixMultiplyTraits<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float> >, hls::x_complex<float>, hls::x_complex<float> >(hls::x_complex<float> const (*) [4], hls::x_complex<float> const (*) [4], hls::x_complex<float> (*) [4])' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:345:0)
+INFO: [HLS 214-178] Inlining function 'void xf::solver::matrixMultiplyTop<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, xf::solver::matrixMultiplyTraits<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float> >, hls::x_complex<float>, hls::x_complex<float> >(hls::x_complex<float> const (*) [4], hls::x_complex<float> const (*) [4], hls::x_complex<float> (*) [4])' into 'void xf::solver::matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float>, xf::solver::matrixMultiplyTraits<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float> > >(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:654:0)
+INFO: [HLS 214-178] Inlining function 'void xf::solver::qrf<false, 4, 4, hls::x_complex<float>, hls::x_complex<float>, xf::solver::qrfTraits>(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' into 'void qr_iteration<4>(int, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (./qr_iteration.hpp:19:0)
+INFO: [HLS 214-178] Inlining function 'void qr_iteration<4>(int, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' into 'top(top_axil_args*, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (top.cpp:14:0)
+INFO: [HLS 214-248] Applying array_partition to 'to_rot': Complete partitioning on dimension 1. (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:723:19)
+INFO: [HLS 214-248] Applying array_partition to 'rotations': Complete partitioning on dimension 1. (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:732:29)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 'matrixRStrm' with compact=bit mode in 64-bits (top.cpp:20:37)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 'matrixTStrm.i' with compact=bit mode in 64-bits (./qr_iteration.hpp:21:40)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 'matrixQStrm.i' with compact=bit mode in 64-bits (./qr_iteration.hpp:22:40)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 'matrixRStrm.i' with compact=bit mode in 64-bits (./qr_iteration.hpp:23:40)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 'rotations_0' with compact=bit mode in 64-bits (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:732:29)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 'rotations_1' with compact=bit mode in 64-bits (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:732:29)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 'rotations_2' with compact=bit mode in 64-bits (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:732:29)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 'rotations_3' with compact=bit mode in 64-bits (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:732:29)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 'rotations_4' with compact=bit mode in 64-bits (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:732:29)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 'vectorEigvalsStrm' with compact=bit mode in 64-bits (top.cpp:14:0)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 'vectorXStrm' with compact=bit mode in 64-bits (top.cpp:14:0)
+INFO: [HLS 214-376] automatically set the pipeline for Loop< unknown> at ./welford_covariance.hpp:18:34 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< unknown> at ./welford_covariance.hpp:19:38 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< unknown> at ./welford_covariance.hpp:19:39 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< unknown> at ./welford_covariance.hpp:20:37 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< unknown> at ./welford_covariance.hpp:21:42 
+INFO: [HLS 214-364] Automatically inlining function 'void xf::solver::qrf_givens<float>(int, hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>&)' to improve effectiveness of pipeline pragma in function 'void xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:773:13)
+INFO: [HLS 214-364] Automatically inlining function 'void xf::solver::qrf_mm_or_mag<hls::x_complex<float> >(hls::x_complex<float> const (*) [2], hls::x_complex<float>&, hls::x_complex<float>&, hls::x_complex<float>, int, int)' to improve effectiveness of pipeline pragma in function 'void xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:813:17)
+INFO: [HLS 214-364] Automatically inlining function 'hls::x_complex<float> xf::solver::qrf_vm<hls::x_complex<float> >(hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>)' to improve effectiveness of pipeline pragma in function 'void xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:132:9)
+INFO: [HLS 214-364] Automatically inlining function 'hls::x_complex<float> xf::solver::qrf_vm<hls::x_complex<float> >(hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>)' to improve effectiveness of pipeline pragma in function 'void xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:133:9)
+INFO: [HLS 214-364] Automatically inlining function 'hls::x_complex<float> xf::solver::qrf_vm<hls::x_complex<float> >(hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>)' to improve effectiveness of pipeline pragma in function 'void xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:142:9)
+INFO: [HLS 214-364] Automatically inlining function 'hls::x_complex<float> xf::solver::qrf_vm<hls::x_complex<float> >(hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>, hls::x_complex<float>)' to improve effectiveness of pipeline pragma in function 'void xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:143:9)
+INFO: [HLS 214-421] Automatically partitioning small array 'X.re' completely based on array size. (./welford_covariance.hpp:18:27)
+INFO: [HLS 214-421] Automatically partitioning small array 'X.im' completely based on array size. (./welford_covariance.hpp:18:27)
+INFO: [HLS 214-421] Automatically partitioning small array 'mean.re' completely based on array size. (./welford_covariance.hpp:20:27)
+INFO: [HLS 214-421] Automatically partitioning small array 'mean.im' completely based on array size. (./welford_covariance.hpp:20:27)
+INFO: [HLS 214-421] Automatically partitioning small array 'mean_next.re' completely based on array size. (./welford_covariance.hpp:21:27)
+INFO: [HLS 214-421] Automatically partitioning small array 'mean_next.im' completely based on array size. (./welford_covariance.hpp:21:27)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=2' for array 'void xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)::CONFIG (.SEQUENCE)' due to pipeline pragma (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:764:9)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=1' for array 'X.im' due to pipeline pragma (./welford_covariance.hpp:18:27)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=1' for array 'X.re' due to pipeline pragma (./welford_covariance.hpp:18:27)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=1' for array 'mean.im' due to pipeline pragma (./welford_covariance.hpp:20:27)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=1' for array 'mean.re' due to pipeline pragma (./welford_covariance.hpp:20:27)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=1' for array 'mean_next.im' due to pipeline pragma (./welford_covariance.hpp:21:27)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=1' for array 'mean_next.re' due to pipeline pragma (./welford_covariance.hpp:21:27)
+INFO: [HLS 214-248] Applying array_partition to '_ZZN2xf6solver7qrf_altILb0ELi4ELi4ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_E6CONFIG.SEQUENCE': Complete partitioning on dimension 2. (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:711:0)
+INFO: [HLS 214-248] Applying array_partition to 'X.re': Complete partitioning on dimension 1. (./welford_covariance.hpp:18:27)
+INFO: [HLS 214-248] Applying array_partition to 'X.im': Complete partitioning on dimension 1. (./welford_covariance.hpp:18:27)
+INFO: [HLS 214-248] Applying array_partition to 'mean.re': Complete partitioning on dimension 1. (./welford_covariance.hpp:20:27)
+INFO: [HLS 214-248] Applying array_partition to 'mean.im': Complete partitioning on dimension 1. (./welford_covariance.hpp:20:27)
+INFO: [HLS 214-248] Applying array_partition to 'mean_next.re': Complete partitioning on dimension 1. (./welford_covariance.hpp:21:27)
+INFO: [HLS 214-248] Applying array_partition to 'mean_next.im': Complete partitioning on dimension 1. (./welford_covariance.hpp:21:27)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 27.121 seconds; current allocated memory: 241.492 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.008 seconds; current allocated memory: 241.492 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.261 seconds; current allocated memory: 253.414 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [XFORM 203-602] Inlining function 'hls::abs' into 'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:196->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:370->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:773) automatically.
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.38 seconds; current allocated memory: 263.945 MB.
+INFO: [XFORM 203-602] Inlining function 'hls::abs' into 'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:196->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:370->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:773) automatically.
+WARNING: [HLS 200-805] An internal stream 'matrixTStrm.i' with default size can result in deadlock. Please consider resizing the stream using the directive 'set_directive_stream' or the 'HLS stream' pragma.
+WARNING: [HLS 200-805] An internal stream 'matrixQStrm.i' with default size can result in deadlock. Please consider resizing the stream using the directive 'set_directive_stream' or the 'HLS stream' pragma.
+WARNING: [HLS 200-805] An internal stream 'matrixRStrm.i' with default size can result in deadlock. Please consider resizing the stream using the directive 'set_directive_stream' or the 'HLS stream' pragma.
+WARNING: [HLS 200-805] An internal stream 'matrixRStrm' with default size can result in deadlock. Please consider resizing the stream using the directive 'set_directive_stream' or the 'HLS stream' pragma.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\absfloat.cpp:6:19) to (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:222:9) in function 'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >'... converting 4 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (./welford_covariance.hpp:18:34) to (./welford_covariance.hpp:18:34) in function 'welford_covariance<4>'... converting 4 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (./welford_covariance.hpp:20:37) to (./welford_covariance.hpp:20:37) in function 'welford_covariance<4>'... converting 4 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (./welford_covariance.hpp:21:42) to (./welford_covariance.hpp:21:42) in function 'welford_covariance<4>'... converting 4 basic blocks.
+INFO: [XFORM 203-11] Balancing expressions in function 'xf::solver::qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:77:13)...3 expression(s) balanced.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.552 seconds; current allocated memory: 294.238 MB.
+INFO: [HLS 200-2061] Successfully converted nested loops 'a_row_loop'(C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:366:9) and 'b_col_loop'(C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:368:13) in function 'xf::solver::matrixMultiplyAlt2<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, xf::solver::matrixMultiplyTraits<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float> >, hls::x_complex<float>, hls::x_complex<float> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'a_col_loop'(C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:364:5) and 'a_row_loop'(C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:366:9) in function 'xf::solver::matrixMultiplyAlt2<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, xf::solver::matrixMultiplyTraits<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float> >, hls::x_complex<float>, hls::x_complex<float> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'update_variance_row'(./welford_covariance.hpp:38:30) and 'update_variance_col'(./welford_covariance.hpp:39:34) in function 'welford_covariance<4>' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'output_row'(./welford_covariance.hpp:53:17) and 'output_col'(./welford_covariance.hpp:54:21) in function 'welford_covariance<4>' into perfectly nested loops.
+INFO: [XFORM 203-541] Flattening a loop nest 'a_row_loop' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:366:9) in function 'xf::solver::matrixMultiplyAlt2<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, xf::solver::matrixMultiplyTraits<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float> >, hls::x_complex<float>, hls::x_complex<float> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'a_col_loop' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:364:5) in function 'xf::solver::matrixMultiplyAlt2<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, xf::solver::matrixMultiplyTraits<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float> >, hls::x_complex<float>, hls::x_complex<float> >'.
+WARNING: [HLS 200-960] Cannot flatten loop 'Loop-3' (./welford_covariance.hpp:19:37) in function 'welford_covariance<4>' either the parent loop or sub loop is do-while loop.
+Resolution: For help on HLS 200-960 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-960.html
+INFO: [XFORM 203-541] Flattening a loop nest 'update_variance_row' (./welford_covariance.hpp:38:30) in function 'welford_covariance<4>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'output_row' (./welford_covariance.hpp:53:17) in function 'welford_covariance<4>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_25_1' (./qr_iteration.hpp:25:22) in function 'top'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_42_3' (./qr_iteration.hpp:42:22) in function 'top'.
+INFO: [XFORM 203-521] Merging 2 loops (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:743, C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:752) in function 'qrf_alt<false, 4, 4, qrfTraits, x_complex<float>, x_complex<float> >' as directed by loop_merge pragma(C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:756). Note that Vitis HLS does not verify the correctness of the merged loop.
+INFO: [XFORM 203-521] Merging 2 loops (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:806, C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:816) in function 'qrf_alt<false, 4, 4, qrfTraits, x_complex<float>, x_complex<float> >' as directed by loop_merge pragma(C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\qrf.hpp:821). Note that Vitis HLS does not verify the correctness of the merged loop.
+WARNING: [XFORM 203-561] Ignored multiple trip count directives for loop 'update_q' in function 'qrf_alt<false, 4, 4, qrfTraits, x_complex<float>, x_complex<float> >_Pipeline_update_q'.
+WARNING: [XFORM 203-561] Ignored multiple trip count directives for loop 'col_copy_r_i' in function 'qrf_alt<false, 4, 4, qrfTraits, x_complex<float>, x_complex<float> >_Pipeline_col_copy_r_i'.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 2.565 seconds; current allocated memory: 496.984 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'top' ...
+WARNING: [SYN 201-103] Legalizing function name 'welford_covariance<4>_Pipeline_1' to 'welford_covariance_4_Pipeline_1'.
+WARNING: [SYN 201-103] Legalizing function name 'welford_covariance<4>_Pipeline_2' to 'welford_covariance_4_Pipeline_2'.
+WARNING: [SYN 201-103] Legalizing function name 'welford_covariance<4>_Pipeline_3' to 'welford_covariance_4_Pipeline_3'.
+WARNING: [SYN 201-103] Legalizing function name 'welford_covariance<4>_Pipeline_4' to 'welford_covariance_4_Pipeline_4'.
+WARNING: [SYN 201-103] Legalizing function name 'welford_covariance<4>_Pipeline_5' to 'welford_covariance_4_Pipeline_5'.
+WARNING: [SYN 201-103] Legalizing function name 'welford_covariance<4>_Pipeline_read_data_vector' to 'welford_covariance_4_Pipeline_read_data_vector'.
+WARNING: [SYN 201-103] Legalizing function name 'welford_covariance<4>_Pipeline_calc_mean_next' to 'welford_covariance_4_Pipeline_calc_mean_next'.
+WARNING: [SYN 201-103] Legalizing function name 'welford_covariance<4>_Pipeline_update_variance_row_update_variance_col' to 'welford_covariance_4_Pipeline_update_variance_row_update_variance_col'.
+WARNING: [SYN 201-103] Legalizing function name 'welford_covariance<4>_Pipeline_update_mean' to 'welford_covariance_4_Pipeline_update_mean'.
+WARNING: [SYN 201-103] Legalizing function name 'welford_covariance<4>_Pipeline_output_row_output_col' to 'welford_covariance_4_Pipeline_output_row_output_col'.
+WARNING: [SYN 201-103] Legalizing function name 'welford_covariance<4>' to 'welford_covariance_4_s'.
+WARNING: [SYN 201-103] Legalizing function name 'qrf_alt<false,4,4,qrfTraits,x_complex,x_complex >_Pipeline_col_copy_r_i' to 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i'.
+WARNING: [SYN 201-103] Legalizing function name 'qrf_alt<false,4,4,qrfTraits,x_complex,x_complex >_Pipeline_calc_rotations' to 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations'.
+WARNING: [SYN 201-103] Legalizing function name 'qrf_alt<false,4,4,qrfTraits,x_complex,x_complex<float>>_Pipeline_update_q' to 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_float_Pipeline_update_q'.
+WARNING: [SYN 201-103] Legalizing function name 'qrf_alt<false,4,4,qrfTraits,x_complex,x_complex >_Pipeline_col_assign_loop' to 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop'.
+WARNING: [SYN 201-103] Legalizing function name 'qrf_alt<false, 4, 4, qrfTraits, x_complex<float>, x_complex<float> >' to 'qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s'.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'welford_covariance_4_Pipeline_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'Loop 1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'Loop 1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.398 seconds; current allocated memory: 502.586 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.181 seconds; current allocated memory: 503.703 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'welford_covariance_4_Pipeline_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'Loop 1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'Loop 1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.198 seconds; current allocated memory: 504.281 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.135 seconds; current allocated memory: 504.305 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'welford_covariance_4_Pipeline_3' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'Loop 1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'Loop 1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.166 seconds; current allocated memory: 504.457 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.101 seconds; current allocated memory: 504.508 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'welford_covariance_4_Pipeline_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'Loop 1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'Loop 1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.158 seconds; current allocated memory: 504.742 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.165 seconds; current allocated memory: 504.742 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'welford_covariance_4_Pipeline_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'Loop 1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'Loop 1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.183 seconds; current allocated memory: 505.004 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.119 seconds; current allocated memory: 505.008 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'welford_covariance_4_Pipeline_read_data_vector' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'read_data_vector'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'read_data_vector'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.2 seconds; current allocated memory: 505.367 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.157 seconds; current allocated memory: 505.684 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'welford_covariance_4_Pipeline_calc_mean_next' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'calc_mean_next'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 10, loop 'calc_mean_next'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.792 seconds; current allocated memory: 506.391 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.155 seconds; current allocated memory: 506.469 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'welford_covariance_4_Pipeline_update_variance_row_update_variance_col' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'update_variance_row_update_variance_col'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 8, loop 'update_variance_row_update_variance_col'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.427 seconds; current allocated memory: 507.125 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.227 seconds; current allocated memory: 507.543 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'welford_covariance_4_Pipeline_update_mean' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'update_mean'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'update_mean'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.276 seconds; current allocated memory: 507.746 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.177 seconds; current allocated memory: 507.836 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'welford_covariance_4_Pipeline_output_row_output_col' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'output_row_output_col'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 7, loop 'output_row_output_col'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.236 seconds; current allocated memory: 508.230 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.186 seconds; current allocated memory: 508.395 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'welford_covariance_4_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.275 seconds; current allocated memory: 509.430 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.207 seconds; current allocated memory: 509.723 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'top_Pipeline_VITIS_LOOP_25_1_VITIS_LOOP_26_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_25_1_VITIS_LOOP_26_2'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_25_1_VITIS_LOOP_26_2'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.251 seconds; current allocated memory: 510.023 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.146 seconds; current allocated memory: 510.156 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'col_copy_q_i'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'col_copy_q_i'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.171 seconds; current allocated memory: 510.414 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.164 seconds; current allocated memory: 510.418 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'calc_rotations'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 31, loop 'calc_rotations'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.368 seconds; current allocated memory: 513.238 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.241 seconds; current allocated memory: 513.812 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_float_Pipeline_update_q' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'update_r'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 4, Final II = 4, Depth = 10, loop 'update_r'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.384 seconds; current allocated memory: 514.824 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.219 seconds; current allocated memory: 515.375 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'col_assign_loop'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'col_assign_loop'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.295 seconds; current allocated memory: 515.707 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.164 seconds; current allocated memory: 515.836 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.211 seconds; current allocated memory: 516.371 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.165 seconds; current allocated memory: 517.008 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'matrixMultiply_Pipeline_VITIS_LOOP_659_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_659_1'.
+WARNING: [HLS 200-880] The II Violation in module 'matrixMultiply_Pipeline_VITIS_LOOP_659_1' (loop 'VITIS_LOOP_659_1'): Unable to enforce a carried dependence constraint (II = 1, distance = 1, offset = 1) between fifo read operation ('matrixRStrm_i_read_1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662) on port 'matrixRStrm_i' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662) and fifo read operation ('matrixRStrm_i_read', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662) on port 'matrixRStrm_i' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662).
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+WARNING: [HLS 200-880] The II Violation in module 'matrixMultiply_Pipeline_VITIS_LOOP_659_1' (loop 'VITIS_LOOP_659_1'): Unable to enforce a carried dependence constraint (II = 2, distance = 1, offset = 1) between fifo read operation ('matrixRStrm_i_read_2', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662) on port 'matrixRStrm_i' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662) and fifo read operation ('matrixRStrm_i_read', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662) on port 'matrixRStrm_i' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662).
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+WARNING: [HLS 200-880] The II Violation in module 'matrixMultiply_Pipeline_VITIS_LOOP_659_1' (loop 'VITIS_LOOP_659_1'): Unable to enforce a carried dependence constraint (II = 3, distance = 1, offset = 1) between fifo read operation ('matrixRStrm_i_read_3', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662) on port 'matrixRStrm_i' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662) and fifo read operation ('matrixRStrm_i_read', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662) on port 'matrixRStrm_i' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:662).
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 4, Depth = 5, loop 'VITIS_LOOP_659_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.506 seconds; current allocated memory: 517.234 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.215 seconds; current allocated memory: 517.570 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'matrixMultiply_Pipeline_VITIS_LOOP_665_3' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_665_3'.
+WARNING: [HLS 200-880] The II Violation in module 'matrixMultiply_Pipeline_VITIS_LOOP_665_3' (loop 'VITIS_LOOP_665_3'): Unable to enforce a carried dependence constraint (II = 1, distance = 1, offset = 1) between fifo read operation ('matrixQStrm_i_read_1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:668) on port 'matrixQStrm_i' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:668) and fifo read operation ('matrixQStrm_i_read', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:668) on port 'matrixQStrm_i' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:668).
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+WARNING: [HLS 200-880] The II Violation in module 'matrixMultiply_Pipeline_VITIS_LOOP_665_3' (loop 'VITIS_LOOP_665_3'): Unable to enforce a carried dependence constraint (II = 2, distance = 1, offset = 1) between fifo read operation ('matrixQStrm_i_read_2', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:668) on port 'matrixQStrm_i' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:668) and fifo read operation ('matrixQStrm_i_read', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:668) on port 'matrixQStrm_i' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:668).
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+WARNING: [HLS 200-880] The II Violation in module 'matrixMultiply_Pipeline_VITIS_LOOP_665_3' (loop 'VITIS_LOOP_665_3'): Unable to enforce a carried dependence constraint (II = 3, distance = 1, offset = 1) between fifo read operation ('matrixQStrm_i_read_3', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:668) on port 'matrixQStrm_i' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:668) and fifo read operation ('matrixQStrm_i_read', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:668) on port 'matrixQStrm_i' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:668).
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 4, Depth = 5, loop 'VITIS_LOOP_665_3'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.72 seconds; current allocated memory: 517.699 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.192 seconds; current allocated memory: 517.762 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'matrixMultiplyAlt2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-1457] Automatically inferring inferring RAM_1WNR storage type for array 'C_im'. Use bind_storage pragma to override this type.
+INFO: [HLS 200-1457] Automatically inferring inferring RAM_1WNR storage type for array 'C_re'. Use bind_storage pragma to override this type.
+INFO: [SCHED 204-61] Pipelining loop 'a_col_loop_a_row_loop_b_col_loop'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 7, loop 'a_col_loop_a_row_loop_b_col_loop'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.325 seconds; current allocated memory: 518.133 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.18 seconds; current allocated memory: 518.684 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'matrixMultiply_Pipeline_VITIS_LOOP_673_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-1457] Automatically inferring inferring RAM_1WNR storage type for array 'C_im'. Use bind_storage pragma to override this type.
+INFO: [HLS 200-1457] Automatically inferring inferring RAM_1WNR storage type for array 'C_re'. Use bind_storage pragma to override this type.
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_673_5'.
+WARNING: [HLS 200-880] The II Violation in module 'matrixMultiply_Pipeline_VITIS_LOOP_673_5' (loop 'VITIS_LOOP_673_5'): Unable to enforce a carried dependence constraint (II = 1, distance = 1, offset = 1) between fifo write operation ('matrixTStrm_i_write_ln676', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:676) on port 'matrixTStrm_i' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:676) and fifo write operation ('matrixTStrm_i_write_ln676', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:676) on port 'matrixTStrm_i' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:676).
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+WARNING: [HLS 200-880] The II Violation in module 'matrixMultiply_Pipeline_VITIS_LOOP_673_5' (loop 'VITIS_LOOP_673_5'): Unable to enforce a carried dependence constraint (II = 2, distance = 1, offset = 1) between fifo write operation ('matrixTStrm_i_write_ln676', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:676) on port 'matrixTStrm_i' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:676) and fifo write operation ('matrixTStrm_i_write_ln676', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:676) on port 'matrixTStrm_i' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:676).
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+WARNING: [HLS 200-880] The II Violation in module 'matrixMultiply_Pipeline_VITIS_LOOP_673_5' (loop 'VITIS_LOOP_673_5'): Unable to enforce a carried dependence constraint (II = 3, distance = 1, offset = 1) between fifo write operation ('matrixTStrm_i_write_ln676', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:676) on port 'matrixTStrm_i' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:676) and fifo write operation ('matrixTStrm_i_write_ln676', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:676) on port 'matrixTStrm_i' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\matrix_multiply.hpp:676).
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 4, Depth = 5, loop 'VITIS_LOOP_673_5'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.687 seconds; current allocated memory: 518.902 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.215 seconds; current allocated memory: 518.988 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'matrixMultiply' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.233 seconds; current allocated memory: 519.199 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.219 seconds; current allocated memory: 519.238 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'top_Pipeline_VITIS_LOOP_42_3_VITIS_LOOP_43_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_42_3_VITIS_LOOP_43_4'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_42_3_VITIS_LOOP_43_4'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.276 seconds; current allocated memory: 519.633 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.196 seconds; current allocated memory: 519.711 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'top' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.188 seconds; current allocated memory: 519.852 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.185 seconds; current allocated memory: 520.121 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'welford_covariance_4_Pipeline_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'welford_covariance_4_Pipeline_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.212 seconds; current allocated memory: 521.824 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'welford_covariance_4_Pipeline_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'welford_covariance_4_Pipeline_2'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.356 seconds; current allocated memory: 523.539 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'welford_covariance_4_Pipeline_3' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'welford_covariance_4_Pipeline_3'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.258 seconds; current allocated memory: 524.262 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'welford_covariance_4_Pipeline_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'welford_covariance_4_Pipeline_4'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.252 seconds; current allocated memory: 524.742 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'welford_covariance_4_Pipeline_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'welford_covariance_4_Pipeline_5'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.314 seconds; current allocated memory: 525.469 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'welford_covariance_4_Pipeline_read_data_vector' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'welford_covariance_4_Pipeline_read_data_vector' pipeline 'read_data_vector' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'welford_covariance_4_Pipeline_read_data_vector'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.327 seconds; current allocated memory: 526.629 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'welford_covariance_4_Pipeline_calc_mean_next' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'welford_covariance_4_Pipeline_calc_mean_next' pipeline 'calc_mean_next' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'faddfsub_32ns_32ns_32_2_full_dsp_1': 4 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fdiv_32ns_32ns_32_6_no_dsp_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_9_2_32_1_1': 4 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'welford_covariance_4_Pipeline_calc_mean_next'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.483 seconds; current allocated memory: 529.871 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'welford_covariance_4_Pipeline_update_variance_row_update_variance_col' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'welford_covariance_4_Pipeline_update_variance_row_update_variance_col' pipeline 'update_variance_row_update_variance_col' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'fadd_32ns_32ns_32_2_full_dsp_1': 3 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'faddfsub_32ns_32ns_32_2_full_dsp_1': 5 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_2_max_dsp_1': 4 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_9_2_32_1_1': 8 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'welford_covariance_4_Pipeline_update_variance_row_update_variance_col'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.568 seconds; current allocated memory: 532.332 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'welford_covariance_4_Pipeline_update_mean' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_9_2_32_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'welford_covariance_4_Pipeline_update_mean'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.436 seconds; current allocated memory: 534.578 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'welford_covariance_4_Pipeline_output_row_output_col' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'welford_covariance_4_Pipeline_output_row_output_col' pipeline 'output_row_output_col' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'fdiv_32ns_32ns_32_6_no_dsp_1': 2 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'welford_covariance_4_Pipeline_output_row_output_col'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.369 seconds; current allocated memory: 536.316 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'welford_covariance_4_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Setting dangling out port 'welford_covariance_4_s/grp_fu_203_p_opcode' to 0.
+INFO: [RTGEN 206-100] Generating core module 'fadd_32ns_32ns_32_2_full_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'faddfsub_32ns_32ns_32_2_full_dsp_1': 5 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fdiv_32ns_32ns_32_6_no_dsp_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_2_max_dsp_1': 4 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sitofp_32ns_32_2_no_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'welford_covariance_4_s'.
+INFO: [RTMG 210-278] Implementing memory 'top_welford_covariance_4_s_R_re_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.752 seconds; current allocated memory: 539.938 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'top_Pipeline_VITIS_LOOP_25_1_VITIS_LOOP_26_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'top_Pipeline_VITIS_LOOP_25_1_VITIS_LOOP_26_2' pipeline 'VITIS_LOOP_25_1_VITIS_LOOP_26_2' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'top_Pipeline_VITIS_LOOP_25_1_VITIS_LOOP_26_2'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.596 seconds; current allocated memory: 542.582 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i' pipeline 'col_copy_q_i' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.377 seconds; current allocated memory: 542.980 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SYN 201-210] Renamed object name 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_ROM_AUTO_1R' to 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_void_bkb' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_ROM_AUTO_1R' to 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_void_cud' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_ROM_AUTO_1R' to 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_void_dEe' due to the length limit 80
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations' pipeline 'calc_rotations' pipeline type 'loop pipeline'
+INFO: [HLS 200-1552] Enabling free running pipeline (frp) architecture on pipeline 'calc_rotations' in module 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations'. Estimated max control fanout for pipeline is 15990.
+INFO: [RTGEN 206-100] Generating core module 'faddfsub_32ns_32ns_32_2_full_dsp_1': 3 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fcmp_32ns_32ns_1_1_no_dsp_1': 10 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fdiv_32ns_32ns_32_6_no_dsp_1': 7 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_2_max_dsp_1': 4 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fsqrt_32ns_32ns_32_6_no_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations'.
+INFO: [RTMG 210-279] Implementing memory 'top_qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_void_bkb' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'top_qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_void_cud' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'top_qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_void_dEe' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.125 seconds; current allocated memory: 551.852 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_float_Pipeline_update_q' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_float_Pipeline_update_q' pipeline 'update_r' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'fadd_32ns_32ns_32_2_full_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'faddfsub_32ns_32ns_32_2_full_dsp_1': 5 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_2_max_dsp_1': 8 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_float_Pipeline_update_q'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.183 seconds; current allocated memory: 555.777 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop' pipeline 'col_assign_loop' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'qrf_alt_false_4_4_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.567 seconds; current allocated memory: 558.012 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SYN 201-210] Renamed object name 'qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_CONFIG_BATCH_CNTS_ROM_AUTO_1R' to 'qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_CONFIG_BATCH_CNeOg' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_q_i_re_RAM_AUTO_1R1W' to 'qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_q_i_re_RAM_AUTOfYi' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_q_i_im_RAM_AUTO_1R1W' to 'qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_q_i_im_RAM_AUTOg8j' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_r_i_re_RAM_AUTO_1R1W' to 'qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_r_i_re_RAM_AUTOhbi' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_r_i_im_RAM_AUTO_1R1W' to 'qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_r_i_im_RAM_AUTOibs' due to the length limit 80
+WARNING: [RTGEN 206-101] Setting dangling out port 'qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s/grp_fu_203_p_opcode' to 0.
+INFO: [RTGEN 206-100] Generating core module 'fadd_32ns_32ns_32_2_full_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'faddfsub_32ns_32ns_32_2_full_dsp_1': 5 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fdiv_32ns_32ns_32_6_no_dsp_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_2_max_dsp_1': 4 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s'.
+INFO: [RTMG 210-279] Implementing memory 'top_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_CONFIG_BATCH_CNeOg' using auto ROMs.
+INFO: [RTMG 210-278] Implementing memory 'top_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_q_i_re_RAM_AUTOfYi' using auto RAMs.
+INFO: [RTMG 210-285] Implementing FIFO 'to_rot_U(top_fifo_w32_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'to_rot_1_U(top_fifo_w32_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'to_rot_2_U(top_fifo_w32_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'rotations_0_U(top_fifo_w64_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'rotations_1_U(top_fifo_w64_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'rotations_2_U(top_fifo_w64_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'rotations_3_U(top_fifo_w64_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'rotations_4_U(top_fifo_w64_d2_S)' using Shift Registers.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.036 seconds; current allocated memory: 560.625 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'matrixMultiply_Pipeline_VITIS_LOOP_659_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'matrixMultiply_Pipeline_VITIS_LOOP_659_1' pipeline 'VITIS_LOOP_659_1' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'matrixMultiply_Pipeline_VITIS_LOOP_659_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.768 seconds; current allocated memory: 563.109 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'matrixMultiply_Pipeline_VITIS_LOOP_665_3' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'matrixMultiply_Pipeline_VITIS_LOOP_665_3' pipeline 'VITIS_LOOP_665_3' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'matrixMultiply_Pipeline_VITIS_LOOP_665_3'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.618 seconds; current allocated memory: 564.480 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'matrixMultiplyAlt2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'matrixMultiplyAlt2' pipeline 'a_col_loop_a_row_loop_b_col_loop' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'faddfsub_32ns_32ns_32_2_full_dsp_1': 4 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_2_max_dsp_1': 4 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'matrixMultiplyAlt2'.
+INFO: [RTMG 210-278] Implementing memory 'top_matrixMultiplyAlt2_sum_mult_re_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.696 seconds; current allocated memory: 566.969 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'matrixMultiply_Pipeline_VITIS_LOOP_673_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'matrixMultiply_Pipeline_VITIS_LOOP_673_5' pipeline 'VITIS_LOOP_673_5' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'matrixMultiply_Pipeline_VITIS_LOOP_673_5'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.677 seconds; current allocated memory: 568.742 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'matrixMultiply' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'faddfsub_32ns_32ns_32_2_full_dsp_1': 4 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_2_max_dsp_1': 4 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'matrixMultiply'.
+INFO: [RTMG 210-278] Implementing memory 'top_matrixMultiply_A_re_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'top_matrixMultiply_C_re_RAM_1WNR_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.589 seconds; current allocated memory: 570.555 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'top_Pipeline_VITIS_LOOP_42_3_VITIS_LOOP_43_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'top_Pipeline_VITIS_LOOP_42_3_VITIS_LOOP_43_4' pipeline 'VITIS_LOOP_42_3_VITIS_LOOP_43_4' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'top_Pipeline_VITIS_LOOP_42_3_VITIS_LOOP_43_4'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.342 seconds; current allocated memory: 572.008 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'top' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'top/args' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'top/vectorXStrm' to 'ap_fifo'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'top/vectorEigvalsStrm' to 'ap_fifo'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'top' to 's_axilite & ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Bundling port 'args' and 'return' to AXI-Lite port control.
+WARNING: [RTGEN 206-101] RTL name 'fifo_w64_d2_S' is changed to 'fifo_w64_d2_S_x' due to conflict.
+INFO: [RTGEN 206-100] Generating core module 'fadd_32ns_32ns_32_2_full_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'faddfsub_32ns_32ns_32_2_full_dsp_1': 5 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fdiv_32ns_32ns_32_6_no_dsp_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_2_max_dsp_1': 4 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'top'.
+INFO: [RTMG 210-285] Implementing FIFO 'matrixTStrm_i_U(top_fifo_w64_d2_S_x)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'matrixQStrm_i_U(top_fifo_w64_d2_S_x)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'matrixRStrm_i_U(top_fifo_w64_d2_S_x)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'matrixRStrm_U(top_fifo_w64_d2_S_x)' using Shift Registers.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.89 seconds; current allocated memory: 573.789 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 2.109 seconds; current allocated memory: 577.867 MB.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 4.004 seconds; current allocated memory: 591.285 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for top.
+INFO: [VLOG 209-307] Generating Verilog RTL for top.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 69.03 MHz
+INFO: [HLS 200-112] Total CPU user time: 10 seconds. Total CPU system time: 4 seconds. Total elapsed time: 115.055 seconds; peak allocated memory: 592.938 MB.
+INFO: [v++ 60-791] Total elapsed time: 0h 2m 1s

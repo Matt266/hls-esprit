@@ -1,12 +1,10 @@
-#include "welford_covariance.hpp"
 #include "test_covariance_data.hpp"
-
-hls::stream<hls::x_complex<float>> vectorXStrm;
-hls::stream<hls::x_complex<float>> matrixRStrm;
+#include "welford_covariance.hpp"
 
 int test_covariance (float tol) {
-    int ret=0;
- 
+    hls::stream<hls::x_complex<float>> vectorXStrm;
+    hls::stream<hls::x_complex<float>> matrixRStrm;
+
     // only single column of NxM Data Matrix is available at a time --> push column after column
     for(int m=0; m<M; m++){
         // push each element from each row in current column 
@@ -15,19 +13,18 @@ int test_covariance (float tol) {
         }
     }
 
-    welford_covariance<N>(M, vectorXStrm, matrixRStrm);
+    welford_covariance(M, vectorXStrm, matrixRStrm);
 
     for (int r = 0; r < N; r++){
         for(int c = 0; c < N; c++){
             hls::x_complex<float> R_rc = matrixRStrm.read();
             if (abs(R_rc.real() - R_real[r][c]) > tol){
-                ret = 1;
+                return 1;
             } else if (abs(R_rc.imag() - R_imag[r][c]) > tol) {
-                ret = 2;
+                return 2;
             }
         }
     } 
 
-
-    return ret;
+    return 0;
 }

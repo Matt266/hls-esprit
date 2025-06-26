@@ -1,0 +1,237 @@
+
+
+================================================================
+== Vitis HLS Report for 'qrf_mm_or_mag_x_complex_float_s'
+================================================================
+* Date:           Thu Jun 26 16:09:55 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        top
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu48dr-ffvg1517-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  20.00 ns|  13.102 ns|     5.40 ns|
+    +--------+----------+-----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |        5|        5|  0.100 us|  0.100 us|    1|    1|      yes|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+------+--------+--------+-----+
+|       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
++-----------------+---------+------+--------+--------+-----+
+|DSP              |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       0|     224|    -|
+|FIFO             |        -|     -|       -|       -|    -|
+|Instance         |        -|    72|    4172|    4488|    -|
+|Memory           |        -|     -|       -|       -|    -|
+|Multiplexer      |        -|     -|       0|      56|    -|
+|Register         |        -|     -|    1797|     160|    -|
++-----------------+---------+------+--------+--------+-----+
+|Total            |        0|    72|    5969|    4928|    0|
++-----------------+---------+------+--------+--------+-----+
+|Available        |     2160|  4272|  850560|  425280|   80|
++-----------------+---------+------+--------+--------+-----+
+|Utilization (%)  |        0|     1|      ~0|       1|    0|
++-----------------+---------+------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+    |               Instance              |             Module             | BRAM_18K| DSP|  FF | LUT | URAM|
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+    |fadd_32ns_32ns_32_2_full_dsp_1_U115  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fadd_32ns_32ns_32_2_full_dsp_1_U117  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fadd_32ns_32ns_32_2_full_dsp_1_U119  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fadd_32ns_32ns_32_2_full_dsp_1_U121  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fadd_32ns_32ns_32_2_full_dsp_1_U122  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fadd_32ns_32ns_32_2_full_dsp_1_U123  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fadd_32ns_32ns_32_2_full_dsp_1_U124  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fadd_32ns_32ns_32_2_full_dsp_1_U125  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U126   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U127   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U128   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U129   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U130   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U131   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U132   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U133   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U134   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U135   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U136   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U137   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U138   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U139   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U140   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U141   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fsub_32ns_32ns_32_2_full_dsp_1_U114  |fsub_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fsub_32ns_32ns_32_2_full_dsp_1_U116  |fsub_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fsub_32ns_32ns_32_2_full_dsp_1_U118  |fsub_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fsub_32ns_32ns_32_2_full_dsp_1_U120  |fsub_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+    |Total                                |                                |        0|  72| 4172| 4488|    0|
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +--------------------------+----------+----+---+----+------------+------------+
+    |       Variable Name      | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +--------------------------+----------+----+---+----+------------+------------+
+    |b_im_0_fu_326_p3          |    select|   0|  0|  32|           1|           1|
+    |b_re_0_fu_319_p3          |    select|   0|  0|  32|           1|          32|
+    |phi_ln156_1_fu_312_p3     |    select|   0|  0|  32|           1|          32|
+    |phi_ln156_fu_305_p3       |    select|   0|  0|  32|           1|          32|
+    |select_ln148_1_fu_294_p3  |    select|   0|  0|  32|           1|          32|
+    |select_ln148_2_fu_299_p3  |    select|   0|  0|  32|           1|          32|
+    |select_ln148_fu_288_p3    |    select|   0|  0|  32|           1|          32|
+    +--------------------------+----------+----+---+----+------------+------------+
+    |Total                     |          |   0|  0| 224|           7|         193|
+    +--------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------+----+-----------+-----+-----------+
+    |     Name    | LUT| Input Size| Bits| Total Bits|
+    +-------------+----+-----------+-----+-----------+
+    |ap_return_0  |  14|          3|   32|         96|
+    |ap_return_1  |  14|          3|   32|         96|
+    |ap_return_2  |  14|          3|   32|         96|
+    |ap_return_3  |  14|          3|   32|         96|
+    +-------------+----+-----------+-----+-----------+
+    |Total        |  56|         12|  128|        384|
+    +-------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-------------------------+----+----+-----+-----------+
+    |           Name          | FF | LUT| Bits| Const Bits|
+    +-------------------------+----+----+-----+-----------+
+    |a_im_read_int_reg        |  32|   0|   32|          0|
+    |a_re_read_int_reg        |  32|   0|   32|          0|
+    |ap_ce_reg                |   1|   0|    1|          0|
+    |ap_return_0_int_reg      |  32|   0|   32|          0|
+    |ap_return_1_int_reg      |  32|   0|   32|          0|
+    |ap_return_2_int_reg      |  32|   0|   32|          0|
+    |ap_return_3_int_reg      |  32|   0|   32|          0|
+    |b_im_read_int_reg        |  32|   0|   32|          0|
+    |b_re_read_int_reg        |  32|   0|   32|          0|
+    |extra_pass_int_reg       |   1|   0|    1|          0|
+    |extra_pass_read_reg_357  |   1|   0|    1|          0|
+    |mag_re_int_reg           |  32|   0|   32|          0|
+    |mag_re_read_reg_372      |  32|   0|   32|          0|
+    |p_read19_int_reg         |  32|   0|   32|          0|
+    |p_read1_int_reg          |  32|   0|   32|          0|
+    |p_read2_int_reg          |  32|   0|   32|          0|
+    |p_read3_int_reg          |  32|   0|   32|          0|
+    |p_read4_int_reg          |  32|   0|   32|          0|
+    |p_read5_int_reg          |  32|   0|   32|          0|
+    |p_read6_int_reg          |  32|   0|   32|          0|
+    |p_read7_int_reg          |  32|   0|   32|          0|
+    |p_read8_int_reg          |  32|   0|   32|          0|
+    |p_read_1_reg_402         |  32|   0|   32|          0|
+    |p_read_2_reg_415         |  32|   0|   32|          0|
+    |p_read_int_reg           |  32|   0|   32|          0|
+    |tmp1_1_reg_488           |  32|   0|   32|          0|
+    |tmp1_2_reg_508           |  32|   0|   32|          0|
+    |tmp1_3_reg_528           |  32|   0|   32|          0|
+    |tmp1_reg_468             |  32|   0|   32|          0|
+    |tmp2_1_reg_493           |  32|   0|   32|          0|
+    |tmp2_2_reg_513           |  32|   0|   32|          0|
+    |tmp2_3_reg_533           |  32|   0|   32|          0|
+    |tmp2_reg_473             |  32|   0|   32|          0|
+    |tmp3_1_reg_498           |  32|   0|   32|          0|
+    |tmp3_2_reg_518           |  32|   0|   32|          0|
+    |tmp3_3_reg_538           |  32|   0|   32|          0|
+    |tmp3_reg_478             |  32|   0|   32|          0|
+    |tmp4_1_reg_503           |  32|   0|   32|          0|
+    |tmp4_2_reg_523           |  32|   0|   32|          0|
+    |tmp4_3_reg_543           |  32|   0|   32|          0|
+    |tmp4_reg_483             |  32|   0|   32|          0|
+    |tmp5_im_1_reg_563        |  32|   0|   32|          0|
+    |tmp5_im_2_reg_573        |  32|   0|   32|          0|
+    |tmp5_im_3_reg_583        |  32|   0|   32|          0|
+    |tmp5_im_reg_553          |  32|   0|   32|          0|
+    |tmp5_re_1_reg_558        |  32|   0|   32|          0|
+    |tmp5_re_2_reg_568        |  32|   0|   32|          0|
+    |tmp5_re_3_reg_578        |  32|   0|   32|          0|
+    |tmp5_re_reg_548          |  32|   0|   32|          0|
+    |use_mag_int_reg          |   1|   0|    1|          0|
+    |use_mag_read_reg_364     |   1|   0|    1|          0|
+    |extra_pass_read_reg_357  |  64|  32|    1|          0|
+    |mag_re_read_reg_372      |  64|  32|   32|          0|
+    |p_read_1_reg_402         |  64|  32|   32|          0|
+    |p_read_2_reg_415         |  64|  32|   32|          0|
+    |use_mag_read_reg_364     |  64|  32|    1|          0|
+    +-------------------------+----+----+-----+-----------+
+    |Total                    |1797| 160| 1575|          0|
+    +-------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-------------+-----+-----+------------+----------------------------------+--------------+
+|  RTL Ports  | Dir | Bits|  Protocol  |           Source Object          |    C Type    |
++-------------+-----+-----+------------+----------------------------------+--------------+
+|ap_clk       |   in|    1|  ap_ctrl_hs|  qrf_mm_or_mag<x_complex<float> >|  return value|
+|ap_rst       |   in|    1|  ap_ctrl_hs|  qrf_mm_or_mag<x_complex<float> >|  return value|
+|ap_return_0  |  out|   32|  ap_ctrl_hs|  qrf_mm_or_mag<x_complex<float> >|  return value|
+|ap_return_1  |  out|   32|  ap_ctrl_hs|  qrf_mm_or_mag<x_complex<float> >|  return value|
+|ap_return_2  |  out|   32|  ap_ctrl_hs|  qrf_mm_or_mag<x_complex<float> >|  return value|
+|ap_return_3  |  out|   32|  ap_ctrl_hs|  qrf_mm_or_mag<x_complex<float> >|  return value|
+|ap_ce        |   in|    1|  ap_ctrl_hs|  qrf_mm_or_mag<x_complex<float> >|  return value|
+|p_read       |   in|   32|     ap_none|                            p_read|        scalar|
+|p_read1      |   in|   32|     ap_none|                           p_read1|        scalar|
+|p_read2      |   in|   32|     ap_none|                           p_read2|        scalar|
+|p_read3      |   in|   32|     ap_none|                           p_read3|        scalar|
+|p_read4      |   in|   32|     ap_none|                           p_read4|        scalar|
+|p_read5      |   in|   32|     ap_none|                           p_read5|        scalar|
+|p_read6      |   in|   32|     ap_none|                           p_read6|        scalar|
+|p_read7      |   in|   32|     ap_none|                           p_read7|        scalar|
+|p_read8      |   in|   32|     ap_none|                           p_read8|        scalar|
+|a_re_read    |   in|   32|     ap_none|                         a_re_read|        scalar|
+|p_read19     |   in|   32|     ap_none|                          p_read19|        scalar|
+|a_im_read    |   in|   32|     ap_none|                         a_im_read|        scalar|
+|b_re_read    |   in|   32|     ap_none|                         b_re_read|        scalar|
+|b_im_read    |   in|   32|     ap_none|                         b_im_read|        scalar|
+|mag_re       |   in|   32|     ap_none|                            mag_re|        scalar|
+|use_mag      |   in|    1|     ap_none|                           use_mag|        scalar|
+|extra_pass   |   in|    1|     ap_none|                        extra_pass|        scalar|
++-------------+-----+-----+------------+----------------------------------+--------------+
+

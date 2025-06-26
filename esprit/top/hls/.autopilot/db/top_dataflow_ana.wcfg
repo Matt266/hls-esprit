@@ -37,180 +37,340 @@
          <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top//AESL_inst_top_activity.dataflowTxWaveData.Cycles</obj_property>
          <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top//AESL_inst_top_activity.dataflowTxWaveData.OutStanding</obj_property>
          <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top//AESL_inst_top_activity.dataflowTxTooltipData</obj_property>
-         <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/welford_covariance_4_U0_activity">
-            <obj_property name="label">welford_covariance_4_U0_activity</obj_property>
+         <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/welford_covariance_U0_activity">
+            <obj_property name="label">welford_covariance_U0_activity</obj_property>
             <obj_property name="DisplayName">label</obj_property>
             <obj_property name="UseFullPath">true</obj_property>
-            <obj_property name="ElementShortName">welford_covariance_4_U0_activity</obj_property>
-            <obj_property name="ObjectShortName">welford_covariance_4_U0_activity</obj_property>
+            <obj_property name="ElementShortName">welford_covariance_U0_activity</obj_property>
+            <obj_property name="ObjectShortName">welford_covariance_U0_activity</obj_property>
             <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
             <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
             <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
             <obj_property name="UseCustomSignalColor">true</obj_property>
             <obj_property name="CustomSignalColor">turquoise</obj_property>
             <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-            <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/welford_covariance_4_U0_activity.dataflowTxWaveData.Cycles</obj_property>
-            <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/welford_covariance_4_U0_activity.dataflowTxWaveData.OutStanding</obj_property>
-            <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/welford_covariance_4_U0_activity.dataflowTxTooltipData</obj_property>
-            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_1_fu_226/grp_welford_covariance_4_Pipeline_1_fu_226_activity">
-               <obj_property name="label">grp_welford_covariance_4_Pipeline_1_fu_226_activity</obj_property>
+            <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/welford_covariance_U0_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/welford_covariance_U0_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/welford_covariance_U0_activity.dataflowTxTooltipData</obj_property>
+            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_1_fu_220/grp_welford_covariance_Pipeline_1_fu_220_activity">
+               <obj_property name="label">grp_welford_covariance_Pipeline_1_fu_220_activity</obj_property>
                <obj_property name="DisplayName">label</obj_property>
                <obj_property name="UseFullPath">true</obj_property>
-               <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_1_fu_226_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_1_fu_226_activity</obj_property>
+               <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_1_fu_220_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_1_fu_220_activity</obj_property>
                <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                <obj_property name="UseCustomSignalColor">true</obj_property>
                <obj_property name="CustomSignalColor">turquoise</obj_property>
                <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_1_fu_226/grp_welford_covariance_4_Pipeline_1_fu_226_activity.dataflowTxWaveData.Cycles</obj_property>
-               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_1_fu_226/grp_welford_covariance_4_Pipeline_1_fu_226_activity.dataflowTxWaveData.OutStanding</obj_property>
-               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_1_fu_226/grp_welford_covariance_4_Pipeline_1_fu_226_activity.dataflowTxTooltipData</obj_property>
+               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_1_fu_220/grp_welford_covariance_Pipeline_1_fu_220_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_1_fu_220/grp_welford_covariance_Pipeline_1_fu_220_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_1_fu_220/grp_welford_covariance_Pipeline_1_fu_220_activity.dataflowTxTooltipData</obj_property>
             </wvobject>
-            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_2_fu_232/grp_welford_covariance_4_Pipeline_2_fu_232_activity">
-               <obj_property name="label">grp_welford_covariance_4_Pipeline_2_fu_232_activity</obj_property>
+            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_2_fu_226/grp_welford_covariance_Pipeline_2_fu_226_activity">
+               <obj_property name="label">grp_welford_covariance_Pipeline_2_fu_226_activity</obj_property>
                <obj_property name="DisplayName">label</obj_property>
                <obj_property name="UseFullPath">true</obj_property>
-               <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_2_fu_232_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_2_fu_232_activity</obj_property>
+               <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_2_fu_226_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_2_fu_226_activity</obj_property>
                <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                <obj_property name="UseCustomSignalColor">true</obj_property>
                <obj_property name="CustomSignalColor">turquoise</obj_property>
                <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_2_fu_232/grp_welford_covariance_4_Pipeline_2_fu_232_activity.dataflowTxWaveData.Cycles</obj_property>
-               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_2_fu_232/grp_welford_covariance_4_Pipeline_2_fu_232_activity.dataflowTxWaveData.OutStanding</obj_property>
-               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_2_fu_232/grp_welford_covariance_4_Pipeline_2_fu_232_activity.dataflowTxTooltipData</obj_property>
+               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_2_fu_226/grp_welford_covariance_Pipeline_2_fu_226_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_2_fu_226/grp_welford_covariance_Pipeline_2_fu_226_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_2_fu_226/grp_welford_covariance_Pipeline_2_fu_226_activity.dataflowTxTooltipData</obj_property>
             </wvobject>
-            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_3_fu_238/grp_welford_covariance_4_Pipeline_3_fu_238_activity">
-               <obj_property name="label">grp_welford_covariance_4_Pipeline_3_fu_238_activity</obj_property>
+            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_3_fu_232/grp_welford_covariance_Pipeline_3_fu_232_activity">
+               <obj_property name="label">grp_welford_covariance_Pipeline_3_fu_232_activity</obj_property>
                <obj_property name="DisplayName">label</obj_property>
                <obj_property name="UseFullPath">true</obj_property>
-               <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_3_fu_238_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_3_fu_238_activity</obj_property>
+               <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_3_fu_232_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_3_fu_232_activity</obj_property>
                <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                <obj_property name="UseCustomSignalColor">true</obj_property>
                <obj_property name="CustomSignalColor">turquoise</obj_property>
                <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_3_fu_238/grp_welford_covariance_4_Pipeline_3_fu_238_activity.dataflowTxWaveData.Cycles</obj_property>
-               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_3_fu_238/grp_welford_covariance_4_Pipeline_3_fu_238_activity.dataflowTxWaveData.OutStanding</obj_property>
-               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_3_fu_238/grp_welford_covariance_4_Pipeline_3_fu_238_activity.dataflowTxTooltipData</obj_property>
+               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_3_fu_232/grp_welford_covariance_Pipeline_3_fu_232_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_3_fu_232/grp_welford_covariance_Pipeline_3_fu_232_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_3_fu_232/grp_welford_covariance_Pipeline_3_fu_232_activity.dataflowTxTooltipData</obj_property>
             </wvobject>
-            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_4_fu_245/grp_welford_covariance_4_Pipeline_4_fu_245_activity">
-               <obj_property name="label">grp_welford_covariance_4_Pipeline_4_fu_245_activity</obj_property>
+            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_4_fu_239/grp_welford_covariance_Pipeline_4_fu_239_activity">
+               <obj_property name="label">grp_welford_covariance_Pipeline_4_fu_239_activity</obj_property>
                <obj_property name="DisplayName">label</obj_property>
                <obj_property name="UseFullPath">true</obj_property>
-               <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_4_fu_245_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_4_fu_245_activity</obj_property>
+               <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_4_fu_239_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_4_fu_239_activity</obj_property>
                <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                <obj_property name="UseCustomSignalColor">true</obj_property>
                <obj_property name="CustomSignalColor">turquoise</obj_property>
                <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_4_fu_245/grp_welford_covariance_4_Pipeline_4_fu_245_activity.dataflowTxWaveData.Cycles</obj_property>
-               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_4_fu_245/grp_welford_covariance_4_Pipeline_4_fu_245_activity.dataflowTxWaveData.OutStanding</obj_property>
-               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_4_fu_245/grp_welford_covariance_4_Pipeline_4_fu_245_activity.dataflowTxTooltipData</obj_property>
+               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_4_fu_239/grp_welford_covariance_Pipeline_4_fu_239_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_4_fu_239/grp_welford_covariance_Pipeline_4_fu_239_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_4_fu_239/grp_welford_covariance_Pipeline_4_fu_239_activity.dataflowTxTooltipData</obj_property>
             </wvobject>
-            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_5_fu_251/grp_welford_covariance_4_Pipeline_5_fu_251_activity">
-               <obj_property name="label">grp_welford_covariance_4_Pipeline_5_fu_251_activity</obj_property>
+            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_5_fu_245/grp_welford_covariance_Pipeline_5_fu_245_activity">
+               <obj_property name="label">grp_welford_covariance_Pipeline_5_fu_245_activity</obj_property>
                <obj_property name="DisplayName">label</obj_property>
                <obj_property name="UseFullPath">true</obj_property>
-               <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_5_fu_251_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_5_fu_251_activity</obj_property>
+               <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_5_fu_245_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_5_fu_245_activity</obj_property>
                <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                <obj_property name="UseCustomSignalColor">true</obj_property>
                <obj_property name="CustomSignalColor">turquoise</obj_property>
                <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_5_fu_251/grp_welford_covariance_4_Pipeline_5_fu_251_activity.dataflowTxWaveData.Cycles</obj_property>
-               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_5_fu_251/grp_welford_covariance_4_Pipeline_5_fu_251_activity.dataflowTxWaveData.OutStanding</obj_property>
-               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_5_fu_251/grp_welford_covariance_4_Pipeline_5_fu_251_activity.dataflowTxTooltipData</obj_property>
+               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_5_fu_245/grp_welford_covariance_Pipeline_5_fu_245_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_5_fu_245/grp_welford_covariance_Pipeline_5_fu_245_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_5_fu_245/grp_welford_covariance_Pipeline_5_fu_245_activity.dataflowTxTooltipData</obj_property>
             </wvobject>
-            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_read_data_vector_fu_257/grp_welford_covariance_4_Pipeline_read_data_vector_fu_257_activity">
-               <obj_property name="label">grp_welford_covariance_4_Pipeline_read_data_vector_fu_257_activity</obj_property>
+            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_read_data_vector_fu_251/grp_welford_covariance_Pipeline_read_data_vector_fu_251_activity">
+               <obj_property name="label">grp_welford_covariance_Pipeline_read_data_vector_fu_251_activity</obj_property>
                <obj_property name="DisplayName">label</obj_property>
                <obj_property name="UseFullPath">true</obj_property>
-               <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_read_data_vector_fu_257_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_read_data_vector_fu_257_activity</obj_property>
+               <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_read_data_vector_fu_251_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_read_data_vector_fu_251_activity</obj_property>
                <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                <obj_property name="UseCustomSignalColor">true</obj_property>
                <obj_property name="CustomSignalColor">turquoise</obj_property>
                <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_read_data_vector_fu_257/grp_welford_covariance_4_Pipeline_read_data_vector_fu_257_activity.dataflowTxWaveData.Cycles</obj_property>
-               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_read_data_vector_fu_257/grp_welford_covariance_4_Pipeline_read_data_vector_fu_257_activity.dataflowTxWaveData.OutStanding</obj_property>
-               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_read_data_vector_fu_257/grp_welford_covariance_4_Pipeline_read_data_vector_fu_257_activity.dataflowTxTooltipData</obj_property>
+               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_read_data_vector_fu_251/grp_welford_covariance_Pipeline_read_data_vector_fu_251_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_read_data_vector_fu_251/grp_welford_covariance_Pipeline_read_data_vector_fu_251_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_read_data_vector_fu_251/grp_welford_covariance_Pipeline_read_data_vector_fu_251_activity.dataflowTxTooltipData</obj_property>
             </wvobject>
-            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265/grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265_activity">
-               <obj_property name="label">grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265_activity</obj_property>
+            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_output_row_output_col_fu_259/grp_welford_covariance_Pipeline_output_row_output_col_fu_259_activity">
+               <obj_property name="label">grp_welford_covariance_Pipeline_output_row_output_col_fu_259_activity</obj_property>
                <obj_property name="DisplayName">label</obj_property>
                <obj_property name="UseFullPath">true</obj_property>
-               <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265_activity</obj_property>
+               <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_output_row_output_col_fu_259_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_output_row_output_col_fu_259_activity</obj_property>
                <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                <obj_property name="UseCustomSignalColor">true</obj_property>
                <obj_property name="CustomSignalColor">turquoise</obj_property>
                <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265/grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265_activity.dataflowTxWaveData.Cycles</obj_property>
-               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265/grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265_activity.dataflowTxWaveData.OutStanding</obj_property>
-               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265/grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265_activity.dataflowTxTooltipData</obj_property>
+               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_output_row_output_col_fu_259/grp_welford_covariance_Pipeline_output_row_output_col_fu_259_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_output_row_output_col_fu_259/grp_welford_covariance_Pipeline_output_row_output_col_fu_259_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_output_row_output_col_fu_259/grp_welford_covariance_Pipeline_output_row_output_col_fu_259_activity.dataflowTxTooltipData</obj_property>
             </wvobject>
-            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276/grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276_activity">
-               <obj_property name="label">grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276_activity</obj_property>
+            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_calc_mean_next_fu_267/grp_welford_covariance_Pipeline_calc_mean_next_fu_267_activity">
+               <obj_property name="label">grp_welford_covariance_Pipeline_calc_mean_next_fu_267_activity</obj_property>
                <obj_property name="DisplayName">label</obj_property>
                <obj_property name="UseFullPath">true</obj_property>
-               <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276_activity</obj_property>
+               <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_calc_mean_next_fu_267_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_calc_mean_next_fu_267_activity</obj_property>
                <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                <obj_property name="UseCustomSignalColor">true</obj_property>
                <obj_property name="CustomSignalColor">turquoise</obj_property>
                <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276/grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276_activity.dataflowTxWaveData.Cycles</obj_property>
-               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276/grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276_activity.dataflowTxWaveData.OutStanding</obj_property>
-               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276/grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276_activity.dataflowTxTooltipData</obj_property>
+               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_calc_mean_next_fu_267/grp_welford_covariance_Pipeline_calc_mean_next_fu_267_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_calc_mean_next_fu_267/grp_welford_covariance_Pipeline_calc_mean_next_fu_267_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_calc_mean_next_fu_267/grp_welford_covariance_Pipeline_calc_mean_next_fu_267_activity.dataflowTxTooltipData</obj_property>
             </wvobject>
-            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_update_mean_fu_288/grp_welford_covariance_4_Pipeline_update_mean_fu_288_activity">
-               <obj_property name="label">grp_welford_covariance_4_Pipeline_update_mean_fu_288_activity</obj_property>
+            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278/grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278_activity">
+               <obj_property name="label">grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278_activity</obj_property>
                <obj_property name="DisplayName">label</obj_property>
                <obj_property name="UseFullPath">true</obj_property>
-               <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_update_mean_fu_288_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_update_mean_fu_288_activity</obj_property>
+               <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278_activity</obj_property>
                <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                <obj_property name="UseCustomSignalColor">true</obj_property>
                <obj_property name="CustomSignalColor">turquoise</obj_property>
                <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_update_mean_fu_288/grp_welford_covariance_4_Pipeline_update_mean_fu_288_activity.dataflowTxWaveData.Cycles</obj_property>
-               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_update_mean_fu_288/grp_welford_covariance_4_Pipeline_update_mean_fu_288_activity.dataflowTxWaveData.OutStanding</obj_property>
-               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_update_mean_fu_288/grp_welford_covariance_4_Pipeline_update_mean_fu_288_activity.dataflowTxTooltipData</obj_property>
+               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278/grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278/grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278/grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278_activity.dataflowTxTooltipData</obj_property>
             </wvobject>
-            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296/grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296_activity">
-               <obj_property name="label">grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296_activity</obj_property>
+            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_update_mean_fu_290/grp_welford_covariance_Pipeline_update_mean_fu_290_activity">
+               <obj_property name="label">grp_welford_covariance_Pipeline_update_mean_fu_290_activity</obj_property>
                <obj_property name="DisplayName">label</obj_property>
                <obj_property name="UseFullPath">true</obj_property>
-               <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296_activity</obj_property>
+               <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_update_mean_fu_290_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_update_mean_fu_290_activity</obj_property>
                <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                <obj_property name="UseCustomSignalColor">true</obj_property>
                <obj_property name="CustomSignalColor">turquoise</obj_property>
                <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296/grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296_activity.dataflowTxWaveData.Cycles</obj_property>
-               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296/grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296_activity.dataflowTxWaveData.OutStanding</obj_property>
-               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296/grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296_activity.dataflowTxTooltipData</obj_property>
+               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_update_mean_fu_290/grp_welford_covariance_Pipeline_update_mean_fu_290_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_update_mean_fu_290/grp_welford_covariance_Pipeline_update_mean_fu_290_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_update_mean_fu_290/grp_welford_covariance_Pipeline_update_mean_fu_290_activity.dataflowTxTooltipData</obj_property>
+            </wvobject>
+         </wvobject>
+         <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/qr_iteration_U0_activity">
+            <obj_property name="label">qr_iteration_U0_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">qr_iteration_U0_activity</obj_property>
+            <obj_property name="ObjectShortName">qr_iteration_U0_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/qr_iteration_U0_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/qr_iteration_U0_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/qr_iteration_U0_activity.dataflowTxTooltipData</obj_property>
+            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38/grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38_activity">
+               <obj_property name="label">grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38/grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38/grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38/grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38_activity.dataflowTxTooltipData</obj_property>
+            </wvobject>
+            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45_activity">
+               <obj_property name="label">grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45_activity.dataflowTxTooltipData</obj_property>
+               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58/grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58_activity">
+                  <obj_property name="label">grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58_activity</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <obj_property name="UseFullPath">true</obj_property>
+                  <obj_property name="ElementShortName">grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58_activity</obj_property>
+                  <obj_property name="ObjectShortName">grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58_activity</obj_property>
+                  <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+                  <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+                  <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+                  <obj_property name="UseCustomSignalColor">true</obj_property>
+                  <obj_property name="CustomSignalColor">turquoise</obj_property>
+                  <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58/grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58_activity.dataflowTxWaveData.Cycles</obj_property>
+                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58/grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58_activity.dataflowTxWaveData.OutStanding</obj_property>
+                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58/grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58_activity.dataflowTxTooltipData</obj_property>
+               </wvobject>
+               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiply_fu_66_activity">
+                  <obj_property name="label">grp_matrixMultiply_fu_66_activity</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <obj_property name="UseFullPath">true</obj_property>
+                  <obj_property name="ElementShortName">grp_matrixMultiply_fu_66_activity</obj_property>
+                  <obj_property name="ObjectShortName">grp_matrixMultiply_fu_66_activity</obj_property>
+                  <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+                  <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+                  <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+                  <obj_property name="UseCustomSignalColor">true</obj_property>
+                  <obj_property name="CustomSignalColor">turquoise</obj_property>
+                  <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiply_fu_66_activity.dataflowTxWaveData.Cycles</obj_property>
+                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiply_fu_66_activity.dataflowTxWaveData.OutStanding</obj_property>
+                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiply_fu_66_activity.dataflowTxTooltipData</obj_property>
+                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_matrixMultiplyAlt2_fu_645_activity">
+                     <obj_property name="label">grp_matrixMultiplyAlt2_fu_645_activity</obj_property>
+                     <obj_property name="DisplayName">label</obj_property>
+                     <obj_property name="UseFullPath">true</obj_property>
+                     <obj_property name="ElementShortName">grp_matrixMultiplyAlt2_fu_645_activity</obj_property>
+                     <obj_property name="ObjectShortName">grp_matrixMultiplyAlt2_fu_645_activity</obj_property>
+                     <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+                     <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+                     <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+                     <obj_property name="UseCustomSignalColor">true</obj_property>
+                     <obj_property name="CustomSignalColor">turquoise</obj_property>
+                     <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_matrixMultiplyAlt2_fu_645_activity.dataflowTxWaveData.Cycles</obj_property>
+                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_matrixMultiplyAlt2_fu_645_activity.dataflowTxWaveData.OutStanding</obj_property>
+                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_matrixMultiplyAlt2_fu_645_activity.dataflowTxTooltipData</obj_property>
+                     <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24/grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24_activity">
+                        <obj_property name="label">grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24_activity</obj_property>
+                        <obj_property name="DisplayName">label</obj_property>
+                        <obj_property name="UseFullPath">true</obj_property>
+                        <obj_property name="ElementShortName">grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24_activity</obj_property>
+                        <obj_property name="ObjectShortName">grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24_activity</obj_property>
+                        <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+                        <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+                        <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+                        <obj_property name="UseCustomSignalColor">true</obj_property>
+                        <obj_property name="CustomSignalColor">turquoise</obj_property>
+                        <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+                        <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24/grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24_activity.dataflowTxWaveData.Cycles</obj_property>
+                        <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24/grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24_activity.dataflowTxWaveData.OutStanding</obj_property>
+                        <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24/grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24_activity.dataflowTxTooltipData</obj_property>
+                     </wvobject>
+                     <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_operator_add_fu_60/grp_operator_add_fu_60_activity">
+                        <obj_property name="label">grp_operator_add_fu_60_activity</obj_property>
+                        <obj_property name="DisplayName">label</obj_property>
+                        <obj_property name="UseFullPath">true</obj_property>
+                        <obj_property name="ElementShortName">grp_operator_add_fu_60_activity</obj_property>
+                        <obj_property name="ObjectShortName">grp_operator_add_fu_60_activity</obj_property>
+                        <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+                        <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+                        <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+                        <obj_property name="UseCustomSignalColor">true</obj_property>
+                        <obj_property name="CustomSignalColor">turquoise</obj_property>
+                        <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+                        <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_operator_add_fu_60/grp_operator_add_fu_60_activity.dataflowTxWaveData.Cycles</obj_property>
+                        <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_operator_add_fu_60/grp_operator_add_fu_60_activity.dataflowTxWaveData.OutStanding</obj_property>
+                        <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_operator_add_fu_60/grp_operator_add_fu_60_activity.dataflowTxTooltipData</obj_property>
+                     </wvobject>
+                     <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_operator_add_fu_68/grp_operator_add_fu_68_activity">
+                        <obj_property name="label">grp_operator_add_fu_68_activity</obj_property>
+                        <obj_property name="DisplayName">label</obj_property>
+                        <obj_property name="UseFullPath">true</obj_property>
+                        <obj_property name="ElementShortName">grp_operator_add_fu_68_activity</obj_property>
+                        <obj_property name="ObjectShortName">grp_operator_add_fu_68_activity</obj_property>
+                        <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+                        <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+                        <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+                        <obj_property name="UseCustomSignalColor">true</obj_property>
+                        <obj_property name="CustomSignalColor">turquoise</obj_property>
+                        <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+                        <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_operator_add_fu_68/grp_operator_add_fu_68_activity.dataflowTxWaveData.Cycles</obj_property>
+                        <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_operator_add_fu_68/grp_operator_add_fu_68_activity.dataflowTxWaveData.OutStanding</obj_property>
+                        <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_operator_add_fu_68/grp_operator_add_fu_68_activity.dataflowTxTooltipData</obj_property>
+                     </wvobject>
+                  </wvobject>
+               </wvobject>
+            </wvobject>
+            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50/grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50_activity">
+               <obj_property name="label">grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50/grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50/grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50/grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50_activity.dataflowTxTooltipData</obj_property>
             </wvobject>
          </wvobject>
       </wvobject>
@@ -222,9 +382,13 @@
    <wvobject type="group" fp_name="AESL_inst_top_group">
       <obj_property name="label">AESL_inst_top</obj_property>
       <obj_property name="DisplayName">label</obj_property>
-      <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/welford_covariance_4_U0_activity">
-         <obj_property name="ElementShortName">welford_covariance_4_U0_activity</obj_property>
-         <obj_property name="ObjectShortName">welford_covariance_4_U0_activity</obj_property>
+      <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/welford_covariance_U0_activity">
+         <obj_property name="ElementShortName">welford_covariance_U0_activity</obj_property>
+         <obj_property name="ObjectShortName">welford_covariance_U0_activity</obj_property>
+      </wvobject>
+      <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/qr_iteration_U0_activity">
+         <obj_property name="ElementShortName">qr_iteration_U0_activity</obj_property>
+         <obj_property name="ObjectShortName">qr_iteration_U0_activity</obj_property>
       </wvobject>
       <wvobject type="group" fp_name="AESL_inst_top_Handshake_group">
          <obj_property name="label">Block-level handshake</obj_property>
@@ -242,302 +406,584 @@
             <obj_property name="ObjectShortName">ap_done</obj_property>
          </wvobject>
       </wvobject>
-      <wvobject type="group" fp_name="welford_covariance_4_U0_group">
-         <obj_property name="label">welford_covariance_4_U0</obj_property>
+      <wvobject type="group" fp_name="welford_covariance_U0_group">
+         <obj_property name="label">welford_covariance_U0</obj_property>
          <obj_property name="DisplayName">label</obj_property>
-         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_1_fu_226/grp_welford_covariance_4_Pipeline_1_fu_226_activity">
-            <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_1_fu_226_activity</obj_property>
-            <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_1_fu_226_activity</obj_property>
+         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_1_fu_220/grp_welford_covariance_Pipeline_1_fu_220_activity">
+            <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_1_fu_220_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_1_fu_220_activity</obj_property>
          </wvobject>
-         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_2_fu_232/grp_welford_covariance_4_Pipeline_2_fu_232_activity">
-            <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_2_fu_232_activity</obj_property>
-            <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_2_fu_232_activity</obj_property>
+         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_2_fu_226/grp_welford_covariance_Pipeline_2_fu_226_activity">
+            <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_2_fu_226_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_2_fu_226_activity</obj_property>
          </wvobject>
-         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_3_fu_238/grp_welford_covariance_4_Pipeline_3_fu_238_activity">
-            <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_3_fu_238_activity</obj_property>
-            <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_3_fu_238_activity</obj_property>
+         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_3_fu_232/grp_welford_covariance_Pipeline_3_fu_232_activity">
+            <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_3_fu_232_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_3_fu_232_activity</obj_property>
          </wvobject>
-         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_4_fu_245/grp_welford_covariance_4_Pipeline_4_fu_245_activity">
-            <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_4_fu_245_activity</obj_property>
-            <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_4_fu_245_activity</obj_property>
+         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_4_fu_239/grp_welford_covariance_Pipeline_4_fu_239_activity">
+            <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_4_fu_239_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_4_fu_239_activity</obj_property>
          </wvobject>
-         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_5_fu_251/grp_welford_covariance_4_Pipeline_5_fu_251_activity">
-            <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_5_fu_251_activity</obj_property>
-            <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_5_fu_251_activity</obj_property>
+         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_5_fu_245/grp_welford_covariance_Pipeline_5_fu_245_activity">
+            <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_5_fu_245_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_5_fu_245_activity</obj_property>
          </wvobject>
-         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_read_data_vector_fu_257/grp_welford_covariance_4_Pipeline_read_data_vector_fu_257_activity">
-            <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_read_data_vector_fu_257_activity</obj_property>
-            <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_read_data_vector_fu_257_activity</obj_property>
+         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_read_data_vector_fu_251/grp_welford_covariance_Pipeline_read_data_vector_fu_251_activity">
+            <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_read_data_vector_fu_251_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_read_data_vector_fu_251_activity</obj_property>
          </wvobject>
-         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265/grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265_activity">
-            <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265_activity</obj_property>
-            <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265_activity</obj_property>
+         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_output_row_output_col_fu_259/grp_welford_covariance_Pipeline_output_row_output_col_fu_259_activity">
+            <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_output_row_output_col_fu_259_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_output_row_output_col_fu_259_activity</obj_property>
          </wvobject>
-         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276/grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276_activity">
-            <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276_activity</obj_property>
-            <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276_activity</obj_property>
+         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_calc_mean_next_fu_267/grp_welford_covariance_Pipeline_calc_mean_next_fu_267_activity">
+            <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_calc_mean_next_fu_267_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_calc_mean_next_fu_267_activity</obj_property>
          </wvobject>
-         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_update_mean_fu_288/grp_welford_covariance_4_Pipeline_update_mean_fu_288_activity">
-            <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_update_mean_fu_288_activity</obj_property>
-            <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_update_mean_fu_288_activity</obj_property>
+         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278/grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278_activity">
+            <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278_activity</obj_property>
          </wvobject>
-         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296/grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296_activity">
-            <obj_property name="ElementShortName">grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296_activity</obj_property>
-            <obj_property name="ObjectShortName">grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296_activity</obj_property>
+         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_update_mean_fu_290/grp_welford_covariance_Pipeline_update_mean_fu_290_activity">
+            <obj_property name="ElementShortName">grp_welford_covariance_Pipeline_update_mean_fu_290_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_welford_covariance_Pipeline_update_mean_fu_290_activity</obj_property>
          </wvobject>
-         <wvobject type="group" fp_name="welford_covariance_4_U0_Input_group">
+         <wvobject type="group" fp_name="welford_covariance_U0_Input_group">
             <obj_property name="label">Input Channels</obj_property>
             <obj_property name="DisplayName">label</obj_property>
             <wvobject type="group" fp_name="vectorXStrm_group">
                <obj_property name="label">vectorXStrm(FIFO)</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/vectorXStrm_dout">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/vectorXStrm_dout">
                   <obj_property name="ElementShortName">vectorXStrm_dout[63:0]</obj_property>
                   <obj_property name="ObjectShortName">vectorXStrm_dout[63:0]</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/vectorXStrm_empty_n">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/vectorXStrm_empty_n">
                   <obj_property name="ElementShortName">vectorXStrm_empty_n</obj_property>
                   <obj_property name="ObjectShortName">vectorXStrm_empty_n</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/vectorXStrm_read">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/vectorXStrm_read">
                   <obj_property name="ElementShortName">vectorXStrm_read</obj_property>
                   <obj_property name="ObjectShortName">vectorXStrm_read</obj_property>
                </wvobject>
             </wvobject>
          </wvobject>
-         <wvobject type="group" fp_name="welford_covariance_4_U0_Handshake_group">
+         <wvobject type="group" fp_name="welford_covariance_U0_Handshake_group">
             <obj_property name="label">Block-level handshake</obj_property>
             <obj_property name="DisplayName">label</obj_property>
-            <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/ap_start">
+            <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/ap_start">
                <obj_property name="ElementShortName">ap_start</obj_property>
                <obj_property name="ObjectShortName">ap_start</obj_property>
             </wvobject>
-            <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/ap_ready">
+            <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/real_start">
+               <obj_property name="ElementShortName">real_start</obj_property>
+               <obj_property name="ObjectShortName">real_start</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/ap_ready">
                <obj_property name="ElementShortName">ap_ready</obj_property>
                <obj_property name="ObjectShortName">ap_ready</obj_property>
             </wvobject>
-            <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/ap_done">
+            <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/ap_done">
                <obj_property name="ElementShortName">ap_done</obj_property>
                <obj_property name="ObjectShortName">ap_done</obj_property>
             </wvobject>
-            <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/ap_continue">
+            <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/ap_continue">
                <obj_property name="ElementShortName">ap_continue</obj_property>
                <obj_property name="ObjectShortName">ap_continue</obj_property>
             </wvobject>
          </wvobject>
-         <wvobject type="group" fp_name="welford_covariance_4_U0_Output_group">
+         <wvobject type="group" fp_name="welford_covariance_U0_Output_group">
             <obj_property name="label">Output Channels</obj_property>
             <obj_property name="DisplayName">label</obj_property>
             <wvobject type="group" fp_name="matrixRStrm_group">
-               <obj_property name="label">matrixRStrm(FIFO)</obj_property>
+               <obj_property name="label">matrixRStrm(matrixRStrm_U, FIFO)</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/matrixRStrm_din">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/matrixRStrm_din">
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/matrixRStrm_full_n">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/matrixRStrm_full_n">
                   <obj_property name="ElementShortName">matrixRStrm_full_n</obj_property>
                   <obj_property name="ObjectShortName">matrixRStrm_full_n</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/matrixRStrm_write">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/matrixRStrm_write">
                   <obj_property name="ElementShortName">matrixRStrm_write</obj_property>
                   <obj_property name="ObjectShortName">matrixRStrm_write</obj_property>
                </wvobject>
             </wvobject>
          </wvobject>
-         <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_1_fu_226_group">
-            <obj_property name="label">grp_welford_covariance_4_Pipeline_1_fu_226</obj_property>
+         <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_1_fu_220_group">
+            <obj_property name="label">grp_welford_covariance_Pipeline_1_fu_220</obj_property>
             <obj_property name="DisplayName">label</obj_property>
-            <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_1_fu_226_Handshake_group">
+            <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_1_fu_220_Handshake_group">
                <obj_property name="label">Block-level handshake</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_1_fu_226/ap_start">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_1_fu_220/ap_start">
                   <obj_property name="ElementShortName">ap_start</obj_property>
                   <obj_property name="ObjectShortName">ap_start</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_1_fu_226/ap_ready">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_1_fu_220/ap_ready">
                   <obj_property name="ElementShortName">ap_ready</obj_property>
                   <obj_property name="ObjectShortName">ap_ready</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_1_fu_226/ap_done">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_1_fu_220/ap_done">
                   <obj_property name="ElementShortName">ap_done</obj_property>
                   <obj_property name="ObjectShortName">ap_done</obj_property>
                </wvobject>
             </wvobject>
          </wvobject>
-         <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_2_fu_232_group">
-            <obj_property name="label">grp_welford_covariance_4_Pipeline_2_fu_232</obj_property>
+         <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_2_fu_226_group">
+            <obj_property name="label">grp_welford_covariance_Pipeline_2_fu_226</obj_property>
             <obj_property name="DisplayName">label</obj_property>
-            <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_2_fu_232_Handshake_group">
+            <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_2_fu_226_Handshake_group">
                <obj_property name="label">Block-level handshake</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_2_fu_232/ap_start">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_2_fu_226/ap_start">
                   <obj_property name="ElementShortName">ap_start</obj_property>
                   <obj_property name="ObjectShortName">ap_start</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_2_fu_232/ap_ready">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_2_fu_226/ap_ready">
                   <obj_property name="ElementShortName">ap_ready</obj_property>
                   <obj_property name="ObjectShortName">ap_ready</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_2_fu_232/ap_done">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_2_fu_226/ap_done">
                   <obj_property name="ElementShortName">ap_done</obj_property>
                   <obj_property name="ObjectShortName">ap_done</obj_property>
                </wvobject>
             </wvobject>
          </wvobject>
-         <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_3_fu_238_group">
-            <obj_property name="label">grp_welford_covariance_4_Pipeline_3_fu_238</obj_property>
+         <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_3_fu_232_group">
+            <obj_property name="label">grp_welford_covariance_Pipeline_3_fu_232</obj_property>
             <obj_property name="DisplayName">label</obj_property>
-            <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_3_fu_238_Handshake_group">
+            <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_3_fu_232_Handshake_group">
                <obj_property name="label">Block-level handshake</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_3_fu_238/ap_start">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_3_fu_232/ap_start">
                   <obj_property name="ElementShortName">ap_start</obj_property>
                   <obj_property name="ObjectShortName">ap_start</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_3_fu_238/ap_ready">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_3_fu_232/ap_ready">
                   <obj_property name="ElementShortName">ap_ready</obj_property>
                   <obj_property name="ObjectShortName">ap_ready</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_3_fu_238/ap_done">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_3_fu_232/ap_done">
                   <obj_property name="ElementShortName">ap_done</obj_property>
                   <obj_property name="ObjectShortName">ap_done</obj_property>
                </wvobject>
             </wvobject>
          </wvobject>
-         <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_4_fu_245_group">
-            <obj_property name="label">grp_welford_covariance_4_Pipeline_4_fu_245</obj_property>
+         <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_4_fu_239_group">
+            <obj_property name="label">grp_welford_covariance_Pipeline_4_fu_239</obj_property>
             <obj_property name="DisplayName">label</obj_property>
-            <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_4_fu_245_Handshake_group">
+            <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_4_fu_239_Handshake_group">
                <obj_property name="label">Block-level handshake</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_4_fu_245/ap_start">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_4_fu_239/ap_start">
                   <obj_property name="ElementShortName">ap_start</obj_property>
                   <obj_property name="ObjectShortName">ap_start</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_4_fu_245/ap_ready">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_4_fu_239/ap_ready">
                   <obj_property name="ElementShortName">ap_ready</obj_property>
                   <obj_property name="ObjectShortName">ap_ready</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_4_fu_245/ap_done">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_4_fu_239/ap_done">
                   <obj_property name="ElementShortName">ap_done</obj_property>
                   <obj_property name="ObjectShortName">ap_done</obj_property>
                </wvobject>
             </wvobject>
          </wvobject>
-         <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_5_fu_251_group">
-            <obj_property name="label">grp_welford_covariance_4_Pipeline_5_fu_251</obj_property>
+         <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_5_fu_245_group">
+            <obj_property name="label">grp_welford_covariance_Pipeline_5_fu_245</obj_property>
             <obj_property name="DisplayName">label</obj_property>
-            <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_5_fu_251_Handshake_group">
+            <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_5_fu_245_Handshake_group">
                <obj_property name="label">Block-level handshake</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_5_fu_251/ap_start">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_5_fu_245/ap_start">
                   <obj_property name="ElementShortName">ap_start</obj_property>
                   <obj_property name="ObjectShortName">ap_start</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_5_fu_251/ap_ready">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_5_fu_245/ap_ready">
                   <obj_property name="ElementShortName">ap_ready</obj_property>
                   <obj_property name="ObjectShortName">ap_ready</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_5_fu_251/ap_done">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_5_fu_245/ap_done">
                   <obj_property name="ElementShortName">ap_done</obj_property>
                   <obj_property name="ObjectShortName">ap_done</obj_property>
                </wvobject>
             </wvobject>
          </wvobject>
-         <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_read_data_vector_fu_257_group">
-            <obj_property name="label">grp_welford_covariance_4_Pipeline_read_data_vector_fu_257</obj_property>
+         <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_read_data_vector_fu_251_group">
+            <obj_property name="label">grp_welford_covariance_Pipeline_read_data_vector_fu_251</obj_property>
             <obj_property name="DisplayName">label</obj_property>
-            <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_read_data_vector_fu_257_Handshake_group">
+            <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_read_data_vector_fu_251_Handshake_group">
                <obj_property name="label">Block-level handshake</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_read_data_vector_fu_257/ap_start">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_read_data_vector_fu_251/ap_start">
                   <obj_property name="ElementShortName">ap_start</obj_property>
                   <obj_property name="ObjectShortName">ap_start</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_read_data_vector_fu_257/ap_ready">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_read_data_vector_fu_251/ap_ready">
                   <obj_property name="ElementShortName">ap_ready</obj_property>
                   <obj_property name="ObjectShortName">ap_ready</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_read_data_vector_fu_257/ap_done">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_read_data_vector_fu_251/ap_done">
                   <obj_property name="ElementShortName">ap_done</obj_property>
                   <obj_property name="ObjectShortName">ap_done</obj_property>
                </wvobject>
             </wvobject>
          </wvobject>
-         <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265_group">
-            <obj_property name="label">grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265</obj_property>
+         <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_output_row_output_col_fu_259_group">
+            <obj_property name="label">grp_welford_covariance_Pipeline_output_row_output_col_fu_259</obj_property>
             <obj_property name="DisplayName">label</obj_property>
-            <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265_Handshake_group">
+            <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_output_row_output_col_fu_259_Handshake_group">
                <obj_property name="label">Block-level handshake</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265/ap_start">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_output_row_output_col_fu_259/ap_start">
                   <obj_property name="ElementShortName">ap_start</obj_property>
                   <obj_property name="ObjectShortName">ap_start</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265/ap_ready">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_output_row_output_col_fu_259/ap_ready">
                   <obj_property name="ElementShortName">ap_ready</obj_property>
                   <obj_property name="ObjectShortName">ap_ready</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_calc_mean_next_fu_265/ap_done">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_output_row_output_col_fu_259/ap_done">
                   <obj_property name="ElementShortName">ap_done</obj_property>
                   <obj_property name="ObjectShortName">ap_done</obj_property>
                </wvobject>
             </wvobject>
          </wvobject>
-         <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276_group">
-            <obj_property name="label">grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276</obj_property>
+         <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_calc_mean_next_fu_267_group">
+            <obj_property name="label">grp_welford_covariance_Pipeline_calc_mean_next_fu_267</obj_property>
             <obj_property name="DisplayName">label</obj_property>
-            <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276_Handshake_group">
+            <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_calc_mean_next_fu_267_Handshake_group">
                <obj_property name="label">Block-level handshake</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276/ap_start">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_calc_mean_next_fu_267/ap_start">
                   <obj_property name="ElementShortName">ap_start</obj_property>
                   <obj_property name="ObjectShortName">ap_start</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276/ap_ready">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_calc_mean_next_fu_267/ap_ready">
                   <obj_property name="ElementShortName">ap_ready</obj_property>
                   <obj_property name="ObjectShortName">ap_ready</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_276/ap_done">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_calc_mean_next_fu_267/ap_done">
                   <obj_property name="ElementShortName">ap_done</obj_property>
                   <obj_property name="ObjectShortName">ap_done</obj_property>
                </wvobject>
             </wvobject>
          </wvobject>
-         <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_update_mean_fu_288_group">
-            <obj_property name="label">grp_welford_covariance_4_Pipeline_update_mean_fu_288</obj_property>
+         <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278_group">
+            <obj_property name="label">grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278</obj_property>
             <obj_property name="DisplayName">label</obj_property>
-            <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_update_mean_fu_288_Handshake_group">
+            <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278_Handshake_group">
                <obj_property name="label">Block-level handshake</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_update_mean_fu_288/ap_start">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278/ap_start">
                   <obj_property name="ElementShortName">ap_start</obj_property>
                   <obj_property name="ObjectShortName">ap_start</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_update_mean_fu_288/ap_ready">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278/ap_ready">
                   <obj_property name="ElementShortName">ap_ready</obj_property>
                   <obj_property name="ObjectShortName">ap_ready</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_update_mean_fu_288/ap_done">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278/ap_done">
                   <obj_property name="ElementShortName">ap_done</obj_property>
                   <obj_property name="ObjectShortName">ap_done</obj_property>
                </wvobject>
             </wvobject>
          </wvobject>
-         <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296_group">
-            <obj_property name="label">grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296</obj_property>
+         <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_update_mean_fu_290_group">
+            <obj_property name="label">grp_welford_covariance_Pipeline_update_mean_fu_290</obj_property>
             <obj_property name="DisplayName">label</obj_property>
-            <wvobject type="group" fp_name="grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296_Handshake_group">
+            <wvobject type="group" fp_name="grp_welford_covariance_Pipeline_update_mean_fu_290_Handshake_group">
                <obj_property name="label">Block-level handshake</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296/ap_start">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_update_mean_fu_290/ap_start">
                   <obj_property name="ElementShortName">ap_start</obj_property>
                   <obj_property name="ObjectShortName">ap_start</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296/ap_ready">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_update_mean_fu_290/ap_ready">
                   <obj_property name="ElementShortName">ap_ready</obj_property>
                   <obj_property name="ObjectShortName">ap_ready</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_4_U0/grp_welford_covariance_4_Pipeline_output_row_output_col_fu_296/ap_done">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/welford_covariance_U0/grp_welford_covariance_Pipeline_update_mean_fu_290/ap_done">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject type="group" fp_name="qr_iteration_U0_group">
+         <obj_property name="label">qr_iteration_U0</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38/grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38_activity">
+            <obj_property name="ElementShortName">grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38_activity</obj_property>
+         </wvobject>
+         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45_activity">
+            <obj_property name="ElementShortName">grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45_activity</obj_property>
+         </wvobject>
+         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50/grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50_activity">
+            <obj_property name="ElementShortName">grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50_activity</obj_property>
+         </wvobject>
+         <wvobject type="group" fp_name="qr_iteration_U0_Input_group">
+            <obj_property name="label">Input Channels</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject type="group" fp_name="matrixRStrm_group">
+               <obj_property name="label">matrixRStrm(matrixRStrm_U, FIFO)</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/matrixRStrm_dout">
+                  <obj_property name="ElementShortName">matrixRStrm_dout[63:0]</obj_property>
+                  <obj_property name="ObjectShortName">matrixRStrm_dout[63:0]</obj_property>
+               </wvobject>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/matrixRStrm_empty_n">
+                  <obj_property name="ElementShortName">matrixRStrm_empty_n</obj_property>
+                  <obj_property name="ObjectShortName">matrixRStrm_empty_n</obj_property>
+               </wvobject>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/matrixRStrm_read">
+                  <obj_property name="ElementShortName">matrixRStrm_read</obj_property>
+                  <obj_property name="ObjectShortName">matrixRStrm_read</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+         <wvobject type="group" fp_name="qr_iteration_U0_Handshake_group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/ap_start">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/ap_ready">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/ap_done">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/ap_continue">
+               <obj_property name="ElementShortName">ap_continue</obj_property>
+               <obj_property name="ObjectShortName">ap_continue</obj_property>
+            </wvobject>
+         </wvobject>
+         <wvobject type="group" fp_name="qr_iteration_U0_Output_group">
+            <obj_property name="label">Output Channels</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject type="group" fp_name="vectorEigvalsStrm_group">
+               <obj_property name="label">vectorEigvalsStrm(FIFO)</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/vectorEigvalsStrm_din">
+               </wvobject>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/vectorEigvalsStrm_full_n">
+                  <obj_property name="ElementShortName">vectorEigvalsStrm_full_n</obj_property>
+                  <obj_property name="ObjectShortName">vectorEigvalsStrm_full_n</obj_property>
+               </wvobject>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/vectorEigvalsStrm_write">
+                  <obj_property name="ElementShortName">vectorEigvalsStrm_write</obj_property>
+                  <obj_property name="ObjectShortName">vectorEigvalsStrm_write</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+         <wvobject type="group" fp_name="grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38_group">
+            <obj_property name="label">grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject type="group" fp_name="grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38_Handshake_group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38/ap_start">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38/ap_ready">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2_fu_38/ap_done">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+         <wvobject type="group" fp_name="grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45_group">
+            <obj_property name="label">grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58/grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58_activity">
+               <obj_property name="ElementShortName">grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58_activity</obj_property>
+            </wvobject>
+            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiply_fu_66_activity">
+               <obj_property name="ElementShortName">grp_matrixMultiply_fu_66_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_matrixMultiply_fu_66_activity</obj_property>
+            </wvobject>
+            <wvobject type="group" fp_name="grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45_Handshake_group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/ap_start">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/ap_ready">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/ap_done">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+            <wvobject type="group" fp_name="grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58_group">
+               <obj_property name="label">grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject type="group" fp_name="grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58_Handshake_group">
+                  <obj_property name="label">Block-level handshake</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58/ap_start">
+                     <obj_property name="ElementShortName">ap_start</obj_property>
+                     <obj_property name="ObjectShortName">ap_start</obj_property>
+                  </wvobject>
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58/ap_ready">
+                     <obj_property name="ElementShortName">ap_ready</obj_property>
+                     <obj_property name="ObjectShortName">ap_ready</obj_property>
+                  </wvobject>
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_qrf_alt_false_4_4_qrfTraits_x_complex_float_x_complex_float_s_fu_58/ap_done">
+                     <obj_property name="ElementShortName">ap_done</obj_property>
+                     <obj_property name="ObjectShortName">ap_done</obj_property>
+                  </wvobject>
+               </wvobject>
+            </wvobject>
+            <wvobject type="group" fp_name="grp_matrixMultiply_fu_66_group">
+               <obj_property name="label">grp_matrixMultiply_fu_66</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_matrixMultiplyAlt2_fu_645_activity">
+                  <obj_property name="ElementShortName">grp_matrixMultiplyAlt2_fu_645_activity</obj_property>
+                  <obj_property name="ObjectShortName">grp_matrixMultiplyAlt2_fu_645_activity</obj_property>
+               </wvobject>
+               <wvobject type="group" fp_name="grp_matrixMultiply_fu_66_Handshake_group">
+                  <obj_property name="label">Block-level handshake</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/ap_start">
+                     <obj_property name="ElementShortName">ap_start</obj_property>
+                     <obj_property name="ObjectShortName">ap_start</obj_property>
+                  </wvobject>
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/ap_ready">
+                     <obj_property name="ElementShortName">ap_ready</obj_property>
+                     <obj_property name="ObjectShortName">ap_ready</obj_property>
+                  </wvobject>
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/ap_done">
+                     <obj_property name="ElementShortName">ap_done</obj_property>
+                     <obj_property name="ObjectShortName">ap_done</obj_property>
+                  </wvobject>
+               </wvobject>
+               <wvobject type="group" fp_name="grp_matrixMultiplyAlt2_fu_645_group">
+                  <obj_property name="label">grp_matrixMultiplyAlt2_fu_645</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24/grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24_activity">
+                     <obj_property name="ElementShortName">grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24_activity</obj_property>
+                     <obj_property name="ObjectShortName">grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24_activity</obj_property>
+                  </wvobject>
+                  <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_operator_add_fu_60/grp_operator_add_fu_60_activity">
+                     <obj_property name="ElementShortName">grp_operator_add_fu_60_activity</obj_property>
+                     <obj_property name="ObjectShortName">grp_operator_add_fu_60_activity</obj_property>
+                  </wvobject>
+                  <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_operator_add_fu_68/grp_operator_add_fu_68_activity">
+                     <obj_property name="ElementShortName">grp_operator_add_fu_68_activity</obj_property>
+                     <obj_property name="ObjectShortName">grp_operator_add_fu_68_activity</obj_property>
+                  </wvobject>
+                  <wvobject type="group" fp_name="grp_matrixMultiplyAlt2_fu_645_Handshake_group">
+                     <obj_property name="label">Block-level handshake</obj_property>
+                     <obj_property name="DisplayName">label</obj_property>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/ap_start">
+                        <obj_property name="ElementShortName">ap_start</obj_property>
+                        <obj_property name="ObjectShortName">ap_start</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/ap_ready">
+                        <obj_property name="ElementShortName">ap_ready</obj_property>
+                        <obj_property name="ObjectShortName">ap_ready</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/ap_done">
+                        <obj_property name="ElementShortName">ap_done</obj_property>
+                        <obj_property name="ObjectShortName">ap_done</obj_property>
+                     </wvobject>
+                  </wvobject>
+                  <wvobject type="group" fp_name="grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24_group">
+                     <obj_property name="label">grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24</obj_property>
+                     <obj_property name="DisplayName">label</obj_property>
+                     <wvobject type="group" fp_name="grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24_Handshake_group">
+                        <obj_property name="label">Block-level handshake</obj_property>
+                        <obj_property name="DisplayName">label</obj_property>
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24/ap_start">
+                           <obj_property name="ElementShortName">ap_start</obj_property>
+                           <obj_property name="ObjectShortName">ap_start</obj_property>
+                        </wvobject>
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24/ap_ready">
+                           <obj_property name="ElementShortName">ap_ready</obj_property>
+                           <obj_property name="ObjectShortName">ap_ready</obj_property>
+                        </wvobject>
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_24/ap_done">
+                           <obj_property name="ElementShortName">ap_done</obj_property>
+                           <obj_property name="ObjectShortName">ap_done</obj_property>
+                        </wvobject>
+                     </wvobject>
+                  </wvobject>
+                  <wvobject type="group" fp_name="grp_operator_add_fu_60_group">
+                     <obj_property name="label">grp_operator_add_fu_60</obj_property>
+                     <obj_property name="DisplayName">label</obj_property>
+                     <wvobject type="group" fp_name="grp_operator_add_fu_60_Handshake_group">
+                        <obj_property name="label">Block-level handshake</obj_property>
+                        <obj_property name="DisplayName">label</obj_property>
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_operator_add_fu_60/ap_start">
+                           <obj_property name="ElementShortName">ap_start</obj_property>
+                           <obj_property name="ObjectShortName">ap_start</obj_property>
+                        </wvobject>
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_operator_add_fu_60/ap_ready">
+                           <obj_property name="ElementShortName">ap_ready</obj_property>
+                           <obj_property name="ObjectShortName">ap_ready</obj_property>
+                        </wvobject>
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_operator_add_fu_60/ap_done">
+                           <obj_property name="ElementShortName">ap_done</obj_property>
+                           <obj_property name="ObjectShortName">ap_done</obj_property>
+                        </wvobject>
+                     </wvobject>
+                  </wvobject>
+                  <wvobject type="group" fp_name="grp_operator_add_fu_68_group">
+                     <obj_property name="label">grp_operator_add_fu_68</obj_property>
+                     <obj_property name="DisplayName">label</obj_property>
+                     <wvobject type="group" fp_name="grp_operator_add_fu_68_Handshake_group">
+                        <obj_property name="label">Block-level handshake</obj_property>
+                        <obj_property name="DisplayName">label</obj_property>
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_operator_add_fu_68/ap_start">
+                           <obj_property name="ElementShortName">ap_start</obj_property>
+                           <obj_property name="ObjectShortName">ap_start</obj_property>
+                        </wvobject>
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_operator_add_fu_68/ap_ready">
+                           <obj_property name="ElementShortName">ap_ready</obj_property>
+                           <obj_property name="ObjectShortName">ap_ready</obj_property>
+                        </wvobject>
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_31_3_fu_45/grp_matrixMultiply_fu_66/grp_matrixMultiplyAlt2_fu_645/grp_operator_add_fu_68/ap_done">
+                           <obj_property name="ElementShortName">ap_done</obj_property>
+                           <obj_property name="ObjectShortName">ap_done</obj_property>
+                        </wvobject>
+                     </wvobject>
+                  </wvobject>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+         <wvobject type="group" fp_name="grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50_group">
+            <obj_property name="label">grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject type="group" fp_name="grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50_Handshake_group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50/ap_start">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50/ap_ready">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_U0/grp_qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5_fu_50/ap_done">
                   <obj_property name="ElementShortName">ap_done</obj_property>
                   <obj_property name="ObjectShortName">ap_done</obj_property>
                </wvobject>

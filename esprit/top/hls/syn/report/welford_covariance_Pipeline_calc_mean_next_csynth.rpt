@@ -1,0 +1,212 @@
+
+
+================================================================
+== Vitis HLS Report for 'welford_covariance_Pipeline_calc_mean_next'
+================================================================
+* Date:           Thu Jun 26 16:09:49 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        top
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu48dr-ffvg1517-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  20.00 ns|  13.330 ns|     5.40 ns|
+    +--------+----------+-----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
+    |   min   |   max   |    min   |    max   | min | max |                      Type                     |
+    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+    |       15|       15|  0.300 us|  0.300 us|    5|    5|  loop auto-rewind stp(delay=0 clock cycles(s))|
+    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                  |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |     Loop Name    |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- calc_mean_next  |       13|       13|        11|          1|          1|     4|       yes|
+        +------------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+------+--------+--------+-----+
+|       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
++-----------------+---------+------+--------+--------+-----+
+|DSP              |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       0|      24|    -|
+|FIFO             |        -|     -|       -|       -|    -|
+|Instance         |        -|     -|       -|       -|    -|
+|Memory           |        -|     -|       -|       -|    -|
+|Multiplexer      |        -|     -|       0|      36|    -|
+|Register         |        -|     -|     411|      96|    -|
++-----------------+---------+------+--------+--------+-----+
+|Total            |        0|     0|     411|     156|    0|
++-----------------+---------+------+--------+--------+-----+
+|Available        |     2160|  4272|  850560|  425280|   80|
++-----------------+---------+------+--------+--------+-----+
+|Utilization (%)  |        0|     0|      ~0|      ~0|    0|
++-----------------+---------+------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    N/A
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +---------------------+----------+----+---+----+------------+------------+
+    |    Variable Name    | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +---------------------+----------+----+---+----+------------+------------+
+    |add_ln17_fu_174_p2   |         +|   0|  0|  10|           3|           1|
+    |icmp_ln17_fu_168_p2  |      icmp|   0|  0|  12|           3|           4|
+    |ap_enable_pp0        |       xor|   0|  0|   2|           1|           2|
+    +---------------------+----------+----+---+----+------------+------------+
+    |Total                |          |   0|  0|  24|           7|           7|
+    +---------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------------------+----+-----------+-----+-----------+
+    |           Name          | LUT| Input Size| Bits| Total Bits|
+    +-------------------------+----+-----------+-----+-----------+
+    |ap_done_int              |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1  |   9|          2|    1|          2|
+    |ap_sig_allocacmp_n       |   9|          2|    3|          6|
+    |n_1_fu_42                |   9|          2|    3|          6|
+    +-------------------------+----+-----------+-----+-----------+
+    |Total                    |  36|          8|    8|         16|
+    +-------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +----------------------------------+----+----+-----+-----------+
+    |               Name               | FF | LUT| Bits| Const Bits|
+    +----------------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                         |   1|   0|    1|          0|
+    |ap_done_reg                       |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter10          |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter2           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter3           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter4           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter5           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter6           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter7           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter8           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter9           |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter1_reg  |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter2_reg  |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter3_reg  |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter4_reg  |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter5_reg  |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter6_reg  |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter7_reg  |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter8_reg  |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter9_reg  |   1|   0|    1|          0|
+    |n_1_fu_42                         |   3|   0|    3|          0|
+    |tmp2_im_10_reg_263                |  32|   0|   32|          0|
+    |tmp2_re_10_reg_258                |  32|   0|   32|          0|
+    |tmp_im_4_reg_273                  |  32|   0|   32|          0|
+    |tmp_im_reg_252                    |  32|   0|   32|          0|
+    |tmp_re_4_reg_268                  |  32|   0|   32|          0|
+    |tmp_re_reg_246                    |  32|   0|   32|          0|
+    |zext_ln17_reg_210                 |   3|   0|   64|         61|
+    |tmp_im_reg_252                    |  64|  32|   32|          0|
+    |tmp_re_reg_246                    |  64|  32|   32|          0|
+    |zext_ln17_reg_210                 |  64|  32|   64|         61|
+    +----------------------------------+----+----+-----+-----------+
+    |Total                             | 411|  96|  408|        122|
+    +----------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-----------------------+-----+-----+------------+--------------------------------------------+--------------+
+|       RTL Ports       | Dir | Bits|  Protocol  |                Source Object               |    C Type    |
++-----------------------+-----+-----+------------+--------------------------------------------+--------------+
+|ap_clk                 |   in|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|ap_rst                 |   in|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|ap_start               |   in|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|ap_done                |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|ap_idle                |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|ap_ready               |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_398_p_din0      |  out|   32|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_398_p_din1      |  out|   32|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_398_p_opcode    |  out|    2|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_398_p_dout0     |   in|   32|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_398_p_ce        |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_402_p_din0      |  out|   32|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_402_p_din1      |  out|   32|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_402_p_opcode    |  out|    2|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_402_p_dout0     |   in|   32|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_402_p_ce        |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_406_p_din0      |  out|   32|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_406_p_din1      |  out|   32|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_406_p_opcode    |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_406_p_dout0     |   in|   32|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_406_p_ce        |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_410_p_din0      |  out|   32|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_410_p_din1      |  out|   32|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_410_p_opcode    |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_410_p_dout0     |   in|   32|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_410_p_ce        |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_414_p_din0      |  out|   32|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_414_p_din1      |  out|   32|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_414_p_dout0     |   in|   32|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_414_p_ce        |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_418_p_din0      |  out|   32|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_418_p_din1      |  out|   32|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_418_p_dout0     |   in|   32|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|grp_fu_418_p_ce        |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_calc_mean_next|  return value|
+|mean_re_address0       |  out|    2|   ap_memory|                                     mean_re|         array|
+|mean_re_ce0            |  out|    1|   ap_memory|                                     mean_re|         array|
+|mean_re_q0             |   in|   32|   ap_memory|                                     mean_re|         array|
+|mean_im_address0       |  out|    2|   ap_memory|                                     mean_im|         array|
+|mean_im_ce0            |  out|    1|   ap_memory|                                     mean_im|         array|
+|mean_im_q0             |   in|   32|   ap_memory|                                     mean_im|         array|
+|X_re_address0          |  out|    2|   ap_memory|                                        X_re|         array|
+|X_re_ce0               |  out|    1|   ap_memory|                                        X_re|         array|
+|X_re_q0                |   in|   32|   ap_memory|                                        X_re|         array|
+|X_im_address0          |  out|    2|   ap_memory|                                        X_im|         array|
+|X_im_ce0               |  out|    1|   ap_memory|                                        X_im|         array|
+|X_im_q0                |   in|   32|   ap_memory|                                        X_im|         array|
+|conv                   |   in|   32|     ap_none|                                        conv|        scalar|
+|mean_next_re_address0  |  out|    2|   ap_memory|                                mean_next_re|         array|
+|mean_next_re_ce0       |  out|    1|   ap_memory|                                mean_next_re|         array|
+|mean_next_re_we0       |  out|    1|   ap_memory|                                mean_next_re|         array|
+|mean_next_re_d0        |  out|   32|   ap_memory|                                mean_next_re|         array|
+|mean_next_im_address0  |  out|    2|   ap_memory|                                mean_next_im|         array|
+|mean_next_im_ce0       |  out|    1|   ap_memory|                                mean_next_im|         array|
+|mean_next_im_we0       |  out|    1|   ap_memory|                                mean_next_im|         array|
+|mean_next_im_d0        |  out|   32|   ap_memory|                                mean_next_im|         array|
++-----------------------+-----+-----+------------+--------------------------------------------+--------------+
+

@@ -1,5 +1,15 @@
 # This script segment is generated automatically by AutoPilot
 
+if {${::AESL::PGuard_rtl_comp_handler}} {
+	::AP::rtl_comp_handler top_fifo_w64_d16_S_x0 BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {matrixRStrm_U}
+}
+
+
+if {${::AESL::PGuard_rtl_comp_handler}} {
+	::AP::rtl_comp_handler top_start_for_qr_iteration_U0 BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {start_for_qr_iteration_U0_U}
+}
+
+
 # clear list
 if {${::AESL::PGuard_autoexp_gen}} {
     cg_default_interface_gen_dc_begin
@@ -11,11 +21,11 @@ set axilite_register_dict [dict create]
 set port_control {
 args { 
 	dir I
-	width 32
+	width 64
 	depth 1
 	mode ap_none
 	offset 20
-	offset_end 27
+	offset_end 31
 }
 ap_start { }
 ap_done { }
@@ -40,7 +50,7 @@ dict set axilite_register_dict control $port_control
 if {${::AESL::PGuard_simmodel_gen}} {
 	if {[info proc ::AESL_LIB_XILADAPTER::s_axilite_gen] == "::AESL_LIB_XILADAPTER::s_axilite_gen"} {
 		eval "::AESL_LIB_XILADAPTER::s_axilite_gen { \
-			id 80 \
+			id 249 \
 			corename top_control_axilite \
 			name top_control_s_axi \
 			ports {$port_control} \
@@ -63,7 +73,7 @@ if {${::AESL::PGuard_rtl_comp_handler}} {
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 81 \
+    id 250 \
     name vectorXStrm \
     type fifo \
     dir I \
@@ -78,15 +88,15 @@ eval "cg_default_interface_gen_dc { \
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 82 \
-    name matrixRStrm \
+    id 251 \
+    name vectorEigvalsStrm \
     type fifo \
     dir O \
     reset_level 0 \
     sync_rst true \
-    corename dc_matrixRStrm \
+    corename dc_vectorEigvalsStrm \
     op interface \
-    ports { matrixRStrm_din { O 64 vector } matrixRStrm_full_n { I 1 bit } matrixRStrm_write { O 1 bit } } \
+    ports { vectorEigvalsStrm_din { O 64 vector } vectorEigvalsStrm_full_n { I 1 bit } vectorEigvalsStrm_write { O 1 bit } } \
 } "
 }
 

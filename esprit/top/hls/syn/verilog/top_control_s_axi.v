@@ -32,7 +32,7 @@ module top_control_s_axi
     output wire                          RVALID,
     input  wire                          RREADY,
     output wire                          interrupt,
-    output wire [31:0]                   args,
+    output wire [63:0]                   args,
     output wire                          ap_start,
     input  wire                          ap_done,
     input  wire                          ap_ready,
@@ -66,7 +66,9 @@ module top_control_s_axi
 //        bit 31~0 - auto_restart_counter_0 (Read/Write)
 // 0x14 : Data signal of args
 //        bit 31~0 - args[31:0] (Read/Write)
-// 0x18 : reserved
+// 0x18 : Data signal of args
+//        bit 31~0 - args[63:32] (Read/Write)
+// 0x1c : reserved
 // (SC = Self Clear, COR = Clear on Read, TOW = Toggle on Write, COH = Clear on Handshake)
 
 //------------------------Parameter----------------------
@@ -77,7 +79,8 @@ localparam
     ADDR_ISR                    = 5'h0c,
     ADDR_AUTO_RESTART_COUNTER_0 = 5'h10,
     ADDR_ARGS_DATA_0            = 5'h14,
-    ADDR_ARGS_CTRL              = 5'h18,
+    ADDR_ARGS_DATA_1            = 5'h18,
+    ADDR_ARGS_CTRL              = 5'h1c,
     WRIDLE                      = 2'd0,
     WRDATA                      = 2'd1,
     WRRESP                      = 2'd2,
@@ -119,7 +122,7 @@ localparam
     wire                          infnt_auto_restart;
     reg  [31:0]                   auto_restart_counter = 'b0;
     wire                          auto_restart_enable;
-    reg  [31:0]                   int_args = 'b0;
+    reg  [63:0]                   int_args = 'b0;
 
 //------------------------Instantiation------------------
 
@@ -235,6 +238,9 @@ always @(posedge ACLK) begin
                 end
                 ADDR_ARGS_DATA_0: begin
                     rdata <= int_args[31:0];
+                end
+                ADDR_ARGS_DATA_1: begin
+                    rdata <= int_args[63:32];
                 end
             endcase
         end
@@ -425,6 +431,16 @@ always @(posedge ACLK) begin
     else if (ACLK_EN) begin
         if (w_hs && waddr == ADDR_ARGS_DATA_0)
             int_args[31:0] <= (WDATA[31:0] & wmask) | (int_args[31:0] & ~wmask);
+    end
+end
+
+// int_args[63:32]
+always @(posedge ACLK) begin
+    if (ARESET)
+        int_args[63:32] <= 0;
+    else if (ACLK_EN) begin
+        if (w_hs && waddr == ADDR_ARGS_DATA_1)
+            int_args[63:32] <= (WDATA[31:0] & wmask) | (int_args[63:32] & ~wmask);
     end
 end
 

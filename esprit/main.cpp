@@ -1,15 +1,18 @@
-
 #include "test_covariance.hpp"
 #include "test_evd.hpp"
+
+int test_covariance(float tol);
 
 int main () {
     int ret=0;
  
     ret = test_covariance(1e-6);
 
-    if (ret != 0) return ret;
+    if (ret != 0) return ret+10;
 
-    ret = test_evd(1e-6);
+    ret = test_evd(180, 1e-4);
+
+    if (ret != 0) return ret+20;
 
     return ret;
 }

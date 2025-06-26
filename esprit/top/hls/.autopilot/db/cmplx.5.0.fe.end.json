@@ -1,8 +1,8 @@
 {
     "1": {
-        "name": "welford_covariance<4>_Pipeline_5",
-        "file": "top.cpp",
-        "fileloc": "19",
+        "name": "welford_covariance_Pipeline_5",
+        "file": "welford_covariance.cpp",
+        "fileloc": "9",
         "instructions": "16",
         "total_instructions": "16",
         "calls": "",
@@ -18,9 +18,9 @@
         }
     },
     "2": {
-        "name": "welford_covariance<4>_Pipeline_2",
-        "file": "top.cpp",
-        "fileloc": "19",
+        "name": "welford_covariance_Pipeline_4",
+        "file": "welford_covariance.cpp",
+        "fileloc": "8",
         "instructions": "16",
         "total_instructions": "16",
         "calls": "",
@@ -36,9 +36,63 @@
         }
     },
     "3": {
-        "name": "welford_covariance<4>_Pipeline_update_mean",
-        "file": "top.cpp",
-        "fileloc": "19",
+        "name": "qrf_mm<x_complex<float> >",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/Vitis_Libraries\/solver\/L1\/include\/hw\\qrf.hpp",
+        "fileloc": "132",
+        "instructions": "45",
+        "total_instructions": "45",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "4": {
+        "name": "welford_covariance_Pipeline_1",
+        "file": "welford_covariance.cpp",
+        "fileloc": "6",
+        "instructions": "16",
+        "total_instructions": "16",
+        "calls": "",
+        "basicblocks": "3",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "4"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "5": {
+        "name": "operator+",
+        "file": "C:\/Xilinx\/Vitis_HLS\/2024.1\/common\/technology\/autopilot\\hls_x_complex.h",
+        "fileloc": "204",
+        "instructions": "9",
+        "total_instructions": "9",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "6": {
+        "name": "qr_iteration_Pipeline_VITIS_LOOP_24_1_VITIS_LOOP_25_2",
+        "file": "qr_iteration.cpp",
+        "fileloc": "24",
+        "instructions": "17",
+        "total_instructions": "17",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "7": {
+        "name": "welford_covariance_Pipeline_update_mean",
+        "file": "welford_covariance.cpp",
+        "fileloc": "29",
         "instructions": "22",
         "total_instructions": "22",
         "calls": "",
@@ -53,16 +107,43 @@
             "L": "1"
         }
     },
-    "4": {
-        "name": "welford_covariance<4>_Pipeline_output_row_output_col",
-        "file": "top.cpp",
-        "fileloc": "19",
-        "instructions": "43",
-        "total_instructions": "43",
+    "8": {
+        "name": "welford_covariance_Pipeline_2",
+        "file": "welford_covariance.cpp",
+        "fileloc": "7",
+        "instructions": "16",
+        "total_instructions": "16",
         "calls": "",
-        "basicblocks": "4",
+        "basicblocks": "3",
         "loads": {
-            "L": "5"
+            "L": "1"
+        },
+        "stores": {
+            "L": "4"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "9": {
+        "name": "qr_iteration",
+        "file": "qr_iteration.cpp",
+        "fileloc": "15",
+        "instructions": "12",
+        "total_instructions": "8917",
+        "calls": "6 12 10",
+        "basicblocks": "1"
+    },
+    "10": {
+        "name": "qr_iteration_Pipeline_VITIS_LOOP_42_4_VITIS_LOOP_43_5",
+        "file": "qr_iteration.cpp",
+        "fileloc": "42",
+        "instructions": "33",
+        "total_instructions": "33",
+        "calls": "",
+        "basicblocks": "6",
+        "loads": {
+            "L": "3"
         },
         "stores": {
             "L": "6"
@@ -71,109 +152,10 @@
             "L": "1"
         }
     },
-    "5": {
-        "name": "welford_covariance<4>",
-        "file": "top.cpp",
-        "fileloc": "19",
-        "instructions": "63",
-        "total_instructions": "340",
-        "calls": "9 2 10 8 1 11 7 6 3 4",
-        "basicblocks": "6",
-        "loads": {
-            "L": "2"
-        },
-        "stores": {
-            "L": "12"
-        },
-        "loops": {
-            "L": "2"
-        }
-    },
-    "6": {
-        "name": "welford_covariance<4>_Pipeline_update_variance_row_update_variance_col",
-        "file": "top.cpp",
-        "fileloc": "19",
-        "instructions": "73",
-        "total_instructions": "73",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "13"
-        },
-        "stores": {
-            "L": "8"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "7": {
-        "name": "welford_covariance<4>_Pipeline_calc_mean_next",
-        "file": "top.cpp",
-        "fileloc": "19",
-        "instructions": "33",
-        "total_instructions": "33",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "5"
-        },
-        "stores": {
-            "L": "4"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "8": {
-        "name": "welford_covariance<4>_Pipeline_4",
-        "file": "top.cpp",
-        "fileloc": "19",
-        "instructions": "16",
-        "total_instructions": "16",
-        "calls": "",
-        "basicblocks": "3",
-        "loads": {
-            "L": "1"
-        },
-        "stores": {
-            "L": "4"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "0": {
-        "name": "top",
-        "file": "top.cpp",
-        "fileloc": "12",
-        "instructions": "13",
-        "total_instructions": "353",
-        "calls": "5",
-        "basicblocks": "1"
-    },
-    "9": {
-        "name": "welford_covariance<4>_Pipeline_1",
-        "file": "top.cpp",
-        "fileloc": "19",
-        "instructions": "16",
-        "total_instructions": "16",
-        "calls": "",
-        "basicblocks": "3",
-        "loads": {
-            "L": "1"
-        },
-        "stores": {
-            "L": "4"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "10": {
-        "name": "welford_covariance<4>_Pipeline_3",
-        "file": "top.cpp",
-        "fileloc": "19",
+    "11": {
+        "name": "welford_covariance_Pipeline_3",
+        "file": "welford_covariance.cpp",
+        "fileloc": "7",
         "instructions": "18",
         "total_instructions": "18",
         "calls": "",
@@ -188,10 +170,76 @@
             "L": "1"
         }
     },
-    "11": {
-        "name": "welford_covariance<4>_Pipeline_read_data_vector",
-        "file": "top.cpp",
-        "fileloc": "19",
+    "12": {
+        "name": "qr_iteration_Pipeline_VITIS_LOOP_31_3",
+        "file": "qr_iteration.cpp",
+        "fileloc": "31",
+        "instructions": "22",
+        "total_instructions": "8855",
+        "calls": "24 13",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "13": {
+        "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float>, xf::solver::matrixMultiplyTraits<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float> > >",
+        "file": "matrix_multiply.hpp",
+        "fileloc": "652",
+        "instructions": "393",
+        "total_instructions": "2474",
+        "calls": "16",
+        "basicblocks": "1",
+        "stores": {
+            "L": "64"
+        }
+    },
+    "14": {
+        "name": "welford_covariance_Pipeline_update_variance_row_update_variance_col",
+        "file": "welford_covariance.cpp",
+        "fileloc": "22",
+        "instructions": "73",
+        "total_instructions": "73",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "13"
+        },
+        "stores": {
+            "L": "8"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "15": {
+        "name": "qrf_givens<float>",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/Vitis_Libraries\/solver\/L1\/include\/hw\\qrf.hpp",
+        "fileloc": "365",
+        "instructions": "212",
+        "total_instructions": "212",
+        "calls": "",
+        "basicblocks": "13"
+    },
+    "16": {
+        "name": "matrixMultiplyAlt2",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/Vitis_Libraries\/solver\/L1\/include\/hw\\matrix_multiply.hpp",
+        "fileloc": "345",
+        "instructions": "465",
+        "total_instructions": "2081",
+        "calls": "22 22 19 22 19 22 19 22 19 22 19 19 19 19 22 19 19 19 19 22 19 19 19 19 22 22 19 5 22 19 5 22 19 5 22 19 5 22 19 5 19 5 19 5 19 5 22 19 5 19 5 19 5 19 5 22 19 5 19 5 19 5 19 5 22 22 19 5 22 19 5 22 19 5 22 19 5 22 19 5 19 5 19 5 19 5 22 19 5 19 5 19 5 19 5 22 19 5 19 5 19 5 19 5 22 22 19 5 22 19 5 22 19 5 22 19 5 22 19 5 19 5 19 5 19 5 22 19 5 19 5 19 5 19 5 22 19 5 19 5 19 5 19 5",
+        "basicblocks": "1"
+    },
+    "17": {
+        "name": "welford_covariance_Pipeline_read_data_vector",
+        "file": "welford_covariance.cpp",
+        "fileloc": "12",
         "instructions": "24",
         "total_instructions": "24",
         "calls": "",
@@ -204,6 +252,114 @@
         },
         "loops": {
             "L": "1"
+        }
+    },
+    "18": {
+        "name": "welford_covariance",
+        "file": "welford_covariance.cpp",
+        "fileloc": "5",
+        "instructions": "61",
+        "total_instructions": "337",
+        "calls": "4 8 11 2 1 20 17 21 14 7",
+        "basicblocks": "6",
+        "loads": {
+            "L": "2"
+        },
+        "stores": {
+            "L": "12"
+        },
+        "loops": {
+            "L": "2"
+        }
+    },
+    "19": {
+        "name": "operator*",
+        "file": "C:\/Xilinx\/Vitis_HLS\/2024.1\/common\/technology\/autopilot\\hls_x_complex.h",
+        "fileloc": "121",
+        "instructions": "13",
+        "total_instructions": "13",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "0": {
+        "name": "top",
+        "file": "top.cpp",
+        "fileloc": "6",
+        "instructions": "17",
+        "total_instructions": "9271",
+        "calls": "18 9",
+        "basicblocks": "1"
+    },
+    "20": {
+        "name": "welford_covariance_Pipeline_output_row_output_col",
+        "file": "welford_covariance.cpp",
+        "fileloc": "35",
+        "instructions": "42",
+        "total_instructions": "42",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "5"
+        },
+        "stores": {
+            "L": "6"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "21": {
+        "name": "welford_covariance_Pipeline_calc_mean_next",
+        "file": "welford_covariance.cpp",
+        "fileloc": "17",
+        "instructions": "33",
+        "total_instructions": "33",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "5"
+        },
+        "stores": {
+            "L": "4"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "22": {
+        "name": "GetMatrixElement<NoTranspose, 4, 4, x_complex<float> >",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/Vitis_Libraries\/solver\/L1\/include\/hw\/utils\/x_matrix_utils.hpp",
+        "fileloc": "70",
+        "instructions": "11",
+        "total_instructions": "11",
+        "calls": "",
+        "basicblocks": "1",
+        "loads": {
+            "L": "2"
+        }
+    },
+    "23": {
+        "name": "qrf_mm_or_mag<x_complex<float> >",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/Vitis_Libraries\/solver\/L1\/include\/hw\\qrf.hpp",
+        "fileloc": "142",
+        "instructions": "57",
+        "total_instructions": "57",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "24": {
+        "name": "qrf_alt<false, 4, 4, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >",
+        "file": "qrf.hpp",
+        "fileloc": "702",
+        "instructions": "2019",
+        "total_instructions": "6359",
+        "calls": "15 15 23 23 23 23 3 3 3 3 23 23 23 23 3 3 3 3 15 15 23 23 23 23 3 3 3 3 23 23 23 23 3 3 3 3 15 23 23 23 23 3 3 3 3 15 23 23 23 23 3 3 3 3 15 23 23 23 23 3 3 3 3",
+        "basicblocks": "1",
+        "loads": {
+            "L": "308"
+        },
+        "stores": {
+            "L": "288"
         }
     }
 }

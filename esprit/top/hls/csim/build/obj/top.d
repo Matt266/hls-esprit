@@ -1,4 +1,4 @@
-obj/top.o: ../../../../top.cpp ../../../../welford_covariance.hpp \
+obj/top.o: ../../../../top.cpp ../../../../top.hpp \
   C:/Xilinx/Vitis_HLS/2024.1/include/hls_stream.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h \
@@ -18,4 +18,5 @@ obj/top.o: ../../../../top.cpp ../../../../welford_covariance.hpp \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_special.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_ref.h \
-  C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_special.h
+  C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_special.h \
+  ../../../../welford_covariance.hpp ../../../../qr_iteration.hpp

@@ -62,10 +62,11 @@ function welford_covariance(X; assume_zero_mean = false)
     return R/M
 end
 
-P = [1 0.5 0.2
-     0.5 1.3 0.5
-     0.2 0.5 1.0]
-N = size(P, 1)
+P = [1.0 0.5 0.2 0.1
+     0.5 1.3 0.5 0.2
+     0.2 0.5 1.0 0.5
+     0.1 0.2 0.5 1.4]
+N = 4
 M = Int(500)
 s = ComplexF32.(unconditional_signals(P, M, norm=false))
 Rss = welford_covariance(s)
@@ -74,19 +75,19 @@ fmt =
 raw"#ifndef __TEST_COVARIANCE_DATA_HPP__
 #define __TEST_COVARIANCE_DATA_HPP__
 
-constexpr int N = {:d};
+#include \"top.hpp\"
+
 constexpr int M = {:d};
 
 constexpr float X_real[N][M] = {:s};
 constexpr float X_imag[N][M] = {:s};
 
-constexpr float R_real[N][N] = {:s};
-constexpr float R_imag[N][N] = {:s};
+constexpr float R_real[N][M] = {:s};
+constexpr float R_imag[N][M] = {:s};
 
 #endif //__TEST_COVARIANCE_DATA_HPP__"
 
 content = format(fmt, 
-    N,
     M,
     wrap_long_line(format_cpp_array(real.(s))),
     wrap_long_line(format_cpp_array(imag.(s))),
@@ -121,14 +122,14 @@ function generate_evd_test_matrix(size, range)
     return A, vals
 end
 
-N = 5
+N = 4
 A, Avals = generate_evd_test_matrix(N, [-10 10])
 
 fmt = 
 raw"#ifndef __TEST_EVD_DATA_HPP__
 #define __TEST_EVD_DATA_HPP__
 
-constexpr int N = {:d};
+#include \"top.hpp\"
 
 constexpr float A_real[N][N] = {:s};
 constexpr float A_imag[N][N] = {:s};
@@ -139,7 +140,6 @@ constexpr float Avals_imag[N] = {:s};
 #endif //__TEST_EVD_DATA_HPP__"
 
 content = format(fmt, 
-    N,
     wrap_long_line(format_cpp_array(real.(A))),
     wrap_long_line(format_cpp_array(imag.(A))),
     wrap_long_line(format_cpp_array(real.(Avals))),

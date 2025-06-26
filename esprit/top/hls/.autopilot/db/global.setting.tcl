@@ -42,15 +42,15 @@ set SCTraceFileName mytrace
 set SCTraceFileFormat vcd
 set SCTraceOption all
 set TargetInfo xczu48dr:-ffvg1517:-2-e
-set SourceFiles {sc {} c ../../top.cpp}
-set SourceFlags {sc {} c -IC:/Users/matt/.Xilinx/Vitis/2024.1/vitis_libraries/solver/L1/include/hw}
+set SourceFiles {sc {} c {../../welford_covariance.cpp ../../qr_iteration.cpp ../../top.cpp}}
+set SourceFlags {sc {} c {-IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw}}
 set DirectiveFile {}
-set TBFiles {verilog {../../test_covariance.hpp ../../test_covariance.cpp ../../test_covariance_data.hpp ../../main.cpp} bc {../../test_covariance.hpp ../../test_covariance.cpp ../../test_covariance_data.hpp ../../main.cpp} sc {../../test_covariance.hpp ../../test_covariance.cpp ../../test_covariance_data.hpp ../../main.cpp} vhdl {../../test_covariance.hpp ../../test_covariance.cpp ../../test_covariance_data.hpp ../../main.cpp} c {} cas {../../test_covariance.hpp ../../test_covariance.cpp ../../test_covariance_data.hpp ../../main.cpp}}
+set TBFiles {verilog {../../test_covariance.hpp ../../test_covariance.cpp ../../test_evd.cpp ../../test_evd.hpp ../../main.cpp ../../test_evd_data.hpp ../../test_covariance_data.hpp} bc {../../test_covariance.hpp ../../test_covariance.cpp ../../test_evd.cpp ../../test_evd.hpp ../../main.cpp ../../test_evd_data.hpp ../../test_covariance_data.hpp} vhdl {../../test_covariance.hpp ../../test_covariance.cpp ../../test_evd.cpp ../../test_evd.hpp ../../main.cpp ../../test_evd_data.hpp ../../test_covariance_data.hpp} sc {../../test_covariance.hpp ../../test_covariance.cpp ../../test_evd.cpp ../../test_evd.hpp ../../main.cpp ../../test_evd_data.hpp ../../test_covariance_data.hpp} cas {../../test_covariance.hpp ../../test_covariance.cpp ../../test_evd.cpp ../../test_evd.hpp ../../main.cpp ../../test_evd_data.hpp ../../test_covariance_data.hpp} c {}}
 set SpecLanguage C
 set TVInFiles {bc {} c {} sc {} cas {} vhdl {} verilog {}}
 set TVOutFiles {bc {} c {} sc {} cas {} vhdl {} verilog {}}
-set TBTops {verilog {} bc {} sc {} vhdl {} c {} cas {}}
-set TBInstNames {verilog {} bc {} sc {} vhdl {} c {} cas {}}
+set TBTops {verilog {} bc {} vhdl {} sc {} cas {} c {}}
+set TBInstNames {verilog {} bc {} vhdl {} sc {} cas {} c {}}
 set XDCFiles {}
 set ExtraGlobalOptions {"area_timing" 1 "clock_gate" 1 "impl_flow" map "power_gate" 0}
 set TBTVFileNotFound {}

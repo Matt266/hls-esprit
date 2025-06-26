@@ -9,10 +9,10 @@
 <ENTRY>
 {
  "type": "ET_CmdStep",
- "dateTimestamp": "06/24/25 14:17:02",
- "timestampMillis": "2715733231",
+ "dateTimestamp": "06/26/25 16:00:46",
+ "timestampMillis": "2894756658",
  "buildStep": {
-  "cmdId": "824c3e8a-7c10-4ab2-b642-8b365d73f39d",
+  "cmdId": "eaf31a7d-883f-4e20-a491-35c15c4961ce",
   "name": "v++",
   "logFile": "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\logs\\top.steps.log",
   "commandLine": "C:/Xilinx/Vitis/2024.1/bin/unwrapped/win64.o/v++.exe  -c --mode hls --config C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\hls_config.cfg --work_dir top ",
@@ -28,7 +28,7 @@
   "iniFiles": [
    {
     "path": "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\hls_config.cfg",
-    "content": "part=xczu48dr-ffvg1517-2-e\n\n[hls]\nflow_target=vivado\npackage.output.format=ip_catalog\npackage.output.syn=false\nsyn.top=top\nsyn.cflags=-IC:\\Users\\matt\\.Xilinx\\Vitis\\2024.1\\vitis_libraries\\solver\\L1\\include\\hw\nclock=50MHz\nsyn.interface.s_axilite_auto_restart_counter=1\nsyn.interface.s_axilite_sw_reset=1\nsyn.debug.enable=0\ncsim.clean=1\ntb.file=main.cpp\ntb.file=test_covariance_data.hpp\ntb.file=test_covariance.cpp\ntb.file=test_covariance.hpp\nsyn.file=top.cpp\nsyn.file=welford_covariance.hpp\ncsim.code_analyzer=0\ncosim.rtl=vhdl"
+    "content": "part=xczu48dr-ffvg1517-2-e\n\n[hls]\nflow_target=vivado\npackage.output.format=ip_catalog\npackage.output.syn=false\nsyn.top=top\nclock=50MHz\nsyn.interface.s_axilite_auto_restart_counter=1\nsyn.interface.s_axilite_sw_reset=1\nsyn.debug.enable=0\ncsim.clean=1\ncsim.code_analyzer=0\ncosim.rtl=vhdl\ntb.cflags=-IVitis_Libraries/solver/L1/include/hw\nsyn.cflags=-IVitis_Libraries/solver/L1/include/hw\nsyn.file=welford_covariance.hpp\nsyn.file=qr_iteration.hpp\nsyn.file=top.cpp\nsyn.file=top.hpp\nsyn.file=qr_iteration.cpp\nsyn.file=welford_covariance.cpp\ntb.file=test_covariance_data.hpp\ntb.file=test_evd_data.hpp\ntb.file=main.cpp\ntb.file=test_evd.hpp\ntb.file=test_evd.cpp\ntb.file=test_covariance.cpp\ntb.file=test_covariance.hpp"
    }
   ],
   "cwd": "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit"
@@ -38,10 +38,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "06/24/25 14:17:02",
- "timestampMillis": "2715733232",
+ "dateTimestamp": "06/26/25 16:00:46",
+ "timestampMillis": "2894756659",
  "status": {
-  "cmdId": "824c3e8a-7c10-4ab2-b642-8b365d73f39d",
+  "cmdId": "eaf31a7d-883f-4e20-a491-35c15c4961ce",
   "state": "CS_RUNNING"
  }
 }
@@ -49,8 +49,8 @@
 <ENTRY>
 {
  "type": "ET_FlowMetaData",
- "dateTimestamp": "06/24/25 14:17:08",
- "timestampMillis": "2715739358",
+ "dateTimestamp": "06/26/25 16:00:53",
+ "timestampMillis": "2894764121",
  "buildSummary": {
   "hardwarePlatform": "",
   "hardwareDsa": "",
@@ -69,8 +69,12 @@
      "uuid": ""
     },
     "sources": [
+     "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\welford_covariance.hpp",
+     "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\qr_iteration.hpp",
      "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top.cpp",
-     "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\welford_covariance.hpp"
+     "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top.hpp",
+     "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\qr_iteration.cpp",
+     "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\welford_covariance.cpp"
     ],
     "psSources": [],
     "cuNames": [],
@@ -86,10 +90,10 @@
 <ENTRY>
 {
  "type": "ET_SubCmdStep",
- "dateTimestamp": "06/24/25 14:17:08",
- "timestampMillis": "2715739361",
+ "dateTimestamp": "06/26/25 16:00:53",
+ "timestampMillis": "2894764124",
  "buildStep": {
-  "cmdId": "f621dcf9-c3f0-469f-bdd8-d369bbafed23",
+  "cmdId": "739c67cc-0dc0-40fa-a2a8-f02b9ecd836a",
   "name": "csynth_design",
   "logFile": "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls\\hls.log",
   "commandLine": "csynth_design",
@@ -102,10 +106,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "06/24/25 14:17:08",
- "timestampMillis": "2715739361",
+ "dateTimestamp": "06/26/25 16:00:53",
+ "timestampMillis": "2894764125",
  "status": {
-  "cmdId": "f621dcf9-c3f0-469f-bdd8-d369bbafed23",
+  "cmdId": "739c67cc-0dc0-40fa-a2a8-f02b9ecd836a",
   "state": "CS_RUNNING"
  }
 }
@@ -113,8 +117,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "06/24/25 14:17:08",
- "timestampMillis": "2715739362",
+ "dateTimestamp": "06/26/25 16:00:53",
+ "timestampMillis": "2894764125",
  "report": {
   "path": "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls\\hls_data.json",
   "name": "",
@@ -127,8 +131,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "06/24/25 14:17:08",
- "timestampMillis": "2715739363",
+ "dateTimestamp": "06/26/25 16:00:53",
+ "timestampMillis": "2894764126",
  "report": {
   "path": "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls\\syn\\report\\csynth.rpt",
   "name": "",
@@ -141,8 +145,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "06/24/25 14:17:08",
- "timestampMillis": "2715739363",
+ "dateTimestamp": "06/26/25 16:00:53",
+ "timestampMillis": "2894764127",
  "report": {
   "path": "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls\\syn\\report\\csynth.xml",
   "name": "",
@@ -155,8 +159,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "06/24/25 14:17:42",
- "timestampMillis": "2715773171",
+ "dateTimestamp": "06/26/25 16:10:19",
+ "timestampMillis": "2895330058",
  "report": {
   "path": "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls",
   "name": "",
@@ -169,8 +173,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "06/24/25 14:17:42",
- "timestampMillis": "2715773173",
+ "dateTimestamp": "06/26/25 16:10:19",
+ "timestampMillis": "2895330060",
  "report": {
   "path": "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls",
   "name": "",
@@ -183,8 +187,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "06/24/25 14:17:42",
- "timestampMillis": "2715773174",
+ "dateTimestamp": "06/26/25 16:10:19",
+ "timestampMillis": "2895330061",
  "report": {
   "path": "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls",
   "name": "",
@@ -197,10 +201,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "06/24/25 14:17:42",
- "timestampMillis": "2715773175",
+ "dateTimestamp": "06/26/25 16:10:19",
+ "timestampMillis": "2895330062",
  "status": {
-  "cmdId": "f621dcf9-c3f0-469f-bdd8-d369bbafed23",
+  "cmdId": "739c67cc-0dc0-40fa-a2a8-f02b9ecd836a",
   "state": "CS_PASSED"
  }
 }
@@ -208,10 +212,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "06/24/25 14:17:42",
- "timestampMillis": "2715773447",
+ "dateTimestamp": "06/26/25 16:10:20",
+ "timestampMillis": "2895330561",
  "status": {
-  "cmdId": "824c3e8a-7c10-4ab2-b642-8b365d73f39d",
+  "cmdId": "eaf31a7d-883f-4e20-a491-35c15c4961ce",
   "state": "CS_PASSED"
  }
 }
@@ -219,8 +223,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "06/24/25 14:17:42",
- "timestampMillis": "2715773480",
+ "dateTimestamp": "06/26/25 16:10:20",
+ "timestampMillis": "2895330603",
  "report": {
   "path": "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\reports\\v++_compile_top_guidance.html",
   "name": "",
@@ -233,8 +237,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "06/24/25 14:17:42",
- "timestampMillis": "2715773481",
+ "dateTimestamp": "06/26/25 16:10:20",
+ "timestampMillis": "2895330604",
  "report": {
   "path": "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\reports\\.db\\v++_compile_top_guidance.pb3",
   "name": "",

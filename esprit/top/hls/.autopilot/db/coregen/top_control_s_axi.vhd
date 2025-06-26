@@ -35,7 +35,7 @@ port (
     RVALID                :out  STD_LOGIC;
     RREADY                :in   STD_LOGIC;
     interrupt             :out  STD_LOGIC;
-    args                  :out  STD_LOGIC_VECTOR(31 downto 0);
+    args                  :out  STD_LOGIC_VECTOR(63 downto 0);
     ap_start              :out  STD_LOGIC;
     ap_done               :in   STD_LOGIC;
     ap_ready              :in   STD_LOGIC;
@@ -71,7 +71,9 @@ end entity top_control_s_axi;
 --        bit 31~0 - auto_restart_counter_0 (Read/Write)
 -- 0x14 : Data signal of args
 --        bit 31~0 - args[31:0] (Read/Write)
--- 0x18 : reserved
+-- 0x18 : Data signal of args
+--        bit 31~0 - args[63:32] (Read/Write)
+-- 0x1c : reserved
 -- (SC = Self Clear, COR = Clear on Read, TOW = Toggle on Write, COH = Clear on Handshake)
 
 architecture behave of top_control_s_axi is
@@ -85,7 +87,8 @@ architecture behave of top_control_s_axi is
     constant ADDR_ISR                    : INTEGER := 16#0c#;
     constant ADDR_AUTO_RESTART_COUNTER_0 : INTEGER := 16#10#;
     constant ADDR_ARGS_DATA_0            : INTEGER := 16#14#;
-    constant ADDR_ARGS_CTRL              : INTEGER := 16#18#;
+    constant ADDR_ARGS_DATA_1            : INTEGER := 16#18#;
+    constant ADDR_ARGS_CTRL              : INTEGER := 16#1c#;
     constant ADDR_BITS         : INTEGER := 5;
 
     signal waddr               : UNSIGNED(ADDR_BITS-1 downto 0);
@@ -120,7 +123,7 @@ architecture behave of top_control_s_axi is
     signal INFINITE            : UNSIGNED(31 downto 0) := (others => '1');
     signal auto_restart_counter : UNSIGNED(31 downto 0) := (others => '0');
     signal auto_restart_enable : STD_LOGIC;
-    signal int_args            : UNSIGNED(31 downto 0) := (others => '0');
+    signal int_args            : UNSIGNED(63 downto 0) := (others => '0');
 
 
 begin
@@ -254,6 +257,8 @@ begin
                         rdata_data <= RESIZE(int_auto_restart_counter_0, 32);
                     when ADDR_ARGS_DATA_0 =>
                         rdata_data <= RESIZE(int_args(31 downto 0), 32);
+                    when ADDR_ARGS_DATA_1 =>
+                        rdata_data <= RESIZE(int_args(63 downto 32), 32);
                     when others =>
                         NULL;
                     end case;
@@ -494,6 +499,19 @@ begin
             elsif (ACLK_EN = '1') then
                 if (w_hs = '1' and waddr = ADDR_ARGS_DATA_0) then
                     int_args(31 downto 0) <= (UNSIGNED(WDATA(31 downto 0)) and wmask(31 downto 0)) or ((not wmask(31 downto 0)) and int_args(31 downto 0));
+                end if;
+            end if;
+        end if;
+    end process;
+
+    process (ACLK)
+    begin
+        if (ACLK'event and ACLK = '1') then
+            if (ARESET = '1') then
+                int_args(63 downto 32) <= (others => '0');
+            elsif (ACLK_EN = '1') then
+                if (w_hs = '1' and waddr = ADDR_ARGS_DATA_1) then
+                    int_args(63 downto 32) <= (UNSIGNED(WDATA(31 downto 0)) and wmask(31 downto 0)) or ((not wmask(31 downto 0)) and int_args(63 downto 32));
                 end if;
             end if;
         end if;

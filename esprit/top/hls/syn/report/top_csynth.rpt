@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'top'
 ================================================================
-* Date:           Tue Jun 24 14:17:38 2025
+* Date:           Thu Jun 26 16:10:13 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,26 +20,27 @@
     +--------+----------+-----------+------------+
     |  Clock |  Target  | Estimated | Uncertainty|
     +--------+----------+-----------+------------+
-    |ap_clk  |  20.00 ns|  13.640 ns|     5.40 ns|
+    |ap_clk  |  20.00 ns|  14.751 ns|     5.40 ns|
     +--------+----------+-----------+------------+
 
 + Latency: 
     * Summary: 
-    +---------+---------+----------+----------+-----+-----+----------+
-    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline |
-    |   min   |   max   |    min   |    max   | min | max |   Type   |
-    +---------+---------+----------+----------+-----+-----+----------+
-    |        ?|        ?|         ?|         ?|    ?|    ?|  dataflow|
-    +---------+---------+----------+----------+-----+-----+----------+
+    +---------+---------+----------+----------+--------+--------+----------+
+    |  Latency (cycles) |  Latency (absolute) |     Interval    | Pipeline |
+    |   min   |   max   |    min   |    max   |   min  |   max  |   Type   |
+    +---------+---------+----------+----------+--------+--------+----------+
+    |   103195|   103195|  2.064 ms|  2.064 ms|  103183|  103183|  dataflow|
+    +---------+---------+----------+----------+--------+--------+----------+
 
     + Detail: 
         * Instance: 
-        +-------------------------+------------------------+---------+---------+----------+----------+-----+-----+---------+
-        |                         |                        |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
-        |         Instance        |         Module         |   min   |   max   |    min   |    max   | min | max |   Type  |
-        +-------------------------+------------------------+---------+---------+----------+----------+-----+-----+---------+
-        |welford_covariance_4_U0  |welford_covariance_4_s  |        ?|        ?|         ?|         ?|    ?|    ?|       no|
-        +-------------------------+------------------------+---------+---------+----------+----------+-----+-----+---------+
+        +-----------------------+--------------------+---------+---------+----------+----------+--------+--------+---------+
+        |                       |                    |  Latency (cycles) |  Latency (absolute) |     Interval    | Pipeline|
+        |        Instance       |       Module       |   min   |   max   |    min   |    max   |   min  |   max  |   Type  |
+        +-----------------------+--------------------+---------+---------+----------+----------+--------+--------+---------+
+        |welford_covariance_U0  |welford_covariance  |    10858|    10858|  0.217 ms|  0.217 ms|   10858|   10858|       no|
+        |qr_iteration_U0        |qr_iteration        |   103182|   103182|  2.064 ms|  2.064 ms|  103182|  103182|       no|
+        +-----------------------+--------------------+---------+---------+----------+----------+--------+--------+---------+
 
         * Loop: 
         N/A
@@ -54,30 +55,31 @@
 |       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
 +-----------------+---------+------+--------+--------+-----+
 |DSP              |        -|     -|       -|       -|    -|
-|Expression       |        -|     -|       0|       2|    -|
-|FIFO             |        -|     -|       -|       -|    -|
-|Instance         |        0|    28|    3418|    4308|    0|
+|Expression       |        -|     -|       0|       4|    -|
+|FIFO             |        -|     -|      99|      67|    -|
+|Instance         |        0|   518|   63146|   52999|    0|
 |Memory           |        -|     -|       -|       -|    -|
 |Multiplexer      |        -|     -|       -|       -|    -|
 |Register         |        -|     -|       -|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|    28|    3418|    4310|    0|
+|Total            |        0|   518|   63245|   53070|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
-|Utilization (%)  |        0|    ~0|      ~0|       1|    0|
+|Utilization (%)  |        0|    12|       7|      12|    0|
 +-----------------+---------+------+--------+--------+-----+
 
 + Detail: 
     * Instance: 
-    +-------------------------+------------------------+---------+----+------+------+-----+
-    |         Instance        |         Module         | BRAM_18K| DSP|  FF  |  LUT | URAM|
-    +-------------------------+------------------------+---------+----+------+------+-----+
-    |control_s_axi_U          |control_s_axi           |        0|   0|    74|   104|    0|
-    |welford_covariance_4_U0  |welford_covariance_4_s  |        0|  28|  3344|  4204|    0|
-    +-------------------------+------------------------+---------+----+------+------+-----+
-    |Total                    |                        |        0|  28|  3418|  4308|    0|
-    +-------------------------+------------------------+---------+----+------+------+-----+
+    +-----------------------+--------------------+---------+-----+-------+-------+-----+
+    |        Instance       |       Module       | BRAM_18K| DSP |   FF  |  LUT  | URAM|
+    +-----------------------+--------------------+---------+-----+-------+-------+-----+
+    |control_s_axi_U        |control_s_axi       |        0|    0|    106|    168|    0|
+    |qr_iteration_U0        |qr_iteration        |        0|  490|  59742|  48687|    0|
+    |welford_covariance_U0  |welford_covariance  |        0|   28|   3298|   4144|    0|
+    +-----------------------+--------------------+---------+-----+-------+-------+-----+
+    |Total                  |                    |        0|  518|  63146|  52999|    0|
+    +-----------------------+--------------------+---------+-----+-------+-------+-----+
 
     * DSP: 
     N/A
@@ -86,15 +88,22 @@
     N/A
 
     * FIFO: 
-    N/A
+    +---------------+---------+----+----+-----+------+-----+---------+
+    |      Name     | BRAM_18K| FF | LUT| URAM| Depth| Bits| Size:D*B|
+    +---------------+---------+----+----+-----+------+-----+---------+
+    |matrixRStrm_U  |        0|  99|   0|    -|    16|   64|     1024|
+    +---------------+---------+----+----+-----+------+-----+---------+
+    |Total          |        0|  99|   0|    0|    16|   64|     1024|
+    +---------------+---------+----+----+-----+------+-----+---------+
 
     * Expression: 
     +--------------+----------+----+---+----+------------+------------+
     | Variable Name| Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
     +--------------+----------+----+---+----+------------+------------+
+    |ap_idle       |       and|   0|  0|   2|           1|           1|
     |ap_rst_int    |        or|   0|  0|   2|           1|           1|
     +--------------+----------+----+---+----+------------+------------+
-    |Total         |          |   0|  0|   2|           1|           1|
+    |Total         |          |   0|  0|   4|           2|           2|
     +--------------+----------+----+---+----+------------+------------+
 
     * Multiplexer: 
@@ -109,34 +118,34 @@
 == Interface
 ================================================================
 * Summary: 
-+-----------------------+-----+-----+------------+--------------+--------------+
-|       RTL Ports       | Dir | Bits|  Protocol  | Source Object|    C Type    |
-+-----------------------+-----+-----+------------+--------------+--------------+
-|s_axi_control_AWVALID  |   in|    1|       s_axi|       control|       pointer|
-|s_axi_control_AWREADY  |  out|    1|       s_axi|       control|       pointer|
-|s_axi_control_AWADDR   |   in|    5|       s_axi|       control|       pointer|
-|s_axi_control_WVALID   |   in|    1|       s_axi|       control|       pointer|
-|s_axi_control_WREADY   |  out|    1|       s_axi|       control|       pointer|
-|s_axi_control_WDATA    |   in|   32|       s_axi|       control|       pointer|
-|s_axi_control_WSTRB    |   in|    4|       s_axi|       control|       pointer|
-|s_axi_control_ARVALID  |   in|    1|       s_axi|       control|       pointer|
-|s_axi_control_ARREADY  |  out|    1|       s_axi|       control|       pointer|
-|s_axi_control_ARADDR   |   in|    5|       s_axi|       control|       pointer|
-|s_axi_control_RVALID   |  out|    1|       s_axi|       control|       pointer|
-|s_axi_control_RREADY   |   in|    1|       s_axi|       control|       pointer|
-|s_axi_control_RDATA    |  out|   32|       s_axi|       control|       pointer|
-|s_axi_control_RRESP    |  out|    2|       s_axi|       control|       pointer|
-|s_axi_control_BVALID   |  out|    1|       s_axi|       control|       pointer|
-|s_axi_control_BREADY   |   in|    1|       s_axi|       control|       pointer|
-|s_axi_control_BRESP    |  out|    2|       s_axi|       control|       pointer|
-|ap_clk                 |   in|    1|  ap_ctrl_hs|           top|  return value|
-|ap_rst_n               |   in|    1|  ap_ctrl_hs|           top|  return value|
-|interrupt              |  out|    1|  ap_ctrl_hs|           top|  return value|
-|vectorXStrm_dout       |   in|   64|     ap_fifo|   vectorXStrm|       pointer|
-|vectorXStrm_empty_n    |   in|    1|     ap_fifo|   vectorXStrm|       pointer|
-|vectorXStrm_read       |  out|    1|     ap_fifo|   vectorXStrm|       pointer|
-|matrixRStrm_din        |  out|   64|     ap_fifo|   matrixRStrm|       pointer|
-|matrixRStrm_full_n     |   in|    1|     ap_fifo|   matrixRStrm|       pointer|
-|matrixRStrm_write      |  out|    1|     ap_fifo|   matrixRStrm|       pointer|
-+-----------------------+-----+-----+------------+--------------+--------------+
++--------------------------+-----+-----+------------+-------------------+--------------+
+|         RTL Ports        | Dir | Bits|  Protocol  |   Source Object   |    C Type    |
++--------------------------+-----+-----+------------+-------------------+--------------+
+|s_axi_control_AWVALID     |   in|    1|       s_axi|            control|       pointer|
+|s_axi_control_AWREADY     |  out|    1|       s_axi|            control|       pointer|
+|s_axi_control_AWADDR      |   in|    5|       s_axi|            control|       pointer|
+|s_axi_control_WVALID      |   in|    1|       s_axi|            control|       pointer|
+|s_axi_control_WREADY      |  out|    1|       s_axi|            control|       pointer|
+|s_axi_control_WDATA       |   in|   32|       s_axi|            control|       pointer|
+|s_axi_control_WSTRB       |   in|    4|       s_axi|            control|       pointer|
+|s_axi_control_ARVALID     |   in|    1|       s_axi|            control|       pointer|
+|s_axi_control_ARREADY     |  out|    1|       s_axi|            control|       pointer|
+|s_axi_control_ARADDR      |   in|    5|       s_axi|            control|       pointer|
+|s_axi_control_RVALID      |  out|    1|       s_axi|            control|       pointer|
+|s_axi_control_RREADY      |   in|    1|       s_axi|            control|       pointer|
+|s_axi_control_RDATA       |  out|   32|       s_axi|            control|       pointer|
+|s_axi_control_RRESP       |  out|    2|       s_axi|            control|       pointer|
+|s_axi_control_BVALID      |  out|    1|       s_axi|            control|       pointer|
+|s_axi_control_BREADY      |   in|    1|       s_axi|            control|       pointer|
+|s_axi_control_BRESP       |  out|    2|       s_axi|            control|       pointer|
+|ap_clk                    |   in|    1|  ap_ctrl_hs|                top|  return value|
+|ap_rst_n                  |   in|    1|  ap_ctrl_hs|                top|  return value|
+|interrupt                 |  out|    1|  ap_ctrl_hs|                top|  return value|
+|vectorXStrm_dout          |   in|   64|     ap_fifo|        vectorXStrm|       pointer|
+|vectorXStrm_empty_n       |   in|    1|     ap_fifo|        vectorXStrm|       pointer|
+|vectorXStrm_read          |  out|    1|     ap_fifo|        vectorXStrm|       pointer|
+|vectorEigvalsStrm_din     |  out|   64|     ap_fifo|  vectorEigvalsStrm|       pointer|
+|vectorEigvalsStrm_full_n  |   in|    1|     ap_fifo|  vectorEigvalsStrm|       pointer|
+|vectorEigvalsStrm_write   |  out|    1|     ap_fifo|  vectorEigvalsStrm|       pointer|
++--------------------------+-----+-----+------------+-------------------+--------------+
 
