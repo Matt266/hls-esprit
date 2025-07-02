@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_s'
 ================================================================
-* Date:           Wed Jul  2 12:17:17 2025
+* Date:           Wed Jul  2 16:12:30 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -81,13 +81,13 @@ IsGatedGlobalClock: 0
 * FSM state operations: 
 
 State 1 <SV = 0> <Delay = 0.00>
-ST_1 : Operation 3 [2/2] (0.00ns)   --->   "%call_ln876 = call void @qrf_alt<false, 4, 4, my_qrf_traits<4>, x_complex<float>, x_complex<float> >, i64 %matrixTinStrm, i64 %matrixQStrm, i64 %matrixRStrm, i2 %CONFIG_BATCH_CNTS, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:876]   --->   Operation 3 'call' 'call_ln876' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_1 : Operation 3 [2/2] (0.00ns)   --->   "%call_ln876 = call void @qrf_alt<false, 4, 4, my_qrf_traits<4>, x_complex<float>, x_complex<float> >, i64 %matrixTinStrm, i64 %matrixQStrm1, i64 %matrixRStrm, i2 %CONFIG_BATCH_CNTS, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:876]   --->   Operation 3 'call' 'call_ln876' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 2 <SV = 1> <Delay = 0.67>
-ST_2 : Operation 4 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 4 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 5 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 5 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 6 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 6 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 7 [1/2] (0.67ns)   --->   "%call_ln876 = call void @qrf_alt<false, 4, 4, my_qrf_traits<4>, x_complex<float>, x_complex<float> >, i64 %matrixTinStrm, i64 %matrixQStrm, i64 %matrixRStrm, i2 %CONFIG_BATCH_CNTS, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:876]   --->   Operation 7 'call' 'call_ln876' <Predicate = true> <Delay = 0.67> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_2 : Operation 4 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 4 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 5 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm1, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 5 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 6 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 6 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 7 [1/2] (0.67ns)   --->   "%call_ln876 = call void @qrf_alt<false, 4, 4, my_qrf_traits<4>, x_complex<float>, x_complex<float> >, i64 %matrixTinStrm, i64 %matrixQStrm1, i64 %matrixRStrm, i2 %CONFIG_BATCH_CNTS, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:876]   --->   Operation 7 'call' 'call_ln876' <Predicate = true> <Delay = 0.67> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 ST_2 : Operation 8 [1/1] (0.00ns)   --->   "%ret_ln884 = ret" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:884]   --->   Operation 8 'ret' 'ret_ln884' <Predicate = true> <Delay = 0.00>
 
 
@@ -103,7 +103,7 @@ STG Binding:
 - Is top level: 0
 Port [ Return ] is wired: 1; IO mode=ap_ctrl_hs:ce=0
 Port [ matrixTinStrm]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
-Port [ matrixQStrm]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+Port [ matrixQStrm1]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
 Port [ matrixRStrm]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
 Port [ CONFIG_BATCH_CNTS]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
 Port [ void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
@@ -134,12 +134,12 @@ ret_ln884         (ret          ) [ 000]
 </bind>
 </comp>
 
-<comp id="2" class="1000" name="matrixQStrm">
+<comp id="2" class="1000" name="matrixQStrm1">
 <pin_list>
 <pin id="3" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="matrixQStrm"/></StgValue>
+<StgValue><ssdm name="matrixQStrm1"/></StgValue>
 </bind>
 </comp>
 
@@ -215,7 +215,7 @@ ret_ln884         (ret          ) [ 000]
 <pin id="19" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_23"/></StgValue>
+<StgValue><ssdm name="empty_22"/></StgValue>
 </bind>
 </comp>
 
@@ -233,7 +233,7 @@ ret_ln884         (ret          ) [ 000]
 <pin id="23" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_6"/></StgValue>
+<StgValue><ssdm name="empty_15"/></StgValue>
 </bind>
 </comp>
 
@@ -290,7 +290,7 @@ ret_ln884         (ret          ) [ 000]
 
 * FSMD analyzer results:
   - Output states:
-	Port: matrixQStrm | {1 2 }
+	Port: matrixQStrm1 | {1 2 }
 	Port: matrixRStrm | {1 2 }
  - Input state : 
 	Port: qrf<false, 4, 4, x_complex<float>, x_complex<float>, my_qrf_traits<4> > : matrixTinStrm | {1 2 }

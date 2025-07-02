@@ -23,11 +23,11 @@ port (
     matrixTinStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
     matrixTinStrm_empty_n : IN STD_LOGIC;
     matrixTinStrm_read : OUT STD_LOGIC;
-    matrixQStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
-    matrixQStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
-    matrixQStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
-    matrixQStrm_full_n : IN STD_LOGIC;
-    matrixQStrm_write : OUT STD_LOGIC;
+    matrixQStrm1_din : OUT STD_LOGIC_VECTOR (63 downto 0);
+    matrixQStrm1_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
+    matrixQStrm1_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
+    matrixQStrm1_full_n : IN STD_LOGIC;
+    matrixQStrm1_write : OUT STD_LOGIC;
     matrixRStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
     matrixRStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
     matrixRStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
@@ -62,8 +62,8 @@ attribute shreg_extract : string;
     signal grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_ap_idle : STD_LOGIC;
     signal grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_ap_ready : STD_LOGIC;
     signal grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_matrixTinStrm_read : STD_LOGIC;
-    signal grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_matrixQStrm_din : STD_LOGIC_VECTOR (63 downto 0);
-    signal grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_matrixQStrm_write : STD_LOGIC;
+    signal grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_matrixQStrm1_din : STD_LOGIC_VECTOR (63 downto 0);
+    signal grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_matrixQStrm1_write : STD_LOGIC;
     signal grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_matrixRStrm_din : STD_LOGIC_VECTOR (63 downto 0);
     signal grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_matrixRStrm_write : STD_LOGIC;
     signal grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_ap_start_reg : STD_LOGIC := '0';
@@ -87,11 +87,11 @@ attribute shreg_extract : string;
         matrixTinStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
         matrixTinStrm_empty_n : IN STD_LOGIC;
         matrixTinStrm_read : OUT STD_LOGIC;
-        matrixQStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
-        matrixQStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
-        matrixQStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
-        matrixQStrm_full_n : IN STD_LOGIC;
-        matrixQStrm_write : OUT STD_LOGIC;
+        matrixQStrm1_din : OUT STD_LOGIC_VECTOR (63 downto 0);
+        matrixQStrm1_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
+        matrixQStrm1_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
+        matrixQStrm1_full_n : IN STD_LOGIC;
+        matrixQStrm1_write : OUT STD_LOGIC;
         matrixRStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
         matrixRStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
         matrixRStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
@@ -113,11 +113,11 @@ begin
         matrixTinStrm_dout => matrixTinStrm_dout,
         matrixTinStrm_empty_n => matrixTinStrm_empty_n,
         matrixTinStrm_read => grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_matrixTinStrm_read,
-        matrixQStrm_din => grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_matrixQStrm_din,
-        matrixQStrm_num_data_valid => ap_const_lv5_0,
-        matrixQStrm_fifo_cap => ap_const_lv5_0,
-        matrixQStrm_full_n => matrixQStrm_full_n,
-        matrixQStrm_write => grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_matrixQStrm_write,
+        matrixQStrm1_din => grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_matrixQStrm1_din,
+        matrixQStrm1_num_data_valid => ap_const_lv5_0,
+        matrixQStrm1_fifo_cap => ap_const_lv5_0,
+        matrixQStrm1_full_n => matrixQStrm1_full_n,
+        matrixQStrm1_write => grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_matrixQStrm1_write,
         matrixRStrm_din => grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_matrixRStrm_din,
         matrixRStrm_num_data_valid => ap_const_lv5_0,
         matrixRStrm_fifo_cap => ap_const_lv5_0,
@@ -273,14 +273,14 @@ begin
         end if; 
     end process;
 
-    matrixQStrm_din <= grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_matrixQStrm_din;
+    matrixQStrm1_din <= grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_matrixQStrm1_din;
 
-    matrixQStrm_write_assign_proc : process(grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_matrixQStrm_write, ap_CS_fsm_state2)
+    matrixQStrm1_write_assign_proc : process(grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_matrixQStrm1_write, ap_CS_fsm_state2)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state2)) then 
-            matrixQStrm_write <= grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_matrixQStrm_write;
+            matrixQStrm1_write <= grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_matrixQStrm1_write;
         else 
-            matrixQStrm_write <= ap_const_logic_0;
+            matrixQStrm1_write <= ap_const_logic_0;
         end if; 
     end process;
 

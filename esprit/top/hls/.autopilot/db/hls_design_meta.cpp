@@ -26,5 +26,8 @@ const Port_Property HLS_Design_Meta::port_props[]={
 	Port_Property("vectorEigvalsStrm_din", 64, hls_out, 3, "ap_fifo", "fifo_data_in", 1),
 	Port_Property("vectorEigvalsStrm_full_n", 1, hls_in, 3, "ap_fifo", "fifo_status", 1),
 	Port_Property("vectorEigvalsStrm_write", 1, hls_out, 3, "ap_fifo", "fifo_port_we", 1),
+	Port_Property("matrixEigvecsStrm_din", 64, hls_out, 4, "ap_fifo", "fifo_data_in", 1),
+	Port_Property("matrixEigvecsStrm_full_n", 1, hls_in, 4, "ap_fifo", "fifo_status", 1),
+	Port_Property("matrixEigvecsStrm_write", 1, hls_out, 4, "ap_fifo", "fifo_port_we", 1),
 };
 const char* HLS_Design_Meta::dut_name = "top";

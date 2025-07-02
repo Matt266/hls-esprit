@@ -70,7 +70,7 @@ newFuncRoot:2 %r_read = read i2 @_ssdm_op_Read.ap_auto.i2, i2 %r
 
 <Node id="12" bw="4" op_0_bw="4" op_1_bw="4">
 <![CDATA[
-newFuncRoot:3 %tmp_1 = read i4 @_ssdm_op_Read.ap_auto.i4, i4 %empty_24
+newFuncRoot:3 %tmp_1 = read i4 @_ssdm_op_Read.ap_auto.i4, i4 %empty_25
 
 ]]></Node>
 <StgValue><ssdm name="tmp_1"/></StgValue>
@@ -115,7 +115,7 @@ newFuncRoot:5 %r_cast = zext i2 %r_read
 
 <Node id="15" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -190,7 +190,7 @@ merge_header:1 %icmp_ln739 = icmp_eq  i3 %c_2, i3 4
 
 <Node id="21" bw="0" op_0_bw="1" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-merge_header:2 %br_ln739 = br i1 %icmp_ln739, void %for.body13, void %xlx_merge_loop.col_copy_q_i.2_end.exitStub
+merge_header:2 %br_ln739 = br i1 %icmp_ln739, void %for.body13, void %xlx_merge_loop.col_copy_q_i.3_end.exitStub
 
 ]]></Node>
 <StgValue><ssdm name="br_ln739"/></StgValue>
@@ -318,7 +318,7 @@ for.body13:6 %q_i_im_addr_1 = getelementptr i32 %q_i_im, i64 0, i64 %zext_ln748_
 
 <Node id="30" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.body13:7 %specpipeline_ln744 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6
+for.body13:7 %specpipeline_ln744 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln744"/></StgValue>
@@ -516,7 +516,7 @@ for.inc:13 %store_ln752 = store i3 %add_ln739, i3 %c
 
 <Node id="59" bw="0">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.2_end.exitStub:0 %ret_ln0 = ret
+xlx_merge_loop.col_copy_q_i.3_end.exitStub:0 %ret_ln0 = ret
 
 ]]></Node>
 <StgValue><ssdm name="ret_ln0"/></StgValue>
@@ -564,7 +564,7 @@ for.inc:1 %r_i_im_addr_2 = getelementptr i32 %r_i_im, i64 0, i64 %zext_ln748_1
 
 <Node id="45" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc:2 %specpipeline_ln753 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6
+for.inc:2 %specpipeline_ln753 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln753"/></StgValue>
@@ -594,7 +594,7 @@ for.inc:3 %speclooptripcount_ln752 = speclooptripcount void @_ssdm_op_SpecLoopTr
 
 <Node id="47" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.inc:4 %specloopname_ln752 = specloopname void @_ssdm_op_SpecLoopName, void @empty_8
+for.inc:4 %specloopname_ln752 = specloopname void @_ssdm_op_SpecLoopName, void @empty_12
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln752"/></StgValue>
@@ -654,10 +654,10 @@ for.inc:7 %trunc_ln754_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, 
 
 <Node id="51" bw="32" op_0_bw="32">
 <![CDATA[
-for.inc:8 %empty_35 = bitcast i32 %trunc_ln754
+for.inc:8 %empty_36 = bitcast i32 %trunc_ln754
 
 ]]></Node>
-<StgValue><ssdm name="empty_35"/></StgValue>
+<StgValue><ssdm name="empty_36"/></StgValue>
 </operation>
 
 <operation id="45" st_id="2" stage="1" lat="1">
@@ -669,10 +669,10 @@ for.inc:8 %empty_35 = bitcast i32 %trunc_ln754
 
 <Node id="52" bw="32" op_0_bw="32">
 <![CDATA[
-for.inc:9 %empty_36 = bitcast i32 %trunc_ln754_1
+for.inc:9 %empty_37 = bitcast i32 %trunc_ln754_1
 
 ]]></Node>
-<StgValue><ssdm name="empty_36"/></StgValue>
+<StgValue><ssdm name="empty_37"/></StgValue>
 </operation>
 
 <operation id="46" st_id="2" stage="1" lat="1">
@@ -684,7 +684,7 @@ for.inc:9 %empty_36 = bitcast i32 %trunc_ln754_1
 
 <Node id="53" bw="0" op_0_bw="32" op_1_bw="4">
 <![CDATA[
-for.inc:10 %store_ln754 = store i32 %empty_35, i4 %r_i_re_addr_2
+for.inc:10 %store_ln754 = store i32 %empty_36, i4 %r_i_re_addr_2
 
 ]]></Node>
 <StgValue><ssdm name="store_ln754"/></StgValue>
@@ -699,7 +699,7 @@ for.inc:10 %store_ln754 = store i32 %empty_35, i4 %r_i_re_addr_2
 
 <Node id="54" bw="0" op_0_bw="32" op_1_bw="4">
 <![CDATA[
-for.inc:11 %store_ln754 = store i32 %empty_36, i4 %r_i_im_addr_2
+for.inc:11 %store_ln754 = store i32 %empty_37, i4 %r_i_im_addr_2
 
 ]]></Node>
 <StgValue><ssdm name="store_ln754"/></StgValue>

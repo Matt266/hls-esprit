@@ -70,7 +70,7 @@ newFuncRoot:2 %zext_ln826_read = read i2 @_ssdm_op_Read.ap_auto.i2, i2 %zext_ln8
 
 <Node id="12" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -85,7 +85,7 @@ newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i
 
 <Node id="13" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:4 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:4 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm1, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -175,7 +175,7 @@ for.body185:2 %add_ln830 = add i3 %c_1, i3 1
 
 <Node id="20" bw="0" op_0_bw="1" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-for.body185:3 %br_ln830 = br i1 %icmp_ln830, void %for.body185.split, void %xlx_merge_loop.col_assign_loop.0_end.exitStub
+for.body185:3 %br_ln830 = br i1 %icmp_ln830, void %for.body185.split, void %xlx_merge_loop.col_assign_loop.1_end.exitStub
 
 ]]></Node>
 <StgValue><ssdm name="br_ln830"/></StgValue>
@@ -431,7 +431,7 @@ for.body185.split:28 %store_ln830 = store i3 %add_ln830, i3 %c
 
 <Node id="53" bw="0">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.0_end.exitStub:0 %ret_ln0 = ret
+xlx_merge_loop.col_assign_loop.1_end.exitStub:0 %ret_ln0 = ret
 
 ]]></Node>
 <StgValue><ssdm name="ret_ln0"/></StgValue>
@@ -449,7 +449,7 @@ xlx_merge_loop.col_assign_loop.0_end.exitStub:0 %ret_ln0 = ret
 
 <Node id="32" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.body185.split:10 %specpipeline_ln831 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6
+for.body185.split:10 %specpipeline_ln831 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln831"/></StgValue>
@@ -479,7 +479,7 @@ for.body185.split:11 %speclooptripcount_ln830 = speclooptripcount void @_ssdm_op
 
 <Node id="34" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body185.split:12 %specloopname_ln830 = specloopname void @_ssdm_op_SpecLoopName, void @empty_19
+for.body185.split:12 %specloopname_ln830 = specloopname void @_ssdm_op_SpecLoopName, void @empty_4
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln830"/></StgValue>
@@ -614,7 +614,7 @@ for.body185.split:20 %p_s = bitconcatenate i64 @_ssdm_op_BitConcatenate.i64.i1.i
 
 <Node id="43" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64">
 <![CDATA[
-for.body185.split:21 %write_ln835 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixQStrm, i64 %p_s
+for.body185.split:21 %write_ln835 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixQStrm1, i64 %p_s
 
 ]]></Node>
 <StgValue><ssdm name="write_ln835"/></StgValue>

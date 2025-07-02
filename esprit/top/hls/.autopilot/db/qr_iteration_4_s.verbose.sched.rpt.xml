@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qr_iteration_4_s'" level="0">
-<item name = "Date">Wed Jul  2 12:17:21 2025
+<item name = "Date">Wed Jul  2 16:12:37 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">40540, 82840, 1.622 ms, 3.314 ms, 40540, 82840, no</column>
+<column name="">40561, 82861, 1.622 ms, 3.314 ms, 40561, 82861, no</column>
 </table>
 </item>
 <item name = "Detail">

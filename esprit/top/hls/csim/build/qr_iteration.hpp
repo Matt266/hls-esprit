@@ -204,7 +204,7 @@ void qr_iteration(int iters, hls::stream<hls::x_complex<float>> &matrixAStrm, hl
         for(int c = 0; c < N; c++){
             #pragma HLS PIPELINE
             hls::x_complex<float> val_eigval = matrixTinStrm.read();
-            hls::x_complex<float> val_eigvec = matrixTinStrm.read();
+            hls::x_complex<float> val_eigvec = matrixUinStrm.read();
 
             matrixEigvecsStrm.write(val_eigvec);
 

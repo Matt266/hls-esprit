@@ -6,7 +6,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=40.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=27.701000,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=22024,HLS_SYN_LUT=19167,HLS_VERSION=2024_1}" *)
+(* CORE_GENERATION_INFO="top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=40.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=27.701000,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=27696,HLS_SYN_LUT=26121,HLS_VERSION=2024_1}" *)
 
 module top (
         s_axi_control_AWVALID,
@@ -34,7 +34,10 @@ module top (
         vectorXStrm_read,
         vectorEigvalsStrm_din,
         vectorEigvalsStrm_full_n,
-        vectorEigvalsStrm_write
+        vectorEigvalsStrm_write,
+        matrixEigvecsStrm_din,
+        matrixEigvecsStrm_full_n,
+        matrixEigvecsStrm_write
 );
 
 parameter    C_S_AXI_CONTROL_DATA_WIDTH = 32;
@@ -70,6 +73,9 @@ output   vectorXStrm_read;
 output  [63:0] vectorEigvalsStrm_din;
 input   vectorEigvalsStrm_full_n;
 output   vectorEigvalsStrm_write;
+output  [63:0] matrixEigvecsStrm_din;
+input   matrixEigvecsStrm_full_n;
+output   matrixEigvecsStrm_write;
 
 reg    ap_rst_int;
 wire    ap_rst_sw;
@@ -98,6 +104,8 @@ wire    qr_iteration_4_U0_ap_ready;
 wire    qr_iteration_4_U0_matrixRStrm_read;
 wire   [63:0] qr_iteration_4_U0_vectorEigvalsStrm_din;
 wire    qr_iteration_4_U0_vectorEigvalsStrm_write;
+wire   [63:0] qr_iteration_4_U0_matrixEigvecsStrm_din;
+wire    qr_iteration_4_U0_matrixEigvecsStrm_write;
 wire    matrixRStrm_full_n;
 wire   [63:0] matrixRStrm_dout;
 wire   [4:0] matrixRStrm_num_data_valid;
@@ -178,7 +186,10 @@ top_qr_iteration_4_s qr_iteration_4_U0(
     .matrixRStrm_read(qr_iteration_4_U0_matrixRStrm_read),
     .vectorEigvalsStrm_din(qr_iteration_4_U0_vectorEigvalsStrm_din),
     .vectorEigvalsStrm_full_n(vectorEigvalsStrm_full_n),
-    .vectorEigvalsStrm_write(qr_iteration_4_U0_vectorEigvalsStrm_write)
+    .vectorEigvalsStrm_write(qr_iteration_4_U0_vectorEigvalsStrm_write),
+    .matrixEigvecsStrm_din(qr_iteration_4_U0_matrixEigvecsStrm_din),
+    .matrixEigvecsStrm_full_n(matrixEigvecsStrm_full_n),
+    .matrixEigvecsStrm_write(qr_iteration_4_U0_matrixEigvecsStrm_write)
 );
 
 top_fifo_w64_d16_S_x0 matrixRStrm_U(
@@ -220,6 +231,10 @@ always @ (*) begin
 end
 
 assign ap_rst_n_inv = ap_rst_int;
+
+assign matrixEigvecsStrm_din = qr_iteration_4_U0_matrixEigvecsStrm_din;
+
+assign matrixEigvecsStrm_write = qr_iteration_4_U0_matrixEigvecsStrm_write;
 
 assign qr_iteration_4_U0_ap_continue = 1'b1;
 

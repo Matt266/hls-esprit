@@ -58,7 +58,7 @@ dict set axilite_register_dict control $port_control
 if {${::AESL::PGuard_simmodel_gen}} {
 	if {[info proc ::AESL_LIB_XILADAPTER::s_axilite_gen] == "::AESL_LIB_XILADAPTER::s_axilite_gen"} {
 		eval "::AESL_LIB_XILADAPTER::s_axilite_gen { \
-			id 436 \
+			id 479 \
 			corename top_control_axilite \
 			name top_control_s_axi \
 			ports {$port_control} \
@@ -81,7 +81,7 @@ if {${::AESL::PGuard_rtl_comp_handler}} {
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 437 \
+    id 480 \
     name vectorXStrm \
     type fifo \
     dir I \
@@ -96,7 +96,7 @@ eval "cg_default_interface_gen_dc { \
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 438 \
+    id 481 \
     name vectorEigvalsStrm \
     type fifo \
     dir O \
@@ -105,6 +105,21 @@ eval "cg_default_interface_gen_dc { \
     corename dc_vectorEigvalsStrm \
     op interface \
     ports { vectorEigvalsStrm_din { O 64 vector } vectorEigvalsStrm_full_n { I 1 bit } vectorEigvalsStrm_write { O 1 bit } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 482 \
+    name matrixEigvecsStrm \
+    type fifo \
+    dir O \
+    reset_level 0 \
+    sync_rst true \
+    corename dc_matrixEigvecsStrm \
+    op interface \
+    ports { matrixEigvecsStrm_din { O 64 vector } matrixEigvecsStrm_full_n { I 1 bit } matrixEigvecsStrm_write { O 1 bit } } \
 } "
 }
 

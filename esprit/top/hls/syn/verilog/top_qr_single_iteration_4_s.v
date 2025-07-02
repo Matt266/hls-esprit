@@ -13,6 +13,12 @@ module top_qr_single_iteration_4_s (
         matrixToutStrm_din,
         matrixToutStrm_full_n,
         matrixToutStrm_write,
+        matrixUinStrm_dout,
+        matrixUinStrm_empty_n,
+        matrixUinStrm_read,
+        matrixUoutStrm_din,
+        matrixUoutStrm_full_n,
+        matrixUoutStrm_write,
         ap_clk,
         ap_rst,
         ap_start,
@@ -29,6 +35,12 @@ output   matrixTinStrm_read;
 output  [63:0] matrixToutStrm_din;
 input   matrixToutStrm_full_n;
 output   matrixToutStrm_write;
+input  [63:0] matrixUinStrm_dout;
+input   matrixUinStrm_empty_n;
+output   matrixUinStrm_read;
+output  [63:0] matrixUoutStrm_din;
+input   matrixUoutStrm_full_n;
+output   matrixUoutStrm_write;
 input   ap_clk;
 input   ap_rst;
 input   ap_start;
@@ -38,6 +50,7 @@ output   ap_idle;
 input   ap_continue;
 
 wire    qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_ap_start;
+wire    qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_start_full_n;
 wire    qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_ap_done;
 wire    qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_ap_continue;
 wire    qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_ap_idle;
@@ -45,39 +58,80 @@ wire    qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_ap_read
 wire    qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_start_out;
 wire    qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_start_write;
 wire    qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_matrixTinStrm_read;
-wire   [63:0] qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_matrixQStrm_din;
-wire    qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_matrixQStrm_write;
+wire   [63:0] qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_matrixQStrm1_din;
+wire    qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_matrixQStrm1_write;
 wire   [63:0] qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_matrixRStrm_din;
 wire    qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_matrixRStrm_write;
+wire    copy_matrxStrm_4_U0_ap_start;
+wire    copy_matrxStrm_4_U0_ap_done;
+wire    copy_matrxStrm_4_U0_ap_continue;
+wire    copy_matrxStrm_4_U0_ap_idle;
+wire    copy_matrxStrm_4_U0_ap_ready;
+wire    copy_matrxStrm_4_U0_matrixQStrm1_read;
+wire   [63:0] copy_matrxStrm_4_U0_matrixQStrm2_din;
+wire    copy_matrxStrm_4_U0_matrixQStrm2_write;
+wire   [63:0] copy_matrxStrm_4_U0_matrixQStrm3_din;
+wire    copy_matrxStrm_4_U0_matrixQStrm3_write;
+wire    copy_matrxStrm_4_U0_start_out;
+wire    copy_matrxStrm_4_U0_start_write;
 wire    matrixMultiply_U0_ap_start;
 wire    matrixMultiply_U0_ap_done;
 wire    matrixMultiply_U0_ap_continue;
 wire    matrixMultiply_U0_ap_idle;
 wire    matrixMultiply_U0_ap_ready;
 wire    matrixMultiply_U0_matrixRStrm_read;
-wire    matrixMultiply_U0_matrixQStrm_read;
+wire    matrixMultiply_U0_matrixQStrm2_read;
 wire   [63:0] matrixMultiply_U0_matrixToutStrm_din;
 wire    matrixMultiply_U0_matrixToutStrm_write;
-wire    matrixQStrm_full_n;
-wire   [63:0] matrixQStrm_dout;
-wire   [4:0] matrixQStrm_num_data_valid;
-wire   [4:0] matrixQStrm_fifo_cap;
-wire    matrixQStrm_empty_n;
+wire    ap_sync_continue;
+wire    matrixMultiply_1_U0_ap_start;
+wire    matrixMultiply_1_U0_ap_done;
+wire    matrixMultiply_1_U0_ap_continue;
+wire    matrixMultiply_1_U0_ap_idle;
+wire    matrixMultiply_1_U0_ap_ready;
+wire    matrixMultiply_1_U0_matrixUinStrm_read;
+wire    matrixMultiply_1_U0_matrixQStrm3_read;
+wire   [63:0] matrixMultiply_1_U0_matrixUoutStrm_din;
+wire    matrixMultiply_1_U0_matrixUoutStrm_write;
+wire    matrixQStrm1_full_n;
+wire   [63:0] matrixQStrm1_dout;
+wire   [4:0] matrixQStrm1_num_data_valid;
+wire   [4:0] matrixQStrm1_fifo_cap;
+wire    matrixQStrm1_empty_n;
 wire    matrixRStrm_full_n;
 wire   [63:0] matrixRStrm_dout;
 wire   [4:0] matrixRStrm_num_data_valid;
 wire   [4:0] matrixRStrm_fifo_cap;
 wire    matrixRStrm_empty_n;
+wire    matrixQStrm2_full_n;
+wire   [63:0] matrixQStrm2_dout;
+wire   [4:0] matrixQStrm2_num_data_valid;
+wire   [4:0] matrixQStrm2_fifo_cap;
+wire    matrixQStrm2_empty_n;
+wire    matrixQStrm3_full_n;
+wire   [63:0] matrixQStrm3_dout;
+wire   [4:0] matrixQStrm3_num_data_valid;
+wire   [4:0] matrixQStrm3_fifo_cap;
+wire    matrixQStrm3_empty_n;
+wire    ap_sync_done;
+wire   [0:0] start_for_copy_matrxStrm_4_U0_din;
+wire    start_for_copy_matrxStrm_4_U0_full_n;
+wire   [0:0] start_for_copy_matrxStrm_4_U0_dout;
+wire    start_for_copy_matrxStrm_4_U0_empty_n;
 wire   [0:0] start_for_matrixMultiply_U0_din;
 wire    start_for_matrixMultiply_U0_full_n;
 wire   [0:0] start_for_matrixMultiply_U0_dout;
 wire    start_for_matrixMultiply_U0_empty_n;
+wire   [0:0] start_for_matrixMultiply_1_U0_din;
+wire    start_for_matrixMultiply_1_U0_full_n;
+wire   [0:0] start_for_matrixMultiply_1_U0_dout;
+wire    start_for_matrixMultiply_1_U0_empty_n;
 
 top_qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_s qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst),
     .ap_start(qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_ap_start),
-    .start_full_n(start_for_matrixMultiply_U0_full_n),
+    .start_full_n(qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_start_full_n),
     .ap_done(qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_ap_done),
     .ap_continue(qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_ap_continue),
     .ap_idle(qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_ap_idle),
@@ -87,16 +141,44 @@ top_qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_s qrf_false_4_
     .matrixTinStrm_dout(matrixTinStrm_dout),
     .matrixTinStrm_empty_n(matrixTinStrm_empty_n),
     .matrixTinStrm_read(qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_matrixTinStrm_read),
-    .matrixQStrm_din(qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_matrixQStrm_din),
-    .matrixQStrm_num_data_valid(matrixQStrm_num_data_valid),
-    .matrixQStrm_fifo_cap(matrixQStrm_fifo_cap),
-    .matrixQStrm_full_n(matrixQStrm_full_n),
-    .matrixQStrm_write(qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_matrixQStrm_write),
+    .matrixQStrm1_din(qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_matrixQStrm1_din),
+    .matrixQStrm1_num_data_valid(matrixQStrm1_num_data_valid),
+    .matrixQStrm1_fifo_cap(matrixQStrm1_fifo_cap),
+    .matrixQStrm1_full_n(matrixQStrm1_full_n),
+    .matrixQStrm1_write(qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_matrixQStrm1_write),
     .matrixRStrm_din(qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_matrixRStrm_din),
     .matrixRStrm_num_data_valid(matrixRStrm_num_data_valid),
     .matrixRStrm_fifo_cap(matrixRStrm_fifo_cap),
     .matrixRStrm_full_n(matrixRStrm_full_n),
     .matrixRStrm_write(qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_matrixRStrm_write)
+);
+
+top_copy_matrxStrm_4_s copy_matrxStrm_4_U0(
+    .ap_clk(ap_clk),
+    .ap_rst(ap_rst),
+    .ap_start(copy_matrxStrm_4_U0_ap_start),
+    .start_full_n(start_for_matrixMultiply_1_U0_full_n),
+    .ap_done(copy_matrxStrm_4_U0_ap_done),
+    .ap_continue(copy_matrxStrm_4_U0_ap_continue),
+    .ap_idle(copy_matrxStrm_4_U0_ap_idle),
+    .ap_ready(copy_matrxStrm_4_U0_ap_ready),
+    .matrixQStrm1_dout(matrixQStrm1_dout),
+    .matrixQStrm1_num_data_valid(matrixQStrm1_num_data_valid),
+    .matrixQStrm1_fifo_cap(matrixQStrm1_fifo_cap),
+    .matrixQStrm1_empty_n(matrixQStrm1_empty_n),
+    .matrixQStrm1_read(copy_matrxStrm_4_U0_matrixQStrm1_read),
+    .matrixQStrm2_din(copy_matrxStrm_4_U0_matrixQStrm2_din),
+    .matrixQStrm2_num_data_valid(matrixQStrm2_num_data_valid),
+    .matrixQStrm2_fifo_cap(matrixQStrm2_fifo_cap),
+    .matrixQStrm2_full_n(matrixQStrm2_full_n),
+    .matrixQStrm2_write(copy_matrxStrm_4_U0_matrixQStrm2_write),
+    .matrixQStrm3_din(copy_matrxStrm_4_U0_matrixQStrm3_din),
+    .matrixQStrm3_num_data_valid(matrixQStrm3_num_data_valid),
+    .matrixQStrm3_fifo_cap(matrixQStrm3_fifo_cap),
+    .matrixQStrm3_full_n(matrixQStrm3_full_n),
+    .matrixQStrm3_write(copy_matrxStrm_4_U0_matrixQStrm3_write),
+    .start_out(copy_matrxStrm_4_U0_start_out),
+    .start_write(copy_matrxStrm_4_U0_start_write)
 );
 
 top_matrixMultiply matrixMultiply_U0(
@@ -112,29 +194,50 @@ top_matrixMultiply matrixMultiply_U0(
     .matrixRStrm_fifo_cap(matrixRStrm_fifo_cap),
     .matrixRStrm_empty_n(matrixRStrm_empty_n),
     .matrixRStrm_read(matrixMultiply_U0_matrixRStrm_read),
-    .matrixQStrm_dout(matrixQStrm_dout),
-    .matrixQStrm_num_data_valid(matrixQStrm_num_data_valid),
-    .matrixQStrm_fifo_cap(matrixQStrm_fifo_cap),
-    .matrixQStrm_empty_n(matrixQStrm_empty_n),
-    .matrixQStrm_read(matrixMultiply_U0_matrixQStrm_read),
+    .matrixQStrm2_dout(matrixQStrm2_dout),
+    .matrixQStrm2_num_data_valid(matrixQStrm2_num_data_valid),
+    .matrixQStrm2_fifo_cap(matrixQStrm2_fifo_cap),
+    .matrixQStrm2_empty_n(matrixQStrm2_empty_n),
+    .matrixQStrm2_read(matrixMultiply_U0_matrixQStrm2_read),
     .matrixToutStrm_din(matrixMultiply_U0_matrixToutStrm_din),
     .matrixToutStrm_full_n(matrixToutStrm_full_n),
     .matrixToutStrm_write(matrixMultiply_U0_matrixToutStrm_write)
 );
 
-top_fifo_w64_d16_S matrixQStrm_U(
+top_matrixMultiply_1 matrixMultiply_1_U0(
+    .ap_clk(ap_clk),
+    .ap_rst(ap_rst),
+    .ap_start(matrixMultiply_1_U0_ap_start),
+    .ap_done(matrixMultiply_1_U0_ap_done),
+    .ap_continue(matrixMultiply_1_U0_ap_continue),
+    .ap_idle(matrixMultiply_1_U0_ap_idle),
+    .ap_ready(matrixMultiply_1_U0_ap_ready),
+    .matrixUinStrm_dout(matrixUinStrm_dout),
+    .matrixUinStrm_empty_n(matrixUinStrm_empty_n),
+    .matrixUinStrm_read(matrixMultiply_1_U0_matrixUinStrm_read),
+    .matrixQStrm3_dout(matrixQStrm3_dout),
+    .matrixQStrm3_num_data_valid(matrixQStrm3_num_data_valid),
+    .matrixQStrm3_fifo_cap(matrixQStrm3_fifo_cap),
+    .matrixQStrm3_empty_n(matrixQStrm3_empty_n),
+    .matrixQStrm3_read(matrixMultiply_1_U0_matrixQStrm3_read),
+    .matrixUoutStrm_din(matrixMultiply_1_U0_matrixUoutStrm_din),
+    .matrixUoutStrm_full_n(matrixUoutStrm_full_n),
+    .matrixUoutStrm_write(matrixMultiply_1_U0_matrixUoutStrm_write)
+);
+
+top_fifo_w64_d16_S matrixQStrm1_U(
     .clk(ap_clk),
     .reset(ap_rst),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_matrixQStrm_din),
-    .if_full_n(matrixQStrm_full_n),
-    .if_write(qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_matrixQStrm_write),
-    .if_dout(matrixQStrm_dout),
-    .if_num_data_valid(matrixQStrm_num_data_valid),
-    .if_fifo_cap(matrixQStrm_fifo_cap),
-    .if_empty_n(matrixQStrm_empty_n),
-    .if_read(matrixMultiply_U0_matrixQStrm_read)
+    .if_din(qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_matrixQStrm1_din),
+    .if_full_n(matrixQStrm1_full_n),
+    .if_write(qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_matrixQStrm1_write),
+    .if_dout(matrixQStrm1_dout),
+    .if_num_data_valid(matrixQStrm1_num_data_valid),
+    .if_fifo_cap(matrixQStrm1_fifo_cap),
+    .if_empty_n(matrixQStrm1_empty_n),
+    .if_read(copy_matrxStrm_4_U0_matrixQStrm1_read)
 );
 
 top_fifo_w64_d16_S matrixRStrm_U(
@@ -152,6 +255,49 @@ top_fifo_w64_d16_S matrixRStrm_U(
     .if_read(matrixMultiply_U0_matrixRStrm_read)
 );
 
+top_fifo_w64_d16_S matrixQStrm2_U(
+    .clk(ap_clk),
+    .reset(ap_rst),
+    .if_read_ce(1'b1),
+    .if_write_ce(1'b1),
+    .if_din(copy_matrxStrm_4_U0_matrixQStrm2_din),
+    .if_full_n(matrixQStrm2_full_n),
+    .if_write(copy_matrxStrm_4_U0_matrixQStrm2_write),
+    .if_dout(matrixQStrm2_dout),
+    .if_num_data_valid(matrixQStrm2_num_data_valid),
+    .if_fifo_cap(matrixQStrm2_fifo_cap),
+    .if_empty_n(matrixQStrm2_empty_n),
+    .if_read(matrixMultiply_U0_matrixQStrm2_read)
+);
+
+top_fifo_w64_d16_S matrixQStrm3_U(
+    .clk(ap_clk),
+    .reset(ap_rst),
+    .if_read_ce(1'b1),
+    .if_write_ce(1'b1),
+    .if_din(copy_matrxStrm_4_U0_matrixQStrm3_din),
+    .if_full_n(matrixQStrm3_full_n),
+    .if_write(copy_matrxStrm_4_U0_matrixQStrm3_write),
+    .if_dout(matrixQStrm3_dout),
+    .if_num_data_valid(matrixQStrm3_num_data_valid),
+    .if_fifo_cap(matrixQStrm3_fifo_cap),
+    .if_empty_n(matrixQStrm3_empty_n),
+    .if_read(matrixMultiply_1_U0_matrixQStrm3_read)
+);
+
+top_start_for_copy_matrxStrm_4_U0 start_for_copy_matrxStrm_4_U0_U(
+    .clk(ap_clk),
+    .reset(ap_rst),
+    .if_read_ce(1'b1),
+    .if_write_ce(1'b1),
+    .if_din(start_for_copy_matrxStrm_4_U0_din),
+    .if_full_n(start_for_copy_matrxStrm_4_U0_full_n),
+    .if_write(qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_start_write),
+    .if_dout(start_for_copy_matrxStrm_4_U0_dout),
+    .if_empty_n(start_for_copy_matrxStrm_4_U0_empty_n),
+    .if_read(copy_matrxStrm_4_U0_ap_ready)
+);
+
 top_start_for_matrixMultiply_U0 start_for_matrixMultiply_U0_U(
     .clk(ap_clk),
     .reset(ap_rst),
@@ -165,13 +311,38 @@ top_start_for_matrixMultiply_U0 start_for_matrixMultiply_U0_U(
     .if_read(matrixMultiply_U0_ap_ready)
 );
 
-assign ap_done = matrixMultiply_U0_ap_done;
+top_start_for_matrixMultiply_1_U0 start_for_matrixMultiply_1_U0_U(
+    .clk(ap_clk),
+    .reset(ap_rst),
+    .if_read_ce(1'b1),
+    .if_write_ce(1'b1),
+    .if_din(start_for_matrixMultiply_1_U0_din),
+    .if_full_n(start_for_matrixMultiply_1_U0_full_n),
+    .if_write(copy_matrxStrm_4_U0_start_write),
+    .if_dout(start_for_matrixMultiply_1_U0_dout),
+    .if_empty_n(start_for_matrixMultiply_1_U0_empty_n),
+    .if_read(matrixMultiply_1_U0_ap_ready)
+);
 
-assign ap_idle = (qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_ap_idle & matrixMultiply_U0_ap_idle);
+assign ap_done = ap_sync_done;
+
+assign ap_idle = (qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_ap_idle & matrixMultiply_U0_ap_idle & matrixMultiply_1_U0_ap_idle & copy_matrxStrm_4_U0_ap_idle);
 
 assign ap_ready = qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_ap_ready;
 
-assign matrixMultiply_U0_ap_continue = ap_continue;
+assign ap_sync_continue = (ap_sync_done & ap_continue);
+
+assign ap_sync_done = (matrixMultiply_U0_ap_done & matrixMultiply_1_U0_ap_done);
+
+assign copy_matrxStrm_4_U0_ap_continue = 1'b1;
+
+assign copy_matrxStrm_4_U0_ap_start = start_for_copy_matrxStrm_4_U0_empty_n;
+
+assign matrixMultiply_1_U0_ap_continue = ap_sync_continue;
+
+assign matrixMultiply_1_U0_ap_start = start_for_matrixMultiply_1_U0_empty_n;
+
+assign matrixMultiply_U0_ap_continue = ap_sync_continue;
 
 assign matrixMultiply_U0_ap_start = start_for_matrixMultiply_U0_empty_n;
 
@@ -181,9 +352,21 @@ assign matrixToutStrm_din = matrixMultiply_U0_matrixToutStrm_din;
 
 assign matrixToutStrm_write = matrixMultiply_U0_matrixToutStrm_write;
 
+assign matrixUinStrm_read = matrixMultiply_1_U0_matrixUinStrm_read;
+
+assign matrixUoutStrm_din = matrixMultiply_1_U0_matrixUoutStrm_din;
+
+assign matrixUoutStrm_write = matrixMultiply_1_U0_matrixUoutStrm_write;
+
 assign qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_ap_continue = 1'b1;
 
 assign qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_ap_start = ap_start;
+
+assign qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_start_full_n = (start_for_matrixMultiply_U0_full_n & start_for_copy_matrxStrm_4_U0_full_n);
+
+assign start_for_copy_matrxStrm_4_U0_din = 1'b1;
+
+assign start_for_matrixMultiply_1_U0_din = 1'b1;
 
 assign start_for_matrixMultiply_U0_din = 1'b1;
 

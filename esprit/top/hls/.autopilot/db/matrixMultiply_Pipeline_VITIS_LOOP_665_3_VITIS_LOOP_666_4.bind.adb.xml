@@ -70,7 +70,7 @@ newFuncRoot:2 %indvar_flatten6 = alloca i32 1
 
 <Node id="13" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm2, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -390,7 +390,7 @@ for.inc27:9 %zext_ln666 = zext i3 %select_ln665
 
 <Node id="34" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc27:10 %specpipeline_ln667 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6
+for.inc27:10 %specpipeline_ln667 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln667"/></StgValue>
@@ -525,10 +525,10 @@ for.inc27:18 %B_im_3_addr = getelementptr i32 %B_im_3, i64 0, i64 %zext_ln666
 
 <Node id="43" bw="64" op_0_bw="64" op_1_bw="64">
 <![CDATA[
-for.inc27:19 %matrixQStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %matrixQStrm
+for.inc27:19 %matrixQStrm2_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %matrixQStrm2
 
 ]]></Node>
-<StgValue><ssdm name="matrixQStrm_read"/></StgValue>
+<StgValue><ssdm name="matrixQStrm2_read"/></StgValue>
 </operation>
 
 <operation id="38" st_id="2" stage="1" lat="1">
@@ -540,7 +540,7 @@ for.inc27:19 %matrixQStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A
 
 <Node id="44" bw="32" op_0_bw="64">
 <![CDATA[
-for.inc27:20 %trunc_ln668 = trunc i64 %matrixQStrm_read
+for.inc27:20 %trunc_ln668 = trunc i64 %matrixQStrm2_read
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln668"/></StgValue>
@@ -555,7 +555,7 @@ for.inc27:20 %trunc_ln668 = trunc i64 %matrixQStrm_read
 
 <Node id="45" bw="32" op_0_bw="32" op_1_bw="64" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-for.inc27:21 %trunc_ln668_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %matrixQStrm_read, i32 32, i32 63
+for.inc27:21 %trunc_ln668_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %matrixQStrm2_read, i32 32, i32 63
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln668_1"/></StgValue>
@@ -570,10 +570,10 @@ for.inc27:21 %trunc_ln668_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i3
 
 <Node id="46" bw="32" op_0_bw="32">
 <![CDATA[
-for.inc27:22 %empty_57 = bitcast i32 %trunc_ln668
+for.inc27:22 %empty_64 = bitcast i32 %trunc_ln668
 
 ]]></Node>
-<StgValue><ssdm name="empty_57"/></StgValue>
+<StgValue><ssdm name="empty_64"/></StgValue>
 </operation>
 
 <operation id="41" st_id="2" stage="1" lat="1">
@@ -585,10 +585,10 @@ for.inc27:22 %empty_57 = bitcast i32 %trunc_ln668
 
 <Node id="47" bw="32" op_0_bw="32">
 <![CDATA[
-for.inc27:23 %empty_58 = bitcast i32 %trunc_ln668_1
+for.inc27:23 %empty_65 = bitcast i32 %trunc_ln668_1
 
 ]]></Node>
-<StgValue><ssdm name="empty_58"/></StgValue>
+<StgValue><ssdm name="empty_65"/></StgValue>
 </operation>
 
 <operation id="42" st_id="2" stage="1" lat="1">
@@ -616,7 +616,7 @@ for.inc27:24 %switch_ln668 = switch i2 %trunc_ln665, void %arrayidx232.19.case.3
 
 <Node id="50" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-arrayidx232.19.case.2:0 %store_ln668 = store i32 %empty_57, i2 %B_re_2_addr
+arrayidx232.19.case.2:0 %store_ln668 = store i32 %empty_64, i2 %B_re_2_addr
 
 ]]></Node>
 <StgValue><ssdm name="store_ln668"/></StgValue>
@@ -632,7 +632,7 @@ arrayidx232.19.case.2:0 %store_ln668 = store i32 %empty_57, i2 %B_re_2_addr
 
 <Node id="51" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-arrayidx232.19.case.2:1 %store_ln668 = store i32 %empty_58, i2 %B_im_2_addr
+arrayidx232.19.case.2:1 %store_ln668 = store i32 %empty_65, i2 %B_im_2_addr
 
 ]]></Node>
 <StgValue><ssdm name="store_ln668"/></StgValue>
@@ -664,7 +664,7 @@ arrayidx232.19.case.2:2 %br_ln668 = br void %arrayidx232.19.exit
 
 <Node id="54" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-arrayidx232.19.case.1:0 %store_ln668 = store i32 %empty_57, i2 %B_re_1_addr
+arrayidx232.19.case.1:0 %store_ln668 = store i32 %empty_64, i2 %B_re_1_addr
 
 ]]></Node>
 <StgValue><ssdm name="store_ln668"/></StgValue>
@@ -680,7 +680,7 @@ arrayidx232.19.case.1:0 %store_ln668 = store i32 %empty_57, i2 %B_re_1_addr
 
 <Node id="55" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-arrayidx232.19.case.1:1 %store_ln668 = store i32 %empty_58, i2 %B_im_1_addr
+arrayidx232.19.case.1:1 %store_ln668 = store i32 %empty_65, i2 %B_im_1_addr
 
 ]]></Node>
 <StgValue><ssdm name="store_ln668"/></StgValue>
@@ -712,7 +712,7 @@ arrayidx232.19.case.1:2 %br_ln668 = br void %arrayidx232.19.exit
 
 <Node id="58" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-arrayidx232.19.case.0:0 %store_ln668 = store i32 %empty_57, i2 %B_re_addr
+arrayidx232.19.case.0:0 %store_ln668 = store i32 %empty_64, i2 %B_re_addr
 
 ]]></Node>
 <StgValue><ssdm name="store_ln668"/></StgValue>
@@ -728,7 +728,7 @@ arrayidx232.19.case.0:0 %store_ln668 = store i32 %empty_57, i2 %B_re_addr
 
 <Node id="59" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-arrayidx232.19.case.0:1 %store_ln668 = store i32 %empty_58, i2 %B_im_addr
+arrayidx232.19.case.0:1 %store_ln668 = store i32 %empty_65, i2 %B_im_addr
 
 ]]></Node>
 <StgValue><ssdm name="store_ln668"/></StgValue>
@@ -760,7 +760,7 @@ arrayidx232.19.case.0:2 %br_ln668 = br void %arrayidx232.19.exit
 
 <Node id="62" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-arrayidx232.19.case.3:0 %store_ln668 = store i32 %empty_57, i2 %B_re_3_addr
+arrayidx232.19.case.3:0 %store_ln668 = store i32 %empty_64, i2 %B_re_3_addr
 
 ]]></Node>
 <StgValue><ssdm name="store_ln668"/></StgValue>
@@ -776,7 +776,7 @@ arrayidx232.19.case.3:0 %store_ln668 = store i32 %empty_57, i2 %B_re_3_addr
 
 <Node id="63" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-arrayidx232.19.case.3:1 %store_ln668 = store i32 %empty_58, i2 %B_im_3_addr
+arrayidx232.19.case.3:1 %store_ln668 = store i32 %empty_65, i2 %B_im_3_addr
 
 ]]></Node>
 <StgValue><ssdm name="store_ln668"/></StgValue>
@@ -894,8 +894,8 @@ arrayidx232.19.exit:4 %br_ln666 = br void %for.inc24
 <core>RAM</core><StgValue><ssdm name="B_re"/><MemPortTyVec>0 3 </MemPortTyVec>
 </StgValue>
 </port>
-<port id="77" name="matrixQStrm" dir="0" iftype="3">
-<core>FIFO_SRL</core><StgValue><ssdm name="matrixQStrm"/></StgValue>
+<port id="77" name="matrixQStrm2" dir="0" iftype="3">
+<core>FIFO_SRL</core><StgValue><ssdm name="matrixQStrm2"/></StgValue>
 </port>
 </ports>
 
@@ -909,25 +909,25 @@ arrayidx232.19.exit:4 %br_ln666 = br void %for.inc24
 </dataflow>
 <dataflow id="83" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="82" toId="8">
 </dataflow>
-<dataflow id="84" from="matrixQStrm" to="specinterface_ln0" fromId="77" toId="8">
+<dataflow id="84" from="matrixQStrm2" to="specinterface_ln0" fromId="77" toId="8">
 </dataflow>
-<dataflow id="86" from="empty_23" to="specinterface_ln0" fromId="85" toId="8">
+<dataflow id="86" from="empty_22" to="specinterface_ln0" fromId="85" toId="8">
 </dataflow>
 <dataflow id="88" from="StgValue_87" to="specinterface_ln0" fromId="87" toId="8">
 </dataflow>
 <dataflow id="89" from="StgValue_87" to="specinterface_ln0" fromId="87" toId="8">
 </dataflow>
-<dataflow id="91" from="empty_6" to="specinterface_ln0" fromId="90" toId="8">
+<dataflow id="91" from="empty_15" to="specinterface_ln0" fromId="90" toId="8">
 </dataflow>
 <dataflow id="92" from="StgValue_87" to="specinterface_ln0" fromId="87" toId="8">
 </dataflow>
 <dataflow id="93" from="StgValue_87" to="specinterface_ln0" fromId="87" toId="8">
 </dataflow>
-<dataflow id="94" from="empty_6" to="specinterface_ln0" fromId="90" toId="8">
+<dataflow id="94" from="empty_15" to="specinterface_ln0" fromId="90" toId="8">
 </dataflow>
-<dataflow id="95" from="empty_6" to="specinterface_ln0" fromId="90" toId="8">
+<dataflow id="95" from="empty_15" to="specinterface_ln0" fromId="90" toId="8">
 </dataflow>
-<dataflow id="96" from="empty_6" to="specinterface_ln0" fromId="90" toId="8">
+<dataflow id="96" from="empty_15" to="specinterface_ln0" fromId="90" toId="8">
 </dataflow>
 <dataflow id="97" from="StgValue_87" to="specinterface_ln0" fromId="87" toId="8">
 </dataflow>
@@ -937,9 +937,9 @@ arrayidx232.19.exit:4 %br_ln666 = br void %for.inc24
 </dataflow>
 <dataflow id="100" from="StgValue_87" to="specinterface_ln0" fromId="87" toId="8">
 </dataflow>
-<dataflow id="101" from="empty_6" to="specinterface_ln0" fromId="90" toId="8">
+<dataflow id="101" from="empty_15" to="specinterface_ln0" fromId="90" toId="8">
 </dataflow>
-<dataflow id="102" from="empty_6" to="specinterface_ln0" fromId="90" toId="8">
+<dataflow id="102" from="empty_15" to="specinterface_ln0" fromId="90" toId="8">
 </dataflow>
 <dataflow id="104" from="StgValue_103" to="specinterface_ln0" fromId="103" toId="8">
 </dataflow>
@@ -1025,7 +1025,7 @@ arrayidx232.19.exit:4 %br_ln666 = br void %for.inc24
 </dataflow>
 <dataflow id="156" from="StgValue_87" to="specpipeline_ln667" fromId="87" toId="28">
 </dataflow>
-<dataflow id="157" from="empty_6" to="specpipeline_ln667" fromId="90" toId="28">
+<dataflow id="157" from="empty_15" to="specpipeline_ln667" fromId="90" toId="28">
 </dataflow>
 <dataflow id="158" from="B_re" to="B_re_addr" fromId="76" toId="29">
 </dataflow>
@@ -1075,23 +1075,23 @@ arrayidx232.19.exit:4 %br_ln666 = br void %for.inc24
 </dataflow>
 <dataflow id="182" from="zext_ln666" to="B_im_3_addr" fromId="27" toId="36">
 </dataflow>
-<dataflow id="184" from="_ssdm_op_Read.ap_fifo.volatile.i64P0A" to="matrixQStrm_read" fromId="183" toId="37">
+<dataflow id="184" from="_ssdm_op_Read.ap_fifo.volatile.i64P0A" to="matrixQStrm2_read" fromId="183" toId="37">
 </dataflow>
-<dataflow id="185" from="matrixQStrm" to="matrixQStrm_read" fromId="77" toId="37">
+<dataflow id="185" from="matrixQStrm2" to="matrixQStrm2_read" fromId="77" toId="37">
 </dataflow>
-<dataflow id="186" from="matrixQStrm_read" to="trunc_ln668" fromId="37" toId="38">
+<dataflow id="186" from="matrixQStrm2_read" to="trunc_ln668" fromId="37" toId="38">
 </dataflow>
 <dataflow id="188" from="_ssdm_op_PartSelect.i32.i64.i32.i32" to="trunc_ln668_1" fromId="187" toId="39">
 </dataflow>
-<dataflow id="189" from="matrixQStrm_read" to="trunc_ln668_1" fromId="37" toId="39">
+<dataflow id="189" from="matrixQStrm2_read" to="trunc_ln668_1" fromId="37" toId="39">
 </dataflow>
 <dataflow id="191" from="StgValue_190" to="trunc_ln668_1" fromId="190" toId="39">
 </dataflow>
 <dataflow id="193" from="StgValue_192" to="trunc_ln668_1" fromId="192" toId="39">
 </dataflow>
-<dataflow id="194" from="trunc_ln668" to="empty_57" fromId="38" toId="40">
+<dataflow id="194" from="trunc_ln668" to="empty_64" fromId="38" toId="40">
 </dataflow>
-<dataflow id="195" from="trunc_ln668_1" to="empty_58" fromId="39" toId="41">
+<dataflow id="195" from="trunc_ln668_1" to="empty_65" fromId="39" toId="41">
 </dataflow>
 <dataflow id="196" from="trunc_ln665" to="switch_ln668" fromId="26" toId="42">
 </dataflow>
@@ -1101,35 +1101,35 @@ arrayidx232.19.exit:4 %br_ln666 = br void %for.inc24
 </dataflow>
 <dataflow id="202" from="StgValue_201" to="switch_ln668" fromId="201" toId="42">
 </dataflow>
-<dataflow id="203" from="empty_57" to="store_ln668" fromId="40" toId="43">
+<dataflow id="203" from="empty_64" to="store_ln668" fromId="40" toId="43">
 </dataflow>
 <dataflow id="204" from="B_re_2_addr" to="store_ln668" fromId="31" toId="43">
 </dataflow>
-<dataflow id="205" from="empty_58" to="store_ln668" fromId="41" toId="44">
+<dataflow id="205" from="empty_65" to="store_ln668" fromId="41" toId="44">
 </dataflow>
 <dataflow id="206" from="B_im_2_addr" to="store_ln668" fromId="35" toId="44">
 </dataflow>
-<dataflow id="207" from="empty_57" to="store_ln668" fromId="40" toId="46">
+<dataflow id="207" from="empty_64" to="store_ln668" fromId="40" toId="46">
 </dataflow>
 <dataflow id="208" from="B_re_1_addr" to="store_ln668" fromId="30" toId="46">
 </dataflow>
-<dataflow id="209" from="empty_58" to="store_ln668" fromId="41" toId="47">
+<dataflow id="209" from="empty_65" to="store_ln668" fromId="41" toId="47">
 </dataflow>
 <dataflow id="210" from="B_im_1_addr" to="store_ln668" fromId="34" toId="47">
 </dataflow>
-<dataflow id="211" from="empty_57" to="store_ln668" fromId="40" toId="49">
+<dataflow id="211" from="empty_64" to="store_ln668" fromId="40" toId="49">
 </dataflow>
 <dataflow id="212" from="B_re_addr" to="store_ln668" fromId="29" toId="49">
 </dataflow>
-<dataflow id="213" from="empty_58" to="store_ln668" fromId="41" toId="50">
+<dataflow id="213" from="empty_65" to="store_ln668" fromId="41" toId="50">
 </dataflow>
 <dataflow id="214" from="B_im_addr" to="store_ln668" fromId="33" toId="50">
 </dataflow>
-<dataflow id="215" from="empty_57" to="store_ln668" fromId="40" toId="52">
+<dataflow id="215" from="empty_64" to="store_ln668" fromId="40" toId="52">
 </dataflow>
 <dataflow id="216" from="B_re_3_addr" to="store_ln668" fromId="32" toId="52">
 </dataflow>
-<dataflow id="217" from="empty_58" to="store_ln668" fromId="41" toId="53">
+<dataflow id="217" from="empty_65" to="store_ln668" fromId="41" toId="53">
 </dataflow>
 <dataflow id="218" from="B_im_3_addr" to="store_ln668" fromId="36" toId="53">
 </dataflow>

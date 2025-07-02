@@ -148,38 +148,54 @@
             <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/qr_iteration_4_U0_activity.dataflowTxWaveData.Cycles</obj_property>
             <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/qr_iteration_4_U0_activity.dataflowTxWaveData.OutStanding</obj_property>
             <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/qr_iteration_4_U0_activity.dataflowTxTooltipData</obj_property>
-            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72/grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_activity">
-               <obj_property name="label">grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_activity</obj_property>
+            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88/grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_activity">
+               <obj_property name="label">grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_activity</obj_property>
                <obj_property name="DisplayName">label</obj_property>
                <obj_property name="UseFullPath">true</obj_property>
-               <obj_property name="ElementShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_activity</obj_property>
+               <obj_property name="ElementShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_activity</obj_property>
                <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                <obj_property name="UseCustomSignalColor">true</obj_property>
                <obj_property name="CustomSignalColor">turquoise</obj_property>
                <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72/grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_activity.dataflowTxWaveData.Cycles</obj_property>
-               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72/grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_activity.dataflowTxWaveData.OutStanding</obj_property>
-               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72/grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_activity.dataflowTxTooltipData</obj_property>
+               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88/grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88/grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88/grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_activity.dataflowTxTooltipData</obj_property>
             </wvobject>
-            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/grp_qr_single_iteration_4_s_fu_79_activity">
-               <obj_property name="label">grp_qr_single_iteration_4_s_fu_79_activity</obj_property>
+            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93/grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_activity">
+               <obj_property name="label">grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_activity</obj_property>
                <obj_property name="DisplayName">label</obj_property>
                <obj_property name="UseFullPath">true</obj_property>
-               <obj_property name="ElementShortName">grp_qr_single_iteration_4_s_fu_79_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_qr_single_iteration_4_s_fu_79_activity</obj_property>
+               <obj_property name="ElementShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_activity</obj_property>
                <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                <obj_property name="UseCustomSignalColor">true</obj_property>
                <obj_property name="CustomSignalColor">turquoise</obj_property>
                <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/grp_qr_single_iteration_4_s_fu_79_activity.dataflowTxWaveData.Cycles</obj_property>
-               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/grp_qr_single_iteration_4_s_fu_79_activity.dataflowTxWaveData.OutStanding</obj_property>
-               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/grp_qr_single_iteration_4_s_fu_79_activity.dataflowTxTooltipData</obj_property>
-               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_activity">
+               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93/grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93/grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93/grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_activity.dataflowTxTooltipData</obj_property>
+            </wvobject>
+            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/grp_qr_single_iteration_4_s_fu_100_activity">
+               <obj_property name="label">grp_qr_single_iteration_4_s_fu_100_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_qr_single_iteration_4_s_fu_100_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_qr_single_iteration_4_s_fu_100_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/grp_qr_single_iteration_4_s_fu_100_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/grp_qr_single_iteration_4_s_fu_100_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/grp_qr_single_iteration_4_s_fu_100_activity.dataflowTxTooltipData</obj_property>
+               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_activity">
                   <obj_property name="label">qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_activity</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
                   <obj_property name="UseFullPath">true</obj_property>
@@ -191,10 +207,10 @@
                   <obj_property name="UseCustomSignalColor">true</obj_property>
                   <obj_property name="CustomSignalColor">turquoise</obj_property>
                   <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_activity.dataflowTxWaveData.Cycles</obj_property>
-                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_activity.dataflowTxWaveData.OutStanding</obj_property>
-                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_activity.dataflowTxTooltipData</obj_property>
-                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_activity">
+                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_activity.dataflowTxWaveData.Cycles</obj_property>
+                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_activity.dataflowTxWaveData.OutStanding</obj_property>
+                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_activity.dataflowTxTooltipData</obj_property>
+                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_activity">
                      <obj_property name="label">grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_activity</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
                      <obj_property name="UseFullPath">true</obj_property>
@@ -206,10 +222,10 @@
                      <obj_property name="UseCustomSignalColor">true</obj_property>
                      <obj_property name="CustomSignalColor">turquoise</obj_property>
                      <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_activity.dataflowTxWaveData.Cycles</obj_property>
-                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_activity.dataflowTxWaveData.OutStanding</obj_property>
-                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_activity.dataflowTxTooltipData</obj_property>
-                     <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_activity">
+                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_activity.dataflowTxWaveData.Cycles</obj_property>
+                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_activity.dataflowTxWaveData.OutStanding</obj_property>
+                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_activity.dataflowTxTooltipData</obj_property>
+                     <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_activity">
                         <obj_property name="label">grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_activity</obj_property>
                         <obj_property name="DisplayName">label</obj_property>
                         <obj_property name="UseFullPath">true</obj_property>
@@ -221,11 +237,11 @@
                         <obj_property name="UseCustomSignalColor">true</obj_property>
                         <obj_property name="CustomSignalColor">turquoise</obj_property>
                         <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                        <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_activity.dataflowTxWaveData.Cycles</obj_property>
-                        <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_activity.dataflowTxWaveData.OutStanding</obj_property>
-                        <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_activity.dataflowTxTooltipData</obj_property>
+                        <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_activity.dataflowTxWaveData.Cycles</obj_property>
+                        <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_activity.dataflowTxWaveData.OutStanding</obj_property>
+                        <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_activity.dataflowTxTooltipData</obj_property>
                      </wvobject>
-                     <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_calc_rotations_fu_245/grp_qrf_alt_Pipeline_calc_rotations_fu_245_activity">
+                     <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_calc_rotations_fu_245/grp_qrf_alt_Pipeline_calc_rotations_fu_245_activity">
                         <obj_property name="label">grp_qrf_alt_Pipeline_calc_rotations_fu_245_activity</obj_property>
                         <obj_property name="DisplayName">label</obj_property>
                         <obj_property name="UseFullPath">true</obj_property>
@@ -237,11 +253,11 @@
                         <obj_property name="UseCustomSignalColor">true</obj_property>
                         <obj_property name="CustomSignalColor">turquoise</obj_property>
                         <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                        <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_calc_rotations_fu_245/grp_qrf_alt_Pipeline_calc_rotations_fu_245_activity.dataflowTxWaveData.Cycles</obj_property>
-                        <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_calc_rotations_fu_245/grp_qrf_alt_Pipeline_calc_rotations_fu_245_activity.dataflowTxWaveData.OutStanding</obj_property>
-                        <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_calc_rotations_fu_245/grp_qrf_alt_Pipeline_calc_rotations_fu_245_activity.dataflowTxTooltipData</obj_property>
+                        <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_calc_rotations_fu_245/grp_qrf_alt_Pipeline_calc_rotations_fu_245_activity.dataflowTxWaveData.Cycles</obj_property>
+                        <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_calc_rotations_fu_245/grp_qrf_alt_Pipeline_calc_rotations_fu_245_activity.dataflowTxWaveData.OutStanding</obj_property>
+                        <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_calc_rotations_fu_245/grp_qrf_alt_Pipeline_calc_rotations_fu_245_activity.dataflowTxTooltipData</obj_property>
                      </wvobject>
-                     <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_activity">
+                     <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_activity">
                         <obj_property name="label">grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_activity</obj_property>
                         <obj_property name="DisplayName">label</obj_property>
                         <obj_property name="UseFullPath">true</obj_property>
@@ -253,11 +269,11 @@
                         <obj_property name="UseCustomSignalColor">true</obj_property>
                         <obj_property name="CustomSignalColor">turquoise</obj_property>
                         <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                        <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_activity.dataflowTxWaveData.Cycles</obj_property>
-                        <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_activity.dataflowTxWaveData.OutStanding</obj_property>
-                        <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_activity.dataflowTxTooltipData</obj_property>
+                        <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_activity.dataflowTxWaveData.Cycles</obj_property>
+                        <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_activity.dataflowTxWaveData.OutStanding</obj_property>
+                        <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_activity.dataflowTxTooltipData</obj_property>
                      </wvobject>
-                     <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_col_assign_loop_fu_290/grp_qrf_alt_Pipeline_col_assign_loop_fu_290_activity">
+                     <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_col_assign_loop_fu_290/grp_qrf_alt_Pipeline_col_assign_loop_fu_290_activity">
                         <obj_property name="label">grp_qrf_alt_Pipeline_col_assign_loop_fu_290_activity</obj_property>
                         <obj_property name="DisplayName">label</obj_property>
                         <obj_property name="UseFullPath">true</obj_property>
@@ -269,13 +285,29 @@
                         <obj_property name="UseCustomSignalColor">true</obj_property>
                         <obj_property name="CustomSignalColor">turquoise</obj_property>
                         <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                        <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_col_assign_loop_fu_290/grp_qrf_alt_Pipeline_col_assign_loop_fu_290_activity.dataflowTxWaveData.Cycles</obj_property>
-                        <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_col_assign_loop_fu_290/grp_qrf_alt_Pipeline_col_assign_loop_fu_290_activity.dataflowTxWaveData.OutStanding</obj_property>
-                        <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_col_assign_loop_fu_290/grp_qrf_alt_Pipeline_col_assign_loop_fu_290_activity.dataflowTxTooltipData</obj_property>
+                        <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_col_assign_loop_fu_290/grp_qrf_alt_Pipeline_col_assign_loop_fu_290_activity.dataflowTxWaveData.Cycles</obj_property>
+                        <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_col_assign_loop_fu_290/grp_qrf_alt_Pipeline_col_assign_loop_fu_290_activity.dataflowTxWaveData.OutStanding</obj_property>
+                        <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_col_assign_loop_fu_290/grp_qrf_alt_Pipeline_col_assign_loop_fu_290_activity.dataflowTxTooltipData</obj_property>
                      </wvobject>
                   </wvobject>
                </wvobject>
-               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/matrixMultiply_U0_activity">
+               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/copy_matrxStrm_4_U0_activity">
+                  <obj_property name="label">copy_matrxStrm_4_U0_activity</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <obj_property name="UseFullPath">true</obj_property>
+                  <obj_property name="ElementShortName">copy_matrxStrm_4_U0_activity</obj_property>
+                  <obj_property name="ObjectShortName">copy_matrxStrm_4_U0_activity</obj_property>
+                  <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+                  <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+                  <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+                  <obj_property name="UseCustomSignalColor">true</obj_property>
+                  <obj_property name="CustomSignalColor">turquoise</obj_property>
+                  <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/copy_matrxStrm_4_U0_activity.dataflowTxWaveData.Cycles</obj_property>
+                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/copy_matrxStrm_4_U0_activity.dataflowTxWaveData.OutStanding</obj_property>
+                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/copy_matrxStrm_4_U0_activity.dataflowTxTooltipData</obj_property>
+               </wvobject>
+               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/matrixMultiply_U0_activity">
                   <obj_property name="label">matrixMultiply_U0_activity</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
                   <obj_property name="UseFullPath">true</obj_property>
@@ -287,10 +319,10 @@
                   <obj_property name="UseCustomSignalColor">true</obj_property>
                   <obj_property name="CustomSignalColor">turquoise</obj_property>
                   <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/matrixMultiply_U0_activity.dataflowTxWaveData.Cycles</obj_property>
-                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/matrixMultiply_U0_activity.dataflowTxWaveData.OutStanding</obj_property>
-                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/matrixMultiply_U0_activity.dataflowTxTooltipData</obj_property>
-                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity">
+                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/matrixMultiply_U0_activity.dataflowTxWaveData.Cycles</obj_property>
+                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/matrixMultiply_U0_activity.dataflowTxWaveData.OutStanding</obj_property>
+                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/matrixMultiply_U0_activity.dataflowTxTooltipData</obj_property>
+                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity">
                      <obj_property name="label">grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
                      <obj_property name="UseFullPath">true</obj_property>
@@ -302,11 +334,11 @@
                      <obj_property name="UseCustomSignalColor">true</obj_property>
                      <obj_property name="CustomSignalColor">turquoise</obj_property>
                      <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity.dataflowTxWaveData.Cycles</obj_property>
-                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity.dataflowTxWaveData.OutStanding</obj_property>
-                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity.dataflowTxTooltipData</obj_property>
+                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity.dataflowTxWaveData.Cycles</obj_property>
+                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity.dataflowTxWaveData.OutStanding</obj_property>
+                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity.dataflowTxTooltipData</obj_property>
                   </wvobject>
-                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity">
+                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity">
                      <obj_property name="label">grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
                      <obj_property name="UseFullPath">true</obj_property>
@@ -318,11 +350,11 @@
                      <obj_property name="UseCustomSignalColor">true</obj_property>
                      <obj_property name="CustomSignalColor">turquoise</obj_property>
                      <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity.dataflowTxWaveData.Cycles</obj_property>
-                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity.dataflowTxWaveData.OutStanding</obj_property>
-                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity.dataflowTxTooltipData</obj_property>
+                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity.dataflowTxWaveData.Cycles</obj_property>
+                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity.dataflowTxWaveData.OutStanding</obj_property>
+                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity.dataflowTxTooltipData</obj_property>
                   </wvobject>
-                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiplyAddTree_fu_136/grp_matrixMultiplyAddTree_fu_136_activity">
+                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiplyAddTree_fu_136/grp_matrixMultiplyAddTree_fu_136_activity">
                      <obj_property name="label">grp_matrixMultiplyAddTree_fu_136_activity</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
                      <obj_property name="UseFullPath">true</obj_property>
@@ -334,11 +366,11 @@
                      <obj_property name="UseCustomSignalColor">true</obj_property>
                      <obj_property name="CustomSignalColor">turquoise</obj_property>
                      <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiplyAddTree_fu_136/grp_matrixMultiplyAddTree_fu_136_activity.dataflowTxWaveData.Cycles</obj_property>
-                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiplyAddTree_fu_136/grp_matrixMultiplyAddTree_fu_136_activity.dataflowTxWaveData.OutStanding</obj_property>
-                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiplyAddTree_fu_136/grp_matrixMultiplyAddTree_fu_136_activity.dataflowTxTooltipData</obj_property>
+                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiplyAddTree_fu_136/grp_matrixMultiplyAddTree_fu_136_activity.dataflowTxWaveData.Cycles</obj_property>
+                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiplyAddTree_fu_136/grp_matrixMultiplyAddTree_fu_136_activity.dataflowTxWaveData.OutStanding</obj_property>
+                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiplyAddTree_fu_136/grp_matrixMultiplyAddTree_fu_136_activity.dataflowTxTooltipData</obj_property>
                   </wvobject>
-                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity">
+                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity">
                      <obj_property name="label">grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
                      <obj_property name="UseFullPath">true</obj_property>
@@ -350,43 +382,123 @@
                      <obj_property name="UseCustomSignalColor">true</obj_property>
                      <obj_property name="CustomSignalColor">turquoise</obj_property>
                      <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity.dataflowTxWaveData.Cycles</obj_property>
-                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity.dataflowTxWaveData.OutStanding</obj_property>
-                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity.dataflowTxTooltipData</obj_property>
+                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity.dataflowTxWaveData.Cycles</obj_property>
+                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity.dataflowTxWaveData.OutStanding</obj_property>
+                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity.dataflowTxTooltipData</obj_property>
+                  </wvobject>
+               </wvobject>
+               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/matrixMultiply_1_U0_activity">
+                  <obj_property name="label">matrixMultiply_1_U0_activity</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <obj_property name="UseFullPath">true</obj_property>
+                  <obj_property name="ElementShortName">matrixMultiply_1_U0_activity</obj_property>
+                  <obj_property name="ObjectShortName">matrixMultiply_1_U0_activity</obj_property>
+                  <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+                  <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+                  <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+                  <obj_property name="UseCustomSignalColor">true</obj_property>
+                  <obj_property name="CustomSignalColor">turquoise</obj_property>
+                  <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/matrixMultiply_1_U0_activity.dataflowTxWaveData.Cycles</obj_property>
+                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/matrixMultiply_1_U0_activity.dataflowTxWaveData.OutStanding</obj_property>
+                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/matrixMultiply_1_U0_activity.dataflowTxTooltipData</obj_property>
+                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity">
+                     <obj_property name="label">grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity</obj_property>
+                     <obj_property name="DisplayName">label</obj_property>
+                     <obj_property name="UseFullPath">true</obj_property>
+                     <obj_property name="ElementShortName">grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity</obj_property>
+                     <obj_property name="ObjectShortName">grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity</obj_property>
+                     <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+                     <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+                     <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+                     <obj_property name="UseCustomSignalColor">true</obj_property>
+                     <obj_property name="CustomSignalColor">turquoise</obj_property>
+                     <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity.dataflowTxWaveData.Cycles</obj_property>
+                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity.dataflowTxWaveData.OutStanding</obj_property>
+                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity.dataflowTxTooltipData</obj_property>
+                  </wvobject>
+                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity">
+                     <obj_property name="label">grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity</obj_property>
+                     <obj_property name="DisplayName">label</obj_property>
+                     <obj_property name="UseFullPath">true</obj_property>
+                     <obj_property name="ElementShortName">grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity</obj_property>
+                     <obj_property name="ObjectShortName">grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity</obj_property>
+                     <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+                     <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+                     <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+                     <obj_property name="UseCustomSignalColor">true</obj_property>
+                     <obj_property name="CustomSignalColor">turquoise</obj_property>
+                     <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity.dataflowTxWaveData.Cycles</obj_property>
+                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity.dataflowTxWaveData.OutStanding</obj_property>
+                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity.dataflowTxTooltipData</obj_property>
+                  </wvobject>
+                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiplyAddTree_fu_136/grp_matrixMultiplyAddTree_fu_136_activity">
+                     <obj_property name="label">grp_matrixMultiplyAddTree_fu_136_activity</obj_property>
+                     <obj_property name="DisplayName">label</obj_property>
+                     <obj_property name="UseFullPath">true</obj_property>
+                     <obj_property name="ElementShortName">grp_matrixMultiplyAddTree_fu_136_activity</obj_property>
+                     <obj_property name="ObjectShortName">grp_matrixMultiplyAddTree_fu_136_activity</obj_property>
+                     <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+                     <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+                     <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+                     <obj_property name="UseCustomSignalColor">true</obj_property>
+                     <obj_property name="CustomSignalColor">turquoise</obj_property>
+                     <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiplyAddTree_fu_136/grp_matrixMultiplyAddTree_fu_136_activity.dataflowTxWaveData.Cycles</obj_property>
+                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiplyAddTree_fu_136/grp_matrixMultiplyAddTree_fu_136_activity.dataflowTxWaveData.OutStanding</obj_property>
+                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiplyAddTree_fu_136/grp_matrixMultiplyAddTree_fu_136_activity.dataflowTxTooltipData</obj_property>
+                  </wvobject>
+                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity">
+                     <obj_property name="label">grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity</obj_property>
+                     <obj_property name="DisplayName">label</obj_property>
+                     <obj_property name="UseFullPath">true</obj_property>
+                     <obj_property name="ElementShortName">grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity</obj_property>
+                     <obj_property name="ObjectShortName">grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity</obj_property>
+                     <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+                     <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+                     <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+                     <obj_property name="UseCustomSignalColor">true</obj_property>
+                     <obj_property name="CustomSignalColor">turquoise</obj_property>
+                     <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity.dataflowTxWaveData.Cycles</obj_property>
+                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity.dataflowTxWaveData.OutStanding</obj_property>
+                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity.dataflowTxTooltipData</obj_property>
                   </wvobject>
                </wvobject>
             </wvobject>
-            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93/grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_activity">
-               <obj_property name="label">grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_activity</obj_property>
+            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116/grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_activity">
+               <obj_property name="label">grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_activity</obj_property>
                <obj_property name="DisplayName">label</obj_property>
                <obj_property name="UseFullPath">true</obj_property>
-               <obj_property name="ElementShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_activity</obj_property>
+               <obj_property name="ElementShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_activity</obj_property>
                <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                <obj_property name="UseCustomSignalColor">true</obj_property>
                <obj_property name="CustomSignalColor">turquoise</obj_property>
                <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93/grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_activity.dataflowTxWaveData.Cycles</obj_property>
-               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93/grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_activity.dataflowTxWaveData.OutStanding</obj_property>
-               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93/grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_activity.dataflowTxTooltipData</obj_property>
+               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116/grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116/grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116/grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_activity.dataflowTxTooltipData</obj_property>
             </wvobject>
-            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100/grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_activity">
-               <obj_property name="label">grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_activity</obj_property>
+            <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126/grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_activity">
+               <obj_property name="label">grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_activity</obj_property>
                <obj_property name="DisplayName">label</obj_property>
                <obj_property name="UseFullPath">true</obj_property>
-               <obj_property name="ElementShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_activity</obj_property>
+               <obj_property name="ElementShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_activity</obj_property>
                <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                <obj_property name="UseCustomSignalColor">true</obj_property>
                <obj_property name="CustomSignalColor">turquoise</obj_property>
                <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100/grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_activity.dataflowTxWaveData.Cycles</obj_property>
-               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100/grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_activity.dataflowTxWaveData.OutStanding</obj_property>
-               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100/grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_activity.dataflowTxTooltipData</obj_property>
+               <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126/grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126/grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126/grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_activity.dataflowTxTooltipData</obj_property>
             </wvobject>
          </wvobject>
       </wvobject>
@@ -611,21 +723,25 @@
       <wvobject type="group" fp_name="qr_iteration_4_U0_group">
          <obj_property name="label">qr_iteration_4_U0</obj_property>
          <obj_property name="DisplayName">label</obj_property>
-         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72/grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_activity">
-            <obj_property name="ElementShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_activity</obj_property>
-            <obj_property name="ObjectShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_activity</obj_property>
+         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88/grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_activity">
+            <obj_property name="ElementShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_activity</obj_property>
          </wvobject>
-         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/grp_qr_single_iteration_4_s_fu_79_activity">
-            <obj_property name="ElementShortName">grp_qr_single_iteration_4_s_fu_79_activity</obj_property>
-            <obj_property name="ObjectShortName">grp_qr_single_iteration_4_s_fu_79_activity</obj_property>
+         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93/grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_activity">
+            <obj_property name="ElementShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_activity</obj_property>
          </wvobject>
-         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93/grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_activity">
-            <obj_property name="ElementShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_activity</obj_property>
-            <obj_property name="ObjectShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_activity</obj_property>
+         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/grp_qr_single_iteration_4_s_fu_100_activity">
+            <obj_property name="ElementShortName">grp_qr_single_iteration_4_s_fu_100_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_qr_single_iteration_4_s_fu_100_activity</obj_property>
          </wvobject>
-         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100/grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_activity">
-            <obj_property name="ElementShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_activity</obj_property>
-            <obj_property name="ObjectShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_activity</obj_property>
+         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116/grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_activity">
+            <obj_property name="ElementShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_activity</obj_property>
+         </wvobject>
+         <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126/grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_activity">
+            <obj_property name="ElementShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_activity</obj_property>
          </wvobject>
          <wvobject type="group" fp_name="qr_iteration_4_U0_Input_group">
             <obj_property name="label">Input Channels</obj_property>
@@ -756,54 +872,96 @@
                   <obj_property name="ObjectShortName">vectorEigvalsStrm_write</obj_property>
                </wvobject>
             </wvobject>
+            <wvobject type="group" fp_name="matrixEigvecsStrm_group">
+               <obj_property name="label">matrixEigvecsStrm(FIFO)</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/matrixEigvecsStrm_din">
+               </wvobject>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/matrixEigvecsStrm_full_n">
+                  <obj_property name="ElementShortName">matrixEigvecsStrm_full_n</obj_property>
+                  <obj_property name="ObjectShortName">matrixEigvecsStrm_full_n</obj_property>
+               </wvobject>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/matrixEigvecsStrm_write">
+                  <obj_property name="ElementShortName">matrixEigvecsStrm_write</obj_property>
+                  <obj_property name="ObjectShortName">matrixEigvecsStrm_write</obj_property>
+               </wvobject>
+            </wvobject>
          </wvobject>
-         <wvobject type="group" fp_name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_group">
-            <obj_property name="label">grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72</obj_property>
+         <wvobject type="group" fp_name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_group">
+            <obj_property name="label">grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88</obj_property>
             <obj_property name="DisplayName">label</obj_property>
-            <wvobject type="group" fp_name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_Handshake_group">
+            <wvobject type="group" fp_name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_Handshake_group">
                <obj_property name="label">Block-level handshake</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72/ap_start">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88/ap_start">
                   <obj_property name="ElementShortName">ap_start</obj_property>
                   <obj_property name="ObjectShortName">ap_start</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72/ap_ready">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88/ap_ready">
                   <obj_property name="ElementShortName">ap_ready</obj_property>
                   <obj_property name="ObjectShortName">ap_ready</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72/ap_done">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88/ap_done">
                   <obj_property name="ElementShortName">ap_done</obj_property>
                   <obj_property name="ObjectShortName">ap_done</obj_property>
                </wvobject>
             </wvobject>
          </wvobject>
-         <wvobject type="group" fp_name="grp_qr_single_iteration_4_s_fu_79_group">
-            <obj_property name="label">grp_qr_single_iteration_4_s_fu_79</obj_property>
+         <wvobject type="group" fp_name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_group">
+            <obj_property name="label">grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93</obj_property>
             <obj_property name="DisplayName">label</obj_property>
-            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_activity">
+            <wvobject type="group" fp_name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_Handshake_group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93/ap_start">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93/ap_ready">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93/ap_done">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+         <wvobject type="group" fp_name="grp_qr_single_iteration_4_s_fu_100_group">
+            <obj_property name="label">grp_qr_single_iteration_4_s_fu_100</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_activity">
                <obj_property name="ElementShortName">qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_activity</obj_property>
                <obj_property name="ObjectShortName">qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_activity</obj_property>
             </wvobject>
-            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/matrixMultiply_U0_activity">
+            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/copy_matrxStrm_4_U0_activity">
+               <obj_property name="ElementShortName">copy_matrxStrm_4_U0_activity</obj_property>
+               <obj_property name="ObjectShortName">copy_matrxStrm_4_U0_activity</obj_property>
+            </wvobject>
+            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/matrixMultiply_U0_activity">
                <obj_property name="ElementShortName">matrixMultiply_U0_activity</obj_property>
                <obj_property name="ObjectShortName">matrixMultiply_U0_activity</obj_property>
             </wvobject>
-            <wvobject type="group" fp_name="grp_qr_single_iteration_4_s_fu_79_Handshake_group">
+            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/matrixMultiply_1_U0_activity">
+               <obj_property name="ElementShortName">matrixMultiply_1_U0_activity</obj_property>
+               <obj_property name="ObjectShortName">matrixMultiply_1_U0_activity</obj_property>
+            </wvobject>
+            <wvobject type="group" fp_name="grp_qr_single_iteration_4_s_fu_100_Handshake_group">
                <obj_property name="label">Block-level handshake</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/ap_start">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/ap_start">
                   <obj_property name="ElementShortName">ap_start</obj_property>
                   <obj_property name="ObjectShortName">ap_start</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/ap_ready">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/ap_ready">
                   <obj_property name="ElementShortName">ap_ready</obj_property>
                   <obj_property name="ObjectShortName">ap_ready</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/ap_done">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/ap_done">
                   <obj_property name="ElementShortName">ap_done</obj_property>
                   <obj_property name="ObjectShortName">ap_done</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/ap_continue">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/ap_continue">
                   <obj_property name="ElementShortName">ap_continue</obj_property>
                   <obj_property name="ObjectShortName">ap_continue</obj_property>
                </wvobject>
@@ -811,7 +969,7 @@
             <wvobject type="group" fp_name="qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_group">
                <obj_property name="label">qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_activity">
+               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_activity">
                   <obj_property name="ElementShortName">grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_activity</obj_property>
                   <obj_property name="ObjectShortName">grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_activity</obj_property>
                </wvobject>
@@ -821,15 +979,15 @@
                   <wvobject type="group" fp_name="matrixTinStrm_group">
                      <obj_property name="label">matrixTinStrm(FIFO)</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/matrixTinStrm_dout">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/matrixTinStrm_dout">
                         <obj_property name="ElementShortName">matrixTinStrm_dout[63:0]</obj_property>
                         <obj_property name="ObjectShortName">matrixTinStrm_dout[63:0]</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/matrixTinStrm_empty_n">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/matrixTinStrm_empty_n">
                         <obj_property name="ElementShortName">matrixTinStrm_empty_n</obj_property>
                         <obj_property name="ObjectShortName">matrixTinStrm_empty_n</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/matrixTinStrm_read">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/matrixTinStrm_read">
                         <obj_property name="ElementShortName">matrixTinStrm_read</obj_property>
                         <obj_property name="ObjectShortName">matrixTinStrm_read</obj_property>
                      </wvobject>
@@ -837,15 +995,15 @@
                   <wvobject type="group" fp_name="CONFIG_BATCH_CNTS_group">
                      <obj_property name="label">CONFIG_BATCH_CNTS(PIPO)</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/CONFIG_BATCH_CNTS_address0">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/CONFIG_BATCH_CNTS_address0">
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/CONFIG_BATCH_CNTS_q0">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/CONFIG_BATCH_CNTS_q0">
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/CONFIG_BATCH_CNTS_ce0">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/CONFIG_BATCH_CNTS_ce0">
                         <obj_property name="ElementShortName">CONFIG_BATCH_CNTS_ce0</obj_property>
                         <obj_property name="ObjectShortName">CONFIG_BATCH_CNTS_ce0</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/ap_ready">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/ap_ready">
                         <obj_property name="ElementShortName">ap_ready</obj_property>
                         <obj_property name="ObjectShortName">ap_ready</obj_property>
                         <obj_property name="label">ap_ready(t_read)</obj_property>
@@ -855,15 +1013,15 @@
                   <wvobject type="group" fp_name="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_group">
                      <obj_property name="label">void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0(PIPO)</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_address0">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_address0">
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_q0">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_q0">
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_ce0">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_ce0">
                         <obj_property name="ElementShortName">void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_ce0</obj_property>
                         <obj_property name="ObjectShortName">void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_ce0</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/ap_ready">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/ap_ready">
                         <obj_property name="ElementShortName">ap_ready</obj_property>
                         <obj_property name="ObjectShortName">ap_ready</obj_property>
                         <obj_property name="label">ap_ready(t_read)</obj_property>
@@ -873,15 +1031,15 @@
                   <wvobject type="group" fp_name="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_group">
                      <obj_property name="label">void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1(PIPO)</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_address0">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_address0">
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_q0">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_q0">
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_ce0">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_ce0">
                         <obj_property name="ElementShortName">void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_ce0</obj_property>
                         <obj_property name="ObjectShortName">void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_ce0</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/ap_ready">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/ap_ready">
                         <obj_property name="ElementShortName">ap_ready</obj_property>
                         <obj_property name="ObjectShortName">ap_ready</obj_property>
                         <obj_property name="label">ap_ready(t_read)</obj_property>
@@ -891,15 +1049,15 @@
                   <wvobject type="group" fp_name="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_group">
                      <obj_property name="label">void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2(PIPO)</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_address0">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_address0">
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_q0">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_q0">
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_ce0">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_ce0">
                         <obj_property name="ElementShortName">void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_ce0</obj_property>
                         <obj_property name="ObjectShortName">void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_ce0</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/ap_ready">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/ap_ready">
                         <obj_property name="ElementShortName">ap_ready</obj_property>
                         <obj_property name="ObjectShortName">ap_ready</obj_property>
                         <obj_property name="label">ap_ready(t_read)</obj_property>
@@ -910,23 +1068,23 @@
                <wvobject type="group" fp_name="qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_Handshake_group">
                   <obj_property name="label">Block-level handshake</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/ap_start">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/ap_start">
                      <obj_property name="ElementShortName">ap_start</obj_property>
                      <obj_property name="ObjectShortName">ap_start</obj_property>
                   </wvobject>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/real_start">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/real_start">
                      <obj_property name="ElementShortName">real_start</obj_property>
                      <obj_property name="ObjectShortName">real_start</obj_property>
                   </wvobject>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/ap_ready">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/ap_ready">
                      <obj_property name="ElementShortName">ap_ready</obj_property>
                      <obj_property name="ObjectShortName">ap_ready</obj_property>
                   </wvobject>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/ap_done">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/ap_done">
                      <obj_property name="ElementShortName">ap_done</obj_property>
                      <obj_property name="ObjectShortName">ap_done</obj_property>
                   </wvobject>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/ap_continue">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/ap_continue">
                      <obj_property name="ElementShortName">ap_continue</obj_property>
                      <obj_property name="ObjectShortName">ap_continue</obj_property>
                   </wvobject>
@@ -934,30 +1092,30 @@
                <wvobject type="group" fp_name="qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0_Output_group">
                   <obj_property name="label">Output Channels</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
-                  <wvobject type="group" fp_name="matrixQStrm_group">
-                     <obj_property name="label">matrixQStrm(matrixQStrm_U, FIFO)</obj_property>
+                  <wvobject type="group" fp_name="matrixQStrm1_group">
+                     <obj_property name="label">matrixQStrm1(matrixQStrm1_U, FIFO)</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/matrixQStrm_din">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/matrixQStrm1_din">
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/matrixQStrm_full_n">
-                        <obj_property name="ElementShortName">matrixQStrm_full_n</obj_property>
-                        <obj_property name="ObjectShortName">matrixQStrm_full_n</obj_property>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/matrixQStrm1_full_n">
+                        <obj_property name="ElementShortName">matrixQStrm1_full_n</obj_property>
+                        <obj_property name="ObjectShortName">matrixQStrm1_full_n</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/matrixQStrm_write">
-                        <obj_property name="ElementShortName">matrixQStrm_write</obj_property>
-                        <obj_property name="ObjectShortName">matrixQStrm_write</obj_property>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/matrixQStrm1_write">
+                        <obj_property name="ElementShortName">matrixQStrm1_write</obj_property>
+                        <obj_property name="ObjectShortName">matrixQStrm1_write</obj_property>
                      </wvobject>
                   </wvobject>
                   <wvobject type="group" fp_name="matrixRStrm_group">
                      <obj_property name="label">matrixRStrm(matrixRStrm_U, FIFO)</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/matrixRStrm_din">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/matrixRStrm_din">
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/matrixRStrm_full_n">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/matrixRStrm_full_n">
                         <obj_property name="ElementShortName">matrixRStrm_full_n</obj_property>
                         <obj_property name="ObjectShortName">matrixRStrm_full_n</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/matrixRStrm_write">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/matrixRStrm_write">
                         <obj_property name="ElementShortName">matrixRStrm_write</obj_property>
                         <obj_property name="ObjectShortName">matrixRStrm_write</obj_property>
                      </wvobject>
@@ -966,34 +1124,34 @@
                <wvobject type="group" fp_name="grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_group">
                   <obj_property name="label">grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
-                  <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_activity">
+                  <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_activity">
                      <obj_property name="ElementShortName">grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_activity</obj_property>
                      <obj_property name="ObjectShortName">grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_activity</obj_property>
                   </wvobject>
-                  <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_calc_rotations_fu_245/grp_qrf_alt_Pipeline_calc_rotations_fu_245_activity">
+                  <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_calc_rotations_fu_245/grp_qrf_alt_Pipeline_calc_rotations_fu_245_activity">
                      <obj_property name="ElementShortName">grp_qrf_alt_Pipeline_calc_rotations_fu_245_activity</obj_property>
                      <obj_property name="ObjectShortName">grp_qrf_alt_Pipeline_calc_rotations_fu_245_activity</obj_property>
                   </wvobject>
-                  <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_activity">
+                  <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_activity">
                      <obj_property name="ElementShortName">grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_activity</obj_property>
                      <obj_property name="ObjectShortName">grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_activity</obj_property>
                   </wvobject>
-                  <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_col_assign_loop_fu_290/grp_qrf_alt_Pipeline_col_assign_loop_fu_290_activity">
+                  <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_col_assign_loop_fu_290/grp_qrf_alt_Pipeline_col_assign_loop_fu_290_activity">
                      <obj_property name="ElementShortName">grp_qrf_alt_Pipeline_col_assign_loop_fu_290_activity</obj_property>
                      <obj_property name="ObjectShortName">grp_qrf_alt_Pipeline_col_assign_loop_fu_290_activity</obj_property>
                   </wvobject>
                   <wvobject type="group" fp_name="grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26_Handshake_group">
                      <obj_property name="label">Block-level handshake</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/ap_start">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/ap_start">
                         <obj_property name="ElementShortName">ap_start</obj_property>
                         <obj_property name="ObjectShortName">ap_start</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/ap_ready">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/ap_ready">
                         <obj_property name="ElementShortName">ap_ready</obj_property>
                         <obj_property name="ObjectShortName">ap_ready</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/ap_done">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/ap_done">
                         <obj_property name="ElementShortName">ap_done</obj_property>
                         <obj_property name="ObjectShortName">ap_done</obj_property>
                      </wvobject>
@@ -1004,15 +1162,15 @@
                      <wvobject type="group" fp_name="grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_Handshake_group">
                         <obj_property name="label">Block-level handshake</obj_property>
                         <obj_property name="DisplayName">label</obj_property>
-                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232/ap_start">
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232/ap_start">
                            <obj_property name="ElementShortName">ap_start</obj_property>
                            <obj_property name="ObjectShortName">ap_start</obj_property>
                         </wvobject>
-                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232/ap_ready">
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232/ap_ready">
                            <obj_property name="ElementShortName">ap_ready</obj_property>
                            <obj_property name="ObjectShortName">ap_ready</obj_property>
                         </wvobject>
-                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232/ap_done">
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232/ap_done">
                            <obj_property name="ElementShortName">ap_done</obj_property>
                            <obj_property name="ObjectShortName">ap_done</obj_property>
                         </wvobject>
@@ -1024,15 +1182,15 @@
                      <wvobject type="group" fp_name="grp_qrf_alt_Pipeline_calc_rotations_fu_245_Handshake_group">
                         <obj_property name="label">Block-level handshake</obj_property>
                         <obj_property name="DisplayName">label</obj_property>
-                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_calc_rotations_fu_245/ap_start">
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_calc_rotations_fu_245/ap_start">
                            <obj_property name="ElementShortName">ap_start</obj_property>
                            <obj_property name="ObjectShortName">ap_start</obj_property>
                         </wvobject>
-                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_calc_rotations_fu_245/ap_ready">
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_calc_rotations_fu_245/ap_ready">
                            <obj_property name="ElementShortName">ap_ready</obj_property>
                            <obj_property name="ObjectShortName">ap_ready</obj_property>
                         </wvobject>
-                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_calc_rotations_fu_245/ap_done">
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_calc_rotations_fu_245/ap_done">
                            <obj_property name="ElementShortName">ap_done</obj_property>
                            <obj_property name="ObjectShortName">ap_done</obj_property>
                         </wvobject>
@@ -1044,15 +1202,15 @@
                      <wvobject type="group" fp_name="grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_Handshake_group">
                         <obj_property name="label">Block-level handshake</obj_property>
                         <obj_property name="DisplayName">label</obj_property>
-                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268/ap_start">
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268/ap_start">
                            <obj_property name="ElementShortName">ap_start</obj_property>
                            <obj_property name="ObjectShortName">ap_start</obj_property>
                         </wvobject>
-                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268/ap_ready">
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268/ap_ready">
                            <obj_property name="ElementShortName">ap_ready</obj_property>
                            <obj_property name="ObjectShortName">ap_ready</obj_property>
                         </wvobject>
-                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268/ap_done">
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268/ap_done">
                            <obj_property name="ElementShortName">ap_done</obj_property>
                            <obj_property name="ObjectShortName">ap_done</obj_property>
                         </wvobject>
@@ -1064,15 +1222,15 @@
                      <wvobject type="group" fp_name="grp_qrf_alt_Pipeline_col_assign_loop_fu_290_Handshake_group">
                         <obj_property name="label">Block-level handshake</obj_property>
                         <obj_property name="DisplayName">label</obj_property>
-                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_col_assign_loop_fu_290/ap_start">
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_col_assign_loop_fu_290/ap_start">
                            <obj_property name="ElementShortName">ap_start</obj_property>
                            <obj_property name="ObjectShortName">ap_start</obj_property>
                         </wvobject>
-                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_col_assign_loop_fu_290/ap_ready">
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_col_assign_loop_fu_290/ap_ready">
                            <obj_property name="ElementShortName">ap_ready</obj_property>
                            <obj_property name="ObjectShortName">ap_ready</obj_property>
                         </wvobject>
-                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_col_assign_loop_fu_290/ap_done">
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0/grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26/grp_qrf_alt_Pipeline_col_assign_loop_fu_290/ap_done">
                            <obj_property name="ElementShortName">ap_done</obj_property>
                            <obj_property name="ObjectShortName">ap_done</obj_property>
                         </wvobject>
@@ -1080,22 +1238,114 @@
                   </wvobject>
                </wvobject>
             </wvobject>
+            <wvobject type="group" fp_name="copy_matrxStrm_4_U0_group">
+               <obj_property name="label">copy_matrxStrm_4_U0</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject type="group" fp_name="copy_matrxStrm_4_U0_Input_group">
+                  <obj_property name="label">Input Channels</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <wvobject type="group" fp_name="matrixQStrm1_group">
+                     <obj_property name="label">matrixQStrm1(matrixQStrm1_U, FIFO)</obj_property>
+                     <obj_property name="DisplayName">label</obj_property>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/matrixQStrm1_blk_n">
+                        <obj_property name="ElementShortName">matrixQStrm1_blk_n</obj_property>
+                        <obj_property name="ObjectShortName">matrixQStrm1_blk_n</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/matrixQStrm1_dout">
+                        <obj_property name="ElementShortName">matrixQStrm1_dout[63:0]</obj_property>
+                        <obj_property name="ObjectShortName">matrixQStrm1_dout[63:0]</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/matrixQStrm1_empty_n">
+                        <obj_property name="ElementShortName">matrixQStrm1_empty_n</obj_property>
+                        <obj_property name="ObjectShortName">matrixQStrm1_empty_n</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/matrixQStrm1_read">
+                        <obj_property name="ElementShortName">matrixQStrm1_read</obj_property>
+                        <obj_property name="ObjectShortName">matrixQStrm1_read</obj_property>
+                     </wvobject>
+                  </wvobject>
+               </wvobject>
+               <wvobject type="group" fp_name="copy_matrxStrm_4_U0_Handshake_group">
+                  <obj_property name="label">Block-level handshake</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/ap_start">
+                     <obj_property name="ElementShortName">ap_start</obj_property>
+                     <obj_property name="ObjectShortName">ap_start</obj_property>
+                  </wvobject>
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/real_start">
+                     <obj_property name="ElementShortName">real_start</obj_property>
+                     <obj_property name="ObjectShortName">real_start</obj_property>
+                  </wvobject>
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/ap_ready">
+                     <obj_property name="ElementShortName">ap_ready</obj_property>
+                     <obj_property name="ObjectShortName">ap_ready</obj_property>
+                  </wvobject>
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/ap_done">
+                     <obj_property name="ElementShortName">ap_done</obj_property>
+                     <obj_property name="ObjectShortName">ap_done</obj_property>
+                  </wvobject>
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/ap_continue">
+                     <obj_property name="ElementShortName">ap_continue</obj_property>
+                     <obj_property name="ObjectShortName">ap_continue</obj_property>
+                  </wvobject>
+               </wvobject>
+               <wvobject type="group" fp_name="copy_matrxStrm_4_U0_Output_group">
+                  <obj_property name="label">Output Channels</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <wvobject type="group" fp_name="matrixQStrm2_group">
+                     <obj_property name="label">matrixQStrm2(matrixQStrm2_U, FIFO)</obj_property>
+                     <obj_property name="DisplayName">label</obj_property>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/matrixQStrm2_blk_n">
+                        <obj_property name="ElementShortName">matrixQStrm2_blk_n</obj_property>
+                        <obj_property name="ObjectShortName">matrixQStrm2_blk_n</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/matrixQStrm2_din">
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/matrixQStrm2_full_n">
+                        <obj_property name="ElementShortName">matrixQStrm2_full_n</obj_property>
+                        <obj_property name="ObjectShortName">matrixQStrm2_full_n</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/matrixQStrm2_write">
+                        <obj_property name="ElementShortName">matrixQStrm2_write</obj_property>
+                        <obj_property name="ObjectShortName">matrixQStrm2_write</obj_property>
+                     </wvobject>
+                  </wvobject>
+                  <wvobject type="group" fp_name="matrixQStrm3_group">
+                     <obj_property name="label">matrixQStrm3(matrixQStrm3_U, FIFO)</obj_property>
+                     <obj_property name="DisplayName">label</obj_property>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/matrixQStrm3_blk_n">
+                        <obj_property name="ElementShortName">matrixQStrm3_blk_n</obj_property>
+                        <obj_property name="ObjectShortName">matrixQStrm3_blk_n</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/matrixQStrm3_din">
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/matrixQStrm3_full_n">
+                        <obj_property name="ElementShortName">matrixQStrm3_full_n</obj_property>
+                        <obj_property name="ObjectShortName">matrixQStrm3_full_n</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/copy_matrxStrm_4_U0/matrixQStrm3_write">
+                        <obj_property name="ElementShortName">matrixQStrm3_write</obj_property>
+                        <obj_property name="ObjectShortName">matrixQStrm3_write</obj_property>
+                     </wvobject>
+                  </wvobject>
+               </wvobject>
+            </wvobject>
             <wvobject type="group" fp_name="matrixMultiply_U0_group">
                <obj_property name="label">matrixMultiply_U0</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity">
+               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity">
                   <obj_property name="ElementShortName">grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity</obj_property>
                   <obj_property name="ObjectShortName">grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity</obj_property>
                </wvobject>
-               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity">
+               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity">
                   <obj_property name="ElementShortName">grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity</obj_property>
                   <obj_property name="ObjectShortName">grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity</obj_property>
                </wvobject>
-               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiplyAddTree_fu_136/grp_matrixMultiplyAddTree_fu_136_activity">
+               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiplyAddTree_fu_136/grp_matrixMultiplyAddTree_fu_136_activity">
                   <obj_property name="ElementShortName">grp_matrixMultiplyAddTree_fu_136_activity</obj_property>
                   <obj_property name="ObjectShortName">grp_matrixMultiplyAddTree_fu_136_activity</obj_property>
                </wvobject>
-               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity">
+               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity">
                   <obj_property name="ElementShortName">grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity</obj_property>
                   <obj_property name="ObjectShortName">grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity</obj_property>
                </wvobject>
@@ -1105,52 +1355,52 @@
                   <wvobject type="group" fp_name="matrixRStrm_group">
                      <obj_property name="label">matrixRStrm(matrixRStrm_U, FIFO)</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/matrixRStrm_dout">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/matrixRStrm_dout">
                         <obj_property name="ElementShortName">matrixRStrm_dout[63:0]</obj_property>
                         <obj_property name="ObjectShortName">matrixRStrm_dout[63:0]</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/matrixRStrm_empty_n">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/matrixRStrm_empty_n">
                         <obj_property name="ElementShortName">matrixRStrm_empty_n</obj_property>
                         <obj_property name="ObjectShortName">matrixRStrm_empty_n</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/matrixRStrm_read">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/matrixRStrm_read">
                         <obj_property name="ElementShortName">matrixRStrm_read</obj_property>
                         <obj_property name="ObjectShortName">matrixRStrm_read</obj_property>
                      </wvobject>
                   </wvobject>
-                  <wvobject type="group" fp_name="matrixQStrm_group">
-                     <obj_property name="label">matrixQStrm(matrixQStrm_U, FIFO)</obj_property>
+                  <wvobject type="group" fp_name="matrixQStrm2_group">
+                     <obj_property name="label">matrixQStrm2(matrixQStrm2_U, FIFO)</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/matrixQStrm_dout">
-                        <obj_property name="ElementShortName">matrixQStrm_dout[63:0]</obj_property>
-                        <obj_property name="ObjectShortName">matrixQStrm_dout[63:0]</obj_property>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/matrixQStrm2_dout">
+                        <obj_property name="ElementShortName">matrixQStrm2_dout[63:0]</obj_property>
+                        <obj_property name="ObjectShortName">matrixQStrm2_dout[63:0]</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/matrixQStrm_empty_n">
-                        <obj_property name="ElementShortName">matrixQStrm_empty_n</obj_property>
-                        <obj_property name="ObjectShortName">matrixQStrm_empty_n</obj_property>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/matrixQStrm2_empty_n">
+                        <obj_property name="ElementShortName">matrixQStrm2_empty_n</obj_property>
+                        <obj_property name="ObjectShortName">matrixQStrm2_empty_n</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/matrixQStrm_read">
-                        <obj_property name="ElementShortName">matrixQStrm_read</obj_property>
-                        <obj_property name="ObjectShortName">matrixQStrm_read</obj_property>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/matrixQStrm2_read">
+                        <obj_property name="ElementShortName">matrixQStrm2_read</obj_property>
+                        <obj_property name="ObjectShortName">matrixQStrm2_read</obj_property>
                      </wvobject>
                   </wvobject>
                </wvobject>
                <wvobject type="group" fp_name="matrixMultiply_U0_Handshake_group">
                   <obj_property name="label">Block-level handshake</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/ap_start">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/ap_start">
                      <obj_property name="ElementShortName">ap_start</obj_property>
                      <obj_property name="ObjectShortName">ap_start</obj_property>
                   </wvobject>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/ap_ready">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/ap_ready">
                      <obj_property name="ElementShortName">ap_ready</obj_property>
                      <obj_property name="ObjectShortName">ap_ready</obj_property>
                   </wvobject>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/ap_done">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/ap_done">
                      <obj_property name="ElementShortName">ap_done</obj_property>
                      <obj_property name="ObjectShortName">ap_done</obj_property>
                   </wvobject>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/ap_continue">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/ap_continue">
                      <obj_property name="ElementShortName">ap_continue</obj_property>
                      <obj_property name="ObjectShortName">ap_continue</obj_property>
                   </wvobject>
@@ -1161,13 +1411,13 @@
                   <wvobject type="group" fp_name="matrixToutStrm_group">
                      <obj_property name="label">matrixToutStrm(FIFO)</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/matrixToutStrm_din">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/matrixToutStrm_din">
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/matrixToutStrm_full_n">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/matrixToutStrm_full_n">
                         <obj_property name="ElementShortName">matrixToutStrm_full_n</obj_property>
                         <obj_property name="ObjectShortName">matrixToutStrm_full_n</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/matrixToutStrm_write">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/matrixToutStrm_write">
                         <obj_property name="ElementShortName">matrixToutStrm_write</obj_property>
                         <obj_property name="ObjectShortName">matrixToutStrm_write</obj_property>
                      </wvobject>
@@ -1179,15 +1429,15 @@
                   <wvobject type="group" fp_name="grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_Handshake_group">
                      <obj_property name="label">Block-level handshake</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/ap_start">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/ap_start">
                         <obj_property name="ElementShortName">ap_start</obj_property>
                         <obj_property name="ObjectShortName">ap_start</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/ap_ready">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/ap_ready">
                         <obj_property name="ElementShortName">ap_ready</obj_property>
                         <obj_property name="ObjectShortName">ap_ready</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/ap_done">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/ap_done">
                         <obj_property name="ElementShortName">ap_done</obj_property>
                         <obj_property name="ObjectShortName">ap_done</obj_property>
                      </wvobject>
@@ -1199,15 +1449,15 @@
                   <wvobject type="group" fp_name="grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_Handshake_group">
                      <obj_property name="label">Block-level handshake</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/ap_start">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/ap_start">
                         <obj_property name="ElementShortName">ap_start</obj_property>
                         <obj_property name="ObjectShortName">ap_start</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/ap_ready">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/ap_ready">
                         <obj_property name="ElementShortName">ap_ready</obj_property>
                         <obj_property name="ObjectShortName">ap_ready</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/ap_done">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/ap_done">
                         <obj_property name="ElementShortName">ap_done</obj_property>
                         <obj_property name="ObjectShortName">ap_done</obj_property>
                      </wvobject>
@@ -1219,15 +1469,15 @@
                   <wvobject type="group" fp_name="grp_matrixMultiplyAddTree_fu_136_Handshake_group">
                      <obj_property name="label">Block-level handshake</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiplyAddTree_fu_136/ap_start">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiplyAddTree_fu_136/ap_start">
                         <obj_property name="ElementShortName">ap_start</obj_property>
                         <obj_property name="ObjectShortName">ap_start</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiplyAddTree_fu_136/ap_ready">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiplyAddTree_fu_136/ap_ready">
                         <obj_property name="ElementShortName">ap_ready</obj_property>
                         <obj_property name="ObjectShortName">ap_ready</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiplyAddTree_fu_136/ap_done">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiplyAddTree_fu_136/ap_done">
                         <obj_property name="ElementShortName">ap_done</obj_property>
                         <obj_property name="ObjectShortName">ap_done</obj_property>
                      </wvobject>
@@ -1239,15 +1489,189 @@
                   <wvobject type="group" fp_name="grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_Handshake_group">
                      <obj_property name="label">Block-level handshake</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/ap_start">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/ap_start">
                         <obj_property name="ElementShortName">ap_start</obj_property>
                         <obj_property name="ObjectShortName">ap_start</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/ap_ready">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/ap_ready">
                         <obj_property name="ElementShortName">ap_ready</obj_property>
                         <obj_property name="ObjectShortName">ap_ready</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_79/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/ap_done">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_U0/grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/ap_done">
+                        <obj_property name="ElementShortName">ap_done</obj_property>
+                        <obj_property name="ObjectShortName">ap_done</obj_property>
+                     </wvobject>
+                  </wvobject>
+               </wvobject>
+            </wvobject>
+            <wvobject type="group" fp_name="matrixMultiply_1_U0_group">
+               <obj_property name="label">matrixMultiply_1_U0</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity">
+                  <obj_property name="ElementShortName">grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity</obj_property>
+                  <obj_property name="ObjectShortName">grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_activity</obj_property>
+               </wvobject>
+               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity">
+                  <obj_property name="ElementShortName">grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity</obj_property>
+                  <obj_property name="ObjectShortName">grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_activity</obj_property>
+               </wvobject>
+               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiplyAddTree_fu_136/grp_matrixMultiplyAddTree_fu_136_activity">
+                  <obj_property name="ElementShortName">grp_matrixMultiplyAddTree_fu_136_activity</obj_property>
+                  <obj_property name="ObjectShortName">grp_matrixMultiplyAddTree_fu_136_activity</obj_property>
+               </wvobject>
+               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity">
+                  <obj_property name="ElementShortName">grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity</obj_property>
+                  <obj_property name="ObjectShortName">grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_activity</obj_property>
+               </wvobject>
+               <wvobject type="group" fp_name="matrixMultiply_1_U0_Input_group">
+                  <obj_property name="label">Input Channels</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <wvobject type="group" fp_name="matrixUinStrm_group">
+                     <obj_property name="label">matrixUinStrm(FIFO)</obj_property>
+                     <obj_property name="DisplayName">label</obj_property>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/matrixUinStrm_dout">
+                        <obj_property name="ElementShortName">matrixUinStrm_dout[63:0]</obj_property>
+                        <obj_property name="ObjectShortName">matrixUinStrm_dout[63:0]</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/matrixUinStrm_empty_n">
+                        <obj_property name="ElementShortName">matrixUinStrm_empty_n</obj_property>
+                        <obj_property name="ObjectShortName">matrixUinStrm_empty_n</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/matrixUinStrm_read">
+                        <obj_property name="ElementShortName">matrixUinStrm_read</obj_property>
+                        <obj_property name="ObjectShortName">matrixUinStrm_read</obj_property>
+                     </wvobject>
+                  </wvobject>
+                  <wvobject type="group" fp_name="matrixQStrm3_group">
+                     <obj_property name="label">matrixQStrm3(matrixQStrm3_U, FIFO)</obj_property>
+                     <obj_property name="DisplayName">label</obj_property>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/matrixQStrm3_dout">
+                        <obj_property name="ElementShortName">matrixQStrm3_dout[63:0]</obj_property>
+                        <obj_property name="ObjectShortName">matrixQStrm3_dout[63:0]</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/matrixQStrm3_empty_n">
+                        <obj_property name="ElementShortName">matrixQStrm3_empty_n</obj_property>
+                        <obj_property name="ObjectShortName">matrixQStrm3_empty_n</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/matrixQStrm3_read">
+                        <obj_property name="ElementShortName">matrixQStrm3_read</obj_property>
+                        <obj_property name="ObjectShortName">matrixQStrm3_read</obj_property>
+                     </wvobject>
+                  </wvobject>
+               </wvobject>
+               <wvobject type="group" fp_name="matrixMultiply_1_U0_Handshake_group">
+                  <obj_property name="label">Block-level handshake</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/ap_start">
+                     <obj_property name="ElementShortName">ap_start</obj_property>
+                     <obj_property name="ObjectShortName">ap_start</obj_property>
+                  </wvobject>
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/ap_ready">
+                     <obj_property name="ElementShortName">ap_ready</obj_property>
+                     <obj_property name="ObjectShortName">ap_ready</obj_property>
+                  </wvobject>
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/ap_done">
+                     <obj_property name="ElementShortName">ap_done</obj_property>
+                     <obj_property name="ObjectShortName">ap_done</obj_property>
+                  </wvobject>
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/ap_continue">
+                     <obj_property name="ElementShortName">ap_continue</obj_property>
+                     <obj_property name="ObjectShortName">ap_continue</obj_property>
+                  </wvobject>
+               </wvobject>
+               <wvobject type="group" fp_name="matrixMultiply_1_U0_Output_group">
+                  <obj_property name="label">Output Channels</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <wvobject type="group" fp_name="matrixUoutStrm_group">
+                     <obj_property name="label">matrixUoutStrm(FIFO)</obj_property>
+                     <obj_property name="DisplayName">label</obj_property>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/matrixUoutStrm_din">
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/matrixUoutStrm_full_n">
+                        <obj_property name="ElementShortName">matrixUoutStrm_full_n</obj_property>
+                        <obj_property name="ObjectShortName">matrixUoutStrm_full_n</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/matrixUoutStrm_write">
+                        <obj_property name="ElementShortName">matrixUoutStrm_write</obj_property>
+                        <obj_property name="ObjectShortName">matrixUoutStrm_write</obj_property>
+                     </wvobject>
+                  </wvobject>
+               </wvobject>
+               <wvobject type="group" fp_name="grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_group">
+                  <obj_property name="label">grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <wvobject type="group" fp_name="grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_Handshake_group">
+                     <obj_property name="label">Block-level handshake</obj_property>
+                     <obj_property name="DisplayName">label</obj_property>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/ap_start">
+                        <obj_property name="ElementShortName">ap_start</obj_property>
+                        <obj_property name="ObjectShortName">ap_start</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/ap_ready">
+                        <obj_property name="ElementShortName">ap_ready</obj_property>
+                        <obj_property name="ObjectShortName">ap_ready</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100/ap_done">
+                        <obj_property name="ElementShortName">ap_done</obj_property>
+                        <obj_property name="ObjectShortName">ap_done</obj_property>
+                     </wvobject>
+                  </wvobject>
+               </wvobject>
+               <wvobject type="group" fp_name="grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_group">
+                  <obj_property name="label">grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <wvobject type="group" fp_name="grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_Handshake_group">
+                     <obj_property name="label">Block-level handshake</obj_property>
+                     <obj_property name="DisplayName">label</obj_property>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/ap_start">
+                        <obj_property name="ElementShortName">ap_start</obj_property>
+                        <obj_property name="ObjectShortName">ap_start</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/ap_ready">
+                        <obj_property name="ElementShortName">ap_ready</obj_property>
+                        <obj_property name="ObjectShortName">ap_ready</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122/ap_done">
+                        <obj_property name="ElementShortName">ap_done</obj_property>
+                        <obj_property name="ObjectShortName">ap_done</obj_property>
+                     </wvobject>
+                  </wvobject>
+               </wvobject>
+               <wvobject type="group" fp_name="grp_matrixMultiplyAddTree_fu_136_group">
+                  <obj_property name="label">grp_matrixMultiplyAddTree_fu_136</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <wvobject type="group" fp_name="grp_matrixMultiplyAddTree_fu_136_Handshake_group">
+                     <obj_property name="label">Block-level handshake</obj_property>
+                     <obj_property name="DisplayName">label</obj_property>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiplyAddTree_fu_136/ap_start">
+                        <obj_property name="ElementShortName">ap_start</obj_property>
+                        <obj_property name="ObjectShortName">ap_start</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiplyAddTree_fu_136/ap_ready">
+                        <obj_property name="ElementShortName">ap_ready</obj_property>
+                        <obj_property name="ObjectShortName">ap_ready</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiplyAddTree_fu_136/ap_done">
+                        <obj_property name="ElementShortName">ap_done</obj_property>
+                        <obj_property name="ObjectShortName">ap_done</obj_property>
+                     </wvobject>
+                  </wvobject>
+               </wvobject>
+               <wvobject type="group" fp_name="grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_group">
+                  <obj_property name="label">grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <wvobject type="group" fp_name="grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_Handshake_group">
+                     <obj_property name="label">Block-level handshake</obj_property>
+                     <obj_property name="DisplayName">label</obj_property>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/ap_start">
+                        <obj_property name="ElementShortName">ap_start</obj_property>
+                        <obj_property name="ObjectShortName">ap_start</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/ap_ready">
+                        <obj_property name="ElementShortName">ap_ready</obj_property>
+                        <obj_property name="ObjectShortName">ap_ready</obj_property>
+                     </wvobject>
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_single_iteration_4_s_fu_100/matrixMultiply_1_U0/grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158/ap_done">
                         <obj_property name="ElementShortName">ap_done</obj_property>
                         <obj_property name="ObjectShortName">ap_done</obj_property>
                      </wvobject>
@@ -1255,41 +1679,41 @@
                </wvobject>
             </wvobject>
          </wvobject>
-         <wvobject type="group" fp_name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_group">
-            <obj_property name="label">grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93</obj_property>
+         <wvobject type="group" fp_name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_group">
+            <obj_property name="label">grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116</obj_property>
             <obj_property name="DisplayName">label</obj_property>
-            <wvobject type="group" fp_name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_Handshake_group">
+            <wvobject type="group" fp_name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_Handshake_group">
                <obj_property name="label">Block-level handshake</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93/ap_start">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116/ap_start">
                   <obj_property name="ElementShortName">ap_start</obj_property>
                   <obj_property name="ObjectShortName">ap_start</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93/ap_ready">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116/ap_ready">
                   <obj_property name="ElementShortName">ap_ready</obj_property>
                   <obj_property name="ObjectShortName">ap_ready</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93/ap_done">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116/ap_done">
                   <obj_property name="ElementShortName">ap_done</obj_property>
                   <obj_property name="ObjectShortName">ap_done</obj_property>
                </wvobject>
             </wvobject>
          </wvobject>
-         <wvobject type="group" fp_name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_group">
-            <obj_property name="label">grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100</obj_property>
+         <wvobject type="group" fp_name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_group">
+            <obj_property name="label">grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126</obj_property>
             <obj_property name="DisplayName">label</obj_property>
-            <wvobject type="group" fp_name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_Handshake_group">
+            <wvobject type="group" fp_name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_Handshake_group">
                <obj_property name="label">Block-level handshake</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100/ap_start">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126/ap_start">
                   <obj_property name="ElementShortName">ap_start</obj_property>
                   <obj_property name="ObjectShortName">ap_start</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100/ap_ready">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126/ap_ready">
                   <obj_property name="ElementShortName">ap_ready</obj_property>
                   <obj_property name="ObjectShortName">ap_ready</obj_property>
                </wvobject>
-               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100/ap_done">
+               <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/qr_iteration_4_U0/grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126/ap_done">
                   <obj_property name="ElementShortName">ap_done</obj_property>
                   <obj_property name="ObjectShortName">ap_done</obj_property>
                </wvobject>

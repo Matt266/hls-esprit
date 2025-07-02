@@ -304,7 +304,7 @@
 					<Obj>
 						<type>1</type>
 						<id>9</id>
-						<name>matrixQStrm</name>
+						<name>matrixQStrm2</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -1860,7 +1860,7 @@
 					<Obj>
 						<type>0</type>
 						<id>43</id>
-						<name>matrixQStrm_read</name>
+						<name>matrixQStrm2_read</name>
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>668</lineNumber>
@@ -2032,7 +2032,7 @@
 					<Obj>
 						<type>0</type>
 						<id>46</id>
-						<name>empty_57</name>
+						<name>empty_64</name>
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>668</lineNumber>
@@ -2088,7 +2088,7 @@
 					<Obj>
 						<type>0</type>
 						<id>47</id>
-						<name>empty_58</name>
+						<name>empty_65</name>
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>668</lineNumber>

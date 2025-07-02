@@ -26,7 +26,7 @@ set C_modelArgList {
 	{ zext_ln839 int 4 regular  }
 	{ r_i_re float 32 regular {array 16 { 1 3 } 1 1 }  }
 	{ r_i_im float 32 regular {array 16 { 1 3 } 1 1 }  }
-	{ matrixQStrm int 64 regular {fifo 1 volatile }  }
+	{ matrixQStrm1 int 64 regular {fifo 1 volatile }  }
 	{ matrixRStrm int 64 regular {fifo 1 volatile }  }
 }
 set hasAXIMCache 0
@@ -39,7 +39,7 @@ set C_modelArgMapList {[
  	{ "Name" : "zext_ln839", "interface" : "wire", "bitwidth" : 4, "direction" : "READONLY"} , 
  	{ "Name" : "r_i_re", "interface" : "memory", "bitwidth" : 32, "direction" : "READONLY"} , 
  	{ "Name" : "r_i_im", "interface" : "memory", "bitwidth" : 32, "direction" : "READONLY"} , 
- 	{ "Name" : "matrixQStrm", "interface" : "fifo", "bitwidth" : 64, "direction" : "WRITEONLY"} , 
+ 	{ "Name" : "matrixQStrm1", "interface" : "fifo", "bitwidth" : 64, "direction" : "WRITEONLY"} , 
  	{ "Name" : "matrixRStrm", "interface" : "fifo", "bitwidth" : 64, "direction" : "WRITEONLY"} ]}
 # RTL Port declarations: 
 set portNum 30
@@ -50,11 +50,11 @@ set portList {
 	{ ap_done sc_out sc_logic 1 predone -1 } 
 	{ ap_idle sc_out sc_logic 1 done -1 } 
 	{ ap_ready sc_out sc_logic 1 ready -1 } 
-	{ matrixQStrm_din sc_out sc_lv 64 signal 6 } 
-	{ matrixQStrm_num_data_valid sc_in sc_lv 5 signal 6 } 
-	{ matrixQStrm_fifo_cap sc_in sc_lv 5 signal 6 } 
-	{ matrixQStrm_full_n sc_in sc_logic 1 signal 6 } 
-	{ matrixQStrm_write sc_out sc_logic 1 signal 6 } 
+	{ matrixQStrm1_din sc_out sc_lv 64 signal 6 } 
+	{ matrixQStrm1_num_data_valid sc_in sc_lv 5 signal 6 } 
+	{ matrixQStrm1_fifo_cap sc_in sc_lv 5 signal 6 } 
+	{ matrixQStrm1_full_n sc_in sc_logic 1 signal 6 } 
+	{ matrixQStrm1_write sc_out sc_logic 1 signal 6 } 
 	{ matrixRStrm_din sc_out sc_lv 64 signal 7 } 
 	{ matrixRStrm_num_data_valid sc_in sc_lv 5 signal 7 } 
 	{ matrixRStrm_fifo_cap sc_in sc_lv 5 signal 7 } 
@@ -82,11 +82,11 @@ set NewPortList {[
  	{ "name": "ap_done", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "predone", "bundle":{"name": "ap_done", "role": "default" }} , 
  	{ "name": "ap_idle", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "done", "bundle":{"name": "ap_idle", "role": "default" }} , 
  	{ "name": "ap_ready", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "ready", "bundle":{"name": "ap_ready", "role": "default" }} , 
- 	{ "name": "matrixQStrm_din", "direction": "out", "datatype": "sc_lv", "bitwidth":64, "type": "signal", "bundle":{"name": "matrixQStrm", "role": "din" }} , 
- 	{ "name": "matrixQStrm_num_data_valid", "direction": "in", "datatype": "sc_lv", "bitwidth":5, "type": "signal", "bundle":{"name": "matrixQStrm", "role": "num_data_valid" }} , 
- 	{ "name": "matrixQStrm_fifo_cap", "direction": "in", "datatype": "sc_lv", "bitwidth":5, "type": "signal", "bundle":{"name": "matrixQStrm", "role": "fifo_cap" }} , 
- 	{ "name": "matrixQStrm_full_n", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "matrixQStrm", "role": "full_n" }} , 
- 	{ "name": "matrixQStrm_write", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "matrixQStrm", "role": "write" }} , 
+ 	{ "name": "matrixQStrm1_din", "direction": "out", "datatype": "sc_lv", "bitwidth":64, "type": "signal", "bundle":{"name": "matrixQStrm1", "role": "din" }} , 
+ 	{ "name": "matrixQStrm1_num_data_valid", "direction": "in", "datatype": "sc_lv", "bitwidth":5, "type": "signal", "bundle":{"name": "matrixQStrm1", "role": "num_data_valid" }} , 
+ 	{ "name": "matrixQStrm1_fifo_cap", "direction": "in", "datatype": "sc_lv", "bitwidth":5, "type": "signal", "bundle":{"name": "matrixQStrm1", "role": "fifo_cap" }} , 
+ 	{ "name": "matrixQStrm1_full_n", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "matrixQStrm1", "role": "full_n" }} , 
+ 	{ "name": "matrixQStrm1_write", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "matrixQStrm1", "role": "write" }} , 
  	{ "name": "matrixRStrm_din", "direction": "out", "datatype": "sc_lv", "bitwidth":64, "type": "signal", "bundle":{"name": "matrixRStrm", "role": "din" }} , 
  	{ "name": "matrixRStrm_num_data_valid", "direction": "in", "datatype": "sc_lv", "bitwidth":5, "type": "signal", "bundle":{"name": "matrixRStrm", "role": "num_data_valid" }} , 
  	{ "name": "matrixRStrm_fifo_cap", "direction": "in", "datatype": "sc_lv", "bitwidth":5, "type": "signal", "bundle":{"name": "matrixRStrm", "role": "fifo_cap" }} , 
@@ -129,9 +129,9 @@ set RtlHierarchyInfo {[
 			{"Name" : "zext_ln839", "Type" : "None", "Direction" : "I"},
 			{"Name" : "r_i_re", "Type" : "Memory", "Direction" : "I"},
 			{"Name" : "r_i_im", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "matrixQStrm", "Type" : "Fifo", "Direction" : "O",
+			{"Name" : "matrixQStrm1", "Type" : "Fifo", "Direction" : "O",
 				"BlockSignal" : [
-					{"Name" : "matrixQStrm_blk_n", "Type" : "RtlSignal"}]},
+					{"Name" : "matrixQStrm1_blk_n", "Type" : "RtlSignal"}]},
 			{"Name" : "matrixRStrm", "Type" : "Fifo", "Direction" : "O",
 				"BlockSignal" : [
 					{"Name" : "matrixRStrm_blk_n", "Type" : "RtlSignal"}]}],
@@ -149,7 +149,7 @@ set ArgLastReadFirstWriteLatency {
 		zext_ln839 {Type I LastRead 0 FirstWrite -1}
 		r_i_re {Type I LastRead 0 FirstWrite -1}
 		r_i_im {Type I LastRead 0 FirstWrite -1}
-		matrixQStrm {Type O LastRead -1 FirstWrite 1}
+		matrixQStrm1 {Type O LastRead -1 FirstWrite 1}
 		matrixRStrm {Type O LastRead -1 FirstWrite 1}}}
 
 set hasDtUnsupportedChannel 0
@@ -170,6 +170,6 @@ set Spec2ImplPortList {
 	zext_ln839 { ap_none {  { zext_ln839 in_data 0 4 } } }
 	r_i_re { ap_memory {  { r_i_re_address0 mem_address 1 4 }  { r_i_re_ce0 mem_ce 1 1 }  { r_i_re_q0 mem_dout 0 32 } } }
 	r_i_im { ap_memory {  { r_i_im_address0 mem_address 1 4 }  { r_i_im_ce0 mem_ce 1 1 }  { r_i_im_q0 mem_dout 0 32 } } }
-	matrixQStrm { ap_fifo {  { matrixQStrm_din fifo_data_in 1 64 }  { matrixQStrm_num_data_valid fifo_status_num_data_valid 0 5 }  { matrixQStrm_fifo_cap fifo_update 0 5 }  { matrixQStrm_full_n fifo_status 0 1 }  { matrixQStrm_write fifo_port_we 1 1 } } }
+	matrixQStrm1 { ap_fifo {  { matrixQStrm1_din fifo_data_in 1 64 }  { matrixQStrm1_num_data_valid fifo_status_num_data_valid 0 5 }  { matrixQStrm1_fifo_cap fifo_update 0 5 }  { matrixQStrm1_full_n fifo_status 0 1 }  { matrixQStrm1_write fifo_port_we 1 1 } } }
 	matrixRStrm { ap_fifo {  { matrixRStrm_din fifo_data_in 1 64 }  { matrixRStrm_num_data_valid fifo_status_num_data_valid 0 5 }  { matrixRStrm_fifo_cap fifo_update 0 5 }  { matrixRStrm_full_n fifo_status 0 1 }  { matrixRStrm_write fifo_port_we 1 1 } } }
 }

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6'
 ================================================================
-* Date:           Wed Jul  2 12:17:32 2025
+* Date:           Wed Jul  2 16:12:50 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -105,10 +105,10 @@
     +----------------------------------------+----+-----------+-----+-----------+
     |ap_done_int                             |   9|          2|    1|          2|
     |ap_enable_reg_pp0_iter1                 |   9|          2|    1|          2|
-    |ap_sig_allocacmp_c_load                 |   9|          2|    3|          6|
+    |ap_sig_allocacmp_c_4_load               |   9|          2|    3|          6|
     |ap_sig_allocacmp_indvar_flatten13_load  |   9|          2|    5|         10|
     |ap_sig_allocacmp_r_3_load               |   9|          2|    3|          6|
-    |c_fu_50                                 |   9|          2|    3|          6|
+    |c_4_fu_50                               |   9|          2|    3|          6|
     |indvar_flatten13_fu_58                  |   9|          2|    5|         10|
     |matrixToutStrm_blk_n                    |   9|          2|    1|          2|
     |r_3_fu_54                               |   9|          2|    3|          6|
@@ -123,7 +123,7 @@
     |ap_CS_fsm                |  1|   0|    1|          0|
     |ap_done_reg              |  1|   0|    1|          0|
     |ap_enable_reg_pp0_iter1  |  1|   0|    1|          0|
-    |c_fu_50                  |  3|   0|    3|          0|
+    |c_4_fu_50                |  3|   0|    3|          0|
     |indvar_flatten13_fu_58   |  5|   0|    5|          0|
     |r_3_fu_54                |  3|   0|    3|          0|
     +-------------------------+---+----+-----+-----------+

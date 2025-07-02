@@ -52,7 +52,7 @@
             <Obj>
               <type>1</type>
               <id>2</id>
-              <name>matrixQStrm</name>
+              <name>matrixQStrm1</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -595,7 +595,7 @@
           </second>
         </item>
         <item>
-          <first>matrixQStrm_write</first>
+          <first>matrixQStrm1_write</first>
           <second>
             <count>5</count>
             <item_version>0</item_version>
@@ -958,7 +958,7 @@
       <count>3</count>
       <item_version>0</item_version>
       <item class_id="57" tracking_level="0" version="0">
-        <first>matrixQStrm</first>
+        <first>matrixQStrm1</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>

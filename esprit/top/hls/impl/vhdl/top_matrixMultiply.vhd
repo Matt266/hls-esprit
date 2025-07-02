@@ -22,11 +22,11 @@ port (
     matrixRStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
     matrixRStrm_empty_n : IN STD_LOGIC;
     matrixRStrm_read : OUT STD_LOGIC;
-    matrixQStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
-    matrixQStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
-    matrixQStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
-    matrixQStrm_empty_n : IN STD_LOGIC;
-    matrixQStrm_read : OUT STD_LOGIC;
+    matrixQStrm2_dout : IN STD_LOGIC_VECTOR (63 downto 0);
+    matrixQStrm2_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
+    matrixQStrm2_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
+    matrixQStrm2_empty_n : IN STD_LOGIC;
+    matrixQStrm2_read : OUT STD_LOGIC;
     matrixToutStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
     matrixToutStrm_full_n : IN STD_LOGIC;
     matrixToutStrm_write : OUT STD_LOGIC );
@@ -177,7 +177,7 @@ attribute shreg_extract : string;
     signal grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_done : STD_LOGIC;
     signal grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_idle : STD_LOGIC;
     signal grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_ready : STD_LOGIC;
-    signal grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm_read : STD_LOGIC;
+    signal grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm2_read : STD_LOGIC;
     signal grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_address0 : STD_LOGIC_VECTOR (1 downto 0);
     signal grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_ce0 : STD_LOGIC;
     signal grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_we0 : STD_LOGIC;
@@ -352,11 +352,11 @@ attribute shreg_extract : string;
         ap_done : OUT STD_LOGIC;
         ap_idle : OUT STD_LOGIC;
         ap_ready : OUT STD_LOGIC;
-        matrixQStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
-        matrixQStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
-        matrixQStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
-        matrixQStrm_empty_n : IN STD_LOGIC;
-        matrixQStrm_read : OUT STD_LOGIC;
+        matrixQStrm2_dout : IN STD_LOGIC_VECTOR (63 downto 0);
+        matrixQStrm2_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
+        matrixQStrm2_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
+        matrixQStrm2_empty_n : IN STD_LOGIC;
+        matrixQStrm2_read : OUT STD_LOGIC;
         B_im_3_address0 : OUT STD_LOGIC_VECTOR (1 downto 0);
         B_im_3_ce0 : OUT STD_LOGIC;
         B_im_3_we0 : OUT STD_LOGIC;
@@ -819,11 +819,11 @@ begin
         ap_done => grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_done,
         ap_idle => grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_idle,
         ap_ready => grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_ready,
-        matrixQStrm_dout => matrixQStrm_dout,
-        matrixQStrm_num_data_valid => ap_const_lv5_0,
-        matrixQStrm_fifo_cap => ap_const_lv5_0,
-        matrixQStrm_empty_n => matrixQStrm_empty_n,
-        matrixQStrm_read => grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm_read,
+        matrixQStrm2_dout => matrixQStrm2_dout,
+        matrixQStrm2_num_data_valid => ap_const_lv5_0,
+        matrixQStrm2_fifo_cap => ap_const_lv5_0,
+        matrixQStrm2_empty_n => matrixQStrm2_empty_n,
+        matrixQStrm2_read => grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm2_read,
         B_im_3_address0 => grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_address0,
         B_im_3_ce0 => grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_ce0,
         B_im_3_we0 => grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_we0,
@@ -1802,12 +1802,12 @@ begin
     grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_start <= grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_start_reg;
     grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_start <= grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_start_reg;
 
-    matrixQStrm_read_assign_proc : process(grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm_read, ap_CS_fsm_state5)
+    matrixQStrm2_read_assign_proc : process(grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm2_read, ap_CS_fsm_state5)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state5)) then 
-            matrixQStrm_read <= grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm_read;
+            matrixQStrm2_read <= grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm2_read;
         else 
-            matrixQStrm_read <= ap_const_logic_0;
+            matrixQStrm2_read <= ap_const_logic_0;
         end if; 
     end process;
 

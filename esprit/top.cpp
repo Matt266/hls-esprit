@@ -3,7 +3,10 @@
 #include "welford_covariance.hpp"
 #include "qr_iteration.hpp"
 
-void top(top_axil_args *args, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm){
+void top(top_axil_args *args, 
+        hls::stream<hls::x_complex<float>> &vectorXStrm, 
+        hls::stream<hls::x_complex<float>> &vectorEigvalsStrm,
+        hls::stream<hls::x_complex<float>> &matrixEigvecsStrm){
     #pragma HLS INTERFACE mode=s_axilite port=return
     #pragma HLS INTERFACE port=return mode=ap_ctrl_hs
 
@@ -18,5 +21,6 @@ void top(top_axil_args *args, hls::stream<hls::x_complex<float>> &vectorXStrm, h
     #pragma HLS STREAM variable = matrixRStrm depth = 16
 
     welford_covariance<N>(num_snapshots, vectorXStrm, matrixRStrm);
-    qr_iteration<N>(eigvec_iters, matrixRStrm, vectorEigvalsStrm);
+    //qr_iteration<N>(eigvec_iters, matrixRStrm, vectorEigvalsStrm);
+    qr_iteration<N>(eigvec_iters, matrixRStrm, vectorEigvalsStrm, matrixEigvecsStrm);
 }

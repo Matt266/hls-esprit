@@ -21,17 +21,23 @@ module top_qr_iteration_4_s (
         matrixRStrm_read,
         vectorEigvalsStrm_din,
         vectorEigvalsStrm_full_n,
-        vectorEigvalsStrm_write
+        vectorEigvalsStrm_write,
+        matrixEigvecsStrm_din,
+        matrixEigvecsStrm_full_n,
+        matrixEigvecsStrm_write
 );
 
-parameter    ap_ST_fsm_state1 = 8'd1;
-parameter    ap_ST_fsm_state2 = 8'd2;
-parameter    ap_ST_fsm_state3 = 8'd4;
-parameter    ap_ST_fsm_state4 = 8'd8;
-parameter    ap_ST_fsm_state5 = 8'd16;
-parameter    ap_ST_fsm_state6 = 8'd32;
-parameter    ap_ST_fsm_state7 = 8'd64;
-parameter    ap_ST_fsm_state8 = 8'd128;
+parameter    ap_ST_fsm_state1 = 11'd1;
+parameter    ap_ST_fsm_state2 = 11'd2;
+parameter    ap_ST_fsm_state3 = 11'd4;
+parameter    ap_ST_fsm_state4 = 11'd8;
+parameter    ap_ST_fsm_state5 = 11'd16;
+parameter    ap_ST_fsm_state6 = 11'd32;
+parameter    ap_ST_fsm_state7 = 11'd64;
+parameter    ap_ST_fsm_state8 = 11'd128;
+parameter    ap_ST_fsm_state9 = 11'd256;
+parameter    ap_ST_fsm_state10 = 11'd512;
+parameter    ap_ST_fsm_state11 = 11'd1024;
 
 input   ap_clk;
 input   ap_rst;
@@ -48,160 +54,227 @@ output   matrixRStrm_read;
 output  [63:0] vectorEigvalsStrm_din;
 input   vectorEigvalsStrm_full_n;
 output   vectorEigvalsStrm_write;
+output  [63:0] matrixEigvecsStrm_din;
+input   matrixEigvecsStrm_full_n;
+output   matrixEigvecsStrm_write;
 
 reg ap_done;
 reg ap_idle;
 reg ap_ready;
 reg matrixRStrm_read;
 reg vectorEigvalsStrm_write;
+reg matrixEigvecsStrm_write;
 
 reg    ap_done_reg;
-(* fsm_encoding = "none" *) reg   [7:0] ap_CS_fsm;
+(* fsm_encoding = "none" *) reg   [10:0] ap_CS_fsm;
 wire    ap_CS_fsm_state1;
-wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_ap_start;
-wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_ap_done;
-wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_ap_idle;
-wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_ap_ready;
-wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_matrixRStrm_read;
-wire   [63:0] grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_matrixTinStrm_din;
-wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_matrixTinStrm_write;
-wire    grp_qr_single_iteration_4_s_fu_79_matrixTinStrm_read;
-wire   [63:0] grp_qr_single_iteration_4_s_fu_79_matrixToutStrm_din;
-wire    grp_qr_single_iteration_4_s_fu_79_matrixToutStrm_write;
-wire    grp_qr_single_iteration_4_s_fu_79_ap_start;
-wire    grp_qr_single_iteration_4_s_fu_79_ap_done;
-wire    grp_qr_single_iteration_4_s_fu_79_ap_ready;
-wire    grp_qr_single_iteration_4_s_fu_79_ap_idle;
-reg    grp_qr_single_iteration_4_s_fu_79_ap_continue;
-wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_start;
-wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_done;
-wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_idle;
-wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_ready;
-wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_matrixTinStrm_read;
-wire   [63:0] grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_vectorEigvalsStrm_din;
-wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_vectorEigvalsStrm_write;
-wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_ap_start;
-wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_ap_done;
-wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_ap_idle;
-wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_ap_ready;
-wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_matrixToutStrm_read;
-wire   [63:0] grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_matrixTinStrm_din;
-wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_matrixTinStrm_write;
-reg    grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_ap_start_reg;
-reg    ap_block_state1_ignore_call10;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_ap_start;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_ap_done;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_ap_idle;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_ap_ready;
+wire   [63:0] grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_matrixUinStrm_din;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_matrixUinStrm_write;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_ap_start;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_ap_done;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_ap_idle;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_ap_ready;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_matrixRStrm_read;
+wire   [63:0] grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_matrixTinStrm_din;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_matrixTinStrm_write;
+wire    grp_qr_single_iteration_4_s_fu_100_matrixTinStrm_read;
+wire   [63:0] grp_qr_single_iteration_4_s_fu_100_matrixToutStrm_din;
+wire    grp_qr_single_iteration_4_s_fu_100_matrixToutStrm_write;
+wire    grp_qr_single_iteration_4_s_fu_100_matrixUinStrm_read;
+wire   [63:0] grp_qr_single_iteration_4_s_fu_100_matrixUoutStrm_din;
+wire    grp_qr_single_iteration_4_s_fu_100_matrixUoutStrm_write;
+wire    grp_qr_single_iteration_4_s_fu_100_ap_start;
+wire    grp_qr_single_iteration_4_s_fu_100_ap_done;
+wire    grp_qr_single_iteration_4_s_fu_100_ap_ready;
+wire    grp_qr_single_iteration_4_s_fu_100_ap_idle;
+reg    grp_qr_single_iteration_4_s_fu_100_ap_continue;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_start;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_done;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_idle;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_ready;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_matrixTinStrm_read;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_matrixUinStrm_read;
+wire   [63:0] grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_matrixEigvecsStrm_din;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_matrixEigvecsStrm_write;
+wire   [63:0] grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_vectorEigvalsStrm_din;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_vectorEigvalsStrm_write;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_ap_start;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_ap_done;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_ap_idle;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_ap_ready;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixToutStrm_read;
+wire   [63:0] grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixTinStrm_din;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixTinStrm_write;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixUoutStrm_read;
+wire   [63:0] grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixUinStrm_din;
+wire    grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixUinStrm_write;
+reg    grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_ap_start_reg;
+reg    ap_block_state1_ignore_call17;
+reg   [63:0] matrixUinStrm_din;
+wire    matrixUinStrm_full_n;
+reg    matrixUinStrm_write;
 wire    ap_CS_fsm_state2;
+reg    grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_ap_start_reg;
+wire    ap_CS_fsm_state4;
+wire    ap_CS_fsm_state5;
 reg   [63:0] matrixTinStrm_din;
 wire    matrixTinStrm_full_n;
 reg    matrixTinStrm_write;
-reg    grp_qr_single_iteration_4_s_fu_79_ap_start_reg;
-wire    ap_CS_fsm_state4;
-wire   [0:0] icmp_ln84_fu_114_p2;
-wire    ap_CS_fsm_state5;
-reg    ap_sync_reg_grp_qr_single_iteration_4_s_fu_79_ap_ready;
-reg    ap_sync_reg_grp_qr_single_iteration_4_s_fu_79_ap_done;
-reg    ap_block_state5_on_subcall_done;
-wire    ap_sync_grp_qr_single_iteration_4_s_fu_79_ap_ready;
+reg    grp_qr_single_iteration_4_s_fu_100_ap_start_reg;
+wire    ap_CS_fsm_state7;
+wire   [0:0] icmp_ln191_fu_142_p2;
+wire    ap_CS_fsm_state8;
+reg    ap_sync_reg_grp_qr_single_iteration_4_s_fu_100_ap_ready;
+reg    ap_sync_reg_grp_qr_single_iteration_4_s_fu_100_ap_done;
+reg    ap_block_state8_on_subcall_done;
+wire    ap_sync_grp_qr_single_iteration_4_s_fu_100_ap_ready;
 wire   [63:0] matrixTinStrm_dout;
 wire    matrixTinStrm_empty_n;
 reg    matrixTinStrm_read;
 wire    matrixToutStrm_full_n;
 reg    matrixToutStrm_write;
-reg    grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_start_reg;
-wire    ap_CS_fsm_state8;
-reg    grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_ap_start_reg;
-wire    ap_CS_fsm_state6;
+wire   [63:0] matrixUinStrm_dout;
+wire    matrixUinStrm_empty_n;
+reg    matrixUinStrm_read;
+wire    matrixUoutStrm_full_n;
+reg    matrixUoutStrm_write;
+reg    grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_start_reg;
+wire    ap_CS_fsm_state11;
+reg    grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_ap_start_reg;
+wire    ap_CS_fsm_state9;
 wire   [63:0] matrixToutStrm_dout;
 wire    matrixToutStrm_empty_n;
 reg    matrixToutStrm_read;
-wire    ap_CS_fsm_state7;
-reg   [7:0] i_fu_60;
-wire   [7:0] i_2_fu_120_p2;
+wire    ap_CS_fsm_state10;
+wire   [63:0] matrixUoutStrm_dout;
+wire    matrixUoutStrm_empty_n;
+reg    matrixUoutStrm_read;
+reg   [7:0] i_fu_68;
+wire   [7:0] i_2_fu_148_p2;
 reg    ap_block_state1;
-reg   [7:0] ap_NS_fsm;
+reg   [10:0] ap_NS_fsm;
 reg    ap_ST_fsm_state1_blk;
 reg    ap_ST_fsm_state2_blk;
 wire    ap_ST_fsm_state3_blk;
 wire    ap_ST_fsm_state4_blk;
 reg    ap_ST_fsm_state5_blk;
 wire    ap_ST_fsm_state6_blk;
-reg    ap_ST_fsm_state7_blk;
+wire    ap_ST_fsm_state7_blk;
 reg    ap_ST_fsm_state8_blk;
+wire    ap_ST_fsm_state9_blk;
+reg    ap_ST_fsm_state10_blk;
+reg    ap_ST_fsm_state11_blk;
 wire    ap_ce_reg;
 
 // power-on initialization
 initial begin
 #0 ap_done_reg = 1'b0;
-#0 ap_CS_fsm = 8'd1;
-#0 grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_ap_start_reg = 1'b0;
-#0 grp_qr_single_iteration_4_s_fu_79_ap_start_reg = 1'b0;
-#0 ap_sync_reg_grp_qr_single_iteration_4_s_fu_79_ap_ready = 1'b0;
-#0 ap_sync_reg_grp_qr_single_iteration_4_s_fu_79_ap_done = 1'b0;
-#0 grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_start_reg = 1'b0;
-#0 grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_ap_start_reg = 1'b0;
-#0 i_fu_60 = 8'd0;
+#0 ap_CS_fsm = 11'd1;
+#0 grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_ap_start_reg = 1'b0;
+#0 grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_ap_start_reg = 1'b0;
+#0 grp_qr_single_iteration_4_s_fu_100_ap_start_reg = 1'b0;
+#0 ap_sync_reg_grp_qr_single_iteration_4_s_fu_100_ap_ready = 1'b0;
+#0 ap_sync_reg_grp_qr_single_iteration_4_s_fu_100_ap_done = 1'b0;
+#0 grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_start_reg = 1'b0;
+#0 grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_ap_start_reg = 1'b0;
+#0 i_fu_68 = 8'd0;
 end
 
-top_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2 grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72(
+top_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2 grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst),
-    .ap_start(grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_ap_start),
-    .ap_done(grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_ap_done),
-    .ap_idle(grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_ap_idle),
-    .ap_ready(grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_ap_ready),
+    .ap_start(grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_ap_start),
+    .ap_done(grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_ap_done),
+    .ap_idle(grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_ap_idle),
+    .ap_ready(grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_ap_ready),
+    .matrixUinStrm_din(grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_matrixUinStrm_din),
+    .matrixUinStrm_full_n(matrixUinStrm_full_n),
+    .matrixUinStrm_write(grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_matrixUinStrm_write)
+);
+
+top_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4 grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93(
+    .ap_clk(ap_clk),
+    .ap_rst(ap_rst),
+    .ap_start(grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_ap_start),
+    .ap_done(grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_ap_done),
+    .ap_idle(grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_ap_idle),
+    .ap_ready(grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_ap_ready),
     .matrixRStrm_dout(matrixRStrm_dout),
     .matrixRStrm_num_data_valid(5'd0),
     .matrixRStrm_fifo_cap(5'd0),
     .matrixRStrm_empty_n(matrixRStrm_empty_n),
-    .matrixRStrm_read(grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_matrixRStrm_read),
-    .matrixTinStrm_din(grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_matrixTinStrm_din),
+    .matrixRStrm_read(grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_matrixRStrm_read),
+    .matrixTinStrm_din(grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_matrixTinStrm_din),
     .matrixTinStrm_full_n(matrixTinStrm_full_n),
-    .matrixTinStrm_write(grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_matrixTinStrm_write)
+    .matrixTinStrm_write(grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_matrixTinStrm_write)
 );
 
-top_qr_single_iteration_4_s grp_qr_single_iteration_4_s_fu_79(
+top_qr_single_iteration_4_s grp_qr_single_iteration_4_s_fu_100(
     .matrixTinStrm_dout(matrixTinStrm_dout),
     .matrixTinStrm_empty_n(matrixTinStrm_empty_n),
-    .matrixTinStrm_read(grp_qr_single_iteration_4_s_fu_79_matrixTinStrm_read),
-    .matrixToutStrm_din(grp_qr_single_iteration_4_s_fu_79_matrixToutStrm_din),
+    .matrixTinStrm_read(grp_qr_single_iteration_4_s_fu_100_matrixTinStrm_read),
+    .matrixToutStrm_din(grp_qr_single_iteration_4_s_fu_100_matrixToutStrm_din),
     .matrixToutStrm_full_n(matrixToutStrm_full_n),
-    .matrixToutStrm_write(grp_qr_single_iteration_4_s_fu_79_matrixToutStrm_write),
+    .matrixToutStrm_write(grp_qr_single_iteration_4_s_fu_100_matrixToutStrm_write),
+    .matrixUinStrm_dout(matrixUinStrm_dout),
+    .matrixUinStrm_empty_n(matrixUinStrm_empty_n),
+    .matrixUinStrm_read(grp_qr_single_iteration_4_s_fu_100_matrixUinStrm_read),
+    .matrixUoutStrm_din(grp_qr_single_iteration_4_s_fu_100_matrixUoutStrm_din),
+    .matrixUoutStrm_full_n(matrixUoutStrm_full_n),
+    .matrixUoutStrm_write(grp_qr_single_iteration_4_s_fu_100_matrixUoutStrm_write),
     .ap_clk(ap_clk),
     .ap_rst(ap_rst),
-    .ap_start(grp_qr_single_iteration_4_s_fu_79_ap_start),
-    .ap_done(grp_qr_single_iteration_4_s_fu_79_ap_done),
-    .ap_ready(grp_qr_single_iteration_4_s_fu_79_ap_ready),
-    .ap_idle(grp_qr_single_iteration_4_s_fu_79_ap_idle),
-    .ap_continue(grp_qr_single_iteration_4_s_fu_79_ap_continue)
+    .ap_start(grp_qr_single_iteration_4_s_fu_100_ap_start),
+    .ap_done(grp_qr_single_iteration_4_s_fu_100_ap_done),
+    .ap_ready(grp_qr_single_iteration_4_s_fu_100_ap_ready),
+    .ap_idle(grp_qr_single_iteration_4_s_fu_100_ap_idle),
+    .ap_continue(grp_qr_single_iteration_4_s_fu_100_ap_continue)
 );
 
-top_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6 grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93(
+top_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8 grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst),
-    .ap_start(grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_start),
-    .ap_done(grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_done),
-    .ap_idle(grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_idle),
-    .ap_ready(grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_ready),
+    .ap_start(grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_start),
+    .ap_done(grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_done),
+    .ap_idle(grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_idle),
+    .ap_ready(grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_ready),
     .matrixTinStrm_dout(matrixTinStrm_dout),
     .matrixTinStrm_empty_n(matrixTinStrm_empty_n),
-    .matrixTinStrm_read(grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_matrixTinStrm_read),
-    .vectorEigvalsStrm_din(grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_vectorEigvalsStrm_din),
+    .matrixTinStrm_read(grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_matrixTinStrm_read),
+    .matrixUinStrm_dout(matrixUinStrm_dout),
+    .matrixUinStrm_empty_n(matrixUinStrm_empty_n),
+    .matrixUinStrm_read(grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_matrixUinStrm_read),
+    .matrixEigvecsStrm_din(grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_matrixEigvecsStrm_din),
+    .matrixEigvecsStrm_full_n(matrixEigvecsStrm_full_n),
+    .matrixEigvecsStrm_write(grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_matrixEigvecsStrm_write),
+    .vectorEigvalsStrm_din(grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_vectorEigvalsStrm_din),
     .vectorEigvalsStrm_full_n(vectorEigvalsStrm_full_n),
-    .vectorEigvalsStrm_write(grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_vectorEigvalsStrm_write)
+    .vectorEigvalsStrm_write(grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_vectorEigvalsStrm_write)
 );
 
-top_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4 grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100(
+top_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6 grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst),
-    .ap_start(grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_ap_start),
-    .ap_done(grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_ap_done),
-    .ap_idle(grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_ap_idle),
-    .ap_ready(grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_ap_ready),
+    .ap_start(grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_ap_start),
+    .ap_done(grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_ap_done),
+    .ap_idle(grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_ap_idle),
+    .ap_ready(grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_ap_ready),
     .matrixToutStrm_dout(matrixToutStrm_dout),
     .matrixToutStrm_empty_n(matrixToutStrm_empty_n),
-    .matrixToutStrm_read(grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_matrixToutStrm_read),
-    .matrixTinStrm_din(grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_matrixTinStrm_din),
+    .matrixToutStrm_read(grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixToutStrm_read),
+    .matrixTinStrm_din(grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixTinStrm_din),
     .matrixTinStrm_full_n(matrixTinStrm_full_n),
-    .matrixTinStrm_write(grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_matrixTinStrm_write)
+    .matrixTinStrm_write(grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixTinStrm_write),
+    .matrixUoutStrm_dout(matrixUoutStrm_dout),
+    .matrixUoutStrm_empty_n(matrixUoutStrm_empty_n),
+    .matrixUoutStrm_read(grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixUoutStrm_read),
+    .matrixUinStrm_din(grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixUinStrm_din),
+    .matrixUinStrm_full_n(matrixUinStrm_full_n),
+    .matrixUinStrm_write(grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixUinStrm_write)
 );
 
 top_fifo_w64_d16_S_x matrixTinStrm_fifo_U(
@@ -222,12 +295,38 @@ top_fifo_w64_d16_S_x matrixToutStrm_fifo_U(
     .reset(ap_rst),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(grp_qr_single_iteration_4_s_fu_79_matrixToutStrm_din),
+    .if_din(grp_qr_single_iteration_4_s_fu_100_matrixToutStrm_din),
     .if_full_n(matrixToutStrm_full_n),
     .if_write(matrixToutStrm_write),
     .if_dout(matrixToutStrm_dout),
     .if_empty_n(matrixToutStrm_empty_n),
     .if_read(matrixToutStrm_read)
+);
+
+top_fifo_w64_d16_S_x matrixUinStrm_fifo_U(
+    .clk(ap_clk),
+    .reset(ap_rst),
+    .if_read_ce(1'b1),
+    .if_write_ce(1'b1),
+    .if_din(matrixUinStrm_din),
+    .if_full_n(matrixUinStrm_full_n),
+    .if_write(matrixUinStrm_write),
+    .if_dout(matrixUinStrm_dout),
+    .if_empty_n(matrixUinStrm_empty_n),
+    .if_read(matrixUinStrm_read)
+);
+
+top_fifo_w64_d16_S_x matrixUoutStrm_fifo_U(
+    .clk(ap_clk),
+    .reset(ap_rst),
+    .if_read_ce(1'b1),
+    .if_write_ce(1'b1),
+    .if_din(grp_qr_single_iteration_4_s_fu_100_matrixUoutStrm_din),
+    .if_full_n(matrixUoutStrm_full_n),
+    .if_write(matrixUoutStrm_write),
+    .if_dout(matrixUoutStrm_dout),
+    .if_empty_n(matrixUoutStrm_empty_n),
+    .if_read(matrixUoutStrm_read)
 );
 
 always @ (posedge ap_clk) begin
@@ -244,7 +343,7 @@ always @ (posedge ap_clk) begin
     end else begin
         if ((ap_continue == 1'b1)) begin
             ap_done_reg <= 1'b0;
-        end else if (((grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
+        end else if (((grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state11))) begin
             ap_done_reg <= 1'b1;
         end
     end
@@ -252,81 +351,109 @@ end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        ap_sync_reg_grp_qr_single_iteration_4_s_fu_79_ap_done <= 1'b0;
+        ap_sync_reg_grp_qr_single_iteration_4_s_fu_100_ap_done <= 1'b0;
     end else begin
-        if (((1'b0 == ap_block_state5_on_subcall_done) & (1'b1 == ap_CS_fsm_state5))) begin
-            ap_sync_reg_grp_qr_single_iteration_4_s_fu_79_ap_done <= 1'b0;
-        end else if ((grp_qr_single_iteration_4_s_fu_79_ap_done == 1'b1)) begin
-            ap_sync_reg_grp_qr_single_iteration_4_s_fu_79_ap_done <= 1'b1;
+        if (((1'b1 == ap_CS_fsm_state8) & (1'b0 == ap_block_state8_on_subcall_done))) begin
+            ap_sync_reg_grp_qr_single_iteration_4_s_fu_100_ap_done <= 1'b0;
+        end else if ((grp_qr_single_iteration_4_s_fu_100_ap_done == 1'b1)) begin
+            ap_sync_reg_grp_qr_single_iteration_4_s_fu_100_ap_done <= 1'b1;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        ap_sync_reg_grp_qr_single_iteration_4_s_fu_79_ap_ready <= 1'b0;
+        ap_sync_reg_grp_qr_single_iteration_4_s_fu_100_ap_ready <= 1'b0;
     end else begin
-        if (((1'b0 == ap_block_state5_on_subcall_done) & (1'b1 == ap_CS_fsm_state5))) begin
-            ap_sync_reg_grp_qr_single_iteration_4_s_fu_79_ap_ready <= 1'b0;
-        end else if ((grp_qr_single_iteration_4_s_fu_79_ap_ready == 1'b1)) begin
-            ap_sync_reg_grp_qr_single_iteration_4_s_fu_79_ap_ready <= 1'b1;
+        if (((1'b1 == ap_CS_fsm_state8) & (1'b0 == ap_block_state8_on_subcall_done))) begin
+            ap_sync_reg_grp_qr_single_iteration_4_s_fu_100_ap_ready <= 1'b0;
+        end else if ((grp_qr_single_iteration_4_s_fu_100_ap_ready == 1'b1)) begin
+            ap_sync_reg_grp_qr_single_iteration_4_s_fu_100_ap_ready <= 1'b1;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_ap_start_reg <= 1'b0;
+        grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_ap_start_reg <= 1'b0;
     end else begin
-        if (((1'b0 == ap_block_state1_ignore_call10) & (1'b1 == ap_CS_fsm_state1))) begin
-            grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_ap_start_reg <= 1'b1;
-        end else if ((grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_ap_ready == 1'b1)) begin
-            grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_ap_start_reg <= 1'b0;
+        if (((1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1_ignore_call17))) begin
+            grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_ap_start_reg <= 1'b1;
+        end else if ((grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_ap_ready == 1'b1)) begin
+            grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_ap_start_reg <= 1'b0;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_ap_start_reg <= 1'b0;
+        grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_ap_start_reg <= 1'b0;
     end else begin
-        if ((1'b1 == ap_CS_fsm_state6)) begin
-            grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_ap_start_reg <= 1'b1;
-        end else if ((grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_ap_ready == 1'b1)) begin
-            grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_ap_start_reg <= 1'b0;
+        if ((1'b1 == ap_CS_fsm_state4)) begin
+            grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_ap_start_reg <= 1'b1;
+        end else if ((grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_ap_ready == 1'b1)) begin
+            grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_ap_start_reg <= 1'b0;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_start_reg <= 1'b0;
+        grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_ap_start_reg <= 1'b0;
     end else begin
-        if (((1'b1 == ap_CS_fsm_state4) & (icmp_ln84_fu_114_p2 == 1'd1))) begin
-            grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_start_reg <= 1'b1;
-        end else if ((grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_ready == 1'b1)) begin
-            grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_start_reg <= 1'b0;
+        if ((1'b1 == ap_CS_fsm_state9)) begin
+            grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_ap_start_reg <= 1'b1;
+        end else if ((grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_ap_ready == 1'b1)) begin
+            grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_ap_start_reg <= 1'b0;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        grp_qr_single_iteration_4_s_fu_79_ap_start_reg <= 1'b0;
+        grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_start_reg <= 1'b0;
     end else begin
-        if ((((1'b1 == ap_CS_fsm_state5) & (ap_sync_grp_qr_single_iteration_4_s_fu_79_ap_ready == 1'b0)) | ((1'b1 == ap_CS_fsm_state4) & (icmp_ln84_fu_114_p2 == 1'd0)))) begin
-            grp_qr_single_iteration_4_s_fu_79_ap_start_reg <= 1'b1;
-        end else if ((grp_qr_single_iteration_4_s_fu_79_ap_ready == 1'b1)) begin
-            grp_qr_single_iteration_4_s_fu_79_ap_start_reg <= 1'b0;
+        if (((1'b1 == ap_CS_fsm_state7) & (icmp_ln191_fu_142_p2 == 1'd1))) begin
+            grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_start_reg <= 1'b1;
+        end else if ((grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_ready == 1'b1)) begin
+            grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_start_reg <= 1'b0;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
-    if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        i_fu_60 <= 8'd0;
-    end else if (((1'b1 == ap_CS_fsm_state4) & (icmp_ln84_fu_114_p2 == 1'd0))) begin
-        i_fu_60 <= i_2_fu_120_p2;
+    if (ap_rst == 1'b1) begin
+        grp_qr_single_iteration_4_s_fu_100_ap_start_reg <= 1'b0;
+    end else begin
+        if ((((1'b1 == ap_CS_fsm_state8) & (ap_sync_grp_qr_single_iteration_4_s_fu_100_ap_ready == 1'b0)) | ((1'b1 == ap_CS_fsm_state7) & (icmp_ln191_fu_142_p2 == 1'd0)))) begin
+            grp_qr_single_iteration_4_s_fu_100_ap_start_reg <= 1'b1;
+        end else if ((grp_qr_single_iteration_4_s_fu_100_ap_ready == 1'b1)) begin
+            grp_qr_single_iteration_4_s_fu_100_ap_start_reg <= 1'b0;
+        end
+    end
+end
+
+always @ (posedge ap_clk) begin
+    if (((1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1))) begin
+        i_fu_68 <= 8'd0;
+    end else if (((1'b1 == ap_CS_fsm_state7) & (icmp_ln191_fu_142_p2 == 1'd0))) begin
+        i_fu_68 <= i_2_fu_148_p2;
+    end
+end
+
+always @ (*) begin
+    if ((grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_ap_done == 1'b0)) begin
+        ap_ST_fsm_state10_blk = 1'b1;
+    end else begin
+        ap_ST_fsm_state10_blk = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if ((grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_done == 1'b0)) begin
+        ap_ST_fsm_state11_blk = 1'b1;
+    end else begin
+        ap_ST_fsm_state11_blk = 1'b0;
     end
 end
 
@@ -339,7 +466,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_ap_done == 1'b0)) begin
+    if ((grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_ap_done == 1'b0)) begin
         ap_ST_fsm_state2_blk = 1'b1;
     end else begin
         ap_ST_fsm_state2_blk = 1'b0;
@@ -351,7 +478,7 @@ assign ap_ST_fsm_state3_blk = 1'b0;
 assign ap_ST_fsm_state4_blk = 1'b0;
 
 always @ (*) begin
-    if ((1'b1 == ap_block_state5_on_subcall_done)) begin
+    if ((grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_ap_done == 1'b0)) begin
         ap_ST_fsm_state5_blk = 1'b1;
     end else begin
         ap_ST_fsm_state5_blk = 1'b0;
@@ -360,24 +487,20 @@ end
 
 assign ap_ST_fsm_state6_blk = 1'b0;
 
-always @ (*) begin
-    if ((grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_ap_done == 1'b0)) begin
-        ap_ST_fsm_state7_blk = 1'b1;
-    end else begin
-        ap_ST_fsm_state7_blk = 1'b0;
-    end
-end
+assign ap_ST_fsm_state7_blk = 1'b0;
 
 always @ (*) begin
-    if ((grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_done == 1'b0)) begin
+    if ((1'b1 == ap_block_state8_on_subcall_done)) begin
         ap_ST_fsm_state8_blk = 1'b1;
     end else begin
         ap_ST_fsm_state8_blk = 1'b0;
     end
 end
 
+assign ap_ST_fsm_state9_blk = 1'b0;
+
 always @ (*) begin
-    if (((grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
+    if (((grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state11))) begin
         ap_done = 1'b1;
     end else begin
         ap_done = ap_done_reg;
@@ -393,7 +516,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
+    if (((grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state11))) begin
         ap_ready = 1'b1;
     end else begin
         ap_ready = 1'b0;
@@ -401,70 +524,124 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((1'b0 == ap_block_state5_on_subcall_done) & (1'b1 == ap_CS_fsm_state5))) begin
-        grp_qr_single_iteration_4_s_fu_79_ap_continue = 1'b1;
+    if (((1'b1 == ap_CS_fsm_state8) & (1'b0 == ap_block_state8_on_subcall_done))) begin
+        grp_qr_single_iteration_4_s_fu_100_ap_continue = 1'b1;
     end else begin
-        grp_qr_single_iteration_4_s_fu_79_ap_continue = 1'b0;
+        grp_qr_single_iteration_4_s_fu_100_ap_continue = 1'b0;
     end
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state2)) begin
-        matrixRStrm_read = grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_matrixRStrm_read;
+    if ((1'b1 == ap_CS_fsm_state11)) begin
+        matrixEigvecsStrm_write = grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_matrixEigvecsStrm_write;
+    end else begin
+        matrixEigvecsStrm_write = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if ((1'b1 == ap_CS_fsm_state5)) begin
+        matrixRStrm_read = grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_matrixRStrm_read;
     end else begin
         matrixRStrm_read = 1'b0;
     end
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state7)) begin
-        matrixTinStrm_din = grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_matrixTinStrm_din;
-    end else if ((1'b1 == ap_CS_fsm_state2)) begin
-        matrixTinStrm_din = grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_matrixTinStrm_din;
+    if ((1'b1 == ap_CS_fsm_state10)) begin
+        matrixTinStrm_din = grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixTinStrm_din;
+    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+        matrixTinStrm_din = grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_matrixTinStrm_din;
     end else begin
-        matrixTinStrm_din = grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_matrixTinStrm_din;
+        matrixTinStrm_din = grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixTinStrm_din;
     end
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state8)) begin
-        matrixTinStrm_read = grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_matrixTinStrm_read;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
-        matrixTinStrm_read = grp_qr_single_iteration_4_s_fu_79_matrixTinStrm_read;
+    if ((1'b1 == ap_CS_fsm_state11)) begin
+        matrixTinStrm_read = grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_matrixTinStrm_read;
+    end else if ((1'b1 == ap_CS_fsm_state8)) begin
+        matrixTinStrm_read = grp_qr_single_iteration_4_s_fu_100_matrixTinStrm_read;
     end else begin
         matrixTinStrm_read = 1'b0;
     end
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state7)) begin
-        matrixTinStrm_write = grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_matrixTinStrm_write;
-    end else if ((1'b1 == ap_CS_fsm_state2)) begin
-        matrixTinStrm_write = grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_matrixTinStrm_write;
+    if ((1'b1 == ap_CS_fsm_state10)) begin
+        matrixTinStrm_write = grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixTinStrm_write;
+    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+        matrixTinStrm_write = grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_matrixTinStrm_write;
     end else begin
         matrixTinStrm_write = 1'b0;
     end
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state7)) begin
-        matrixToutStrm_read = grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_matrixToutStrm_read;
+    if ((1'b1 == ap_CS_fsm_state10)) begin
+        matrixToutStrm_read = grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixToutStrm_read;
     end else begin
         matrixToutStrm_read = 1'b0;
     end
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state5)) begin
-        matrixToutStrm_write = grp_qr_single_iteration_4_s_fu_79_matrixToutStrm_write;
+    if ((1'b1 == ap_CS_fsm_state8)) begin
+        matrixToutStrm_write = grp_qr_single_iteration_4_s_fu_100_matrixToutStrm_write;
     end else begin
         matrixToutStrm_write = 1'b0;
     end
 end
 
 always @ (*) begin
+    if ((1'b1 == ap_CS_fsm_state10)) begin
+        matrixUinStrm_din = grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixUinStrm_din;
+    end else if ((1'b1 == ap_CS_fsm_state2)) begin
+        matrixUinStrm_din = grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_matrixUinStrm_din;
+    end else begin
+        matrixUinStrm_din = grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixUinStrm_din;
+    end
+end
+
+always @ (*) begin
+    if ((1'b1 == ap_CS_fsm_state11)) begin
+        matrixUinStrm_read = grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_matrixUinStrm_read;
+    end else if ((1'b1 == ap_CS_fsm_state8)) begin
+        matrixUinStrm_read = grp_qr_single_iteration_4_s_fu_100_matrixUinStrm_read;
+    end else begin
+        matrixUinStrm_read = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if ((1'b1 == ap_CS_fsm_state10)) begin
+        matrixUinStrm_write = grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixUinStrm_write;
+    end else if ((1'b1 == ap_CS_fsm_state2)) begin
+        matrixUinStrm_write = grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_matrixUinStrm_write;
+    end else begin
+        matrixUinStrm_write = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if ((1'b1 == ap_CS_fsm_state10)) begin
+        matrixUoutStrm_read = grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_matrixUoutStrm_read;
+    end else begin
+        matrixUoutStrm_read = 1'b0;
+    end
+end
+
+always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state8)) begin
-        vectorEigvalsStrm_write = grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_vectorEigvalsStrm_write;
+        matrixUoutStrm_write = grp_qr_single_iteration_4_s_fu_100_matrixUoutStrm_write;
+    end else begin
+        matrixUoutStrm_write = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if ((1'b1 == ap_CS_fsm_state11)) begin
+        vectorEigvalsStrm_write = grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_vectorEigvalsStrm_write;
     end else begin
         vectorEigvalsStrm_write = 1'b0;
     end
@@ -473,14 +650,14 @@ end
 always @ (*) begin
     case (ap_CS_fsm)
         ap_ST_fsm_state1 : begin
-            if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
+            if (((1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1))) begin
                 ap_NS_fsm = ap_ST_fsm_state2;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state1;
             end
         end
         ap_ST_fsm_state2 : begin
-            if (((grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state2))) begin
+            if (((grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state2))) begin
                 ap_NS_fsm = ap_ST_fsm_state3;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state2;
@@ -490,14 +667,10 @@ always @ (*) begin
             ap_NS_fsm = ap_ST_fsm_state4;
         end
         ap_ST_fsm_state4 : begin
-            if (((1'b1 == ap_CS_fsm_state4) & (icmp_ln84_fu_114_p2 == 1'd1))) begin
-                ap_NS_fsm = ap_ST_fsm_state8;
-            end else begin
-                ap_NS_fsm = ap_ST_fsm_state5;
-            end
+            ap_NS_fsm = ap_ST_fsm_state5;
         end
         ap_ST_fsm_state5 : begin
-            if (((1'b0 == ap_block_state5_on_subcall_done) & (1'b1 == ap_CS_fsm_state5))) begin
+            if (((grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state5))) begin
                 ap_NS_fsm = ap_ST_fsm_state6;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state5;
@@ -507,17 +680,34 @@ always @ (*) begin
             ap_NS_fsm = ap_ST_fsm_state7;
         end
         ap_ST_fsm_state7 : begin
-            if (((grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-                ap_NS_fsm = ap_ST_fsm_state4;
+            if (((1'b1 == ap_CS_fsm_state7) & (icmp_ln191_fu_142_p2 == 1'd1))) begin
+                ap_NS_fsm = ap_ST_fsm_state11;
             end else begin
-                ap_NS_fsm = ap_ST_fsm_state7;
+                ap_NS_fsm = ap_ST_fsm_state8;
             end
         end
         ap_ST_fsm_state8 : begin
-            if (((grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
-                ap_NS_fsm = ap_ST_fsm_state1;
+            if (((1'b1 == ap_CS_fsm_state8) & (1'b0 == ap_block_state8_on_subcall_done))) begin
+                ap_NS_fsm = ap_ST_fsm_state9;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state8;
+            end
+        end
+        ap_ST_fsm_state9 : begin
+            ap_NS_fsm = ap_ST_fsm_state10;
+        end
+        ap_ST_fsm_state10 : begin
+            if (((1'b1 == ap_CS_fsm_state10) & (grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_ap_done == 1'b1))) begin
+                ap_NS_fsm = ap_ST_fsm_state7;
+            end else begin
+                ap_NS_fsm = ap_ST_fsm_state10;
+            end
+        end
+        ap_ST_fsm_state11 : begin
+            if (((grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state11))) begin
+                ap_NS_fsm = ap_ST_fsm_state1;
+            end else begin
+                ap_NS_fsm = ap_ST_fsm_state11;
             end
         end
         default : begin
@@ -528,44 +718,52 @@ end
 
 assign ap_CS_fsm_state1 = ap_CS_fsm[32'd0];
 
+assign ap_CS_fsm_state10 = ap_CS_fsm[32'd9];
+
+assign ap_CS_fsm_state11 = ap_CS_fsm[32'd10];
+
 assign ap_CS_fsm_state2 = ap_CS_fsm[32'd1];
 
 assign ap_CS_fsm_state4 = ap_CS_fsm[32'd3];
 
 assign ap_CS_fsm_state5 = ap_CS_fsm[32'd4];
 
-assign ap_CS_fsm_state6 = ap_CS_fsm[32'd5];
-
 assign ap_CS_fsm_state7 = ap_CS_fsm[32'd6];
 
 assign ap_CS_fsm_state8 = ap_CS_fsm[32'd7];
+
+assign ap_CS_fsm_state9 = ap_CS_fsm[32'd8];
 
 always @ (*) begin
     ap_block_state1 = ((ap_done_reg == 1'b1) | (ap_start == 1'b0));
 end
 
 always @ (*) begin
-    ap_block_state1_ignore_call10 = ((ap_done_reg == 1'b1) | (ap_start == 1'b0));
+    ap_block_state1_ignore_call17 = ((ap_done_reg == 1'b1) | (ap_start == 1'b0));
 end
 
 always @ (*) begin
-    ap_block_state5_on_subcall_done = ((ap_sync_reg_grp_qr_single_iteration_4_s_fu_79_ap_ready & ap_sync_reg_grp_qr_single_iteration_4_s_fu_79_ap_done) == 1'b0);
+    ap_block_state8_on_subcall_done = ((ap_sync_reg_grp_qr_single_iteration_4_s_fu_100_ap_ready & ap_sync_reg_grp_qr_single_iteration_4_s_fu_100_ap_done) == 1'b0);
 end
 
-assign ap_sync_grp_qr_single_iteration_4_s_fu_79_ap_ready = (grp_qr_single_iteration_4_s_fu_79_ap_ready | ap_sync_reg_grp_qr_single_iteration_4_s_fu_79_ap_ready);
+assign ap_sync_grp_qr_single_iteration_4_s_fu_100_ap_ready = (grp_qr_single_iteration_4_s_fu_100_ap_ready | ap_sync_reg_grp_qr_single_iteration_4_s_fu_100_ap_ready);
 
-assign grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_ap_start = grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72_ap_start_reg;
+assign grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_ap_start = grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88_ap_start_reg;
 
-assign grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_ap_start = grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100_ap_start_reg;
+assign grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_ap_start = grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93_ap_start_reg;
 
-assign grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_start = grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_ap_start_reg;
+assign grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_ap_start = grp_qr_iteration_4_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126_ap_start_reg;
 
-assign grp_qr_single_iteration_4_s_fu_79_ap_start = grp_qr_single_iteration_4_s_fu_79_ap_start_reg;
+assign grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_start = grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_ap_start_reg;
 
-assign i_2_fu_120_p2 = (i_fu_60 + 8'd1);
+assign grp_qr_single_iteration_4_s_fu_100_ap_start = grp_qr_single_iteration_4_s_fu_100_ap_start_reg;
 
-assign icmp_ln84_fu_114_p2 = ((i_fu_60 == 8'd180) ? 1'b1 : 1'b0);
+assign i_2_fu_148_p2 = (i_fu_68 + 8'd1);
 
-assign vectorEigvalsStrm_din = grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93_vectorEigvalsStrm_din;
+assign icmp_ln191_fu_142_p2 = ((i_fu_68 == 8'd180) ? 1'b1 : 1'b0);
+
+assign matrixEigvecsStrm_din = grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_matrixEigvecsStrm_din;
+
+assign vectorEigvalsStrm_din = grp_qr_iteration_4_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116_vectorEigvalsStrm_din;
 
 endmodule //top_qr_iteration_4_s

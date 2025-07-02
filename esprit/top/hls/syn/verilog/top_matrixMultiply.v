@@ -19,11 +19,11 @@ module top_matrixMultiply (
         matrixRStrm_fifo_cap,
         matrixRStrm_empty_n,
         matrixRStrm_read,
-        matrixQStrm_dout,
-        matrixQStrm_num_data_valid,
-        matrixQStrm_fifo_cap,
-        matrixQStrm_empty_n,
-        matrixQStrm_read,
+        matrixQStrm2_dout,
+        matrixQStrm2_num_data_valid,
+        matrixQStrm2_fifo_cap,
+        matrixQStrm2_empty_n,
+        matrixQStrm2_read,
         matrixToutStrm_din,
         matrixToutStrm_full_n,
         matrixToutStrm_write
@@ -51,11 +51,11 @@ input  [4:0] matrixRStrm_num_data_valid;
 input  [4:0] matrixRStrm_fifo_cap;
 input   matrixRStrm_empty_n;
 output   matrixRStrm_read;
-input  [63:0] matrixQStrm_dout;
-input  [4:0] matrixQStrm_num_data_valid;
-input  [4:0] matrixQStrm_fifo_cap;
-input   matrixQStrm_empty_n;
-output   matrixQStrm_read;
+input  [63:0] matrixQStrm2_dout;
+input  [4:0] matrixQStrm2_num_data_valid;
+input  [4:0] matrixQStrm2_fifo_cap;
+input   matrixQStrm2_empty_n;
+output   matrixQStrm2_read;
 output  [63:0] matrixToutStrm_din;
 input   matrixToutStrm_full_n;
 output   matrixToutStrm_write;
@@ -64,7 +64,7 @@ reg ap_done;
 reg ap_idle;
 reg ap_ready;
 reg matrixRStrm_read;
-reg matrixQStrm_read;
+reg matrixQStrm2_read;
 reg matrixToutStrm_write;
 
 reg    ap_done_reg;
@@ -183,7 +183,7 @@ wire    grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_
 wire    grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_done;
 wire    grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_idle;
 wire    grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_ready;
-wire    grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm_read;
+wire    grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm2_read;
 wire   [1:0] grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_address0;
 wire    grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_ce0;
 wire    grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_we0;
@@ -610,11 +610,11 @@ top_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4 grp_matrixMultiply
     .ap_done(grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_done),
     .ap_idle(grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_idle),
     .ap_ready(grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_ready),
-    .matrixQStrm_dout(matrixQStrm_dout),
-    .matrixQStrm_num_data_valid(5'd0),
-    .matrixQStrm_fifo_cap(5'd0),
-    .matrixQStrm_empty_n(matrixQStrm_empty_n),
-    .matrixQStrm_read(grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm_read),
+    .matrixQStrm2_dout(matrixQStrm2_dout),
+    .matrixQStrm2_num_data_valid(5'd0),
+    .matrixQStrm2_fifo_cap(5'd0),
+    .matrixQStrm2_empty_n(matrixQStrm2_empty_n),
+    .matrixQStrm2_read(grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm2_read),
     .B_im_3_address0(grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_address0),
     .B_im_3_ce0(grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_ce0),
     .B_im_3_we0(grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_we0),
@@ -1378,9 +1378,9 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state5)) begin
-        matrixQStrm_read = grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm_read;
+        matrixQStrm2_read = grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm2_read;
     end else begin
-        matrixQStrm_read = 1'b0;
+        matrixQStrm2_read = 1'b0;
     end
 end
 

@@ -160,7 +160,7 @@ newFuncRoot:8 %mux_case_338253 = alloca i32 1
 
 <Node id="27" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:9 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorXStrm, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:9 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorXStrm, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -844,7 +844,7 @@ calc_mean_next.exitStub:16 %ret_ln0 = ret
 
 <Node id="53" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc.split:1 %specpipeline_ln20 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6
+for.inc.split:1 %specpipeline_ln20 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln20"/></StgValue>
@@ -874,7 +874,7 @@ for.inc.split:2 %speclooptripcount_ln19 = speclooptripcount void @_ssdm_op_SpecL
 
 <Node id="55" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.inc.split:3 %specloopname_ln19 = specloopname void @_ssdm_op_SpecLoopName, void @empty_13
+for.inc.split:3 %specloopname_ln19 = specloopname void @_ssdm_op_SpecLoopName, void @empty_24
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln19"/></StgValue>
@@ -1228,23 +1228,23 @@ arrayidx.162.case.3:2 %br_ln21 = br void %arrayidx.162.exit
 </dataflow>
 <dataflow id="116" from="vectorXStrm" to="specinterface_ln0" fromId="95" toId="14">
 </dataflow>
-<dataflow id="118" from="empty_23" to="specinterface_ln0" fromId="117" toId="14">
+<dataflow id="118" from="empty_22" to="specinterface_ln0" fromId="117" toId="14">
 </dataflow>
 <dataflow id="120" from="StgValue_119" to="specinterface_ln0" fromId="119" toId="14">
 </dataflow>
 <dataflow id="121" from="StgValue_119" to="specinterface_ln0" fromId="119" toId="14">
 </dataflow>
-<dataflow id="123" from="empty_6" to="specinterface_ln0" fromId="122" toId="14">
+<dataflow id="123" from="empty_15" to="specinterface_ln0" fromId="122" toId="14">
 </dataflow>
 <dataflow id="124" from="StgValue_119" to="specinterface_ln0" fromId="119" toId="14">
 </dataflow>
 <dataflow id="125" from="StgValue_119" to="specinterface_ln0" fromId="119" toId="14">
 </dataflow>
-<dataflow id="126" from="empty_6" to="specinterface_ln0" fromId="122" toId="14">
+<dataflow id="126" from="empty_15" to="specinterface_ln0" fromId="122" toId="14">
 </dataflow>
-<dataflow id="127" from="empty_6" to="specinterface_ln0" fromId="122" toId="14">
+<dataflow id="127" from="empty_15" to="specinterface_ln0" fromId="122" toId="14">
 </dataflow>
-<dataflow id="128" from="empty_6" to="specinterface_ln0" fromId="122" toId="14">
+<dataflow id="128" from="empty_15" to="specinterface_ln0" fromId="122" toId="14">
 </dataflow>
 <dataflow id="129" from="StgValue_119" to="specinterface_ln0" fromId="119" toId="14">
 </dataflow>
@@ -1254,9 +1254,9 @@ arrayidx.162.case.3:2 %br_ln21 = br void %arrayidx.162.exit
 </dataflow>
 <dataflow id="132" from="StgValue_119" to="specinterface_ln0" fromId="119" toId="14">
 </dataflow>
-<dataflow id="133" from="empty_6" to="specinterface_ln0" fromId="122" toId="14">
+<dataflow id="133" from="empty_15" to="specinterface_ln0" fromId="122" toId="14">
 </dataflow>
-<dataflow id="134" from="empty_6" to="specinterface_ln0" fromId="122" toId="14">
+<dataflow id="134" from="empty_15" to="specinterface_ln0" fromId="122" toId="14">
 </dataflow>
 <dataflow id="136" from="StgValue_135" to="specinterface_ln0" fromId="135" toId="14">
 </dataflow>
@@ -1368,7 +1368,7 @@ arrayidx.162.case.3:2 %br_ln21 = br void %arrayidx.162.exit
 </dataflow>
 <dataflow id="198" from="StgValue_119" to="specpipeline_ln20" fromId="119" toId="41">
 </dataflow>
-<dataflow id="199" from="empty_6" to="specpipeline_ln20" fromId="122" toId="41">
+<dataflow id="199" from="empty_15" to="specpipeline_ln20" fromId="122" toId="41">
 </dataflow>
 <dataflow id="201" from="_ssdm_op_SpecLoopTripCount" to="speclooptripcount_ln19" fromId="200" toId="42">
 </dataflow>
@@ -1380,7 +1380,7 @@ arrayidx.162.case.3:2 %br_ln21 = br void %arrayidx.162.exit
 </dataflow>
 <dataflow id="207" from="_ssdm_op_SpecLoopName" to="specloopname_ln19" fromId="206" toId="43">
 </dataflow>
-<dataflow id="209" from="empty_13" to="specloopname_ln19" fromId="208" toId="43">
+<dataflow id="209" from="empty_24" to="specloopname_ln19" fromId="208" toId="43">
 </dataflow>
 <dataflow id="211" from="_ssdm_op_Read.ap_fifo.volatile.i64P0A" to="vectorXStrm_read" fromId="210" toId="44">
 </dataflow>

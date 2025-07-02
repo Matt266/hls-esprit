@@ -232,7 +232,7 @@
             <Obj>
               <type>1</type>
               <id>7</id>
-              <name>matrixQStrm</name>
+              <name>matrixQStrm1</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -1845,7 +1845,7 @@
             <Obj>
               <type>0</type>
               <id>43</id>
-              <name>matrixQStrm_write_ln835</name>
+              <name>matrixQStrm1_write_ln835</name>
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>835</lineNumber>
@@ -2749,7 +2749,7 @@
           <Obj>
             <type>3</type>
             <id>54</id>
-            <name>xlx_merge_loop.col_assign_loop.0_end.exitStub</name>
+            <name>xlx_merge_loop.col_assign_loop.1_end.exitStub</name>
             <fileName/>
             <fileDirectory/>
             <lineNumber>0</lineNumber>
@@ -3909,7 +3909,7 @@
           </second>
         </item>
         <item>
-          <first>matrixQStrm_blk_n</first>
+          <first>matrixQStrm1_blk_n</first>
           <second>
             <count>5</count>
             <item_version>0</item_version>
@@ -5095,7 +5095,7 @@
       <count>8</count>
       <item_version>0</item_version>
       <item class_id="59" tracking_level="0" version="0">
-        <first>matrixQStrm</first>
+        <first>matrixQStrm1</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>

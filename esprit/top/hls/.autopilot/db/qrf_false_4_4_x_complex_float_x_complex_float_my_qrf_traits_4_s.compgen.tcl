@@ -10,7 +10,7 @@ if {${::AESL::PGuard_autoexp_gen}} {
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 344 \
+    id 345 \
     name matrixTinStrm \
     type fifo \
     dir I \
@@ -25,22 +25,22 @@ eval "cg_default_interface_gen_dc { \
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 345 \
-    name matrixQStrm \
+    id 346 \
+    name matrixQStrm1 \
     type fifo \
     dir O \
     reset_level 1 \
     sync_rst true \
-    corename dc_matrixQStrm \
+    corename dc_matrixQStrm1 \
     op interface \
-    ports { matrixQStrm_din { O 64 vector } matrixQStrm_num_data_valid { I 5 vector } matrixQStrm_fifo_cap { I 5 vector } matrixQStrm_full_n { I 1 bit } matrixQStrm_write { O 1 bit } } \
+    ports { matrixQStrm1_din { O 64 vector } matrixQStrm1_num_data_valid { I 5 vector } matrixQStrm1_fifo_cap { I 5 vector } matrixQStrm1_full_n { I 1 bit } matrixQStrm1_write { O 1 bit } } \
 } "
 }
 
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 346 \
+    id 347 \
     name matrixRStrm \
     type fifo \
     dir O \

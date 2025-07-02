@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_alt_Pipeline_col_assign_loop'
 ================================================================
-* Date:           Wed Jul  2 12:17:29 2025
+* Date:           Wed Jul  2 16:12:45 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -104,7 +104,7 @@
     |ap_enable_reg_pp0_iter1  |   9|          2|    1|          2|
     |ap_sig_allocacmp_c_1     |   9|          2|    3|          6|
     |c_fu_64                  |   9|          2|    3|          6|
-    |matrixQStrm_blk_n        |   9|          2|    1|          2|
+    |matrixQStrm1_blk_n       |   9|          2|    1|          2|
     |matrixRStrm_blk_n        |   9|          2|    1|          2|
     +-------------------------+----+-----------+-----+-----------+
     |Total                    |  54|         12|   10|         20|
@@ -128,38 +128,38 @@
 == Interface
 ================================================================
 * Summary: 
-+----------------------------+-----+-----+------------+----------------------------------+--------------+
-|          RTL Ports         | Dir | Bits|  Protocol  |           Source Object          |    C Type    |
-+----------------------------+-----+-----+------------+----------------------------------+--------------+
-|ap_clk                      |   in|    1|  ap_ctrl_hs|  qrf_alt_Pipeline_col_assign_loop|  return value|
-|ap_rst                      |   in|    1|  ap_ctrl_hs|  qrf_alt_Pipeline_col_assign_loop|  return value|
-|ap_start                    |   in|    1|  ap_ctrl_hs|  qrf_alt_Pipeline_col_assign_loop|  return value|
-|ap_done                     |  out|    1|  ap_ctrl_hs|  qrf_alt_Pipeline_col_assign_loop|  return value|
-|ap_idle                     |  out|    1|  ap_ctrl_hs|  qrf_alt_Pipeline_col_assign_loop|  return value|
-|ap_ready                    |  out|    1|  ap_ctrl_hs|  qrf_alt_Pipeline_col_assign_loop|  return value|
-|matrixQStrm_din             |  out|   64|     ap_fifo|                       matrixQStrm|       pointer|
-|matrixQStrm_num_data_valid  |   in|    5|     ap_fifo|                       matrixQStrm|       pointer|
-|matrixQStrm_fifo_cap        |   in|    5|     ap_fifo|                       matrixQStrm|       pointer|
-|matrixQStrm_full_n          |   in|    1|     ap_fifo|                       matrixQStrm|       pointer|
-|matrixQStrm_write           |  out|    1|     ap_fifo|                       matrixQStrm|       pointer|
-|matrixRStrm_din             |  out|   64|     ap_fifo|                       matrixRStrm|       pointer|
-|matrixRStrm_num_data_valid  |   in|    5|     ap_fifo|                       matrixRStrm|       pointer|
-|matrixRStrm_fifo_cap        |   in|    5|     ap_fifo|                       matrixRStrm|       pointer|
-|matrixRStrm_full_n          |   in|    1|     ap_fifo|                       matrixRStrm|       pointer|
-|matrixRStrm_write           |  out|    1|     ap_fifo|                       matrixRStrm|       pointer|
-|zext_ln826                  |   in|    2|     ap_none|                        zext_ln826|        scalar|
-|q_i_re_address0             |  out|    4|   ap_memory|                            q_i_re|         array|
-|q_i_re_ce0                  |  out|    1|   ap_memory|                            q_i_re|         array|
-|q_i_re_q0                   |   in|   32|   ap_memory|                            q_i_re|         array|
-|q_i_im_address0             |  out|    4|   ap_memory|                            q_i_im|         array|
-|q_i_im_ce0                  |  out|    1|   ap_memory|                            q_i_im|         array|
-|q_i_im_q0                   |   in|   32|   ap_memory|                            q_i_im|         array|
-|zext_ln839                  |   in|    4|     ap_none|                        zext_ln839|        scalar|
-|r_i_re_address0             |  out|    4|   ap_memory|                            r_i_re|         array|
-|r_i_re_ce0                  |  out|    1|   ap_memory|                            r_i_re|         array|
-|r_i_re_q0                   |   in|   32|   ap_memory|                            r_i_re|         array|
-|r_i_im_address0             |  out|    4|   ap_memory|                            r_i_im|         array|
-|r_i_im_ce0                  |  out|    1|   ap_memory|                            r_i_im|         array|
-|r_i_im_q0                   |   in|   32|   ap_memory|                            r_i_im|         array|
-+----------------------------+-----+-----+------------+----------------------------------+--------------+
++-----------------------------+-----+-----+------------+----------------------------------+--------------+
+|          RTL Ports          | Dir | Bits|  Protocol  |           Source Object          |    C Type    |
++-----------------------------+-----+-----+------------+----------------------------------+--------------+
+|ap_clk                       |   in|    1|  ap_ctrl_hs|  qrf_alt_Pipeline_col_assign_loop|  return value|
+|ap_rst                       |   in|    1|  ap_ctrl_hs|  qrf_alt_Pipeline_col_assign_loop|  return value|
+|ap_start                     |   in|    1|  ap_ctrl_hs|  qrf_alt_Pipeline_col_assign_loop|  return value|
+|ap_done                      |  out|    1|  ap_ctrl_hs|  qrf_alt_Pipeline_col_assign_loop|  return value|
+|ap_idle                      |  out|    1|  ap_ctrl_hs|  qrf_alt_Pipeline_col_assign_loop|  return value|
+|ap_ready                     |  out|    1|  ap_ctrl_hs|  qrf_alt_Pipeline_col_assign_loop|  return value|
+|matrixQStrm1_din             |  out|   64|     ap_fifo|                      matrixQStrm1|       pointer|
+|matrixQStrm1_num_data_valid  |   in|    5|     ap_fifo|                      matrixQStrm1|       pointer|
+|matrixQStrm1_fifo_cap        |   in|    5|     ap_fifo|                      matrixQStrm1|       pointer|
+|matrixQStrm1_full_n          |   in|    1|     ap_fifo|                      matrixQStrm1|       pointer|
+|matrixQStrm1_write           |  out|    1|     ap_fifo|                      matrixQStrm1|       pointer|
+|matrixRStrm_din              |  out|   64|     ap_fifo|                       matrixRStrm|       pointer|
+|matrixRStrm_num_data_valid   |   in|    5|     ap_fifo|                       matrixRStrm|       pointer|
+|matrixRStrm_fifo_cap         |   in|    5|     ap_fifo|                       matrixRStrm|       pointer|
+|matrixRStrm_full_n           |   in|    1|     ap_fifo|                       matrixRStrm|       pointer|
+|matrixRStrm_write            |  out|    1|     ap_fifo|                       matrixRStrm|       pointer|
+|zext_ln826                   |   in|    2|     ap_none|                        zext_ln826|        scalar|
+|q_i_re_address0              |  out|    4|   ap_memory|                            q_i_re|         array|
+|q_i_re_ce0                   |  out|    1|   ap_memory|                            q_i_re|         array|
+|q_i_re_q0                    |   in|   32|   ap_memory|                            q_i_re|         array|
+|q_i_im_address0              |  out|    4|   ap_memory|                            q_i_im|         array|
+|q_i_im_ce0                   |  out|    1|   ap_memory|                            q_i_im|         array|
+|q_i_im_q0                    |   in|   32|   ap_memory|                            q_i_im|         array|
+|zext_ln839                   |   in|    4|     ap_none|                        zext_ln839|        scalar|
+|r_i_re_address0              |  out|    4|   ap_memory|                            r_i_re|         array|
+|r_i_re_ce0                   |  out|    1|   ap_memory|                            r_i_re|         array|
+|r_i_re_q0                    |   in|   32|   ap_memory|                            r_i_re|         array|
+|r_i_im_address0              |  out|    4|   ap_memory|                            r_i_im|         array|
+|r_i_im_ce0                   |  out|    1|   ap_memory|                            r_i_im|         array|
+|r_i_im_q0                    |   in|   32|   ap_memory|                            r_i_im|         array|
++-----------------------------+-----+-----+------------+----------------------------------+--------------+
 

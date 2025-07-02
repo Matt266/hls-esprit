@@ -250,8 +250,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixQStrm_din</name>
-<Object>matrixQStrm</Object>
+<name>matrixQStrm1_din</name>
+<Object>matrixQStrm1</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -261,8 +261,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixQStrm_num_data_valid</name>
-<Object>matrixQStrm</Object>
+<name>matrixQStrm1_num_data_valid</name>
+<Object>matrixQStrm1</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -272,8 +272,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixQStrm_fifo_cap</name>
-<Object>matrixQStrm</Object>
+<name>matrixQStrm1_fifo_cap</name>
+<Object>matrixQStrm1</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -283,8 +283,8 @@
 <Attribute>unknown</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixQStrm_full_n</name>
-<Object>matrixQStrm</Object>
+<name>matrixQStrm1_full_n</name>
+<Object>matrixQStrm1</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -294,8 +294,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixQStrm_write</name>
-<Object>matrixQStrm</Object>
+<name>matrixQStrm1_write</name>
+<Object>matrixQStrm1</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>

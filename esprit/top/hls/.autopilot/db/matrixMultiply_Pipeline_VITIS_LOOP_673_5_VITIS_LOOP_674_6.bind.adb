@@ -128,7 +128,7 @@
 					<Obj>
 						<type>0</type>
 						<id>4</id>
-						<name>c</name>
+						<name>c_4</name>
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>674</lineNumber>
@@ -382,7 +382,7 @@
 					<Obj>
 						<type>0</type>
 						<id>10</id>
-						<name>c_write_ln674</name>
+						<name>c_4_write_ln674</name>
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>674</lineNumber>
@@ -710,7 +710,7 @@
 					<Obj>
 						<type>0</type>
 						<id>18</id>
-						<name>c_load</name>
+						<name>c_4_load</name>
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>674</lineNumber>
@@ -1968,7 +1968,7 @@
 					<Obj>
 						<type>0</type>
 						<id>43</id>
-						<name>c_write_ln674</name>
+						<name>c_4_write_ln674</name>
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>674</lineNumber>
@@ -4071,7 +4071,7 @@
 			</second>
 		</item>
 		<item>
-			<first>c_fu_50</first>
+			<first>c_4_fu_50</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -4175,7 +4175,7 @@
 		<count>10</count>
 		<item_version>0</item_version>
 		<item>
-			<first>c_load_load_fu_125</first>
+			<first>c_4_load_load_fu_125</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -4351,7 +4351,7 @@
 			</second>
 		</item>
 		<item>
-			<first>c_reg_225</first>
+			<first>c_4_reg_225</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>

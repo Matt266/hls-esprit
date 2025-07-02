@@ -10,6 +10,16 @@ if {${::AESL::PGuard_rtl_comp_handler}} {
 }
 
 
+if {${::AESL::PGuard_rtl_comp_handler}} {
+	::AP::rtl_comp_handler top_fifo_w64_d16_S_x BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {matrixUinStrm_U}
+}
+
+
+if {${::AESL::PGuard_rtl_comp_handler}} {
+	::AP::rtl_comp_handler top_fifo_w64_d16_S_x BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {matrixUoutStrm_U}
+}
+
+
 # clear list
 if {${::AESL::PGuard_autoexp_gen}} {
     cg_default_interface_gen_dc_begin
@@ -20,7 +30,7 @@ if {${::AESL::PGuard_autoexp_gen}} {
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 432 \
+    id 474 \
     name matrixRStrm \
     type fifo \
     dir I \
@@ -35,7 +45,7 @@ eval "cg_default_interface_gen_dc { \
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 433 \
+    id 475 \
     name vectorEigvalsStrm \
     type fifo \
     dir O \
@@ -44,6 +54,21 @@ eval "cg_default_interface_gen_dc { \
     corename dc_vectorEigvalsStrm \
     op interface \
     ports { vectorEigvalsStrm_din { O 64 vector } vectorEigvalsStrm_full_n { I 1 bit } vectorEigvalsStrm_write { O 1 bit } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 476 \
+    name matrixEigvecsStrm \
+    type fifo \
+    dir O \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_matrixEigvecsStrm \
+    op interface \
+    ports { matrixEigvecsStrm_din { O 64 vector } matrixEigvecsStrm_full_n { I 1 bit } matrixEigvecsStrm_write { O 1 bit } } \
 } "
 }
 

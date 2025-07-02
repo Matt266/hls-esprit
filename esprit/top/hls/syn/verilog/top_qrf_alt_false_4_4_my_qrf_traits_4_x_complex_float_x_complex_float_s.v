@@ -16,11 +16,11 @@ module top_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s (
         matrixTinStrm_dout,
         matrixTinStrm_empty_n,
         matrixTinStrm_read,
-        matrixQStrm_din,
-        matrixQStrm_num_data_valid,
-        matrixQStrm_fifo_cap,
-        matrixQStrm_full_n,
-        matrixQStrm_write,
+        matrixQStrm1_din,
+        matrixQStrm1_num_data_valid,
+        matrixQStrm1_fifo_cap,
+        matrixQStrm1_full_n,
+        matrixQStrm1_write,
         matrixRStrm_din,
         matrixRStrm_num_data_valid,
         matrixRStrm_fifo_cap,
@@ -49,11 +49,11 @@ output   ap_ready;
 input  [63:0] matrixTinStrm_dout;
 input   matrixTinStrm_empty_n;
 output   matrixTinStrm_read;
-output  [63:0] matrixQStrm_din;
-input  [4:0] matrixQStrm_num_data_valid;
-input  [4:0] matrixQStrm_fifo_cap;
-input   matrixQStrm_full_n;
-output   matrixQStrm_write;
+output  [63:0] matrixQStrm1_din;
+input  [4:0] matrixQStrm1_num_data_valid;
+input  [4:0] matrixQStrm1_fifo_cap;
+input   matrixQStrm1_full_n;
+output   matrixQStrm1_write;
 output  [63:0] matrixRStrm_din;
 input  [4:0] matrixRStrm_num_data_valid;
 input  [4:0] matrixRStrm_fifo_cap;
@@ -64,7 +64,7 @@ reg ap_done;
 reg ap_idle;
 reg ap_ready;
 reg matrixTinStrm_read;
-reg matrixQStrm_write;
+reg matrixQStrm1_write;
 reg matrixRStrm_write;
 
 (* fsm_encoding = "none" *) reg   [10:0] ap_CS_fsm;
@@ -76,8 +76,8 @@ reg   [1:0] trunc_ln739_reg_672;
 wire    ap_CS_fsm_state2;
 wire   [3:0] tmp_fu_333_p3;
 reg   [3:0] tmp_reg_677;
-wire   [3:0] empty_44_fu_342_p2;
-reg   [3:0] empty_44_reg_682;
+wire   [3:0] empty_45_fu_342_p2;
+reg   [3:0] empty_45_reg_682;
 wire   [2:0] add_ln760_fu_373_p2;
 reg   [2:0] add_ln760_reg_704;
 wire    ap_CS_fsm_state4;
@@ -127,8 +127,8 @@ wire   [31:0] G_delay_re_3_fu_527_p1;
 reg   [31:0] G_delay_re_3_reg_785;
 wire   [31:0] G_delay_im_3_fu_532_p1;
 reg   [31:0] G_delay_im_3_reg_790;
-wire   [31:0] empty_49_fu_541_p1;
-reg   [31:0] empty_49_reg_795;
+wire   [31:0] empty_50_fu_541_p1;
+reg   [31:0] empty_50_reg_795;
 reg   [31:0] rot_col_reg_800;
 wire   [3:0] tmp_s_fu_554_p3;
 reg   [3:0] tmp_s_reg_805;
@@ -310,8 +310,8 @@ wire    grp_qrf_alt_Pipeline_col_assign_loop_fu_290_ap_start;
 wire    grp_qrf_alt_Pipeline_col_assign_loop_fu_290_ap_done;
 wire    grp_qrf_alt_Pipeline_col_assign_loop_fu_290_ap_idle;
 wire    grp_qrf_alt_Pipeline_col_assign_loop_fu_290_ap_ready;
-wire   [63:0] grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm_din;
-wire    grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm_write;
+wire   [63:0] grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm1_din;
+wire    grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm1_write;
 wire   [63:0] grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixRStrm_din;
 wire    grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixRStrm_write;
 wire   [3:0] grp_qrf_alt_Pipeline_col_assign_loop_fu_290_q_i_re_address0;
@@ -368,7 +368,7 @@ reg    to_rot_1_read_local;
 reg    to_rot_2_read_local;
 reg    CONFIG_BATCH_CNTS_ce0_local;
 wire   [3:0] r_cast173_fu_329_p1;
-wire   [1:0] empty_46_fu_399_p1;
+wire   [1:0] empty_47_fu_399_p1;
 wire   [31:0] CONFIG_BATCH_CNTS_load_cast16_fu_410_p1;
 wire   [0:0] icmp_ln762_fu_413_p2;
 wire   [31:0] seq_cnt_2_fu_418_p2;
@@ -538,7 +538,7 @@ top_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i gr
     .matrixTinStrm_dout(matrixTinStrm_dout),
     .matrixTinStrm_empty_n(matrixTinStrm_empty_n),
     .matrixTinStrm_read(grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_matrixTinStrm_read),
-    .empty_24(tmp_reg_677),
+    .empty_25(tmp_reg_677),
     .r_i_re_address0(grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_r_i_re_address0),
     .r_i_re_ce0(grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_r_i_re_ce0),
     .r_i_re_we0(grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_r_i_re_we0),
@@ -556,7 +556,7 @@ top_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i gr
     .q_i_im_we0(grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_q_i_im_we0),
     .q_i_im_d0(grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_q_i_im_d0),
     .r(trunc_ln739_reg_672),
-    .empty(empty_44_reg_682)
+    .empty(empty_45_reg_682)
 );
 
 top_qrf_alt_Pipeline_calc_rotations grp_qrf_alt_Pipeline_calc_rotations_fu_245(
@@ -696,7 +696,7 @@ top_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q grp_qr
     .r_i_im_d1(grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_r_i_im_d1),
     .r_i_im_q1(r_i_im_q1),
     .rot_col(rot_col_reg_800),
-    .empty(empty_49_reg_795),
+    .empty(empty_50_reg_795),
     .cmp60(cmp60_reg_714),
     .grp_fu_828_p_din0(grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_grp_fu_828_p_din0),
     .grp_fu_828_p_din1(grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_grp_fu_828_p_din1),
@@ -738,11 +738,11 @@ top_qrf_alt_Pipeline_col_assign_loop grp_qrf_alt_Pipeline_col_assign_loop_fu_290
     .ap_done(grp_qrf_alt_Pipeline_col_assign_loop_fu_290_ap_done),
     .ap_idle(grp_qrf_alt_Pipeline_col_assign_loop_fu_290_ap_idle),
     .ap_ready(grp_qrf_alt_Pipeline_col_assign_loop_fu_290_ap_ready),
-    .matrixQStrm_din(grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm_din),
-    .matrixQStrm_num_data_valid(5'd0),
-    .matrixQStrm_fifo_cap(5'd0),
-    .matrixQStrm_full_n(matrixQStrm_full_n),
-    .matrixQStrm_write(grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm_write),
+    .matrixQStrm1_din(grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm1_din),
+    .matrixQStrm1_num_data_valid(5'd0),
+    .matrixQStrm1_fifo_cap(5'd0),
+    .matrixQStrm1_full_n(matrixQStrm1_full_n),
+    .matrixQStrm1_write(grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm1_write),
     .matrixRStrm_din(grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixRStrm_din),
     .matrixRStrm_num_data_valid(5'd0),
     .matrixRStrm_fifo_cap(5'd0),
@@ -770,7 +770,7 @@ top_faddfsub_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-faddfsub_32ns_32ns_32_2_full_dsp_1_U324(
+faddfsub_32ns_32ns_32_2_full_dsp_1_U325(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_828_p0),
@@ -786,7 +786,7 @@ top_fadd_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fadd_32ns_32ns_32_2_full_dsp_1_U325(
+fadd_32ns_32ns_32_2_full_dsp_1_U326(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_832_p0),
@@ -801,7 +801,7 @@ top_faddfsub_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-faddfsub_32ns_32ns_32_2_full_dsp_1_U326(
+faddfsub_32ns_32ns_32_2_full_dsp_1_U327(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_836_p0),
@@ -817,7 +817,7 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U327(
+fmul_32ns_32ns_32_2_max_dsp_1_U328(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_840_p0),
@@ -832,7 +832,7 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U328(
+fmul_32ns_32ns_32_2_max_dsp_1_U329(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_844_p0),
@@ -847,7 +847,7 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U329(
+fmul_32ns_32ns_32_2_max_dsp_1_U330(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_848_p0),
@@ -862,7 +862,7 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U330(
+fmul_32ns_32ns_32_2_max_dsp_1_U331(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_852_p0),
@@ -1088,7 +1088,7 @@ always @ (posedge ap_clk) begin
         G_delay_re_2_reg_775 <= G_delay_re_2_fu_503_p1;
         G_delay_re_3_reg_785 <= G_delay_re_3_fu_527_p1;
         G_delay_re_reg_755 <= G_delay_re_fu_455_p1;
-        empty_49_reg_795 <= empty_49_fu_541_p1;
+        empty_50_reg_795 <= empty_50_fu_541_p1;
         rot_col_reg_800 <= to_rot_2_dout;
         tmp_35_reg_810[3 : 2] <= tmp_35_fu_563_p3[3 : 2];
         tmp_s_reg_805[3 : 2] <= tmp_s_fu_554_p3[3 : 2];
@@ -1104,7 +1104,7 @@ end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state2)) begin
-        empty_44_reg_682 <= empty_44_fu_342_p2;
+        empty_45_reg_682 <= empty_45_fu_342_p2;
         tmp_reg_677[3 : 2] <= tmp_fu_333_p3[3 : 2];
         trunc_ln739_reg_672 <= trunc_ln739_fu_324_p1;
     end
@@ -1451,9 +1451,9 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state11)) begin
-        matrixQStrm_write = grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm_write;
+        matrixQStrm1_write = grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm1_write;
     end else begin
-        matrixQStrm_write = 1'b0;
+        matrixQStrm1_write = 1'b0;
     end
 end
 
@@ -1976,7 +1976,7 @@ assign add_ln739_fu_318_p2 = (r_fu_104 + 3'd1);
 
 assign add_ln760_fu_373_p2 = (batch_num_fu_160 + 3'd1);
 
-assign add_ln762_fu_403_p2 = (CONFIG_BATCH_CNTS_q0 + empty_46_fu_399_p1);
+assign add_ln762_fu_403_p2 = (CONFIG_BATCH_CNTS_q0 + empty_47_fu_399_p1);
 
 assign add_ln826_fu_589_p2 = (r_1_fu_164 + 3'd1);
 
@@ -2012,11 +2012,11 @@ end
 
 assign cmp60_fu_384_p2 = ((batch_num_fu_160 == 3'd4) ? 1'b1 : 1'b0);
 
-assign empty_44_fu_342_p2 = (tmp_fu_333_p3 + r_cast173_fu_329_p1);
+assign empty_45_fu_342_p2 = (tmp_fu_333_p3 + r_cast173_fu_329_p1);
 
-assign empty_46_fu_399_p1 = seq_cnt_fu_156[1:0];
+assign empty_47_fu_399_p1 = seq_cnt_fu_156[1:0];
 
-assign empty_49_fu_541_p1 = trunc_ln792_fu_537_p1;
+assign empty_50_fu_541_p1 = trunc_ln792_fu_537_p1;
 
 assign grp_qrf_alt_Pipeline_calc_rotations_fu_245_ap_start = grp_qrf_alt_Pipeline_calc_rotations_fu_245_ap_start_reg;
 
@@ -2036,7 +2036,7 @@ assign icmp_ln786_fu_430_p2 = ((px_cnt_reg_221 == CONFIG_BATCH_CNTS_load_reg_730
 
 assign icmp_ln826_fu_583_p2 = ((r_1_fu_164 == 3'd4) ? 1'b1 : 1'b0);
 
-assign matrixQStrm_din = grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm_din;
+assign matrixQStrm1_din = grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm1_din;
 
 assign matrixRStrm_din = grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixRStrm_din;
 

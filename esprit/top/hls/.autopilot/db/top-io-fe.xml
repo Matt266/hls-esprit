@@ -19,6 +19,11 @@
           <constraint constraint_type="pragma interface" mode="ap_fifo" register_option="0"/>
         </hw>
       </arg>
+      <arg id="3" access_type="w" src_name="matrixEigvecsStrm" src_type="stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;" src_isptr="1" src_bitwidth="64" src_size_or_depth="1">
+        <hw hw_usage="data" hw_interface="FIFO" hw_name="matrixEigvecsStrm" hw_bitwidth="64" hw_size_or_depth="0" hw_kernel_support="false">
+          <constraint constraint_type="pragma interface" mode="ap_fifo" register_option="0"/>
+        </hw>
+      </arg>
     </args>
     <return src_type="void" src_bitwidth="0" offset="0x0">
       <hw hw_usage="data" hw_interface="" hw_name="" hw_bitwidth="0" hw_kernel_support="true"/>

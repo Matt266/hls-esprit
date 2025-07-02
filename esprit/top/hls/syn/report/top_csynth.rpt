@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'top'
 ================================================================
-* Date:           Wed Jul  2 12:17:35 2025
+* Date:           Wed Jul  2 16:12:54 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -29,7 +29,7 @@
     |  Latency (cycles) |  Latency (absolute) |    Interval   | Pipeline |
     |   min   |   max   |    min   |    max   |  min  |  max  |   Type   |
     +---------+---------+----------+----------+-------+-------+----------+
-    |    40545|    82845|  1.622 ms|  3.314 ms|  40541|  82841|  dataflow|
+    |    40563|    82863|  1.623 ms|  3.315 ms|  40562|  82862|  dataflow|
     +---------+---------+----------+----------+-------+-------+----------+
 
     + Detail: 
@@ -39,7 +39,7 @@
         |         Instance        |         Module         |   min   |   max   |    min   |    max   |  min  |  max  |   Type  |
         +-------------------------+------------------------+---------+---------+----------+----------+-------+-------+---------+
         |welford_covariance_4_U0  |welford_covariance_4_s  |    23023|    23023|  0.921 ms|  0.921 ms|  23023|  23023|       no|
-        |qr_iteration_4_U0        |qr_iteration_4_s        |    40540|    82840|  1.622 ms|  3.314 ms|  40540|  82840|       no|
+        |qr_iteration_4_U0        |qr_iteration_4_s        |    40561|    82861|  1.622 ms|  3.314 ms|  40561|  82861|       no|
         +-------------------------+------------------------+---------+---------+----------+----------+-------+-------+---------+
 
         * Loop: 
@@ -57,16 +57,16 @@
 |DSP              |        -|     -|       -|       -|    -|
 |Expression       |        -|     -|       0|       4|    -|
 |FIFO             |        -|     -|      99|      67|    -|
-|Instance         |        0|   140|   21925|   19096|    0|
+|Instance         |        0|   216|   27597|   26050|    0|
 |Memory           |        -|     -|       -|       -|    -|
 |Multiplexer      |        -|     -|       -|       -|    -|
 |Register         |        -|     -|       -|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|   140|   22024|   19167|    0|
+|Total            |        0|   216|   27696|   26121|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
-|Utilization (%)  |        0|     3|       2|       4|    0|
+|Utilization (%)  |        0|     5|       3|       6|    0|
 +-----------------+---------+------+--------+--------+-----+
 
 + Detail: 
@@ -75,10 +75,10 @@
     |         Instance        |         Module         | BRAM_18K| DSP |   FF  |  LUT  | URAM|
     +-------------------------+------------------------+---------+-----+-------+-------+-----+
     |control_s_axi_U          |control_s_axi           |        0|    0|    112|    168|    0|
-    |qr_iteration_4_U0        |qr_iteration_4_s        |        0|  112|  16412|  14087|    0|
+    |qr_iteration_4_U0        |qr_iteration_4_s        |        0|  188|  22084|  21041|    0|
     |welford_covariance_4_U0  |welford_covariance_4_s  |        0|   28|   5401|   4841|    0|
     +-------------------------+------------------------+---------+-----+-------+-------+-----+
-    |Total                    |                        |        0|  140|  21925|  19096|    0|
+    |Total                    |                        |        0|  216|  27597|  26050|    0|
     +-------------------------+------------------------+---------+-----+-------+-------+-----+
 
     * DSP: 
@@ -147,5 +147,8 @@
 |vectorEigvalsStrm_din     |  out|   64|     ap_fifo|  vectorEigvalsStrm|       pointer|
 |vectorEigvalsStrm_full_n  |   in|    1|     ap_fifo|  vectorEigvalsStrm|       pointer|
 |vectorEigvalsStrm_write   |  out|    1|     ap_fifo|  vectorEigvalsStrm|       pointer|
+|matrixEigvecsStrm_din     |  out|   64|     ap_fifo|  matrixEigvecsStrm|       pointer|
+|matrixEigvecsStrm_full_n  |   in|    1|     ap_fifo|  matrixEigvecsStrm|       pointer|
+|matrixEigvecsStrm_write   |  out|    1|     ap_fifo|  matrixEigvecsStrm|       pointer|
 +--------------------------+-----+-----+------------+-------------------+--------------+
 

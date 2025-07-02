@@ -6,37 +6,37 @@
 +---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
 | Phase         | Step                        | Instructions | Description                                                                            |
 +---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
-| Compile/Link  |                             | 18,360       | After all functions are compiled and linked into a single design                       |
+| Compile/Link  |                             | 18,939       | After all functions are compiled and linked into a single design                       |
 |               |                             |              |                                                                                        |
 | Unroll/Inline |                             |              | After user unroll and inline pragmas are applied                                       |
-|               | (1) unroll                  |  4,200       | user unroll pragmas are applied                                                        |
-|               | (2) simplification          |  3,255       | simplification of applied user unroll pragmas                                          |
-|               | (3) inline                  |  3,412       | user inline pragmas are applied                                                        |
-|               | (4) simplification          |  1,161       | simplification of applied user inline pragmas                                          |
+|               | (1) unroll                  |  5,173       | user unroll pragmas are applied                                                        |
+|               | (2) simplification          |  3,866       | simplification of applied user unroll pragmas                                          |
+|               | (3) inline                  |  4,027       | user inline pragmas are applied                                                        |
+|               | (4) simplification          |  1,456       | simplification of applied user inline pragmas                                          |
 |               |                             |              |                                                                                        |
 | Array/Struct  |                             |              | After user array partition and struct aggregate/disaggregate pragmas are applied       |
-|               | (1) array partition         |  1,984       | user array partition pragmas are applied                                               |
-|               | (2) simplification          |  1,721       | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
-|               | (3) aggregate/disaggregate  |  1,749       | user struct aggregate/disaggregate pragmas are applied                                 |
-|               | (4) array reshape           |  1,913       | apply array reshape pragmas                                                            |
-|               | (5) access patterns         |  2,105       | array access pattern optmizations                                                      |
+|               | (1) array partition         |  2,429       | user array partition pragmas are applied                                               |
+|               | (2) simplification          |  2,104       | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
+|               | (3) aggregate/disaggregate  |  2,143       | user struct aggregate/disaggregate pragmas are applied                                 |
+|               | (4) array reshape           |  2,373       | apply array reshape pragmas                                                            |
+|               | (5) access patterns         |  2,573       | array access pattern optmizations                                                      |
 |               |                             |              |                                                                                        |
 | Performance   |                             |              | After transformations are applied to meet performance pragma targets                   |
-|               | (1) loop simplification     |  1,872       | loop and instruction simplification                                                    |
-|               | (2) parallelization         |  1,762       | loops are unrolled or pipelined to meet performance targets                            |
-|               | (3) array partition         |  1,643       | arrays are partitioned to meet performance targets                                     |
-|               | (4) simplification          |  1,637       | simplification of design after performance transformations                             |
+|               | (1) loop simplification     |  2,312       | loop and instruction simplification                                                    |
+|               | (2) parallelization         |  2,180       | loops are unrolled or pipelined to meet performance targets                            |
+|               | (3) array partition         |  2,033       | arrays are partitioned to meet performance targets                                     |
+|               | (4) simplification          |  2,027       | simplification of design after performance transformations                             |
 |               |                             |              |                                                                                        |
 | HW Transforms |                             |              | After hardware transfomations                                                          |
-|               | (1) lowering                |  1,672       | initial conversion to HW specific instructions                                         |
-|               | (2) optimizations           |  1,637       | high level synthesis optimizations                                                     |
+|               | (1) lowering                |  2,075       | initial conversion to HW specific instructions                                         |
+|               | (2) optimizations           |  2,064       | high level synthesis optimizations                                                     |
 +---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
 
 * Instructions per Function for each Compilation Phase
 +------------------------------------------+--------------------------+------------------+----------------+----------------+----------------+----------------+
 | Function                                 | Location                 | Compile/Link     | Unroll/Inline  | Array/Struct   | Performance    | HW Transforms  |
 +------------------------------------------+--------------------------+------------------+----------------+----------------+----------------+----------------+
-| + top                                    | top.cpp:6                | 18,360           | 1,161          | 2,105          | 1,637          | 1,637          |
+| + top                                    | top.cpp:6                | 18,939           | 1,456          | 2,573          | 2,027          | 2,064          |
 |  + welford_covariance<4>                 | welford_covariance.hpp:8 |   663            |  221           |  864           |  612           |  543           |
 |     x_complex                            | hls_x_complex.h:50       |    24 (4 calls)  |                |                |                |                |
 |   + operator-                            | hls_x_complex.h:244      |   111 (3 calls)  |                |                |                |                |
@@ -57,8 +57,9 @@
 |       real                               | hls_x_complex.h:65       |     4 (2 calls)  |                |                |                |                |
 |       imag                               | hls_x_complex.h:70       |     4 (2 calls)  |                |                |                |                |
 |       x_complex                          | hls_x_complex.h:48       |     7            |                |                |                |                |
-|  + qr_iteration<4>                       | qr_iteration.hpp:69      | 17,671           |  924           | 1,231          | 1,012          | 1,068          |
-|   + qr_single_iteration<4>               | qr_iteration.hpp:43      | 17,536           |  868           | 1,133          |  914           |  949           |
+|  + qr_iteration<4>                       | qr_iteration.hpp:161     | 18,249           | 1,219          | 1,699          | 1,402          | 1,492          |
+|     x_complex                            | hls_x_complex.h:50       |    12 (2 calls)  |                |                |                |                |
+|   + qr_single_iteration<4>               | qr_iteration.hpp:121     | 17,996           | 1,134          | 1,532          | 1,233          | 1,303          |
 |    + qrf<false, 4, 4, hls::x_comp...     | qrf.hpp:867              | 17,116           |  618           |  770           |  631           |  634           |
 |     + qrf_alt<false, 4, 4, my_qrf_...    | qrf.hpp:702              | 17,114           |  616           |  768           |  629           |  632           |
 |        qrf_alt_config                    | qrf.hpp:488              |   263            |                |                |                |                |
@@ -140,22 +141,23 @@
 |          imag                            | hls_x_complex.h:72       |     4            |                |                |                |                |
 |        qrf_vm<hls::x_complex<float>...   | qrf.hpp:124              |                  |   34 (2 calls) |   34 (2 calls) |                |                |
 |        abs                               | absfloat.cpp:6           |                  |                |                |   40 (5 calls) |   40 (5 calls) |
-|    + matrixMultiply<xf::solver::N...     | matrix_multiply.hpp:652  |   393            |  233           |  354           |  274           |  304           |
-|     + matrixMultiplyTop<xf::solver...    | matrix_multiply.hpp:543  |   292            |                |                |                |                |
-|      + matrixMultiplyAddTree<xf::so...   | matrix_multiply.hpp:407  |   290            |                |                |                |                |
-|       + GetMatrixElement<xf::solver:...  | x_matrix_utils.hpp:68    |    18 (2 calls)  |                |                |                |                |
-|          GetElement<4, 4, hls::x_comp... | x_matrix_utils.hpp:42    |    14 (2 calls)  |                |                |                |                |
-|       + operator*                        | hls_x_complex.h:119      |    76            |                |                |                |                |
-|        + operator*=                      | hls_x_complex.h:96       |    72            |                |                |                |                |
+|      copy_matrxStrm<4>                   | qr_iteration.hpp:108     |    41            |   17           |   37           |   37           |   42           |
+|    + matrixMultiply<xf::solver::N...     | matrix_multiply.hpp:652  |   786 (2 calls)  |  466 (2 calls) |  708 (2 calls) |  548 (2 calls) |  608 (2 calls) |
+|     + matrixMultiplyTop<xf::solver...    | matrix_multiply.hpp:543  |   584 (2 calls)  |                |                |                |                |
+|      + matrixMultiplyAddTree<xf::so...   | matrix_multiply.hpp:407  |   580 (2 calls)  |                |                |                |                |
+|       + GetMatrixElement<xf::solver:...  | x_matrix_utils.hpp:68    |    36 (4 calls)  |                |                |                |                |
+|          GetElement<4, 4, hls::x_comp... | x_matrix_utils.hpp:42    |    28 (4 calls)  |                |                |                |                |
+|       + operator*                        | hls_x_complex.h:119      |   152 (2 calls)  |                |                |                |                |
+|        + operator*=                      | hls_x_complex.h:96       |   144 (2 calls)  |                |                |                |                |
+|           real                           | hls_x_complex.h:65       |     8 (4 calls)  |                |                |                |                |
+|           imag                           | hls_x_complex.h:70       |     8 (4 calls)  |                |                |                |                |
+|           x_complex                      | hls_x_complex.h:48       |    14 (2 calls)  |                |                |                |                |
+|       + operator+                        | hls_x_complex.h:201      |    88 (2 calls)  |                |                |                |                |
+|        + operator+=                      | hls_x_complex.h:177      |    70 (2 calls)  |                |                |                |                |
 |           real                           | hls_x_complex.h:65       |     4 (2 calls)  |                |                |                |                |
 |           imag                           | hls_x_complex.h:70       |     4 (2 calls)  |                |                |                |                |
-|           x_complex                      | hls_x_complex.h:48       |     7            |                |                |                |                |
-|       + operator+                        | hls_x_complex.h:201      |    44            |                |                |                |                |
-|        + operator+=                      | hls_x_complex.h:177      |    35            |                |                |                |                |
-|           real                           | hls_x_complex.h:65       |     2            |                |                |                |                |
-|           imag                           | hls_x_complex.h:70       |     2            |                |                |                |                |
-|     + matrixMultiplyAddTree<xf::so...    | matrix_multiply.hpp:407  |                  |  161           |  161           |   81           |   88           |
-|        operator*                         | hls_x_complex.h:119      |                  |   52 (4 calls) |   52 (4 calls) |                |                |
+|     + matrixMultiplyAddTree<xf::so...    | matrix_multiply.hpp:407  |                  |  322 (2 calls) |  322 (2 calls) |  162 (2 calls) |  176 (2 calls) |
+|        operator*                         | hls_x_complex.h:119      |                  |  104 (8 calls) |  104 (8 calls) |                |                |
 +------------------------------------------+--------------------------+------------------+----------------+----------------+----------------+----------------+
 
 * Design Size Message Settings

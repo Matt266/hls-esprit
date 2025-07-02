@@ -1,59 +1,44 @@
 {
   "0": {
     "basicblocks": 1,
-    "calls": "2 12",
+    "calls": "12 5",
     "file": "top.cpp",
     "fileloc": 6,
     "instructions": 16,
     "name": "top",
-    "total_instructions": 1161
+    "total_instructions": 1456
   },
   "1": {
     "basicblocks": 1,
-    "calls": "",
-    "file": "qrf.hpp",
-    "fileloc": 124,
-    "instructions": 17,
-    "name": "qrf_vm<hls::x_complex<float> >",
-    "stores": {
-      "L": 2
-    },
-    "total_instructions": 17
+    "calls": "7 11 3 3",
+    "file": "qr_iteration.hpp",
+    "fileloc": 121,
+    "instructions": 33,
+    "name": "qr_single_iteration<4>",
+    "total_instructions": 1134
   },
   "10": {
-    "basicblocks": 1,
-    "calls": "9",
+    "basicblocks": 19,
+    "calls": "2 2 2 2 2",
     "file": "qrf.hpp",
-    "fileloc": 867,
-    "instructions": 2,
-    "name": "qrf<false, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_qrf_traits<4> >",
-    "total_instructions": 618
+    "fileloc": 353,
+    "instructions": 133,
+    "name": "qrf_givens<float>",
+    "stores": {
+      "L": 18
+    },
+    "total_instructions": 173
   },
   "11": {
-    "basicblocks": 1,
+    "basicblocks": 5,
     "calls": "",
-    "file": "hls_x_complex.h",
-    "fileloc": 119,
-    "instructions": 13,
-    "loads": {
-      "L": 4
-    },
-    "name": "operator*",
-    "stores": {
-      "L": 2
-    },
-    "total_instructions": 13
+    "file": "qr_iteration.hpp",
+    "fileloc": 108,
+    "instructions": 17,
+    "name": "copy_matrxStrm<4>",
+    "total_instructions": 17
   },
   "12": {
-    "basicblocks": 17,
-    "calls": "7",
-    "file": "qr_iteration.hpp",
-    "fileloc": 69,
-    "instructions": 56,
-    "name": "qr_iteration<4>",
-    "total_instructions": 924
-  },
-  "2": {
     "basicblocks": 29,
     "calls": "",
     "file": "welford_covariance.hpp",
@@ -68,22 +53,22 @@
     },
     "total_instructions": 221
   },
-  "3": {
-    "basicblocks": 7,
-    "calls": "1 1",
-    "file": "qrf.hpp",
-    "fileloc": 140,
-    "instructions": 61,
+  "13": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_x_complex.h",
+    "fileloc": 119,
+    "instructions": 13,
     "loads": {
-      "L": 16
+      "L": 4
     },
-    "name": "qrf_mm_or_mag<hls::x_complex<float> >",
+    "name": "operator*",
     "stores": {
-      "L": 10
+      "L": 2
     },
-    "total_instructions": 95
+    "total_instructions": 13
   },
-  "4": {
+  "2": {
     "basicblocks": 1,
     "calls": "",
     "file": "absfloat.cpp",
@@ -92,21 +77,9 @@
     "name": "abs",
     "total_instructions": 8
   },
-  "5": {
-    "basicblocks": 19,
-    "calls": "4 4 4 4 4",
-    "file": "qrf.hpp",
-    "fileloc": 353,
-    "instructions": 133,
-    "name": "qrf_givens<float>",
-    "stores": {
-      "L": 18
-    },
-    "total_instructions": 173
-  },
-  "6": {
+  "3": {
     "basicblocks": 13,
-    "calls": "8",
+    "calls": "6",
     "file": "matrix_multiply.hpp",
     "fileloc": 652,
     "instructions": 72,
@@ -119,18 +92,30 @@
     },
     "total_instructions": 233
   },
-  "7": {
+  "4": {
     "basicblocks": 1,
-    "calls": "10 6",
-    "file": "qr_iteration.hpp",
-    "fileloc": 43,
+    "calls": "",
+    "file": "qrf.hpp",
+    "fileloc": 124,
     "instructions": 17,
-    "name": "qr_single_iteration<4>",
-    "total_instructions": 868
+    "name": "qrf_vm<hls::x_complex<float> >",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 17
   },
-  "8": {
+  "5": {
+    "basicblocks": 24,
+    "calls": "1",
+    "file": "qr_iteration.hpp",
+    "fileloc": 161,
+    "instructions": 85,
+    "name": "qr_iteration<4>",
+    "total_instructions": 1219
+  },
+  "6": {
     "basicblocks": 5,
-    "calls": "11 11 11 11",
+    "calls": "13 13 13 13",
     "file": "matrix_multiply.hpp",
     "fileloc": 407,
     "instructions": 109,
@@ -143,9 +128,18 @@
     },
     "total_instructions": 161
   },
-  "9": {
+  "7": {
+    "basicblocks": 1,
+    "calls": "8",
+    "file": "qrf.hpp",
+    "fileloc": 867,
+    "instructions": 2,
+    "name": "qrf<false, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_qrf_traits<4> >",
+    "total_instructions": 618
+  },
+  "8": {
     "basicblocks": 28,
-    "calls": "5 3 1 1",
+    "calls": "10 9 4 4",
     "file": "qrf.hpp",
     "fileloc": 702,
     "instructions": 314,
@@ -158,5 +152,20 @@
       "L": 20
     },
     "total_instructions": 616
+  },
+  "9": {
+    "basicblocks": 7,
+    "calls": "4 4",
+    "file": "qrf.hpp",
+    "fileloc": 140,
+    "instructions": 61,
+    "loads": {
+      "L": 16
+    },
+    "name": "qrf_mm_or_mag<hls::x_complex<float> >",
+    "stores": {
+      "L": 10
+    },
+    "total_instructions": 95
   }
 }

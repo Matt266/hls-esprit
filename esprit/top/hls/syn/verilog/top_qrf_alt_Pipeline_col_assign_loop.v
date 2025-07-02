@@ -13,11 +13,11 @@ module top_qrf_alt_Pipeline_col_assign_loop (
         ap_done,
         ap_idle,
         ap_ready,
-        matrixQStrm_din,
-        matrixQStrm_num_data_valid,
-        matrixQStrm_fifo_cap,
-        matrixQStrm_full_n,
-        matrixQStrm_write,
+        matrixQStrm1_din,
+        matrixQStrm1_num_data_valid,
+        matrixQStrm1_fifo_cap,
+        matrixQStrm1_full_n,
+        matrixQStrm1_write,
         matrixRStrm_din,
         matrixRStrm_num_data_valid,
         matrixRStrm_fifo_cap,
@@ -47,11 +47,11 @@ input   ap_start;
 output   ap_done;
 output   ap_idle;
 output   ap_ready;
-output  [63:0] matrixQStrm_din;
-input  [4:0] matrixQStrm_num_data_valid;
-input  [4:0] matrixQStrm_fifo_cap;
-input   matrixQStrm_full_n;
-output   matrixQStrm_write;
+output  [63:0] matrixQStrm1_din;
+input  [4:0] matrixQStrm1_num_data_valid;
+input  [4:0] matrixQStrm1_fifo_cap;
+input   matrixQStrm1_full_n;
+output   matrixQStrm1_write;
 output  [63:0] matrixRStrm_din;
 input  [4:0] matrixRStrm_num_data_valid;
 input  [4:0] matrixRStrm_fifo_cap;
@@ -85,7 +85,7 @@ wire   [0:0] icmp_ln830_fu_154_p2;
 reg    ap_condition_exit_pp0_iter0_stage0;
 wire    ap_loop_exit_ready;
 reg    ap_ready_int;
-reg    matrixQStrm_blk_n;
+reg    matrixQStrm1_blk_n;
 wire    ap_block_pp0_stage0;
 reg    matrixRStrm_blk_n;
 reg    ap_block_pp0_stage0_11001;
@@ -97,7 +97,7 @@ wire    ap_loop_init;
 reg   [2:0] ap_sig_allocacmp_c_1;
 wire   [63:0] p_s_fu_231_p4;
 reg    ap_block_pp0_stage0_01001;
-reg    matrixQStrm_write_local;
+reg    matrixQStrm1_write_local;
 wire   [63:0] p_0_fu_250_p3;
 reg    matrixRStrm_write_local;
 reg    q_i_re_ce0_local;
@@ -240,17 +240,17 @@ end
 
 always @ (*) begin
     if (((1'b0 == ap_block_pp0_stage0) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        matrixQStrm_blk_n = matrixQStrm_full_n;
+        matrixQStrm1_blk_n = matrixQStrm1_full_n;
     end else begin
-        matrixQStrm_blk_n = 1'b1;
+        matrixQStrm1_blk_n = 1'b1;
     end
 end
 
 always @ (*) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        matrixQStrm_write_local = 1'b1;
+        matrixQStrm1_write_local = 1'b1;
     end else begin
-        matrixQStrm_write_local = 1'b0;
+        matrixQStrm1_write_local = 1'b0;
     end
 end
 
@@ -336,7 +336,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    ap_block_state2_pp0_stage0_iter1 = ((matrixRStrm_full_n == 1'b0) | (matrixQStrm_full_n == 1'b0));
+    ap_block_state2_pp0_stage0_iter1 = ((matrixRStrm_full_n == 1'b0) | (matrixQStrm1_full_n == 1'b0));
 end
 
 assign ap_done = ap_done_sig;
@@ -361,9 +361,9 @@ assign bitcast_ln839_fu_242_p1 = r_i_re_q0;
 
 assign icmp_ln830_fu_154_p2 = ((ap_sig_allocacmp_c_1 == 3'd4) ? 1'b1 : 1'b0);
 
-assign matrixQStrm_din = p_s_fu_231_p4;
+assign matrixQStrm1_din = p_s_fu_231_p4;
 
-assign matrixQStrm_write = matrixQStrm_write_local;
+assign matrixQStrm1_write = matrixQStrm1_write_local;
 
 assign matrixRStrm_din = p_0_fu_250_p3;
 

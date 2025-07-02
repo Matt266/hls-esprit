@@ -16,11 +16,11 @@ port (
     ap_done : OUT STD_LOGIC;
     ap_idle : OUT STD_LOGIC;
     ap_ready : OUT STD_LOGIC;
-    matrixQStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
-    matrixQStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
-    matrixQStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
-    matrixQStrm_full_n : IN STD_LOGIC;
-    matrixQStrm_write : OUT STD_LOGIC;
+    matrixQStrm1_din : OUT STD_LOGIC_VECTOR (63 downto 0);
+    matrixQStrm1_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
+    matrixQStrm1_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
+    matrixQStrm1_full_n : IN STD_LOGIC;
+    matrixQStrm1_write : OUT STD_LOGIC;
     matrixRStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
     matrixRStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
     matrixRStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
@@ -72,7 +72,7 @@ attribute shreg_extract : string;
     signal ap_condition_exit_pp0_iter0_stage0 : STD_LOGIC;
     signal ap_loop_exit_ready : STD_LOGIC;
     signal ap_ready_int : STD_LOGIC;
-    signal matrixQStrm_blk_n : STD_LOGIC;
+    signal matrixQStrm1_blk_n : STD_LOGIC;
     signal ap_block_pp0_stage0 : BOOLEAN;
     signal matrixRStrm_blk_n : STD_LOGIC;
     signal ap_block_pp0_stage0_11001 : BOOLEAN;
@@ -84,7 +84,7 @@ attribute shreg_extract : string;
     signal ap_sig_allocacmp_c_1 : STD_LOGIC_VECTOR (2 downto 0);
     signal p_s_fu_231_p4 : STD_LOGIC_VECTOR (63 downto 0);
     signal ap_block_pp0_stage0_01001 : BOOLEAN;
-    signal matrixQStrm_write_local : STD_LOGIC;
+    signal matrixQStrm1_write_local : STD_LOGIC;
     signal p_0_fu_250_p3 : STD_LOGIC_VECTOR (63 downto 0);
     signal matrixRStrm_write_local : STD_LOGIC;
     signal q_i_re_ce0_local : STD_LOGIC;
@@ -240,9 +240,9 @@ begin
     end process;
 
 
-    ap_block_state2_pp0_stage0_iter1_assign_proc : process(matrixQStrm_full_n, matrixRStrm_full_n)
+    ap_block_state2_pp0_stage0_iter1_assign_proc : process(matrixQStrm1_full_n, matrixRStrm_full_n)
     begin
-                ap_block_state2_pp0_stage0_iter1 <= ((matrixRStrm_full_n = ap_const_logic_0) or (matrixQStrm_full_n = ap_const_logic_0));
+                ap_block_state2_pp0_stage0_iter1 <= ((matrixRStrm_full_n = ap_const_logic_0) or (matrixQStrm1_full_n = ap_const_logic_0));
     end process;
 
 
@@ -317,24 +317,24 @@ begin
     bitcast_ln839_fu_242_p1 <= r_i_re_q0;
     icmp_ln830_fu_154_p2 <= "1" when (ap_sig_allocacmp_c_1 = ap_const_lv3_4) else "0";
 
-    matrixQStrm_blk_n_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, matrixQStrm_full_n, ap_block_pp0_stage0)
+    matrixQStrm1_blk_n_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, matrixQStrm1_full_n, ap_block_pp0_stage0)
     begin
         if (((ap_const_boolean_0 = ap_block_pp0_stage0) and (ap_enable_reg_pp0_iter1 = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_pp0_stage0))) then 
-            matrixQStrm_blk_n <= matrixQStrm_full_n;
+            matrixQStrm1_blk_n <= matrixQStrm1_full_n;
         else 
-            matrixQStrm_blk_n <= ap_const_logic_1;
+            matrixQStrm1_blk_n <= ap_const_logic_1;
         end if; 
     end process;
 
-    matrixQStrm_din <= p_s_fu_231_p4;
-    matrixQStrm_write <= matrixQStrm_write_local;
+    matrixQStrm1_din <= p_s_fu_231_p4;
+    matrixQStrm1_write <= matrixQStrm1_write_local;
 
-    matrixQStrm_write_local_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, ap_block_pp0_stage0_11001)
+    matrixQStrm1_write_local_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, ap_block_pp0_stage0_11001)
     begin
         if (((ap_const_boolean_0 = ap_block_pp0_stage0_11001) and (ap_enable_reg_pp0_iter1 = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_pp0_stage0))) then 
-            matrixQStrm_write_local <= ap_const_logic_1;
+            matrixQStrm1_write_local <= ap_const_logic_1;
         else 
-            matrixQStrm_write_local <= ap_const_logic_0;
+            matrixQStrm1_write_local <= ap_const_logic_0;
         end if; 
     end process;
 

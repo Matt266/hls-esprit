@@ -19,11 +19,11 @@ port (
     matrixTinStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
     matrixTinStrm_empty_n : IN STD_LOGIC;
     matrixTinStrm_read : OUT STD_LOGIC;
-    matrixQStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
-    matrixQStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
-    matrixQStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
-    matrixQStrm_full_n : IN STD_LOGIC;
-    matrixQStrm_write : OUT STD_LOGIC;
+    matrixQStrm1_din : OUT STD_LOGIC_VECTOR (63 downto 0);
+    matrixQStrm1_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
+    matrixQStrm1_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
+    matrixQStrm1_full_n : IN STD_LOGIC;
+    matrixQStrm1_write : OUT STD_LOGIC;
     matrixRStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
     matrixRStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
     matrixRStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
@@ -85,8 +85,8 @@ attribute shreg_extract : string;
     attribute fsm_encoding of ap_CS_fsm_state2 : signal is "none";
     signal tmp_fu_333_p3 : STD_LOGIC_VECTOR (3 downto 0);
     signal tmp_reg_677 : STD_LOGIC_VECTOR (3 downto 0);
-    signal empty_44_fu_342_p2 : STD_LOGIC_VECTOR (3 downto 0);
-    signal empty_44_reg_682 : STD_LOGIC_VECTOR (3 downto 0);
+    signal empty_45_fu_342_p2 : STD_LOGIC_VECTOR (3 downto 0);
+    signal empty_45_reg_682 : STD_LOGIC_VECTOR (3 downto 0);
     signal add_ln760_fu_373_p2 : STD_LOGIC_VECTOR (2 downto 0);
     signal add_ln760_reg_704 : STD_LOGIC_VECTOR (2 downto 0);
     signal ap_CS_fsm_state4 : STD_LOGIC;
@@ -140,8 +140,8 @@ attribute shreg_extract : string;
     signal G_delay_re_3_reg_785 : STD_LOGIC_VECTOR (31 downto 0);
     signal G_delay_im_3_fu_532_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal G_delay_im_3_reg_790 : STD_LOGIC_VECTOR (31 downto 0);
-    signal empty_49_fu_541_p1 : STD_LOGIC_VECTOR (31 downto 0);
-    signal empty_49_reg_795 : STD_LOGIC_VECTOR (31 downto 0);
+    signal empty_50_fu_541_p1 : STD_LOGIC_VECTOR (31 downto 0);
+    signal empty_50_reg_795 : STD_LOGIC_VECTOR (31 downto 0);
     signal rot_col_reg_800 : STD_LOGIC_VECTOR (31 downto 0);
     signal tmp_s_fu_554_p3 : STD_LOGIC_VECTOR (3 downto 0);
     signal tmp_s_reg_805 : STD_LOGIC_VECTOR (3 downto 0);
@@ -324,8 +324,8 @@ attribute shreg_extract : string;
     signal grp_qrf_alt_Pipeline_col_assign_loop_fu_290_ap_done : STD_LOGIC;
     signal grp_qrf_alt_Pipeline_col_assign_loop_fu_290_ap_idle : STD_LOGIC;
     signal grp_qrf_alt_Pipeline_col_assign_loop_fu_290_ap_ready : STD_LOGIC;
-    signal grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm_din : STD_LOGIC_VECTOR (63 downto 0);
-    signal grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm_write : STD_LOGIC;
+    signal grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm1_din : STD_LOGIC_VECTOR (63 downto 0);
+    signal grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm1_write : STD_LOGIC;
     signal grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixRStrm_din : STD_LOGIC_VECTOR (63 downto 0);
     signal grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixRStrm_write : STD_LOGIC;
     signal grp_qrf_alt_Pipeline_col_assign_loop_fu_290_q_i_re_address0 : STD_LOGIC_VECTOR (3 downto 0);
@@ -386,7 +386,7 @@ attribute shreg_extract : string;
     signal to_rot_2_read_local : STD_LOGIC;
     signal CONFIG_BATCH_CNTS_ce0_local : STD_LOGIC;
     signal r_cast173_fu_329_p1 : STD_LOGIC_VECTOR (3 downto 0);
-    signal empty_46_fu_399_p1 : STD_LOGIC_VECTOR (1 downto 0);
+    signal empty_47_fu_399_p1 : STD_LOGIC_VECTOR (1 downto 0);
     signal CONFIG_BATCH_CNTS_load_cast16_fu_410_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal icmp_ln762_fu_413_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal seq_cnt_2_fu_418_p2 : STD_LOGIC_VECTOR (31 downto 0);
@@ -456,7 +456,7 @@ attribute shreg_extract : string;
         matrixTinStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
         matrixTinStrm_empty_n : IN STD_LOGIC;
         matrixTinStrm_read : OUT STD_LOGIC;
-        empty_24 : IN STD_LOGIC_VECTOR (3 downto 0);
+        empty_25 : IN STD_LOGIC_VECTOR (3 downto 0);
         r_i_re_address0 : OUT STD_LOGIC_VECTOR (3 downto 0);
         r_i_re_ce0 : OUT STD_LOGIC;
         r_i_re_we0 : OUT STD_LOGIC;
@@ -662,11 +662,11 @@ attribute shreg_extract : string;
         ap_done : OUT STD_LOGIC;
         ap_idle : OUT STD_LOGIC;
         ap_ready : OUT STD_LOGIC;
-        matrixQStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
-        matrixQStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
-        matrixQStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
-        matrixQStrm_full_n : IN STD_LOGIC;
-        matrixQStrm_write : OUT STD_LOGIC;
+        matrixQStrm1_din : OUT STD_LOGIC_VECTOR (63 downto 0);
+        matrixQStrm1_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
+        matrixQStrm1_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
+        matrixQStrm1_full_n : IN STD_LOGIC;
+        matrixQStrm1_write : OUT STD_LOGIC;
         matrixRStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
         matrixRStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
         matrixRStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
@@ -907,7 +907,7 @@ begin
         matrixTinStrm_dout => matrixTinStrm_dout,
         matrixTinStrm_empty_n => matrixTinStrm_empty_n,
         matrixTinStrm_read => grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_matrixTinStrm_read,
-        empty_24 => tmp_reg_677,
+        empty_25 => tmp_reg_677,
         r_i_re_address0 => grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_r_i_re_address0,
         r_i_re_ce0 => grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_r_i_re_ce0,
         r_i_re_we0 => grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_r_i_re_we0,
@@ -925,7 +925,7 @@ begin
         q_i_im_we0 => grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_q_i_im_we0,
         q_i_im_d0 => grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_q_i_im_d0,
         r => trunc_ln739_reg_672,
-        empty => empty_44_reg_682);
+        empty => empty_45_reg_682);
 
     grp_qrf_alt_Pipeline_calc_rotations_fu_245 : component top_qrf_alt_Pipeline_calc_rotations
     port map (
@@ -1065,7 +1065,7 @@ begin
         r_i_im_d1 => grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_r_i_im_d1,
         r_i_im_q1 => r_i_im_q1,
         rot_col => rot_col_reg_800,
-        empty => empty_49_reg_795,
+        empty => empty_50_reg_795,
         cmp60 => cmp60_reg_714,
         grp_fu_828_p_din0 => grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_grp_fu_828_p_din0,
         grp_fu_828_p_din1 => grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_grp_fu_828_p_din1,
@@ -1107,11 +1107,11 @@ begin
         ap_done => grp_qrf_alt_Pipeline_col_assign_loop_fu_290_ap_done,
         ap_idle => grp_qrf_alt_Pipeline_col_assign_loop_fu_290_ap_idle,
         ap_ready => grp_qrf_alt_Pipeline_col_assign_loop_fu_290_ap_ready,
-        matrixQStrm_din => grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm_din,
-        matrixQStrm_num_data_valid => ap_const_lv5_0,
-        matrixQStrm_fifo_cap => ap_const_lv5_0,
-        matrixQStrm_full_n => matrixQStrm_full_n,
-        matrixQStrm_write => grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm_write,
+        matrixQStrm1_din => grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm1_din,
+        matrixQStrm1_num_data_valid => ap_const_lv5_0,
+        matrixQStrm1_fifo_cap => ap_const_lv5_0,
+        matrixQStrm1_full_n => matrixQStrm1_full_n,
+        matrixQStrm1_write => grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm1_write,
         matrixRStrm_din => grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixRStrm_din,
         matrixRStrm_num_data_valid => ap_const_lv5_0,
         matrixRStrm_fifo_cap => ap_const_lv5_0,
@@ -1132,7 +1132,7 @@ begin
         r_i_im_ce0 => grp_qrf_alt_Pipeline_col_assign_loop_fu_290_r_i_im_ce0,
         r_i_im_q0 => r_i_im_q0);
 
-    faddfsub_32ns_32ns_32_2_full_dsp_1_U324 : component top_faddfsub_32ns_32ns_32_2_full_dsp_1
+    faddfsub_32ns_32ns_32_2_full_dsp_1_U325 : component top_faddfsub_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -1148,7 +1148,7 @@ begin
         ce => grp_fu_828_ce,
         dout => grp_fu_828_p2);
 
-    fadd_32ns_32ns_32_2_full_dsp_1_U325 : component top_fadd_32ns_32ns_32_2_full_dsp_1
+    fadd_32ns_32ns_32_2_full_dsp_1_U326 : component top_fadd_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -1163,7 +1163,7 @@ begin
         ce => grp_fu_832_ce,
         dout => grp_fu_832_p2);
 
-    faddfsub_32ns_32ns_32_2_full_dsp_1_U326 : component top_faddfsub_32ns_32ns_32_2_full_dsp_1
+    faddfsub_32ns_32ns_32_2_full_dsp_1_U327 : component top_faddfsub_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -1179,7 +1179,7 @@ begin
         ce => grp_fu_836_ce,
         dout => grp_fu_836_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U327 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_2_max_dsp_1_U328 : component top_fmul_32ns_32ns_32_2_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -1194,7 +1194,7 @@ begin
         ce => grp_fu_840_ce,
         dout => grp_fu_840_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U328 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_2_max_dsp_1_U329 : component top_fmul_32ns_32ns_32_2_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -1209,7 +1209,7 @@ begin
         ce => grp_fu_844_ce,
         dout => grp_fu_844_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U329 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_2_max_dsp_1_U330 : component top_fmul_32ns_32ns_32_2_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -1224,7 +1224,7 @@ begin
         ce => grp_fu_848_ce,
         dout => grp_fu_848_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U330 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_2_max_dsp_1_U331 : component top_fmul_32ns_32ns_32_2_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -1498,7 +1498,7 @@ begin
                 G_delay_re_2_reg_775 <= G_delay_re_2_fu_503_p1;
                 G_delay_re_3_reg_785 <= G_delay_re_3_fu_527_p1;
                 G_delay_re_reg_755 <= G_delay_re_fu_455_p1;
-                empty_49_reg_795 <= empty_49_fu_541_p1;
+                empty_50_reg_795 <= empty_50_fu_541_p1;
                 rot_col_reg_800 <= to_rot_2_dout;
                     tmp_35_reg_810(3 downto 2) <= tmp_35_fu_563_p3(3 downto 2);
                     tmp_s_reg_805(3 downto 2) <= tmp_s_fu_554_p3(3 downto 2);
@@ -1518,7 +1518,7 @@ begin
     begin
         if (ap_clk'event and ap_clk = '1') then
             if ((ap_const_logic_1 = ap_CS_fsm_state2)) then
-                empty_44_reg_682 <= empty_44_fu_342_p2;
+                empty_45_reg_682 <= empty_45_fu_342_p2;
                     tmp_reg_677(3 downto 2) <= tmp_fu_333_p3(3 downto 2);
                 trunc_ln739_reg_672 <= trunc_ln739_fu_324_p1;
             end if;
@@ -1643,7 +1643,7 @@ begin
     G_delay_re_fu_455_p1 <= trunc_ln788_fu_441_p1;
     add_ln739_fu_318_p2 <= std_logic_vector(unsigned(r_fu_104) + unsigned(ap_const_lv3_1));
     add_ln760_fu_373_p2 <= std_logic_vector(unsigned(batch_num_fu_160) + unsigned(ap_const_lv3_1));
-    add_ln762_fu_403_p2 <= std_logic_vector(unsigned(CONFIG_BATCH_CNTS_q0) + unsigned(empty_46_fu_399_p1));
+    add_ln762_fu_403_p2 <= std_logic_vector(unsigned(CONFIG_BATCH_CNTS_q0) + unsigned(empty_47_fu_399_p1));
     add_ln826_fu_589_p2 <= std_logic_vector(unsigned(r_1_fu_164) + unsigned(ap_const_lv3_1));
     ap_CS_fsm_state1 <= ap_CS_fsm(0);
     ap_CS_fsm_state10 <= ap_CS_fsm(9);
@@ -1764,9 +1764,9 @@ begin
     end process;
 
     cmp60_fu_384_p2 <= "1" when (batch_num_fu_160 = ap_const_lv3_4) else "0";
-    empty_44_fu_342_p2 <= std_logic_vector(unsigned(tmp_fu_333_p3) + unsigned(r_cast173_fu_329_p1));
-    empty_46_fu_399_p1 <= seq_cnt_fu_156(2 - 1 downto 0);
-    empty_49_fu_541_p1 <= trunc_ln792_fu_537_p1;
+    empty_45_fu_342_p2 <= std_logic_vector(unsigned(tmp_fu_333_p3) + unsigned(r_cast173_fu_329_p1));
+    empty_47_fu_399_p1 <= seq_cnt_fu_156(2 - 1 downto 0);
+    empty_50_fu_541_p1 <= trunc_ln792_fu_537_p1;
 
     grp_fu_828_ce_assign_proc : process(grp_qrf_alt_Pipeline_calc_rotations_fu_245_grp_fu_828_p_ce, grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268_grp_fu_828_p_ce, ap_CS_fsm_state9, ap_CS_fsm_state6)
     begin
@@ -2052,14 +2052,14 @@ begin
     icmp_ln762_fu_413_p2 <= "0" when (CONFIG_BATCH_CNTS_load_reg_730 = ap_const_lv2_0) else "1";
     icmp_ln786_fu_430_p2 <= "1" when (px_cnt_reg_221 = CONFIG_BATCH_CNTS_load_reg_730) else "0";
     icmp_ln826_fu_583_p2 <= "1" when (r_1_fu_164 = ap_const_lv3_4) else "0";
-    matrixQStrm_din <= grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm_din;
+    matrixQStrm1_din <= grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm1_din;
 
-    matrixQStrm_write_assign_proc : process(grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm_write, ap_CS_fsm_state11)
+    matrixQStrm1_write_assign_proc : process(grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm1_write, ap_CS_fsm_state11)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state11)) then 
-            matrixQStrm_write <= grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm_write;
+            matrixQStrm1_write <= grp_qrf_alt_Pipeline_col_assign_loop_fu_290_matrixQStrm1_write;
         else 
-            matrixQStrm_write <= ap_const_logic_0;
+            matrixQStrm1_write <= ap_const_logic_0;
         end if; 
     end process;
 

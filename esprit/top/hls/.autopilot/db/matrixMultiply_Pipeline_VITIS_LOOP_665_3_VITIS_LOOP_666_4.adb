@@ -304,7 +304,7 @@
             <Obj>
               <type>1</type>
               <id>9</id>
-              <name>matrixQStrm</name>
+              <name>matrixQStrm2</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -1860,7 +1860,7 @@
             <Obj>
               <type>0</type>
               <id>43</id>
-              <name>matrixQStrm_read</name>
+              <name>matrixQStrm2_read</name>
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>668</lineNumber>
@@ -2032,7 +2032,7 @@
             <Obj>
               <type>0</type>
               <id>46</id>
-              <name>empty_57</name>
+              <name>empty_64</name>
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>668</lineNumber>
@@ -2057,7 +2057,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>empty_57_fu_289_p1</rtlName>
+              <rtlName>empty_64_fu_289_p1</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -2088,7 +2088,7 @@
             <Obj>
               <type>0</type>
               <id>47</id>
-              <name>empty_58</name>
+              <name>empty_65</name>
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>668</lineNumber>
@@ -2113,7 +2113,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>empty_58_fu_297_p1</rtlName>
+              <rtlName>empty_65_fu_297_p1</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -5594,7 +5594,7 @@
           </second>
         </item>
         <item>
-          <first>matrixQStrm_blk_n</first>
+          <first>matrixQStrm2_blk_n</first>
           <second>
             <count>5</count>
             <item_version>0</item_version>
@@ -6748,7 +6748,7 @@
         </second>
       </item>
       <item>
-        <first>empty_57_fu_289</first>
+        <first>empty_64_fu_289</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -6756,7 +6756,7 @@
         </second>
       </item>
       <item>
-        <first>empty_58_fu_297</first>
+        <first>empty_65_fu_297</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -6868,7 +6868,7 @@
         </second>
       </item>
       <item>
-        <first>matrixQStrm_read_read_fu_80</first>
+        <first>matrixQStrm2_read_read_fu_80</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7216,7 +7216,7 @@
         </second>
       </item>
       <item>
-        <first>matrixQStrm</first>
+        <first>matrixQStrm2</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>

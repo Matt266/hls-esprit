@@ -59,10 +59,10 @@ reg    matrixToutStrm_blk_n;
 wire    ap_block_pp0_stage0;
 reg    ap_block_pp0_stage0_11001;
 wire   [63:0] zext_ln676_1_fu_181_p1;
-reg   [2:0] c_fu_50;
+reg   [2:0] c_4_fu_50;
 wire   [2:0] add_ln674_fu_187_p2;
 wire    ap_loop_init;
-reg   [2:0] ap_sig_allocacmp_c_load;
+reg   [2:0] ap_sig_allocacmp_c_4_load;
 reg   [2:0] r_3_fu_54;
 wire   [2:0] select_ln673_1_fu_151_p3;
 reg   [2:0] ap_sig_allocacmp_r_3_load;
@@ -97,7 +97,7 @@ wire    ap_ce_reg;
 initial begin
 #0 ap_CS_fsm = 1'd1;
 #0 ap_enable_reg_pp0_iter1 = 1'b0;
-#0 c_fu_50 = 3'd0;
+#0 c_4_fu_50 = 3'd0;
 #0 r_3_fu_54 = 3'd0;
 #0 indvar_flatten13_fu_58 = 5'd0;
 #0 ap_done_reg = 1'b0;
@@ -153,9 +153,9 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         if (((icmp_ln673_fu_113_p2 == 1'd0) & (ap_enable_reg_pp0_iter0 == 1'b1))) begin
-            c_fu_50 <= add_ln674_fu_187_p2;
+            c_4_fu_50 <= add_ln674_fu_187_p2;
         end else if ((ap_loop_init == 1'b1)) begin
-            c_fu_50 <= 3'd0;
+            c_4_fu_50 <= 3'd0;
         end
     end
 end
@@ -238,9 +238,9 @@ end
 
 always @ (*) begin
     if (((ap_loop_init == 1'b1) & (1'b0 == ap_block_pp0_stage0) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        ap_sig_allocacmp_c_load = 3'd0;
+        ap_sig_allocacmp_c_4_load = 3'd0;
     end else begin
-        ap_sig_allocacmp_c_load = c_fu_50;
+        ap_sig_allocacmp_c_4_load = c_4_fu_50;
     end
 end
 
@@ -339,7 +339,7 @@ assign bitcast_ln676_fu_208_p1 = C_re_q0;
 
 assign icmp_ln673_fu_113_p2 = ((ap_sig_allocacmp_indvar_flatten13_load == 5'd16) ? 1'b1 : 1'b0);
 
-assign icmp_ln674_fu_137_p2 = ((ap_sig_allocacmp_c_load == 3'd4) ? 1'b1 : 1'b0);
+assign icmp_ln674_fu_137_p2 = ((ap_sig_allocacmp_c_4_load == 3'd4) ? 1'b1 : 1'b0);
 
 assign matrixToutStrm_din = p_0_fu_216_p3;
 
@@ -349,7 +349,7 @@ assign p_0_fu_216_p3 = {{bitcast_ln676_1_fu_212_p1}, {bitcast_ln676_fu_208_p1}};
 
 assign select_ln673_1_fu_151_p3 = ((icmp_ln674_fu_137_p2[0:0] == 1'b1) ? add_ln673_fu_131_p2 : ap_sig_allocacmp_r_3_load);
 
-assign select_ln673_fu_143_p3 = ((icmp_ln674_fu_137_p2[0:0] == 1'b1) ? 3'd0 : ap_sig_allocacmp_c_load);
+assign select_ln673_fu_143_p3 = ((icmp_ln674_fu_137_p2[0:0] == 1'b1) ? 3'd0 : ap_sig_allocacmp_c_4_load);
 
 assign tmp_fu_163_p3 = {{trunc_ln676_fu_159_p1}, {2'd0}};
 

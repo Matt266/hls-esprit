@@ -125,7 +125,7 @@ entry:0 %r = alloca i32 1
 
 <Node id="9" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -140,7 +140,7 @@ entry:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %ma
 
 <Node id="10" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:2 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:2 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm1, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -155,7 +155,7 @@ entry:2 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %ma
 
 <Node id="11" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -200,7 +200,7 @@ entry:5 %empty = specchannel i32 @_ssdm_op_SpecChannel, void @to_rot_str, i32 1,
 
 <Node id="14" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -230,10 +230,10 @@ entry:7 %to_rot_1 = alloca i64 1
 
 <Node id="16" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="32" op_6_bw="32" op_7_bw="32" op_8_bw="32">
 <![CDATA[
-entry:8 %empty_37 = specchannel i32 @_ssdm_op_SpecChannel, void @to_rot_OC_1_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i32 %to_rot_1, i32 %to_rot_1
+entry:8 %empty_38 = specchannel i32 @_ssdm_op_SpecChannel, void @to_rot_OC_1_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i32 %to_rot_1, i32 %to_rot_1
 
 ]]></Node>
-<StgValue><ssdm name="empty_37"/></StgValue>
+<StgValue><ssdm name="empty_38"/></StgValue>
 </operation>
 
 <operation id="21" st_id="1" stage="1" lat="1">
@@ -245,7 +245,7 @@ entry:8 %empty_37 = specchannel i32 @_ssdm_op_SpecChannel, void @to_rot_OC_1_str
 
 <Node id="17" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:9 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_1, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:9 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_1, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -275,10 +275,10 @@ entry:10 %to_rot_2 = alloca i64 1
 
 <Node id="19" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="32" op_6_bw="32" op_7_bw="32" op_8_bw="32">
 <![CDATA[
-entry:11 %empty_38 = specchannel i32 @_ssdm_op_SpecChannel, void @to_rot_OC_2_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i32 %to_rot_2, i32 %to_rot_2
+entry:11 %empty_39 = specchannel i32 @_ssdm_op_SpecChannel, void @to_rot_OC_2_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i32 %to_rot_2, i32 %to_rot_2
 
 ]]></Node>
-<StgValue><ssdm name="empty_38"/></StgValue>
+<StgValue><ssdm name="empty_39"/></StgValue>
 </operation>
 
 <operation id="24" st_id="1" stage="1" lat="1">
@@ -290,7 +290,7 @@ entry:11 %empty_38 = specchannel i32 @_ssdm_op_SpecChannel, void @to_rot_OC_2_st
 
 <Node id="20" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:12 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_2, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:12 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_2, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -320,10 +320,10 @@ entry:13 %rotations_0 = alloca i64 1
 
 <Node id="22" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="32" op_6_bw="32" op_7_bw="64" op_8_bw="64">
 <![CDATA[
-entry:14 %empty_39 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_0_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_0, i64 %rotations_0
+entry:14 %empty_40 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_0_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_0, i64 %rotations_0
 
 ]]></Node>
-<StgValue><ssdm name="empty_39"/></StgValue>
+<StgValue><ssdm name="empty_40"/></StgValue>
 </operation>
 
 <operation id="27" st_id="1" stage="1" lat="1">
@@ -335,7 +335,7 @@ entry:14 %empty_39 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_0_st
 
 <Node id="23" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:15 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_0, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:15 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_0, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -365,10 +365,10 @@ entry:16 %rotations_1 = alloca i64 1
 
 <Node id="25" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="32" op_6_bw="32" op_7_bw="64" op_8_bw="64">
 <![CDATA[
-entry:17 %empty_40 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_1_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_1, i64 %rotations_1
+entry:17 %empty_41 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_1_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_1, i64 %rotations_1
 
 ]]></Node>
-<StgValue><ssdm name="empty_40"/></StgValue>
+<StgValue><ssdm name="empty_41"/></StgValue>
 </operation>
 
 <operation id="30" st_id="1" stage="1" lat="1">
@@ -380,7 +380,7 @@ entry:17 %empty_40 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_1_st
 
 <Node id="26" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:18 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_1, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:18 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_1, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -410,10 +410,10 @@ entry:19 %rotations_2 = alloca i64 1
 
 <Node id="28" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="32" op_6_bw="32" op_7_bw="64" op_8_bw="64">
 <![CDATA[
-entry:20 %empty_41 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_2_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_2, i64 %rotations_2
+entry:20 %empty_42 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_2_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_2, i64 %rotations_2
 
 ]]></Node>
-<StgValue><ssdm name="empty_41"/></StgValue>
+<StgValue><ssdm name="empty_42"/></StgValue>
 </operation>
 
 <operation id="33" st_id="1" stage="1" lat="1">
@@ -425,7 +425,7 @@ entry:20 %empty_41 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_2_st
 
 <Node id="29" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:21 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_2, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:21 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_2, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -455,10 +455,10 @@ entry:22 %rotations_3 = alloca i64 1
 
 <Node id="31" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="32" op_6_bw="32" op_7_bw="64" op_8_bw="64">
 <![CDATA[
-entry:23 %empty_42 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_3_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_3, i64 %rotations_3
+entry:23 %empty_43 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_3_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_3, i64 %rotations_3
 
 ]]></Node>
-<StgValue><ssdm name="empty_42"/></StgValue>
+<StgValue><ssdm name="empty_43"/></StgValue>
 </operation>
 
 <operation id="36" st_id="1" stage="1" lat="1">
@@ -470,7 +470,7 @@ entry:23 %empty_42 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_3_st
 
 <Node id="32" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:24 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_3, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:24 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_3, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -500,10 +500,10 @@ entry:25 %rotations_4 = alloca i64 1
 
 <Node id="34" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="32" op_6_bw="32" op_7_bw="64" op_8_bw="64">
 <![CDATA[
-entry:26 %empty_43 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_4_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_4, i64 %rotations_4
+entry:26 %empty_44 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_4_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_4, i64 %rotations_4
 
 ]]></Node>
-<StgValue><ssdm name="empty_43"/></StgValue>
+<StgValue><ssdm name="empty_44"/></StgValue>
 </operation>
 
 <operation id="39" st_id="1" stage="1" lat="1">
@@ -515,7 +515,7 @@ entry:26 %empty_43 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_4_st
 
 <Node id="35" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:27 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_4, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:27 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_4, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -668,7 +668,7 @@ col_copy_q_i:2 %add_ln739 = add i3 %r_2, i3 1
 
 <Node id="46" bw="0" op_0_bw="1" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-col_copy_q_i:3 %br_ln739 = br i1 %icmp_ln739, void %xlx_merge_loop.col_copy_q_i.2_begin, void %calc_rotations.preheader
+col_copy_q_i:3 %br_ln739 = br i1 %icmp_ln739, void %xlx_merge_loop.col_copy_q_i.3_begin, void %calc_rotations.preheader
 
 ]]></Node>
 <StgValue><ssdm name="br_ln739"/></StgValue>
@@ -684,7 +684,7 @@ col_copy_q_i:3 %br_ln739 = br i1 %icmp_ln739, void %xlx_merge_loop.col_copy_q_i.
 
 <Node id="48" bw="2" op_0_bw="3">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.2_begin:0 %trunc_ln739 = trunc i3 %r_2
+xlx_merge_loop.col_copy_q_i.3_begin:0 %trunc_ln739 = trunc i3 %r_2
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln739"/></StgValue>
@@ -700,7 +700,7 @@ xlx_merge_loop.col_copy_q_i.2_begin:0 %trunc_ln739 = trunc i3 %r_2
 
 <Node id="49" bw="4" op_0_bw="3">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.2_begin:1 %r_cast173 = zext i3 %r_2
+xlx_merge_loop.col_copy_q_i.3_begin:1 %r_cast173 = zext i3 %r_2
 
 ]]></Node>
 <StgValue><ssdm name="r_cast173"/></StgValue>
@@ -716,7 +716,7 @@ xlx_merge_loop.col_copy_q_i.2_begin:1 %r_cast173 = zext i3 %r_2
 
 <Node id="50" bw="4" op_0_bw="4" op_1_bw="2" op_2_bw="2">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.2_begin:2 %tmp = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %trunc_ln739, i2 0
+xlx_merge_loop.col_copy_q_i.3_begin:2 %tmp = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %trunc_ln739, i2 0
 
 ]]></Node>
 <StgValue><ssdm name="tmp"/></StgValue>
@@ -732,10 +732,10 @@ xlx_merge_loop.col_copy_q_i.2_begin:2 %tmp = bitconcatenate i4 @_ssdm_op_BitConc
 
 <Node id="51" bw="4" op_0_bw="4" op_1_bw="4">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.2_begin:3 %empty_44 = add i4 %tmp, i4 %r_cast173
+xlx_merge_loop.col_copy_q_i.3_begin:3 %empty_45 = add i4 %tmp, i4 %r_cast173
 
 ]]></Node>
-<StgValue><ssdm name="empty_44"/></StgValue>
+<StgValue><ssdm name="empty_45"/></StgValue>
 </operation>
 
 <operation id="54" st_id="2" stage="1" lat="1">
@@ -748,10 +748,10 @@ xlx_merge_loop.col_copy_q_i.2_begin:3 %empty_44 = add i4 %tmp, i4 %r_cast173
 
 <Node id="54" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.2_begin:6 %empty_45 = wait i32 @_ssdm_op_Wait
+xlx_merge_loop.col_copy_q_i.3_begin:6 %empty_46 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_45"/></StgValue>
+<StgValue><ssdm name="empty_46"/></StgValue>
 </operation>
 
 <operation id="55" st_id="2" stage="2" lat="2">
@@ -764,7 +764,7 @@ xlx_merge_loop.col_copy_q_i.2_begin:6 %empty_45 = wait i32 @_ssdm_op_Wait
 
 <Node id="55" bw="0" op_0_bw="0" op_1_bw="4" op_2_bw="32" op_3_bw="32" op_4_bw="64" op_5_bw="32" op_6_bw="32" op_7_bw="2" op_8_bw="4" op_9_bw="0">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.2_begin:7 %call_ln739 = call void @qrf_alt<false,4,4,my_qrf_traits,x_complex,x_complex >_Pipeline_col_copy_r_i, i4 %tmp, i32 %r_i_re, i32 %r_i_im, i64 %matrixTinStrm, i32 %q_i_re, i32 %q_i_im, i2 %trunc_ln739, i4 %empty_44
+xlx_merge_loop.col_copy_q_i.3_begin:7 %call_ln739 = call void @qrf_alt<false,4,4,my_qrf_traits,x_complex,x_complex >_Pipeline_col_copy_r_i, i4 %tmp, i32 %r_i_re, i32 %r_i_im, i64 %matrixTinStrm, i32 %q_i_re, i32 %q_i_im, i2 %trunc_ln739, i4 %empty_45
 
 ]]></Node>
 <StgValue><ssdm name="call_ln739"/></StgValue>
@@ -780,7 +780,7 @@ xlx_merge_loop.col_copy_q_i.2_begin:7 %call_ln739 = call void @qrf_alt<false,4,4
 
 <Node id="56" bw="0" op_0_bw="3" op_1_bw="3" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.2_begin:8 %store_ln739 = store i3 %add_ln739, i3 %r
+xlx_merge_loop.col_copy_q_i.3_begin:8 %store_ln739 = store i3 %add_ln739, i3 %r
 
 ]]></Node>
 <StgValue><ssdm name="store_ln739"/></StgValue>
@@ -878,7 +878,7 @@ calc_rotations.preheader:4 %br_ln760 = br void %calc_rotations
 
 <Node id="52" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.2_begin:4 %speclooptripcount_ln739 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4
+xlx_merge_loop.col_copy_q_i.3_begin:4 %speclooptripcount_ln739 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4
 
 ]]></Node>
 <StgValue><ssdm name="speclooptripcount_ln739"/></StgValue>
@@ -893,7 +893,7 @@ xlx_merge_loop.col_copy_q_i.2_begin:4 %speclooptripcount_ln739 = speclooptripcou
 
 <Node id="53" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.2_begin:5 %specloopname_ln739 = specloopname void @_ssdm_op_SpecLoopName, void @empty_7
+xlx_merge_loop.col_copy_q_i.3_begin:5 %specloopname_ln739 = specloopname void @_ssdm_op_SpecLoopName, void @empty_13
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln739"/></StgValue>
@@ -908,7 +908,7 @@ xlx_merge_loop.col_copy_q_i.2_begin:5 %specloopname_ln739 = specloopname void @_
 
 <Node id="55" bw="0" op_0_bw="0" op_1_bw="4" op_2_bw="32" op_3_bw="32" op_4_bw="64" op_5_bw="32" op_6_bw="32" op_7_bw="2" op_8_bw="4" op_9_bw="0">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.2_begin:7 %call_ln739 = call void @qrf_alt<false,4,4,my_qrf_traits,x_complex,x_complex >_Pipeline_col_copy_r_i, i4 %tmp, i32 %r_i_re, i32 %r_i_im, i64 %matrixTinStrm, i32 %q_i_re, i32 %q_i_im, i2 %trunc_ln739, i4 %empty_44
+xlx_merge_loop.col_copy_q_i.3_begin:7 %call_ln739 = call void @qrf_alt<false,4,4,my_qrf_traits,x_complex,x_complex >_Pipeline_col_copy_r_i, i4 %tmp, i32 %r_i_re, i32 %r_i_im, i64 %matrixTinStrm, i32 %q_i_re, i32 %q_i_im, i2 %trunc_ln739, i4 %empty_45
 
 ]]></Node>
 <StgValue><ssdm name="call_ln739"/></StgValue>
@@ -923,7 +923,7 @@ xlx_merge_loop.col_copy_q_i.2_begin:7 %call_ln739 = call void @qrf_alt<false,4,4
 
 <Node id="57" bw="0" op_0_bw="0">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.2_begin:9 %br_ln739 = br void %col_copy_q_i
+xlx_merge_loop.col_copy_q_i.3_begin:9 %br_ln739 = br void %col_copy_q_i
 
 ]]></Node>
 <StgValue><ssdm name="br_ln739"/></StgValue>
@@ -1066,10 +1066,10 @@ calc_rotations.split:7 %cmp60 = icmp_eq  i3 %batch_num_1, i3 4
 
 <Node id="81" bw="32" op_0_bw="32">
 <![CDATA[
-calc_rotations.split:11 %empty_47 = wait i32 @_ssdm_op_Wait
+calc_rotations.split:11 %empty_48 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_47"/></StgValue>
+<StgValue><ssdm name="empty_48"/></StgValue>
 </operation>
 
 <operation id="75" st_id="4" stage="1" lat="1">
@@ -1162,10 +1162,10 @@ calc_rotations.split:5 %CONFIG_BATCH_CNTS_load = load i3 %CONFIG_BATCH_CNTS_addr
 
 <Node id="79" bw="2" op_0_bw="32">
 <![CDATA[
-calc_rotations.split:9 %empty_46 = trunc i32 %seq_cnt_load
+calc_rotations.split:9 %empty_47 = trunc i32 %seq_cnt_load
 
 ]]></Node>
-<StgValue><ssdm name="empty_46"/></StgValue>
+<StgValue><ssdm name="empty_47"/></StgValue>
 </operation>
 
 <operation id="81" st_id="5" stage="1" lat="1">
@@ -1177,7 +1177,7 @@ calc_rotations.split:9 %empty_46 = trunc i32 %seq_cnt_load
 
 <Node id="80" bw="2" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-calc_rotations.split:10 %add_ln762 = add i2 %CONFIG_BATCH_CNTS_load, i2 %empty_46
+calc_rotations.split:10 %add_ln762 = add i2 %CONFIG_BATCH_CNTS_load, i2 %empty_47
 
 ]]></Node>
 <StgValue><ssdm name="add_ln762"/></StgValue>
@@ -1243,7 +1243,7 @@ calc_rotations.split:2 %speclooptripcount_ln760 = speclooptripcount void @_ssdm_
 
 <Node id="73" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-calc_rotations.split:3 %specloopname_ln760 = specloopname void @_ssdm_op_SpecLoopName, void @empty_11
+calc_rotations.split:3 %specloopname_ln760 = specloopname void @_ssdm_op_SpecLoopName, void @empty_9
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln760"/></StgValue>
@@ -1288,10 +1288,10 @@ calc_rotations.split:8 %icmp_ln762 = icmp_ne  i2 %CONFIG_BATCH_CNTS_load, i2 0
 
 <Node id="83" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-calc_rotations.split:13 %empty_48 = wait i32 @_ssdm_op_Wait
+calc_rotations.split:13 %empty_49 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_48"/></StgValue>
+<StgValue><ssdm name="empty_49"/></StgValue>
 </operation>
 
 <operation id="89" st_id="7" stage="1" lat="1">
@@ -1351,7 +1351,7 @@ calc_rotations.split:16 %br_ln786 = br void %for.body105
 
 <Node id="88" bw="2" op_0_bw="2" op_1_bw="0" op_2_bw="2" op_3_bw="0">
 <![CDATA[
-for.body105:0 %px_cnt = phi i2 0, void %calc_rotations.split, i2 %px_cnt_1, void %xlx_merge_loop.for.body105.1_begin
+for.body105:0 %px_cnt = phi i2 0, void %calc_rotations.split, i2 %px_cnt_1, void %xlx_merge_loop.for.body105.2_begin
 
 ]]></Node>
 <StgValue><ssdm name="px_cnt"/></StgValue>
@@ -1411,7 +1411,7 @@ for.body105:3 %px_cnt_1 = add i2 %px_cnt, i2 1
 
 <Node id="92" bw="0" op_0_bw="1" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-for.body105:4 %br_ln786 = br i1 %icmp_ln786, void %xlx_merge_loop.for.body105.1_begin, void %for.inc173.loopexit
+for.body105:4 %br_ln786 = br i1 %icmp_ln786, void %xlx_merge_loop.for.body105.2_begin, void %for.inc173.loopexit
 
 ]]></Node>
 <StgValue><ssdm name="br_ln786"/></StgValue>
@@ -1427,7 +1427,7 @@ for.body105:4 %br_ln786 = br i1 %icmp_ln786, void %xlx_merge_loop.for.body105.1_
 
 <Node id="95" bw="64" op_0_bw="64" op_1_bw="64" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:1 %rotations_0_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %rotations_0
+xlx_merge_loop.for.body105.2_begin:1 %rotations_0_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %rotations_0
 
 ]]></Node>
 <StgValue><ssdm name="rotations_0_read"/></StgValue>
@@ -1443,7 +1443,7 @@ xlx_merge_loop.for.body105.1_begin:1 %rotations_0_read = read i64 @_ssdm_op_Read
 
 <Node id="96" bw="32" op_0_bw="64">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:2 %trunc_ln788 = trunc i64 %rotations_0_read
+xlx_merge_loop.for.body105.2_begin:2 %trunc_ln788 = trunc i64 %rotations_0_read
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln788"/></StgValue>
@@ -1459,7 +1459,7 @@ xlx_merge_loop.for.body105.1_begin:2 %trunc_ln788 = trunc i64 %rotations_0_read
 
 <Node id="97" bw="32" op_0_bw="32" op_1_bw="64" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:3 %trunc_ln788_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %rotations_0_read, i32 32, i32 63
+xlx_merge_loop.for.body105.2_begin:3 %trunc_ln788_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %rotations_0_read, i32 32, i32 63
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln788_1"/></StgValue>
@@ -1475,7 +1475,7 @@ xlx_merge_loop.for.body105.1_begin:3 %trunc_ln788_1 = partselect i32 @_ssdm_op_P
 
 <Node id="98" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:4 %G_delay_re = bitcast i32 %trunc_ln788
+xlx_merge_loop.for.body105.2_begin:4 %G_delay_re = bitcast i32 %trunc_ln788
 
 ]]></Node>
 <StgValue><ssdm name="G_delay_re"/></StgValue>
@@ -1491,7 +1491,7 @@ xlx_merge_loop.for.body105.1_begin:4 %G_delay_re = bitcast i32 %trunc_ln788
 
 <Node id="99" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:5 %G_delay_im = bitcast i32 %trunc_ln788_1
+xlx_merge_loop.for.body105.2_begin:5 %G_delay_im = bitcast i32 %trunc_ln788_1
 
 ]]></Node>
 <StgValue><ssdm name="G_delay_im"/></StgValue>
@@ -1507,7 +1507,7 @@ xlx_merge_loop.for.body105.1_begin:5 %G_delay_im = bitcast i32 %trunc_ln788_1
 
 <Node id="100" bw="64" op_0_bw="64" op_1_bw="64" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:6 %rotations_1_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %rotations_1
+xlx_merge_loop.for.body105.2_begin:6 %rotations_1_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %rotations_1
 
 ]]></Node>
 <StgValue><ssdm name="rotations_1_read"/></StgValue>
@@ -1523,7 +1523,7 @@ xlx_merge_loop.for.body105.1_begin:6 %rotations_1_read = read i64 @_ssdm_op_Read
 
 <Node id="101" bw="32" op_0_bw="64">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:7 %trunc_ln789 = trunc i64 %rotations_1_read
+xlx_merge_loop.for.body105.2_begin:7 %trunc_ln789 = trunc i64 %rotations_1_read
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln789"/></StgValue>
@@ -1539,7 +1539,7 @@ xlx_merge_loop.for.body105.1_begin:7 %trunc_ln789 = trunc i64 %rotations_1_read
 
 <Node id="102" bw="32" op_0_bw="32" op_1_bw="64" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:8 %trunc_ln789_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %rotations_1_read, i32 32, i32 63
+xlx_merge_loop.for.body105.2_begin:8 %trunc_ln789_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %rotations_1_read, i32 32, i32 63
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln789_1"/></StgValue>
@@ -1555,7 +1555,7 @@ xlx_merge_loop.for.body105.1_begin:8 %trunc_ln789_1 = partselect i32 @_ssdm_op_P
 
 <Node id="103" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:9 %G_delay_re_1 = bitcast i32 %trunc_ln789
+xlx_merge_loop.for.body105.2_begin:9 %G_delay_re_1 = bitcast i32 %trunc_ln789
 
 ]]></Node>
 <StgValue><ssdm name="G_delay_re_1"/></StgValue>
@@ -1571,7 +1571,7 @@ xlx_merge_loop.for.body105.1_begin:9 %G_delay_re_1 = bitcast i32 %trunc_ln789
 
 <Node id="104" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:10 %G_delay_im_1 = bitcast i32 %trunc_ln789_1
+xlx_merge_loop.for.body105.2_begin:10 %G_delay_im_1 = bitcast i32 %trunc_ln789_1
 
 ]]></Node>
 <StgValue><ssdm name="G_delay_im_1"/></StgValue>
@@ -1587,7 +1587,7 @@ xlx_merge_loop.for.body105.1_begin:10 %G_delay_im_1 = bitcast i32 %trunc_ln789_1
 
 <Node id="105" bw="64" op_0_bw="64" op_1_bw="64" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:11 %rotations_2_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %rotations_2
+xlx_merge_loop.for.body105.2_begin:11 %rotations_2_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %rotations_2
 
 ]]></Node>
 <StgValue><ssdm name="rotations_2_read"/></StgValue>
@@ -1603,7 +1603,7 @@ xlx_merge_loop.for.body105.1_begin:11 %rotations_2_read = read i64 @_ssdm_op_Rea
 
 <Node id="106" bw="32" op_0_bw="64">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:12 %trunc_ln790 = trunc i64 %rotations_2_read
+xlx_merge_loop.for.body105.2_begin:12 %trunc_ln790 = trunc i64 %rotations_2_read
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln790"/></StgValue>
@@ -1619,7 +1619,7 @@ xlx_merge_loop.for.body105.1_begin:12 %trunc_ln790 = trunc i64 %rotations_2_read
 
 <Node id="107" bw="32" op_0_bw="32" op_1_bw="64" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:13 %trunc_ln790_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %rotations_2_read, i32 32, i32 63
+xlx_merge_loop.for.body105.2_begin:13 %trunc_ln790_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %rotations_2_read, i32 32, i32 63
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln790_1"/></StgValue>
@@ -1635,7 +1635,7 @@ xlx_merge_loop.for.body105.1_begin:13 %trunc_ln790_1 = partselect i32 @_ssdm_op_
 
 <Node id="108" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:14 %G_delay_re_2 = bitcast i32 %trunc_ln790
+xlx_merge_loop.for.body105.2_begin:14 %G_delay_re_2 = bitcast i32 %trunc_ln790
 
 ]]></Node>
 <StgValue><ssdm name="G_delay_re_2"/></StgValue>
@@ -1651,7 +1651,7 @@ xlx_merge_loop.for.body105.1_begin:14 %G_delay_re_2 = bitcast i32 %trunc_ln790
 
 <Node id="109" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:15 %G_delay_im_2 = bitcast i32 %trunc_ln790_1
+xlx_merge_loop.for.body105.2_begin:15 %G_delay_im_2 = bitcast i32 %trunc_ln790_1
 
 ]]></Node>
 <StgValue><ssdm name="G_delay_im_2"/></StgValue>
@@ -1667,7 +1667,7 @@ xlx_merge_loop.for.body105.1_begin:15 %G_delay_im_2 = bitcast i32 %trunc_ln790_1
 
 <Node id="110" bw="64" op_0_bw="64" op_1_bw="64" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:16 %rotations_3_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %rotations_3
+xlx_merge_loop.for.body105.2_begin:16 %rotations_3_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %rotations_3
 
 ]]></Node>
 <StgValue><ssdm name="rotations_3_read"/></StgValue>
@@ -1683,7 +1683,7 @@ xlx_merge_loop.for.body105.1_begin:16 %rotations_3_read = read i64 @_ssdm_op_Rea
 
 <Node id="111" bw="32" op_0_bw="64">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:17 %trunc_ln791 = trunc i64 %rotations_3_read
+xlx_merge_loop.for.body105.2_begin:17 %trunc_ln791 = trunc i64 %rotations_3_read
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln791"/></StgValue>
@@ -1699,7 +1699,7 @@ xlx_merge_loop.for.body105.1_begin:17 %trunc_ln791 = trunc i64 %rotations_3_read
 
 <Node id="112" bw="32" op_0_bw="32" op_1_bw="64" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:18 %trunc_ln791_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %rotations_3_read, i32 32, i32 63
+xlx_merge_loop.for.body105.2_begin:18 %trunc_ln791_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %rotations_3_read, i32 32, i32 63
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln791_1"/></StgValue>
@@ -1715,7 +1715,7 @@ xlx_merge_loop.for.body105.1_begin:18 %trunc_ln791_1 = partselect i32 @_ssdm_op_
 
 <Node id="113" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:19 %G_delay_re_3 = bitcast i32 %trunc_ln791
+xlx_merge_loop.for.body105.2_begin:19 %G_delay_re_3 = bitcast i32 %trunc_ln791
 
 ]]></Node>
 <StgValue><ssdm name="G_delay_re_3"/></StgValue>
@@ -1731,7 +1731,7 @@ xlx_merge_loop.for.body105.1_begin:19 %G_delay_re_3 = bitcast i32 %trunc_ln791
 
 <Node id="114" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:20 %G_delay_im_3 = bitcast i32 %trunc_ln791_1
+xlx_merge_loop.for.body105.2_begin:20 %G_delay_im_3 = bitcast i32 %trunc_ln791_1
 
 ]]></Node>
 <StgValue><ssdm name="G_delay_im_3"/></StgValue>
@@ -1747,7 +1747,7 @@ xlx_merge_loop.for.body105.1_begin:20 %G_delay_im_3 = bitcast i32 %trunc_ln791_1
 
 <Node id="115" bw="64" op_0_bw="64" op_1_bw="64" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:21 %rotations_4_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %rotations_4
+xlx_merge_loop.for.body105.2_begin:21 %rotations_4_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %rotations_4
 
 ]]></Node>
 <StgValue><ssdm name="rotations_4_read"/></StgValue>
@@ -1763,7 +1763,7 @@ xlx_merge_loop.for.body105.1_begin:21 %rotations_4_read = read i64 @_ssdm_op_Rea
 
 <Node id="116" bw="32" op_0_bw="64">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:22 %trunc_ln792 = trunc i64 %rotations_4_read
+xlx_merge_loop.for.body105.2_begin:22 %trunc_ln792 = trunc i64 %rotations_4_read
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln792"/></StgValue>
@@ -1779,10 +1779,10 @@ xlx_merge_loop.for.body105.1_begin:22 %trunc_ln792 = trunc i64 %rotations_4_read
 
 <Node id="117" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:23 %empty_49 = bitcast i32 %trunc_ln792
+xlx_merge_loop.for.body105.2_begin:23 %empty_50 = bitcast i32 %trunc_ln792
 
 ]]></Node>
-<StgValue><ssdm name="empty_49"/></StgValue>
+<StgValue><ssdm name="empty_50"/></StgValue>
 </operation>
 
 <operation id="120" st_id="8" stage="1" lat="1">
@@ -1795,7 +1795,7 @@ xlx_merge_loop.for.body105.1_begin:23 %empty_49 = bitcast i32 %trunc_ln792
 
 <Node id="118" bw="32" op_0_bw="32" op_1_bw="32" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:24 %rot_row1 = read i32 @_ssdm_op_Read.ap_fifo.volatile.i32P0A, i32 %to_rot
+xlx_merge_loop.for.body105.2_begin:24 %rot_row1 = read i32 @_ssdm_op_Read.ap_fifo.volatile.i32P0A, i32 %to_rot
 
 ]]></Node>
 <StgValue><ssdm name="rot_row1"/></StgValue>
@@ -1811,7 +1811,7 @@ xlx_merge_loop.for.body105.1_begin:24 %rot_row1 = read i32 @_ssdm_op_Read.ap_fif
 
 <Node id="119" bw="2" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:25 %trunc_ln729 = trunc i32 %rot_row1
+xlx_merge_loop.for.body105.2_begin:25 %trunc_ln729 = trunc i32 %rot_row1
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln729"/></StgValue>
@@ -1827,7 +1827,7 @@ xlx_merge_loop.for.body105.1_begin:25 %trunc_ln729 = trunc i32 %rot_row1
 
 <Node id="120" bw="32" op_0_bw="32" op_1_bw="32" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:26 %rot_row2 = read i32 @_ssdm_op_Read.ap_fifo.volatile.i32P0A, i32 %to_rot_1
+xlx_merge_loop.for.body105.2_begin:26 %rot_row2 = read i32 @_ssdm_op_Read.ap_fifo.volatile.i32P0A, i32 %to_rot_1
 
 ]]></Node>
 <StgValue><ssdm name="rot_row2"/></StgValue>
@@ -1843,7 +1843,7 @@ xlx_merge_loop.for.body105.1_begin:26 %rot_row2 = read i32 @_ssdm_op_Read.ap_fif
 
 <Node id="121" bw="2" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:27 %trunc_ln729_1 = trunc i32 %rot_row2
+xlx_merge_loop.for.body105.2_begin:27 %trunc_ln729_1 = trunc i32 %rot_row2
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln729_1"/></StgValue>
@@ -1859,7 +1859,7 @@ xlx_merge_loop.for.body105.1_begin:27 %trunc_ln729_1 = trunc i32 %rot_row2
 
 <Node id="122" bw="32" op_0_bw="32" op_1_bw="32" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:28 %rot_col = read i32 @_ssdm_op_Read.ap_fifo.volatile.i32P0A, i32 %to_rot_2
+xlx_merge_loop.for.body105.2_begin:28 %rot_col = read i32 @_ssdm_op_Read.ap_fifo.volatile.i32P0A, i32 %to_rot_2
 
 ]]></Node>
 <StgValue><ssdm name="rot_col"/></StgValue>
@@ -1875,7 +1875,7 @@ xlx_merge_loop.for.body105.1_begin:28 %rot_col = read i32 @_ssdm_op_Read.ap_fifo
 
 <Node id="123" bw="4" op_0_bw="4" op_1_bw="2" op_2_bw="2">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:29 %tmp_s = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %trunc_ln729, i2 0
+xlx_merge_loop.for.body105.2_begin:29 %tmp_s = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %trunc_ln729, i2 0
 
 ]]></Node>
 <StgValue><ssdm name="tmp_s"/></StgValue>
@@ -1891,7 +1891,7 @@ xlx_merge_loop.for.body105.1_begin:29 %tmp_s = bitconcatenate i4 @_ssdm_op_BitCo
 
 <Node id="124" bw="4" op_0_bw="4" op_1_bw="2" op_2_bw="2">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:30 %tmp_35 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %trunc_ln729_1, i2 0
+xlx_merge_loop.for.body105.2_begin:30 %tmp_35 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %trunc_ln729_1, i2 0
 
 ]]></Node>
 <StgValue><ssdm name="tmp_35"/></StgValue>
@@ -1907,7 +1907,7 @@ xlx_merge_loop.for.body105.1_begin:30 %tmp_35 = bitconcatenate i4 @_ssdm_op_BitC
 
 <Node id="125" bw="0" op_0_bw="0" op_1_bw="4" op_2_bw="32" op_3_bw="4" op_4_bw="32" op_5_bw="32" op_6_bw="32" op_7_bw="32" op_8_bw="32" op_9_bw="32" op_10_bw="32" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="32" op_16_bw="32" op_17_bw="1" op_18_bw="0" op_19_bw="0">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:31 %call_ln819 = call void @qrf_alt<false,4,4,my_qrf_traits,x_complex,x_complex >_Pipeline_update_q, i4 %tmp_s, i32 %q_i_re, i4 %tmp_35, i32 %q_i_im, i32 %G_delay_re, i32 %G_delay_im, i32 %G_delay_re_1, i32 %G_delay_im_1, i32 %G_delay_re_2, i32 %G_delay_im_2, i32 %G_delay_re_3, i32 %G_delay_im_3, i32 %r_i_re, i32 %r_i_im, i32 %rot_col, i32 %empty_49, i1 %cmp60
+xlx_merge_loop.for.body105.2_begin:31 %call_ln819 = call void @qrf_alt<false,4,4,my_qrf_traits,x_complex,x_complex >_Pipeline_update_q, i4 %tmp_s, i32 %q_i_re, i4 %tmp_35, i32 %q_i_im, i32 %G_delay_re, i32 %G_delay_im, i32 %G_delay_re_1, i32 %G_delay_im_1, i32 %G_delay_re_2, i32 %G_delay_im_2, i32 %G_delay_re_3, i32 %G_delay_im_3, i32 %r_i_re, i32 %r_i_im, i32 %rot_col, i32 %empty_50, i1 %cmp60
 
 ]]></Node>
 <StgValue><ssdm name="call_ln819"/></StgValue>
@@ -1973,7 +1973,7 @@ for.inc173.loopexit:2 %br_ln760 = br void %calc_rotations
 
 <Node id="94" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:0 %specloopname_ln786 = specloopname void @_ssdm_op_SpecLoopName, void @empty_5
+xlx_merge_loop.for.body105.2_begin:0 %specloopname_ln786 = specloopname void @_ssdm_op_SpecLoopName, void @empty_18
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln786"/></StgValue>
@@ -1988,7 +1988,7 @@ xlx_merge_loop.for.body105.1_begin:0 %specloopname_ln786 = specloopname void @_s
 
 <Node id="125" bw="0" op_0_bw="0" op_1_bw="4" op_2_bw="32" op_3_bw="4" op_4_bw="32" op_5_bw="32" op_6_bw="32" op_7_bw="32" op_8_bw="32" op_9_bw="32" op_10_bw="32" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="32" op_16_bw="32" op_17_bw="1" op_18_bw="0" op_19_bw="0">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:31 %call_ln819 = call void @qrf_alt<false,4,4,my_qrf_traits,x_complex,x_complex >_Pipeline_update_q, i4 %tmp_s, i32 %q_i_re, i4 %tmp_35, i32 %q_i_im, i32 %G_delay_re, i32 %G_delay_im, i32 %G_delay_re_1, i32 %G_delay_im_1, i32 %G_delay_re_2, i32 %G_delay_im_2, i32 %G_delay_re_3, i32 %G_delay_im_3, i32 %r_i_re, i32 %r_i_im, i32 %rot_col, i32 %empty_49, i1 %cmp60
+xlx_merge_loop.for.body105.2_begin:31 %call_ln819 = call void @qrf_alt<false,4,4,my_qrf_traits,x_complex,x_complex >_Pipeline_update_q, i4 %tmp_s, i32 %q_i_re, i4 %tmp_35, i32 %q_i_im, i32 %G_delay_re, i32 %G_delay_im, i32 %G_delay_re_1, i32 %G_delay_im_1, i32 %G_delay_re_2, i32 %G_delay_im_2, i32 %G_delay_re_3, i32 %G_delay_im_3, i32 %r_i_re, i32 %r_i_im, i32 %rot_col, i32 %empty_50, i1 %cmp60
 
 ]]></Node>
 <StgValue><ssdm name="call_ln819"/></StgValue>
@@ -2003,7 +2003,7 @@ xlx_merge_loop.for.body105.1_begin:31 %call_ln819 = call void @qrf_alt<false,4,4
 
 <Node id="126" bw="0" op_0_bw="0">
 <![CDATA[
-xlx_merge_loop.for.body105.1_begin:32 %br_ln786 = br void %for.body105
+xlx_merge_loop.for.body105.2_begin:32 %br_ln786 = br void %for.body105
 
 ]]></Node>
 <StgValue><ssdm name="br_ln786"/></StgValue>
@@ -2066,7 +2066,7 @@ col_assign_loop:2 %add_ln826 = add i3 %r_3, i3 1
 
 <Node id="139" bw="0" op_0_bw="1" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-col_assign_loop:3 %br_ln826 = br i1 %icmp_ln826, void %xlx_merge_loop.col_assign_loop.0_begin, void %for.end203
+col_assign_loop:3 %br_ln826 = br i1 %icmp_ln826, void %xlx_merge_loop.col_assign_loop.1_begin, void %for.end203
 
 ]]></Node>
 <StgValue><ssdm name="br_ln826"/></StgValue>
@@ -2082,7 +2082,7 @@ col_assign_loop:3 %br_ln826 = br i1 %icmp_ln826, void %xlx_merge_loop.col_assign
 
 <Node id="141" bw="2" op_0_bw="3">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.0_begin:0 %trunc_ln826 = trunc i3 %r_3
+xlx_merge_loop.col_assign_loop.1_begin:0 %trunc_ln826 = trunc i3 %r_3
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln826"/></StgValue>
@@ -2098,7 +2098,7 @@ xlx_merge_loop.col_assign_loop.0_begin:0 %trunc_ln826 = trunc i3 %r_3
 
 <Node id="142" bw="4" op_0_bw="4" op_1_bw="2" op_2_bw="2">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.0_begin:1 %tmp_12 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %trunc_ln826, i2 0
+xlx_merge_loop.col_assign_loop.1_begin:1 %tmp_12 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %trunc_ln826, i2 0
 
 ]]></Node>
 <StgValue><ssdm name="tmp_12"/></StgValue>
@@ -2114,10 +2114,10 @@ xlx_merge_loop.col_assign_loop.0_begin:1 %tmp_12 = bitconcatenate i4 @_ssdm_op_B
 
 <Node id="145" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.0_begin:4 %empty_50 = wait i32 @_ssdm_op_Wait
+xlx_merge_loop.col_assign_loop.1_begin:4 %empty_51 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_50"/></StgValue>
+<StgValue><ssdm name="empty_51"/></StgValue>
 </operation>
 
 <operation id="141" st_id="10" stage="2" lat="2">
@@ -2130,7 +2130,7 @@ xlx_merge_loop.col_assign_loop.0_begin:4 %empty_50 = wait i32 @_ssdm_op_Wait
 
 <Node id="146" bw="0" op_0_bw="0" op_1_bw="2" op_2_bw="32" op_3_bw="32" op_4_bw="4" op_5_bw="32" op_6_bw="32" op_7_bw="64" op_8_bw="64" op_9_bw="0">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.0_begin:5 %call_ln826 = call void @qrf_alt_Pipeline_col_assign_loop, i2 %trunc_ln826, i32 %q_i_re, i32 %q_i_im, i4 %tmp_12, i32 %r_i_re, i32 %r_i_im, i64 %matrixQStrm, i64 %matrixRStrm
+xlx_merge_loop.col_assign_loop.1_begin:5 %call_ln826 = call void @qrf_alt_Pipeline_col_assign_loop, i2 %trunc_ln826, i32 %q_i_re, i32 %q_i_im, i4 %tmp_12, i32 %r_i_re, i32 %r_i_im, i64 %matrixQStrm1, i64 %matrixRStrm
 
 ]]></Node>
 <StgValue><ssdm name="call_ln826"/></StgValue>
@@ -2146,7 +2146,7 @@ xlx_merge_loop.col_assign_loop.0_begin:5 %call_ln826 = call void @qrf_alt_Pipeli
 
 <Node id="147" bw="0" op_0_bw="3" op_1_bw="3" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.0_begin:6 %store_ln826 = store i3 %add_ln826, i3 %r_1
+xlx_merge_loop.col_assign_loop.1_begin:6 %store_ln826 = store i3 %add_ln826, i3 %r_1
 
 ]]></Node>
 <StgValue><ssdm name="store_ln826"/></StgValue>
@@ -2180,7 +2180,7 @@ for.end203:0 %ret_ln844 = ret
 
 <Node id="143" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.0_begin:2 %speclooptripcount_ln826 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4
+xlx_merge_loop.col_assign_loop.1_begin:2 %speclooptripcount_ln826 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4
 
 ]]></Node>
 <StgValue><ssdm name="speclooptripcount_ln826"/></StgValue>
@@ -2195,7 +2195,7 @@ xlx_merge_loop.col_assign_loop.0_begin:2 %speclooptripcount_ln826 = speclooptrip
 
 <Node id="144" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.0_begin:3 %specloopname_ln826 = specloopname void @_ssdm_op_SpecLoopName, void @empty_20
+xlx_merge_loop.col_assign_loop.1_begin:3 %specloopname_ln826 = specloopname void @_ssdm_op_SpecLoopName, void @empty_3
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln826"/></StgValue>
@@ -2210,7 +2210,7 @@ xlx_merge_loop.col_assign_loop.0_begin:3 %specloopname_ln826 = specloopname void
 
 <Node id="146" bw="0" op_0_bw="0" op_1_bw="2" op_2_bw="32" op_3_bw="32" op_4_bw="4" op_5_bw="32" op_6_bw="32" op_7_bw="64" op_8_bw="64" op_9_bw="0">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.0_begin:5 %call_ln826 = call void @qrf_alt_Pipeline_col_assign_loop, i2 %trunc_ln826, i32 %q_i_re, i32 %q_i_im, i4 %tmp_12, i32 %r_i_re, i32 %r_i_im, i64 %matrixQStrm, i64 %matrixRStrm
+xlx_merge_loop.col_assign_loop.1_begin:5 %call_ln826 = call void @qrf_alt_Pipeline_col_assign_loop, i2 %trunc_ln826, i32 %q_i_re, i32 %q_i_im, i4 %tmp_12, i32 %r_i_re, i32 %r_i_im, i64 %matrixQStrm1, i64 %matrixRStrm
 
 ]]></Node>
 <StgValue><ssdm name="call_ln826"/></StgValue>
@@ -2225,7 +2225,7 @@ xlx_merge_loop.col_assign_loop.0_begin:5 %call_ln826 = call void @qrf_alt_Pipeli
 
 <Node id="148" bw="0" op_0_bw="0">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.0_begin:7 %br_ln826 = br void %col_assign_loop
+xlx_merge_loop.col_assign_loop.1_begin:7 %br_ln826 = br void %col_assign_loop
 
 ]]></Node>
 <StgValue><ssdm name="br_ln826"/></StgValue>

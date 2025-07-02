@@ -6197,7 +6197,7 @@ struct top_axil_args{
     int b;
 };
 
-__attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm);
+void top(top_axil_args *args, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm);
 # 2 "top.cpp" 2
 
 # 1 "./welford_covariance.hpp" 1
@@ -55089,7 +55089,7 @@ void qr_iteration(int iters, hls::stream<hls::x_complex<float>> &matrixAStrm, hl
         VITIS_LOOP_204_8: for(int c = 0; c < N; c++){
 #pragma HLS PIPELINE
  hls::x_complex<float> val_eigval = matrixTinStrm.read();
-            hls::x_complex<float> val_eigvec = matrixTinStrm.read();
+            hls::x_complex<float> val_eigvec = matrixUinStrm.read();
 
             matrixEigvecsStrm.write(val_eigvec);
 
@@ -55101,10 +55101,13 @@ void qr_iteration(int iters, hls::stream<hls::x_complex<float>> &matrixAStrm, hl
 }
 # 5 "top.cpp" 2
 
-__attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm){
+__attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args,
+        hls::stream<hls::x_complex<float>> &vectorXStrm,
+        hls::stream<hls::x_complex<float>> &vectorEigvalsStrm,
+        hls::stream<hls::x_complex<float>> &matrixEigvecsStrm){
 #line 1 "directive"
 #pragma HLSDIRECTIVE TOP name=top
-# 6 "top.cpp"
+# 9 "top.cpp"
 
 #pragma HLS INTERFACE mode=s_axilite port=return
 #pragma HLS INTERFACE port=return mode=ap_ctrl_hs
@@ -55120,5 +55123,6 @@ __attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args, hls::stream<
 #pragma HLS STREAM variable = matrixRStrm depth = 16
 
  welford_covariance<N>(num_snapshots, vectorXStrm, matrixRStrm);
-    qr_iteration<N>(eigvec_iters, matrixRStrm, vectorEigvalsStrm);
+
+    qr_iteration<N>(eigvec_iters, matrixRStrm, vectorEigvalsStrm, matrixEigvecsStrm);
 }

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4'
 ================================================================
-* Date:           Wed Jul  2 12:17:31 2025
+* Date:           Wed Jul  2 16:12:48 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -107,7 +107,7 @@
     |ap_sig_allocacmp_indvar_flatten6_load  |   9|          2|    5|         10|
     |c_3_fu_68                              |   9|          2|    3|          6|
     |indvar_flatten6_fu_76                  |   9|          2|    5|         10|
-    |matrixQStrm_blk_n                      |   9|          2|    1|          2|
+    |matrixQStrm2_blk_n                     |   9|          2|    1|          2|
     |r_2_fu_72                              |   9|          2|    3|          6|
     +---------------------------------------+----+-----------+-----+-----------+
     |Total                                  |  63|         14|   19|         38|
@@ -133,51 +133,51 @@
 == Interface
 ================================================================
 * Summary: 
-+----------------------------+-----+-----+------------+-----------------------------------------------------------+--------------+
-|          RTL Ports         | Dir | Bits|  Protocol  |                       Source Object                       |    C Type    |
-+----------------------------+-----+-----+------------+-----------------------------------------------------------+--------------+
-|ap_clk                      |   in|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4|  return value|
-|ap_rst                      |   in|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4|  return value|
-|ap_start                    |   in|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4|  return value|
-|ap_done                     |  out|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4|  return value|
-|ap_idle                     |  out|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4|  return value|
-|ap_ready                    |  out|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4|  return value|
-|matrixQStrm_dout            |   in|   64|     ap_fifo|                                                matrixQStrm|       pointer|
-|matrixQStrm_num_data_valid  |   in|    5|     ap_fifo|                                                matrixQStrm|       pointer|
-|matrixQStrm_fifo_cap        |   in|    5|     ap_fifo|                                                matrixQStrm|       pointer|
-|matrixQStrm_empty_n         |   in|    1|     ap_fifo|                                                matrixQStrm|       pointer|
-|matrixQStrm_read            |  out|    1|     ap_fifo|                                                matrixQStrm|       pointer|
-|B_im_3_address0             |  out|    2|   ap_memory|                                                     B_im_3|         array|
-|B_im_3_ce0                  |  out|    1|   ap_memory|                                                     B_im_3|         array|
-|B_im_3_we0                  |  out|    1|   ap_memory|                                                     B_im_3|         array|
-|B_im_3_d0                   |  out|   32|   ap_memory|                                                     B_im_3|         array|
-|B_im_2_address0             |  out|    2|   ap_memory|                                                     B_im_2|         array|
-|B_im_2_ce0                  |  out|    1|   ap_memory|                                                     B_im_2|         array|
-|B_im_2_we0                  |  out|    1|   ap_memory|                                                     B_im_2|         array|
-|B_im_2_d0                   |  out|   32|   ap_memory|                                                     B_im_2|         array|
-|B_im_1_address0             |  out|    2|   ap_memory|                                                     B_im_1|         array|
-|B_im_1_ce0                  |  out|    1|   ap_memory|                                                     B_im_1|         array|
-|B_im_1_we0                  |  out|    1|   ap_memory|                                                     B_im_1|         array|
-|B_im_1_d0                   |  out|   32|   ap_memory|                                                     B_im_1|         array|
-|B_im_address0               |  out|    2|   ap_memory|                                                       B_im|         array|
-|B_im_ce0                    |  out|    1|   ap_memory|                                                       B_im|         array|
-|B_im_we0                    |  out|    1|   ap_memory|                                                       B_im|         array|
-|B_im_d0                     |  out|   32|   ap_memory|                                                       B_im|         array|
-|B_re_3_address0             |  out|    2|   ap_memory|                                                     B_re_3|         array|
-|B_re_3_ce0                  |  out|    1|   ap_memory|                                                     B_re_3|         array|
-|B_re_3_we0                  |  out|    1|   ap_memory|                                                     B_re_3|         array|
-|B_re_3_d0                   |  out|   32|   ap_memory|                                                     B_re_3|         array|
-|B_re_2_address0             |  out|    2|   ap_memory|                                                     B_re_2|         array|
-|B_re_2_ce0                  |  out|    1|   ap_memory|                                                     B_re_2|         array|
-|B_re_2_we0                  |  out|    1|   ap_memory|                                                     B_re_2|         array|
-|B_re_2_d0                   |  out|   32|   ap_memory|                                                     B_re_2|         array|
-|B_re_1_address0             |  out|    2|   ap_memory|                                                     B_re_1|         array|
-|B_re_1_ce0                  |  out|    1|   ap_memory|                                                     B_re_1|         array|
-|B_re_1_we0                  |  out|    1|   ap_memory|                                                     B_re_1|         array|
-|B_re_1_d0                   |  out|   32|   ap_memory|                                                     B_re_1|         array|
-|B_re_address0               |  out|    2|   ap_memory|                                                       B_re|         array|
-|B_re_ce0                    |  out|    1|   ap_memory|                                                       B_re|         array|
-|B_re_we0                    |  out|    1|   ap_memory|                                                       B_re|         array|
-|B_re_d0                     |  out|   32|   ap_memory|                                                       B_re|         array|
-+----------------------------+-----+-----+------------+-----------------------------------------------------------+--------------+
++-----------------------------+-----+-----+------------+-----------------------------------------------------------+--------------+
+|          RTL Ports          | Dir | Bits|  Protocol  |                       Source Object                       |    C Type    |
++-----------------------------+-----+-----+------------+-----------------------------------------------------------+--------------+
+|ap_clk                       |   in|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4|  return value|
+|ap_rst                       |   in|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4|  return value|
+|ap_start                     |   in|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4|  return value|
+|ap_done                      |  out|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4|  return value|
+|ap_idle                      |  out|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4|  return value|
+|ap_ready                     |  out|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4|  return value|
+|matrixQStrm2_dout            |   in|   64|     ap_fifo|                                               matrixQStrm2|       pointer|
+|matrixQStrm2_num_data_valid  |   in|    5|     ap_fifo|                                               matrixQStrm2|       pointer|
+|matrixQStrm2_fifo_cap        |   in|    5|     ap_fifo|                                               matrixQStrm2|       pointer|
+|matrixQStrm2_empty_n         |   in|    1|     ap_fifo|                                               matrixQStrm2|       pointer|
+|matrixQStrm2_read            |  out|    1|     ap_fifo|                                               matrixQStrm2|       pointer|
+|B_im_3_address0              |  out|    2|   ap_memory|                                                     B_im_3|         array|
+|B_im_3_ce0                   |  out|    1|   ap_memory|                                                     B_im_3|         array|
+|B_im_3_we0                   |  out|    1|   ap_memory|                                                     B_im_3|         array|
+|B_im_3_d0                    |  out|   32|   ap_memory|                                                     B_im_3|         array|
+|B_im_2_address0              |  out|    2|   ap_memory|                                                     B_im_2|         array|
+|B_im_2_ce0                   |  out|    1|   ap_memory|                                                     B_im_2|         array|
+|B_im_2_we0                   |  out|    1|   ap_memory|                                                     B_im_2|         array|
+|B_im_2_d0                    |  out|   32|   ap_memory|                                                     B_im_2|         array|
+|B_im_1_address0              |  out|    2|   ap_memory|                                                     B_im_1|         array|
+|B_im_1_ce0                   |  out|    1|   ap_memory|                                                     B_im_1|         array|
+|B_im_1_we0                   |  out|    1|   ap_memory|                                                     B_im_1|         array|
+|B_im_1_d0                    |  out|   32|   ap_memory|                                                     B_im_1|         array|
+|B_im_address0                |  out|    2|   ap_memory|                                                       B_im|         array|
+|B_im_ce0                     |  out|    1|   ap_memory|                                                       B_im|         array|
+|B_im_we0                     |  out|    1|   ap_memory|                                                       B_im|         array|
+|B_im_d0                      |  out|   32|   ap_memory|                                                       B_im|         array|
+|B_re_3_address0              |  out|    2|   ap_memory|                                                     B_re_3|         array|
+|B_re_3_ce0                   |  out|    1|   ap_memory|                                                     B_re_3|         array|
+|B_re_3_we0                   |  out|    1|   ap_memory|                                                     B_re_3|         array|
+|B_re_3_d0                    |  out|   32|   ap_memory|                                                     B_re_3|         array|
+|B_re_2_address0              |  out|    2|   ap_memory|                                                     B_re_2|         array|
+|B_re_2_ce0                   |  out|    1|   ap_memory|                                                     B_re_2|         array|
+|B_re_2_we0                   |  out|    1|   ap_memory|                                                     B_re_2|         array|
+|B_re_2_d0                    |  out|   32|   ap_memory|                                                     B_re_2|         array|
+|B_re_1_address0              |  out|    2|   ap_memory|                                                     B_re_1|         array|
+|B_re_1_ce0                   |  out|    1|   ap_memory|                                                     B_re_1|         array|
+|B_re_1_we0                   |  out|    1|   ap_memory|                                                     B_re_1|         array|
+|B_re_1_d0                    |  out|   32|   ap_memory|                                                     B_re_1|         array|
+|B_re_address0                |  out|    2|   ap_memory|                                                       B_re|         array|
+|B_re_ce0                     |  out|    1|   ap_memory|                                                       B_re|         array|
+|B_re_we0                     |  out|    1|   ap_memory|                                                       B_re|         array|
+|B_re_d0                      |  out|   32|   ap_memory|                                                       B_re|         array|
++-----------------------------+-----+-----+------------+-----------------------------------------------------------+--------------+
 
