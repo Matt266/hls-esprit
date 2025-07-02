@@ -245,7 +245,7 @@ for.inc110.exitStub:0 %ret_ln0 = ret
 
 <Node id="15" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc107.split:1 %specpipeline_ln30 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_0
+for.inc107.split:1 %specpipeline_ln30 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_8
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln30"/></StgValue>
@@ -275,7 +275,7 @@ for.inc107.split:2 %speclooptripcount_ln29 = speclooptripcount void @_ssdm_op_Sp
 
 <Node id="17" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.inc107.split:3 %specloopname_ln29 = specloopname void @_ssdm_op_SpecLoopName, void @empty_11
+for.inc107.split:3 %specloopname_ln29 = specloopname void @_ssdm_op_SpecLoopName, void @empty_14
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln29"/></StgValue>

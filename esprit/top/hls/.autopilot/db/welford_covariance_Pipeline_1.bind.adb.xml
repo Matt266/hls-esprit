@@ -94,7 +94,7 @@ arrayinit.body:1 %zext_ln6 = zext i2 %arrayinit_curidx_load
 
 <Node id="9" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-arrayinit.body:2 %specpipeline_ln6 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_0
+arrayinit.body:2 %specpipeline_ln6 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_8
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln6"/></StgValue>
@@ -287,7 +287,7 @@ arrayinit.end.exitStub:0 %ret_ln0 = ret
 </dataflow>
 <dataflow id="42" from="StgValue_39" to="specpipeline_ln6" fromId="39" toId="9">
 </dataflow>
-<dataflow id="44" from="empty_0" to="specpipeline_ln6" fromId="43" toId="9">
+<dataflow id="44" from="empty_8" to="specpipeline_ln6" fromId="43" toId="9">
 </dataflow>
 <dataflow id="46" from="_ssdm_op_SpecLoopTripCount" to="speclooptripcount_ln6" fromId="45" toId="10">
 </dataflow>

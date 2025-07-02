@@ -39,12 +39,58 @@ set ModuleHierarchy {[{
 				"SubLoops" : [
 				{"Name" : "update_mean","ID" : "23","Type" : "pipeline"},]},]},]},
 	{"Name" : "qr_iteration_U0","ID" : "24","Type" : "sequential",
-		"SubLoops" : [
-		{"Name" : "VITIS_LOOP_24_1_VITIS_LOOP_25_2","ID" : "25","Type" : "pipeline",
 		"SubInsts" : [
-		{"Name" : "grp_GetMatrixElement_NoTranspose_4_4_x_complex_float_s_fu_3395","ID" : "26","Type" : "pipeline"},
-		{"Name" : "grp_operator_mul_fu_3411","ID" : "27","Type" : "pipeline"},
-		{"Name" : "grp_operator_mul_fu_3419","ID" : "28","Type" : "pipeline"},
-		{"Name" : "grp_operator_add_fu_3427","ID" : "29","Type" : "pipeline"},
-		{"Name" : "grp_operator_add_fu_3435","ID" : "30","Type" : "pipeline"},]},]},]
+		{"Name" : "grp_qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2_fu_72","ID" : "25","Type" : "sequential",
+			"SubLoops" : [
+			{"Name" : "VITIS_LOOP_71_1_VITIS_LOOP_72_2","ID" : "26","Type" : "pipeline"},]},
+		{"Name" : "grp_qr_iteration_Pipeline_VITIS_LOOP_89_5_VITIS_LOOP_90_6_fu_93","ID" : "27","Type" : "sequential",
+			"SubLoops" : [
+			{"Name" : "VITIS_LOOP_89_5_VITIS_LOOP_90_6","ID" : "28","Type" : "pipeline"},]},],
+		"SubLoops" : [
+		{"Name" : "iteration_loop","ID" : "29","Type" : "no",
+		"SubInsts" : [
+		{"Name" : "grp_qr_single_iteration_fu_79","ID" : "30","Type" : "dataflow",
+				"SubInsts" : [
+				{"Name" : "qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_U0","ID" : "31","Type" : "sequential",
+					"SubInsts" : [
+					{"Name" : "grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s_fu_26","ID" : "32","Type" : "sequential",
+						"SubLoops" : [
+						{"Name" : "row_copy","ID" : "33","Type" : "no",
+						"SubInsts" : [
+						{"Name" : "grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232","ID" : "34","Type" : "sequential",
+								"SubLoops" : [
+								{"Name" : "col_copy_q_i","ID" : "35","Type" : "pipeline"},]},]},
+						{"Name" : "px","ID" : "36","Type" : "no",
+						"SubInsts" : [
+						{"Name" : "grp_qrf_alt_Pipeline_calc_rotations_fu_245","ID" : "37","Type" : "sequential",
+								"SubLoops" : [
+								{"Name" : "calc_rotations","ID" : "38","Type" : "pipeline"},]},],
+						"SubLoops" : [
+						{"Name" : "rotate","ID" : "39","Type" : "no",
+							"SubInsts" : [
+							{"Name" : "grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_update_q_fu_268","ID" : "40","Type" : "sequential",
+									"SubLoops" : [
+									{"Name" : "update_r","ID" : "41","Type" : "pipeline"},]},]},]},
+						{"Name" : "row_assign_loop","ID" : "42","Type" : "no",
+						"SubInsts" : [
+						{"Name" : "grp_qrf_alt_Pipeline_col_assign_loop_fu_290","ID" : "43","Type" : "sequential",
+								"SubLoops" : [
+								{"Name" : "col_assign_loop","ID" : "44","Type" : "pipeline"},]},]},]},]},
+				{"Name" : "matrixMultiply_U0","ID" : "45","Type" : "sequential",
+					"SubInsts" : [
+					{"Name" : "grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100","ID" : "46","Type" : "sequential",
+						"SubLoops" : [
+						{"Name" : "VITIS_LOOP_659_1_VITIS_LOOP_660_2","ID" : "47","Type" : "pipeline"},]},
+					{"Name" : "grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122","ID" : "48","Type" : "sequential",
+						"SubLoops" : [
+						{"Name" : "VITIS_LOOP_665_3_VITIS_LOOP_666_4","ID" : "49","Type" : "pipeline"},]},
+					{"Name" : "grp_matrixMultiplyAddTree_fu_136","ID" : "50","Type" : "sequential",
+						"SubLoops" : [
+						{"Name" : "a_row_loop_b_col_loop","ID" : "51","Type" : "pipeline"},]},
+					{"Name" : "grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158","ID" : "52","Type" : "sequential",
+						"SubLoops" : [
+						{"Name" : "VITIS_LOOP_673_5_VITIS_LOOP_674_6","ID" : "53","Type" : "pipeline"},]},]},]},
+		{"Name" : "grp_qr_iteration_Pipeline_VITIS_LOOP_81_3_VITIS_LOOP_82_4_fu_100","ID" : "54","Type" : "sequential",
+				"SubLoops" : [
+				{"Name" : "VITIS_LOOP_81_3_VITIS_LOOP_82_4","ID" : "55","Type" : "pipeline"},]},]},]},]
 }]}

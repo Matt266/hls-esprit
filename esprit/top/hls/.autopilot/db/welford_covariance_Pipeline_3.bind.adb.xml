@@ -154,7 +154,7 @@ arrayinit.body15:4 %R_im_addr = getelementptr i32 %R_im, i64 0, i64 %zext_ln7
 
 <Node id="14" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-arrayinit.body15:5 %specpipeline_ln7 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_0
+arrayinit.body15:5 %specpipeline_ln7 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_8
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln7"/></StgValue>
@@ -342,7 +342,7 @@ arrayinit.end20.exitStub:0 %ret_ln0 = ret
 </dataflow>
 <dataflow id="59" from="StgValue_56" to="specpipeline_ln7" fromId="56" toId="13">
 </dataflow>
-<dataflow id="61" from="empty_0" to="specpipeline_ln7" fromId="60" toId="13">
+<dataflow id="61" from="empty_8" to="specpipeline_ln7" fromId="60" toId="13">
 </dataflow>
 <dataflow id="63" from="_ssdm_op_SpecLoopTripCount" to="speclooptripcount_ln7" fromId="62" toId="14">
 </dataflow>

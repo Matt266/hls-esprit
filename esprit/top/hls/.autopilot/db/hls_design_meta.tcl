@@ -1,2 +1,2 @@
-set design_latency 41236
-set design_II 41223
+set design_latency -1
+set design_II -1

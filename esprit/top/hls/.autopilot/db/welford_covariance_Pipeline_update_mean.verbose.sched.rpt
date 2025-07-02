@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_Pipeline_update_mean'
 ================================================================
-* Date:           Thu Jun 26 20:14:14 2025
+* Date:           Wed Jul  2 09:31:53 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -101,9 +101,9 @@ ST_1 : Operation 17 [1/1] (0.42ns)   --->   "%store_ln29 = store i3 %add_ln29, i
 ST_1 : Operation 28 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 28 'ret' 'ret_ln0' <Predicate = (icmp_ln29)> <Delay = 0.42>
 
 State 2 <SV = 1> <Delay = 1.35>
-ST_2 : Operation 18 [1/1] (0.00ns)   --->   "%specpipeline_ln30 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_0" [welford_covariance.cpp:30]   --->   Operation 18 'specpipeline' 'specpipeline_ln30' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 18 [1/1] (0.00ns)   --->   "%specpipeline_ln30 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_8" [welford_covariance.cpp:30]   --->   Operation 18 'specpipeline' 'specpipeline_ln30' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 19 [1/1] (0.00ns)   --->   "%speclooptripcount_ln29 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4" [welford_covariance.cpp:29]   --->   Operation 19 'speclooptripcount' 'speclooptripcount_ln29' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 20 [1/1] (0.00ns)   --->   "%specloopname_ln29 = specloopname void @_ssdm_op_SpecLoopName, void @empty_11" [welford_covariance.cpp:29]   --->   Operation 20 'specloopname' 'specloopname_ln29' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 20 [1/1] (0.00ns)   --->   "%specloopname_ln29 = specloopname void @_ssdm_op_SpecLoopName, void @empty_14" [welford_covariance.cpp:29]   --->   Operation 20 'specloopname' 'specloopname_ln29' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 21 [1/1] (0.00ns)   --->   "%mean_re_addr = getelementptr i32 %mean_re, i64 0, i64 %zext_ln29" [welford_covariance.cpp:31]   --->   Operation 21 'getelementptr' 'mean_re_addr' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 22 [1/1] (0.00ns)   --->   "%mean_im_addr = getelementptr i32 %mean_im, i64 0, i64 %zext_ln29" [welford_covariance.cpp:31]   --->   Operation 22 'getelementptr' 'mean_im_addr' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 23 [1/2] (0.67ns)   --->   "%mean_next_re_load = load i2 %mean_next_re_addr" [welford_covariance.cpp:31]   --->   Operation 23 'load' 'mean_next_re_load' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>

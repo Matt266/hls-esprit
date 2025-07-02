@@ -247,9 +247,8 @@ static AESL_RUNTIME_BC __xlx_vectorXStrm_V_size_Reader("../tv/stream_size/stream
 unsigned int ap_apatb_vectorEigvalsStrm_cap_bc;
 static AESL_RUNTIME_BC __xlx_vectorEigvalsStrm_V_size_Reader("../tv/stream_size/stream_size_out_vectorEigvalsStrm.dat");
 using hls::sim::Byte;
-struct __cosim_s8__ { char data[8]; };
-extern "C" void top(volatile void *, long long*, long long*);
-extern "C" void apatb_top_hw(volatile void * __xlx_apatb_param_args, volatile void * __xlx_apatb_param_vectorXStrm, volatile void * __xlx_apatb_param_vectorEigvalsStrm) {
+extern "C" void top(volatile void *, volatile void *, long long*, long long*);
+extern "C" void apatb_top_hw(volatile void * __xlx_apatb_param_args_a, volatile void * __xlx_apatb_param_args_b, volatile void * __xlx_apatb_param_vectorXStrm, volatile void * __xlx_apatb_param_vectorEigvalsStrm) {
 using hls::sim::createStream;
 auto* svectorXStrm = createStream((hls::stream<long long>*)__xlx_apatb_param_vectorXStrm);
   //Create input buffer for vectorEigvalsStrm
@@ -257,7 +256,7 @@ auto* svectorXStrm = createStream((hls::stream<long long>*)__xlx_apatb_param_vec
   long long* __xlx_vectorEigvalsStrm_input_buffer= new long long[ap_apatb_vectorEigvalsStrm_cap_bc];
 auto* svectorEigvalsStrm = createStream((hls::stream<long long>*)__xlx_apatb_param_vectorEigvalsStrm);
   // DUT call
-  top(__xlx_apatb_param_args, svectorXStrm->data<long long>(), svectorEigvalsStrm->data<long long>());
+  top(__xlx_apatb_param_args_a, __xlx_apatb_param_args_b, svectorXStrm->data<long long>(), svectorEigvalsStrm->data<long long>());
 svectorXStrm->transfer((hls::stream<long long>*)__xlx_apatb_param_vectorXStrm);
 svectorEigvalsStrm->transfer((hls::stream<long long>*)__xlx_apatb_param_vectorEigvalsStrm);
 }

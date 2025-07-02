@@ -6,169 +6,157 @@
 +---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
 | Phase         | Step                        | Instructions | Description                                                                            |
 +---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
-| Compile/Link  |                             | 18,315       | After all functions are compiled and linked into a single design                       |
+| Compile/Link  |                             | 18,356       | After all functions are compiled and linked into a single design                       |
 |               |                             |              |                                                                                        |
 | Unroll/Inline |                             |              | After user unroll and inline pragmas are applied                                       |
-|               | (1) unroll                  | 48,170       | user unroll pragmas are applied                                                        |
-|               | (2) simplification          | 34,600       | simplification of applied user unroll pragmas                                          |
-|               | (3) inline                  | 38,134       | user inline pragmas are applied                                                        |
-|               | (4) simplification          | 12,497       | simplification of applied user inline pragmas                                          |
+|               | (1) unroll                  |  4,192       | user unroll pragmas are applied                                                        |
+|               | (2) simplification          |  3,247       | simplification of applied user unroll pragmas                                          |
+|               | (3) inline                  |  3,404       | user inline pragmas are applied                                                        |
+|               | (4) simplification          |  1,153       | simplification of applied user inline pragmas                                          |
 |               |                             |              |                                                                                        |
 | Array/Struct  |                             |              | After user array partition and struct aggregate/disaggregate pragmas are applied       |
-|               | (1) array partition         | 12,519       | user array partition pragmas are applied                                               |
-|               | (2) simplification          | 12,499       | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
-|               | (3) aggregate/disaggregate  | 12,674       | user struct aggregate/disaggregate pragmas are applied                                 |
-|               | (4) array reshape           | 14,079       | apply array reshape pragmas                                                            |
-|               | (5) access patterns         | 14,079       | array access pattern optmizations                                                      |
+|               | (1) array partition         |  1,352       | user array partition pragmas are applied                                               |
+|               | (2) simplification          |  1,270       | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
+|               | (3) aggregate/disaggregate  |  1,296       | user struct aggregate/disaggregate pragmas are applied                                 |
+|               | (4) array reshape           |  1,424       | apply array reshape pragmas                                                            |
+|               | (5) access patterns         |  1,425       | array access pattern optmizations                                                      |
 |               |                             |              |                                                                                        |
 | Performance   |                             |              | After transformations are applied to meet performance pragma targets                   |
-|               | (1) loop simplification     | 13,369       | loop and instruction simplification                                                    |
-|               | (2) parallelization         | 11,294       | loops are unrolled or pipelined to meet performance targets                            |
-|               | (3) array partition         |  9,958       | arrays are partitioned to meet performance targets                                     |
-|               | (4) simplification          |  9,954       | simplification of design after performance transformations                             |
+|               | (1) loop simplification     |  1,395       | loop and instruction simplification                                                    |
+|               | (2) parallelization         |  1,334       | loops are unrolled or pipelined to meet performance targets                            |
+|               | (3) array partition         |  1,215       | arrays are partitioned to meet performance targets                                     |
+|               | (4) simplification          |  1,209       | simplification of design after performance transformations                             |
 |               |                             |              |                                                                                        |
 | HW Transforms |                             |              | After hardware transfomations                                                          |
-|               | (1) lowering                | 10,123       | initial conversion to HW specific instructions                                         |
-|               | (2) optimizations           |  8,978       | high level synthesis optimizations                                                     |
+|               | (1) lowering                |  1,252       | initial conversion to HW specific instructions                                         |
+|               | (2) optimizations           |  1,317       | high level synthesis optimizations                                                     |
 +---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
 
 * Instructions per Function for each Compilation Phase
-+-----------------------------------------+--------------------------+------------------+-------------------+-------------------+-------------------+-------------------+
-| Function                                | Location                 | Compile/Link     | Unroll/Inline     | Array/Struct      | Performance       | HW Transforms     |
-+-----------------------------------------+--------------------------+------------------+-------------------+-------------------+-------------------+-------------------+
-| + top                                   | top.cpp:6                | 18,315           | 12,497            | 14,079            | 9,954             | 8,978             |
-|  + welford_covariance                   | welford_covariance.cpp:5 |   659            |   213             |   230             |  230              |  253              |
-|     x_complex                           | hls_x_complex.h:50       |    24 (4 calls)  |                   |                   |                   |                   |
-|   + operator-                           | hls_x_complex.h:244      |   111 (3 calls)  |                   |                   |                   |                   |
-|    + operator-=                         | hls_x_complex.h:220      |    99 (3 calls)  |                   |                   |                   |                   |
-|       real                              | hls_x_complex.h:65       |     6 (3 calls)  |                   |                   |                   |                   |
-|       imag                              | hls_x_complex.h:70       |     6 (3 calls)  |                   |                   |                   |                   |
-|   + operator/                           | hls_x_complex.h:155      |    48 (2 calls)  |                   |                   |                   |                   |
-|      operator/=                         | hls_x_complex.h:131      |    40 (2 calls)  |                   |                   |                   |                   |
-|   + operator+                           | hls_x_complex.h:201      |    88 (2 calls)  |                   |                   |                   |                   |
-|    + operator+=                         | hls_x_complex.h:177      |    70 (2 calls)  |                   |                   |                   |                   |
-|       real                              | hls_x_complex.h:65       |     4 (2 calls)  |                   |                   |                   |                   |
-|       imag                              | hls_x_complex.h:70       |     4 (2 calls)  |                   |                   |                   |                   |
-|   + x_conj<float>                       | hls_x_complex.h:343      |    19            |                   |                   |                   |                   |
-|      imag                               | hls_x_complex.h:70       |     2            |                   |                   |                   |                   |
-|      imag                               | hls_x_complex.h:72       |     4            |                   |                   |                   |                   |
-|   + operator*                           | hls_x_complex.h:119      |    76            |                   |                   |                   |                   |
-|    + operator*=                         | hls_x_complex.h:96       |    72            |                   |                   |                   |                   |
-|       real                              | hls_x_complex.h:65       |     4 (2 calls)  |                   |                   |                   |                   |
-|       imag                              | hls_x_complex.h:70       |     4 (2 calls)  |                   |                   |                   |                   |
-|       x_complex                         | hls_x_complex.h:48       |     7            |                   |                   |                   |                   |
-|  + qr_iteration                         | qr_iteration.cpp:15      | 17,634           | 12,269            | 13,840            | 9,715             | 8,705             |
-|   + qrf<false, 4, 4, hls::x_comp...     | qrf.hpp:867              | 17,116           |                   |                   |                   |                   |
-|    + qrf_alt<false, 4, 4, my_qrf_...    | qrf.hpp:702              | 17,114           |                   |                   |                   |                   |
-|       qrf_alt_config                    | qrf.hpp:488              |   263            |                   |                   |                   |                   |
-|       x_complex                         | hls_x_complex.h:50       |     6            |                   |                   |                   |                   |
-|     + operator=                         | hls_x_complex.h:75       |    44 (2 calls)  |                   |                   |                   |                   |
-|        x_complex                        | hls_x_complex.h:48       |    14 (2 calls)  |                   |                   |                   |                   |
-|     + qrf_givens<float>                 | qrf.hpp:353              | 15,218           |                   |                   |                   |                   |
-|        x_complex                        | hls_x_complex.h:50       |     6            |                   |                   |                   |                   |
-|      + qrf_magnitude<float>             | qrf.hpp:187              | 7,834 (2 calls)  |                   |                   |                   |                   |
-|         real                            | hls_x_complex.h:65       |     8 (4 calls)  |                   |                   |                   |                   |
-|       + abs                             | absfloat.cpp:6           | 7,688 (8 calls)  |                   |                   |                   |                   |
-|        + generic_fabs<float>            | hls_fabs.h:12            | 7,672 (8 calls)  |                   |                   |                   |                   |
-|         + generic_copysign<float>       | hls_copysign.h:10        | 7,656 (8 calls)  |                   |                   |                   |                   |
-|            fp_struct                    | x_hls_utils.h:283        | 5,088 (16 calls) |                   |                   |                   |                   |
-|          + to_ieee                      | x_hls_utils.h:346        | 2,424 (8 calls)  |                   |                   |                   |                   |
-|           + to_float                    | x_hls_utils.h:322        | 2,408 (8 calls)  |                   |                   |                   |                   |
-|              data                       | x_hls_utils.h:309        | 2,232 (8 calls)  |                   |                   |                   |                   |
-|         imag                            | hls_x_complex.h:70       |     8 (4 calls)  |                   |                   |                   |                   |
-|         x_sqrt                          | x_matrix_utils.hpp:80    |     4 (2 calls)  |                   |                   |                   |                   |
-|        real                             | hls_x_complex.h:65       |    12 (6 calls)  |                   |                   |                   |                   |
-|      + abs                              | absfloat.cpp:6           | 5,766 (6 calls)  |                   |                   |                   |                   |
-|       + generic_fabs<float>             | hls_fabs.h:12            | 5,754 (6 calls)  |                   |                   |                   |                   |
-|        + generic_copysign<float>        | hls_copysign.h:10        | 5,742 (6 calls)  |                   |                   |                   |                   |
-|           fp_struct                     | x_hls_utils.h:283        | 3,816 (12 calls) |                   |                   |                   |                   |
-|         + to_ieee                       | x_hls_utils.h:346        | 1,818 (6 calls)  |                   |                   |                   |                   |
-|          + to_float                     | x_hls_utils.h:322        | 1,806 (6 calls)  |                   |                   |                   |                   |
-|             data                        | x_hls_utils.h:309        | 1,674 (6 calls)  |                   |                   |                   |                   |
-|        is_zero<float>                   | qrf.hpp:102              |   140 (4 calls)  |                   |                   |                   |                   |
-|        imag                             | hls_x_complex.h:70       |     6 (3 calls)  |                   |                   |                   |                   |
-|      + x_copysign                       | x_matrix_utils.hpp:92    |   961            |                   |                   |                   |                   |
-|       + copysignf                       | copysignfloat.cpp:6      |   959            |                   |                   |                   |                   |
-|        + generic_copysign<float>        | hls_copysign.h:10        |   957            |                   |                   |                   |                   |
-|           fp_struct                     | x_hls_utils.h:283        |   636 (2 calls)  |                   |                   |                   |                   |
-|         + to_ieee                       | x_hls_utils.h:346        |   303            |                   |                   |                   |                   |
-|          + to_float                     | x_hls_utils.h:322        |   301            |                   |                   |                   |                   |
-|             data                        | x_hls_utils.h:309        |   279            |                   |                   |                   |                   |
-|      + operator=                        | hls_x_complex.h:75       |   132 (6 calls)  |                   |                   |                   |                   |
-|         x_complex                       | hls_x_complex.h:48       |    42 (6 calls)  |                   |                   |                   |                   |
-|      + operator/                        | hls_x_complex.h:155      |    72 (3 calls)  |                   |                   |                   |                   |
-|         operator/=                      | hls_x_complex.h:131      |    60 (3 calls)  |                   |                   |                   |                   |
-|      + x_conj<float>                    | hls_x_complex.h:351      |    84 (3 calls)  |                   |                   |                   |                   |
-|       + x_conj<float>                   | hls_x_complex.h:343      |    57 (3 calls)  |                   |                   |                   |                   |
-|          imag                           | hls_x_complex.h:70       |     6 (3 calls)  |                   |                   |                   |                   |
-|          imag                           | hls_x_complex.h:72       |    12 (3 calls)  |                   |                   |                   |                   |
-|      + operator-                        | hls_x_complex.h:258      |    35            |                   |                   |                   |                   |
-|         real                            | hls_x_complex.h:65       |     2            |                   |                   |                   |                   |
-|         real                            | hls_x_complex.h:67       |     4            |                   |                   |                   |                   |
-|         imag                            | hls_x_complex.h:70       |     2            |                   |                   |                   |                   |
-|         imag                            | hls_x_complex.h:72       |     4            |                   |                   |                   |                   |
-|     + qrf_mm_or_mag<hls::x_complex...   | qrf.hpp:140              |   568            |                   |                   |                   |                   |
-|      + qrf_vm<hls::x_complex<float>...  | qrf.hpp:124              |   412 (2 calls)  |                   |                   |                   |                   |
-|       + operator*                       | hls_x_complex.h:119      |   304 (4 calls)  |                   |                   |                   |                   |
-|        + operator*=                     | hls_x_complex.h:96       |   288 (4 calls)  |                   |                   |                   |                   |
-|           real                          | hls_x_complex.h:65       |    16 (8 calls)  |                   |                   |                   |                   |
-|           imag                          | hls_x_complex.h:70       |    16 (8 calls)  |                   |                   |                   |                   |
-|           x_complex                     | hls_x_complex.h:48       |    28 (4 calls)  |                   |                   |                   |                   |
-|       + operator+                       | hls_x_complex.h:201      |    88 (2 calls)  |                   |                   |                   |                   |
-|        + operator+=                     | hls_x_complex.h:177      |    70 (2 calls)  |                   |                   |                   |                   |
-|           real                          | hls_x_complex.h:65       |     4 (2 calls)  |                   |                   |                   |                   |
-|           imag                          | hls_x_complex.h:70       |     4 (2 calls)  |                   |                   |                   |                   |
-|      + x_real<float>                    | hls_x_complex.h:363      |    10 (2 calls)  |                   |                   |                   |                   |
-|         real                            | hls_x_complex.h:64       |     6 (2 calls)  |                   |                   |                   |                   |
-|      + operator=                        | hls_x_complex.h:75       |    66 (3 calls)  |                   |                   |                   |                   |
-|         x_complex                       | hls_x_complex.h:48       |    21 (3 calls)  |                   |                   |                   |                   |
-|     + qrf_mm<hls::x_complex<float>...   | qrf.hpp:130              |   461            |                   |                   |                   |                   |
-|      + qrf_vm<hls::x_complex<float>...  | qrf.hpp:124              |   412 (2 calls)  |                   |                   |                   |                   |
-|       + operator*                       | hls_x_complex.h:119      |   304 (4 calls)  |                   |                   |                   |                   |
-|        + operator*=                     | hls_x_complex.h:96       |   288 (4 calls)  |                   |                   |                   |                   |
-|           real                          | hls_x_complex.h:65       |    16 (8 calls)  |                   |                   |                   |                   |
-|           imag                          | hls_x_complex.h:70       |    16 (8 calls)  |                   |                   |                   |                   |
-|           x_complex                     | hls_x_complex.h:48       |    28 (4 calls)  |                   |                   |                   |                   |
-|       + operator+                       | hls_x_complex.h:201      |    88 (2 calls)  |                   |                   |                   |                   |
-|        + operator+=                     | hls_x_complex.h:177      |    70 (2 calls)  |                   |                   |                   |                   |
-|           real                          | hls_x_complex.h:65       |     4 (2 calls)  |                   |                   |                   |                   |
-|           imag                          | hls_x_complex.h:70       |     4 (2 calls)  |                   |                   |                   |                   |
-|     + x_conj<float>                     | hls_x_complex.h:351      |    28            |                   |                   |                   |                   |
-|      + x_conj<float>                    | hls_x_complex.h:343      |    19            |                   |                   |                   |                   |
-|         imag                            | hls_x_complex.h:70       |     2            |                   |                   |                   |                   |
-|         imag                            | hls_x_complex.h:72       |     4            |                   |                   |                   |                   |
-|   + matrixMultiply<xf::solver::N...     | matrix_multiply.hpp:652  |   409            | 5,028             | 5,471             |                   |                   |
-|    + matrixMultiplyTop<xf::solver...    | matrix_multiply.hpp:543  |   308            |                   |                   |                   |                   |
-|     + matrixMultiplyAlt2<xf::solve...   | matrix_multiply.hpp:345  |   306            |                   |                   |                   |                   |
-|      + GetMatrixElement<xf::solver:...  | x_matrix_utils.hpp:68    |    18 (2 calls)  |                   |                   |                   |                   |
-|         GetElement<4, 4, hls::x_comp... | x_matrix_utils.hpp:42    |    14 (2 calls)  |                   |                   |                   |                   |
-|      + operator*                        | hls_x_complex.h:119      |    76            |                   |                   |                   |                   |
-|       + operator*=                      | hls_x_complex.h:96       |    72            |                   |                   |                   |                   |
-|          real                           | hls_x_complex.h:65       |     4 (2 calls)  |                   |                   |                   |                   |
-|          imag                           | hls_x_complex.h:70       |     4 (2 calls)  |                   |                   |                   |                   |
-|          x_complex                      | hls_x_complex.h:48       |     7            |                   |                   |                   |                   |
-|      + operator+                        | hls_x_complex.h:201      |    88 (2 calls)  |                   |                   |                   |                   |
-|       + operator+=                      | hls_x_complex.h:177      |    70 (2 calls)  |                   |                   |                   |                   |
-|          real                           | hls_x_complex.h:65       |     4 (2 calls)  |                   |                   |                   |                   |
-|          imag                           | hls_x_complex.h:70       |     4 (2 calls)  |                   |                   |                   |                   |
-|    + matrixMultiplyAlt2<xf::solve...    | matrix_multiply.hpp:345  |                  | 4,671             | 4,671             |                   |                   |
-|       GetMatrixElement<xf::solver:...   | x_matrix_utils.hpp:68    |                  | 1,152 (128 calls) | 1,152 (128 calls) |                   |                   |
-|       operator*                         | hls_x_complex.h:119      |                  |   832 (64 calls)  |   832 (64 calls)  |                   |                   |
-|       operator+                         | hls_x_complex.h:201      |                  |   432 (48 calls)  |   432 (48 calls)  |                   |                   |
-|   + qrf_alt<false, 4, 4, my_qrf_...     | qrf.hpp:702              |                  | 7,194             | 8,325             |                   |                   |
-|    + qrf_givens<float>                  | qrf.hpp:353              |                  | 1,211 (7 calls)   | 1,211 (7 calls)   |                   |                   |
-|       abs                               | absfloat.cpp:6           |                  |   280 (35 calls)  |   280 (35 calls)  |                   |                   |
-|    + qrf_mm_or_mag<hls::x_complex...    | qrf.hpp:140              |                  | 2,660 (28 calls)  | 2,660 (28 calls)  |                   |                   |
-|       qrf_vm<hls::x_complex<float>...   | qrf.hpp:124              |                  |   952 (56 calls)  |   952 (56 calls)  |                   |                   |
-|    + qrf_mm<hls::x_complex<float>...    | qrf.hpp:130              |                  | 1,932 (28 calls)  | 1,932 (28 calls)  |                   |                   |
-|       qrf_vm<hls::x_complex<float>...   | qrf.hpp:124              |                  |   952 (56 calls)  |   952 (56 calls)  |                   |                   |
-|      x_conj<float>                      | hls_x_complex.h:351      |                  |    96 (16 calls)  |    96 (16 calls)  |                   |                   |
-|     abs                                 | absfloat.cpp:6           |                  |                   |                   |  216 (27 calls)   |  216 (27 calls)   |
-|     x_conj<float>                       | hls_x_complex.h:351      |                  |                   |                   |   64 (16 calls)   |   64 (16 calls)   |
-|     GetMatrixElement<xf::solver:...     | x_matrix_utils.hpp:68    |                  |                   |                   | 1,152 (128 calls) | 1,152 (128 calls) |
-|     operator*                           | hls_x_complex.h:119      |                  |                   |                   |  576 (64 calls)   |  576 (64 calls)   |
-|     operator+                           | hls_x_complex.h:201      |                  |                   |                   |  240 (48 calls)   |  240 (48 calls)   |
-+-----------------------------------------+--------------------------+------------------+-------------------+-------------------+-------------------+-------------------+
++------------------------------------------+--------------------------+------------------+----------------+----------------+----------------+----------------+
+| Function                                 | Location                 | Compile/Link     | Unroll/Inline  | Array/Struct   | Performance    | HW Transforms  |
++------------------------------------------+--------------------------+------------------+----------------+----------------+----------------+----------------+
+| + top                                    | top.cpp:6                | 18,356           | 1,153          | 1,425          | 1,209          | 1,317          |
+|  + welford_covariance                    | welford_covariance.cpp:5 |   659            |  213           |  230           |  230           |  253           |
+|     x_complex                            | hls_x_complex.h:50       |    24 (4 calls)  |                |                |                |                |
+|   + operator-                            | hls_x_complex.h:244      |   111 (3 calls)  |                |                |                |                |
+|    + operator-=                          | hls_x_complex.h:220      |    99 (3 calls)  |                |                |                |                |
+|       real                               | hls_x_complex.h:65       |     6 (3 calls)  |                |                |                |                |
+|       imag                               | hls_x_complex.h:70       |     6 (3 calls)  |                |                |                |                |
+|   + operator/                            | hls_x_complex.h:155      |    48 (2 calls)  |                |                |                |                |
+|      operator/=                          | hls_x_complex.h:131      |    40 (2 calls)  |                |                |                |                |
+|   + operator+                            | hls_x_complex.h:201      |    88 (2 calls)  |                |                |                |                |
+|    + operator+=                          | hls_x_complex.h:177      |    70 (2 calls)  |                |                |                |                |
+|       real                               | hls_x_complex.h:65       |     4 (2 calls)  |                |                |                |                |
+|       imag                               | hls_x_complex.h:70       |     4 (2 calls)  |                |                |                |                |
+|   + x_conj<float>                        | hls_x_complex.h:343      |    19            |                |                |                |                |
+|      imag                                | hls_x_complex.h:70       |     2            |                |                |                |                |
+|      imag                                | hls_x_complex.h:72       |     4            |                |                |                |                |
+|   + operator*                            | hls_x_complex.h:119      |    76            |                |                |                |                |
+|    + operator*=                          | hls_x_complex.h:96       |    72            |                |                |                |                |
+|       real                               | hls_x_complex.h:65       |     4 (2 calls)  |                |                |                |                |
+|       imag                               | hls_x_complex.h:70       |     4 (2 calls)  |                |                |                |                |
+|       x_complex                          | hls_x_complex.h:48       |     7            |                |                |                |                |
+|  + qr_iteration                          | qr_iteration.cpp:63      | 17,671           |  924           | 1,185          |  966           | 1,038          |
+|   + qr_single_iteration                  | qr_iteration.cpp:38      | 17,536           |  868           | 1,133          |  914           |  949           |
+|    + qrf<false, 4, 4, hls::x_comp...     | qrf.hpp:867              | 17,116           |  618           |  770           |  631           |  634           |
+|     + qrf_alt<false, 4, 4, my_qrf_...    | qrf.hpp:702              | 17,114           |  616           |  768           |  629           |  632           |
+|        qrf_alt_config                    | qrf.hpp:488              |   263            |                |                |                |                |
+|        x_complex                         | hls_x_complex.h:50       |     6            |                |                |                |                |
+|      + operator=                         | hls_x_complex.h:75       |    44 (2 calls)  |                |                |                |                |
+|         x_complex                        | hls_x_complex.h:48       |    14 (2 calls)  |                |                |                |                |
+|      + qrf_givens<float>                 | qrf.hpp:353              | 15,218           |  173           |  173           |                |                |
+|         x_complex                        | hls_x_complex.h:50       |     6            |                |                |                |                |
+|       + qrf_magnitude<float>             | qrf.hpp:187              | 7,834 (2 calls)  |                |                |                |                |
+|          real                            | hls_x_complex.h:65       |     8 (4 calls)  |                |                |                |                |
+|        + abs                             | absfloat.cpp:6           | 7,688 (8 calls)  |                |                |                |                |
+|         + generic_fabs<float>            | hls_fabs.h:12            | 7,672 (8 calls)  |                |                |                |                |
+|          + generic_copysign<float>       | hls_copysign.h:10        | 7,656 (8 calls)  |                |                |                |                |
+|             fp_struct                    | x_hls_utils.h:283        | 5,088 (16 calls) |                |                |                |                |
+|           + to_ieee                      | x_hls_utils.h:346        | 2,424 (8 calls)  |                |                |                |                |
+|            + to_float                    | x_hls_utils.h:322        | 2,408 (8 calls)  |                |                |                |                |
+|               data                       | x_hls_utils.h:309        | 2,232 (8 calls)  |                |                |                |                |
+|          imag                            | hls_x_complex.h:70       |     8 (4 calls)  |                |                |                |                |
+|          x_sqrt                          | x_matrix_utils.hpp:80    |     4 (2 calls)  |                |                |                |                |
+|         real                             | hls_x_complex.h:65       |    12 (6 calls)  |                |                |                |                |
+|       + abs                              | absfloat.cpp:6           | 5,766 (6 calls)  |   40 (5 calls) |   40 (5 calls) |                |                |
+|        + generic_fabs<float>             | hls_fabs.h:12            | 5,754 (6 calls)  |                |                |                |                |
+|         + generic_copysign<float>        | hls_copysign.h:10        | 5,742 (6 calls)  |                |                |                |                |
+|            fp_struct                     | x_hls_utils.h:283        | 3,816 (12 calls) |                |                |                |                |
+|          + to_ieee                       | x_hls_utils.h:346        | 1,818 (6 calls)  |                |                |                |                |
+|           + to_float                     | x_hls_utils.h:322        | 1,806 (6 calls)  |                |                |                |                |
+|              data                        | x_hls_utils.h:309        | 1,674 (6 calls)  |                |                |                |                |
+|         is_zero<float>                   | qrf.hpp:102              |   140 (4 calls)  |                |                |                |                |
+|         imag                             | hls_x_complex.h:70       |     6 (3 calls)  |                |                |                |                |
+|       + x_copysign                       | x_matrix_utils.hpp:92    |   961            |                |                |                |                |
+|        + copysignf                       | copysignfloat.cpp:6      |   959            |                |                |                |                |
+|         + generic_copysign<float>        | hls_copysign.h:10        |   957            |                |                |                |                |
+|            fp_struct                     | x_hls_utils.h:283        |   636 (2 calls)  |                |                |                |                |
+|          + to_ieee                       | x_hls_utils.h:346        |   303            |                |                |                |                |
+|           + to_float                     | x_hls_utils.h:322        |   301            |                |                |                |                |
+|              data                        | x_hls_utils.h:309        |   279            |                |                |                |                |
+|       + operator=                        | hls_x_complex.h:75       |   132 (6 calls)  |                |                |                |                |
+|          x_complex                       | hls_x_complex.h:48       |    42 (6 calls)  |                |                |                |                |
+|       + operator/                        | hls_x_complex.h:155      |    72 (3 calls)  |                |                |                |                |
+|          operator/=                      | hls_x_complex.h:131      |    60 (3 calls)  |                |                |                |                |
+|       + x_conj<float>                    | hls_x_complex.h:351      |    84 (3 calls)  |                |                |                |                |
+|        + x_conj<float>                   | hls_x_complex.h:343      |    57 (3 calls)  |                |                |                |                |
+|           imag                           | hls_x_complex.h:70       |     6 (3 calls)  |                |                |                |                |
+|           imag                           | hls_x_complex.h:72       |    12 (3 calls)  |                |                |                |                |
+|       + operator-                        | hls_x_complex.h:258      |    35            |                |                |                |                |
+|          real                            | hls_x_complex.h:65       |     2            |                |                |                |                |
+|          real                            | hls_x_complex.h:67       |     4            |                |                |                |                |
+|          imag                            | hls_x_complex.h:70       |     2            |                |                |                |                |
+|          imag                            | hls_x_complex.h:72       |     4            |                |                |                |                |
+|      + qrf_mm_or_mag<hls::x_complex...   | qrf.hpp:140              |   568            |   95           |   95           |                |                |
+|       + qrf_vm<hls::x_complex<float>...  | qrf.hpp:124              |   412 (2 calls)  |   34 (2 calls) |   34 (2 calls) |                |                |
+|        + operator*                       | hls_x_complex.h:119      |   304 (4 calls)  |                |                |                |                |
+|         + operator*=                     | hls_x_complex.h:96       |   288 (4 calls)  |                |                |                |                |
+|            real                          | hls_x_complex.h:65       |    16 (8 calls)  |                |                |                |                |
+|            imag                          | hls_x_complex.h:70       |    16 (8 calls)  |                |                |                |                |
+|            x_complex                     | hls_x_complex.h:48       |    28 (4 calls)  |                |                |                |                |
+|        + operator+                       | hls_x_complex.h:201      |    88 (2 calls)  |                |                |                |                |
+|         + operator+=                     | hls_x_complex.h:177      |    70 (2 calls)  |                |                |                |                |
+|            real                          | hls_x_complex.h:65       |     4 (2 calls)  |                |                |                |                |
+|            imag                          | hls_x_complex.h:70       |     4 (2 calls)  |                |                |                |                |
+|       + x_real<float>                    | hls_x_complex.h:363      |    10 (2 calls)  |                |                |                |                |
+|          real                            | hls_x_complex.h:64       |     6 (2 calls)  |                |                |                |                |
+|       + operator=                        | hls_x_complex.h:75       |    66 (3 calls)  |                |                |                |                |
+|          x_complex                       | hls_x_complex.h:48       |    21 (3 calls)  |                |                |                |                |
+|      + qrf_mm<hls::x_complex<float>...   | qrf.hpp:130              |   461            |                |                |                |                |
+|       + qrf_vm<hls::x_complex<float>...  | qrf.hpp:124              |   412 (2 calls)  |                |                |                |                |
+|        + operator*                       | hls_x_complex.h:119      |   304 (4 calls)  |                |                |                |                |
+|         + operator*=                     | hls_x_complex.h:96       |   288 (4 calls)  |                |                |                |                |
+|            real                          | hls_x_complex.h:65       |    16 (8 calls)  |                |                |                |                |
+|            imag                          | hls_x_complex.h:70       |    16 (8 calls)  |                |                |                |                |
+|            x_complex                     | hls_x_complex.h:48       |    28 (4 calls)  |                |                |                |                |
+|        + operator+                       | hls_x_complex.h:201      |    88 (2 calls)  |                |                |                |                |
+|         + operator+=                     | hls_x_complex.h:177      |    70 (2 calls)  |                |                |                |                |
+|            real                          | hls_x_complex.h:65       |     4 (2 calls)  |                |                |                |                |
+|            imag                          | hls_x_complex.h:70       |     4 (2 calls)  |                |                |                |                |
+|      + x_conj<float>                     | hls_x_complex.h:351      |    28            |                |                |                |                |
+|       + x_conj<float>                    | hls_x_complex.h:343      |    19            |                |                |                |                |
+|          imag                            | hls_x_complex.h:70       |     2            |                |                |                |                |
+|          imag                            | hls_x_complex.h:72       |     4            |                |                |                |                |
+|        qrf_vm<hls::x_complex<float>...   | qrf.hpp:124              |                  |   34 (2 calls) |   34 (2 calls) |                |                |
+|        abs                               | absfloat.cpp:6           |                  |                |                |   40 (5 calls) |   40 (5 calls) |
+|    + matrixMultiply<xf::solver::N...     | matrix_multiply.hpp:652  |   393            |  233           |  354           |  274           |  304           |
+|     + matrixMultiplyTop<xf::solver...    | matrix_multiply.hpp:543  |   292            |                |                |                |                |
+|      + matrixMultiplyAddTree<xf::so...   | matrix_multiply.hpp:407  |   290            |                |                |                |                |
+|       + GetMatrixElement<xf::solver:...  | x_matrix_utils.hpp:68    |    18 (2 calls)  |                |                |                |                |
+|          GetElement<4, 4, hls::x_comp... | x_matrix_utils.hpp:42    |    14 (2 calls)  |                |                |                |                |
+|       + operator*                        | hls_x_complex.h:119      |    76            |                |                |                |                |
+|        + operator*=                      | hls_x_complex.h:96       |    72            |                |                |                |                |
+|           real                           | hls_x_complex.h:65       |     4 (2 calls)  |                |                |                |                |
+|           imag                           | hls_x_complex.h:70       |     4 (2 calls)  |                |                |                |                |
+|           x_complex                      | hls_x_complex.h:48       |     7            |                |                |                |                |
+|       + operator+                        | hls_x_complex.h:201      |    44            |                |                |                |                |
+|        + operator+=                      | hls_x_complex.h:177      |    35            |                |                |                |                |
+|           real                           | hls_x_complex.h:65       |     2            |                |                |                |                |
+|           imag                           | hls_x_complex.h:70       |     2            |                |                |                |                |
+|     + matrixMultiplyAddTree<xf::so...    | matrix_multiply.hpp:407  |                  |  161           |  161           |   81           |   88           |
+|        operator*                         | hls_x_complex.h:119      |                  |   52 (4 calls) |   52 (4 calls) |                |                |
++------------------------------------------+--------------------------+------------------+----------------+----------------+----------------+----------------+
 
 * Design Size Message Settings
 +---------------------------------------------+--------+------------------------------------------------------------------+

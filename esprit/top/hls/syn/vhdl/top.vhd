@@ -10,7 +10,7 @@ use IEEE.numeric_std.all;
 
 entity top is
 generic (
-    C_S_AXI_CONTROL_ADDR_WIDTH : INTEGER := 5;
+    C_S_AXI_CONTROL_ADDR_WIDTH : INTEGER := 6;
     C_S_AXI_CONTROL_DATA_WIDTH : INTEGER := 32 );
 port (
     s_axi_control_AWVALID : IN STD_LOGIC;
@@ -45,7 +45,7 @@ end;
 architecture behav of top is 
     attribute CORE_GENERATION_INFO : STRING;
     attribute CORE_GENERATION_INFO of behav : architecture is
-    "top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=40.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=27.701000,HLS_SYN_LAT=41236,HLS_SYN_TPT=41223,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=22269,HLS_SYN_LUT=33272,HLS_VERSION=2024_1}";
+    "top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=40.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=27.701000,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=19593,HLS_SYN_LUT=18472,HLS_VERSION=2024_1}";
     constant C_S_AXI_DATA_WIDTH : INTEGER := 32;
     constant ap_const_logic_1 : STD_LOGIC := '1';
     constant ap_const_logic_0 : STD_LOGIC := '0';
@@ -53,7 +53,8 @@ architecture behav of top is
     signal ap_rst_int : STD_LOGIC;
     signal ap_rst_sw : STD_LOGIC;
     signal ap_rst_n_inv : STD_LOGIC;
-    signal args : STD_LOGIC_VECTOR (63 downto 0);
+    signal args_a : STD_LOGIC_VECTOR (31 downto 0);
+    signal args_b : STD_LOGIC_VECTOR (31 downto 0);
     signal ap_start : STD_LOGIC;
     signal ap_ready : STD_LOGIC;
     signal ap_done : STD_LOGIC;
@@ -73,9 +74,9 @@ architecture behav of top is
     signal qr_iteration_U0_ap_continue : STD_LOGIC;
     signal qr_iteration_U0_ap_idle : STD_LOGIC;
     signal qr_iteration_U0_ap_ready : STD_LOGIC;
+    signal qr_iteration_U0_matrixRStrm_read : STD_LOGIC;
     signal qr_iteration_U0_vectorEigvalsStrm_din : STD_LOGIC_VECTOR (63 downto 0);
     signal qr_iteration_U0_vectorEigvalsStrm_write : STD_LOGIC;
-    signal qr_iteration_U0_matrixRStrm_read : STD_LOGIC;
     signal matrixRStrm_full_n : STD_LOGIC;
     signal matrixRStrm_dout : STD_LOGIC_VECTOR (63 downto 0);
     signal matrixRStrm_num_data_valid : STD_LOGIC_VECTOR (4 downto 0);
@@ -118,18 +119,18 @@ architecture behav of top is
         ap_continue : IN STD_LOGIC;
         ap_idle : OUT STD_LOGIC;
         ap_ready : OUT STD_LOGIC;
-        vectorEigvalsStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
-        vectorEigvalsStrm_full_n : IN STD_LOGIC;
-        vectorEigvalsStrm_write : OUT STD_LOGIC;
         matrixRStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
         matrixRStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
         matrixRStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
         matrixRStrm_empty_n : IN STD_LOGIC;
-        matrixRStrm_read : OUT STD_LOGIC );
+        matrixRStrm_read : OUT STD_LOGIC;
+        vectorEigvalsStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
+        vectorEigvalsStrm_full_n : IN STD_LOGIC;
+        vectorEigvalsStrm_write : OUT STD_LOGIC );
     end component;
 
 
-    component top_fifo_w64_d16_S_x IS
+    component top_fifo_w64_d16_S_x0 IS
     port (
         clk : IN STD_LOGIC;
         reset : IN STD_LOGIC;
@@ -187,7 +188,8 @@ architecture behav of top is
         ARESET : IN STD_LOGIC;
         sw_reset : OUT STD_LOGIC;
         ACLK_EN : IN STD_LOGIC;
-        args : OUT STD_LOGIC_VECTOR (63 downto 0);
+        args_a : OUT STD_LOGIC_VECTOR (31 downto 0);
+        args_b : OUT STD_LOGIC_VECTOR (31 downto 0);
         ap_start : OUT STD_LOGIC;
         interrupt : OUT STD_LOGIC;
         ap_ready : IN STD_LOGIC;
@@ -224,7 +226,8 @@ begin
         ARESET => ap_rst_int,
         sw_reset => ap_rst_sw,
         ACLK_EN => ap_const_logic_1,
-        args => args,
+        args_a => args_a,
+        args_b => args_b,
         ap_start => ap_start,
         interrupt => interrupt,
         ap_ready => ap_ready,
@@ -261,16 +264,16 @@ begin
         ap_continue => qr_iteration_U0_ap_continue,
         ap_idle => qr_iteration_U0_ap_idle,
         ap_ready => qr_iteration_U0_ap_ready,
-        vectorEigvalsStrm_din => qr_iteration_U0_vectorEigvalsStrm_din,
-        vectorEigvalsStrm_full_n => vectorEigvalsStrm_full_n,
-        vectorEigvalsStrm_write => qr_iteration_U0_vectorEigvalsStrm_write,
         matrixRStrm_dout => matrixRStrm_dout,
         matrixRStrm_num_data_valid => matrixRStrm_num_data_valid,
         matrixRStrm_fifo_cap => matrixRStrm_fifo_cap,
         matrixRStrm_empty_n => matrixRStrm_empty_n,
-        matrixRStrm_read => qr_iteration_U0_matrixRStrm_read);
+        matrixRStrm_read => qr_iteration_U0_matrixRStrm_read,
+        vectorEigvalsStrm_din => qr_iteration_U0_vectorEigvalsStrm_din,
+        vectorEigvalsStrm_full_n => vectorEigvalsStrm_full_n,
+        vectorEigvalsStrm_write => qr_iteration_U0_vectorEigvalsStrm_write);
 
-    matrixRStrm_U : component top_fifo_w64_d16_S_x
+    matrixRStrm_U : component top_fifo_w64_d16_S_x0
     port map (
         clk => ap_clk,
         reset => ap_rst_int,

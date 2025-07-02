@@ -1,9 +1,57 @@
 #include "hls_stream.h"
 #include "hls_x_complex.h"
 #include "top.hpp"
-
 #include "matrix_multiply.hpp"
 #include "qrf.hpp"
+#include "utils/x_matrix_utils.hpp"
+
+struct my_qrf_traits {
+    static const int ARCH = 1;        // Select implementation. 0=Basic. 1=Lower latency/thoughput architecture.
+    static const int CALC_ROT_II = 1; // Specify the rotation calculation loop target II of the QRF_ALT architecture(1)
+    static const int UPDATE_II = 4;   // Specify the pipelining target for the Q & R update loops
+    static const int UNROLL_FACTOR = 1; // Specify the unrolling factor for Q & R update loops of the QRF_ALT architecture(1)
+};
+
+struct my_mmul_traits{
+    static const int RowsATrans = N;
+    static const int ColsATrans = N;
+    static const int RowsBTrans = N;
+    static const int ColsBTrans = N;
+    static const int B_UNROLL_DIM = 2; // Determine B input unroll dimension for matrixMultiply_ADD_ALT 1&2 architectures
+    static const int A_FULL_UNROLL_DIM = 2; // Determine A input unroll dimension for matrixMultiplyAddTree
+                                            // and matrixMultiplyFull architectures
+    static const int B_FULL_UNROLL_DIM = 1; // Determine B input unroll dimension for matrixMultiplyAddTree
+                                            // and matrixMultiplyFull architectures
+    typedef hls::x_complex<float> INPUT_T;
+    typedef typename hls::x_traits<hls::x_complex<float>, hls::x_complex<float>>::MULT_T MULT_T;
+    typedef typename hls::x_traits_d<hls::x_complex<float>, ColsATrans>::ACCUM_T ACCUM_T;
+    static const int ARCH = 3;          // Select implementation:
+                                        // 0: matrixMultiplyDefault
+                                        // 1: matrixMultiplyAlt1
+                                        // 2: matrixMultiplyAlt2
+                                        // 3: matrixMultiplyAddTree
+                                        // 4: matrixMultiplyFull
+    static const int INNER_II = 1;      // Specify the pipelining target for the inner loop
+    static const int UNROLL_FACTOR = 16; // Specify the inner loop unrolling factor
+};
+
+void qr_single_iteration(hls::stream<hls::x_complex<float>> &matrixTinStrm, hls::stream<hls::x_complex<float>> &matrixToutStrm){
+    #pragma HLS DATAFLOW
+
+    hls::stream<hls::x_complex<float>> matrixQStrm;
+    #pragma HLS STREAM variable = matrixQStrm depth = 16
+    hls::stream<hls::x_complex<float>> matrixRStrm;
+    #pragma HLS STREAM variable = matrixRStrm depth = 16
+
+    xf::solver::qrf
+        <false, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qrf_traits>
+        (matrixTinStrm, matrixQStrm, matrixRStrm);
+            
+    xf::solver::matrixMultiply
+        <xf::solver::NoTranspose, xf::solver::NoTranspose, N, N, N, N, N, N, hls::x_complex<float>, hls::x_complex<float>, my_mmul_traits>
+        (matrixRStrm, matrixQStrm, matrixToutStrm);
+}
+
 
 /**
  * @brief Calculates the covariance matrix R with M Snapshots of the N-dimensional Snapshot vector X 
@@ -14,41 +62,34 @@
  */
 void qr_iteration (int iters, hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm) {
     // values become 'NaN' after some iterations for float
-    hls::stream<hls::x_complex<float>> matrixTStrm;
-    #pragma HLS STREAM variable = matrixTStrm depth = 16
-    hls::stream<hls::x_complex<float>> matrixQStrm;
-    #pragma HLS STREAM variable = matrixQStrm depth = 16
-    hls::stream<hls::x_complex<float>> matrixRStrm;
-    #pragma HLS STREAM variable = matrixRStrm depth = 16
+    hls::stream<hls::x_complex<float>> matrixTinStrm;
+    #pragma HLS STREAM variable = matrixTinStrm depth = 16
+    hls::stream<hls::x_complex<float>> matrixToutStrm;
+    #pragma HLS STREAM variable = matrixToutStrm depth = 16
 
-    hls::x_complex<float> matrixT[2][N][N];
-    #pragma HLS ARRAY_PARTITION variable=matrixT complete dim=2
 
     for(int r = 0; r < N; r++){
         for(int c = 0; c < N; c++){
-            #pragma HLS PIPELINE
-            matrixTStrm.write(matrixAStrm.read());
+            #pragma HLS PIPELINE            
+            matrixTinStrm.write(matrixAStrm.read());            
         }
     }
 
-    int ping = 0;
     iteration_loop: for(unsigned int i = 0; i < iters; i++){
-        int pong = 1 - ping;
+        qr_single_iteration(matrixTinStrm, matrixToutStrm);
 
-        xf::solver::qrf
-            <false, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qrf_traits>
-            (matrixTStrm, matrixQStrm, matrixRStrm);
-
-        #pragma HLS PIPELINE II=4
-        xf::solver::matrixMultiply
-            <xf::solver::NoTranspose, xf::solver::NoTranspose, N, N, N, N, N, N, hls::x_complex<float>, hls::x_complex<float>>
-            (matrixRStrm, matrixQStrm, matrixTStrm);
+        for(int r = 0; r < N; r++){
+            for(int c = 0; c < N; c++){
+            #pragma HLS PIPELINE           
+            matrixTinStrm.write(matrixToutStrm.read());            
+            }
+        }
     }
 
     for(int r = 0; r < N; r++){
         for(int c = 0; c < N; c++){
             #pragma HLS PIPELINE
-            hls::x_complex<float> val = matrixTStrm.read();
+            hls::x_complex<float> val = matrixTinStrm.read();
             if(r==c){
                 vectorEigvalsStrm.write(val);
             }

@@ -810,7 +810,7 @@
             <Obj>
               <type>0</type>
               <id>22</id>
-              <name>empty_24</name>
+              <name>empty_34</name>
               <fileName>welford_covariance.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>14</lineNumber>
@@ -835,7 +835,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>empty_24_fu_129_p1</rtlName>
+              <rtlName>empty_34_fu_129_p1</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -2915,7 +2915,7 @@
         </second>
       </item>
       <item>
-        <first>empty_24_fu_129</first>
+        <first>empty_34_fu_129</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>

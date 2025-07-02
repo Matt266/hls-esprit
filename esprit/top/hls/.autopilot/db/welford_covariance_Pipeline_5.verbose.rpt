@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_Pipeline_5'
 ================================================================
-* Date:           Thu Jun 26 20:19:36 2025
+* Date:           Wed Jul  2 09:32:10 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -183,7 +183,7 @@ ST_1 : Operation 5 [1/1] (0.42ns)   --->   "%store_ln0 = store i2 1, i2 %arrayin
 ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%br_ln0 = br void %arrayinit.body33"   --->   Operation 6 'br' 'br_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%arrayinit_curidx34_load = load i2 %arrayinit_curidx34" [welford_covariance.cpp:9]   --->   Operation 7 'load' 'arrayinit_curidx34_load' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%zext_ln9 = zext i2 %arrayinit_curidx34_load" [welford_covariance.cpp:9]   --->   Operation 8 'zext' 'zext_ln9' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%specpipeline_ln9 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_0" [welford_covariance.cpp:9]   --->   Operation 9 'specpipeline' 'specpipeline_ln9' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%specpipeline_ln9 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_8" [welford_covariance.cpp:9]   --->   Operation 9 'specpipeline' 'specpipeline_ln9' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%speclooptripcount_ln9 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 3, i64 3, i64 3" [welford_covariance.cpp:9]   --->   Operation 10 'speclooptripcount' 'speclooptripcount_ln9' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%mean_next_re_addr = getelementptr i32 %mean_next_re, i64 0, i64 %zext_ln9" [welford_covariance.cpp:9]   --->   Operation 11 'getelementptr' 'mean_next_re_addr' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%mean_next_im_addr = getelementptr i32 %mean_next_im, i64 0, i64 %zext_ln9" [welford_covariance.cpp:9]   --->   Operation 12 'getelementptr' 'mean_next_im_addr' <Predicate = true> <Delay = 0.00>
@@ -306,7 +306,7 @@ ret_ln0                 (ret              ) [ 00]
 <pin id="15" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_0"/></StgValue>
+<StgValue><ssdm name="empty_8"/></StgValue>
 </bind>
 </comp>
 

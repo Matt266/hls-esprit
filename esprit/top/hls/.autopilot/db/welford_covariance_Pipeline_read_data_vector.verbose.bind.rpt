@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_Pipeline_read_data_vector'
 ================================================================
-* Date:           Thu Jun 26 20:14:12 2025
+* Date:           Wed Jul  2 09:31:51 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -86,7 +86,7 @@ IsGatedGlobalClock: 0
 
 State 1 <SV = 0> <Delay = 1.52>
 ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%n = alloca i32 1" [welford_covariance.cpp:12]   --->   Operation 5 'alloca' 'n' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorXStrm, void @empty_8, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0, i32 0"   --->   Operation 6 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorXStrm, void @empty_23, i32 0, i32 0, void @empty_8, i32 0, i32 0, void @empty_8, void @empty_8, void @empty_8, i32 0, i32 0, i32 0, i32 0, void @empty_8, void @empty_8, i32 4294967295, i32 0, i32 0"   --->   Operation 6 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 7 [1/1] (0.42ns)   --->   "%store_ln12 = store i3 0, i3 %n" [welford_covariance.cpp:12]   --->   Operation 7 'store' 'store_ln12' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%br_ln12 = br void %for.inc" [welford_covariance.cpp:12]   --->   Operation 8 'br' 'br_ln12' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%n_2 = load i3 %n" [welford_covariance.cpp:12]   --->   Operation 9 'load' 'n_2' <Predicate = true> <Delay = 0.00>
@@ -98,18 +98,18 @@ ST_1 : Operation 28 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 
 
 State 2 <SV = 1> <Delay = 2.31>
 ST_2 : Operation 14 [1/1] (0.00ns)   --->   "%zext_ln12 = zext i3 %n_2" [welford_covariance.cpp:12]   --->   Operation 14 'zext' 'zext_ln12' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 15 [1/1] (0.00ns)   --->   "%specpipeline_ln13 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_0" [welford_covariance.cpp:13]   --->   Operation 15 'specpipeline' 'specpipeline_ln13' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 15 [1/1] (0.00ns)   --->   "%specpipeline_ln13 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_8" [welford_covariance.cpp:13]   --->   Operation 15 'specpipeline' 'specpipeline_ln13' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 16 [1/1] (0.00ns)   --->   "%speclooptripcount_ln12 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4" [welford_covariance.cpp:12]   --->   Operation 16 'speclooptripcount' 'speclooptripcount_ln12' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 17 [1/1] (0.00ns)   --->   "%specloopname_ln12 = specloopname void @_ssdm_op_SpecLoopName, void @empty_9" [welford_covariance.cpp:12]   --->   Operation 17 'specloopname' 'specloopname_ln12' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 17 [1/1] (0.00ns)   --->   "%specloopname_ln12 = specloopname void @_ssdm_op_SpecLoopName, void @empty_0" [welford_covariance.cpp:12]   --->   Operation 17 'specloopname' 'specloopname_ln12' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 18 [1/1] (1.63ns)   --->   "%vectorXStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %vectorXStrm" [welford_covariance.cpp:14]   --->   Operation 18 'read' 'vectorXStrm_read' <Predicate = true> <Delay = 1.63> <CoreInst = "FIFO">   --->   Core 77 'FIFO' <Latency = 0> <II = 1> <Delay = 1.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
 ST_2 : Operation 19 [1/1] (0.00ns)   --->   "%trunc_ln14 = trunc i64 %vectorXStrm_read" [welford_covariance.cpp:14]   --->   Operation 19 'trunc' 'trunc_ln14' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 20 [1/1] (0.00ns)   --->   "%trunc_ln14_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %vectorXStrm_read, i32 32, i32 63" [welford_covariance.cpp:14]   --->   Operation 20 'partselect' 'trunc_ln14_1' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 21 [1/1] (0.00ns)   --->   "%empty = bitcast i32 %trunc_ln14" [welford_covariance.cpp:14]   --->   Operation 21 'bitcast' 'empty' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 22 [1/1] (0.00ns)   --->   "%empty_24 = bitcast i32 %trunc_ln14_1" [welford_covariance.cpp:14]   --->   Operation 22 'bitcast' 'empty_24' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 22 [1/1] (0.00ns)   --->   "%empty_34 = bitcast i32 %trunc_ln14_1" [welford_covariance.cpp:14]   --->   Operation 22 'bitcast' 'empty_34' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 23 [1/1] (0.00ns)   --->   "%X_re_addr = getelementptr i32 %X_re, i64 0, i64 %zext_ln12" [welford_covariance.cpp:14]   --->   Operation 23 'getelementptr' 'X_re_addr' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 24 [1/1] (0.00ns)   --->   "%X_im_addr = getelementptr i32 %X_im, i64 0, i64 %zext_ln12" [welford_covariance.cpp:14]   --->   Operation 24 'getelementptr' 'X_im_addr' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 25 [1/1] (0.67ns)   --->   "%store_ln14 = store i32 %empty, i2 %X_re_addr" [welford_covariance.cpp:14]   --->   Operation 25 'store' 'store_ln14' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
-ST_2 : Operation 26 [1/1] (0.67ns)   --->   "%store_ln14 = store i32 %empty_24, i2 %X_im_addr" [welford_covariance.cpp:14]   --->   Operation 26 'store' 'store_ln14' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_2 : Operation 26 [1/1] (0.67ns)   --->   "%store_ln14 = store i32 %empty_34, i2 %X_im_addr" [welford_covariance.cpp:14]   --->   Operation 26 'store' 'store_ln14' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
 ST_2 : Operation 27 [1/1] (0.00ns)   --->   "%br_ln12 = br void %for.inc" [welford_covariance.cpp:12]   --->   Operation 27 'br' 'br_ln12' <Predicate = true> <Delay = 0.00>
 
 
@@ -150,7 +150,7 @@ vectorXStrm_read       (read             ) [ 000]
 trunc_ln14             (trunc            ) [ 000]
 trunc_ln14_1           (partselect       ) [ 000]
 empty                  (bitcast          ) [ 000]
-empty_24               (bitcast          ) [ 000]
+empty_34               (bitcast          ) [ 000]
 X_re_addr              (getelementptr    ) [ 000]
 X_im_addr              (getelementptr    ) [ 000]
 store_ln14             (store            ) [ 000]
@@ -214,7 +214,7 @@ ret_ln0                (ret              ) [ 000]
 <pin id="11" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_8"/></StgValue>
+<StgValue><ssdm name="empty_23"/></StgValue>
 </bind>
 </comp>
 
@@ -232,7 +232,7 @@ ret_ln0                (ret              ) [ 000]
 <pin id="15" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_0"/></StgValue>
+<StgValue><ssdm name="empty_8"/></StgValue>
 </bind>
 </comp>
 
@@ -313,7 +313,7 @@ ret_ln0                (ret              ) [ 000]
 <pin id="33" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_9"/></StgValue>
+<StgValue><ssdm name="empty_0"/></StgValue>
 </bind>
 </comp>
 
@@ -543,14 +543,14 @@ ret_ln0                (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="129" class="1004" name="empty_24_fu_129">
+<comp id="129" class="1004" name="empty_34_fu_129">
 <pin_list>
 <pin id="130" dir="0" index="0" bw="32" slack="0"/>
 <pin id="131" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="bitcast(44) " fcode="bitcast"/>
-<opset="empty_24/2 "/>
+<opset="empty_34/2 "/>
 </bind>
 </comp>
 
@@ -662,7 +662,7 @@ ret_ln0                (ret              ) [ 000]
 		store_ln12 : 3
 	State 2
 		empty : 1
-		empty_24 : 1
+		empty_34 : 1
 		X_re_addr : 1
 		X_im_addr : 1
 		store_ln14 : 2

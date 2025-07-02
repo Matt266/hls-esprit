@@ -99,8 +99,10 @@ u32 XTop_IsReady(XTop *InstancePtr);
 void XTop_EnableAutoRestart(XTop *InstancePtr);
 void XTop_DisableAutoRestart(XTop *InstancePtr);
 
-void XTop_Set_args(XTop *InstancePtr, u64 Data);
-u64 XTop_Get_args(XTop *InstancePtr);
+void XTop_Set_args_a(XTop *InstancePtr, u32 Data);
+u32 XTop_Get_args_a(XTop *InstancePtr);
+void XTop_Set_args_b(XTop *InstancePtr, u32 Data);
+u32 XTop_Get_args_b(XTop *InstancePtr);
 
 void XTop_InterruptGlobalEnable(XTop *InstancePtr);
 void XTop_InterruptGlobalDisable(XTop *InstancePtr);

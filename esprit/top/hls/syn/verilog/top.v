@@ -6,7 +6,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=40.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=27.701000,HLS_SYN_LAT=41236,HLS_SYN_TPT=41223,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=22269,HLS_SYN_LUT=33272,HLS_VERSION=2024_1}" *)
+(* CORE_GENERATION_INFO="top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=40.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=27.701000,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=19593,HLS_SYN_LUT=18472,HLS_VERSION=2024_1}" *)
 
 module top (
         s_axi_control_AWVALID,
@@ -38,7 +38,7 @@ module top (
 );
 
 parameter    C_S_AXI_CONTROL_DATA_WIDTH = 32;
-parameter    C_S_AXI_CONTROL_ADDR_WIDTH = 5;
+parameter    C_S_AXI_CONTROL_ADDR_WIDTH = 6;
 parameter    C_S_AXI_DATA_WIDTH = 32;
 
 parameter C_S_AXI_CONTROL_WSTRB_WIDTH = (32 / 8);
@@ -74,7 +74,8 @@ output   vectorEigvalsStrm_write;
 reg    ap_rst_int;
 wire    ap_rst_sw;
 wire    ap_rst_n_inv;
-wire   [63:0] args;
+wire   [31:0] args_a;
+wire   [31:0] args_b;
 wire    ap_start;
 wire    ap_ready;
 wire    ap_done;
@@ -94,9 +95,9 @@ wire    qr_iteration_U0_ap_done;
 wire    qr_iteration_U0_ap_continue;
 wire    qr_iteration_U0_ap_idle;
 wire    qr_iteration_U0_ap_ready;
+wire    qr_iteration_U0_matrixRStrm_read;
 wire   [63:0] qr_iteration_U0_vectorEigvalsStrm_din;
 wire    qr_iteration_U0_vectorEigvalsStrm_write;
-wire    qr_iteration_U0_matrixRStrm_read;
 wire    matrixRStrm_full_n;
 wire   [63:0] matrixRStrm_dout;
 wire   [4:0] matrixRStrm_num_data_valid;
@@ -132,7 +133,8 @@ control_s_axi_U(
     .ARESET(ap_rst_int),
     .sw_reset(ap_rst_sw),
     .ACLK_EN(1'b1),
-    .args(args),
+    .args_a(args_a),
+    .args_b(args_b),
     .ap_start(ap_start),
     .interrupt(interrupt),
     .ap_ready(ap_ready),
@@ -169,17 +171,17 @@ top_qr_iteration qr_iteration_U0(
     .ap_continue(qr_iteration_U0_ap_continue),
     .ap_idle(qr_iteration_U0_ap_idle),
     .ap_ready(qr_iteration_U0_ap_ready),
-    .vectorEigvalsStrm_din(qr_iteration_U0_vectorEigvalsStrm_din),
-    .vectorEigvalsStrm_full_n(vectorEigvalsStrm_full_n),
-    .vectorEigvalsStrm_write(qr_iteration_U0_vectorEigvalsStrm_write),
     .matrixRStrm_dout(matrixRStrm_dout),
     .matrixRStrm_num_data_valid(matrixRStrm_num_data_valid),
     .matrixRStrm_fifo_cap(matrixRStrm_fifo_cap),
     .matrixRStrm_empty_n(matrixRStrm_empty_n),
-    .matrixRStrm_read(qr_iteration_U0_matrixRStrm_read)
+    .matrixRStrm_read(qr_iteration_U0_matrixRStrm_read),
+    .vectorEigvalsStrm_din(qr_iteration_U0_vectorEigvalsStrm_din),
+    .vectorEigvalsStrm_full_n(vectorEigvalsStrm_full_n),
+    .vectorEigvalsStrm_write(qr_iteration_U0_vectorEigvalsStrm_write)
 );
 
-top_fifo_w64_d16_S_x matrixRStrm_U(
+top_fifo_w64_d16_S_x0 matrixRStrm_U(
     .clk(ap_clk),
     .reset(ap_rst_int),
     .if_read_ce(1'b1),

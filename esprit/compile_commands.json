@@ -5,7 +5,7 @@
       "C:\\Xilinx\\Vitis_HLS\\2024.1\\vcxx\\libexec\\clang++.exe",
       "-fhls",
       "-hls-syn-headers-dir=C:\\Xilinx\\Vitis_HLS\\2024.1\\common\\technology\\autopilot",
-      "-IVitis_Libraries/solver/L1/include/hw",
+      "-Isolver_L1_include_hw",
       "-c",
       "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\qr_iteration.cpp"
     ],
@@ -17,7 +17,7 @@
       "C:\\Xilinx\\Vitis_HLS\\2024.1\\vcxx\\libexec\\clang++.exe",
       "-fhls",
       "-hls-syn-headers-dir=C:\\Xilinx\\Vitis_HLS\\2024.1\\common\\technology\\autopilot",
-      "-IVitis_Libraries/solver/L1/include/hw",
+      "-Isolver_L1_include_hw",
       "-c",
       "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top.cpp"
     ],
@@ -29,7 +29,7 @@
       "C:\\Xilinx\\Vitis_HLS\\2024.1\\vcxx\\libexec\\clang++.exe",
       "-fhls",
       "-hls-syn-headers-dir=C:\\Xilinx\\Vitis_HLS\\2024.1\\common\\technology\\autopilot",
-      "-IVitis_Libraries/solver/L1/include/hw",
+      "-Isolver_L1_include_hw",
       "-c",
       "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\welford_covariance.cpp"
     ],
@@ -41,7 +41,7 @@
       "C:\\Xilinx\\Vitis_HLS\\2024.1\\vcxx\\libexec\\clang++.exe",
       "-fhls-tb",
       "-hls-sim-headers-dir=C:\\Xilinx\\Vitis_HLS\\2024.1\\include",
-      "-IVitis_Libraries/solver/L1/include/hw",
+      "-Isolver_L1_include_hw",
       "-c",
       "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\test_covariance.cpp"
     ],
@@ -53,7 +53,7 @@
       "C:\\Xilinx\\Vitis_HLS\\2024.1\\vcxx\\libexec\\clang++.exe",
       "-fhls-tb",
       "-hls-sim-headers-dir=C:\\Xilinx\\Vitis_HLS\\2024.1\\include",
-      "-IVitis_Libraries/solver/L1/include/hw",
+      "-Isolver_L1_include_hw",
       "-c",
       "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\main.cpp"
     ],
@@ -65,7 +65,7 @@
       "C:\\Xilinx\\Vitis_HLS\\2024.1\\vcxx\\libexec\\clang++.exe",
       "-fhls-tb",
       "-hls-sim-headers-dir=C:\\Xilinx\\Vitis_HLS\\2024.1\\include",
-      "-IVitis_Libraries/solver/L1/include/hw",
+      "-Isolver_L1_include_hw",
       "-c",
       "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\test_evd.cpp"
     ],

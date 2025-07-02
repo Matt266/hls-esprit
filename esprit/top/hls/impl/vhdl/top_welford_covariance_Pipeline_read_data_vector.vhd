@@ -74,7 +74,7 @@ attribute shreg_extract : string;
     signal empty_fu_124_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal X_re_ce0_local : STD_LOGIC;
     signal X_im_we0_local : STD_LOGIC;
-    signal empty_24_fu_129_p1 : STD_LOGIC_VECTOR (31 downto 0);
+    signal empty_34_fu_129_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal X_im_ce0_local : STD_LOGIC;
     signal trunc_ln14_fu_110_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal trunc_ln14_1_fu_114_p4 : STD_LOGIC_VECTOR (31 downto 0);
@@ -212,7 +212,7 @@ begin
         end if; 
     end process;
 
-    X_im_d0 <= empty_24_fu_129_p1;
+    X_im_d0 <= empty_34_fu_129_p1;
     X_im_we0 <= X_im_we0_local;
 
     X_im_we0_local_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, ap_block_pp0_stage0_11001)
@@ -334,7 +334,7 @@ begin
         end if; 
     end process;
 
-    empty_24_fu_129_p1 <= trunc_ln14_1_fu_114_p4;
+    empty_34_fu_129_p1 <= trunc_ln14_1_fu_114_p4;
     empty_fu_124_p1 <= trunc_ln14_fu_110_p1;
     icmp_ln12_fu_88_p2 <= "1" when (ap_sig_allocacmp_n_2 = ap_const_lv3_4) else "0";
     trunc_ln14_1_fu_114_p4 <= vectorXStrm_dout(63 downto 32);

@@ -6195,24 +6195,16 @@ constexpr int num_snapshots = 500;
 constexpr int eigvec_iters = 180;
 
 struct top_axil_args{
-    int num_snapshots;
-    int vec_iterations;
+    int a;
+    int b;
 };
 
 void top(top_axil_args *args, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm);
-
-struct my_qrf_traits {
-    static const int ARCH = 1;
-    static const int CALC_ROT_II = 1;
-    static const int UPDATE_II = 4;
-    static const int UNROLL_FACTOR = 1;
-};
 # 4 "qr_iteration.cpp" 2
-
-# 1 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\\matrix_multiply.hpp" 1
-# 38 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\\matrix_multiply.hpp"
-# 1 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw/utils/x_matrix_utils.hpp" 1
-# 21 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw/utils/x_matrix_utils.hpp"
+# 1 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\matrix_multiply.hpp" 1
+# 38 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\matrix_multiply.hpp"
+# 1 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp" 1
+# 21 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp"
 # 1 "C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\\utils/x_hls_utils.h" 1
 
 
@@ -8748,7 +8740,7 @@ struct __promote<float> { typedef float type; };
 
 template<>
 struct __promote<half> { typedef half type; };
-# 22 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw/utils/x_matrix_utils.hpp" 2
+# 22 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp" 2
 
 # 1 "C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\\utils/std_complex_utils.h" 1
 # 10 "C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\\utils/std_complex_utils.h"
@@ -39855,7 +39847,7 @@ namespace hls {
   }
 
 }
-# 24 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw/utils/x_matrix_utils.hpp" 2
+# 24 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp" 2
 # 1 "C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\\hls_math.h" 1
 # 26 "C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\\hls_math.h"
 # 1 "C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/8.3.0/win64.o/nt\\lib\\gcc\\x86_64-w64-mingw32\\8.3.0\\include\\c++\\cmath" 1 3
@@ -53336,8 +53328,8 @@ namespace hls {
     uint32_t logb(uint32_t);
 
 };
-# 25 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw/utils/x_matrix_utils.hpp" 2
-# 34 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw/utils/x_matrix_utils.hpp"
+# 25 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp" 2
+# 34 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp"
 namespace xf {
 namespace solver {
 
@@ -53449,14 +53441,14 @@ static int x_isneg(double x) {
     fp_struct<double> fs = x;
     return fs.__signbit();
 }
-# 252 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw/utils/x_matrix_utils.hpp"
+# 252 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp"
 }
 }
-# 39 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\\matrix_multiply.hpp" 2
+# 39 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\matrix_multiply.hpp" 2
 
 
 # 1 "C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/8.3.0/win64.o/nt\\x86_64-w64-mingw32\\include\\assert.h" 1 3
-# 42 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\\matrix_multiply.hpp" 2
+# 42 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\matrix_multiply.hpp" 2
 
 namespace xf {
 namespace solver {
@@ -53677,7 +53669,7 @@ a_row_loop:
         }
     }
 }
-# 272 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\\matrix_multiply.hpp"
+# 272 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\matrix_multiply.hpp"
 template <class TransposeFormA,
           class TransposeFormB,
           int RowsA,
@@ -53976,7 +53968,7 @@ void matrixMultiplyTop(const InputType A[RowsA][ColsA], const InputType B[RowsB]
                                   MULTIPLIER_TRAITS, InputType, OutputType>(A, B, C);
     }
 }
-# 588 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\\matrix_multiply.hpp"
+# 588 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\matrix_multiply.hpp"
 template <
     class TransposeFormA1,
     class TransposeFormA2,
@@ -54009,7 +54001,7 @@ void matrixMultiply(hls::stream<InputType>& matrixAStrm, hls::stream<OutputType>
         }
     }
 }
-# 640 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\\matrix_multiply.hpp"
+# 640 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\matrix_multiply.hpp"
 template <class TransposeFormA,
           class TransposeFormB,
           int RowsA,
@@ -54030,33 +54022,33 @@ void matrixMultiply(hls::stream<InputType>& matrixAStrm,
     OutputType C[RowsC][ColsC];
 
     VITIS_LOOP_659_1: for (int r = 0; r < RowsA; r++) {
+        VITIS_LOOP_660_2: for (int c = 0; c < ColsA; c++) {
 #pragma HLS PIPELINE
- VITIS_LOOP_661_2: for (int c = 0; c < ColsA; c++) {
-            matrixAStrm.read(A[r][c]);
+ matrixAStrm.read(A[r][c]);
         }
     }
     VITIS_LOOP_665_3: for (int r = 0; r < RowsB; r++) {
+        VITIS_LOOP_666_4: for (int c = 0; c < ColsB; c++) {
 #pragma HLS PIPELINE
- VITIS_LOOP_667_4: for (int c = 0; c < ColsB; c++) {
-            matrixBStrm.read(B[r][c]);
+ matrixBStrm.read(B[r][c]);
         }
     }
     matrixMultiplyTop<TransposeFormA, TransposeFormB, RowsA, ColsA, RowsB, ColsB, RowsC, ColsC, TRAITS, InputType,
                       OutputType>(A, B, C);
     VITIS_LOOP_673_5: for (int r = 0; r < RowsC; r++) {
+        VITIS_LOOP_674_6: for (int c = 0; c < ColsC; c++) {
 #pragma HLS PIPELINE
- VITIS_LOOP_675_6: for (int c = 0; c < ColsC; c++) {
-            matrixCStrm.write(C[r][c]);
+ matrixCStrm.write(C[r][c]);
         }
     }
 }
 }
 }
-# 6 "qr_iteration.cpp" 2
-# 1 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\\qrf.hpp" 1
-# 36 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\\qrf.hpp"
+# 5 "qr_iteration.cpp" 2
+# 1 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qrf.hpp" 1
+# 36 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qrf.hpp"
 # 1 "C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/8.3.0/win64.o/nt\\lib\\gcc\\x86_64-w64-mingw32\\8.3.0\\include\\c++\\stdlib.h" 1 3
-# 37 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\\qrf.hpp" 2
+# 37 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qrf.hpp" 2
 
 
 namespace xf {
@@ -54316,7 +54308,7 @@ Function_qrf_magnitude_complex:;
         return largest * x_sqrt(s3);
     }
 }
-# 305 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\\qrf.hpp"
+# 305 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qrf.hpp"
 template <typename T>
 void qrf_givens(int extra_pass, T a, T b, T& c, T& s, T& ss, T& cc, T& r) {
 Function_qrf_givens_real:;
@@ -54338,7 +54330,7 @@ Function_qrf_givens_real:;
 
     r = mag;
 }
-# 352 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\\qrf.hpp"
+# 352 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qrf.hpp"
 template <typename T>
 void qrf_givens(int extra_pass,
                 hls::x_complex<T> a,
@@ -54832,7 +54824,7 @@ row_assign_loop:
     }
 
 }
-# 861 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw\\qrf.hpp"
+# 861 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qrf.hpp"
 template <bool TransposedQ,
           int RowsA,
           int ColsA,
@@ -54859,46 +54851,86 @@ void qrf(hls::stream<InputType>& matrixAStrm,
 }
 }
 }
-# 7 "qr_iteration.cpp" 2
+# 6 "qr_iteration.cpp" 2
+
+
+struct my_qrf_traits {
+    static const int ARCH = 1;
+    static const int CALC_ROT_II = 1;
+    static const int UPDATE_II = 4;
+    static const int UNROLL_FACTOR = 1;
+};
+
+struct my_mmul_traits{
+    static const int RowsATrans = N;
+    static const int ColsATrans = N;
+    static const int RowsBTrans = N;
+    static const int ColsBTrans = N;
+    static const int B_UNROLL_DIM = 2;
+    static const int A_FULL_UNROLL_DIM = 2;
+
+    static const int B_FULL_UNROLL_DIM = 1;
+
+    typedef hls::x_complex<float> INPUT_T;
+    typedef typename hls::x_traits<hls::x_complex<float>, hls::x_complex<float>>::MULT_T MULT_T;
+    typedef typename hls::x_traits_d<hls::x_complex<float>, ColsATrans>::ACCUM_T ACCUM_T;
+    static const int ARCH = 3;
 
 
 
 
 
+    static const int INNER_II = 1;
+    static const int UNROLL_FACTOR = 16;
+};
 
+void qr_single_iteration(hls::stream<hls::x_complex<float>> &matrixTinStrm, hls::stream<hls::x_complex<float>> &matrixToutStrm){
+#pragma HLS DATAFLOW
 
-
-void qr_iteration (int iters, hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm) {
-
-    hls::stream<hls::x_complex<float>> matrixTStrm;
-#pragma HLS STREAM variable = matrixTStrm depth = 16
  hls::stream<hls::x_complex<float>> matrixQStrm;
 #pragma HLS STREAM variable = matrixQStrm depth = 16
  hls::stream<hls::x_complex<float>> matrixRStrm;
 #pragma HLS STREAM variable = matrixRStrm depth = 16
 
- VITIS_LOOP_24_1: for(int r = 0; r < N; r++){
-        VITIS_LOOP_25_2: for(int c = 0; c < N; c++){
+ xf::solver::qrf
+        <false, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qrf_traits>
+        (matrixTinStrm, matrixQStrm, matrixRStrm);
+
+    xf::solver::matrixMultiply
+        <xf::solver::NoTranspose, xf::solver::NoTranspose, N, N, N, N, N, N, hls::x_complex<float>, hls::x_complex<float>, my_mmul_traits>
+        (matrixRStrm, matrixQStrm, matrixToutStrm);
+}
+# 63 "qr_iteration.cpp"
+void qr_iteration (int iters, hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm) {
+
+    hls::stream<hls::x_complex<float>> matrixTinStrm;
+#pragma HLS STREAM variable = matrixTinStrm depth = 16
+ hls::stream<hls::x_complex<float>> matrixToutStrm;
+#pragma HLS STREAM variable = matrixToutStrm depth = 16
+
+
+ VITIS_LOOP_71_1: for(int r = 0; r < N; r++){
+        VITIS_LOOP_72_2: for(int c = 0; c < N; c++){
 #pragma HLS PIPELINE
- matrixTStrm.write(matrixAStrm.read());
+ matrixTinStrm.write(matrixAStrm.read());
         }
     }
 
     iteration_loop: for(unsigned int i = 0; i < iters; i++){
-        xf::solver::qrf
-            <false, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qrf_traits>
-            (matrixTStrm, matrixQStrm, matrixRStrm);
+        qr_single_iteration(matrixTinStrm, matrixToutStrm);
 
-#pragma HLS PIPELINE II=4
- xf::solver::matrixMultiply
-            <xf::solver::NoTranspose, xf::solver::NoTranspose, N, N, N, N, N, N, hls::x_complex<float>, hls::x_complex<float>>
-            (matrixRStrm, matrixQStrm, matrixTStrm);
+        VITIS_LOOP_81_3: for(int r = 0; r < N; r++){
+            VITIS_LOOP_82_4: for(int c = 0; c < N; c++){
+#pragma HLS PIPELINE
+ matrixTinStrm.write(matrixToutStrm.read());
+            }
+        }
     }
 
-    VITIS_LOOP_42_3: for(int r = 0; r < N; r++){
-        VITIS_LOOP_43_4: for(int c = 0; c < N; c++){
+    VITIS_LOOP_89_5: for(int r = 0; r < N; r++){
+        VITIS_LOOP_90_6: for(int c = 0; c < N; c++){
 #pragma HLS PIPELINE
- hls::x_complex<float> val = matrixTStrm.read();
+ hls::x_complex<float> val = matrixTinStrm.read();
             if(r==c){
                 vectorEigvalsStrm.write(val);
             }

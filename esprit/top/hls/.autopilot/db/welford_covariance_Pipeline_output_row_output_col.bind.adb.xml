@@ -94,7 +94,7 @@ newFuncRoot:2 %indvar_flatten6 = alloca i32 1
 
 <Node id="7" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_8, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0, i32 0
+newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_23, i32 0, i32 0, void @empty_8, i32 0, i32 0, void @empty_8, void @empty_8, void @empty_8, i32 0, i32 0, i32 0, i32 0, void @empty_8, void @empty_8, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -744,7 +744,7 @@ for.inc133:4 %speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopT
 
 <Node id="33" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc133:15 %specpipeline_ln37 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_0
+for.inc133:15 %specpipeline_ln37 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_8
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln37"/></StgValue>
@@ -884,23 +884,23 @@ for.inc133:28 %br_ln36 = br void %for.inc130
 </dataflow>
 <dataflow id="87" from="matrixRStrm" to="specinterface_ln0" fromId="80" toId="12">
 </dataflow>
-<dataflow id="89" from="empty_8" to="specinterface_ln0" fromId="88" toId="12">
+<dataflow id="89" from="empty_23" to="specinterface_ln0" fromId="88" toId="12">
 </dataflow>
 <dataflow id="91" from="StgValue_90" to="specinterface_ln0" fromId="90" toId="12">
 </dataflow>
 <dataflow id="92" from="StgValue_90" to="specinterface_ln0" fromId="90" toId="12">
 </dataflow>
-<dataflow id="94" from="empty_0" to="specinterface_ln0" fromId="93" toId="12">
+<dataflow id="94" from="empty_8" to="specinterface_ln0" fromId="93" toId="12">
 </dataflow>
 <dataflow id="95" from="StgValue_90" to="specinterface_ln0" fromId="90" toId="12">
 </dataflow>
 <dataflow id="96" from="StgValue_90" to="specinterface_ln0" fromId="90" toId="12">
 </dataflow>
-<dataflow id="97" from="empty_0" to="specinterface_ln0" fromId="93" toId="12">
+<dataflow id="97" from="empty_8" to="specinterface_ln0" fromId="93" toId="12">
 </dataflow>
-<dataflow id="98" from="empty_0" to="specinterface_ln0" fromId="93" toId="12">
+<dataflow id="98" from="empty_8" to="specinterface_ln0" fromId="93" toId="12">
 </dataflow>
-<dataflow id="99" from="empty_0" to="specinterface_ln0" fromId="93" toId="12">
+<dataflow id="99" from="empty_8" to="specinterface_ln0" fromId="93" toId="12">
 </dataflow>
 <dataflow id="100" from="StgValue_90" to="specinterface_ln0" fromId="90" toId="12">
 </dataflow>
@@ -910,9 +910,9 @@ for.inc133:28 %br_ln36 = br void %for.inc130
 </dataflow>
 <dataflow id="103" from="StgValue_90" to="specinterface_ln0" fromId="90" toId="12">
 </dataflow>
-<dataflow id="104" from="empty_0" to="specinterface_ln0" fromId="93" toId="12">
+<dataflow id="104" from="empty_8" to="specinterface_ln0" fromId="93" toId="12">
 </dataflow>
-<dataflow id="105" from="empty_0" to="specinterface_ln0" fromId="93" toId="12">
+<dataflow id="105" from="empty_8" to="specinterface_ln0" fromId="93" toId="12">
 </dataflow>
 <dataflow id="107" from="StgValue_106" to="specinterface_ln0" fromId="106" toId="12">
 </dataflow>
@@ -1074,7 +1074,7 @@ for.inc133:28 %br_ln36 = br void %for.inc130
 </dataflow>
 <dataflow id="201" from="StgValue_90" to="specpipeline_ln37" fromId="90" toId="52">
 </dataflow>
-<dataflow id="202" from="empty_0" to="specpipeline_ln37" fromId="93" toId="52">
+<dataflow id="202" from="empty_8" to="specpipeline_ln37" fromId="93" toId="52">
 </dataflow>
 <dataflow id="203" from="tmp_re" to="tmp_re_1" fromId="40" toId="53">
 </dataflow>

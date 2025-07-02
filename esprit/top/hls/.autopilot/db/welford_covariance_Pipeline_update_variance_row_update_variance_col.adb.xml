@@ -1432,7 +1432,7 @@ for.inc95:4 %speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTr
 
 <Node id="49" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc95:27 %specpipeline_ln24 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_0
+for.inc95:27 %specpipeline_ln24 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_8
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln24"/></StgValue>
@@ -1875,7 +1875,7 @@ for.inc95:60 %br_ln23 = br void %for.inc92
 </dataflow>
 <dataflow id="310" from="StgValue_307" to="specpipeline_ln24" fromId="307" toId="97">
 </dataflow>
-<dataflow id="312" from="empty_0" to="specpipeline_ln24" fromId="311" toId="97">
+<dataflow id="312" from="empty_8" to="specpipeline_ln24" fromId="311" toId="97">
 </dataflow>
 <dataflow id="313" from="tmp_re" to="tmp2_re_7" fromId="91" toId="98">
 </dataflow>

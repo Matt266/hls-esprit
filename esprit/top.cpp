@@ -7,7 +7,10 @@ void top(top_axil_args *args, hls::stream<hls::x_complex<float>> &vectorXStrm, h
     #pragma HLS INTERFACE mode=s_axilite port=return
     #pragma HLS INTERFACE port=return mode=ap_ctrl_hs
 
-    #pragma HLS INTERFACE mode=s_axilite port=args
+
+    #pragma HLS disaggregate variable = args
+    #pragma HLS interface s_axilite port = args->a
+    #pragma HLS interface s_axilite port = args->b
 
     #pragma HLS DATAFLOW
 

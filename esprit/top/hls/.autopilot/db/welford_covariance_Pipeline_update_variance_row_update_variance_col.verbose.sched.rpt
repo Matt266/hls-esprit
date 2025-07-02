@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_Pipeline_update_variance_row_update_variance_col'
 ================================================================
-* Date:           Thu Jun 26 20:14:13 2025
+* Date:           Wed Jul  2 09:31:53 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -188,7 +188,7 @@ ST_5 : Operation 103 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation
 State 6 <SV = 5> <Delay = 13.3>
 ST_6 : Operation 95 [1/1] (0.00ns)   --->   "%specloopname_ln0 = specloopname void @_ssdm_op_SpecLoopName, void @update_variance_row_update_variance_col_str"   --->   Operation 95 'specloopname' 'specloopname_ln0' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 96 [1/1] (0.00ns)   --->   "%speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 16, i64 16, i64 16"   --->   Operation 96 'speclooptripcount' 'speclooptripcount_ln0' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 97 [1/1] (0.00ns)   --->   "%specpipeline_ln24 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_0" [welford_covariance.cpp:24]   --->   Operation 97 'specpipeline' 'specpipeline_ln24' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 97 [1/1] (0.00ns)   --->   "%specpipeline_ln24 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_8" [welford_covariance.cpp:24]   --->   Operation 97 'specpipeline' 'specpipeline_ln24' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 98 [1/2] (12.6ns)   --->   "%tmp2_re_7 = fadd i32 %tmp_re, i32 %tmp5_re" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->welford_covariance.cpp:25]   --->   Operation 98 'fadd' 'tmp2_re_7' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
 ST_6 : Operation 99 [1/2] (12.6ns)   --->   "%tmp2_im_7 = fadd i32 %tmp_im, i32 %tmp5_im" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->welford_covariance.cpp:25]   --->   Operation 99 'fadd' 'tmp2_im_7' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
 ST_6 : Operation 100 [1/1] (0.67ns)   --->   "%store_ln25 = store i32 %tmp2_re_7, i4 %this_re_2" [welford_covariance.cpp:25]   --->   Operation 100 'store' 'store_ln25' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 16> <RAM>

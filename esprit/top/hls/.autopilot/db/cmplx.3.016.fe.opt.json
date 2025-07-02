@@ -1,63 +1,67 @@
 {
   "0": {
     "basicblocks": 1,
-    "calls": "5 3",
+    "calls": "5 8",
     "file": "top.cpp",
     "fileloc": 6,
-    "instructions": 20,
+    "instructions": 26,
     "name": "top",
-    "total_instructions": 8978
+    "total_instructions": 1317
   },
   "1": {
-    "basicblocks": 1,
+    "basicblocks": 7,
     "calls": "",
-    "file": "absfloat.cpp",
-    "fileloc": 6,
-    "instructions": 8,
-    "name": "abs",
-    "total_instructions": 8
+    "file": "matrix_multiply.hpp",
+    "fileloc": 407,
+    "instructions": 88,
+    "loads": {
+      "L": 16
+    },
+    "name": "matrixMultiplyAddTree<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, my_mmul_traits, hls::x_complex<float>, hls::x_complex<float> >",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 88
   },
   "2": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "x_matrix_utils.hpp",
-    "fileloc": 68,
-    "instructions": 9,
+    "basicblocks": 29,
+    "calls": "1",
+    "file": "matrix_multiply.hpp",
+    "fileloc": 652,
+    "instructions": 216,
     "loads": {
-      "L": 2
+      "L": 4
     },
-    "name": "GetMatrixElement<xf::solver::NoTranspose, 4, 4, hls::x_complex<float> >",
+    "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_mmul_traits>",
     "stores": {
-      "L": 2
+      "L": 17
     },
-    "total_instructions": 9
+    "total_instructions": 304
   },
   "3": {
-    "basicblocks": 172,
-    "calls": "1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6 2 2 4 6",
-    "file": "qr_iteration.cpp",
-    "fileloc": 15,
-    "instructions": 6457,
+    "basicblocks": 58,
+    "calls": "7 7 7 7 7",
+    "file": "qrf.hpp",
+    "fileloc": 702,
+    "instructions": 592,
     "loads": {
-      "L": 924
+      "G": 4,
+      "L": 25
     },
-    "name": "qr_iteration",
+    "name": "qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >",
     "stores": {
-      "L": 562
+      "L": 30
     },
-    "total_instructions": 8705
+    "total_instructions": 632
   },
   "4": {
     "basicblocks": 1,
-    "calls": "",
-    "file": "hls_x_complex.h",
-    "fileloc": 119,
-    "instructions": 9,
-    "name": "operator*",
-    "stores": {
-      "L": 2
-    },
-    "total_instructions": 9
+    "calls": "3",
+    "file": "qrf.hpp",
+    "fileloc": 867,
+    "instructions": 2,
+    "name": "qrf<false, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_qrf_traits>",
+    "total_instructions": 634
   },
   "5": {
     "basicblocks": 37,
@@ -76,26 +80,35 @@
   },
   "6": {
     "basicblocks": 1,
-    "calls": "",
-    "file": "hls_x_complex.h",
-    "fileloc": 201,
-    "instructions": 5,
-    "name": "operator+",
-    "stores": {
-      "L": 2
-    },
-    "total_instructions": 5
+    "calls": "4 2",
+    "file": "qr_iteration.cpp",
+    "fileloc": 38,
+    "instructions": 11,
+    "name": "qr_single_iteration",
+    "total_instructions": 949
   },
   "7": {
     "basicblocks": 1,
     "calls": "",
-    "file": "hls_x_complex.h",
-    "fileloc": 351,
-    "instructions": 4,
-    "name": "x_conj<float>",
-    "stores": {
-      "L": 2
+    "file": "absfloat.cpp",
+    "fileloc": 6,
+    "instructions": 8,
+    "name": "abs",
+    "total_instructions": 8
+  },
+  "8": {
+    "basicblocks": 24,
+    "calls": "6",
+    "file": "qr_iteration.cpp",
+    "fileloc": 63,
+    "instructions": 89,
+    "loads": {
+      "L": 3
     },
-    "total_instructions": 4
+    "name": "qr_iteration",
+    "stores": {
+      "L": 3
+    },
+    "total_instructions": 1038
   }
 }

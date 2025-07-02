@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_Pipeline_calc_mean_next'
 ================================================================
-* Date:           Thu Jun 26 20:14:12 2025
+* Date:           Wed Jul  2 09:31:52 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -150,9 +150,9 @@ ST_9 : Operation 50 [2/2] (12.6ns)   --->   "%tmp2_im = fadd i32 %tmp_im, i32 %t
 ST_9 : Operation 61 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 61 'ret' 'ret_ln0' <Predicate = (icmp_ln17)> <Delay = 0.42>
 
 State 10 <SV = 9> <Delay = 13.3>
-ST_10 : Operation 51 [1/1] (0.00ns)   --->   "%specpipeline_ln18 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_0" [welford_covariance.cpp:18]   --->   Operation 51 'specpipeline' 'specpipeline_ln18' <Predicate = true> <Delay = 0.00>
+ST_10 : Operation 51 [1/1] (0.00ns)   --->   "%specpipeline_ln18 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_8" [welford_covariance.cpp:18]   --->   Operation 51 'specpipeline' 'specpipeline_ln18' <Predicate = true> <Delay = 0.00>
 ST_10 : Operation 52 [1/1] (0.00ns)   --->   "%speclooptripcount_ln17 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4" [welford_covariance.cpp:17]   --->   Operation 52 'speclooptripcount' 'speclooptripcount_ln17' <Predicate = true> <Delay = 0.00>
-ST_10 : Operation 53 [1/1] (0.00ns)   --->   "%specloopname_ln17 = specloopname void @_ssdm_op_SpecLoopName, void @empty_10" [welford_covariance.cpp:17]   --->   Operation 53 'specloopname' 'specloopname_ln17' <Predicate = true> <Delay = 0.00>
+ST_10 : Operation 53 [1/1] (0.00ns)   --->   "%specloopname_ln17 = specloopname void @_ssdm_op_SpecLoopName, void @empty_13" [welford_covariance.cpp:17]   --->   Operation 53 'specloopname' 'specloopname_ln17' <Predicate = true> <Delay = 0.00>
 ST_10 : Operation 54 [1/2] (12.6ns)   --->   "%tmp2_re = fadd i32 %tmp_re, i32 %tmp_re_4" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->welford_covariance.cpp:19]   --->   Operation 54 'fadd' 'tmp2_re' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
 ST_10 : Operation 55 [1/2] (12.6ns)   --->   "%tmp2_im = fadd i32 %tmp_im, i32 %tmp_im_4" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->welford_covariance.cpp:19]   --->   Operation 55 'fadd' 'tmp2_im' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
 ST_10 : Operation 56 [1/1] (0.00ns)   --->   "%mean_next_re_addr = getelementptr i32 %mean_next_re, i64 0, i64 %zext_ln17" [welford_covariance.cpp:19]   --->   Operation 56 'getelementptr' 'mean_next_re_addr' <Predicate = true> <Delay = 0.00>
@@ -171,7 +171,7 @@ Target clock period: 40.000ns, clock uncertainty: 10.800ns.
 The critical path consists of the following:
 	'store' operation 0 bit ('store_ln17', welford_covariance.cpp:17) of constant 0 on local variable 'n', welford_covariance.cpp:17 [10]  (0.427 ns)
 	'load' operation 3 bit ('n', welford_covariance.cpp:17) on local variable 'n', welford_covariance.cpp:17 [13]  (0.000 ns)
-	'add' operation 3 bit ('add_ln17', welford_covariance.cpp:17) [15]  (0.673 ns)
+	'icmp' operation 1 bit ('icmp_ln17', welford_covariance.cpp:17) [14]  (0.673 ns)
 	'store' operation 0 bit ('store_ln17', welford_covariance.cpp:17) of variable 'add_ln17', welford_covariance.cpp:17 on local variable 'n', welford_covariance.cpp:17 [40]  (0.427 ns)
 
  <State 2>: 13.330ns

@@ -19,8 +19,10 @@
 using namespace std;
 
 // wrapc file define:
-#define AUTOTB_TVIN_args "../tv/cdatafile/c.top.autotvin_args.dat"
-#define AUTOTB_TVOUT_args "../tv/cdatafile/c.top.autotvout_args.dat"
+#define AUTOTB_TVIN_args_a "../tv/cdatafile/c.top.autotvin_args_a.dat"
+#define AUTOTB_TVOUT_args_a "../tv/cdatafile/c.top.autotvout_args_a.dat"
+#define AUTOTB_TVIN_args_b "../tv/cdatafile/c.top.autotvin_args_b.dat"
+#define AUTOTB_TVOUT_args_b "../tv/cdatafile/c.top.autotvout_args_b.dat"
 #define AUTOTB_TVIN_vectorXStrm "../tv/cdatafile/c.top.autotvin_vectorXStrm.dat"
 #define WRAPC_STREAM_SIZE_IN_vectorXStrm "../tv/stream_size/stream_size_in_vectorXStrm.dat"
 #define WRAPC_STREAM_INGRESS_STATUS_vectorXStrm "../tv/stream_size/stream_ingress_status_vectorXStrm.dat"
@@ -1161,23 +1163,34 @@ namespace hls::sim
 
 
 extern "C"
-void top_hw_stub_wrapper(void*, void*, void*);
+void top_hw_stub_wrapper(void*, void*, void*, void*);
 
 extern "C"
-void apatb_top_hw(void* __xlx_apatb_param_args, void* __xlx_apatb_param_vectorXStrm, void* __xlx_apatb_param_vectorEigvalsStrm)
+void apatb_top_hw(void* __xlx_apatb_param_args_a, void* __xlx_apatb_param_args_b, void* __xlx_apatb_param_vectorXStrm, void* __xlx_apatb_param_vectorEigvalsStrm)
 {
   static hls::sim::Register port0 {
-    .name = "args",
-    .width = 64,
+    .name = "args_a",
+    .width = 32,
 #ifdef POST_CHECK
 #else
     .owriter = nullptr,
-    .iwriter = new hls::sim::Writer(AUTOTB_TVIN_args),
+    .iwriter = new hls::sim::Writer(AUTOTB_TVIN_args_a),
 #endif
   };
-  port0.param = __xlx_apatb_param_args;
+  port0.param = __xlx_apatb_param_args_a;
 
-  static hls::sim::Stream<hls::sim::Byte<8>> port1 {
+  static hls::sim::Register port1 {
+    .name = "args_b",
+    .width = 32,
+#ifdef POST_CHECK
+#else
+    .owriter = nullptr,
+    .iwriter = new hls::sim::Writer(AUTOTB_TVIN_args_b),
+#endif
+  };
+  port1.param = __xlx_apatb_param_args_b;
+
+  static hls::sim::Stream<hls::sim::Byte<8>> port2 {
     .width = 64,
     .name = "vectorXStrm",
 #ifdef POST_CHECK
@@ -1188,10 +1201,10 @@ void apatb_top_hw(void* __xlx_apatb_param_args, void* __xlx_apatb_param_vectorXS
     .gwriter = new hls::sim::Writer(WRAPC_STREAM_INGRESS_STATUS_vectorXStrm),
 #endif
   };
-  port1.param = (hls::stream<hls::sim::Byte<8>>*)__xlx_apatb_param_vectorXStrm;
-  port1.hasWrite = false;
+  port2.param = (hls::stream<hls::sim::Byte<8>>*)__xlx_apatb_param_vectorXStrm;
+  port2.hasWrite = false;
 
-  static hls::sim::Stream<hls::sim::Byte<8>> port2 {
+  static hls::sim::Stream<hls::sim::Byte<8>> port3 {
     .width = 64,
     .name = "vectorEigvalsStrm",
 #ifdef POST_CHECK
@@ -1202,30 +1215,32 @@ void apatb_top_hw(void* __xlx_apatb_param_args, void* __xlx_apatb_param_vectorXS
     .gwriter = new hls::sim::Writer(WRAPC_STREAM_EGRESS_STATUS_vectorEigvalsStrm),
 #endif
   };
-  port2.param = (hls::stream<hls::sim::Byte<8>>*)__xlx_apatb_param_vectorEigvalsStrm;
-  port2.hasWrite = true;
+  port3.param = (hls::stream<hls::sim::Byte<8>>*)__xlx_apatb_param_vectorEigvalsStrm;
+  port3.hasWrite = true;
 
   try {
 #ifdef POST_CHECK
     CodeState = ENTER_WRAPC_PC;
-    check(port1);
     check(port2);
+    check(port3);
 #else
     static hls::sim::RefTCL tcl("../tv/cdatafile/ref.tcl");
     CodeState = DUMP_INPUTS;
     dump(port0, port0.iwriter, tcl.AESL_transaction);
+    dump(port1, port1.iwriter, tcl.AESL_transaction);
     port0.doTCL(tcl);
-    port1.markSize();
-    port1.buffer();
-    port2.markSize();
-    CodeState = CALL_C_DUT;
-    top_hw_stub_wrapper(__xlx_apatb_param_args, __xlx_apatb_param_vectorXStrm, __xlx_apatb_param_vectorEigvalsStrm);
-    port2.buffer();
-    dump(port1, tcl.AESL_transaction);
     port1.doTCL(tcl);
-    CodeState = DUMP_OUTPUTS;
+    port2.markSize();
+    port2.buffer();
+    port3.markSize();
+    CodeState = CALL_C_DUT;
+    top_hw_stub_wrapper(__xlx_apatb_param_args_a, __xlx_apatb_param_args_b, __xlx_apatb_param_vectorXStrm, __xlx_apatb_param_vectorEigvalsStrm);
+    port3.buffer();
     dump(port2, tcl.AESL_transaction);
     port2.doTCL(tcl);
+    CodeState = DUMP_OUTPUTS;
+    dump(port3, tcl.AESL_transaction);
+    port3.doTCL(tcl);
     tcl.AESL_transaction++;
 #endif
   } catch (const hls::sim::SimException &e) {

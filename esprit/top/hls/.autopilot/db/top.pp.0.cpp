@@ -6193,18 +6193,11 @@ constexpr int num_snapshots = 500;
 constexpr int eigvec_iters = 180;
 
 struct top_axil_args{
-    int num_snapshots;
-    int vec_iterations;
+    int a;
+    int b;
 };
 
 __attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm);
-
-struct my_qrf_traits {
-    static const int ARCH = 1;
-    static const int CALC_ROT_II = 1;
-    static const int UPDATE_II = 4;
-    static const int UNROLL_FACTOR = 1;
-};
 # 2 "top.cpp" 2
 
 # 1 "./welford_covariance.hpp" 1
@@ -6234,7 +6227,10 @@ __attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args, hls::stream<
 #pragma HLS INTERFACE mode=s_axilite port=return
 #pragma HLS INTERFACE port=return mode=ap_ctrl_hs
 
-#pragma HLS INTERFACE mode=s_axilite port=args
+
+#pragma HLS disaggregate variable = args
+#pragma HLS interface s_axilite port = args->a
+#pragma HLS interface s_axilite port = args->b
 
 #pragma HLS DATAFLOW
 

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_Pipeline_2'
 ================================================================
-* Date:           Thu Jun 26 20:14:09 2025
+* Date:           Wed Jul  2 09:31:49 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -91,7 +91,7 @@ ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%arrayinit_curidx5_load = load i2 %a
 ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%zext_ln7 = zext i2 %arrayinit_curidx5_load" [welford_covariance.cpp:7]   --->   Operation 8 'zext' 'zext_ln7' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%R_re_addr = getelementptr i32 %R_re, i64 0, i64 %zext_ln7" [welford_covariance.cpp:7]   --->   Operation 9 'getelementptr' 'R_re_addr' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%R_im_addr = getelementptr i32 %R_im, i64 0, i64 %zext_ln7" [welford_covariance.cpp:7]   --->   Operation 10 'getelementptr' 'R_im_addr' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%specpipeline_ln7 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_0" [welford_covariance.cpp:7]   --->   Operation 11 'specpipeline' 'specpipeline_ln7' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%specpipeline_ln7 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_8" [welford_covariance.cpp:7]   --->   Operation 11 'specpipeline' 'specpipeline_ln7' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%speclooptripcount_ln7 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 3, i64 3, i64 3" [welford_covariance.cpp:7]   --->   Operation 12 'speclooptripcount' 'speclooptripcount_ln7' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 13 [1/1] (0.54ns)   --->   "%add_ln7 = add i2 %arrayinit_curidx5_load, i2 1" [welford_covariance.cpp:7]   --->   Operation 13 'add' 'add_ln7' <Predicate = true> <Delay = 0.54> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_1 : Operation 14 [1/1] (0.67ns)   --->   "%store_ln7 = store i32 0, i4 %R_re_addr" [welford_covariance.cpp:7]   --->   Operation 14 'store' 'store_ln7' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 16> <RAM>

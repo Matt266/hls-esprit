@@ -28,17 +28,20 @@
 //        others - reserved
 // 0x10 : Auto Restart Counter 0
 //        bit 31~0 - auto_restart_counter_0 (Read/Write)
-// 0x14 : Data signal of args
-//        bit 31~0 - args[31:0] (Read/Write)
-// 0x18 : Data signal of args
-//        bit 31~0 - args[63:32] (Read/Write)
-// 0x1c : reserved
+// 0x14 : Data signal of args_a
+//        bit 31~0 - args_a[31:0] (Read/Write)
+// 0x18 : reserved
+// 0x1c : Data signal of args_b
+//        bit 31~0 - args_b[31:0] (Read/Write)
+// 0x20 : reserved
 // (SC = Self Clear, COR = Clear on Read, TOW = Toggle on Write, COH = Clear on Handshake)
 
-#define XTOP_CONTROL_ADDR_AP_CTRL   0x00
-#define XTOP_CONTROL_ADDR_GIE       0x04
-#define XTOP_CONTROL_ADDR_IER       0x08
-#define XTOP_CONTROL_ADDR_ISR       0x0c
-#define XTOP_CONTROL_ADDR_ARGS_DATA 0x14
-#define XTOP_CONTROL_BITS_ARGS_DATA 64
+#define XTOP_CONTROL_ADDR_AP_CTRL     0x00
+#define XTOP_CONTROL_ADDR_GIE         0x04
+#define XTOP_CONTROL_ADDR_IER         0x08
+#define XTOP_CONTROL_ADDR_ISR         0x0c
+#define XTOP_CONTROL_ADDR_ARGS_A_DATA 0x14
+#define XTOP_CONTROL_BITS_ARGS_A_DATA 32
+#define XTOP_CONTROL_ADDR_ARGS_B_DATA 0x1c
+#define XTOP_CONTROL_BITS_ARGS_B_DATA 32
 
