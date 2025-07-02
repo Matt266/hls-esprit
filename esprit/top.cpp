@@ -17,6 +17,6 @@ void top(top_axil_args *args, hls::stream<hls::x_complex<float>> &vectorXStrm, h
     hls::stream<hls::x_complex<float>> matrixRStrm;
     #pragma HLS STREAM variable = matrixRStrm depth = 16
 
-    welford_covariance(num_snapshots, vectorXStrm, matrixRStrm);
-    qr_iteration(eigvec_iters, matrixRStrm, vectorEigvalsStrm);
+    welford_covariance<N>(num_snapshots, vectorXStrm, matrixRStrm);
+    qr_iteration<N>(eigvec_iters, matrixRStrm, vectorEigvalsStrm);
 }

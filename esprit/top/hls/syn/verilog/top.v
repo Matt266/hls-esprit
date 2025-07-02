@@ -80,33 +80,33 @@ wire    ap_start;
 wire    ap_ready;
 wire    ap_done;
 wire    ap_idle;
-wire    welford_covariance_U0_ap_start;
-wire    welford_covariance_U0_ap_done;
-wire    welford_covariance_U0_ap_continue;
-wire    welford_covariance_U0_ap_idle;
-wire    welford_covariance_U0_ap_ready;
-wire    welford_covariance_U0_start_out;
-wire    welford_covariance_U0_start_write;
-wire    welford_covariance_U0_vectorXStrm_read;
-wire   [63:0] welford_covariance_U0_matrixRStrm_din;
-wire    welford_covariance_U0_matrixRStrm_write;
-wire    qr_iteration_U0_ap_start;
-wire    qr_iteration_U0_ap_done;
-wire    qr_iteration_U0_ap_continue;
-wire    qr_iteration_U0_ap_idle;
-wire    qr_iteration_U0_ap_ready;
-wire    qr_iteration_U0_matrixRStrm_read;
-wire   [63:0] qr_iteration_U0_vectorEigvalsStrm_din;
-wire    qr_iteration_U0_vectorEigvalsStrm_write;
+wire    welford_covariance_4_U0_ap_start;
+wire    welford_covariance_4_U0_ap_done;
+wire    welford_covariance_4_U0_ap_continue;
+wire    welford_covariance_4_U0_ap_idle;
+wire    welford_covariance_4_U0_ap_ready;
+wire    welford_covariance_4_U0_start_out;
+wire    welford_covariance_4_U0_start_write;
+wire    welford_covariance_4_U0_vectorXStrm_read;
+wire   [63:0] welford_covariance_4_U0_matrixRStrm_din;
+wire    welford_covariance_4_U0_matrixRStrm_write;
+wire    qr_iteration_4_U0_ap_start;
+wire    qr_iteration_4_U0_ap_done;
+wire    qr_iteration_4_U0_ap_continue;
+wire    qr_iteration_4_U0_ap_idle;
+wire    qr_iteration_4_U0_ap_ready;
+wire    qr_iteration_4_U0_matrixRStrm_read;
+wire   [63:0] qr_iteration_4_U0_vectorEigvalsStrm_din;
+wire    qr_iteration_4_U0_vectorEigvalsStrm_write;
 wire    matrixRStrm_full_n;
 wire   [63:0] matrixRStrm_dout;
 wire   [4:0] matrixRStrm_num_data_valid;
 wire   [4:0] matrixRStrm_fifo_cap;
 wire    matrixRStrm_empty_n;
-wire   [0:0] start_for_qr_iteration_U0_din;
-wire    start_for_qr_iteration_U0_full_n;
-wire   [0:0] start_for_qr_iteration_U0_dout;
-wire    start_for_qr_iteration_U0_empty_n;
+wire   [0:0] start_for_qr_iteration_4_U0_din;
+wire    start_for_qr_iteration_4_U0_full_n;
+wire   [0:0] start_for_qr_iteration_4_U0_dout;
+wire    start_for_qr_iteration_4_U0_empty_n;
 
 top_control_s_axi #(
     .C_S_AXI_ADDR_WIDTH( C_S_AXI_CONTROL_ADDR_WIDTH ),
@@ -142,43 +142,43 @@ control_s_axi_U(
     .ap_idle(ap_idle)
 );
 
-top_welford_covariance welford_covariance_U0(
+top_welford_covariance_4_s welford_covariance_4_U0(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst_int),
-    .ap_start(welford_covariance_U0_ap_start),
-    .start_full_n(start_for_qr_iteration_U0_full_n),
-    .ap_done(welford_covariance_U0_ap_done),
-    .ap_continue(welford_covariance_U0_ap_continue),
-    .ap_idle(welford_covariance_U0_ap_idle),
-    .ap_ready(welford_covariance_U0_ap_ready),
-    .start_out(welford_covariance_U0_start_out),
-    .start_write(welford_covariance_U0_start_write),
+    .ap_start(welford_covariance_4_U0_ap_start),
+    .start_full_n(start_for_qr_iteration_4_U0_full_n),
+    .ap_done(welford_covariance_4_U0_ap_done),
+    .ap_continue(welford_covariance_4_U0_ap_continue),
+    .ap_idle(welford_covariance_4_U0_ap_idle),
+    .ap_ready(welford_covariance_4_U0_ap_ready),
+    .start_out(welford_covariance_4_U0_start_out),
+    .start_write(welford_covariance_4_U0_start_write),
     .vectorXStrm_dout(vectorXStrm_dout),
     .vectorXStrm_empty_n(vectorXStrm_empty_n),
-    .vectorXStrm_read(welford_covariance_U0_vectorXStrm_read),
-    .matrixRStrm_din(welford_covariance_U0_matrixRStrm_din),
+    .vectorXStrm_read(welford_covariance_4_U0_vectorXStrm_read),
+    .matrixRStrm_din(welford_covariance_4_U0_matrixRStrm_din),
     .matrixRStrm_num_data_valid(matrixRStrm_num_data_valid),
     .matrixRStrm_fifo_cap(matrixRStrm_fifo_cap),
     .matrixRStrm_full_n(matrixRStrm_full_n),
-    .matrixRStrm_write(welford_covariance_U0_matrixRStrm_write)
+    .matrixRStrm_write(welford_covariance_4_U0_matrixRStrm_write)
 );
 
-top_qr_iteration qr_iteration_U0(
+top_qr_iteration_4_s qr_iteration_4_U0(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst_int),
-    .ap_start(qr_iteration_U0_ap_start),
-    .ap_done(qr_iteration_U0_ap_done),
-    .ap_continue(qr_iteration_U0_ap_continue),
-    .ap_idle(qr_iteration_U0_ap_idle),
-    .ap_ready(qr_iteration_U0_ap_ready),
+    .ap_start(qr_iteration_4_U0_ap_start),
+    .ap_done(qr_iteration_4_U0_ap_done),
+    .ap_continue(qr_iteration_4_U0_ap_continue),
+    .ap_idle(qr_iteration_4_U0_ap_idle),
+    .ap_ready(qr_iteration_4_U0_ap_ready),
     .matrixRStrm_dout(matrixRStrm_dout),
     .matrixRStrm_num_data_valid(matrixRStrm_num_data_valid),
     .matrixRStrm_fifo_cap(matrixRStrm_fifo_cap),
     .matrixRStrm_empty_n(matrixRStrm_empty_n),
-    .matrixRStrm_read(qr_iteration_U0_matrixRStrm_read),
-    .vectorEigvalsStrm_din(qr_iteration_U0_vectorEigvalsStrm_din),
+    .matrixRStrm_read(qr_iteration_4_U0_matrixRStrm_read),
+    .vectorEigvalsStrm_din(qr_iteration_4_U0_vectorEigvalsStrm_din),
     .vectorEigvalsStrm_full_n(vectorEigvalsStrm_full_n),
-    .vectorEigvalsStrm_write(qr_iteration_U0_vectorEigvalsStrm_write)
+    .vectorEigvalsStrm_write(qr_iteration_4_U0_vectorEigvalsStrm_write)
 );
 
 top_fifo_w64_d16_S_x0 matrixRStrm_U(
@@ -186,34 +186,34 @@ top_fifo_w64_d16_S_x0 matrixRStrm_U(
     .reset(ap_rst_int),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(welford_covariance_U0_matrixRStrm_din),
+    .if_din(welford_covariance_4_U0_matrixRStrm_din),
     .if_full_n(matrixRStrm_full_n),
-    .if_write(welford_covariance_U0_matrixRStrm_write),
+    .if_write(welford_covariance_4_U0_matrixRStrm_write),
     .if_dout(matrixRStrm_dout),
     .if_num_data_valid(matrixRStrm_num_data_valid),
     .if_fifo_cap(matrixRStrm_fifo_cap),
     .if_empty_n(matrixRStrm_empty_n),
-    .if_read(qr_iteration_U0_matrixRStrm_read)
+    .if_read(qr_iteration_4_U0_matrixRStrm_read)
 );
 
-top_start_for_qr_iteration_U0 start_for_qr_iteration_U0_U(
+top_start_for_qr_iteration_4_U0 start_for_qr_iteration_4_U0_U(
     .clk(ap_clk),
     .reset(ap_rst_int),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(start_for_qr_iteration_U0_din),
-    .if_full_n(start_for_qr_iteration_U0_full_n),
-    .if_write(welford_covariance_U0_start_write),
-    .if_dout(start_for_qr_iteration_U0_dout),
-    .if_empty_n(start_for_qr_iteration_U0_empty_n),
-    .if_read(qr_iteration_U0_ap_ready)
+    .if_din(start_for_qr_iteration_4_U0_din),
+    .if_full_n(start_for_qr_iteration_4_U0_full_n),
+    .if_write(welford_covariance_4_U0_start_write),
+    .if_dout(start_for_qr_iteration_4_U0_dout),
+    .if_empty_n(start_for_qr_iteration_4_U0_empty_n),
+    .if_read(qr_iteration_4_U0_ap_ready)
 );
 
-assign ap_done = qr_iteration_U0_ap_done;
+assign ap_done = qr_iteration_4_U0_ap_done;
 
-assign ap_idle = (welford_covariance_U0_ap_idle & qr_iteration_U0_ap_idle);
+assign ap_idle = (welford_covariance_4_U0_ap_idle & qr_iteration_4_U0_ap_idle);
 
-assign ap_ready = welford_covariance_U0_ap_ready;
+assign ap_ready = welford_covariance_4_U0_ap_ready;
 
 always @ (*) begin
     ap_rst_int = (~ap_rst_n | ap_rst_sw);
@@ -221,20 +221,20 @@ end
 
 assign ap_rst_n_inv = ap_rst_int;
 
-assign qr_iteration_U0_ap_continue = 1'b1;
+assign qr_iteration_4_U0_ap_continue = 1'b1;
 
-assign qr_iteration_U0_ap_start = start_for_qr_iteration_U0_empty_n;
+assign qr_iteration_4_U0_ap_start = start_for_qr_iteration_4_U0_empty_n;
 
-assign start_for_qr_iteration_U0_din = 1'b1;
+assign start_for_qr_iteration_4_U0_din = 1'b1;
 
-assign vectorEigvalsStrm_din = qr_iteration_U0_vectorEigvalsStrm_din;
+assign vectorEigvalsStrm_din = qr_iteration_4_U0_vectorEigvalsStrm_din;
 
-assign vectorEigvalsStrm_write = qr_iteration_U0_vectorEigvalsStrm_write;
+assign vectorEigvalsStrm_write = qr_iteration_4_U0_vectorEigvalsStrm_write;
 
-assign vectorXStrm_read = welford_covariance_U0_vectorXStrm_read;
+assign vectorXStrm_read = welford_covariance_4_U0_vectorXStrm_read;
 
-assign welford_covariance_U0_ap_continue = 1'b1;
+assign welford_covariance_4_U0_ap_continue = 1'b1;
 
-assign welford_covariance_U0_ap_start = ap_start;
+assign welford_covariance_4_U0_ap_start = ap_start;
 
 endmodule //top

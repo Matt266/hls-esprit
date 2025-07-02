@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_alt_Pipeline_calc_rotations'
 ================================================================
-* Date:           Wed Jul  2 10:51:57 2025
+* Date:           Wed Jul  2 12:17:15 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -110,14 +110,14 @@ ST_1 : Operation 25 [1/1] (0.00ns)   --->   "%cmp60_read = read i1 @_ssdm_op_Rea
 ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%add_ln762_read = read i2 @_ssdm_op_Read.ap_auto.i2, i2 %add_ln762"   --->   Operation 26 'read' 'add_ln762_read' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%sext_ln762_read = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %sext_ln762"   --->   Operation 27 'read' 'sext_ln762_read' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%sext_ln762_cast = sext i32 %sext_ln762_read"   --->   Operation 28 'sext' 'sext_ln762_cast' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_4, void @empty_23, i32 0, i32 0, void @empty_8, i32 0, i32 0, void @empty_8, void @empty_8, void @empty_8, i32 0, i32 0, i32 0, i32 0, void @empty_8, void @empty_8, i32 4294967295, i32 0, i32 0"   --->   Operation 29 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 30 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_3, void @empty_23, i32 0, i32 0, void @empty_8, i32 0, i32 0, void @empty_8, void @empty_8, void @empty_8, i32 0, i32 0, i32 0, i32 0, void @empty_8, void @empty_8, i32 4294967295, i32 0, i32 0"   --->   Operation 30 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_2, void @empty_23, i32 0, i32 0, void @empty_8, i32 0, i32 0, void @empty_8, void @empty_8, void @empty_8, i32 0, i32 0, i32 0, i32 0, void @empty_8, void @empty_8, i32 4294967295, i32 0, i32 0"   --->   Operation 31 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_1, void @empty_23, i32 0, i32 0, void @empty_8, i32 0, i32 0, void @empty_8, void @empty_8, void @empty_8, i32 0, i32 0, i32 0, i32 0, void @empty_8, void @empty_8, i32 4294967295, i32 0, i32 0"   --->   Operation 32 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_0, void @empty_23, i32 0, i32 0, void @empty_8, i32 0, i32 0, void @empty_8, void @empty_8, void @empty_8, i32 0, i32 0, i32 0, i32 0, void @empty_8, void @empty_8, i32 4294967295, i32 0, i32 0"   --->   Operation 33 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_2, void @empty_23, i32 0, i32 0, void @empty_8, i32 0, i32 0, void @empty_8, void @empty_8, void @empty_8, i32 0, i32 0, i32 0, i32 0, void @empty_8, void @empty_8, i32 4294967295, i32 0, i32 0"   --->   Operation 34 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_1, void @empty_23, i32 0, i32 0, void @empty_8, i32 0, i32 0, void @empty_8, void @empty_8, void @empty_8, i32 0, i32 0, i32 0, i32 0, void @empty_8, void @empty_8, i32 4294967295, i32 0, i32 0"   --->   Operation 35 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot, void @empty_23, i32 0, i32 0, void @empty_8, i32 0, i32 0, void @empty_8, void @empty_8, void @empty_8, i32 0, i32 0, i32 0, i32 0, void @empty_8, void @empty_8, i32 4294967295, i32 0, i32 0"   --->   Operation 36 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_4, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 29 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 30 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_3, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 30 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_2, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 31 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_1, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 32 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_0, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 33 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_2, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 34 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_1, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 35 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 36 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 37 [1/1] (0.42ns)   --->   "%store_ln725 = store i33 %sext_ln762_cast, i33 %seq_cnt" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:725]   --->   Operation 37 'store' 'store_ln725' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 38 [1/1] (0.00ns)   --->   "%br_ln0 = br void %for.body49"   --->   Operation 38 'br' 'br_ln0' <Predicate = true> <Delay = 0.00>
 
@@ -407,9 +407,9 @@ ST_21 : Operation 282 [2/5] (17.6ns)   --->   "%tmp_im_19 = fdiv i32 %dc_1, i32 
 ST_21 : Operation 360 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 360 'ret' 'ret_ln0' <Predicate = (icmp_ln762)> <Delay = 0.42>
 
 State 22 <SV = 21> <Delay = 20.6>
-ST_22 : Operation 283 [1/1] (0.00ns)   --->   "%specpipeline_ln764 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_8" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:764]   --->   Operation 283 'specpipeline' 'specpipeline_ln764' <Predicate = (!icmp_ln762)> <Delay = 0.00>
+ST_22 : Operation 283 [1/1] (0.00ns)   --->   "%specpipeline_ln764 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_6" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:764]   --->   Operation 283 'specpipeline' 'specpipeline_ln764' <Predicate = (!icmp_ln762)> <Delay = 0.00>
 ST_22 : Operation 284 [1/1] (0.00ns)   --->   "%speclooptripcount_ln763 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 1, i64 2, i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:763]   --->   Operation 284 'speclooptripcount' 'speclooptripcount_ln763' <Predicate = (!icmp_ln762)> <Delay = 0.00>
-ST_22 : Operation 285 [1/1] (0.00ns)   --->   "%specloopname_ln762 = specloopname void @_ssdm_op_SpecLoopName, void @empty_4" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:762]   --->   Operation 285 'specloopname' 'specloopname_ln762' <Predicate = (!icmp_ln762)> <Delay = 0.00>
+ST_22 : Operation 285 [1/1] (0.00ns)   --->   "%specloopname_ln762 = specloopname void @_ssdm_op_SpecLoopName, void @empty_21" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:762]   --->   Operation 285 'specloopname' 'specloopname_ln762' <Predicate = (!icmp_ln762)> <Delay = 0.00>
 ST_22 : Operation 286 [1/1] (0.00ns)   --->   "%p_039 = zext i2 %px_row1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:765]   --->   Operation 286 'zext' 'p_039' <Predicate = (!icmp_ln762)> <Delay = 0.00>
 ST_22 : Operation 287 [1/1] (0.00ns)   --->   "%p_040 = zext i2 %px_row2" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:766]   --->   Operation 287 'zext' 'p_040' <Predicate = (!icmp_ln762)> <Delay = 0.00>
 ST_22 : Operation 288 [1/1] (0.00ns)   --->   "%p_041 = zext i2 %px_col" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:767]   --->   Operation 288 'zext' 'p_041' <Predicate = (!icmp_ln762)> <Delay = 0.00>
@@ -523,15 +523,15 @@ The critical path consists of the following:
 
  <State 5>: 17.621ns
 The critical path consists of the following:
-	'fdiv' operation 32 bit ('x1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:225->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:387->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:773) [232]  (17.621 ns)
+	'fdiv' operation 32 bit ('x1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:225->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:370->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:773) [152]  (17.621 ns)
 
  <State 6>: 17.621ns
 The critical path consists of the following:
-	'fdiv' operation 32 bit ('x1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:225->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:370->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:773) [152]  (17.621 ns)
+	'fdiv' operation 32 bit ('x1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:225->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:387->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:773) [232]  (17.621 ns)
 
  <State 7>: 17.621ns
 The critical path consists of the following:
-	'fdiv' operation 32 bit ('x1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:225->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:370->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:773) [152]  (17.621 ns)
+	'fdiv' operation 32 bit ('x1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:225->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:387->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:773) [232]  (17.621 ns)
 
  <State 8>: 17.621ns
 The critical path consists of the following:
@@ -585,15 +585,15 @@ The critical path consists of the following:
 
  <State 19>: 17.621ns
 The critical path consists of the following:
-	'fdiv' operation 32 bit ('tmp.re', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:376->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:773) [172]  (17.621 ns)
+	'fdiv' operation 32 bit ('tmp.re', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:395->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:773) [251]  (17.621 ns)
 
  <State 20>: 17.621ns
 The critical path consists of the following:
-	'fdiv' operation 32 bit ('tmp.re', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:395->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:773) [251]  (17.621 ns)
+	'fdiv' operation 32 bit ('tmp.re', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:376->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:773) [172]  (17.621 ns)
 
  <State 21>: 17.621ns
 The critical path consists of the following:
-	'fdiv' operation 32 bit ('tmp.re', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:376->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:773) [172]  (17.621 ns)
+	'fdiv' operation 32 bit ('tmp.re', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:395->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:773) [251]  (17.621 ns)
 
  <State 22>: 20.600ns
 The critical path consists of the following:

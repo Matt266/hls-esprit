@@ -1,0 +1,520 @@
+
+
+================================================================
+== Vitis HLS Report for 'qr_single_iteration_4_s'
+================================================================
+* Date:           Wed Jul  2 12:17:20 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        top
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu48dr-ffvg1517-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  40.00 ns|  27.701 ns|    10.80 ns|
+    +--------+----------+-----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+-----------+-----+-----+----------+
+    |  Latency (cycles) |  Latency (absolute)  |  Interval | Pipeline |
+    |   min   |   max   |    min   |    max    | min | max |   Type   |
+    +---------+---------+----------+-----------+-----+-----+----------+
+    |      203|      438|  8.120 us|  17.520 us|  204|  439|  dataflow|
+    +---------+---------+----------+-----------+-----+-----+----------+
+
+    + Detail: 
+        * Instance: 
+        +---------------------------------------------------------------------------+-----------------------------------------------------------------+---------+---------+----------+-----------+-----+-----+---------+
+        |                                                                           |                                                                 |  Latency (cycles) |  Latency (absolute)  |  Interval | Pipeline|
+        |                                  Instance                                 |                              Module                             |   min   |   max   |    min   |    max    | min | max |   Type  |
+        +---------------------------------------------------------------------------+-----------------------------------------------------------------+---------+---------+----------+-----------+-----+-----+---------+
+        |grp_qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_s_fu_50  |qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_s  |      203|      438|  8.120 us|  17.520 us|  203|  438|       no|
+        |grp_matrixMultiply_fu_66                                                   |matrixMultiply                                                   |       84|       84|  3.360 us|   3.360 us|   84|   84|       no|
+        +---------------------------------------------------------------------------+-----------------------------------------------------------------+---------+---------+----------+-----------+-----+-----+---------+
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 2
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 4
+* Pipeline : 0
+* Dataflow Pipeline: 1
+  DF-Pipeline-0: Size = 4, States = { 1 2 3 4 }
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 0.00>
+ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%matrixQStrm = alloca i64 1"   --->   Operation 5 'alloca' 'matrixQStrm' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%matrixRStrm = alloca i64 1"   --->   Operation 6 'alloca' 'matrixRStrm' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
+ST_1 : Operation 7 [2/2] (0.00ns)   --->   "%call_ln51 = call void @qrf<false, 4, 4, x_complex<float>, x_complex<float>, my_qrf_traits<4> >, i64 %matrixTinStrm, i64 %matrixQStrm, i64 %matrixRStrm, i2 %CONFIG_BATCH_CNTS, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2" [./qr_iteration.hpp:51]   --->   Operation 7 'call' 'call_ln51' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 2 <SV = 1> <Delay = 0.00>
+ST_2 : Operation 8 [1/2] (0.00ns)   --->   "%call_ln51 = call void @qrf<false, 4, 4, x_complex<float>, x_complex<float>, my_qrf_traits<4> >, i64 %matrixTinStrm, i64 %matrixQStrm, i64 %matrixRStrm, i2 %CONFIG_BATCH_CNTS, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2" [./qr_iteration.hpp:51]   --->   Operation 8 'call' 'call_ln51' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 3 <SV = 2> <Delay = 0.00>
+ST_3 : Operation 9 [2/2] (0.00ns)   --->   "%call_ln55 = call void @matrixMultiply, i64 %matrixRStrm, i64 %matrixQStrm, i64 %matrixToutStrm" [./qr_iteration.hpp:55]   --->   Operation 9 'call' 'call_ln55' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 4 <SV = 3> <Delay = 0.00>
+ST_4 : Operation 10 [1/1] (0.00ns)   --->   "%specdataflowpipeline_ln44 = specdataflowpipeline void @_ssdm_op_SpecDataflowPipeline, i32 4294967295, i32 0, void @empty_6" [./qr_iteration.hpp:44]   --->   Operation 10 'specdataflowpipeline' 'specdataflowpipeline_ln44' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 11 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixToutStrm, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 11 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 12 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 12 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 13 [1/1] (0.00ns)   --->   "%empty = specchannel i32 @_ssdm_op_SpecChannel, void @matrixQStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixQStrm, i64 %matrixQStrm"   --->   Operation 13 'specchannel' 'empty' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 14 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 14 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 15 [1/1] (0.00ns)   --->   "%empty_51 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixRStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixRStrm, i64 %matrixRStrm"   --->   Operation 15 'specchannel' 'empty_51' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 16 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 16 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 17 [1/2] (0.00ns)   --->   "%call_ln55 = call void @matrixMultiply, i64 %matrixRStrm, i64 %matrixQStrm, i64 %matrixToutStrm" [./qr_iteration.hpp:55]   --->   Operation 17 'call' 'call_ln55' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_4 : Operation 18 [1/1] (0.00ns)   --->   "%ret_ln58 = ret" [./qr_iteration.hpp:58]   --->   Operation 18 'ret' 'ret_ln58' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+STG Binding: 
+---------------- STG Properties BEGIN ----------------
+- Is combinational: 0
+- Is one-state seq: 0
+- Is datapath-only: 0
+- Is pipelined: 0
+- Is top level: 0
+Port [ Return ] is wired: 1; IO mode=ap_ctrl_hs:ce=0
+Port [ matrixTinStrm]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+Port [ matrixToutStrm]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+Port [ CONFIG_BATCH_CNTS]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+Port [ void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+Port [ void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+Port [ void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+---------------- STG Properties END ------------------
+
+---------------- Datapath Model BEGIN ----------------
+
+<LifeTime>
+<method=bitvector/>
+matrixQStrm               (alloca              ) [ 01111]
+matrixRStrm               (alloca              ) [ 01111]
+call_ln51                 (call                ) [ 00000]
+specdataflowpipeline_ln44 (specdataflowpipeline) [ 00000]
+specinterface_ln0         (specinterface       ) [ 00000]
+specinterface_ln0         (specinterface       ) [ 00000]
+empty                     (specchannel         ) [ 00000]
+specinterface_ln0         (specinterface       ) [ 00000]
+empty_51                  (specchannel         ) [ 00000]
+specinterface_ln0         (specinterface       ) [ 00000]
+call_ln55                 (call                ) [ 00000]
+ret_ln58                  (ret                 ) [ 00000]
+</LifeTime>
+
+<model>
+
+<comp_list>
+<comp id="0" class="1000" name="matrixTinStrm">
+<pin_list>
+<pin id="1" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="matrixTinStrm"/></StgValue>
+</bind>
+</comp>
+
+<comp id="2" class="1000" name="matrixToutStrm">
+<pin_list>
+<pin id="3" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="matrixToutStrm"/></StgValue>
+</bind>
+</comp>
+
+<comp id="4" class="1000" name="CONFIG_BATCH_CNTS">
+<pin_list>
+<pin id="5" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="CONFIG_BATCH_CNTS"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="6" class="1000" name="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0">
+<pin_list>
+<pin id="7" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="8" class="1000" name="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1">
+<pin_list>
+<pin id="9" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="10" class="1000" name="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2">
+<pin_list>
+<pin id="11" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="12" class="1001" name="const_12">
+<pin_list>
+<pin id="13" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="14" class="1001" name="const_14">
+<pin_list>
+<pin id="15" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="qrf<false, 4, 4, x_complex<float>, x_complex<float>, my_qrf_traits<4> >"/></StgValue>
+</bind>
+</comp>
+
+<comp id="16" class="1001" name="const_16">
+<pin_list>
+<pin id="17" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="matrixMultiply"/></StgValue>
+</bind>
+</comp>
+
+<comp id="18" class="1001" name="const_18">
+<pin_list>
+<pin id="19" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecDataflowPipeline"/></StgValue>
+</bind>
+</comp>
+
+<comp id="20" class="1001" name="const_20">
+<pin_list>
+<pin id="21" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="22" class="1001" name="const_22">
+<pin_list>
+<pin id="23" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="24" class="1001" name="const_24">
+<pin_list>
+<pin id="25" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_6"/></StgValue>
+</bind>
+</comp>
+
+<comp id="26" class="1001" name="const_26">
+<pin_list>
+<pin id="27" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecInterface"/></StgValue>
+</bind>
+</comp>
+
+<comp id="28" class="1001" name="const_28">
+<pin_list>
+<pin id="29" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_23"/></StgValue>
+</bind>
+</comp>
+
+<comp id="30" class="1001" name="const_30">
+<pin_list>
+<pin id="31" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecChannel"/></StgValue>
+</bind>
+</comp>
+
+<comp id="32" class="1001" name="const_32">
+<pin_list>
+<pin id="33" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="matrixQStrm_str"/></StgValue>
+</bind>
+</comp>
+
+<comp id="34" class="1001" name="const_34">
+<pin_list>
+<pin id="35" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="36" class="1001" name="const_36">
+<pin_list>
+<pin id="37" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str"/></StgValue>
+</bind>
+</comp>
+
+<comp id="38" class="1001" name="const_38">
+<pin_list>
+<pin id="39" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="40" class="1001" name="const_40">
+<pin_list>
+<pin id="41" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="matrixRStrm_str"/></StgValue>
+</bind>
+</comp>
+
+<comp id="42" class="1004" name="matrixQStrm_fu_42">
+<pin_list>
+<pin id="43" dir="0" index="0" bw="1" slack="0"/>
+<pin id="44" dir="1" index="1" bw="64" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="matrixQStrm/1 "/>
+</bind>
+</comp>
+
+<comp id="46" class="1004" name="matrixRStrm_fu_46">
+<pin_list>
+<pin id="47" dir="0" index="0" bw="1" slack="0"/>
+<pin id="48" dir="1" index="1" bw="64" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="matrixRStrm/1 "/>
+</bind>
+</comp>
+
+<comp id="50" class="1004" name="grp_qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_s_fu_50">
+<pin_list>
+<pin id="51" dir="0" index="0" bw="0" slack="0"/>
+<pin id="52" dir="0" index="1" bw="64" slack="0"/>
+<pin id="53" dir="0" index="2" bw="64" slack="0"/>
+<pin id="54" dir="0" index="3" bw="64" slack="0"/>
+<pin id="55" dir="0" index="4" bw="2" slack="0"/>
+<pin id="56" dir="0" index="5" bw="2" slack="0"/>
+<pin id="57" dir="0" index="6" bw="2" slack="0"/>
+<pin id="58" dir="0" index="7" bw="2" slack="0"/>
+<pin id="59" dir="1" index="8" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln51/1 "/>
+</bind>
+</comp>
+
+<comp id="66" class="1004" name="grp_matrixMultiply_fu_66">
+<pin_list>
+<pin id="67" dir="0" index="0" bw="0" slack="0"/>
+<pin id="68" dir="0" index="1" bw="64" slack="2"/>
+<pin id="69" dir="0" index="2" bw="64" slack="2"/>
+<pin id="70" dir="0" index="3" bw="64" slack="0"/>
+<pin id="71" dir="1" index="4" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln55/3 "/>
+</bind>
+</comp>
+
+<comp id="74" class="1005" name="matrixQStrm_reg_74">
+<pin_list>
+<pin id="75" dir="0" index="0" bw="64" slack="0"/>
+<pin id="76" dir="1" index="1" bw="64" slack="0"/>
+</pin_list>
+<bind>
+<opset="matrixQStrm "/>
+</bind>
+</comp>
+
+<comp id="80" class="1005" name="matrixRStrm_reg_80">
+<pin_list>
+<pin id="81" dir="0" index="0" bw="64" slack="0"/>
+<pin id="82" dir="1" index="1" bw="64" slack="0"/>
+</pin_list>
+<bind>
+<opset="matrixRStrm "/>
+</bind>
+</comp>
+
+</comp_list>
+
+<net_list>
+<net id="45"><net_src comp="12" pin="0"/><net_sink comp="42" pin=0"/></net>
+
+<net id="49"><net_src comp="12" pin="0"/><net_sink comp="46" pin=0"/></net>
+
+<net id="60"><net_src comp="14" pin="0"/><net_sink comp="50" pin=0"/></net>
+
+<net id="61"><net_src comp="0" pin="0"/><net_sink comp="50" pin=1"/></net>
+
+<net id="62"><net_src comp="4" pin="0"/><net_sink comp="50" pin=4"/></net>
+
+<net id="63"><net_src comp="6" pin="0"/><net_sink comp="50" pin=5"/></net>
+
+<net id="64"><net_src comp="8" pin="0"/><net_sink comp="50" pin=6"/></net>
+
+<net id="65"><net_src comp="10" pin="0"/><net_sink comp="50" pin=7"/></net>
+
+<net id="72"><net_src comp="16" pin="0"/><net_sink comp="66" pin=0"/></net>
+
+<net id="73"><net_src comp="2" pin="0"/><net_sink comp="66" pin=3"/></net>
+
+<net id="77"><net_src comp="42" pin="1"/><net_sink comp="74" pin=0"/></net>
+
+<net id="78"><net_src comp="74" pin="1"/><net_sink comp="50" pin=2"/></net>
+
+<net id="79"><net_src comp="74" pin="1"/><net_sink comp="66" pin=2"/></net>
+
+<net id="83"><net_src comp="46" pin="1"/><net_sink comp="80" pin=0"/></net>
+
+<net id="84"><net_src comp="80" pin="1"/><net_sink comp="50" pin=3"/></net>
+
+<net id="85"><net_src comp="80" pin="1"/><net_sink comp="66" pin=1"/></net>
+
+</net_list>
+
+</model> 
+---------------- Datapath Model END ------------------
+
+* FSMD analyzer results:
+  - Output states:
+	Port: matrixToutStrm | {3 4 }
+ - Input state : 
+	Port: qr_single_iteration<4> : matrixTinStrm | {1 2 }
+	Port: qr_single_iteration<4> : CONFIG_BATCH_CNTS | {1 2 }
+	Port: qr_single_iteration<4> : void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0 | {1 2 }
+	Port: qr_single_iteration<4> : void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1 | {1 2 }
+	Port: qr_single_iteration<4> : void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2 | {1 2 }
+  - Chain level:
+	State 1
+		call_ln51 : 1
+	State 2
+	State 3
+	State 4
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+
+* Functional unit list:
+|----------|---------------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
+| Operation|                              Functional Unit                              |   BRAM  |   DSP   |  Delay  |    FF   |   LUT   |   URAM  |
+|----------|---------------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
+|   call   | grp_qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_s_fu_50 |    0    |    54   |  46.564 |   6609  |   5678  |    0    |
+|          |                          grp_matrixMultiply_fu_66                         |    0    |    76   |  33.306 |   6599  |   5890  |    0    |
+|----------|---------------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
+|   Total  |                                                                           |    0    |   130   |  79.87  |  13208  |  11568  |    0    |
+|----------|---------------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
+
+Memories:
+N/A
+
+* Register list:
++------------------+--------+
+|                  |   FF   |
++------------------+--------+
+|matrixQStrm_reg_74|   64   |
+|matrixRStrm_reg_80|   64   |
++------------------+--------+
+|       Total      |   128  |
++------------------+--------+
+
+* Multiplexer (MUX) list: 
+|--------|------|------|------|--------|
+|  Comp  |  Pin | Size |  BW  | S x BW |
+|--------|------|------|------|--------|
+|  Total |      |      |      |    0   |
+|--------|------|------|------|--------|
+
+
+
+* Summary:
++-----------+--------+--------+--------+--------+--------+--------+
+|           |  BRAM  |   DSP  |  Delay |   FF   |   LUT  |  URAM  |
++-----------+--------+--------+--------+--------+--------+--------+
+|  Function |    0   |   130  |   79   |  13208 |  11568 |    0   |
+|   Memory  |    -   |    -   |    -   |    -   |    -   |    -   |
+|Multiplexer|    -   |    -   |    -   |    -   |    -   |    -   |
+|  Register |    -   |    -   |    -   |   128  |    -   |    -   |
++-----------+--------+--------+--------+--------+--------+--------+
+|   Total   |    0   |   130  |   79   |  13336 |  11568 |    0   |
++-----------+--------+--------+--------+--------+--------+--------+

@@ -9,10 +9,10 @@
 <ENTRY>
 {
  "type": "ET_CmdStep",
- "dateTimestamp": "07/02/25 10:49:08",
- "timestampMillis": "3394459117",
+ "dateTimestamp": "07/02/25 12:14:58",
+ "timestampMillis": "3399609199",
  "buildStep": {
-  "cmdId": "c285faa6-59a9-4e35-9d4e-26ba8854e53c",
+  "cmdId": "cd59e3b0-fc3a-4574-9e66-7da496b96f42",
   "name": "vitis-run",
   "logFile": "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\logs\\top.steps.log",
   "commandLine": "C:/Xilinx/Vitis/2024.1/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\hls_config.cfg --work_dir top ",
@@ -33,10 +33,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "07/02/25 10:49:08",
- "timestampMillis": "3394459118",
+ "dateTimestamp": "07/02/25 12:14:58",
+ "timestampMillis": "3399609200",
  "status": {
-  "cmdId": "c285faa6-59a9-4e35-9d4e-26ba8854e53c",
+  "cmdId": "cd59e3b0-fc3a-4574-9e66-7da496b96f42",
   "state": "CS_RUNNING"
  }
 }
@@ -44,8 +44,8 @@
 <ENTRY>
 {
  "type": "ET_FlowMetaData",
- "dateTimestamp": "07/02/25 10:49:17",
- "timestampMillis": "3394467665",
+ "dateTimestamp": "07/02/25 12:15:08",
+ "timestampMillis": "3399618808",
  "buildSummary": {
   "hardwarePlatform": "",
   "hardwareDsa": "",
@@ -67,9 +67,7 @@
      "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\welford_covariance.hpp",
      "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\qr_iteration.hpp",
      "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top.cpp",
-     "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top.hpp",
-     "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\qr_iteration.cpp",
-     "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\welford_covariance.cpp"
+     "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top.hpp"
     ],
     "psSources": [],
     "cuNames": [],
@@ -85,10 +83,10 @@
 <ENTRY>
 {
  "type": "ET_SubCmdStep",
- "dateTimestamp": "07/02/25 10:49:17",
- "timestampMillis": "3394467668",
+ "dateTimestamp": "07/02/25 12:15:08",
+ "timestampMillis": "3399618811",
  "buildStep": {
-  "cmdId": "f6595958-e390-4e52-818e-0f446ba162ec",
+  "cmdId": "514ab40e-d66a-446e-b5a1-d8cdc9ac6724",
   "name": "csim_design",
   "logFile": "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls\\hls.log",
   "commandLine": "csim_design",
@@ -101,10 +99,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "07/02/25 10:49:17",
- "timestampMillis": "3394467669",
+ "dateTimestamp": "07/02/25 12:15:08",
+ "timestampMillis": "3399618813",
  "status": {
-  "cmdId": "f6595958-e390-4e52-818e-0f446ba162ec",
+  "cmdId": "514ab40e-d66a-446e-b5a1-d8cdc9ac6724",
   "state": "CS_RUNNING"
  }
 }
@@ -112,10 +110,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "07/02/25 10:49:44",
- "timestampMillis": "3394494736",
+ "dateTimestamp": "07/02/25 12:15:34",
+ "timestampMillis": "3399644805",
  "status": {
-  "cmdId": "f6595958-e390-4e52-818e-0f446ba162ec",
+  "cmdId": "514ab40e-d66a-446e-b5a1-d8cdc9ac6724",
   "state": "CS_PASSED"
  }
 }
@@ -123,10 +121,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "07/02/25 10:49:44",
- "timestampMillis": "3394494921",
+ "dateTimestamp": "07/02/25 12:15:34",
+ "timestampMillis": "3399644970",
  "status": {
-  "cmdId": "c285faa6-59a9-4e35-9d4e-26ba8854e53c",
+  "cmdId": "cd59e3b0-fc3a-4574-9e66-7da496b96f42",
   "state": "CS_PASSED"
  }
 }
@@ -134,8 +132,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "07/02/25 10:49:44",
- "timestampMillis": "3394494922",
+ "dateTimestamp": "07/02/25 12:15:34",
+ "timestampMillis": "3399644970",
  "report": {
   "path": "",
   "name": "",
@@ -148,8 +146,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "07/02/25 10:49:44",
- "timestampMillis": "3394494922",
+ "dateTimestamp": "07/02/25 12:15:34",
+ "timestampMillis": "3399644971",
  "report": {
   "path": "",
   "name": "",

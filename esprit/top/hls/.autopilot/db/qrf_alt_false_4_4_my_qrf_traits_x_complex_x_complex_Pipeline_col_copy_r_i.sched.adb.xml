@@ -115,7 +115,7 @@ newFuncRoot:5 %r_cast = zext i2 %r_read
 
 <Node id="15" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_23, i32 0, i32 0, void @empty_8, i32 0, i32 0, void @empty_8, void @empty_8, void @empty_8, i32 0, i32 0, i32 0, i32 0, void @empty_8, void @empty_8, i32 4294967295, i32 0, i32 0
+newFuncRoot:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_23, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -318,7 +318,7 @@ for.body13:6 %q_i_im_addr_1 = getelementptr i32 %q_i_im, i64 0, i64 %zext_ln748_
 
 <Node id="30" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.body13:7 %specpipeline_ln744 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_8
+for.body13:7 %specpipeline_ln744 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln744"/></StgValue>
@@ -334,7 +334,7 @@ for.body13:7 %specpipeline_ln744 = specpipeline void @_ssdm_op_SpecPipeline, i32
 
 <Node id="31" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body13:8 %specloopname_ln743 = specloopname void @_ssdm_op_SpecLoopName, void @empty_22
+for.body13:8 %specloopname_ln743 = specloopname void @_ssdm_op_SpecLoopName, void @empty_10
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln743"/></StgValue>
@@ -564,7 +564,7 @@ for.inc:1 %r_i_im_addr_2 = getelementptr i32 %r_i_im, i64 0, i64 %zext_ln748_1
 
 <Node id="45" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc:2 %specpipeline_ln753 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_8
+for.inc:2 %specpipeline_ln753 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln753"/></StgValue>
@@ -594,7 +594,7 @@ for.inc:3 %speclooptripcount_ln752 = speclooptripcount void @_ssdm_op_SpecLoopTr
 
 <Node id="47" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.inc:4 %specloopname_ln752 = specloopname void @_ssdm_op_SpecLoopName, void @empty_2
+for.inc:4 %specloopname_ln752 = specloopname void @_ssdm_op_SpecLoopName, void @empty_8
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln752"/></StgValue>

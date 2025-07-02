@@ -13,7 +13,7 @@ int test_covariance (float tol) {
         }
     }
 
-    welford_covariance(M, vectorXStrm, matrixRStrm);
+    welford_covariance<N>(M, vectorXStrm, matrixRStrm);
 
     for (int r = 0; r < N; r++){
         for(int c = 0; c < N; c++){

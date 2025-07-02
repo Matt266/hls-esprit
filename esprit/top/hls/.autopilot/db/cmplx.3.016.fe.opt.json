@@ -1,16 +1,40 @@
 {
   "0": {
     "basicblocks": 1,
-    "calls": "8 4",
+    "calls": "6 4",
     "file": "top.cpp",
     "fileloc": 6,
     "instructions": 26,
     "name": "top",
-    "total_instructions": 1607
+    "total_instructions": 1637
   },
   "1": {
+    "basicblocks": 29,
+    "calls": "8",
+    "file": "matrix_multiply.hpp",
+    "fileloc": 652,
+    "instructions": 216,
+    "loads": {
+      "L": 4
+    },
+    "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_mmul_traits<4> >",
+    "stores": {
+      "L": 17
+    },
+    "total_instructions": 304
+  },
+  "2": {
+    "basicblocks": 1,
+    "calls": "3",
+    "file": "qrf.hpp",
+    "fileloc": 867,
+    "instructions": 2,
+    "name": "qrf<false, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_qrf_traits<4> >",
+    "total_instructions": 634
+  },
+  "3": {
     "basicblocks": 58,
-    "calls": "2 2 2 2 2",
+    "calls": "7 7 7 7 7",
     "file": "qrf.hpp",
     "fileloc": 702,
     "instructions": 592,
@@ -18,13 +42,52 @@
       "G": 4,
       "L": 25
     },
-    "name": "qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >",
+    "name": "qrf_alt<false, 4, 4, my_qrf_traits<4>, hls::x_complex<float>, hls::x_complex<float> >",
     "stores": {
       "L": 30
     },
     "total_instructions": 632
   },
-  "2": {
+  "4": {
+    "basicblocks": 24,
+    "calls": "5",
+    "file": "qr_iteration.hpp",
+    "fileloc": 69,
+    "instructions": 119,
+    "loads": {
+      "L": 3
+    },
+    "name": "qr_iteration<4>",
+    "stores": {
+      "L": 3
+    },
+    "total_instructions": 1068
+  },
+  "5": {
+    "basicblocks": 1,
+    "calls": "2 1",
+    "file": "qr_iteration.hpp",
+    "fileloc": 43,
+    "instructions": 11,
+    "name": "qr_single_iteration<4>",
+    "total_instructions": 949
+  },
+  "6": {
+    "basicblocks": 78,
+    "calls": "",
+    "file": "welford_covariance.hpp",
+    "fileloc": 8,
+    "instructions": 543,
+    "loads": {
+      "L": 65
+    },
+    "name": "welford_covariance<4>",
+    "stores": {
+      "L": 65
+    },
+    "total_instructions": 543
+  },
+  "7": {
     "basicblocks": 1,
     "calls": "",
     "file": "absfloat.cpp",
@@ -33,55 +96,7 @@
     "name": "abs",
     "total_instructions": 8
   },
-  "3": {
-    "basicblocks": 1,
-    "calls": "5 6",
-    "file": "qr_iteration.cpp",
-    "fileloc": 38,
-    "instructions": 11,
-    "name": "qr_single_iteration",
-    "total_instructions": 949
-  },
-  "4": {
-    "basicblocks": 24,
-    "calls": "3",
-    "file": "qr_iteration.cpp",
-    "fileloc": 63,
-    "instructions": 89,
-    "loads": {
-      "L": 3
-    },
-    "name": "qr_iteration",
-    "stores": {
-      "L": 3
-    },
-    "total_instructions": 1038
-  },
-  "5": {
-    "basicblocks": 1,
-    "calls": "1",
-    "file": "qrf.hpp",
-    "fileloc": 867,
-    "instructions": 2,
-    "name": "qrf<false, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_qrf_traits>",
-    "total_instructions": 634
-  },
-  "6": {
-    "basicblocks": 29,
-    "calls": "7",
-    "file": "matrix_multiply.hpp",
-    "fileloc": 652,
-    "instructions": 216,
-    "loads": {
-      "L": 4
-    },
-    "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_mmul_traits>",
-    "stores": {
-      "L": 17
-    },
-    "total_instructions": 304
-  },
-  "7": {
+  "8": {
     "basicblocks": 7,
     "calls": "",
     "file": "matrix_multiply.hpp",
@@ -90,25 +105,10 @@
     "loads": {
       "L": 16
     },
-    "name": "matrixMultiplyAddTree<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, my_mmul_traits, hls::x_complex<float>, hls::x_complex<float> >",
+    "name": "matrixMultiplyAddTree<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, my_mmul_traits<4>, hls::x_complex<float>, hls::x_complex<float> >",
     "stores": {
       "L": 2
     },
     "total_instructions": 88
-  },
-  "8": {
-    "basicblocks": 78,
-    "calls": "",
-    "file": "welford_covariance.cpp",
-    "fileloc": 5,
-    "instructions": 543,
-    "loads": {
-      "L": 65
-    },
-    "name": "welford_covariance",
-    "stores": {
-      "L": 65
-    },
-    "total_instructions": 543
   }
 }

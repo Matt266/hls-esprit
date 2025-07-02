@@ -4,7 +4,7 @@
 == Synthesis Summary Report of 'top'
 ================================================================
 + General Information: 
-    * Date:           Wed Jul  2 10:52:17 2025
+    * Date:           Wed Jul  2 12:17:35 2025
     * Version:        2024.1 (Build 5069499 on May 21 2024)
     * Project:        top
     * Solution:       hls (Vivado IP Flow Target)
@@ -20,27 +20,27 @@
     |                                       & Loops                                      | Type | Slack | (cycles)|    (ns)   |  Latency | Interval| Count| Pipelined| BRAM |    DSP   |     FF     |     LUT    | URAM|
     +------------------------------------------------------------------------------------+------+-------+---------+-----------+----------+---------+------+----------+------+----------+------------+------------+-----+
     |+ top*                                                                              |     -|   1.50|    82845|  3.314e+06|         -|    82841|     -|  dataflow|     -|  140 (3%)|  22024 (2%)|  19167 (4%)|    -|
-    | + welford_covariance                                                               |     -|   3.89|    23023|  9.209e+05|         -|    23023|     -|        no|     -|  28 (~0%)|  5401 (~0%)|   4841 (1%)|    -|
-    |  + welford_covariance_Pipeline_output_row_output_col                               |     -|   9.22|       21|    840.000|         -|       21|     -|        no|     -|         -|    20 (~0%)|   348 (~0%)|    -|
+    | + welford_covariance_4_s                                                           |     -|   3.89|    23023|  9.209e+05|         -|    23023|     -|        no|     -|  28 (~0%)|  5401 (~0%)|   4841 (1%)|    -|
+    |  + welford_covariance_4_Pipeline_output_row_output_col                             |     -|   9.22|       21|    840.000|         -|       21|     -|        no|     -|         -|    20 (~0%)|   348 (~0%)|    -|
     |   o output_row_output_col                                                          |     -|  29.20|       19|    760.000|         5|        1|    16|       yes|     -|         -|           -|           -|    -|
     |  o accumulate_variance                                                             |     -|  29.20|    23000|  9.200e+05|        46|        -|   500|        no|     -|         -|           -|           -|    -|
-    |   + welford_covariance_Pipeline_read_data_vector                                   |     -|  27.14|        6|    240.000|         -|        6|     -|        no|     -|         -|   264 (~0%)|   143 (~0%)|    -|
+    |   + welford_covariance_4_Pipeline_read_data_vector                                 |     -|  27.14|        6|    240.000|         -|        6|     -|        no|     -|         -|   264 (~0%)|   143 (~0%)|    -|
     |    o read_data_vector                                                              |     -|  29.20|        4|    160.000|         2|        1|     4|       yes|     -|         -|           -|           -|    -|
-    |   + welford_covariance_Pipeline_calc_mean_next                                     |     -|  11.58|       13|    520.000|         -|       13|     -|        no|     -|         -|   727 (~0%)|   340 (~0%)|    -|
+    |   + welford_covariance_4_Pipeline_calc_mean_next                                   |     -|  11.58|       13|    520.000|         -|       13|     -|        no|     -|         -|   727 (~0%)|   340 (~0%)|    -|
     |    o calc_mean_next                                                                |     -|  29.20|       11|    440.000|         9|        1|     4|       yes|     -|         -|           -|           -|    -|
-    |   + welford_covariance_Pipeline_update_variance_row_update_variance_col            |     -|   3.89|       21|    840.000|         -|       21|     -|        no|     -|  20 (~0%)|  1564 (~0%)|  2231 (~0%)|    -|
+    |   + welford_covariance_4_Pipeline_update_variance_row_update_variance_col          |     -|   3.89|       21|    840.000|         -|       21|     -|        no|     -|  20 (~0%)|  1564 (~0%)|  2231 (~0%)|    -|
     |    o update_variance_row_update_variance_col                                       |     -|  29.20|       19|    760.000|         5|        1|    16|       yes|     -|         -|           -|           -|    -|
-    |   + welford_covariance_Pipeline_update_mean                                        |     -|  27.67|        6|    240.000|         -|        6|     -|        no|     -|         -|     5 (~0%)|    89 (~0%)|    -|
+    |   + welford_covariance_4_Pipeline_update_mean                                      |     -|  27.67|        6|    240.000|         -|        6|     -|        no|     -|         -|     5 (~0%)|    89 (~0%)|    -|
     |    o update_mean                                                                   |     -|  29.20|        4|    160.000|         1|        1|     4|       yes|     -|         -|           -|           -|    -|
-    | + qr_iteration                                                                     |     -|   1.50|    82840|  3.314e+06|         -|    82840|     -|        no|     -|  112 (2%)|  16412 (1%)|  14087 (3%)|    -|
-    |  + qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2                           |     -|  25.11|       18|    720.000|         -|       18|     -|        no|     -|         -|     8 (~0%)|    85 (~0%)|    -|
-    |   o VITIS_LOOP_71_1_VITIS_LOOP_72_2                                                |     -|  29.20|       16|    640.000|         2|        1|    16|       yes|     -|         -|           -|           -|    -|
-    |  + qr_iteration_Pipeline_VITIS_LOOP_89_5_VITIS_LOOP_90_6                           |     -|  25.52|       18|    720.000|         -|       18|     -|        no|     -|         -|    15 (~0%)|   169 (~0%)|    -|
-    |   o VITIS_LOOP_89_5_VITIS_LOOP_90_6                                                |     -|  29.20|       16|    640.000|         2|        1|    16|       yes|     -|         -|           -|           -|    -|
+    | + qr_iteration_4_s                                                                 |     -|   1.50|    82840|  3.314e+06|         -|    82840|     -|        no|     -|  112 (2%)|  16412 (1%)|  14087 (3%)|    -|
+    |  + qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2                         |     -|  25.11|       18|    720.000|         -|       18|     -|        no|     -|         -|     8 (~0%)|    85 (~0%)|    -|
+    |   o VITIS_LOOP_77_1_VITIS_LOOP_78_2                                                |     -|  29.20|       16|    640.000|         2|        1|    16|       yes|     -|         -|           -|           -|    -|
+    |  + qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6                         |     -|  25.52|       18|    720.000|         -|       18|     -|        no|     -|         -|    15 (~0%)|   169 (~0%)|    -|
+    |   o VITIS_LOOP_95_5_VITIS_LOOP_96_6                                                |     -|  29.20|       16|    640.000|         2|        1|    16|       yes|     -|         -|           -|           -|    -|
     |  o iteration_loop                                                                  |     -|  29.20|    82800|  3.312e+06|       460|        -|   180|        no|     -|         -|           -|           -|    -|
-    |   + qr_single_iteration*                                                           |     -|   1.50|      438|  1.752e+04|         -|      439|     -|  dataflow|     -|  112 (2%)|  16160 (1%)|  13440 (3%)|    -|
-    |    + qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_s                 |     -|   1.50|      438|  1.752e+04|         -|      438|     -|        no|     -|  36 (~0%)|  10714 (1%)|   7021 (1%)|    -|
-    |     + qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s            |     -|   1.50|      437|  1.748e+04|         -|      437|     -|        no|     -|  36 (~0%)|  10709 (1%)|   6960 (1%)|    -|
+    |   + qr_single_iteration_4_s*                                                       |     -|   1.50|      438|  1.752e+04|         -|      439|     -|  dataflow|     -|  112 (2%)|  16160 (1%)|  13440 (3%)|    -|
+    |    + qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_s               |     -|   1.50|      438|  1.752e+04|         -|      438|     -|        no|     -|  36 (~0%)|  10714 (1%)|   7021 (1%)|    -|
+    |     + qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s          |     -|   1.50|      437|  1.748e+04|         -|      437|     -|        no|     -|  36 (~0%)|  10709 (1%)|   6960 (1%)|    -|
     |      o row_copy                                                                    |     -|  29.20|       32|  1.280e+03|         8|        -|     4|        no|     -|         -|           -|           -|    -|
     |       + qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i  |     -|  26.48|        6|    240.000|         -|        6|     -|        no|     -|         -|    10 (~0%)|   137 (~0%)|    -|
     |        o col_copy_q_i                                                              |     -|  29.20|        4|    160.000|         2|        1|     4|       yes|     -|         -|           -|           -|    -|
@@ -62,8 +62,8 @@
     |      o a_row_loop_b_col_loop                                                       |     -|  29.20|       20|    800.000|         6|        1|    16|       yes|     -|         -|           -|           -|    -|
     |     + matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6                    |     -|  26.42|       18|    720.000|         -|       18|     -|        no|     -|         -|    14 (~0%)|   160 (~0%)|    -|
     |      o VITIS_LOOP_673_5_VITIS_LOOP_674_6                                           |     -|  29.20|       16|    640.000|         2|        1|    16|       yes|     -|         -|           -|           -|    -|
-    |   + qr_iteration_Pipeline_VITIS_LOOP_81_3_VITIS_LOOP_82_4                          |     -|  25.11|       18|    720.000|         -|       18|     -|        no|     -|         -|     8 (~0%)|    85 (~0%)|    -|
-    |    o VITIS_LOOP_81_3_VITIS_LOOP_82_4                                               |     -|  29.20|       16|    640.000|         2|        1|    16|       yes|     -|         -|           -|           -|    -|
+    |   + qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4                        |     -|  25.11|       18|    720.000|         -|       18|     -|        no|     -|         -|     8 (~0%)|    85 (~0%)|    -|
+    |    o VITIS_LOOP_87_3_VITIS_LOOP_88_4                                               |     -|  29.20|       16|    640.000|         2|        1|    16|       yes|     -|         -|           -|           -|    -|
     +------------------------------------------------------------------------------------+------+-------+---------+-----------+----------+---------+------+----------+------+----------+------------+------------+-----+
 
 
@@ -145,20 +145,20 @@
 | Name                                                                             | DSP | Pragma | Variable               | Op        | Impl     | Latency |
 +----------------------------------------------------------------------------------+-----+--------+------------------------+-----------+----------+---------+
 | + top                                                                            | 140 |        |                        |           |          |         |
-|  + welford_covariance                                                            | 28  |        |                        |           |          |         |
-|    icmp_ln15_fu_807_p2                                                           |     |        | icmp_ln15              | seteq     | auto     | 0       |
+|  + welford_covariance_4_s                                                        | 28  |        |                        |           |          |         |
+|    icmp_ln18_fu_807_p2                                                           |     |        | icmp_ln18              | seteq     | auto     | 0       |
 |    m_1_fu_813_p2                                                                 |     |        | m_1                    | add       | fabric   | 0       |
 |    sitofp_32ns_32_2_no_dsp_1_U213                                                |     |        | conv                   | sitofp    | auto     | 1       |
-|   + welford_covariance_Pipeline_read_data_vector                                 | 0   |        |                        |           |          |         |
-|     icmp_ln16_fu_274_p2                                                          |     |        | icmp_ln16              | seteq     | auto     | 0       |
-|     add_ln16_fu_280_p2                                                           |     |        | add_ln16               | add       | fabric   | 0       |
-|   + welford_covariance_Pipeline_output_row_output_col                            | 0   |        |                        |           |          |         |
-|     icmp_ln39_fu_359_p2                                                          |     |        | icmp_ln39              | seteq     | auto     | 0       |
-|     add_ln39_1_fu_365_p2                                                         |     |        | add_ln39_1             | add       | fabric   | 0       |
-|     add_ln39_fu_377_p2                                                           |     |        | add_ln39               | add       | fabric   | 0       |
-|     icmp_ln40_fu_383_p2                                                          |     |        | icmp_ln40              | seteq     | auto     | 0       |
-|     select_ln39_fu_389_p3                                                        |     |        | select_ln39            | select    | auto_sel | 0       |
-|     select_ln39_1_fu_397_p3                                                      |     |        | select_ln39_1          | select    | auto_sel | 0       |
+|   + welford_covariance_4_Pipeline_read_data_vector                               | 0   |        |                        |           |          |         |
+|     icmp_ln19_fu_274_p2                                                          |     |        | icmp_ln19              | seteq     | auto     | 0       |
+|     add_ln19_fu_280_p2                                                           |     |        | add_ln19               | add       | fabric   | 0       |
+|   + welford_covariance_4_Pipeline_output_row_output_col                          | 0   |        |                        |           |          |         |
+|     icmp_ln42_fu_359_p2                                                          |     |        | icmp_ln42              | seteq     | auto     | 0       |
+|     add_ln42_1_fu_365_p2                                                         |     |        | add_ln42_1             | add       | fabric   | 0       |
+|     add_ln42_fu_377_p2                                                           |     |        | add_ln42               | add       | fabric   | 0       |
+|     icmp_ln43_fu_383_p2                                                          |     |        | icmp_ln43              | seteq     | auto     | 0       |
+|     select_ln42_fu_389_p3                                                        |     |        | select_ln42            | select    | auto_sel | 0       |
+|     select_ln42_1_fu_397_p3                                                      |     |        | select_ln42_1          | select    | auto_sel | 0       |
 |     sparsemux_9_2_32_1_1_U170                                                    |     |        | tmp_s                  | sparsemux | auto     | 0       |
 |     sparsemux_9_2_32_1_1_U171                                                    |     |        | tmp_9                  | sparsemux | auto     | 0       |
 |     sparsemux_9_2_32_1_1_U172                                                    |     |        | tmp_1                  | sparsemux | auto     | 0       |
@@ -169,21 +169,21 @@
 |     sparsemux_9_2_32_1_1_U177                                                    |     |        | tmp_5                  | sparsemux | auto     | 0       |
 |     sparsemux_9_2_32_1_1_U178                                                    |     |        | tmp_6                  | sparsemux | auto     | 0       |
 |     sparsemux_9_2_32_1_1_U179                                                    |     |        | tmp_im                 | sparsemux | auto     | 0       |
-|     add_ln40_fu_655_p2                                                           |     |        | add_ln40               | add       | fabric   | 0       |
-|   + welford_covariance_Pipeline_calc_mean_next                                   | 0   |        |                        |           |          |         |
-|     icmp_ln21_fu_420_p2                                                          |     |        | icmp_ln21              | seteq     | auto     | 0       |
-|     add_ln21_fu_426_p2                                                           |     |        | add_ln21               | add       | fabric   | 0       |
+|     add_ln43_fu_655_p2                                                           |     |        | add_ln43               | add       | fabric   | 0       |
+|   + welford_covariance_4_Pipeline_calc_mean_next                                 | 0   |        |                        |           |          |         |
+|     icmp_ln24_fu_420_p2                                                          |     |        | icmp_ln24              | seteq     | auto     | 0       |
+|     add_ln24_fu_426_p2                                                           |     |        | add_ln24               | add       | fabric   | 0       |
 |     sparsemux_9_2_32_1_1_U24                                                     |     |        | tmp_re_8               | sparsemux | auto     | 0       |
 |     sparsemux_9_2_32_1_1_U25                                                     |     |        | tmp_im_9               | sparsemux | auto     | 0       |
 |     sparsemux_9_2_32_1_1_U26                                                     |     |        | tmp_re                 | sparsemux | auto     | 0       |
 |     sparsemux_9_2_32_1_1_U27                                                     |     |        | tmp_im                 | sparsemux | auto     | 0       |
-|   + welford_covariance_Pipeline_update_variance_row_update_variance_col          | 20  |        |                        |           |          |         |
-|     icmp_ln26_fu_850_p2                                                          |     |        | icmp_ln26              | seteq     | auto     | 0       |
-|     add_ln26_1_fu_856_p2                                                         |     |        | add_ln26_1             | add       | fabric   | 0       |
-|     add_ln26_fu_868_p2                                                           |     |        | add_ln26               | add       | fabric   | 0       |
-|     icmp_ln27_fu_874_p2                                                          |     |        | icmp_ln27              | seteq     | auto     | 0       |
-|     select_ln26_fu_880_p3                                                        |     |        | select_ln26            | select    | auto_sel | 0       |
-|     select_ln26_1_fu_888_p3                                                      |     |        | select_ln26_1          | select    | auto_sel | 0       |
+|   + welford_covariance_4_Pipeline_update_variance_row_update_variance_col        | 20  |        |                        |           |          |         |
+|     icmp_ln29_fu_850_p2                                                          |     |        | icmp_ln29              | seteq     | auto     | 0       |
+|     add_ln29_1_fu_856_p2                                                         |     |        | add_ln29_1             | add       | fabric   | 0       |
+|     add_ln29_fu_868_p2                                                           |     |        | add_ln29               | add       | fabric   | 0       |
+|     icmp_ln30_fu_874_p2                                                          |     |        | icmp_ln30              | seteq     | auto     | 0       |
+|     select_ln29_fu_880_p3                                                        |     |        | select_ln29            | select    | auto_sel | 0       |
+|     select_ln29_1_fu_888_p3                                                      |     |        | select_ln29_1          | select    | auto_sel | 0       |
 |     sparsemux_9_2_32_1_1_U74                                                     |     |        | tmp_re_4               | sparsemux | auto     | 0       |
 |     sparsemux_9_2_32_1_1_U75                                                     |     |        | tmp_im_5               | sparsemux | auto     | 0       |
 |     sparsemux_9_2_32_1_1_U76                                                     |     |        | tmp_8                  | sparsemux | auto     | 0       |
@@ -211,21 +211,21 @@
 |     sparsemux_9_2_32_1_1_U91                                                     |     |        | tmp_im                 | sparsemux | auto     | 0       |
 |     fadd_32ns_32ns_32_2_full_dsp_1_U68                                           | 2   |        | R_re_16                | fadd      | fulldsp  | 1       |
 |     fadd_32ns_32ns_32_2_full_dsp_1_U69                                           | 2   |        | R_im_16                | fadd      | fulldsp  | 1       |
-|     add_ln27_fu_1344_p2                                                          |     |        | add_ln27               | add       | fabric   | 0       |
-|   + welford_covariance_Pipeline_update_mean                                      | 0   |        |                        |           |          |         |
-|     icmp_ln33_fu_130_p2                                                          |     |        | icmp_ln33              | seteq     | auto     | 0       |
-|     add_ln33_fu_136_p2                                                           |     |        | add_ln33               | add       | fabric   | 0       |
+|     add_ln30_fu_1344_p2                                                          |     |        | add_ln30               | add       | fabric   | 0       |
+|   + welford_covariance_4_Pipeline_update_mean                                    | 0   |        |                        |           |          |         |
+|     icmp_ln36_fu_130_p2                                                          |     |        | icmp_ln36              | seteq     | auto     | 0       |
+|     add_ln36_fu_136_p2                                                           |     |        | add_ln36               | add       | fabric   | 0       |
 |     sparsemux_9_2_32_1_1_U150                                                    |     |        | mean_re                | sparsemux | auto     | 0       |
 |     sparsemux_9_2_32_1_1_U151                                                    |     |        | mean_im                | sparsemux | auto     | 0       |
-|  + qr_iteration                                                                  | 112 |        |                        |           |          |         |
-|    icmp_ln78_fu_114_p2                                                           |     |        | icmp_ln78              | seteq     | auto     | 0       |
+|  + qr_iteration_4_s                                                              | 112 |        |                        |           |          |         |
+|    icmp_ln84_fu_114_p2                                                           |     |        | icmp_ln84              | seteq     | auto     | 0       |
 |    i_2_fu_120_p2                                                                 |     |        | i_2                    | add       | fabric   | 0       |
-|   + qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2                        | 0   |        |                        |           |          |         |
-|     icmp_ln71_fu_62_p2                                                           |     |        | icmp_ln71              | seteq     | auto     | 0       |
-|     add_ln71_fu_68_p2                                                            |     |        | add_ln71               | add       | fabric   | 0       |
-|   + qr_single_iteration                                                          | 112 |        |                        |           |          |         |
-|    + qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_s               | 36  |        |                        |           |          |         |
-|     + qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s          | 36  |        |                        |           |          |         |
+|   + qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2                      | 0   |        |                        |           |          |         |
+|     icmp_ln77_fu_62_p2                                                           |     |        | icmp_ln77              | seteq     | auto     | 0       |
+|     add_ln77_fu_68_p2                                                            |     |        | add_ln77               | add       | fabric   | 0       |
+|   + qr_single_iteration_4_s                                                      | 112 |        |                        |           |          |         |
+|    + qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_s             | 36  |        |                        |           |          |         |
+|     + qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s        | 36  |        |                        |           |          |         |
 |       icmp_ln739_fu_312_p2                                                       |     |        | icmp_ln739             | seteq     | auto     | 0       |
 |       add_ln739_fu_318_p2                                                        |     |        | add_ln739              | add       | fabric   | 0       |
 |       empty_44_fu_342_p2                                                         |     |        | empty_44               | add       | fabric   | 0       |
@@ -455,18 +455,18 @@
 |       select_ln673_1_fu_151_p3                                                   |     |        | select_ln673_1         | select    | auto_sel | 0       |
 |       add_ln676_fu_175_p2                                                        |     |        | add_ln676              | add       | fabric   | 0       |
 |       add_ln674_fu_187_p2                                                        |     |        | add_ln674              | add       | fabric   | 0       |
-|   + qr_iteration_Pipeline_VITIS_LOOP_89_5_VITIS_LOOP_90_6                        | 0   |        |                        |           |          |         |
-|     icmp_ln89_fu_86_p2                                                           |     |        | icmp_ln89              | seteq     | auto     | 0       |
-|     add_ln89_fu_92_p2                                                            |     |        | add_ln89               | add       | fabric   | 0       |
+|   + qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6                      | 0   |        |                        |           |          |         |
+|     icmp_ln95_fu_86_p2                                                           |     |        | icmp_ln95              | seteq     | auto     | 0       |
+|     add_ln95_fu_92_p2                                                            |     |        | add_ln95               | add       | fabric   | 0       |
 |     r_4_fu_104_p2                                                                |     |        | r_4                    | add       | fabric   | 0       |
-|     icmp_ln90_fu_110_p2                                                          |     |        | icmp_ln90              | seteq     | auto     | 0       |
-|     select_ln89_fu_116_p3                                                        |     |        | select_ln89            | select    | auto_sel | 0       |
-|     select_ln89_1_fu_124_p3                                                      |     |        | select_ln89_1          | select    | auto_sel | 0       |
-|     icmp_ln93_fu_132_p2                                                          |     |        | icmp_ln93              | seteq     | auto     | 0       |
+|     icmp_ln96_fu_110_p2                                                          |     |        | icmp_ln96              | seteq     | auto     | 0       |
+|     select_ln95_fu_116_p3                                                        |     |        | select_ln95            | select    | auto_sel | 0       |
+|     select_ln95_1_fu_124_p3                                                      |     |        | select_ln95_1          | select    | auto_sel | 0       |
+|     icmp_ln99_fu_132_p2                                                          |     |        | icmp_ln99              | seteq     | auto     | 0       |
 |     c_3_fu_138_p2                                                                |     |        | c_3                    | add       | fabric   | 0       |
-|   + qr_iteration_Pipeline_VITIS_LOOP_81_3_VITIS_LOOP_82_4                        | 0   |        |                        |           |          |         |
-|     icmp_ln81_fu_62_p2                                                           |     |        | icmp_ln81              | seteq     | auto     | 0       |
-|     add_ln81_fu_68_p2                                                            |     |        | add_ln81               | add       | fabric   | 0       |
+|   + qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4                      | 0   |        |                        |           |          |         |
+|     icmp_ln87_fu_62_p2                                                           |     |        | icmp_ln87              | seteq     | auto     | 0       |
+|     add_ln87_fu_68_p2                                                            |     |        | add_ln87               | add       | fabric   | 0       |
 +----------------------------------------------------------------------------------+-----+--------+------------------------+-----------+----------+---------+
 
 
@@ -480,14 +480,14 @@
 | + top                                                                          |               |           | 0    | 0    |        |                                                                       |      |         |                  |
 |   control_s_axi_U                                                              | interface     | s_axilite |      |      |        |                                                                       |      |         |                  |
 |   matrixRStrm_U                                                                | fifo channel  | stream    |      |      |        | matrixRStrm                                                           | srl  | 0       | 64, 16, 1        |
-|  + qr_iteration                                                                |               |           | 0    | 0    |        |                                                                       |      |         |                  |
+|  + qr_iteration_4_s                                                            |               |           | 0    | 0    |        |                                                                       |      |         |                  |
 |    matrixTinStrm_fifo_U                                                        | fifo array    |           |      |      |        | matrixTinStrm                                                         | srl  | 0       | 64, 16, 1        |
 |    matrixToutStrm_fifo_U                                                       | fifo array    |           |      |      |        | matrixToutStrm                                                        | srl  | 0       | 64, 16, 1        |
-|   + qr_single_iteration                                                        |               |           | 0    | 0    |        |                                                                       |      |         |                  |
+|   + qr_single_iteration_4_s                                                    |               |           | 0    | 0    |        |                                                                       |      |         |                  |
 |     matrixQStrm_U                                                              | fifo channel  | stream    |      |      |        | matrixQStrm                                                           | srl  | 0       | 64, 16, 1        |
 |     matrixRStrm_U                                                              | fifo channel  | stream    |      |      |        | matrixRStrm                                                           | srl  | 0       | 64, 16, 1        |
-|    + qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_s             |               |           | 0    | 0    |        |                                                                       |      |         |                  |
-|     + qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s        |               |           | 0    | 0    |        |                                                                       |      |         |                  |
+|    + qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_s           |               |           | 0    | 0    |        |                                                                       |      |         |                  |
+|     + qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s      |               |           | 0    | 0    |        |                                                                       |      |         |                  |
 |       to_rot_fifo_U                                                            | fifo array    |           |      |      |        | to_rot                                                                | srl  | 0       | 32, 2, 1         |
 |       to_rot_1_fifo_U                                                          | fifo array    |           |      |      |        | to_rot_1                                                              | srl  | 0       | 32, 2, 1         |
 |       to_rot_2_fifo_U                                                          | fifo array    |           |      |      |        | to_rot_2                                                              | srl  | 0       | 32, 2, 1         |
@@ -541,14 +541,37 @@
 +-----------------+-----------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------+
 | Type            | Options                                                                                             | Location                                                              |
 +-----------------+-----------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------+
-| dataflow        |                                                                                                     | qr_iteration.cpp:39 in qr_single_iteration                            |
-| stream          | variable = matrixQStrm depth = 16                                                                   | qr_iteration.cpp:42 in qr_single_iteration                            |
-| stream          | variable = matrixRStrm depth = 16                                                                   | qr_iteration.cpp:44 in qr_single_iteration                            |
-| stream          | variable = matrixTinStrm depth = 16                                                                 | qr_iteration.cpp:66 in qr_iteration                                   |
-| stream          | variable = matrixToutStrm depth = 16                                                                | qr_iteration.cpp:68 in qr_iteration                                   |
-| pipeline        |                                                                                                     | qr_iteration.cpp:73 in qr_iteration                                   |
-| pipeline        |                                                                                                     | qr_iteration.cpp:83 in qr_iteration                                   |
-| pipeline        |                                                                                                     | qr_iteration.cpp:91 in qr_iteration                                   |
+| dataflow        |                                                                                                     | ./qr_iteration.hpp:44 in qr_single_iteration                          |
+| stream          | variable = matrixQStrm depth = 16                                                                   | ./qr_iteration.hpp:47 in qr_single_iteration                          |
+| stream          | variable = matrixRStrm depth = 16                                                                   | ./qr_iteration.hpp:49 in qr_single_iteration                          |
+| stream          | variable = matrixTinStrm depth = 16                                                                 | ./qr_iteration.hpp:72 in qr_iteration                                 |
+| stream          | variable = matrixToutStrm depth = 16                                                                | ./qr_iteration.hpp:74 in qr_iteration                                 |
+| pipeline        |                                                                                                     | ./qr_iteration.hpp:79 in qr_iteration                                 |
+| pipeline        |                                                                                                     | ./qr_iteration.hpp:89 in qr_iteration                                 |
+| pipeline        |                                                                                                     | ./qr_iteration.hpp:97 in qr_iteration                                 |
+| pipeline        |                                                                                                     | ./qr_iteration.hpp:111 in copy_matrxstrm                              |
+| dataflow        |                                                                                                     | ./qr_iteration.hpp:122 in qr_single_iteration                         |
+| stream          | variable = matrixQStrm1 depth = 16                                                                  | ./qr_iteration.hpp:125 in qr_single_iteration                         |
+| stream          | variable = matrixQStrm2 depth = 16                                                                  | ./qr_iteration.hpp:127 in qr_single_iteration                         |
+| stream          | variable = matrixQStrm3 depth = 16                                                                  | ./qr_iteration.hpp:129 in qr_single_iteration                         |
+| stream          | variable = matrixRStrm depth = 16                                                                   | ./qr_iteration.hpp:131 in qr_single_iteration                         |
+| stream          | variable = matrixTinStrm depth = 16                                                                 | ./qr_iteration.hpp:164 in qr_iteration                                |
+| stream          | variable = matrixToutStrm depth = 16                                                                | ./qr_iteration.hpp:166 in qr_iteration                                |
+| stream          | variable = matrixUinStrm depth = 16                                                                 | ./qr_iteration.hpp:168 in qr_iteration                                |
+| stream          | variable = matrixUoutStrm depth = 16                                                                | ./qr_iteration.hpp:170 in qr_iteration                                |
+| pipeline        |                                                                                                     | ./qr_iteration.hpp:175 in qr_iteration                                |
+| pipeline        |                                                                                                     | ./qr_iteration.hpp:186 in qr_iteration                                |
+| pipeline        |                                                                                                     | ./qr_iteration.hpp:196 in qr_iteration                                |
+| pipeline        |                                                                                                     | ./qr_iteration.hpp:205 in qr_iteration                                |
+| array_partition | variable=X dim=0 type=complete                                                                      | ./welford_covariance.hpp:10 in welford_covariance, X                  |
+| array_partition | variable=R dim=0 type=complete                                                                      | ./welford_covariance.hpp:12 in welford_covariance, R                  |
+| array_partition | variable=mean dim=0 type=complete                                                                   | ./welford_covariance.hpp:14 in welford_covariance, mean               |
+| array_partition | variable=mean_next dim=0 type=complete                                                              | ./welford_covariance.hpp:16 in welford_covariance, mean_next          |
+| pipeline        |                                                                                                     | ./welford_covariance.hpp:20 in welford_covariance                     |
+| pipeline        |                                                                                                     | ./welford_covariance.hpp:25 in welford_covariance                     |
+| pipeline        |                                                                                                     | ./welford_covariance.hpp:31 in welford_covariance                     |
+| pipeline        |                                                                                                     | ./welford_covariance.hpp:37 in welford_covariance                     |
+| pipeline        |                                                                                                     | ./welford_covariance.hpp:44 in welford_covariance                     |
 | pipeline        | II = MULTIPLIER_TRAITS::INNER_II                                                                    | solver_L1_include_hw/matrix_multiply.hpp:244 in matrixmultiplydefault |
 | array_partition | variable = B cyclic dim = MULTIPLIER_TRAITS::B_UNROLL_DIM factor = MULTIPLIER_TRAITS::UNROLL_FACTOR | solver_L1_include_hw/matrix_multiply.hpp:296 in matrixmultiplyalt1    |
 | array_partition | variable = C cyclic dim = 2 factor = MULTIPLIER_TRAITS::UNROLL_FACTOR                               | solver_L1_include_hw/matrix_multiply.hpp:298 in matrixmultiplyalt1    |
@@ -599,22 +622,13 @@
 | interface       | s_axilite port = args->b                                                                            | top.cpp:13 in top                                                     |
 | dataflow        |                                                                                                     | top.cpp:15 in top                                                     |
 | stream          | variable = matrixRStrm depth = 16                                                                   | top.cpp:18 in top                                                     |
-| array_partition | variable=X dim=0 type=complete                                                                      | welford_covariance.cpp:7 in welford_covariance, X                     |
-| array_partition | variable=R dim=0 type=complete                                                                      | welford_covariance.cpp:9 in welford_covariance, R                     |
-| array_partition | variable=mean dim=0 type=complete                                                                   | welford_covariance.cpp:11 in welford_covariance, mean                 |
-| array_partition | variable=mean_next dim=0 type=complete                                                              | welford_covariance.cpp:13 in welford_covariance, mean_next            |
-| pipeline        |                                                                                                     | welford_covariance.cpp:17 in welford_covariance                       |
-| pipeline        |                                                                                                     | welford_covariance.cpp:22 in welford_covariance                       |
-| pipeline        |                                                                                                     | welford_covariance.cpp:28 in welford_covariance                       |
-| pipeline        |                                                                                                     | welford_covariance.cpp:34 in welford_covariance                       |
-| pipeline        |                                                                                                     | welford_covariance.cpp:41 in welford_covariance                       |
 +-----------------+-----------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------+
 
 * Inferred Pragmas
-+-------------------------------------------+-----------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| Source Pragma                             | Inferred Pragma | Options                                                                                                                                                            | Location                                                                                                                                                                                                                                                        |
-+-------------------------------------------+-----------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| pipeline solver_L1_include_hw/qrf.hpp:764 | array_partition | dim=2 type=complete  variable=_ZZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_E6CONFIG.SEQUENCE | variable void xf::solver::qrf_alt<false, 4, 4, my_qrf_traits, hls::x_complex<float>, hls::x_complex<float> >(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)::CONFIG (.SEQUENCE) in top |
-+-------------------------------------------+-----------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
++-------------------------------------------+-----------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Source Pragma                             | Inferred Pragma | Options                                                                                                                                                                  | Location                                                                                                                                                                                                                                                           |
++-------------------------------------------+-----------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| pipeline solver_L1_include_hw/qrf.hpp:764 | array_partition | dim=2 type=complete  variable=_ZZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsILi4EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_E6CONFIG.SEQUENCE | variable void xf::solver::qrf_alt<false, 4, 4, my_qrf_traits<4>, hls::x_complex<float>, hls::x_complex<float> >(hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&, hls::stream<hls::x_complex<float>, 0>&)::CONFIG (.SEQUENCE) in top |
++-------------------------------------------+-----------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 

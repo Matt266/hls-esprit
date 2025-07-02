@@ -23,7 +23,7 @@ __USE_VCXX_CLANG__ = 1
 
 ObjDir = obj
 
-HLS_SOURCES = ../../../../test_covariance.cpp ../../../../test_evd.cpp ../../../../main.cpp ../../../../welford_covariance.cpp ../../../../qr_iteration.cpp ../../../../top.cpp
+HLS_SOURCES = ../../../../test_covariance.cpp ../../../../test_evd.cpp ../../../../main.cpp ../../../../top.cpp
 
 override TARGET := csim.exe
 
@@ -101,18 +101,6 @@ $(ObjDir)/main.o: ../../../../main.cpp $(ObjDir)/.dir
 	$(Verb)  $(CXX) -std=gnu++14 ${CCFLAG} -c -MMD -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw -Wno-unknown-pragmas -Wno-unknown-pragmas  $(IFLAG) $(DFLAG) $< -o $@ ; \
 
 -include $(ObjDir)/main.d
-
-$(ObjDir)/welford_covariance.o: ../../../../welford_covariance.cpp $(ObjDir)/.dir
-	$(Echo) "   Compiling ../../../../welford_covariance.cpp in $(BuildMode) mode" $(AVE_DIR_DLOG)
-	$(Verb)  $(CXX) -std=gnu++14 ${CCFLAG} -c -MMD -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw  $(IFLAG) $(DFLAG) $< -o $@ ; \
-
--include $(ObjDir)/welford_covariance.d
-
-$(ObjDir)/qr_iteration.o: ../../../../qr_iteration.cpp $(ObjDir)/.dir
-	$(Echo) "   Compiling ../../../../qr_iteration.cpp in $(BuildMode) mode" $(AVE_DIR_DLOG)
-	$(Verb)  $(CXX) -std=gnu++14 ${CCFLAG} -c -MMD -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw  $(IFLAG) $(DFLAG) $< -o $@ ; \
-
--include $(ObjDir)/qr_iteration.d
 
 $(ObjDir)/top.o: ../../../../top.cpp $(ObjDir)/.dir
 	$(Echo) "   Compiling ../../../../top.cpp in $(BuildMode) mode" $(AVE_DIR_DLOG)

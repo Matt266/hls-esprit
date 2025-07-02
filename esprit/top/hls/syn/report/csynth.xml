@@ -355,77 +355,77 @@
             <ModuleName>top</ModuleName>
             <InstancesList>
                 <Instance>
-                    <InstName>welford_covariance_U0</InstName>
-                    <ModuleName>welford_covariance</ModuleName>
+                    <InstName>welford_covariance_4_U0</InstName>
+                    <ModuleName>welford_covariance_4_s</ModuleName>
                     <IsCompInst>true</IsCompInst>
                     <ID>68</ID>
                     <InstancesList>
                         <Instance>
-                            <InstName>grp_welford_covariance_Pipeline_read_data_vector_fu_338</InstName>
-                            <ModuleName>welford_covariance_Pipeline_read_data_vector</ModuleName>
+                            <InstName>grp_welford_covariance_4_Pipeline_read_data_vector_fu_338</InstName>
+                            <ModuleName>welford_covariance_4_Pipeline_read_data_vector</ModuleName>
                             <IsCompInst>true</IsCompInst>
                             <ID>338</ID>
-                            <BindInstances>icmp_ln16_fu_274_p2 add_ln16_fu_280_p2</BindInstances>
+                            <BindInstances>icmp_ln19_fu_274_p2 add_ln19_fu_280_p2</BindInstances>
                         </Instance>
                         <Instance>
-                            <InstName>grp_welford_covariance_Pipeline_output_row_output_col_fu_360</InstName>
-                            <ModuleName>welford_covariance_Pipeline_output_row_output_col</ModuleName>
+                            <InstName>grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360</InstName>
+                            <ModuleName>welford_covariance_4_Pipeline_output_row_output_col</ModuleName>
                             <IsCompInst>true</IsCompInst>
                             <ID>360</ID>
-                            <BindInstances>icmp_ln39_fu_359_p2 add_ln39_1_fu_365_p2 add_ln39_fu_377_p2 icmp_ln40_fu_383_p2 select_ln39_fu_389_p3 select_ln39_1_fu_397_p3 sparsemux_9_2_32_1_1_U170 sparsemux_9_2_32_1_1_U171 sparsemux_9_2_32_1_1_U172 sparsemux_9_2_32_1_1_U173 sparsemux_9_2_32_1_1_U174 sparsemux_9_2_32_1_1_U175 sparsemux_9_2_32_1_1_U176 sparsemux_9_2_32_1_1_U177 sparsemux_9_2_32_1_1_U178 sparsemux_9_2_32_1_1_U179 add_ln40_fu_655_p2</BindInstances>
+                            <BindInstances>icmp_ln42_fu_359_p2 add_ln42_1_fu_365_p2 add_ln42_fu_377_p2 icmp_ln43_fu_383_p2 select_ln42_fu_389_p3 select_ln42_1_fu_397_p3 sparsemux_9_2_32_1_1_U170 sparsemux_9_2_32_1_1_U171 sparsemux_9_2_32_1_1_U172 sparsemux_9_2_32_1_1_U173 sparsemux_9_2_32_1_1_U174 sparsemux_9_2_32_1_1_U175 sparsemux_9_2_32_1_1_U176 sparsemux_9_2_32_1_1_U177 sparsemux_9_2_32_1_1_U178 sparsemux_9_2_32_1_1_U179 add_ln43_fu_655_p2</BindInstances>
                         </Instance>
                         <Instance>
-                            <InstName>grp_welford_covariance_Pipeline_calc_mean_next_fu_398</InstName>
-                            <ModuleName>welford_covariance_Pipeline_calc_mean_next</ModuleName>
+                            <InstName>grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398</InstName>
+                            <ModuleName>welford_covariance_4_Pipeline_calc_mean_next</ModuleName>
                             <IsCompInst>true</IsCompInst>
                             <ID>398</ID>
-                            <BindInstances>icmp_ln21_fu_420_p2 add_ln21_fu_426_p2 sparsemux_9_2_32_1_1_U24 sparsemux_9_2_32_1_1_U25 sparsemux_9_2_32_1_1_U26 sparsemux_9_2_32_1_1_U27</BindInstances>
+                            <BindInstances>icmp_ln24_fu_420_p2 add_ln24_fu_426_p2 sparsemux_9_2_32_1_1_U24 sparsemux_9_2_32_1_1_U25 sparsemux_9_2_32_1_1_U26 sparsemux_9_2_32_1_1_U27</BindInstances>
                         </Instance>
                         <Instance>
-                            <InstName>grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_435</InstName>
-                            <ModuleName>welford_covariance_Pipeline_update_variance_row_update_variance_col</ModuleName>
+                            <InstName>grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435</InstName>
+                            <ModuleName>welford_covariance_4_Pipeline_update_variance_row_update_variance_col</ModuleName>
                             <IsCompInst>true</IsCompInst>
                             <ID>435</ID>
-                            <BindInstances>icmp_ln26_fu_850_p2 add_ln26_1_fu_856_p2 add_ln26_fu_868_p2 icmp_ln27_fu_874_p2 select_ln26_fu_880_p3 select_ln26_1_fu_888_p3 sparsemux_9_2_32_1_1_U74 sparsemux_9_2_32_1_1_U75 sparsemux_9_2_32_1_1_U76 sparsemux_9_2_32_1_1_U77 sparsemux_9_2_32_1_1_U78 sparsemux_9_2_32_1_1_U79 sparsemux_9_2_32_1_1_U80 sparsemux_9_2_32_1_1_U81 xor_ln345_fu_1377_p2 fmul_32ns_32ns_32_2_max_dsp_1_U70 fmul_32ns_32ns_32_2_max_dsp_1_U71 fmul_32ns_32ns_32_2_max_dsp_1_U72 fmul_32ns_32ns_32_2_max_dsp_1_U73 fsub_32ns_32ns_32_2_full_dsp_1_U66 fadd_32ns_32ns_32_2_full_dsp_1_U67 sparsemux_9_2_32_1_1_U82 sparsemux_9_2_32_1_1_U83 sparsemux_9_2_32_1_1_U84 sparsemux_9_2_32_1_1_U85 sparsemux_9_2_32_1_1_U86 sparsemux_9_2_32_1_1_U87 sparsemux_9_2_32_1_1_U88 sparsemux_9_2_32_1_1_U89 sparsemux_9_2_32_1_1_U90 sparsemux_9_2_32_1_1_U91 fadd_32ns_32ns_32_2_full_dsp_1_U68 fadd_32ns_32ns_32_2_full_dsp_1_U69 add_ln27_fu_1344_p2</BindInstances>
+                            <BindInstances>icmp_ln29_fu_850_p2 add_ln29_1_fu_856_p2 add_ln29_fu_868_p2 icmp_ln30_fu_874_p2 select_ln29_fu_880_p3 select_ln29_1_fu_888_p3 sparsemux_9_2_32_1_1_U74 sparsemux_9_2_32_1_1_U75 sparsemux_9_2_32_1_1_U76 sparsemux_9_2_32_1_1_U77 sparsemux_9_2_32_1_1_U78 sparsemux_9_2_32_1_1_U79 sparsemux_9_2_32_1_1_U80 sparsemux_9_2_32_1_1_U81 xor_ln345_fu_1377_p2 fmul_32ns_32ns_32_2_max_dsp_1_U70 fmul_32ns_32ns_32_2_max_dsp_1_U71 fmul_32ns_32ns_32_2_max_dsp_1_U72 fmul_32ns_32ns_32_2_max_dsp_1_U73 fsub_32ns_32ns_32_2_full_dsp_1_U66 fadd_32ns_32ns_32_2_full_dsp_1_U67 sparsemux_9_2_32_1_1_U82 sparsemux_9_2_32_1_1_U83 sparsemux_9_2_32_1_1_U84 sparsemux_9_2_32_1_1_U85 sparsemux_9_2_32_1_1_U86 sparsemux_9_2_32_1_1_U87 sparsemux_9_2_32_1_1_U88 sparsemux_9_2_32_1_1_U89 sparsemux_9_2_32_1_1_U90 sparsemux_9_2_32_1_1_U91 fadd_32ns_32ns_32_2_full_dsp_1_U68 fadd_32ns_32ns_32_2_full_dsp_1_U69 add_ln30_fu_1344_p2</BindInstances>
                         </Instance>
                         <Instance>
-                            <InstName>grp_welford_covariance_Pipeline_update_mean_fu_495</InstName>
-                            <ModuleName>welford_covariance_Pipeline_update_mean</ModuleName>
+                            <InstName>grp_welford_covariance_4_Pipeline_update_mean_fu_495</InstName>
+                            <ModuleName>welford_covariance_4_Pipeline_update_mean</ModuleName>
                             <IsCompInst>true</IsCompInst>
                             <ID>495</ID>
-                            <BindInstances>icmp_ln33_fu_130_p2 add_ln33_fu_136_p2 sparsemux_9_2_32_1_1_U150 sparsemux_9_2_32_1_1_U151</BindInstances>
+                            <BindInstances>icmp_ln36_fu_130_p2 add_ln36_fu_136_p2 sparsemux_9_2_32_1_1_U150 sparsemux_9_2_32_1_1_U151</BindInstances>
                         </Instance>
                     </InstancesList>
-                    <BindInstances>icmp_ln15_fu_807_p2 m_1_fu_813_p2 sitofp_32ns_32_2_no_dsp_1_U213</BindInstances>
+                    <BindInstances>icmp_ln18_fu_807_p2 m_1_fu_813_p2 sitofp_32ns_32_2_no_dsp_1_U213</BindInstances>
                 </Instance>
                 <Instance>
-                    <InstName>qr_iteration_U0</InstName>
-                    <ModuleName>qr_iteration</ModuleName>
+                    <InstName>qr_iteration_4_U0</InstName>
+                    <ModuleName>qr_iteration_4_s</ModuleName>
                     <IsCompInst>true</IsCompInst>
                     <ID>75</ID>
                     <InstancesList>
                         <Instance>
-                            <InstName>grp_qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2_fu_72</InstName>
-                            <ModuleName>qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2</ModuleName>
+                            <InstName>grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72</InstName>
+                            <ModuleName>qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2</ModuleName>
                             <IsCompInst>true</IsCompInst>
                             <ID>72</ID>
-                            <BindInstances>icmp_ln71_fu_62_p2 add_ln71_fu_68_p2</BindInstances>
+                            <BindInstances>icmp_ln77_fu_62_p2 add_ln77_fu_68_p2</BindInstances>
                         </Instance>
                         <Instance>
-                            <InstName>grp_qr_single_iteration_fu_79</InstName>
-                            <ModuleName>qr_single_iteration</ModuleName>
+                            <InstName>grp_qr_single_iteration_4_s_fu_79</InstName>
+                            <ModuleName>qr_single_iteration_4_s</ModuleName>
                             <IsCompInst>true</IsCompInst>
                             <ID>79</ID>
                             <InstancesList>
                                 <Instance>
-                                    <InstName>qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_U0</InstName>
-                                    <ModuleName>qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_s</ModuleName>
+                                    <InstName>qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0</InstName>
+                                    <ModuleName>qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_s</ModuleName>
                                     <IsCompInst>true</IsCompInst>
                                     <ID>50</ID>
                                     <InstancesList>
                                         <Instance>
-                                            <InstName>grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s_fu_26</InstName>
-                                            <ModuleName>qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s</ModuleName>
+                                            <InstName>grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26</InstName>
+                                            <ModuleName>qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s</ModuleName>
                                             <IsCompInst>true</IsCompInst>
                                             <ID>26</ID>
                                             <InstancesList>
@@ -503,21 +503,21 @@
                             <BindInstances>matrixQStrm_U matrixRStrm_U</BindInstances>
                         </Instance>
                         <Instance>
-                            <InstName>grp_qr_iteration_Pipeline_VITIS_LOOP_89_5_VITIS_LOOP_90_6_fu_93</InstName>
-                            <ModuleName>qr_iteration_Pipeline_VITIS_LOOP_89_5_VITIS_LOOP_90_6</ModuleName>
+                            <InstName>grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93</InstName>
+                            <ModuleName>qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6</ModuleName>
                             <IsCompInst>true</IsCompInst>
                             <ID>93</ID>
-                            <BindInstances>icmp_ln89_fu_86_p2 add_ln89_fu_92_p2 r_4_fu_104_p2 icmp_ln90_fu_110_p2 select_ln89_fu_116_p3 select_ln89_1_fu_124_p3 icmp_ln93_fu_132_p2 c_3_fu_138_p2</BindInstances>
+                            <BindInstances>icmp_ln95_fu_86_p2 add_ln95_fu_92_p2 r_4_fu_104_p2 icmp_ln96_fu_110_p2 select_ln95_fu_116_p3 select_ln95_1_fu_124_p3 icmp_ln99_fu_132_p2 c_3_fu_138_p2</BindInstances>
                         </Instance>
                         <Instance>
-                            <InstName>grp_qr_iteration_Pipeline_VITIS_LOOP_81_3_VITIS_LOOP_82_4_fu_100</InstName>
-                            <ModuleName>qr_iteration_Pipeline_VITIS_LOOP_81_3_VITIS_LOOP_82_4</ModuleName>
+                            <InstName>grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100</InstName>
+                            <ModuleName>qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4</ModuleName>
                             <IsCompInst>true</IsCompInst>
                             <ID>100</ID>
-                            <BindInstances>icmp_ln81_fu_62_p2 add_ln81_fu_68_p2</BindInstances>
+                            <BindInstances>icmp_ln87_fu_62_p2 add_ln87_fu_68_p2</BindInstances>
                         </Instance>
                     </InstancesList>
-                    <BindInstances>matrixTinStrm_fifo_U matrixToutStrm_fifo_U icmp_ln78_fu_114_p2 i_2_fu_120_p2</BindInstances>
+                    <BindInstances>matrixTinStrm_fifo_U matrixToutStrm_fifo_U icmp_ln84_fu_114_p2 i_2_fu_120_p2</BindInstances>
                 </Instance>
             </InstancesList>
             <BindInstances>matrixRStrm_U control_s_axi_U</BindInstances>
@@ -525,7 +525,7 @@
     </RTLDesignHierarchy>
     <ModuleInformation>
         <Module>
-            <Name>welford_covariance_Pipeline_read_data_vector</Name>
+            <Name>welford_covariance_4_Pipeline_read_data_vector</Name>
             <Loops>
                 <read_data_vector/>
             </Loops>
@@ -561,13 +561,13 @@
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>welford_covariance.cpp:16</SourceLocation>
+                    <SourceLocation>./welford_covariance.hpp:19</SourceLocation>
                     <SummaryOfLoopViolations>
                         <read_data_vector>
                             <Name>read_data_vector</Name>
                             <IssueType>-</IssueType>
                             <ViolationType>-</ViolationType>
-                            <SourceLocation>welford_covariance.cpp:16</SourceLocation>
+                            <SourceLocation>./welford_covariance.hpp:19</SourceLocation>
                         </read_data_vector>
                     </SummaryOfLoopViolations>
                 </SummaryOfViolations>
@@ -592,12 +592,12 @@
                 </Resources>
             </AreaEstimates>
             <BindNodes>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="read_data_vector" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln16_fu_274_p2" SOURCE="welford_covariance.cpp:16" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln16" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="read_data_vector" OPTYPE="add" PRAGMA="" RTLNAME="add_ln16_fu_280_p2" SOURCE="welford_covariance.cpp:16" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln16" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="read_data_vector" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln19_fu_274_p2" SOURCE="./welford_covariance.hpp:19" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln19" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="read_data_vector" OPTYPE="add" PRAGMA="" RTLNAME="add_ln19_fu_280_p2" SOURCE="./welford_covariance.hpp:19" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln19" VISIBLE="true"/>
             </BindNodes>
         </Module>
         <Module>
-            <Name>welford_covariance_Pipeline_calc_mean_next</Name>
+            <Name>welford_covariance_4_Pipeline_calc_mean_next</Name>
             <Loops>
                 <calc_mean_next/>
             </Loops>
@@ -633,13 +633,13 @@
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>welford_covariance.cpp:21</SourceLocation>
+                    <SourceLocation>./welford_covariance.hpp:24</SourceLocation>
                     <SummaryOfLoopViolations>
                         <calc_mean_next>
                             <Name>calc_mean_next</Name>
                             <IssueType>-</IssueType>
                             <ViolationType>-</ViolationType>
-                            <SourceLocation>welford_covariance.cpp:21</SourceLocation>
+                            <SourceLocation>./welford_covariance.hpp:24</SourceLocation>
                         </calc_mean_next>
                     </SummaryOfLoopViolations>
                 </SummaryOfViolations>
@@ -664,8 +664,8 @@
                 </Resources>
             </AreaEstimates>
             <BindNodes>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="calc_mean_next" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln21_fu_420_p2" SOURCE="welford_covariance.cpp:21" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln21" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="calc_mean_next" OPTYPE="add" PRAGMA="" RTLNAME="add_ln21_fu_426_p2" SOURCE="welford_covariance.cpp:21" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln21" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="calc_mean_next" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln24_fu_420_p2" SOURCE="./welford_covariance.hpp:24" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln24" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="calc_mean_next" OPTYPE="add" PRAGMA="" RTLNAME="add_ln24_fu_426_p2" SOURCE="./welford_covariance.hpp:24" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln24" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="calc_mean_next" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U24" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:246" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_re_8" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="calc_mean_next" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U25" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:246" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_im_9" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="calc_mean_next" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U26" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:221" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_re" VISIBLE="false"/>
@@ -673,7 +673,7 @@
             </BindNodes>
         </Module>
         <Module>
-            <Name>welford_covariance_Pipeline_update_variance_row_update_variance_col</Name>
+            <Name>welford_covariance_4_Pipeline_update_variance_row_update_variance_col</Name>
             <Loops>
                 <update_variance_row_update_variance_col/>
             </Loops>
@@ -709,13 +709,13 @@
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>welford_covariance.cpp:27</SourceLocation>
+                    <SourceLocation>./welford_covariance.hpp:30</SourceLocation>
                     <SummaryOfLoopViolations>
                         <update_variance_row_update_variance_col>
                             <Name>update_variance_row_update_variance_col</Name>
                             <IssueType>-</IssueType>
                             <ViolationType>-</ViolationType>
-                            <SourceLocation>welford_covariance.cpp:26</SourceLocation>
+                            <SourceLocation>./welford_covariance.hpp:29</SourceLocation>
                         </update_variance_row_update_variance_col>
                     </SummaryOfLoopViolations>
                 </SummaryOfViolations>
@@ -740,16 +740,16 @@
                 </Resources>
             </AreaEstimates>
             <BindNodes>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln26_fu_850_p2" SOURCE="welford_covariance.cpp:26" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln26" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln26_1_fu_856_p2" SOURCE="welford_covariance.cpp:26" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln26_1" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln26_fu_868_p2" SOURCE="welford_covariance.cpp:26" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln26" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln27_fu_874_p2" SOURCE="welford_covariance.cpp:27" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln27" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="select" PRAGMA="" RTLNAME="select_ln26_fu_880_p3" SOURCE="welford_covariance.cpp:26" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln26" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="select" PRAGMA="" RTLNAME="select_ln26_1_fu_888_p3" SOURCE="welford_covariance.cpp:26" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln26_1" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U74" SOURCE="welford_covariance.cpp:26" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_re_4" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U75" SOURCE="welford_covariance.cpp:26" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_im_5" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U76" SOURCE="welford_covariance.cpp:26" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_8" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U77" SOURCE="welford_covariance.cpp:26" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_s" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln29_fu_850_p2" SOURCE="./welford_covariance.hpp:29" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln29" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln29_1_fu_856_p2" SOURCE="./welford_covariance.hpp:29" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln29_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln29_fu_868_p2" SOURCE="./welford_covariance.hpp:29" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln29" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln30_fu_874_p2" SOURCE="./welford_covariance.hpp:30" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln30" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="select" PRAGMA="" RTLNAME="select_ln29_fu_880_p3" SOURCE="./welford_covariance.hpp:29" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln29" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="select" PRAGMA="" RTLNAME="select_ln29_1_fu_888_p3" SOURCE="./welford_covariance.hpp:29" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln29_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U74" SOURCE="./welford_covariance.hpp:29" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_re_4" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U75" SOURCE="./welford_covariance.hpp:29" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_im_5" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U76" SOURCE="./welford_covariance.hpp:29" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_8" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U77" SOURCE="./welford_covariance.hpp:29" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_s" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U78" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:246" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_re_5" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U79" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:246" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_im_6" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U80" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:221" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_1" VISIBLE="false"/>
@@ -773,11 +773,11 @@
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U91" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:203" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_im" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="update_variance_row_update_variance_col" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U68" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180" STORAGESUBTYPE="" URAM="0" VARIABLE="R_re_16" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="update_variance_row_update_variance_col" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U69" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181" STORAGESUBTYPE="" URAM="0" VARIABLE="R_im_16" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln27_fu_1344_p2" SOURCE="welford_covariance.cpp:27" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln27" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="update_variance_row_update_variance_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln30_fu_1344_p2" SOURCE="./welford_covariance.hpp:30" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln30" VISIBLE="true"/>
             </BindNodes>
         </Module>
         <Module>
-            <Name>welford_covariance_Pipeline_update_mean</Name>
+            <Name>welford_covariance_4_Pipeline_update_mean</Name>
             <Loops>
                 <update_mean/>
             </Loops>
@@ -813,13 +813,13 @@
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>welford_covariance.cpp:33</SourceLocation>
+                    <SourceLocation>./welford_covariance.hpp:36</SourceLocation>
                     <SummaryOfLoopViolations>
                         <update_mean>
                             <Name>update_mean</Name>
                             <IssueType>-</IssueType>
                             <ViolationType>-</ViolationType>
-                            <SourceLocation>welford_covariance.cpp:33</SourceLocation>
+                            <SourceLocation>./welford_covariance.hpp:36</SourceLocation>
                         </update_mean>
                     </SummaryOfLoopViolations>
                 </SummaryOfViolations>
@@ -844,14 +844,14 @@
                 </Resources>
             </AreaEstimates>
             <BindNodes>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_mean" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln33_fu_130_p2" SOURCE="welford_covariance.cpp:33" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln33" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="update_mean" OPTYPE="add" PRAGMA="" RTLNAME="add_ln33_fu_136_p2" SOURCE="welford_covariance.cpp:33" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln33" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_mean" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U150" SOURCE="welford_covariance.cpp:35" STORAGESUBTYPE="" URAM="0" VARIABLE="mean_re" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_mean" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U151" SOURCE="welford_covariance.cpp:35" STORAGESUBTYPE="" URAM="0" VARIABLE="mean_im" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_mean" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln36_fu_130_p2" SOURCE="./welford_covariance.hpp:36" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln36" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="update_mean" OPTYPE="add" PRAGMA="" RTLNAME="add_ln36_fu_136_p2" SOURCE="./welford_covariance.hpp:36" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln36" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_mean" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U150" SOURCE="./welford_covariance.hpp:38" STORAGESUBTYPE="" URAM="0" VARIABLE="mean_re" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="update_mean" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U151" SOURCE="./welford_covariance.hpp:38" STORAGESUBTYPE="" URAM="0" VARIABLE="mean_im" VISIBLE="false"/>
             </BindNodes>
         </Module>
         <Module>
-            <Name>welford_covariance_Pipeline_output_row_output_col</Name>
+            <Name>welford_covariance_4_Pipeline_output_row_output_col</Name>
             <Loops>
                 <output_row_output_col/>
             </Loops>
@@ -887,13 +887,13 @@
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>welford_covariance.cpp:40</SourceLocation>
+                    <SourceLocation>./welford_covariance.hpp:43</SourceLocation>
                     <SummaryOfLoopViolations>
                         <output_row_output_col>
                             <Name>output_row_output_col</Name>
                             <IssueType>-</IssueType>
                             <ViolationType>-</ViolationType>
-                            <SourceLocation>welford_covariance.cpp:39</SourceLocation>
+                            <SourceLocation>./welford_covariance.hpp:42</SourceLocation>
                         </output_row_output_col>
                     </SummaryOfLoopViolations>
                 </SummaryOfViolations>
@@ -918,12 +918,12 @@
                 </Resources>
             </AreaEstimates>
             <BindNodes>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="output_row_output_col" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln39_fu_359_p2" SOURCE="welford_covariance.cpp:39" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln39" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="output_row_output_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln39_1_fu_365_p2" SOURCE="welford_covariance.cpp:39" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln39_1" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="output_row_output_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln39_fu_377_p2" SOURCE="welford_covariance.cpp:39" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln39" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="output_row_output_col" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln40_fu_383_p2" SOURCE="welford_covariance.cpp:40" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln40" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="output_row_output_col" OPTYPE="select" PRAGMA="" RTLNAME="select_ln39_fu_389_p3" SOURCE="welford_covariance.cpp:39" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln39" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="output_row_output_col" OPTYPE="select" PRAGMA="" RTLNAME="select_ln39_1_fu_397_p3" SOURCE="welford_covariance.cpp:39" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln39_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="output_row_output_col" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln42_fu_359_p2" SOURCE="./welford_covariance.hpp:42" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln42" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="output_row_output_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln42_1_fu_365_p2" SOURCE="./welford_covariance.hpp:42" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln42_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="output_row_output_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln42_fu_377_p2" SOURCE="./welford_covariance.hpp:42" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln42" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="output_row_output_col" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln43_fu_383_p2" SOURCE="./welford_covariance.hpp:43" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln43" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="output_row_output_col" OPTYPE="select" PRAGMA="" RTLNAME="select_ln42_fu_389_p3" SOURCE="./welford_covariance.hpp:42" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln42" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="output_row_output_col" OPTYPE="select" PRAGMA="" RTLNAME="select_ln42_1_fu_397_p3" SOURCE="./welford_covariance.hpp:42" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln42_1" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="output_row_output_col" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U170" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:156" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_s" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="output_row_output_col" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U171" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:156" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_9" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="output_row_output_col" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U172" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:156" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_1" VISIBLE="false"/>
@@ -934,11 +934,11 @@
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="output_row_output_col" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U177" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:156" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_5" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="output_row_output_col" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U178" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:156" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_6" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="output_row_output_col" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_2_32_1_1_U179" SOURCE="C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:156" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_im" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="output_row_output_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln40_fu_655_p2" SOURCE="welford_covariance.cpp:40" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln40" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="output_row_output_col" OPTYPE="add" PRAGMA="" RTLNAME="add_ln43_fu_655_p2" SOURCE="./welford_covariance.hpp:43" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln43" VISIBLE="true"/>
             </BindNodes>
         </Module>
         <Module>
-            <Name>welford_covariance</Name>
+            <Name>welford_covariance_4_s</Name>
             <Loops>
                 <accumulate_variance/>
             </Loops>
@@ -969,23 +969,23 @@
                         <PipelineDepth>46</PipelineDepth>
                         <PipelineType>no</PipelineType>
                         <InstanceList>
-                            <Instance>grp_welford_covariance_Pipeline_read_data_vector_fu_338</Instance>
-                            <Instance>grp_welford_covariance_Pipeline_calc_mean_next_fu_398</Instance>
-                            <Instance>grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_435</Instance>
-                            <Instance>grp_welford_covariance_Pipeline_update_mean_fu_495</Instance>
+                            <Instance>grp_welford_covariance_4_Pipeline_read_data_vector_fu_338</Instance>
+                            <Instance>grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398</Instance>
+                            <Instance>grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435</Instance>
+                            <Instance>grp_welford_covariance_4_Pipeline_update_mean_fu_495</Instance>
                         </InstanceList>
                     </accumulate_variance>
                 </SummaryOfLoopLatency>
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>welford_covariance.cpp:15</SourceLocation>
+                    <SourceLocation>./welford_covariance.hpp:18</SourceLocation>
                     <SummaryOfLoopViolations>
                         <accumulate_variance>
                             <Name>accumulate_variance</Name>
                             <IssueType>-</IssueType>
                             <ViolationType>-</ViolationType>
-                            <SourceLocation>welford_covariance.cpp:15</SourceLocation>
+                            <SourceLocation>./welford_covariance.hpp:18</SourceLocation>
                         </accumulate_variance>
                     </SummaryOfLoopViolations>
                 </SummaryOfViolations>
@@ -1010,15 +1010,15 @@
                 </Resources>
             </AreaEstimates>
             <BindNodes>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="accumulate_variance" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln15_fu_807_p2" SOURCE="welford_covariance.cpp:15" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln15" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="accumulate_variance" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln18_fu_807_p2" SOURCE="./welford_covariance.hpp:18" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln18" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="accumulate_variance" OPTYPE="add" PRAGMA="" RTLNAME="m_1_fu_813_p2" SOURCE="" STORAGESUBTYPE="" URAM="0" VARIABLE="m_1" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sitofp" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="accumulate_variance" OPTYPE="sitofp" PRAGMA="" RTLNAME="sitofp_32ns_32_2_no_dsp_1_U213" SOURCE="" STORAGESUBTYPE="" URAM="0" VARIABLE="conv" VISIBLE="false"/>
             </BindNodes>
         </Module>
         <Module>
-            <Name>qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2</Name>
+            <Name>qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2</Name>
             <Loops>
-                <VITIS_LOOP_71_1_VITIS_LOOP_72_2/>
+                <VITIS_LOOP_77_1_VITIS_LOOP_78_2/>
             </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
@@ -1037,8 +1037,8 @@
                     <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfLoopLatency>
-                    <VITIS_LOOP_71_1_VITIS_LOOP_72_2>
-                        <Name>VITIS_LOOP_71_1_VITIS_LOOP_72_2</Name>
+                    <VITIS_LOOP_77_1_VITIS_LOOP_78_2>
+                        <Name>VITIS_LOOP_77_1_VITIS_LOOP_78_2</Name>
                         <Slack>29.20</Slack>
                         <TripCount>16</TripCount>
                         <Latency>16</Latency>
@@ -1047,19 +1047,19 @@
                         <PipelineDepth>2</PipelineDepth>
                         <PipelineType>yes</PipelineType>
                         <InstanceList/>
-                    </VITIS_LOOP_71_1_VITIS_LOOP_72_2>
+                    </VITIS_LOOP_77_1_VITIS_LOOP_78_2>
                 </SummaryOfLoopLatency>
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>qr_iteration.cpp:71</SourceLocation>
+                    <SourceLocation>./qr_iteration.hpp:77</SourceLocation>
                     <SummaryOfLoopViolations>
-                        <VITIS_LOOP_71_1_VITIS_LOOP_72_2>
-                            <Name>VITIS_LOOP_71_1_VITIS_LOOP_72_2</Name>
+                        <VITIS_LOOP_77_1_VITIS_LOOP_78_2>
+                            <Name>VITIS_LOOP_77_1_VITIS_LOOP_78_2</Name>
                             <IssueType>-</IssueType>
                             <ViolationType>-</ViolationType>
-                            <SourceLocation>qr_iteration.cpp:71</SourceLocation>
-                        </VITIS_LOOP_71_1_VITIS_LOOP_72_2>
+                            <SourceLocation>./qr_iteration.hpp:77</SourceLocation>
+                        </VITIS_LOOP_77_1_VITIS_LOOP_78_2>
                     </SummaryOfLoopViolations>
                 </SummaryOfViolations>
             </PerformanceEstimates>
@@ -1083,8 +1083,8 @@
                 </Resources>
             </AreaEstimates>
             <BindNodes>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_71_1_VITIS_LOOP_72_2" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln71_fu_62_p2" SOURCE="qr_iteration.cpp:71" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln71" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_71_1_VITIS_LOOP_72_2" OPTYPE="add" PRAGMA="" RTLNAME="add_ln71_fu_68_p2" SOURCE="qr_iteration.cpp:71" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln71" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_77_1_VITIS_LOOP_78_2" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln77_fu_62_p2" SOURCE="./qr_iteration.hpp:77" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln77" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_77_1_VITIS_LOOP_78_2" OPTYPE="add" PRAGMA="" RTLNAME="add_ln77_fu_68_p2" SOURCE="./qr_iteration.hpp:77" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln77" VISIBLE="true"/>
             </BindNodes>
         </Module>
         <Module>
@@ -1519,7 +1519,7 @@
             </BindNodes>
         </Module>
         <Module>
-            <Name>qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s</Name>
+            <Name>qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s</Name>
             <Loops>
                 <row_copy/>
                 <px>
@@ -1692,7 +1692,7 @@
             </BindNodes>
         </Module>
         <Module>
-            <Name>qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_s</Name>
+            <Name>qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_s</Name>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
                     <TargetClockPeriod>40.00</TargetClockPeriod>
@@ -2140,7 +2140,7 @@
             </BindNodes>
         </Module>
         <Module>
-            <Name>qr_single_iteration</Name>
+            <Name>qr_single_iteration_4_s</Name>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
                     <TargetClockPeriod>40.00</TargetClockPeriod>
@@ -2166,7 +2166,7 @@
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>qr_iteration.cpp:39</SourceLocation>
+                    <SourceLocation>./qr_iteration.hpp:44</SourceLocation>
                 </SummaryOfViolations>
             </PerformanceEstimates>
             <AreaEstimates>
@@ -2194,9 +2194,9 @@
             </BindNodes>
         </Module>
         <Module>
-            <Name>qr_iteration_Pipeline_VITIS_LOOP_81_3_VITIS_LOOP_82_4</Name>
+            <Name>qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4</Name>
             <Loops>
-                <VITIS_LOOP_81_3_VITIS_LOOP_82_4/>
+                <VITIS_LOOP_87_3_VITIS_LOOP_88_4/>
             </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
@@ -2215,8 +2215,8 @@
                     <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfLoopLatency>
-                    <VITIS_LOOP_81_3_VITIS_LOOP_82_4>
-                        <Name>VITIS_LOOP_81_3_VITIS_LOOP_82_4</Name>
+                    <VITIS_LOOP_87_3_VITIS_LOOP_88_4>
+                        <Name>VITIS_LOOP_87_3_VITIS_LOOP_88_4</Name>
                         <Slack>29.20</Slack>
                         <TripCount>16</TripCount>
                         <Latency>16</Latency>
@@ -2225,19 +2225,19 @@
                         <PipelineDepth>2</PipelineDepth>
                         <PipelineType>yes</PipelineType>
                         <InstanceList/>
-                    </VITIS_LOOP_81_3_VITIS_LOOP_82_4>
+                    </VITIS_LOOP_87_3_VITIS_LOOP_88_4>
                 </SummaryOfLoopLatency>
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>qr_iteration.cpp:81</SourceLocation>
+                    <SourceLocation>./qr_iteration.hpp:87</SourceLocation>
                     <SummaryOfLoopViolations>
-                        <VITIS_LOOP_81_3_VITIS_LOOP_82_4>
-                            <Name>VITIS_LOOP_81_3_VITIS_LOOP_82_4</Name>
+                        <VITIS_LOOP_87_3_VITIS_LOOP_88_4>
+                            <Name>VITIS_LOOP_87_3_VITIS_LOOP_88_4</Name>
                             <IssueType>-</IssueType>
                             <ViolationType>-</ViolationType>
-                            <SourceLocation>qr_iteration.cpp:81</SourceLocation>
-                        </VITIS_LOOP_81_3_VITIS_LOOP_82_4>
+                            <SourceLocation>./qr_iteration.hpp:87</SourceLocation>
+                        </VITIS_LOOP_87_3_VITIS_LOOP_88_4>
                     </SummaryOfLoopViolations>
                 </SummaryOfViolations>
             </PerformanceEstimates>
@@ -2261,14 +2261,14 @@
                 </Resources>
             </AreaEstimates>
             <BindNodes>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_81_3_VITIS_LOOP_82_4" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln81_fu_62_p2" SOURCE="qr_iteration.cpp:81" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln81" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_81_3_VITIS_LOOP_82_4" OPTYPE="add" PRAGMA="" RTLNAME="add_ln81_fu_68_p2" SOURCE="qr_iteration.cpp:81" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln81" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_87_3_VITIS_LOOP_88_4" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln87_fu_62_p2" SOURCE="./qr_iteration.hpp:87" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln87" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_87_3_VITIS_LOOP_88_4" OPTYPE="add" PRAGMA="" RTLNAME="add_ln87_fu_68_p2" SOURCE="./qr_iteration.hpp:87" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln87" VISIBLE="true"/>
             </BindNodes>
         </Module>
         <Module>
-            <Name>qr_iteration_Pipeline_VITIS_LOOP_89_5_VITIS_LOOP_90_6</Name>
+            <Name>qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6</Name>
             <Loops>
-                <VITIS_LOOP_89_5_VITIS_LOOP_90_6/>
+                <VITIS_LOOP_95_5_VITIS_LOOP_96_6/>
             </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
@@ -2287,8 +2287,8 @@
                     <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfLoopLatency>
-                    <VITIS_LOOP_89_5_VITIS_LOOP_90_6>
-                        <Name>VITIS_LOOP_89_5_VITIS_LOOP_90_6</Name>
+                    <VITIS_LOOP_95_5_VITIS_LOOP_96_6>
+                        <Name>VITIS_LOOP_95_5_VITIS_LOOP_96_6</Name>
                         <Slack>29.20</Slack>
                         <TripCount>16</TripCount>
                         <Latency>16</Latency>
@@ -2297,19 +2297,19 @@
                         <PipelineDepth>2</PipelineDepth>
                         <PipelineType>yes</PipelineType>
                         <InstanceList/>
-                    </VITIS_LOOP_89_5_VITIS_LOOP_90_6>
+                    </VITIS_LOOP_95_5_VITIS_LOOP_96_6>
                 </SummaryOfLoopLatency>
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>qr_iteration.cpp:90</SourceLocation>
+                    <SourceLocation>./qr_iteration.hpp:96</SourceLocation>
                     <SummaryOfLoopViolations>
-                        <VITIS_LOOP_89_5_VITIS_LOOP_90_6>
-                            <Name>VITIS_LOOP_89_5_VITIS_LOOP_90_6</Name>
+                        <VITIS_LOOP_95_5_VITIS_LOOP_96_6>
+                            <Name>VITIS_LOOP_95_5_VITIS_LOOP_96_6</Name>
                             <IssueType>-</IssueType>
                             <ViolationType>-</ViolationType>
-                            <SourceLocation>qr_iteration.cpp:89</SourceLocation>
-                        </VITIS_LOOP_89_5_VITIS_LOOP_90_6>
+                            <SourceLocation>./qr_iteration.hpp:95</SourceLocation>
+                        </VITIS_LOOP_95_5_VITIS_LOOP_96_6>
                     </SummaryOfLoopViolations>
                 </SummaryOfViolations>
             </PerformanceEstimates>
@@ -2333,18 +2333,18 @@
                 </Resources>
             </AreaEstimates>
             <BindNodes>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_89_5_VITIS_LOOP_90_6" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln89_fu_86_p2" SOURCE="qr_iteration.cpp:89" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln89" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_89_5_VITIS_LOOP_90_6" OPTYPE="add" PRAGMA="" RTLNAME="add_ln89_fu_92_p2" SOURCE="qr_iteration.cpp:89" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln89" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_89_5_VITIS_LOOP_90_6" OPTYPE="add" PRAGMA="" RTLNAME="r_4_fu_104_p2" SOURCE="qr_iteration.cpp:89" STORAGESUBTYPE="" URAM="0" VARIABLE="r_4" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_89_5_VITIS_LOOP_90_6" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln90_fu_110_p2" SOURCE="qr_iteration.cpp:90" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln90" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_89_5_VITIS_LOOP_90_6" OPTYPE="select" PRAGMA="" RTLNAME="select_ln89_fu_116_p3" SOURCE="qr_iteration.cpp:89" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln89" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_89_5_VITIS_LOOP_90_6" OPTYPE="select" PRAGMA="" RTLNAME="select_ln89_1_fu_124_p3" SOURCE="qr_iteration.cpp:89" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln89_1" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_89_5_VITIS_LOOP_90_6" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln93_fu_132_p2" SOURCE="qr_iteration.cpp:93" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln93" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_89_5_VITIS_LOOP_90_6" OPTYPE="add" PRAGMA="" RTLNAME="c_3_fu_138_p2" SOURCE="qr_iteration.cpp:90" STORAGESUBTYPE="" URAM="0" VARIABLE="c_3" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_95_5_VITIS_LOOP_96_6" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln95_fu_86_p2" SOURCE="./qr_iteration.hpp:95" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln95" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_95_5_VITIS_LOOP_96_6" OPTYPE="add" PRAGMA="" RTLNAME="add_ln95_fu_92_p2" SOURCE="./qr_iteration.hpp:95" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln95" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_95_5_VITIS_LOOP_96_6" OPTYPE="add" PRAGMA="" RTLNAME="r_4_fu_104_p2" SOURCE="./qr_iteration.hpp:95" STORAGESUBTYPE="" URAM="0" VARIABLE="r_4" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_95_5_VITIS_LOOP_96_6" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln96_fu_110_p2" SOURCE="./qr_iteration.hpp:96" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln96" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_95_5_VITIS_LOOP_96_6" OPTYPE="select" PRAGMA="" RTLNAME="select_ln95_fu_116_p3" SOURCE="./qr_iteration.hpp:95" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln95" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_95_5_VITIS_LOOP_96_6" OPTYPE="select" PRAGMA="" RTLNAME="select_ln95_1_fu_124_p3" SOURCE="./qr_iteration.hpp:95" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln95_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_95_5_VITIS_LOOP_96_6" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln99_fu_132_p2" SOURCE="./qr_iteration.hpp:99" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln99" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_95_5_VITIS_LOOP_96_6" OPTYPE="add" PRAGMA="" RTLNAME="c_3_fu_138_p2" SOURCE="./qr_iteration.hpp:96" STORAGESUBTYPE="" URAM="0" VARIABLE="c_3" VISIBLE="true"/>
             </BindNodes>
         </Module>
         <Module>
-            <Name>qr_iteration</Name>
+            <Name>qr_iteration_4_s</Name>
             <Loops>
                 <iteration_loop/>
             </Loops>
@@ -2380,21 +2380,21 @@
                         <PipelineDepth>225 ~ 460</PipelineDepth>
                         <PipelineType>no</PipelineType>
                         <InstanceList>
-                            <Instance>grp_qr_single_iteration_fu_79</Instance>
-                            <Instance>grp_qr_iteration_Pipeline_VITIS_LOOP_81_3_VITIS_LOOP_82_4_fu_100</Instance>
+                            <Instance>grp_qr_single_iteration_4_s_fu_79</Instance>
+                            <Instance>grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100</Instance>
                         </InstanceList>
                     </iteration_loop>
                 </SummaryOfLoopLatency>
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>qr_iteration.cpp:78</SourceLocation>
+                    <SourceLocation>./qr_iteration.hpp:84</SourceLocation>
                     <SummaryOfLoopViolations>
                         <iteration_loop>
                             <Name>iteration_loop</Name>
                             <IssueType>-</IssueType>
                             <ViolationType>-</ViolationType>
-                            <SourceLocation>qr_iteration.cpp:78</SourceLocation>
+                            <SourceLocation>./qr_iteration.hpp:84</SourceLocation>
                         </iteration_loop>
                     </SummaryOfLoopViolations>
                 </SummaryOfViolations>
@@ -2421,8 +2421,8 @@
             <BindNodes>
                 <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage fifo" DSP="0" ID="" IMPL="srl" LATENCY="0" LOOP="" OPTYPE="fifo" PRAGMA="" RTLNAME="matrixTinStrm_fifo_U" SOURCE="" STORAGESIZE="64 16 1" STORAGESUBTYPE="" STORAGEUSAGE="fifo array" URAM="0" VARIABLE="matrixTinStrm" VISIBLE="true"/>
                 <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage fifo" DSP="0" ID="" IMPL="srl" LATENCY="0" LOOP="" OPTYPE="fifo" PRAGMA="" RTLNAME="matrixToutStrm_fifo_U" SOURCE="" STORAGESIZE="64 16 1" STORAGESUBTYPE="" STORAGEUSAGE="fifo array" URAM="0" VARIABLE="matrixToutStrm" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="iteration_loop" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln78_fu_114_p2" SOURCE="qr_iteration.cpp:78" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln78" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="iteration_loop" OPTYPE="add" PRAGMA="" RTLNAME="i_2_fu_120_p2" SOURCE="qr_iteration.cpp:78" STORAGESUBTYPE="" URAM="0" VARIABLE="i_2" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="iteration_loop" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln84_fu_114_p2" SOURCE="./qr_iteration.hpp:84" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln84" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="iteration_loop" OPTYPE="add" PRAGMA="" RTLNAME="i_2_fu_120_p2" SOURCE="./qr_iteration.hpp:84" STORAGESUBTYPE="" URAM="0" VARIABLE="i_2" VISIBLE="true"/>
             </BindNodes>
         </Module>
         <Module>
@@ -2483,7 +2483,7 @@
     <FIFOInformation>
         <FIFOInst>
             <Name>matrixQStrm_U</Name>
-            <ParentInst>grp_qr_single_iteration_fu_79</ParentInst>
+            <ParentInst>grp_qr_single_iteration_4_s_fu_79</ParentInst>
             <StaticDepth>16</StaticDepth>
             <RuntimeDepth>mOutPtr</RuntimeDepth>
             <InterfaceList>
@@ -2498,7 +2498,7 @@
         </FIFOInst>
         <FIFOInst>
             <Name>matrixRStrm_U</Name>
-            <ParentInst>grp_qr_single_iteration_fu_79</ParentInst>
+            <ParentInst>grp_qr_single_iteration_4_s_fu_79</ParentInst>
             <StaticDepth>16</StaticDepth>
             <RuntimeDepth>mOutPtr</RuntimeDepth>
             <InterfaceList>
@@ -2755,14 +2755,37 @@
         <section name="M_AXI Burst Information" level="0" HEADER_NOTE="Note: All burst requests might be further partitioned into multiple requests during RTL generation based on max_read_burst_length or max_write_burst_length settings."/>
     </ReportBurst>
     <PragmaReport>
-        <Pragma type="dataflow" location="qr_iteration.cpp:39" status="valid" parentFunction="qr_single_iteration" variable="" isDirective="0" options=""/>
-        <Pragma type="stream" location="qr_iteration.cpp:42" status="valid" parentFunction="qr_single_iteration" variable="" isDirective="0" options="variable = matrixQStrm depth = 16"/>
-        <Pragma type="stream" location="qr_iteration.cpp:44" status="valid" parentFunction="qr_single_iteration" variable="" isDirective="0" options="variable = matrixRStrm depth = 16"/>
-        <Pragma type="stream" location="qr_iteration.cpp:66" status="valid" parentFunction="qr_iteration" variable="" isDirective="0" options="variable = matrixTinStrm depth = 16"/>
-        <Pragma type="stream" location="qr_iteration.cpp:68" status="valid" parentFunction="qr_iteration" variable="" isDirective="0" options="variable = matrixToutStrm depth = 16"/>
-        <Pragma type="pipeline" location="qr_iteration.cpp:73" status="valid" parentFunction="qr_iteration" variable="" isDirective="0" options=""/>
-        <Pragma type="pipeline" location="qr_iteration.cpp:83" status="valid" parentFunction="qr_iteration" variable="" isDirective="0" options=""/>
-        <Pragma type="pipeline" location="qr_iteration.cpp:91" status="valid" parentFunction="qr_iteration" variable="" isDirective="0" options=""/>
+        <Pragma type="dataflow" location="./qr_iteration.hpp:44" status="valid" parentFunction="qr_single_iteration" variable="" isDirective="0" options=""/>
+        <Pragma type="stream" location="./qr_iteration.hpp:47" status="valid" parentFunction="qr_single_iteration" variable="" isDirective="0" options="variable = matrixQStrm depth = 16"/>
+        <Pragma type="stream" location="./qr_iteration.hpp:49" status="valid" parentFunction="qr_single_iteration" variable="" isDirective="0" options="variable = matrixRStrm depth = 16"/>
+        <Pragma type="stream" location="./qr_iteration.hpp:72" status="valid" parentFunction="qr_iteration" variable="" isDirective="0" options="variable = matrixTinStrm depth = 16"/>
+        <Pragma type="stream" location="./qr_iteration.hpp:74" status="valid" parentFunction="qr_iteration" variable="" isDirective="0" options="variable = matrixToutStrm depth = 16"/>
+        <Pragma type="pipeline" location="./qr_iteration.hpp:79" status="valid" parentFunction="qr_iteration" variable="" isDirective="0" options=""/>
+        <Pragma type="pipeline" location="./qr_iteration.hpp:89" status="valid" parentFunction="qr_iteration" variable="" isDirective="0" options=""/>
+        <Pragma type="pipeline" location="./qr_iteration.hpp:97" status="valid" parentFunction="qr_iteration" variable="" isDirective="0" options=""/>
+        <Pragma type="pipeline" location="./qr_iteration.hpp:111" status="valid" parentFunction="copy_matrxstrm" variable="" isDirective="0" options=""/>
+        <Pragma type="dataflow" location="./qr_iteration.hpp:122" status="valid" parentFunction="qr_single_iteration" variable="" isDirective="0" options=""/>
+        <Pragma type="stream" location="./qr_iteration.hpp:125" status="valid" parentFunction="qr_single_iteration" variable="" isDirective="0" options="variable = matrixQStrm1 depth = 16"/>
+        <Pragma type="stream" location="./qr_iteration.hpp:127" status="valid" parentFunction="qr_single_iteration" variable="" isDirective="0" options="variable = matrixQStrm2 depth = 16"/>
+        <Pragma type="stream" location="./qr_iteration.hpp:129" status="valid" parentFunction="qr_single_iteration" variable="" isDirective="0" options="variable = matrixQStrm3 depth = 16"/>
+        <Pragma type="stream" location="./qr_iteration.hpp:131" status="valid" parentFunction="qr_single_iteration" variable="" isDirective="0" options="variable = matrixRStrm depth = 16"/>
+        <Pragma type="stream" location="./qr_iteration.hpp:164" status="valid" parentFunction="qr_iteration" variable="" isDirective="0" options="variable = matrixTinStrm depth = 16"/>
+        <Pragma type="stream" location="./qr_iteration.hpp:166" status="valid" parentFunction="qr_iteration" variable="" isDirective="0" options="variable = matrixToutStrm depth = 16"/>
+        <Pragma type="stream" location="./qr_iteration.hpp:168" status="valid" parentFunction="qr_iteration" variable="" isDirective="0" options="variable = matrixUinStrm depth = 16"/>
+        <Pragma type="stream" location="./qr_iteration.hpp:170" status="valid" parentFunction="qr_iteration" variable="" isDirective="0" options="variable = matrixUoutStrm depth = 16"/>
+        <Pragma type="pipeline" location="./qr_iteration.hpp:175" status="valid" parentFunction="qr_iteration" variable="" isDirective="0" options=""/>
+        <Pragma type="pipeline" location="./qr_iteration.hpp:186" status="valid" parentFunction="qr_iteration" variable="" isDirective="0" options=""/>
+        <Pragma type="pipeline" location="./qr_iteration.hpp:196" status="valid" parentFunction="qr_iteration" variable="" isDirective="0" options=""/>
+        <Pragma type="pipeline" location="./qr_iteration.hpp:205" status="valid" parentFunction="qr_iteration" variable="" isDirective="0" options=""/>
+        <Pragma type="array_partition" location="./welford_covariance.hpp:10" status="valid" parentFunction="welford_covariance" variable="X" isDirective="0" options="variable=X dim=0 type=complete"/>
+        <Pragma type="array_partition" location="./welford_covariance.hpp:12" status="valid" parentFunction="welford_covariance" variable="R" isDirective="0" options="variable=R dim=0 type=complete"/>
+        <Pragma type="array_partition" location="./welford_covariance.hpp:14" status="valid" parentFunction="welford_covariance" variable="mean" isDirective="0" options="variable=mean dim=0 type=complete"/>
+        <Pragma type="array_partition" location="./welford_covariance.hpp:16" status="valid" parentFunction="welford_covariance" variable="mean_next" isDirective="0" options="variable=mean_next dim=0 type=complete"/>
+        <Pragma type="pipeline" location="./welford_covariance.hpp:20" status="valid" parentFunction="welford_covariance" variable="" isDirective="0" options=""/>
+        <Pragma type="pipeline" location="./welford_covariance.hpp:25" status="valid" parentFunction="welford_covariance" variable="" isDirective="0" options=""/>
+        <Pragma type="pipeline" location="./welford_covariance.hpp:31" status="valid" parentFunction="welford_covariance" variable="" isDirective="0" options=""/>
+        <Pragma type="pipeline" location="./welford_covariance.hpp:37" status="valid" parentFunction="welford_covariance" variable="" isDirective="0" options=""/>
+        <Pragma type="pipeline" location="./welford_covariance.hpp:44" status="valid" parentFunction="welford_covariance" variable="" isDirective="0" options=""/>
         <Pragma type="pipeline" location="solver_L1_include_hw/matrix_multiply.hpp:244" status="valid" parentFunction="matrixmultiplydefault" variable="" isDirective="0" options="II = MULTIPLIER_TRAITS::INNER_II"/>
         <Pragma type="array_partition" location="solver_L1_include_hw/matrix_multiply.hpp:296" status="valid" parentFunction="matrixmultiplyalt1" variable="" isDirective="0" options="variable = B cyclic dim = MULTIPLIER_TRAITS::B_UNROLL_DIM factor = MULTIPLIER_TRAITS::UNROLL_FACTOR"/>
         <Pragma type="array_partition" location="solver_L1_include_hw/matrix_multiply.hpp:298" status="valid" parentFunction="matrixmultiplyalt1" variable="" isDirective="0" options="variable = C cyclic dim = 2 factor = MULTIPLIER_TRAITS::UNROLL_FACTOR"/>
@@ -2816,18 +2839,9 @@
         <Pragma type="interface" location="top.cpp:13" status="valid" parentFunction="top" variable="" isDirective="0" options="s_axilite port = args-&gt;b"/>
         <Pragma type="dataflow" location="top.cpp:15" status="valid" parentFunction="top" variable="" isDirective="0" options=""/>
         <Pragma type="stream" location="top.cpp:18" status="valid" parentFunction="top" variable="" isDirective="0" options="variable = matrixRStrm depth = 16"/>
-        <Pragma type="array_partition" location="welford_covariance.cpp:7" status="valid" parentFunction="welford_covariance" variable="X" isDirective="0" options="variable=X dim=0 type=complete"/>
-        <Pragma type="array_partition" location="welford_covariance.cpp:9" status="valid" parentFunction="welford_covariance" variable="R" isDirective="0" options="variable=R dim=0 type=complete"/>
-        <Pragma type="array_partition" location="welford_covariance.cpp:11" status="valid" parentFunction="welford_covariance" variable="mean" isDirective="0" options="variable=mean dim=0 type=complete"/>
-        <Pragma type="array_partition" location="welford_covariance.cpp:13" status="valid" parentFunction="welford_covariance" variable="mean_next" isDirective="0" options="variable=mean_next dim=0 type=complete"/>
-        <Pragma type="pipeline" location="welford_covariance.cpp:17" status="valid" parentFunction="welford_covariance" variable="" isDirective="0" options=""/>
-        <Pragma type="pipeline" location="welford_covariance.cpp:22" status="valid" parentFunction="welford_covariance" variable="" isDirective="0" options=""/>
-        <Pragma type="pipeline" location="welford_covariance.cpp:28" status="valid" parentFunction="welford_covariance" variable="" isDirective="0" options=""/>
-        <Pragma type="pipeline" location="welford_covariance.cpp:34" status="valid" parentFunction="welford_covariance" variable="" isDirective="0" options=""/>
-        <Pragma type="pipeline" location="welford_covariance.cpp:41" status="valid" parentFunction="welford_covariance" variable="" isDirective="0" options=""/>
     </PragmaReport>
     <AutoPragmaReport>
-        <AutoPragma type="array_partition" parentFunction="top" options="dim=2 type=complete  variable=_ZZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_E6CONFIG.SEQUENCE" pragmaLocId="solver_L1_include_hw/qrf.hpp:711:0" srcPragmaType="pipeline" srcPragmaLoc="solver_L1_include_hw/qrf.hpp:764" srcPragmaSource="pragma" srcIsDirective="0" variable="void xf::solver::qrf_alt&lt;false, 4, 4, my_qrf_traits, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;(hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;)::CONFIG (.SEQUENCE)" varLoc=""/>
+        <AutoPragma type="array_partition" parentFunction="top" options="dim=2 type=complete  variable=_ZZN2xf6solver7qrf_altILb0ELi4ELi4E13my_qrf_traitsILi4EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_E6CONFIG.SEQUENCE" pragmaLocId="solver_L1_include_hw/qrf.hpp:711:0" srcPragmaType="pipeline" srcPragmaLoc="solver_L1_include_hw/qrf.hpp:764" srcPragmaSource="pragma" srcIsDirective="0" variable="void xf::solver::qrf_alt&lt;false, 4, 4, my_qrf_traits&lt;4&gt;, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;(hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;)::CONFIG (.SEQUENCE)" varLoc=""/>
     </AutoPragmaReport>
 </profile>
 

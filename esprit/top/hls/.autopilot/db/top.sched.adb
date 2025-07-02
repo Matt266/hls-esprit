@@ -418,7 +418,7 @@
 					<Obj>
 						<type>2</type>
 						<id>32</id>
-						<name>welford_covariance</name>
+						<name>welford_covariance_4_s</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -442,14 +442,14 @@
 					<bitwidth>0</bitwidth>
 				</Value>
 				<const_type>6</const_type>
-				<content>&lt;constant:welford_covariance&gt;</content>
+				<content>&lt;constant:welford_covariance&lt;4&gt;&gt;</content>
 			</item>
 			<item class_id_reference="16" object_id="_11">
 				<Value>
 					<Obj>
 						<type>2</type>
 						<id>36</id>
-						<name>qr_iteration</name>
+						<name>qr_iteration_4_s</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -473,7 +473,7 @@
 					<bitwidth>0</bitwidth>
 				</Value>
 				<const_type>6</const_type>
-				<content>&lt;constant:qr_iteration&gt;</content>
+				<content>&lt;constant:qr_iteration&lt;4&gt;&gt;</content>
 			</item>
 		</consts>
 		<blocks class_id="17" tracking_level="0" version="0">
@@ -676,7 +676,7 @@
 					<item_version>0</item_version>
 					<item class_id="28" tracking_level="1" version="0" object_id="_32">
 						<type>0</type>
-						<name>welford_covariance_U0</name>
+						<name>welford_covariance_4_U0</name>
 						<ssdmobj_id>26</ssdmobj_id>
 						<pins class_id="29" tracking_level="0" version="0">
 							<count>1</count>
@@ -692,7 +692,7 @@
 								</port>
 								<inst class_id="31" tracking_level="1" version="0" object_id="_35">
 									<type>0</type>
-									<name>welford_covariance_U0</name>
+									<name>welford_covariance_4_U0</name>
 									<ssdmobj_id>26</ssdmobj_id>
 								</inst>
 							</item>
@@ -703,7 +703,7 @@
 					</item>
 					<item class_id_reference="28" object_id="_36">
 						<type>0</type>
-						<name>qr_iteration_U0</name>
+						<name>qr_iteration_4_U0</name>
 						<ssdmobj_id>27</ssdmobj_id>
 						<pins>
 							<count>1</count>
@@ -719,7 +719,7 @@
 								</port>
 								<inst class_id_reference="31" object_id="_39">
 									<type>0</type>
-									<name>qr_iteration_U0</name>
+									<name>qr_iteration_4_U0</name>
 									<ssdmobj_id>27</ssdmobj_id>
 								</inst>
 							</item>

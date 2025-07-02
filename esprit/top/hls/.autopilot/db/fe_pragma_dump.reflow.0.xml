@@ -1,11 +1,13 @@
 <pragmas>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<23, false>::ap_int_base<23, false>(ap_range_ref<23, false> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<8, false>::operator()(int, int) const" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::ap_int_base<23, false>(ap_int_base<23, false> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="read" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::operator[](int)" off="0" region="0" recursive="0"/>
-<pragma file="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp" line="436" pragmaType="pipeline" parentfunction="matrixMultiplyAddTree" off="0" ii="1" rewind="0" style=""/>
-<pragma file="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp" line="416" pragmaType="array_partition" parentfunction="matrixMultiplyAddTree" dim="2" factor="0" mode="complete" dynamic="0" variable="A"/>
-<pragma file="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp" line="417" pragmaType="array_partition" parentfunction="matrixMultiplyAddTree" dim="1" factor="0" mode="complete" dynamic="0" variable="B"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::operator()(int, int)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="to_uint" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<1, false>::operator[](int) const" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::operator()(int, int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="write" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<23, false>::operator()(int, int) const" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="read" off="0" region="0" recursive="0"/>
 <pragma file="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp" line="831" pragmaType="pipeline" parentfunction="qrf_alt" off="0" ii="-1" rewind="0" style=""/>
 <pragma file="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp" line="764" pragmaType="pipeline" parentfunction="qrf_alt" off="0" ii="1" rewind="0" style=""/>
@@ -23,44 +25,46 @@
 <pragma file="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp" line="741" pragmaType="loop_merge" parentfunction="qrf_alt" force="0"/>
 <pragma file="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp" line="804" pragmaType="loop_merge" parentfunction="qrf_alt" force="0"/>
 <pragma file="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp" line="828" pragmaType="loop_merge" parentfunction="qrf_alt" force="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<23, false>::operator()(int, int) const" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<23, false>::ap_int_base<23, false>(ap_range_ref<23, false> const&)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<8, false>::operator()(int, int) const" off="0" region="0" recursive="0"/>
-<pragma file="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp" line="675" pragmaType="pipeline" parentfunction="matrixMultiply" off="0" ii="-1" rewind="0" style=""/>
-<pragma file="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp" line="667" pragmaType="pipeline" parentfunction="matrixMultiply" off="0" ii="-1" rewind="0" style=""/>
-<pragma file="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp" line="661" pragmaType="pipeline" parentfunction="matrixMultiply" off="0" ii="-1" rewind="0" style=""/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<1, false>::operator[](int) const" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="write" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::operator[](int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::ap_int_base<32, false>(ap_range_ref<32, false> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<8, false>::ap_int_base<32, false>(ap_int_base<32, false> const&)" off="0" region="0" recursive="0"/>
+<pragma file="C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/include/header_files\etc/ap_common.h" line="520" pragmaType="inline" parentfunction="ssdm_int<8, false>::ssdm_int(unsigned char)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="get" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="range" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_bit_ref<1, false>::ap_bit_ref(ap_int_base<1, false> const*, int)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::ap_int_base<8, false>(ap_int_base<8, false> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<32>::ap_uint(unsigned int)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="range" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_bit_ref<32, false>::ap_bit_ref(ap_int_base<32, false>*, int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="range" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<8, false>::ap_range_ref(ap_int_base<8, false>*, int, int)" off="0" region="0" recursive="0"/>
+<pragma file="C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/include/header_files\etc/ap_common.h" line="520" pragmaType="inline" parentfunction="_ZN8ssdm_intILi23ELb0EEC2EDq23_j" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_bit_ref<1, false>::ap_bit_ref(ap_int_base<1, false>*, int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<32, false>::ap_range_ref(ap_int_base<32, false>*, int, int)" off="0" region="0" recursive="0"/>
 <pragma file="C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/include/header_files\etc/ap_common.h" line="520" pragmaType="inline" parentfunction="ssdm_int<32, false>::ssdm_int(unsigned int)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="range" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::ap_int_base<32, false>(ap_range_ref<32, false> const&)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_bit_ref<1, false>::ap_bit_ref(ap_int_base<1, false>*, int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<23, false>::ap_range_ref(ap_int_base<23, false>*, int, int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::ap_int_base(unsigned int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<8, false>::operator()(int, int)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_bit_ref<32, false>::operator bool() const" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="get" off="0" region="0" recursive="0"/>
-<pragma file="C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/include/header_files\etc/ap_common.h" line="520" pragmaType="inline" parentfunction="ssdm_int<8, false>::ssdm_int(unsigned char)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::ap_int_base<23, false>(ap_int_base<23, false> const&)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<8, false>::ap_range_ref(ap_int_base<8, false>*, int, int)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<8, false>::ap_int_base<8, false>(ap_range_ref<8, false> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<1, false>::operator[](int)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<23, false>::operator()(int, int)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_bit_ref<1, false>::ap_bit_ref(ap_int_base<1, false> const*, int)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<23, false>::ap_range_ref(ap_int_base<23, false>*, int, int)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_bit_ref<32, false>::ap_bit_ref(ap_int_base<32, false>*, int)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<32>::ap_uint(unsigned int)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="get" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<8, false>::ap_int_base<32, false>(ap_int_base<32, false> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="range" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<8, false>::ap_int_base<8, false>(ap_range_ref<8, false> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="to_bool" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<8, false>::operator()(int, int)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="range" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<23, false>::operator()(int, int)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<23, false>::ap_int_base<32, false>(ap_int_base<32, false> const&)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="range" off="0" region="0" recursive="0"/>
-<pragma file="C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/include/header_files\etc/ap_common.h" line="520" pragmaType="inline" parentfunction="_ZN8ssdm_intILi23ELb0EEC2EDq23_j" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::ap_int_base(unsigned int)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<32, false>::ap_range_ref(ap_int_base<32, false>*, int, int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="write" off="0" region="0" recursive="0"/>
+<pragma file="./welford_covariance.hpp" line="44" pragmaType="pipeline" parentfunction="welford_covariance" off="0" ii="-1" rewind="0" style=""/>
+<pragma file="./welford_covariance.hpp" line="20" pragmaType="pipeline" parentfunction="welford_covariance" off="0" ii="-1" rewind="0" style=""/>
+<pragma file="./welford_covariance.hpp" line="25" pragmaType="pipeline" parentfunction="welford_covariance" off="0" ii="-1" rewind="0" style=""/>
+<pragma file="./welford_covariance.hpp" line="37" pragmaType="pipeline" parentfunction="welford_covariance" off="0" ii="-1" rewind="0" style=""/>
+<pragma file="./welford_covariance.hpp" line="31" pragmaType="pipeline" parentfunction="welford_covariance" off="0" ii="-1" rewind="0" style=""/>
+<pragma file="./welford_covariance.hpp" line="10" pragmaType="array_partition" parentfunction="welford_covariance" dim="0" factor="0" mode="complete" dynamic="0" variable="X"/>
+<pragma file="./welford_covariance.hpp" line="12" pragmaType="array_partition" parentfunction="welford_covariance" dim="0" factor="0" mode="complete" dynamic="0" variable="R"/>
+<pragma file="./welford_covariance.hpp" line="14" pragmaType="array_partition" parentfunction="welford_covariance" dim="0" factor="0" mode="complete" dynamic="0" variable="mean"/>
+<pragma file="./welford_covariance.hpp" line="16" pragmaType="array_partition" parentfunction="welford_covariance" dim="0" factor="0" mode="complete" dynamic="0" variable="mean_next"/>
 <pragma file="top.cpp" line="15" pragmaType="dataflow" parentfunction="top" disable_start_propagation="0"/>
 <pragma file="top.cpp" line="7" pragmaType="interface" parentfunction="top" mode="s_axilite" port="" bundle="" offset="-1" name="" clock="" impl="" register="0"/>
 <pragma file="top.cpp" line="8" pragmaType="interface" parentfunction="top" mode="ap_ctrl_hs" port="return" name=""/>
@@ -68,38 +72,34 @@
 <pragma file="top.cpp" line="12" pragmaType="interface" parentfunction="top" mode="s_axilite" port="" bundle="" offset="-1" name="" clock="" impl="" register="0"/>
 <pragma file="top.cpp" line="13" pragmaType="interface" parentfunction="top" mode="s_axilite" port="" bundle="" offset="-1" name="" clock="" impl="" register="0"/>
 <pragma file="top.cpp" line="18" pragmaType="stream" parentfunction="top" depth="16" type="fifo" variable="matrixRStrm"/>
-<pragma file="qr_iteration.cpp" line="91" pragmaType="pipeline" parentfunction="qr_iteration" off="0" ii="-1" rewind="0" style=""/>
-<pragma file="qr_iteration.cpp" line="83" pragmaType="pipeline" parentfunction="qr_iteration" off="0" ii="-1" rewind="0" style=""/>
-<pragma file="qr_iteration.cpp" line="73" pragmaType="pipeline" parentfunction="qr_iteration" off="0" ii="-1" rewind="0" style=""/>
-<pragma file="qr_iteration.cpp" line="66" pragmaType="stream" parentfunction="qr_iteration" depth="16" type="fifo" variable="matrixTinStrm"/>
-<pragma file="qr_iteration.cpp" line="68" pragmaType="stream" parentfunction="qr_iteration" depth="16" type="fifo" variable="matrixToutStrm"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="read" off="0" region="0" recursive="0"/>
+<pragma file="./qr_iteration.hpp" line="97" pragmaType="pipeline" parentfunction="qr_iteration" off="0" ii="-1" rewind="0" style=""/>
+<pragma file="./qr_iteration.hpp" line="89" pragmaType="pipeline" parentfunction="qr_iteration" off="0" ii="-1" rewind="0" style=""/>
+<pragma file="./qr_iteration.hpp" line="79" pragmaType="pipeline" parentfunction="qr_iteration" off="0" ii="-1" rewind="0" style=""/>
+<pragma file="./qr_iteration.hpp" line="72" pragmaType="stream" parentfunction="qr_iteration" depth="16" type="fifo" variable="matrixTinStrm"/>
+<pragma file="./qr_iteration.hpp" line="74" pragmaType="stream" parentfunction="qr_iteration" depth="16" type="fifo" variable="matrixToutStrm"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="read" off="0" region="0" recursive="0"/>
-<pragma file="welford_covariance.cpp" line="41" pragmaType="pipeline" parentfunction="welford_covariance" off="0" ii="-1" rewind="0" style=""/>
-<pragma file="welford_covariance.cpp" line="17" pragmaType="pipeline" parentfunction="welford_covariance" off="0" ii="-1" rewind="0" style=""/>
-<pragma file="welford_covariance.cpp" line="22" pragmaType="pipeline" parentfunction="welford_covariance" off="0" ii="-1" rewind="0" style=""/>
-<pragma file="welford_covariance.cpp" line="34" pragmaType="pipeline" parentfunction="welford_covariance" off="0" ii="-1" rewind="0" style=""/>
-<pragma file="welford_covariance.cpp" line="28" pragmaType="pipeline" parentfunction="welford_covariance" off="0" ii="-1" rewind="0" style=""/>
-<pragma file="welford_covariance.cpp" line="7" pragmaType="array_partition" parentfunction="welford_covariance" dim="0" factor="0" mode="complete" dynamic="0" variable="X"/>
-<pragma file="welford_covariance.cpp" line="9" pragmaType="array_partition" parentfunction="welford_covariance" dim="0" factor="0" mode="complete" dynamic="0" variable="R"/>
-<pragma file="welford_covariance.cpp" line="11" pragmaType="array_partition" parentfunction="welford_covariance" dim="0" factor="0" mode="complete" dynamic="0" variable="mean"/>
-<pragma file="welford_covariance.cpp" line="13" pragmaType="array_partition" parentfunction="welford_covariance" dim="0" factor="0" mode="complete" dynamic="0" variable="mean_next"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="write" off="0" region="0" recursive="0"/>
-<pragma file="qr_iteration.cpp" line="39" pragmaType="dataflow" parentfunction="qr_single_iteration" disable_start_propagation="0"/>
-<pragma file="qr_iteration.cpp" line="42" pragmaType="stream" parentfunction="qr_single_iteration" depth="16" type="fifo" variable="matrixQStrm"/>
-<pragma file="qr_iteration.cpp" line="44" pragmaType="stream" parentfunction="qr_single_iteration" depth="16" type="fifo" variable="matrixRStrm"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<8, false>& ap_range_ref<8, false>::operator=<32, false>(ap_int_base<32, false> const&)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<23, false>& ap_range_ref<23, false>::operator=<32, false>(ap_range_ref<32, false> const&)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_bit_ref<1, false>::operator=(unsigned long long)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<8, false>& ap_range_ref<8, false>::operator=<32, false>(ap_range_ref<32, false> const&)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<23, false>& ap_range_ref<23, false>::operator=<32, false>(ap_int_base<32, false> const&)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="checkOverflowBaseC" off="0" region="0" recursive="0"/>
+<pragma file="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp" line="436" pragmaType="pipeline" parentfunction="matrixMultiplyAddTree" off="0" ii="1" rewind="0" style=""/>
+<pragma file="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp" line="416" pragmaType="array_partition" parentfunction="matrixMultiplyAddTree" dim="2" factor="0" mode="complete" dynamic="0" variable="A"/>
+<pragma file="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp" line="417" pragmaType="array_partition" parentfunction="matrixMultiplyAddTree" dim="1" factor="0" mode="complete" dynamic="0" variable="B"/>
+<pragma file="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp" line="675" pragmaType="pipeline" parentfunction="matrixMultiply" off="0" ii="-1" rewind="0" style=""/>
+<pragma file="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp" line="667" pragmaType="pipeline" parentfunction="matrixMultiply" off="0" ii="-1" rewind="0" style=""/>
+<pragma file="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp" line="661" pragmaType="pipeline" parentfunction="matrixMultiply" off="0" ii="-1" rewind="0" style=""/>
+<pragma file="./qr_iteration.hpp" line="44" pragmaType="dataflow" parentfunction="qr_single_iteration" disable_start_propagation="0"/>
+<pragma file="./qr_iteration.hpp" line="47" pragmaType="stream" parentfunction="qr_single_iteration" depth="16" type="fifo" variable="matrixQStrm"/>
+<pragma file="./qr_iteration.hpp" line="49" pragmaType="stream" parentfunction="qr_single_iteration" depth="16" type="fifo" variable="matrixRStrm"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_bit_ref<1, false>& ap_bit_ref<1, false>::operator=<32, false>(ap_bit_ref<32, false> const&)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="hls::stream<hls::x_complex<float>, 0>::stream()" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<23, false>& ap_range_ref<23, false>::operator=<32, false>(ap_int_base<32, false> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<23, false>& ap_range_ref<23, false>::operator=<32, false>(ap_range_ref<32, false> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<8, false>& ap_range_ref<8, false>::operator=<32, false>(ap_range_ref<32, false> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<8, false>& ap_range_ref<8, false>::operator=<32, false>(ap_int_base<32, false> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="checkOverflowBaseC" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_bit_ref<1, false>::operator=(unsigned long long)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="hls::stream<int, 0>::stream()" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<32, false>& ap_range_ref<32, false>::operator=<23, false>(ap_int_base<23, false> const&)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<32, false>& ap_range_ref<32, false>::operator=<8, false>(ap_int_base<8, false> const&)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_bit_ref<32, false>::operator=(bool)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<32, false>& ap_range_ref<32, false>::operator=<8, false>(ap_range_ref<8, false> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="hls::stream<hls::x_complex<float>, 0>::stream()" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<32, false>& ap_range_ref<32, false>::operator=<23, false>(ap_range_ref<23, false> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<32, false>& ap_range_ref<32, false>::operator=<8, false>(ap_range_ref<8, false> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<32, false>& ap_range_ref<32, false>::operator=<23, false>(ap_int_base<23, false> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_bit_ref<32, false>::operator=(bool)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<32, false>& ap_range_ref<32, false>::operator=<8, false>(ap_int_base<8, false> const&)" off="0" region="0" recursive="0"/>
 </pragmas>

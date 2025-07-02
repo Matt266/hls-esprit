@@ -17,27 +17,27 @@
 | Array/Struct  |                             |              | After user array partition and struct aggregate/disaggregate pragmas are applied       |
 |               | (1) array partition         |  1,984       | user array partition pragmas are applied                                               |
 |               | (2) simplification          |  1,721       | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
-|               | (3) aggregate/disaggregate  |  1,747       | user struct aggregate/disaggregate pragmas are applied                                 |
-|               | (4) array reshape           |  1,875       | apply array reshape pragmas                                                            |
-|               | (5) access patterns         |  2,059       | array access pattern optmizations                                                      |
+|               | (3) aggregate/disaggregate  |  1,749       | user struct aggregate/disaggregate pragmas are applied                                 |
+|               | (4) array reshape           |  1,913       | apply array reshape pragmas                                                            |
+|               | (5) access patterns         |  2,105       | array access pattern optmizations                                                      |
 |               |                             |              |                                                                                        |
 | Performance   |                             |              | After transformations are applied to meet performance pragma targets                   |
-|               | (1) loop simplification     |  1,826       | loop and instruction simplification                                                    |
-|               | (2) parallelization         |  1,716       | loops are unrolled or pipelined to meet performance targets                            |
-|               | (3) array partition         |  1,597       | arrays are partitioned to meet performance targets                                     |
-|               | (4) simplification          |  1,591       | simplification of design after performance transformations                             |
+|               | (1) loop simplification     |  1,872       | loop and instruction simplification                                                    |
+|               | (2) parallelization         |  1,762       | loops are unrolled or pipelined to meet performance targets                            |
+|               | (3) array partition         |  1,643       | arrays are partitioned to meet performance targets                                     |
+|               | (4) simplification          |  1,637       | simplification of design after performance transformations                             |
 |               |                             |              |                                                                                        |
 | HW Transforms |                             |              | After hardware transfomations                                                          |
-|               | (1) lowering                |  1,622       | initial conversion to HW specific instructions                                         |
-|               | (2) optimizations           |  1,607       | high level synthesis optimizations                                                     |
+|               | (1) lowering                |  1,672       | initial conversion to HW specific instructions                                         |
+|               | (2) optimizations           |  1,637       | high level synthesis optimizations                                                     |
 +---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
 
 * Instructions per Function for each Compilation Phase
 +------------------------------------------+--------------------------+------------------+----------------+----------------+----------------+----------------+
 | Function                                 | Location                 | Compile/Link     | Unroll/Inline  | Array/Struct   | Performance    | HW Transforms  |
 +------------------------------------------+--------------------------+------------------+----------------+----------------+----------------+----------------+
-| + top                                    | top.cpp:6                | 18,360           | 1,161          | 2,059          | 1,591          | 1,607          |
-|  + welford_covariance                    | welford_covariance.cpp:5 |   663            |  221           |  864           |  612           |  543           |
+| + top                                    | top.cpp:6                | 18,360           | 1,161          | 2,105          | 1,637          | 1,637          |
+|  + welford_covariance<4>                 | welford_covariance.hpp:8 |   663            |  221           |  864           |  612           |  543           |
 |     x_complex                            | hls_x_complex.h:50       |    24 (4 calls)  |                |                |                |                |
 |   + operator-                            | hls_x_complex.h:244      |   111 (3 calls)  |                |                |                |                |
 |    + operator-=                          | hls_x_complex.h:220      |    99 (3 calls)  |                |                |                |                |
@@ -57,8 +57,8 @@
 |       real                               | hls_x_complex.h:65       |     4 (2 calls)  |                |                |                |                |
 |       imag                               | hls_x_complex.h:70       |     4 (2 calls)  |                |                |                |                |
 |       x_complex                          | hls_x_complex.h:48       |     7            |                |                |                |                |
-|  + qr_iteration                          | qr_iteration.cpp:63      | 17,671           |  924           | 1,185          |  966           | 1,038          |
-|   + qr_single_iteration                  | qr_iteration.cpp:38      | 17,536           |  868           | 1,133          |  914           |  949           |
+|  + qr_iteration<4>                       | qr_iteration.hpp:69      | 17,671           |  924           | 1,231          | 1,012          | 1,068          |
+|   + qr_single_iteration<4>               | qr_iteration.hpp:43      | 17,536           |  868           | 1,133          |  914           |  949           |
 |    + qrf<false, 4, 4, hls::x_comp...     | qrf.hpp:867              | 17,116           |  618           |  770           |  631           |  634           |
 |     + qrf_alt<false, 4, 4, my_qrf_...    | qrf.hpp:702              | 17,114           |  616           |  768           |  629           |  632           |
 |        qrf_alt_config                    | qrf.hpp:488              |   263            |                |                |                |                |

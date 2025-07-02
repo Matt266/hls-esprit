@@ -1,1 +1,5 @@
-clang-tidy applied 5 of 5 suggested fixes.
+1 warning and 26 errors generated.
+Error while processing C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp.
+clang-tidy applied 156 of 156 suggested fixes.
+Suppressed 90 warnings (89 in non-user code, 1 with check filters).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.

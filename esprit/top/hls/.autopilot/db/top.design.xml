@@ -5,70 +5,70 @@
 <ModuleName>top</ModuleName>
 <InstancesList>
 <Instance>
-<InstName>welford_covariance_U0</InstName>
-<ModuleName>welford_covariance</ModuleName>
+<InstName>welford_covariance_4_U0</InstName>
+<ModuleName>welford_covariance_4_s</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>68</ID>
 <InstancesList>
 <Instance>
-<InstName>grp_welford_covariance_Pipeline_read_data_vector_fu_338</InstName>
-<ModuleName>welford_covariance_Pipeline_read_data_vector</ModuleName>
+<InstName>grp_welford_covariance_4_Pipeline_read_data_vector_fu_338</InstName>
+<ModuleName>welford_covariance_4_Pipeline_read_data_vector</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>338</ID>
 </Instance>
 <Instance>
-<InstName>grp_welford_covariance_Pipeline_output_row_output_col_fu_360</InstName>
-<ModuleName>welford_covariance_Pipeline_output_row_output_col</ModuleName>
+<InstName>grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360</InstName>
+<ModuleName>welford_covariance_4_Pipeline_output_row_output_col</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>360</ID>
 </Instance>
 <Instance>
-<InstName>grp_welford_covariance_Pipeline_calc_mean_next_fu_398</InstName>
-<ModuleName>welford_covariance_Pipeline_calc_mean_next</ModuleName>
+<InstName>grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398</InstName>
+<ModuleName>welford_covariance_4_Pipeline_calc_mean_next</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>398</ID>
 </Instance>
 <Instance>
-<InstName>grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_435</InstName>
-<ModuleName>welford_covariance_Pipeline_update_variance_row_update_variance_col</ModuleName>
+<InstName>grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435</InstName>
+<ModuleName>welford_covariance_4_Pipeline_update_variance_row_update_variance_col</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>435</ID>
 </Instance>
 <Instance>
-<InstName>grp_welford_covariance_Pipeline_update_mean_fu_495</InstName>
-<ModuleName>welford_covariance_Pipeline_update_mean</ModuleName>
+<InstName>grp_welford_covariance_4_Pipeline_update_mean_fu_495</InstName>
+<ModuleName>welford_covariance_4_Pipeline_update_mean</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>495</ID>
 </Instance>
 </InstancesList>
 </Instance>
 <Instance>
-<InstName>qr_iteration_U0</InstName>
-<ModuleName>qr_iteration</ModuleName>
+<InstName>qr_iteration_4_U0</InstName>
+<ModuleName>qr_iteration_4_s</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>75</ID>
 <InstancesList>
 <Instance>
-<InstName>grp_qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2_fu_72</InstName>
-<ModuleName>qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2</ModuleName>
+<InstName>grp_qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72</InstName>
+<ModuleName>qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>72</ID>
 </Instance>
 <Instance>
-<InstName>grp_qr_single_iteration_fu_79</InstName>
-<ModuleName>qr_single_iteration</ModuleName>
+<InstName>grp_qr_single_iteration_4_s_fu_79</InstName>
+<ModuleName>qr_single_iteration_4_s</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>79</ID>
 <InstancesList>
 <Instance>
-<InstName>qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_U0</InstName>
-<ModuleName>qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_s</ModuleName>
+<InstName>qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_U0</InstName>
+<ModuleName>qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_s</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>50</ID>
 <InstancesList>
 <Instance>
-<InstName>grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s_fu_26</InstName>
-<ModuleName>qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s</ModuleName>
+<InstName>grp_qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s_fu_26</InstName>
+<ModuleName>qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>26</ID>
 <InstancesList>
@@ -135,14 +135,14 @@
 </InstancesList>
 </Instance>
 <Instance>
-<InstName>grp_qr_iteration_Pipeline_VITIS_LOOP_89_5_VITIS_LOOP_90_6_fu_93</InstName>
-<ModuleName>qr_iteration_Pipeline_VITIS_LOOP_89_5_VITIS_LOOP_90_6</ModuleName>
+<InstName>grp_qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93</InstName>
+<ModuleName>qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>93</ID>
 </Instance>
 <Instance>
-<InstName>grp_qr_iteration_Pipeline_VITIS_LOOP_81_3_VITIS_LOOP_82_4_fu_100</InstName>
-<ModuleName>qr_iteration_Pipeline_VITIS_LOOP_81_3_VITIS_LOOP_82_4</ModuleName>
+<InstName>grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100</InstName>
+<ModuleName>qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>100</ID>
 </Instance>
@@ -154,7 +154,7 @@
 
 <ModuleInformation>
 <Module>
-<Name>welford_covariance_Pipeline_read_data_vector</Name>
+<Name>welford_covariance_4_Pipeline_read_data_vector</Name>
 <Loops>
 <read_data_vector></read_data_vector>
 </Loops>
@@ -191,13 +191,13 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>welford_covariance.cpp:16</SourceLocation>
+<SourceLocation>./welford_covariance.hpp:19</SourceLocation>
 <SummaryOfLoopViolations>
 <read_data_vector>
 <Name>read_data_vector</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>welford_covariance.cpp:16</SourceLocation>
+<SourceLocation>./welford_covariance.hpp:19</SourceLocation>
 </read_data_vector>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
@@ -224,7 +224,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>welford_covariance_Pipeline_read_data_vector</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_read_data_vector</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -235,7 +235,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>welford_covariance_Pipeline_read_data_vector</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_read_data_vector</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -246,7 +246,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>welford_covariance_Pipeline_read_data_vector</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_read_data_vector</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -257,7 +257,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>welford_covariance_Pipeline_read_data_vector</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_read_data_vector</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -268,7 +268,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>welford_covariance_Pipeline_read_data_vector</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_read_data_vector</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -279,7 +279,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>welford_covariance_Pipeline_read_data_vector</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_read_data_vector</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -588,7 +588,7 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>welford_covariance_Pipeline_calc_mean_next</Name>
+<Name>welford_covariance_4_Pipeline_calc_mean_next</Name>
 <Loops>
 <calc_mean_next></calc_mean_next>
 </Loops>
@@ -625,13 +625,13 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>welford_covariance.cpp:21</SourceLocation>
+<SourceLocation>./welford_covariance.hpp:24</SourceLocation>
 <SummaryOfLoopViolations>
 <calc_mean_next>
 <Name>calc_mean_next</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>welford_covariance.cpp:21</SourceLocation>
+<SourceLocation>./welford_covariance.hpp:24</SourceLocation>
 </calc_mean_next>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
@@ -658,7 +658,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -669,7 +669,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -680,7 +680,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -691,7 +691,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -702,7 +702,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -713,7 +713,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -724,7 +724,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2013_p_din0</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -735,7 +735,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2013_p_din1</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -746,7 +746,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2013_p_opcode</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -757,7 +757,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2013_p_dout0</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -768,7 +768,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2013_p_ce</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -779,7 +779,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2017_p_din0</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -790,7 +790,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2017_p_din1</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -801,7 +801,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2017_p_opcode</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -812,7 +812,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2017_p_dout0</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -823,7 +823,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2017_p_ce</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -834,7 +834,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2021_p_din0</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -845,7 +845,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2021_p_din1</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -856,7 +856,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2021_p_opcode</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -867,7 +867,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2021_p_dout0</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -878,7 +878,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2021_p_ce</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -889,7 +889,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2025_p_din0</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -900,7 +900,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2025_p_din1</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -911,7 +911,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2025_p_opcode</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -922,7 +922,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2025_p_dout0</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -933,7 +933,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2025_p_ce</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -944,7 +944,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2029_p_din0</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -955,7 +955,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2029_p_din1</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -966,7 +966,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2029_p_dout0</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -977,7 +977,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2029_p_ce</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -988,7 +988,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2033_p_din0</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -999,7 +999,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2033_p_din1</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1010,7 +1010,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2033_p_dout0</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1021,7 +1021,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2033_p_ce</name>
-<Object>welford_covariance_Pipeline_calc_mean_next</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1484,7 +1484,7 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>welford_covariance_Pipeline_update_variance_row_update_variance_col</Name>
+<Name>welford_covariance_4_Pipeline_update_variance_row_update_variance_col</Name>
 <Loops>
 <update_variance_row_update_variance_col></update_variance_row_update_variance_col>
 </Loops>
@@ -1521,13 +1521,13 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>welford_covariance.cpp:27</SourceLocation>
+<SourceLocation>./welford_covariance.hpp:30</SourceLocation>
 <SummaryOfLoopViolations>
 <update_variance_row_update_variance_col>
 <Name>update_variance_row_update_variance_col</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>welford_covariance.cpp:26</SourceLocation>
+<SourceLocation>./welford_covariance.hpp:29</SourceLocation>
 </update_variance_row_update_variance_col>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
@@ -1554,7 +1554,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1565,7 +1565,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1576,7 +1576,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1587,7 +1587,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1598,7 +1598,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1609,7 +1609,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1620,7 +1620,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2013_p_din0</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1631,7 +1631,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2013_p_din1</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1642,7 +1642,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2013_p_opcode</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1653,7 +1653,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2013_p_dout0</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1664,7 +1664,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2013_p_ce</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1675,7 +1675,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2017_p_din0</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1686,7 +1686,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2017_p_din1</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1697,7 +1697,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2017_p_opcode</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1708,7 +1708,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2017_p_dout0</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1719,7 +1719,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2017_p_ce</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1730,7 +1730,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2021_p_din0</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1741,7 +1741,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2021_p_din1</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1752,7 +1752,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2021_p_opcode</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1763,7 +1763,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2021_p_dout0</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1774,7 +1774,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2021_p_ce</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1785,7 +1785,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2025_p_din0</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1796,7 +1796,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2025_p_din1</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1807,7 +1807,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2025_p_opcode</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1818,7 +1818,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2025_p_dout0</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -1829,7 +1829,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2025_p_ce</name>
-<Object>welford_covariance_Pipeline_update_variance_row_update_variance_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3161,7 +3161,7 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>welford_covariance_Pipeline_update_mean</Name>
+<Name>welford_covariance_4_Pipeline_update_mean</Name>
 <Loops>
 <update_mean></update_mean>
 </Loops>
@@ -3198,13 +3198,13 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>welford_covariance.cpp:33</SourceLocation>
+<SourceLocation>./welford_covariance.hpp:36</SourceLocation>
 <SummaryOfLoopViolations>
 <update_mean>
 <Name>update_mean</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>welford_covariance.cpp:33</SourceLocation>
+<SourceLocation>./welford_covariance.hpp:36</SourceLocation>
 </update_mean>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
@@ -3231,7 +3231,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>welford_covariance_Pipeline_update_mean</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_mean</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3242,7 +3242,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>welford_covariance_Pipeline_update_mean</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_mean</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3253,7 +3253,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>welford_covariance_Pipeline_update_mean</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_mean</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3264,7 +3264,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>welford_covariance_Pipeline_update_mean</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_mean</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3275,7 +3275,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>welford_covariance_Pipeline_update_mean</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_mean</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3286,7 +3286,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>welford_covariance_Pipeline_update_mean</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_update_mean</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3562,7 +3562,7 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>welford_covariance_Pipeline_output_row_output_col</Name>
+<Name>welford_covariance_4_Pipeline_output_row_output_col</Name>
 <Loops>
 <output_row_output_col></output_row_output_col>
 </Loops>
@@ -3599,13 +3599,13 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>welford_covariance.cpp:40</SourceLocation>
+<SourceLocation>./welford_covariance.hpp:43</SourceLocation>
 <SummaryOfLoopViolations>
 <output_row_output_col>
 <Name>output_row_output_col</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>welford_covariance.cpp:39</SourceLocation>
+<SourceLocation>./welford_covariance.hpp:42</SourceLocation>
 </output_row_output_col>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
@@ -3632,7 +3632,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>welford_covariance_Pipeline_output_row_output_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3643,7 +3643,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>welford_covariance_Pipeline_output_row_output_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3654,7 +3654,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>welford_covariance_Pipeline_output_row_output_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3665,7 +3665,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>welford_covariance_Pipeline_output_row_output_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3676,7 +3676,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>welford_covariance_Pipeline_output_row_output_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3687,7 +3687,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>welford_covariance_Pipeline_output_row_output_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3698,7 +3698,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2029_p_din0</name>
-<Object>welford_covariance_Pipeline_output_row_output_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3709,7 +3709,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2029_p_din1</name>
-<Object>welford_covariance_Pipeline_output_row_output_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3720,7 +3720,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2029_p_dout0</name>
-<Object>welford_covariance_Pipeline_output_row_output_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3731,7 +3731,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2029_p_ce</name>
-<Object>welford_covariance_Pipeline_output_row_output_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3742,7 +3742,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2033_p_din0</name>
-<Object>welford_covariance_Pipeline_output_row_output_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3753,7 +3753,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2033_p_din1</name>
-<Object>welford_covariance_Pipeline_output_row_output_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3764,7 +3764,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2033_p_dout0</name>
-<Object>welford_covariance_Pipeline_output_row_output_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3775,7 +3775,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2033_p_ce</name>
-<Object>welford_covariance_Pipeline_output_row_output_col</Object>
+<Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -4194,7 +4194,7 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>welford_covariance</Name>
+<Name>welford_covariance_4_s</Name>
 <Loops>
 <accumulate_variance></accumulate_variance>
 </Loops>
@@ -4225,23 +4225,23 @@
 <PipelineDepth>46</PipelineDepth>
 <PipelineType>no</PipelineType>
 <InstanceList>
-<Instance>grp_welford_covariance_Pipeline_read_data_vector_fu_338</Instance>
-<Instance>grp_welford_covariance_Pipeline_calc_mean_next_fu_398</Instance>
-<Instance>grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_435</Instance>
-<Instance>grp_welford_covariance_Pipeline_update_mean_fu_495</Instance>
+<Instance>grp_welford_covariance_4_Pipeline_read_data_vector_fu_338</Instance>
+<Instance>grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398</Instance>
+<Instance>grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435</Instance>
+<Instance>grp_welford_covariance_4_Pipeline_update_mean_fu_495</Instance>
 </InstanceList>
 </accumulate_variance>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>welford_covariance.cpp:15</SourceLocation>
+<SourceLocation>./welford_covariance.hpp:18</SourceLocation>
 <SummaryOfLoopViolations>
 <accumulate_variance>
 <Name>accumulate_variance</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>welford_covariance.cpp:15</SourceLocation>
+<SourceLocation>./welford_covariance.hpp:18</SourceLocation>
 </accumulate_variance>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
@@ -4268,7 +4268,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>welford_covariance</Object>
+<Object>welford_covariance&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -4279,7 +4279,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>welford_covariance</Object>
+<Object>welford_covariance&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -4290,7 +4290,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>welford_covariance</Object>
+<Object>welford_covariance&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -4301,7 +4301,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>start_full_n</name>
-<Object>welford_covariance</Object>
+<Object>welford_covariance&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -4312,7 +4312,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>welford_covariance</Object>
+<Object>welford_covariance&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -4323,7 +4323,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_continue</name>
-<Object>welford_covariance</Object>
+<Object>welford_covariance&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -4334,7 +4334,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>welford_covariance</Object>
+<Object>welford_covariance&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -4345,7 +4345,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>welford_covariance</Object>
+<Object>welford_covariance&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -4356,7 +4356,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>start_out</name>
-<Object>welford_covariance</Object>
+<Object>welford_covariance&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -4367,7 +4367,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>start_write</name>
-<Object>welford_covariance</Object>
+<Object>welford_covariance&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -4467,9 +4467,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2</Name>
+<Name>qr_iteration_4_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2</Name>
 <Loops>
-<VITIS_LOOP_71_1_VITIS_LOOP_72_2></VITIS_LOOP_71_1_VITIS_LOOP_72_2>
+<VITIS_LOOP_77_1_VITIS_LOOP_78_2></VITIS_LOOP_77_1_VITIS_LOOP_78_2>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -4488,8 +4488,8 @@
 <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_71_1_VITIS_LOOP_72_2>
-<Name>VITIS_LOOP_71_1_VITIS_LOOP_72_2</Name>
+<VITIS_LOOP_77_1_VITIS_LOOP_78_2>
+<Name>VITIS_LOOP_77_1_VITIS_LOOP_78_2</Name>
 <Slack>29.20</Slack>
 <TripCount>16</TripCount>
 <Latency>16</Latency>
@@ -4499,19 +4499,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_71_1_VITIS_LOOP_72_2>
+</VITIS_LOOP_77_1_VITIS_LOOP_78_2>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>qr_iteration.cpp:71</SourceLocation>
+<SourceLocation>./qr_iteration.hpp:77</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_71_1_VITIS_LOOP_72_2>
-<Name>VITIS_LOOP_71_1_VITIS_LOOP_72_2</Name>
+<VITIS_LOOP_77_1_VITIS_LOOP_78_2>
+<Name>VITIS_LOOP_77_1_VITIS_LOOP_78_2</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>qr_iteration.cpp:71</SourceLocation>
-</VITIS_LOOP_71_1_VITIS_LOOP_72_2>
+<SourceLocation>./qr_iteration.hpp:77</SourceLocation>
+</VITIS_LOOP_77_1_VITIS_LOOP_78_2>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -4537,7 +4537,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2</Object>
+<Object>qr_iteration&lt;4&gt;_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -4548,7 +4548,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2</Object>
+<Object>qr_iteration&lt;4&gt;_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -4559,7 +4559,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2</Object>
+<Object>qr_iteration&lt;4&gt;_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -4570,7 +4570,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2</Object>
+<Object>qr_iteration&lt;4&gt;_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -4581,7 +4581,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2</Object>
+<Object>qr_iteration&lt;4&gt;_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -4592,7 +4592,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2</Object>
+<Object>qr_iteration&lt;4&gt;_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -7445,7 +7445,7 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s</Name>
+<Name>qrf_alt_false_4_4_my_qrf_traits_4_x_complex_float_x_complex_float_s</Name>
 <Loops>
 <row_copy></row_copy>
 <px>
@@ -7587,7 +7587,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>qrf_alt&lt;false, 4, 4, my_qrf_traits, x_complex&lt;float&gt;, x_complex&lt;float&gt; &gt;</Object>
+<Object>qrf_alt&lt;false, 4, 4, my_qrf_traits&lt;4&gt;, x_complex&lt;float&gt;, x_complex&lt;float&gt; &gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -7598,7 +7598,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>qrf_alt&lt;false, 4, 4, my_qrf_traits, x_complex&lt;float&gt;, x_complex&lt;float&gt; &gt;</Object>
+<Object>qrf_alt&lt;false, 4, 4, my_qrf_traits&lt;4&gt;, x_complex&lt;float&gt;, x_complex&lt;float&gt; &gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -7609,7 +7609,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>qrf_alt&lt;false, 4, 4, my_qrf_traits, x_complex&lt;float&gt;, x_complex&lt;float&gt; &gt;</Object>
+<Object>qrf_alt&lt;false, 4, 4, my_qrf_traits&lt;4&gt;, x_complex&lt;float&gt;, x_complex&lt;float&gt; &gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -7620,7 +7620,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>qrf_alt&lt;false, 4, 4, my_qrf_traits, x_complex&lt;float&gt;, x_complex&lt;float&gt; &gt;</Object>
+<Object>qrf_alt&lt;false, 4, 4, my_qrf_traits&lt;4&gt;, x_complex&lt;float&gt;, x_complex&lt;float&gt; &gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -7631,7 +7631,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>qrf_alt&lt;false, 4, 4, my_qrf_traits, x_complex&lt;float&gt;, x_complex&lt;float&gt; &gt;</Object>
+<Object>qrf_alt&lt;false, 4, 4, my_qrf_traits&lt;4&gt;, x_complex&lt;float&gt;, x_complex&lt;float&gt; &gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -7642,7 +7642,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>qrf_alt&lt;false, 4, 4, my_qrf_traits, x_complex&lt;float&gt;, x_complex&lt;float&gt; &gt;</Object>
+<Object>qrf_alt&lt;false, 4, 4, my_qrf_traits&lt;4&gt;, x_complex&lt;float&gt;, x_complex&lt;float&gt; &gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -7797,7 +7797,7 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_s</Name>
+<Name>qrf_false_4_4_x_complex_float_x_complex_float_my_qrf_traits_4_s</Name>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
 <TargetClockPeriod>40.00</TargetClockPeriod>
@@ -7842,7 +7842,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&gt;</Object>
+<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&lt;4&gt; &gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -7853,7 +7853,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&gt;</Object>
+<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&lt;4&gt; &gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -7864,7 +7864,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&gt;</Object>
+<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&lt;4&gt; &gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -7875,7 +7875,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>start_full_n</name>
-<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&gt;</Object>
+<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&lt;4&gt; &gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -7886,7 +7886,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&gt;</Object>
+<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&lt;4&gt; &gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -7897,7 +7897,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_continue</name>
-<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&gt;</Object>
+<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&lt;4&gt; &gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -7908,7 +7908,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&gt;</Object>
+<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&lt;4&gt; &gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -7919,7 +7919,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&gt;</Object>
+<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&lt;4&gt; &gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -7930,7 +7930,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>start_out</name>
-<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&gt;</Object>
+<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&lt;4&gt; &gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -7941,7 +7941,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>start_write</name>
-<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&gt;</Object>
+<Object>qrf&lt;false, 4, 4, x_complex&lt;float&gt;, x_complex&lt;float&gt;, my_qrf_traits&lt;4&gt; &gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10439,7 +10439,7 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>qr_single_iteration</Name>
+<Name>qr_single_iteration_4_s</Name>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
 <TargetClockPeriod>40.00</TargetClockPeriod>
@@ -10465,7 +10465,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>qr_iteration.cpp:39</SourceLocation>
+<SourceLocation>./qr_iteration.hpp:44</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
@@ -10556,7 +10556,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>qr_single_iteration</Object>
+<Object>qr_single_iteration&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10567,7 +10567,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>qr_single_iteration</Object>
+<Object>qr_single_iteration&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10578,7 +10578,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>qr_single_iteration</Object>
+<Object>qr_single_iteration&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10589,7 +10589,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>qr_single_iteration</Object>
+<Object>qr_single_iteration&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10600,7 +10600,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>qr_single_iteration</Object>
+<Object>qr_single_iteration&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10611,7 +10611,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>qr_single_iteration</Object>
+<Object>qr_single_iteration&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10622,7 +10622,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_continue</name>
-<Object>qr_single_iteration</Object>
+<Object>qr_single_iteration&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10634,9 +10634,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>qr_iteration_Pipeline_VITIS_LOOP_81_3_VITIS_LOOP_82_4</Name>
+<Name>qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4</Name>
 <Loops>
-<VITIS_LOOP_81_3_VITIS_LOOP_82_4></VITIS_LOOP_81_3_VITIS_LOOP_82_4>
+<VITIS_LOOP_87_3_VITIS_LOOP_88_4></VITIS_LOOP_87_3_VITIS_LOOP_88_4>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -10655,8 +10655,8 @@
 <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_81_3_VITIS_LOOP_82_4>
-<Name>VITIS_LOOP_81_3_VITIS_LOOP_82_4</Name>
+<VITIS_LOOP_87_3_VITIS_LOOP_88_4>
+<Name>VITIS_LOOP_87_3_VITIS_LOOP_88_4</Name>
 <Slack>29.20</Slack>
 <TripCount>16</TripCount>
 <Latency>16</Latency>
@@ -10666,19 +10666,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_81_3_VITIS_LOOP_82_4>
+</VITIS_LOOP_87_3_VITIS_LOOP_88_4>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>qr_iteration.cpp:81</SourceLocation>
+<SourceLocation>./qr_iteration.hpp:87</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_81_3_VITIS_LOOP_82_4>
-<Name>VITIS_LOOP_81_3_VITIS_LOOP_82_4</Name>
+<VITIS_LOOP_87_3_VITIS_LOOP_88_4>
+<Name>VITIS_LOOP_87_3_VITIS_LOOP_88_4</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>qr_iteration.cpp:81</SourceLocation>
-</VITIS_LOOP_81_3_VITIS_LOOP_82_4>
+<SourceLocation>./qr_iteration.hpp:87</SourceLocation>
+</VITIS_LOOP_87_3_VITIS_LOOP_88_4>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -10704,7 +10704,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>qr_iteration_Pipeline_VITIS_LOOP_81_3_VITIS_LOOP_82_4</Object>
+<Object>qr_iteration&lt;4&gt;_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10715,7 +10715,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>qr_iteration_Pipeline_VITIS_LOOP_81_3_VITIS_LOOP_82_4</Object>
+<Object>qr_iteration&lt;4&gt;_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10726,7 +10726,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>qr_iteration_Pipeline_VITIS_LOOP_81_3_VITIS_LOOP_82_4</Object>
+<Object>qr_iteration&lt;4&gt;_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10737,7 +10737,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>qr_iteration_Pipeline_VITIS_LOOP_81_3_VITIS_LOOP_82_4</Object>
+<Object>qr_iteration&lt;4&gt;_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10748,7 +10748,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>qr_iteration_Pipeline_VITIS_LOOP_81_3_VITIS_LOOP_82_4</Object>
+<Object>qr_iteration&lt;4&gt;_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10759,7 +10759,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>qr_iteration_Pipeline_VITIS_LOOP_81_3_VITIS_LOOP_82_4</Object>
+<Object>qr_iteration&lt;4&gt;_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10837,9 +10837,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>qr_iteration_Pipeline_VITIS_LOOP_89_5_VITIS_LOOP_90_6</Name>
+<Name>qr_iteration_4_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6</Name>
 <Loops>
-<VITIS_LOOP_89_5_VITIS_LOOP_90_6></VITIS_LOOP_89_5_VITIS_LOOP_90_6>
+<VITIS_LOOP_95_5_VITIS_LOOP_96_6></VITIS_LOOP_95_5_VITIS_LOOP_96_6>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -10858,8 +10858,8 @@
 <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_89_5_VITIS_LOOP_90_6>
-<Name>VITIS_LOOP_89_5_VITIS_LOOP_90_6</Name>
+<VITIS_LOOP_95_5_VITIS_LOOP_96_6>
+<Name>VITIS_LOOP_95_5_VITIS_LOOP_96_6</Name>
 <Slack>29.20</Slack>
 <TripCount>16</TripCount>
 <Latency>16</Latency>
@@ -10869,19 +10869,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_89_5_VITIS_LOOP_90_6>
+</VITIS_LOOP_95_5_VITIS_LOOP_96_6>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>qr_iteration.cpp:90</SourceLocation>
+<SourceLocation>./qr_iteration.hpp:96</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_89_5_VITIS_LOOP_90_6>
-<Name>VITIS_LOOP_89_5_VITIS_LOOP_90_6</Name>
+<VITIS_LOOP_95_5_VITIS_LOOP_96_6>
+<Name>VITIS_LOOP_95_5_VITIS_LOOP_96_6</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>qr_iteration.cpp:89</SourceLocation>
-</VITIS_LOOP_89_5_VITIS_LOOP_90_6>
+<SourceLocation>./qr_iteration.hpp:95</SourceLocation>
+</VITIS_LOOP_95_5_VITIS_LOOP_96_6>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -10907,7 +10907,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>qr_iteration_Pipeline_VITIS_LOOP_89_5_VITIS_LOOP_90_6</Object>
+<Object>qr_iteration&lt;4&gt;_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10918,7 +10918,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>qr_iteration_Pipeline_VITIS_LOOP_89_5_VITIS_LOOP_90_6</Object>
+<Object>qr_iteration&lt;4&gt;_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10929,7 +10929,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>qr_iteration_Pipeline_VITIS_LOOP_89_5_VITIS_LOOP_90_6</Object>
+<Object>qr_iteration&lt;4&gt;_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10940,7 +10940,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>qr_iteration_Pipeline_VITIS_LOOP_89_5_VITIS_LOOP_90_6</Object>
+<Object>qr_iteration&lt;4&gt;_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10951,7 +10951,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>qr_iteration_Pipeline_VITIS_LOOP_89_5_VITIS_LOOP_90_6</Object>
+<Object>qr_iteration&lt;4&gt;_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10962,7 +10962,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>qr_iteration_Pipeline_VITIS_LOOP_89_5_VITIS_LOOP_90_6</Object>
+<Object>qr_iteration&lt;4&gt;_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -11040,7 +11040,7 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>qr_iteration</Name>
+<Name>qr_iteration_4_s</Name>
 <Loops>
 <iteration_loop></iteration_loop>
 </Loops>
@@ -11076,21 +11076,21 @@
 <PipelineDepth>225 ~ 460</PipelineDepth>
 <PipelineType>no</PipelineType>
 <InstanceList>
-<Instance>grp_qr_single_iteration_fu_79</Instance>
-<Instance>grp_qr_iteration_Pipeline_VITIS_LOOP_81_3_VITIS_LOOP_82_4_fu_100</Instance>
+<Instance>grp_qr_single_iteration_4_s_fu_79</Instance>
+<Instance>grp_qr_iteration_4_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100</Instance>
 </InstanceList>
 </iteration_loop>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>qr_iteration.cpp:78</SourceLocation>
+<SourceLocation>./qr_iteration.hpp:84</SourceLocation>
 <SummaryOfLoopViolations>
 <iteration_loop>
 <Name>iteration_loop</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>qr_iteration.cpp:78</SourceLocation>
+<SourceLocation>./qr_iteration.hpp:84</SourceLocation>
 </iteration_loop>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
@@ -11117,7 +11117,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>qr_iteration</Object>
+<Object>qr_iteration&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -11128,7 +11128,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>qr_iteration</Object>
+<Object>qr_iteration&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -11139,7 +11139,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>qr_iteration</Object>
+<Object>qr_iteration&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -11150,7 +11150,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>qr_iteration</Object>
+<Object>qr_iteration&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -11161,7 +11161,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_continue</name>
-<Object>qr_iteration</Object>
+<Object>qr_iteration&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -11172,7 +11172,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>qr_iteration</Object>
+<Object>qr_iteration&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -11183,7 +11183,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>qr_iteration</Object>
+<Object>qr_iteration&lt;4&gt;</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -11631,7 +11631,7 @@
 <FIFOInformation>
 <FIFOInst>
 <Name>matrixQStrm_U</Name>
-<ParentInst>grp_qr_single_iteration_fu_79</ParentInst>
+<ParentInst>grp_qr_single_iteration_4_s_fu_79</ParentInst>
 <StaticDepth>16</StaticDepth>
 <RuntimeDepth>mOutPtr</RuntimeDepth>
 <InterfaceList>
@@ -11646,7 +11646,7 @@
 </FIFOInst>
 <FIFOInst>
 <Name>matrixRStrm_U</Name>
-<ParentInst>grp_qr_single_iteration_fu_79</ParentInst>
+<ParentInst>grp_qr_single_iteration_4_s_fu_79</ParentInst>
 <StaticDepth>16</StaticDepth>
 <RuntimeDepth>mOutPtr</RuntimeDepth>
 <InterfaceList>

@@ -3,8 +3,6 @@ INFO: [SIM 4] CSIM will launch CLANG as the compiler.
    Compiling ../../../../test_covariance.cpp in debug mode
    Compiling ../../../../test_evd.cpp in debug mode
    Compiling ../../../../main.cpp in debug mode
-   Compiling ../../../../welford_covariance.cpp in debug mode
-   Compiling ../../../../qr_iteration.cpp in debug mode
    Compiling ../../../../top.cpp in debug mode
    Generating csim.exe
 INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 2000

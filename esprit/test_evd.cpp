@@ -12,7 +12,7 @@ int test_evd (int iters, float tol) {
         }
     }
 
-    qr_iteration(iters, matrixAStrm, vectorEigvalsStrm);
+    qr_iteration<N>(iters, matrixAStrm, vectorEigvalsStrm);
 
     for(int r = 0; r < N; r++){
         hls::x_complex<float> eigval = vectorEigvalsStrm.read();

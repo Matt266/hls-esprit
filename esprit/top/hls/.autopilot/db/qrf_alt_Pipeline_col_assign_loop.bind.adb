@@ -312,8 +312,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>830</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -325,7 +325,7 @@
 									<item class_id="12" tracking_level="0" version="0">
 										<first class_id="13" tracking_level="0" version="0">
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>830</second>
 									</item>
@@ -454,8 +454,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>830</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -467,7 +467,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>830</second>
 									</item>
@@ -553,8 +553,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>830</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -566,7 +566,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>830</second>
 									</item>
@@ -610,8 +610,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>830</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -623,7 +623,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>830</second>
 									</item>
@@ -667,8 +667,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>830</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -680,7 +680,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>830</second>
 									</item>
@@ -724,8 +724,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>830</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -737,7 +737,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>830</second>
 									</item>
@@ -782,8 +782,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>830</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -795,7 +795,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>830</second>
 									</item>
@@ -838,8 +838,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>835</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -851,7 +851,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>835</second>
 									</item>
@@ -894,8 +894,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>835</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -907,7 +907,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>835</second>
 									</item>
@@ -952,8 +952,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>835</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -965,7 +965,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>835</second>
 									</item>
@@ -1008,8 +1008,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>835</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -1021,7 +1021,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>835</second>
 									</item>
@@ -1066,8 +1066,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>835</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -1079,7 +1079,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>835</second>
 									</item>
@@ -1124,8 +1124,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>839</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -1137,7 +1137,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>839</second>
 									</item>
@@ -1181,8 +1181,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>839</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -1194,7 +1194,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>839</second>
 									</item>
@@ -1237,8 +1237,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>839</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -1250,7 +1250,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>839</second>
 									</item>
@@ -1295,8 +1295,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>839</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -1308,7 +1308,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>839</second>
 									</item>
@@ -1366,7 +1366,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>835</second>
 									</item>
@@ -1429,7 +1429,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>835</second>
 									</item>
@@ -1492,7 +1492,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>835</second>
 									</item>
@@ -1555,7 +1555,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>835</second>
 									</item>
@@ -1620,7 +1620,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>835</second>
 									</item>
@@ -1684,7 +1684,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>835</second>
 									</item>
@@ -1734,8 +1734,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>835</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -1747,7 +1747,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>835</second>
 									</item>
@@ -1790,8 +1790,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>835</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -1803,7 +1803,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>835</second>
 									</item>
@@ -1849,8 +1849,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>835</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -1862,7 +1862,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>835</second>
 									</item>
@@ -1907,8 +1907,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>839</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -1920,7 +1920,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>839</second>
 									</item>
@@ -1963,8 +1963,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>839</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -1976,7 +1976,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>839</second>
 									</item>
@@ -2019,8 +2019,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>839</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -2032,7 +2032,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>839</second>
 									</item>
@@ -2075,8 +2075,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>839</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -2088,7 +2088,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>839</second>
 									</item>
@@ -2131,8 +2131,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>839</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -2144,7 +2144,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>839</second>
 									</item>
@@ -2189,8 +2189,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>839</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -2202,7 +2202,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>839</second>
 									</item>
@@ -2247,8 +2247,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>830</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -2260,7 +2260,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>830</second>
 									</item>
@@ -2306,8 +2306,8 @@
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>830</lineNumber>
-						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
-						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
+						<contextFuncName>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</contextFuncName>
+						<contextNormFuncName>qrf_alt_false_4_4_my_qrf_traits_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -2319,7 +2319,7 @@
 									<item>
 										<first>
 											<first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</first>
-											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
+											<second>qrf_alt&amp;lt;false, 4, 4, my_qrf_traits&amp;lt;4&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt;</second>
 										</first>
 										<second>830</second>
 									</item>
