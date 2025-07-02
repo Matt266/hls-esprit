@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_Pipeline_update_mean'
 ================================================================
-* Date:           Wed Jul  2 09:31:53 2025
+* Date:           Wed Jul  2 10:51:54 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -41,7 +41,7 @@
         |               |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
         |   Loop Name   |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
         +---------------+---------+---------+----------+-----------+-----------+------+----------+
-        |- update_mean  |        4|        4|         2|          1|          1|     4|       yes|
+        |- update_mean  |        4|        4|         1|          1|          1|     4|       yes|
         +---------------+---------+---------+----------+-----------+-----------+------+----------+
 
 ============================================================
@@ -67,50 +67,60 @@ HasImplIP: 0
 IsGatedGlobalClock: 0
 
 + Individual pipeline summary: 
-  * Pipeline-0: initiation interval (II) = 1, depth = 2
+  * Pipeline-0: initiation interval (II) = 1, depth = 1
 
 
 ============================================================
 + Verbose Summary: Schedule
 ============================================================
-* Number of FSM states : 2
+* Number of FSM states : 1
 * Pipeline : 1
-  Pipeline-0 : II = 1, D = 2, States = { 1 2 }
+  Pipeline-0 : II = 1, D = 1, States = { 1 }
 * Dataflow Pipeline: 0
 
 * FSM state transitions: 
-1 --> 2 
-2 --> 
+1 --> 
 
 * FSM state operations: 
 
 State 1 <SV = 0> <Delay = 1.52>
-ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%n = alloca i32 1" [welford_covariance.cpp:29]   --->   Operation 5 'alloca' 'n' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 6 [1/1] (0.42ns)   --->   "%store_ln29 = store i3 0, i3 %n" [welford_covariance.cpp:29]   --->   Operation 6 'store' 'store_ln29' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%br_ln0 = br void %for.inc107"   --->   Operation 7 'br' 'br_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%n_1 = load i3 %n" [welford_covariance.cpp:29]   --->   Operation 8 'load' 'n_1' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 9 [1/1] (0.67ns)   --->   "%icmp_ln29 = icmp_eq  i3 %n_1, i3 4" [welford_covariance.cpp:29]   --->   Operation 9 'icmp' 'icmp_ln29' <Predicate = true> <Delay = 0.67> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.67> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 10 [1/1] (0.67ns)   --->   "%add_ln29 = add i3 %n_1, i3 1" [welford_covariance.cpp:29]   --->   Operation 10 'add' 'add_ln29' <Predicate = true> <Delay = 0.67> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.67> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%br_ln29 = br i1 %icmp_ln29, void %for.inc107.split, void %for.inc110.exitStub" [welford_covariance.cpp:29]   --->   Operation 11 'br' 'br_ln29' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%zext_ln29 = zext i3 %n_1" [welford_covariance.cpp:29]   --->   Operation 12 'zext' 'zext_ln29' <Predicate = (!icmp_ln29)> <Delay = 0.00>
-ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%mean_next_re_addr = getelementptr i32 %mean_next_re, i64 0, i64 %zext_ln29" [welford_covariance.cpp:31]   --->   Operation 13 'getelementptr' 'mean_next_re_addr' <Predicate = (!icmp_ln29)> <Delay = 0.00>
-ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%mean_next_im_addr = getelementptr i32 %mean_next_im, i64 0, i64 %zext_ln29" [welford_covariance.cpp:31]   --->   Operation 14 'getelementptr' 'mean_next_im_addr' <Predicate = (!icmp_ln29)> <Delay = 0.00>
-ST_1 : Operation 15 [2/2] (0.67ns)   --->   "%mean_next_re_load = load i2 %mean_next_re_addr" [welford_covariance.cpp:31]   --->   Operation 15 'load' 'mean_next_re_load' <Predicate = (!icmp_ln29)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
-ST_1 : Operation 16 [2/2] (0.67ns)   --->   "%mean_next_im_load = load i2 %mean_next_im_addr" [welford_covariance.cpp:31]   --->   Operation 16 'load' 'mean_next_im_load' <Predicate = (!icmp_ln29)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
-ST_1 : Operation 17 [1/1] (0.42ns)   --->   "%store_ln29 = store i3 %add_ln29, i3 %n" [welford_covariance.cpp:29]   --->   Operation 17 'store' 'store_ln29' <Predicate = (!icmp_ln29)> <Delay = 0.42>
-ST_1 : Operation 28 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 28 'ret' 'ret_ln0' <Predicate = (icmp_ln29)> <Delay = 0.42>
-
-State 2 <SV = 1> <Delay = 1.35>
-ST_2 : Operation 18 [1/1] (0.00ns)   --->   "%specpipeline_ln30 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_8" [welford_covariance.cpp:30]   --->   Operation 18 'specpipeline' 'specpipeline_ln30' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 19 [1/1] (0.00ns)   --->   "%speclooptripcount_ln29 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4" [welford_covariance.cpp:29]   --->   Operation 19 'speclooptripcount' 'speclooptripcount_ln29' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 20 [1/1] (0.00ns)   --->   "%specloopname_ln29 = specloopname void @_ssdm_op_SpecLoopName, void @empty_14" [welford_covariance.cpp:29]   --->   Operation 20 'specloopname' 'specloopname_ln29' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 21 [1/1] (0.00ns)   --->   "%mean_re_addr = getelementptr i32 %mean_re, i64 0, i64 %zext_ln29" [welford_covariance.cpp:31]   --->   Operation 21 'getelementptr' 'mean_re_addr' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 22 [1/1] (0.00ns)   --->   "%mean_im_addr = getelementptr i32 %mean_im, i64 0, i64 %zext_ln29" [welford_covariance.cpp:31]   --->   Operation 22 'getelementptr' 'mean_im_addr' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 23 [1/2] (0.67ns)   --->   "%mean_next_re_load = load i2 %mean_next_re_addr" [welford_covariance.cpp:31]   --->   Operation 23 'load' 'mean_next_re_load' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
-ST_2 : Operation 24 [1/2] (0.67ns)   --->   "%mean_next_im_load = load i2 %mean_next_im_addr" [welford_covariance.cpp:31]   --->   Operation 24 'load' 'mean_next_im_load' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
-ST_2 : Operation 25 [1/1] (0.67ns)   --->   "%store_ln31 = store i32 %mean_next_re_load, i2 %mean_re_addr" [welford_covariance.cpp:31]   --->   Operation 25 'store' 'store_ln31' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
-ST_2 : Operation 26 [1/1] (0.67ns)   --->   "%store_ln31 = store i32 %mean_next_im_load, i2 %mean_im_addr" [welford_covariance.cpp:31]   --->   Operation 26 'store' 'store_ln31' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
-ST_2 : Operation 27 [1/1] (0.00ns)   --->   "%br_ln29 = br void %for.inc107" [welford_covariance.cpp:29]   --->   Operation 27 'br' 'br_ln29' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%n = alloca i32 1" [welford_covariance.cpp:33]   --->   Operation 4 'alloca' 'n' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%mux_case_378373_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_378373_reload"   --->   Operation 5 'read' 'mux_case_378373_reload_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%mux_case_277366_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_277366_reload"   --->   Operation 6 'read' 'mux_case_277366_reload_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%mux_case_176359_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_176359_reload"   --->   Operation 7 'read' 'mux_case_176359_reload_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%mux_case_075354_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_075354_reload"   --->   Operation 8 'read' 'mux_case_075354_reload_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%mux_case_374347_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_374347_reload"   --->   Operation 9 'read' 'mux_case_374347_reload_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%mux_case_273340_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_273340_reload"   --->   Operation 10 'read' 'mux_case_273340_reload_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%mux_case_172333_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_172333_reload"   --->   Operation 11 'read' 'mux_case_172333_reload_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%mux_case_071328_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_071328_reload"   --->   Operation 12 'read' 'mux_case_071328_reload_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.42ns)   --->   "%store_ln33 = store i3 0, i3 %n" [welford_covariance.cpp:33]   --->   Operation 13 'store' 'store_ln33' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%br_ln0 = br void %for.inc107"   --->   Operation 14 'br' 'br_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%n_1 = load i3 %n" [welford_covariance.cpp:33]   --->   Operation 15 'load' 'n_1' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.67ns)   --->   "%icmp_ln33 = icmp_eq  i3 %n_1, i3 4" [welford_covariance.cpp:33]   --->   Operation 16 'icmp' 'icmp_ln33' <Predicate = true> <Delay = 0.67> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.67> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 17 [1/1] (0.67ns)   --->   "%add_ln33 = add i3 %n_1, i3 1" [welford_covariance.cpp:33]   --->   Operation 17 'add' 'add_ln33' <Predicate = true> <Delay = 0.67> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.67> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%br_ln33 = br i1 %icmp_ln33, void %for.inc107.split, void %for.inc110.exitStub" [welford_covariance.cpp:33]   --->   Operation 18 'br' 'br_ln33' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%trunc_ln33 = trunc i3 %n_1" [welford_covariance.cpp:33]   --->   Operation 19 'trunc' 'trunc_ln33' <Predicate = (!icmp_ln33)> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%specpipeline_ln34 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_8" [welford_covariance.cpp:34]   --->   Operation 20 'specpipeline' 'specpipeline_ln34' <Predicate = (!icmp_ln33)> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%speclooptripcount_ln33 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4" [welford_covariance.cpp:33]   --->   Operation 21 'speclooptripcount' 'speclooptripcount_ln33' <Predicate = (!icmp_ln33)> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%specloopname_ln33 = specloopname void @_ssdm_op_SpecLoopName, void @empty_14" [welford_covariance.cpp:33]   --->   Operation 22 'specloopname' 'specloopname_ln33' <Predicate = (!icmp_ln33)> <Delay = 0.00>
+ST_1 : Operation 23 [1/1] (0.52ns)   --->   "%mean_re = sparsemux i32 @_ssdm_op_SparseMux.ap_auto.4float.float.i2, i2 0, i32 %mux_case_071328_reload_read, i2 1, i32 %mux_case_172333_reload_read, i2 2, i32 %mux_case_273340_reload_read, i2 3, i32 %mux_case_374347_reload_read, i32 <undef>, i2 %trunc_ln33" [welford_covariance.cpp:35]   --->   Operation 23 'sparsemux' 'mean_re' <Predicate = (!icmp_ln33)> <Delay = 0.52> <CoreInst = "SparseMux">   --->   Core 144 'SparseMux' <Latency = 0> <II = 1> <Delay = 0.52> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 24 [1/1] (0.52ns)   --->   "%mean_im = sparsemux i32 @_ssdm_op_SparseMux.ap_auto.4float.float.i2, i2 0, i32 %mux_case_075354_reload_read, i2 1, i32 %mux_case_176359_reload_read, i2 2, i32 %mux_case_277366_reload_read, i2 3, i32 %mux_case_378373_reload_read, i32 <undef>, i2 %trunc_ln33" [welford_covariance.cpp:35]   --->   Operation 24 'sparsemux' 'mean_im' <Predicate = (!icmp_ln33)> <Delay = 0.52> <CoreInst = "SparseMux">   --->   Core 144 'SparseMux' <Latency = 0> <II = 1> <Delay = 0.52> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 25 [1/1] (0.73ns)   --->   "%switch_ln35 = switch i2 %trunc_ln33, void %arrayidx106.148.case.3, i2 0, void %for.inc107.split.arrayidx106.148.exit_crit_edge, i2 1, void %for.inc107.split.arrayidx106.148.exit_crit_edge18, i2 2, void %arrayidx106.148.case.2" [welford_covariance.cpp:35]   --->   Operation 25 'switch' 'switch_ln35' <Predicate = (!icmp_ln33)> <Delay = 0.73>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%store_ln35 = store i32 %mean_im, i32 %mux_case_245292_out" [welford_covariance.cpp:35]   --->   Operation 26 'store' 'store_ln35' <Predicate = (!icmp_ln33 & trunc_ln33 == 2)> <Delay = 0.00>
+ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%store_ln35 = store i32 %mean_re, i32 %mux_case_241270_out" [welford_covariance.cpp:35]   --->   Operation 27 'store' 'store_ln35' <Predicate = (!icmp_ln33 & trunc_ln33 == 2)> <Delay = 0.00>
+ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%br_ln35 = br void %arrayidx106.148.exit" [welford_covariance.cpp:35]   --->   Operation 28 'br' 'br_ln35' <Predicate = (!icmp_ln33 & trunc_ln33 == 2)> <Delay = 0.00>
+ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%store_ln35 = store i32 %mean_im, i32 %mux_case_144286_out" [welford_covariance.cpp:35]   --->   Operation 29 'store' 'store_ln35' <Predicate = (!icmp_ln33 & trunc_ln33 == 1)> <Delay = 0.00>
+ST_1 : Operation 30 [1/1] (0.00ns)   --->   "%store_ln35 = store i32 %mean_re, i32 %mux_case_140264_out" [welford_covariance.cpp:35]   --->   Operation 30 'store' 'store_ln35' <Predicate = (!icmp_ln33 & trunc_ln33 == 1)> <Delay = 0.00>
+ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%br_ln35 = br void %arrayidx106.148.exit" [welford_covariance.cpp:35]   --->   Operation 31 'br' 'br_ln35' <Predicate = (!icmp_ln33 & trunc_ln33 == 1)> <Delay = 0.00>
+ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%store_ln35 = store i32 %mean_im, i32 %mux_case_043282_out" [welford_covariance.cpp:35]   --->   Operation 32 'store' 'store_ln35' <Predicate = (!icmp_ln33 & trunc_ln33 == 0)> <Delay = 0.00>
+ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%store_ln35 = store i32 %mean_re, i32 %mux_case_039260_out" [welford_covariance.cpp:35]   --->   Operation 33 'store' 'store_ln35' <Predicate = (!icmp_ln33 & trunc_ln33 == 0)> <Delay = 0.00>
+ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%br_ln35 = br void %arrayidx106.148.exit" [welford_covariance.cpp:35]   --->   Operation 34 'br' 'br_ln35' <Predicate = (!icmp_ln33 & trunc_ln33 == 0)> <Delay = 0.00>
+ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%store_ln35 = store i32 %mean_im, i32 %mux_case_346298_out" [welford_covariance.cpp:35]   --->   Operation 35 'store' 'store_ln35' <Predicate = (!icmp_ln33 & trunc_ln33 == 3)> <Delay = 0.00>
+ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%store_ln35 = store i32 %mean_re, i32 %mux_case_342276_out" [welford_covariance.cpp:35]   --->   Operation 36 'store' 'store_ln35' <Predicate = (!icmp_ln33 & trunc_ln33 == 3)> <Delay = 0.00>
+ST_1 : Operation 37 [1/1] (0.00ns)   --->   "%br_ln35 = br void %arrayidx106.148.exit" [welford_covariance.cpp:35]   --->   Operation 37 'br' 'br_ln35' <Predicate = (!icmp_ln33 & trunc_ln33 == 3)> <Delay = 0.00>
+ST_1 : Operation 38 [1/1] (0.42ns)   --->   "%store_ln33 = store i3 %add_ln33, i3 %n" [welford_covariance.cpp:33]   --->   Operation 38 'store' 'store_ln33' <Predicate = (!icmp_ln33)> <Delay = 0.42>
+ST_1 : Operation 39 [1/1] (0.00ns)   --->   "%br_ln33 = br void %for.inc107" [welford_covariance.cpp:33]   --->   Operation 39 'br' 'br_ln33' <Predicate = (!icmp_ln33)> <Delay = 0.00>
+ST_1 : Operation 40 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 40 'ret' 'ret_ln0' <Predicate = (icmp_ln33)> <Delay = 0.42>
 
 
 ============================================================
@@ -120,15 +130,10 @@ Target clock period: 40.000ns, clock uncertainty: 10.800ns.
 
  <State 1>: 1.527ns
 The critical path consists of the following:
-	'store' operation 0 bit ('store_ln29', welford_covariance.cpp:29) of constant 0 on local variable 'n', welford_covariance.cpp:29 [6]  (0.427 ns)
-	'load' operation 3 bit ('n', welford_covariance.cpp:29) on local variable 'n', welford_covariance.cpp:29 [9]  (0.000 ns)
-	'icmp' operation 1 bit ('icmp_ln29', welford_covariance.cpp:29) [10]  (0.673 ns)
-	'store' operation 0 bit ('store_ln29', welford_covariance.cpp:29) of variable 'add_ln29', welford_covariance.cpp:29 on local variable 'n', welford_covariance.cpp:29 [26]  (0.427 ns)
-
- <State 2>: 1.354ns
-The critical path consists of the following:
-	'load' operation 32 bit ('mean_next_re_load', welford_covariance.cpp:31) on array 'mean_next_re' [22]  (0.677 ns)
-	'store' operation 0 bit ('store_ln31', welford_covariance.cpp:31) of variable 'mean_next_re_load', welford_covariance.cpp:31 on array 'mean_re' [24]  (0.677 ns)
+	'store' operation 0 bit ('store_ln33', welford_covariance.cpp:33) of constant 0 on local variable 'n', welford_covariance.cpp:33 [26]  (0.427 ns)
+	'load' operation 3 bit ('n', welford_covariance.cpp:33) on local variable 'n', welford_covariance.cpp:33 [29]  (0.000 ns)
+	'add' operation 3 bit ('add_ln33', welford_covariance.cpp:33) [31]  (0.673 ns)
+	'store' operation 0 bit ('store_ln33', welford_covariance.cpp:33) of variable 'add_ln33', welford_covariance.cpp:33 on local variable 'n', welford_covariance.cpp:33 [58]  (0.427 ns)
 
 
 ============================================================
@@ -140,7 +145,6 @@ N/A
  - Input state : 
   - Chain level:
 	State 1
-	State 2
 
 
 ============================================================

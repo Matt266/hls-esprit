@@ -22,31 +22,22 @@
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>28057</Best-caseLatency>
-<Average-caseLatency>28057</Average-caseLatency>
-<Worst-caseLatency>28057</Worst-caseLatency>
-<Best-caseRealTimeLatency>1.122 ms</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>1.122 ms</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>1.122 ms</Worst-caseRealTimeLatency>
-<Interval-min>28057</Interval-min>
-<Interval-max>28057</Interval-max>
+<Best-caseLatency>23023</Best-caseLatency>
+<Average-caseLatency>23023</Average-caseLatency>
+<Worst-caseLatency>23023</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.921 ms</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.921 ms</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.921 ms</Worst-caseRealTimeLatency>
+<Interval-min>23023</Interval-min>
+<Interval-max>23023</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<Loop1>
-<Slack>29.20</Slack>
-<TripCount>3</TripCount>
-<Latency>20</Latency>
-<AbsoluteTimeLatency>800</AbsoluteTimeLatency>
-<IterationLatency>7</IterationLatency>
-<InstanceList>
-</InstanceList>
-</Loop1>
 <accumulate_variance>
 <Slack>29.20</Slack>
 <TripCount>500</TripCount>
-<Latency>28000</Latency>
-<AbsoluteTimeLatency>1120000</AbsoluteTimeLatency>
-<IterationLatency>56</IterationLatency>
+<Latency>23000</Latency>
+<AbsoluteTimeLatency>920000</AbsoluteTimeLatency>
+<IterationLatency>46</IterationLatency>
 <InstanceList>
 </InstanceList>
 </accumulate_variance>
@@ -54,19 +45,13 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>welford_covariance.cpp:6</SourceLocation>
+<SourceLocation>welford_covariance.cpp:15</SourceLocation>
 <SummaryOfLoopViolations>
-<Loop1>
-<Name>Loop 1</Name>
-<IssueType>-</IssueType>
-<ViolationType>-</ViolationType>
-<SourceLocation>welford_covariance.cpp:7</SourceLocation>
-</Loop1>
 <accumulate_variance>
 <Name>accumulate_variance</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>welford_covariance.cpp:11</SourceLocation>
+<SourceLocation>welford_covariance.cpp:15</SourceLocation>
 </accumulate_variance>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
@@ -74,10 +59,10 @@
 
 <AreaEstimates>
 <Resources>
-<BRAM_18K>0</BRAM_18K>
 <DSP>28</DSP>
-<FF>2970</FF>
-<LUT>4146</LUT>
+<FF>5401</FF>
+<LUT>4841</LUT>
+<BRAM_18K>0</BRAM_18K>
 <URAM>0</URAM>
 </Resources>
 <AvailableResources>

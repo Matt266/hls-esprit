@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qr_iteration'
 ================================================================
-* Date:           Wed Jul  2 09:32:07 2025
+* Date:           Wed Jul  2 10:52:04 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -98,7 +98,7 @@ State 1 <SV = 0> <Delay = 0.42>
 ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%i = alloca i32 1" [qr_iteration.cpp:78]   --->   Operation 9 'alloca' 'i' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%matrixTinStrm = alloca i64 1"   --->   Operation 10 'alloca' 'matrixTinStrm' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
 ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%matrixToutStrm = alloca i64 1"   --->   Operation 11 'alloca' 'matrixToutStrm' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
-ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%empty_54 = wait i32 @_ssdm_op_Wait"   --->   Operation 12 'wait' 'empty_54' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%empty_53 = wait i32 @_ssdm_op_Wait"   --->   Operation 12 'wait' 'empty_53' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 13 [2/2] (0.00ns)   --->   "%call_ln0 = call void @qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2, i64 %matrixRStrm, i64 %matrixTinStrm"   --->   Operation 13 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 ST_1 : Operation 14 [1/1] (0.42ns)   --->   "%store_ln78 = store i8 0, i8 %i" [qr_iteration.cpp:78]   --->   Operation 14 'store' 'store_ln78' <Predicate = true> <Delay = 0.42>
 
@@ -110,9 +110,9 @@ ST_3 : Operation 16 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface 
 ST_3 : Operation 17 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorEigvalsStrm, void @empty_23, i32 0, i32 0, void @empty_8, i32 0, i32 0, void @empty_8, void @empty_8, void @empty_8, i32 0, i32 0, i32 0, i32 0, void @empty_8, void @empty_8, i32 4294967295, i32 0, i32 0"   --->   Operation 17 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_3 : Operation 18 [1/1] (0.00ns)   --->   "%empty = specchannel i32 @_ssdm_op_SpecChannel, void @matrixTinStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixTinStrm, i64 %matrixTinStrm"   --->   Operation 18 'specchannel' 'empty' <Predicate = true> <Delay = 0.00>
 ST_3 : Operation 19 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_23, i32 0, i32 0, void @empty_8, i32 0, i32 0, void @empty_8, void @empty_8, void @empty_8, i32 0, i32 0, i32 0, i32 0, void @empty_8, void @empty_8, i32 4294967295, i32 0, i32 0"   --->   Operation 19 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_3 : Operation 20 [1/1] (0.00ns)   --->   "%empty_53 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixToutStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixToutStrm, i64 %matrixToutStrm"   --->   Operation 20 'specchannel' 'empty_53' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 20 [1/1] (0.00ns)   --->   "%empty_52 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixToutStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixToutStrm, i64 %matrixToutStrm"   --->   Operation 20 'specchannel' 'empty_52' <Predicate = true> <Delay = 0.00>
 ST_3 : Operation 21 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixToutStrm, void @empty_23, i32 0, i32 0, void @empty_8, i32 0, i32 0, void @empty_8, void @empty_8, void @empty_8, i32 0, i32 0, i32 0, i32 0, void @empty_8, void @empty_8, i32 4294967295, i32 0, i32 0"   --->   Operation 21 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_3 : Operation 22 [1/1] (0.00ns)   --->   "%empty_55 = wait i32 @_ssdm_op_Wait"   --->   Operation 22 'wait' 'empty_55' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 22 [1/1] (0.00ns)   --->   "%empty_54 = wait i32 @_ssdm_op_Wait"   --->   Operation 22 'wait' 'empty_54' <Predicate = true> <Delay = 0.00>
 ST_3 : Operation 23 [1/1] (0.00ns)   --->   "%br_ln78 = br void %VITIS_LOOP_81_3" [qr_iteration.cpp:78]   --->   Operation 23 'br' 'br_ln78' <Predicate = true> <Delay = 0.00>
 
 State 4 <SV = 3> <Delay = 1.19>
@@ -122,14 +122,14 @@ ST_4 : Operation 26 [1/1] (0.76ns)   --->   "%i_2 = add i8 %i_1, i8 1" [qr_itera
 ST_4 : Operation 27 [1/1] (0.00ns)   --->   "%br_ln78 = br i1 %icmp_ln78, void %VITIS_LOOP_81_3.split, void %for.body41.preheader" [qr_iteration.cpp:78]   --->   Operation 27 'br' 'br_ln78' <Predicate = true> <Delay = 0.00>
 ST_4 : Operation 28 [2/2] (0.00ns)   --->   "%call_ln79 = call void @qr_single_iteration, i64 %matrixTinStrm, i64 %matrixToutStrm, i2 %CONFIG_BATCH_CNTS, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2" [qr_iteration.cpp:79]   --->   Operation 28 'call' 'call_ln79' <Predicate = (!icmp_ln78)> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 ST_4 : Operation 29 [1/1] (0.42ns)   --->   "%store_ln78 = store i8 %i_2, i8 %i" [qr_iteration.cpp:78]   --->   Operation 29 'store' 'store_ln78' <Predicate = (!icmp_ln78)> <Delay = 0.42>
-ST_4 : Operation 30 [1/1] (0.00ns)   --->   "%empty_56 = wait i32 @_ssdm_op_Wait"   --->   Operation 30 'wait' 'empty_56' <Predicate = (icmp_ln78)> <Delay = 0.00>
+ST_4 : Operation 30 [1/1] (0.00ns)   --->   "%empty_55 = wait i32 @_ssdm_op_Wait"   --->   Operation 30 'wait' 'empty_55' <Predicate = (icmp_ln78)> <Delay = 0.00>
 ST_4 : Operation 31 [2/2] (0.00ns)   --->   "%call_ln0 = call void @qr_iteration_Pipeline_VITIS_LOOP_89_5_VITIS_LOOP_90_6, i64 %matrixTinStrm, i64 %vectorEigvalsStrm"   --->   Operation 31 'call' 'call_ln0' <Predicate = (icmp_ln78)> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 5 <SV = 4> <Delay = 0.00>
 ST_5 : Operation 32 [1/2] (0.00ns)   --->   "%call_ln79 = call void @qr_single_iteration, i64 %matrixTinStrm, i64 %matrixToutStrm, i2 %CONFIG_BATCH_CNTS, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2" [qr_iteration.cpp:79]   --->   Operation 32 'call' 'call_ln79' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 6 <SV = 5> <Delay = 0.00>
-ST_6 : Operation 33 [1/1] (0.00ns)   --->   "%empty_57 = wait i32 @_ssdm_op_Wait"   --->   Operation 33 'wait' 'empty_57' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 33 [1/1] (0.00ns)   --->   "%empty_56 = wait i32 @_ssdm_op_Wait"   --->   Operation 33 'wait' 'empty_56' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 34 [2/2] (0.00ns)   --->   "%call_ln0 = call void @qr_iteration_Pipeline_VITIS_LOOP_81_3_VITIS_LOOP_82_4, i64 %matrixToutStrm, i64 %matrixTinStrm"   --->   Operation 34 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 7 <SV = 6> <Delay = 1.64>
@@ -169,25 +169,25 @@ Port [ void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2]:  
 i                      (alloca           ) [ 011111110]
 matrixTinStrm          (alloca           ) [ 011111111]
 matrixToutStrm         (alloca           ) [ 001111110]
-empty_54               (wait             ) [ 000000000]
+empty_53               (wait             ) [ 000000000]
 store_ln78             (store            ) [ 000000000]
 call_ln0               (call             ) [ 000000000]
 specinterface_ln0      (specinterface    ) [ 000000000]
 specinterface_ln0      (specinterface    ) [ 000000000]
 empty                  (specchannel      ) [ 000000000]
 specinterface_ln0      (specinterface    ) [ 000000000]
-empty_53               (specchannel      ) [ 000000000]
+empty_52               (specchannel      ) [ 000000000]
 specinterface_ln0      (specinterface    ) [ 000000000]
-empty_55               (wait             ) [ 000000000]
+empty_54               (wait             ) [ 000000000]
 br_ln78                (br               ) [ 000000000]
 i_1                    (load             ) [ 000000000]
 icmp_ln78              (icmp             ) [ 000011110]
 i_2                    (add              ) [ 000000000]
 br_ln78                (br               ) [ 000000000]
 store_ln78             (store            ) [ 000000000]
-empty_56               (wait             ) [ 000000000]
+empty_55               (wait             ) [ 000000000]
 call_ln79              (call             ) [ 000000000]
-empty_57               (wait             ) [ 000000000]
+empty_56               (wait             ) [ 000000000]
 speclooptripcount_ln78 (speclooptripcount) [ 000000000]
 specloopname_ln78      (specloopname     ) [ 000000000]
 call_ln0               (call             ) [ 000000000]

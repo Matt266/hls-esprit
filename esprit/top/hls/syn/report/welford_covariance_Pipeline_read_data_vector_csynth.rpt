@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_Pipeline_read_data_vector'
 ================================================================
-* Date:           Wed Jul  2 09:32:10 2025
+* Date:           Wed Jul  2 10:52:04 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+----------+------------+
     |  Clock |  Target  | Estimated| Uncertainty|
     +--------+----------+----------+------------+
-    |ap_clk  |  40.00 ns|  2.313 ns|    10.80 ns|
+    |ap_clk  |  40.00 ns|  2.063 ns|    10.80 ns|
     +--------+----------+----------+------------+
 
 + Latency: 
@@ -58,10 +58,10 @@
 |FIFO             |        -|     -|       -|       -|    -|
 |Instance         |        -|     -|       -|       -|    -|
 |Memory           |        -|     -|       -|       -|    -|
-|Multiplexer      |        -|     -|       0|      45|    -|
-|Register         |        -|     -|       9|       -|    -|
+|Multiplexer      |        -|     -|       0|     117|    -|
+|Register         |        -|     -|     264|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|     0|       9|      71|    0|
+|Total            |        0|     0|     264|     143|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
@@ -85,9 +85,9 @@
     +---------------------------+----------+----+---+----+------------+------------+
     |       Variable Name       | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
     +---------------------------+----------+----+---+----+------------+------------+
-    |add_ln12_fu_94_p2          |         +|   0|  0|  10|           3|           1|
-    |ap_block_pp0_stage0_11001  |       and|   0|  0|   2|           1|           1|
-    |icmp_ln12_fu_88_p2         |      icmp|   0|  0|  12|           3|           4|
+    |add_ln16_fu_280_p2         |         +|   0|  0|  10|           3|           1|
+    |ap_block_pp0_stage0_01001  |       and|   0|  0|   2|           1|           1|
+    |icmp_ln16_fu_274_p2        |      icmp|   0|  0|  12|           3|           4|
     |ap_enable_pp0              |       xor|   0|  0|   2|           1|           2|
     +---------------------------+----------+----+---+----+------------+------------+
     |Total                      |          |   0|  0|  26|           8|           8|
@@ -100,24 +100,40 @@
     |ap_done_int              |   9|          2|    1|          2|
     |ap_enable_reg_pp0_iter1  |   9|          2|    1|          2|
     |ap_sig_allocacmp_n_2     |   9|          2|    3|          6|
-    |n_fu_44                  |   9|          2|    3|          6|
+    |mux_case_0215_fu_84      |   9|          2|   32|         64|
+    |mux_case_035237_fu_100   |   9|          2|   32|         64|
+    |mux_case_1219_fu_88      |   9|          2|   32|         64|
+    |mux_case_136241_fu_104   |   9|          2|   32|         64|
+    |mux_case_2225_fu_92      |   9|          2|   32|         64|
+    |mux_case_237247_fu_108   |   9|          2|   32|         64|
+    |mux_case_3231_fu_96      |   9|          2|   32|         64|
+    |mux_case_338253_fu_112   |   9|          2|   32|         64|
+    |n_fu_80                  |   9|          2|    3|          6|
     |vectorXStrm_blk_n        |   9|          2|    1|          2|
     +-------------------------+----+-----------+-----+-----------+
-    |Total                    |  45|         10|    9|         18|
+    |Total                    | 117|         26|  265|        530|
     +-------------------------+----+-----------+-----+-----------+
 
     * Register: 
-    +-------------------------+---+----+-----+-----------+
-    |           Name          | FF| LUT| Bits| Const Bits|
-    +-------------------------+---+----+-----+-----------+
-    |ap_CS_fsm                |  1|   0|    1|          0|
-    |ap_done_reg              |  1|   0|    1|          0|
-    |ap_enable_reg_pp0_iter1  |  1|   0|    1|          0|
-    |n_2_reg_141              |  3|   0|    3|          0|
-    |n_fu_44                  |  3|   0|    3|          0|
-    +-------------------------+---+----+-----+-----------+
-    |Total                    |  9|   0|    9|          0|
-    +-------------------------+---+----+-----+-----------+
+    +-------------------------+----+----+-----+-----------+
+    |           Name          | FF | LUT| Bits| Const Bits|
+    +-------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                |   1|   0|    1|          0|
+    |ap_done_reg              |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1  |   1|   0|    1|          0|
+    |mux_case_0215_fu_84      |  32|   0|   32|          0|
+    |mux_case_035237_fu_100   |  32|   0|   32|          0|
+    |mux_case_1219_fu_88      |  32|   0|   32|          0|
+    |mux_case_136241_fu_104   |  32|   0|   32|          0|
+    |mux_case_2225_fu_92      |  32|   0|   32|          0|
+    |mux_case_237247_fu_108   |  32|   0|   32|          0|
+    |mux_case_3231_fu_96      |  32|   0|   32|          0|
+    |mux_case_338253_fu_112   |  32|   0|   32|          0|
+    |n_fu_80                  |   3|   0|    3|          0|
+    |trunc_ln16_reg_455       |   2|   0|    2|          0|
+    +-------------------------+----+----+-----+-----------+
+    |Total                    | 264|   0|  264|          0|
+    +-------------------------+----+----+-----+-----------+
 
 
 
@@ -125,25 +141,41 @@
 == Interface
 ================================================================
 * Summary: 
-+---------------------+-----+-----+------------+----------------------------------------------+--------------+
-|      RTL Ports      | Dir | Bits|  Protocol  |                 Source Object                |    C Type    |
-+---------------------+-----+-----+------------+----------------------------------------------+--------------+
-|ap_clk               |   in|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_read_data_vector|  return value|
-|ap_rst               |   in|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_read_data_vector|  return value|
-|ap_start             |   in|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_read_data_vector|  return value|
-|ap_done              |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_read_data_vector|  return value|
-|ap_idle              |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_read_data_vector|  return value|
-|ap_ready             |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_read_data_vector|  return value|
-|vectorXStrm_dout     |   in|   64|     ap_fifo|                                   vectorXStrm|       pointer|
-|vectorXStrm_empty_n  |   in|    1|     ap_fifo|                                   vectorXStrm|       pointer|
-|vectorXStrm_read     |  out|    1|     ap_fifo|                                   vectorXStrm|       pointer|
-|X_re_address0        |  out|    2|   ap_memory|                                          X_re|         array|
-|X_re_ce0             |  out|    1|   ap_memory|                                          X_re|         array|
-|X_re_we0             |  out|    1|   ap_memory|                                          X_re|         array|
-|X_re_d0              |  out|   32|   ap_memory|                                          X_re|         array|
-|X_im_address0        |  out|    2|   ap_memory|                                          X_im|         array|
-|X_im_ce0             |  out|    1|   ap_memory|                                          X_im|         array|
-|X_im_we0             |  out|    1|   ap_memory|                                          X_im|         array|
-|X_im_d0              |  out|   32|   ap_memory|                                          X_im|         array|
-+---------------------+-----+-----+------------+----------------------------------------------+--------------+
++----------------------------+-----+-----+------------+----------------------------------------------+--------------+
+|          RTL Ports         | Dir | Bits|  Protocol  |                 Source Object                |    C Type    |
++----------------------------+-----+-----+------------+----------------------------------------------+--------------+
+|ap_clk                      |   in|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_read_data_vector|  return value|
+|ap_rst                      |   in|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_read_data_vector|  return value|
+|ap_start                    |   in|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_read_data_vector|  return value|
+|ap_done                     |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_read_data_vector|  return value|
+|ap_idle                     |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_read_data_vector|  return value|
+|ap_ready                    |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_read_data_vector|  return value|
+|vectorXStrm_dout            |   in|   64|     ap_fifo|                                   vectorXStrm|       pointer|
+|vectorXStrm_empty_n         |   in|    1|     ap_fifo|                                   vectorXStrm|       pointer|
+|vectorXStrm_read            |  out|    1|     ap_fifo|                                   vectorXStrm|       pointer|
+|mux_case_338255             |   in|   32|     ap_none|                               mux_case_338255|        scalar|
+|mux_case_237249             |   in|   32|     ap_none|                               mux_case_237249|        scalar|
+|mux_case_136243             |   in|   32|     ap_none|                               mux_case_136243|        scalar|
+|mux_case_035239             |   in|   32|     ap_none|                               mux_case_035239|        scalar|
+|mux_case_3233               |   in|   32|     ap_none|                                 mux_case_3233|        scalar|
+|mux_case_2227               |   in|   32|     ap_none|                                 mux_case_2227|        scalar|
+|mux_case_1221               |   in|   32|     ap_none|                                 mux_case_1221|        scalar|
+|mux_case_0217               |   in|   32|     ap_none|                                 mux_case_0217|        scalar|
+|mux_case_338253_out         |  out|   32|      ap_vld|                           mux_case_338253_out|       pointer|
+|mux_case_338253_out_ap_vld  |  out|    1|      ap_vld|                           mux_case_338253_out|       pointer|
+|mux_case_237247_out         |  out|   32|      ap_vld|                           mux_case_237247_out|       pointer|
+|mux_case_237247_out_ap_vld  |  out|    1|      ap_vld|                           mux_case_237247_out|       pointer|
+|mux_case_136241_out         |  out|   32|      ap_vld|                           mux_case_136241_out|       pointer|
+|mux_case_136241_out_ap_vld  |  out|    1|      ap_vld|                           mux_case_136241_out|       pointer|
+|mux_case_035237_out         |  out|   32|      ap_vld|                           mux_case_035237_out|       pointer|
+|mux_case_035237_out_ap_vld  |  out|    1|      ap_vld|                           mux_case_035237_out|       pointer|
+|mux_case_3231_out           |  out|   32|      ap_vld|                             mux_case_3231_out|       pointer|
+|mux_case_3231_out_ap_vld    |  out|    1|      ap_vld|                             mux_case_3231_out|       pointer|
+|mux_case_2225_out           |  out|   32|      ap_vld|                             mux_case_2225_out|       pointer|
+|mux_case_2225_out_ap_vld    |  out|    1|      ap_vld|                             mux_case_2225_out|       pointer|
+|mux_case_1219_out           |  out|   32|      ap_vld|                             mux_case_1219_out|       pointer|
+|mux_case_1219_out_ap_vld    |  out|    1|      ap_vld|                             mux_case_1219_out|       pointer|
+|mux_case_0215_out           |  out|   32|      ap_vld|                             mux_case_0215_out|       pointer|
+|mux_case_0215_out_ap_vld    |  out|    1|      ap_vld|                             mux_case_0215_out|       pointer|
++----------------------------+-----+-----+------------+----------------------------------------------+--------------+
 

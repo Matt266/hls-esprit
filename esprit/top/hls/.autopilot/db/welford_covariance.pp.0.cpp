@@ -6204,11 +6204,15 @@ void top(top_axil_args *args, hls::stream<hls::x_complex<float>> &vectorXStrm, h
 
 void welford_covariance(int M, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<hls::x_complex<float>> &matrixRStrm){
     hls::x_complex<float> X[N] = {0};
-    hls::x_complex<float> R[N][N] = {0};
-    hls::x_complex<float> mean[N] = {0};
-    hls::x_complex<float> mean_next[N] = {0};
+#pragma HLS ARRAY_PARTITION variable=X dim=0 type=complete
+ hls::x_complex<float> R[N][N] = {0};
+#pragma HLS ARRAY_PARTITION variable=R dim=0 type=complete
+ hls::x_complex<float> mean[N] = {0};
+#pragma HLS ARRAY_PARTITION variable=mean dim=0 type=complete
+ hls::x_complex<float> mean_next[N] = {0};
+#pragma HLS ARRAY_PARTITION variable=mean_next dim=0 type=complete
 
-    accumulate_variance: for (int m=0; m<M; m++){
+ accumulate_variance: for (int m=0; m<M; m++){
         read_data_vector: for(int n=0; n<N; n++){
 #pragma HLS PIPELINE
  X[n] = vectorXStrm.read();

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i'
 ================================================================
-* Date:           Wed Jul  2 09:32:16 2025
+* Date:           Wed Jul  2 10:52:08 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -247,10 +247,10 @@ ST_2 : Operation 40 [1/1] (0.00ns)   --->   "%specloopname_ln752 = specloopname 
 ST_2 : Operation 41 [1/1] (2.04ns)   --->   "%matrixTinStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %matrixTinStrm" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:754]   --->   Operation 41 'read' 'matrixTinStrm_read' <Predicate = true> <Delay = 2.04> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
 ST_2 : Operation 42 [1/1] (0.00ns)   --->   "%trunc_ln754 = trunc i64 %matrixTinStrm_read" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:754]   --->   Operation 42 'trunc' 'trunc_ln754' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 43 [1/1] (0.00ns)   --->   "%trunc_ln754_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %matrixTinStrm_read, i32 32, i32 63" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:754]   --->   Operation 43 'partselect' 'trunc_ln754_1' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 44 [1/1] (0.00ns)   --->   "%empty_36 = bitcast i32 %trunc_ln754" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:754]   --->   Operation 44 'bitcast' 'empty_36' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 45 [1/1] (0.00ns)   --->   "%empty_37 = bitcast i32 %trunc_ln754_1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:754]   --->   Operation 45 'bitcast' 'empty_37' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 46 [1/1] (0.67ns)   --->   "%store_ln754 = store i32 %empty_36, i4 %r_i_re_addr_2" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:754]   --->   Operation 46 'store' 'store_ln754' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 16> <RAM>
-ST_2 : Operation 47 [1/1] (0.67ns)   --->   "%store_ln754 = store i32 %empty_37, i4 %r_i_im_addr_2" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:754]   --->   Operation 47 'store' 'store_ln754' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 16> <RAM>
+ST_2 : Operation 44 [1/1] (0.00ns)   --->   "%empty_35 = bitcast i32 %trunc_ln754" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:754]   --->   Operation 44 'bitcast' 'empty_35' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 45 [1/1] (0.00ns)   --->   "%empty_36 = bitcast i32 %trunc_ln754_1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:754]   --->   Operation 45 'bitcast' 'empty_36' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 46 [1/1] (0.67ns)   --->   "%store_ln754 = store i32 %empty_35, i4 %r_i_re_addr_2" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:754]   --->   Operation 46 'store' 'store_ln754' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 16> <RAM>
+ST_2 : Operation 47 [1/1] (0.67ns)   --->   "%store_ln754 = store i32 %empty_36, i4 %r_i_im_addr_2" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:754]   --->   Operation 47 'store' 'store_ln754' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 16> <RAM>
 ST_2 : Operation 48 [1/1] (0.00ns)   --->   "%br_ln739 = br void %merge_header" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:739]   --->   Operation 48 'br' 'br_ln739' <Predicate = true> <Delay = 0.00>
 
 
@@ -318,8 +318,8 @@ specloopname_ln752      (specloopname     ) [ 000]
 matrixTinStrm_read      (read             ) [ 000]
 trunc_ln754             (trunc            ) [ 000]
 trunc_ln754_1           (partselect       ) [ 000]
+empty_35                (bitcast          ) [ 000]
 empty_36                (bitcast          ) [ 000]
-empty_37                (bitcast          ) [ 000]
 store_ln754             (store            ) [ 000]
 store_ln754             (store            ) [ 000]
 br_ln739                (br               ) [ 000]
@@ -962,25 +962,25 @@ ret_ln0                 (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="234" class="1004" name="empty_36_fu_234">
+<comp id="234" class="1004" name="empty_35_fu_234">
 <pin_list>
 <pin id="235" dir="0" index="0" bw="32" slack="0"/>
 <pin id="236" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="bitcast(44) " fcode="bitcast"/>
-<opset="empty_36/2 "/>
+<opset="empty_35/2 "/>
 </bind>
 </comp>
 
-<comp id="239" class="1004" name="empty_37_fu_239">
+<comp id="239" class="1004" name="empty_36_fu_239">
 <pin_list>
 <pin id="240" dir="0" index="0" bw="32" slack="0"/>
 <pin id="241" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="bitcast(44) " fcode="bitcast"/>
-<opset="empty_37/2 "/>
+<opset="empty_36/2 "/>
 </bind>
 </comp>
 
@@ -1174,8 +1174,8 @@ ret_ln0                 (ret              ) [ 000]
 		add_ln739 : 2
 		store_ln752 : 3
 	State 2
+		empty_35 : 1
 		empty_36 : 1
-		empty_37 : 1
 		store_ln754 : 2
 		store_ln754 : 2
 

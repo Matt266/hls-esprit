@@ -101,10 +101,10 @@ reg    q_i_im_we0_local;
 reg    q_i_im_ce0_local;
 reg   [3:0] q_i_im_address0_local;
 reg    r_i_re_we0_local;
-wire   [31:0] empty_36_fu_234_p1;
+wire   [31:0] empty_35_fu_234_p1;
 reg    r_i_re_ce0_local;
 reg    r_i_im_we0_local;
-wire   [31:0] empty_37_fu_239_p1;
+wire   [31:0] empty_36_fu_239_p1;
 reg    r_i_im_ce0_local;
 wire   [3:0] zext_ln748_fu_187_p1;
 wire   [3:0] add_ln748_fu_191_p2;
@@ -408,9 +408,9 @@ assign ap_loop_exit_ready = ap_condition_exit_pp0_iter0_stage0;
 
 assign ap_ready = ap_ready_sig;
 
-assign empty_36_fu_234_p1 = trunc_ln754_fu_220_p1;
+assign empty_35_fu_234_p1 = trunc_ln754_fu_220_p1;
 
-assign empty_37_fu_239_p1 = trunc_ln754_1_fu_224_p4;
+assign empty_36_fu_239_p1 = trunc_ln754_1_fu_224_p4;
 
 assign icmp_ln739_fu_181_p2 = ((ap_sig_allocacmp_c_2 == 3'd4) ? 1'b1 : 1'b0);
 
@@ -442,7 +442,7 @@ assign r_i_im_address0 = zext_ln748_1_reg_254;
 
 assign r_i_im_ce0 = r_i_im_ce0_local;
 
-assign r_i_im_d0 = empty_37_fu_239_p1;
+assign r_i_im_d0 = empty_36_fu_239_p1;
 
 assign r_i_im_we0 = r_i_im_we0_local;
 
@@ -450,7 +450,7 @@ assign r_i_re_address0 = zext_ln748_1_reg_254;
 
 assign r_i_re_ce0 = r_i_re_ce0_local;
 
-assign r_i_re_d0 = empty_36_fu_234_p1;
+assign r_i_re_d0 = empty_35_fu_234_p1;
 
 assign r_i_re_we0 = r_i_re_we0_local;
 

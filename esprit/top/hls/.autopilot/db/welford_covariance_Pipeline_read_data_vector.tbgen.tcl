@@ -15,22 +15,48 @@ set DLRegItemOffset 0
 set C_modelName {welford_covariance_Pipeline_read_data_vector}
 set C_modelType { void 0 }
 set ap_memory_interface_dict [dict create]
-dict set ap_memory_interface_dict X_re { MEM_WIDTH 32 MEM_SIZE 16 MASTER_TYPE BRAM_CTRL MEM_ADDRESS_MODE WORD_ADDRESS PACKAGE_IO port READ_LATENCY 0 }
-dict set ap_memory_interface_dict X_im { MEM_WIDTH 32 MEM_SIZE 16 MASTER_TYPE BRAM_CTRL MEM_ADDRESS_MODE WORD_ADDRESS PACKAGE_IO port READ_LATENCY 0 }
 set C_modelArgList {
+	{ mux_case_338255 float 32 regular  }
+	{ mux_case_237249 float 32 regular  }
+	{ mux_case_136243 float 32 regular  }
+	{ mux_case_035239 float 32 regular  }
+	{ mux_case_3233 float 32 regular  }
+	{ mux_case_2227 float 32 regular  }
+	{ mux_case_1221 float 32 regular  }
+	{ mux_case_0217 float 32 regular  }
 	{ vectorXStrm int 64 regular {fifo 0 volatile }  }
-	{ X_re float 32 regular {array 4 { 0 3 } 0 1 }  }
-	{ X_im float 32 regular {array 4 { 0 3 } 0 1 }  }
+	{ mux_case_338253_out float 32 regular {pointer 1}  }
+	{ mux_case_237247_out float 32 regular {pointer 1}  }
+	{ mux_case_136241_out float 32 regular {pointer 1}  }
+	{ mux_case_035237_out float 32 regular {pointer 1}  }
+	{ mux_case_3231_out float 32 regular {pointer 1}  }
+	{ mux_case_2225_out float 32 regular {pointer 1}  }
+	{ mux_case_1219_out float 32 regular {pointer 1}  }
+	{ mux_case_0215_out float 32 regular {pointer 1}  }
 }
 set hasAXIMCache 0
 set hasAXIML2Cache 0
 set AXIMCacheInstDict [dict create]
 set C_modelArgMapList {[ 
-	{ "Name" : "vectorXStrm", "interface" : "fifo", "bitwidth" : 64, "direction" : "READONLY"} , 
- 	{ "Name" : "X_re", "interface" : "memory", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
- 	{ "Name" : "X_im", "interface" : "memory", "bitwidth" : 32, "direction" : "WRITEONLY"} ]}
+	{ "Name" : "mux_case_338255", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
+ 	{ "Name" : "mux_case_237249", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
+ 	{ "Name" : "mux_case_136243", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
+ 	{ "Name" : "mux_case_035239", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
+ 	{ "Name" : "mux_case_3233", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
+ 	{ "Name" : "mux_case_2227", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
+ 	{ "Name" : "mux_case_1221", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
+ 	{ "Name" : "mux_case_0217", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
+ 	{ "Name" : "vectorXStrm", "interface" : "fifo", "bitwidth" : 64, "direction" : "READONLY"} , 
+ 	{ "Name" : "mux_case_338253_out", "interface" : "wire", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
+ 	{ "Name" : "mux_case_237247_out", "interface" : "wire", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
+ 	{ "Name" : "mux_case_136241_out", "interface" : "wire", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
+ 	{ "Name" : "mux_case_035237_out", "interface" : "wire", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
+ 	{ "Name" : "mux_case_3231_out", "interface" : "wire", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
+ 	{ "Name" : "mux_case_2225_out", "interface" : "wire", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
+ 	{ "Name" : "mux_case_1219_out", "interface" : "wire", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
+ 	{ "Name" : "mux_case_0215_out", "interface" : "wire", "bitwidth" : 32, "direction" : "WRITEONLY"} ]}
 # RTL Port declarations: 
-set portNum 17
+set portNum 33
 set portList { 
 	{ ap_clk sc_in sc_logic 1 clock -1 } 
 	{ ap_rst sc_in sc_logic 1 reset -1 active_high_sync } 
@@ -38,17 +64,33 @@ set portList {
 	{ ap_done sc_out sc_logic 1 predone -1 } 
 	{ ap_idle sc_out sc_logic 1 done -1 } 
 	{ ap_ready sc_out sc_logic 1 ready -1 } 
-	{ vectorXStrm_dout sc_in sc_lv 64 signal 0 } 
-	{ vectorXStrm_empty_n sc_in sc_logic 1 signal 0 } 
-	{ vectorXStrm_read sc_out sc_logic 1 signal 0 } 
-	{ X_re_address0 sc_out sc_lv 2 signal 1 } 
-	{ X_re_ce0 sc_out sc_logic 1 signal 1 } 
-	{ X_re_we0 sc_out sc_logic 1 signal 1 } 
-	{ X_re_d0 sc_out sc_lv 32 signal 1 } 
-	{ X_im_address0 sc_out sc_lv 2 signal 2 } 
-	{ X_im_ce0 sc_out sc_logic 1 signal 2 } 
-	{ X_im_we0 sc_out sc_logic 1 signal 2 } 
-	{ X_im_d0 sc_out sc_lv 32 signal 2 } 
+	{ vectorXStrm_dout sc_in sc_lv 64 signal 8 } 
+	{ vectorXStrm_empty_n sc_in sc_logic 1 signal 8 } 
+	{ vectorXStrm_read sc_out sc_logic 1 signal 8 } 
+	{ mux_case_338255 sc_in sc_lv 32 signal 0 } 
+	{ mux_case_237249 sc_in sc_lv 32 signal 1 } 
+	{ mux_case_136243 sc_in sc_lv 32 signal 2 } 
+	{ mux_case_035239 sc_in sc_lv 32 signal 3 } 
+	{ mux_case_3233 sc_in sc_lv 32 signal 4 } 
+	{ mux_case_2227 sc_in sc_lv 32 signal 5 } 
+	{ mux_case_1221 sc_in sc_lv 32 signal 6 } 
+	{ mux_case_0217 sc_in sc_lv 32 signal 7 } 
+	{ mux_case_338253_out sc_out sc_lv 32 signal 9 } 
+	{ mux_case_338253_out_ap_vld sc_out sc_logic 1 outvld 9 } 
+	{ mux_case_237247_out sc_out sc_lv 32 signal 10 } 
+	{ mux_case_237247_out_ap_vld sc_out sc_logic 1 outvld 10 } 
+	{ mux_case_136241_out sc_out sc_lv 32 signal 11 } 
+	{ mux_case_136241_out_ap_vld sc_out sc_logic 1 outvld 11 } 
+	{ mux_case_035237_out sc_out sc_lv 32 signal 12 } 
+	{ mux_case_035237_out_ap_vld sc_out sc_logic 1 outvld 12 } 
+	{ mux_case_3231_out sc_out sc_lv 32 signal 13 } 
+	{ mux_case_3231_out_ap_vld sc_out sc_logic 1 outvld 13 } 
+	{ mux_case_2225_out sc_out sc_lv 32 signal 14 } 
+	{ mux_case_2225_out_ap_vld sc_out sc_logic 1 outvld 14 } 
+	{ mux_case_1219_out sc_out sc_lv 32 signal 15 } 
+	{ mux_case_1219_out_ap_vld sc_out sc_logic 1 outvld 15 } 
+	{ mux_case_0215_out sc_out sc_lv 32 signal 16 } 
+	{ mux_case_0215_out_ap_vld sc_out sc_logic 1 outvld 16 } 
 }
 set NewPortList {[ 
 	{ "name": "ap_clk", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "clock", "bundle":{"name": "ap_clk", "role": "default" }} , 
@@ -60,14 +102,30 @@ set NewPortList {[
  	{ "name": "vectorXStrm_dout", "direction": "in", "datatype": "sc_lv", "bitwidth":64, "type": "signal", "bundle":{"name": "vectorXStrm", "role": "dout" }} , 
  	{ "name": "vectorXStrm_empty_n", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "vectorXStrm", "role": "empty_n" }} , 
  	{ "name": "vectorXStrm_read", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "vectorXStrm", "role": "read" }} , 
- 	{ "name": "X_re_address0", "direction": "out", "datatype": "sc_lv", "bitwidth":2, "type": "signal", "bundle":{"name": "X_re", "role": "address0" }} , 
- 	{ "name": "X_re_ce0", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "X_re", "role": "ce0" }} , 
- 	{ "name": "X_re_we0", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "X_re", "role": "we0" }} , 
- 	{ "name": "X_re_d0", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "X_re", "role": "d0" }} , 
- 	{ "name": "X_im_address0", "direction": "out", "datatype": "sc_lv", "bitwidth":2, "type": "signal", "bundle":{"name": "X_im", "role": "address0" }} , 
- 	{ "name": "X_im_ce0", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "X_im", "role": "ce0" }} , 
- 	{ "name": "X_im_we0", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "X_im", "role": "we0" }} , 
- 	{ "name": "X_im_d0", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "X_im", "role": "d0" }}  ]}
+ 	{ "name": "mux_case_338255", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_338255", "role": "default" }} , 
+ 	{ "name": "mux_case_237249", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_237249", "role": "default" }} , 
+ 	{ "name": "mux_case_136243", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_136243", "role": "default" }} , 
+ 	{ "name": "mux_case_035239", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_035239", "role": "default" }} , 
+ 	{ "name": "mux_case_3233", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_3233", "role": "default" }} , 
+ 	{ "name": "mux_case_2227", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_2227", "role": "default" }} , 
+ 	{ "name": "mux_case_1221", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_1221", "role": "default" }} , 
+ 	{ "name": "mux_case_0217", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_0217", "role": "default" }} , 
+ 	{ "name": "mux_case_338253_out", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_338253_out", "role": "default" }} , 
+ 	{ "name": "mux_case_338253_out_ap_vld", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "outvld", "bundle":{"name": "mux_case_338253_out", "role": "ap_vld" }} , 
+ 	{ "name": "mux_case_237247_out", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_237247_out", "role": "default" }} , 
+ 	{ "name": "mux_case_237247_out_ap_vld", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "outvld", "bundle":{"name": "mux_case_237247_out", "role": "ap_vld" }} , 
+ 	{ "name": "mux_case_136241_out", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_136241_out", "role": "default" }} , 
+ 	{ "name": "mux_case_136241_out_ap_vld", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "outvld", "bundle":{"name": "mux_case_136241_out", "role": "ap_vld" }} , 
+ 	{ "name": "mux_case_035237_out", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_035237_out", "role": "default" }} , 
+ 	{ "name": "mux_case_035237_out_ap_vld", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "outvld", "bundle":{"name": "mux_case_035237_out", "role": "ap_vld" }} , 
+ 	{ "name": "mux_case_3231_out", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_3231_out", "role": "default" }} , 
+ 	{ "name": "mux_case_3231_out_ap_vld", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "outvld", "bundle":{"name": "mux_case_3231_out", "role": "ap_vld" }} , 
+ 	{ "name": "mux_case_2225_out", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_2225_out", "role": "default" }} , 
+ 	{ "name": "mux_case_2225_out_ap_vld", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "outvld", "bundle":{"name": "mux_case_2225_out", "role": "ap_vld" }} , 
+ 	{ "name": "mux_case_1219_out", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_1219_out", "role": "default" }} , 
+ 	{ "name": "mux_case_1219_out_ap_vld", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "outvld", "bundle":{"name": "mux_case_1219_out", "role": "ap_vld" }} , 
+ 	{ "name": "mux_case_0215_out", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_0215_out", "role": "default" }} , 
+ 	{ "name": "mux_case_0215_out_ap_vld", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "outvld", "bundle":{"name": "mux_case_0215_out", "role": "ap_vld" }}  ]}
 
 set RtlHierarchyInfo {[
 	{"ID" : "0", "Level" : "0", "Path" : "`AUTOTB_DUT_INST", "Parent" : "", "Child" : ["1"],
@@ -85,11 +143,25 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
+			{"Name" : "mux_case_338255", "Type" : "None", "Direction" : "I"},
+			{"Name" : "mux_case_237249", "Type" : "None", "Direction" : "I"},
+			{"Name" : "mux_case_136243", "Type" : "None", "Direction" : "I"},
+			{"Name" : "mux_case_035239", "Type" : "None", "Direction" : "I"},
+			{"Name" : "mux_case_3233", "Type" : "None", "Direction" : "I"},
+			{"Name" : "mux_case_2227", "Type" : "None", "Direction" : "I"},
+			{"Name" : "mux_case_1221", "Type" : "None", "Direction" : "I"},
+			{"Name" : "mux_case_0217", "Type" : "None", "Direction" : "I"},
 			{"Name" : "vectorXStrm", "Type" : "Fifo", "Direction" : "I",
 				"BlockSignal" : [
 					{"Name" : "vectorXStrm_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "X_re", "Type" : "Memory", "Direction" : "O"},
-			{"Name" : "X_im", "Type" : "Memory", "Direction" : "O"}],
+			{"Name" : "mux_case_338253_out", "Type" : "Vld", "Direction" : "O"},
+			{"Name" : "mux_case_237247_out", "Type" : "Vld", "Direction" : "O"},
+			{"Name" : "mux_case_136241_out", "Type" : "Vld", "Direction" : "O"},
+			{"Name" : "mux_case_035237_out", "Type" : "Vld", "Direction" : "O"},
+			{"Name" : "mux_case_3231_out", "Type" : "Vld", "Direction" : "O"},
+			{"Name" : "mux_case_2225_out", "Type" : "Vld", "Direction" : "O"},
+			{"Name" : "mux_case_1219_out", "Type" : "Vld", "Direction" : "O"},
+			{"Name" : "mux_case_0215_out", "Type" : "Vld", "Direction" : "O"}],
 		"Loop" : [
 			{"Name" : "read_data_vector", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
@@ -98,9 +170,23 @@ set RtlHierarchyInfo {[
 
 set ArgLastReadFirstWriteLatency {
 	welford_covariance_Pipeline_read_data_vector {
+		mux_case_338255 {Type I LastRead 0 FirstWrite -1}
+		mux_case_237249 {Type I LastRead 0 FirstWrite -1}
+		mux_case_136243 {Type I LastRead 0 FirstWrite -1}
+		mux_case_035239 {Type I LastRead 0 FirstWrite -1}
+		mux_case_3233 {Type I LastRead 0 FirstWrite -1}
+		mux_case_2227 {Type I LastRead 0 FirstWrite -1}
+		mux_case_1221 {Type I LastRead 0 FirstWrite -1}
+		mux_case_0217 {Type I LastRead 0 FirstWrite -1}
 		vectorXStrm {Type I LastRead 1 FirstWrite -1}
-		X_re {Type O LastRead -1 FirstWrite 1}
-		X_im {Type O LastRead -1 FirstWrite 1}}}
+		mux_case_338253_out {Type O LastRead -1 FirstWrite 0}
+		mux_case_237247_out {Type O LastRead -1 FirstWrite 0}
+		mux_case_136241_out {Type O LastRead -1 FirstWrite 0}
+		mux_case_035237_out {Type O LastRead -1 FirstWrite 0}
+		mux_case_3231_out {Type O LastRead -1 FirstWrite 0}
+		mux_case_2225_out {Type O LastRead -1 FirstWrite 0}
+		mux_case_1219_out {Type O LastRead -1 FirstWrite 0}
+		mux_case_0215_out {Type O LastRead -1 FirstWrite 0}}}
 
 set hasDtUnsupportedChannel 0
 
@@ -114,7 +200,21 @@ set PipelineEnableSignalInfo {[
 ]}
 
 set Spec2ImplPortList { 
+	mux_case_338255 { ap_none {  { mux_case_338255 in_data 0 32 } } }
+	mux_case_237249 { ap_none {  { mux_case_237249 in_data 0 32 } } }
+	mux_case_136243 { ap_none {  { mux_case_136243 in_data 0 32 } } }
+	mux_case_035239 { ap_none {  { mux_case_035239 in_data 0 32 } } }
+	mux_case_3233 { ap_none {  { mux_case_3233 in_data 0 32 } } }
+	mux_case_2227 { ap_none {  { mux_case_2227 in_data 0 32 } } }
+	mux_case_1221 { ap_none {  { mux_case_1221 in_data 0 32 } } }
+	mux_case_0217 { ap_none {  { mux_case_0217 in_data 0 32 } } }
 	vectorXStrm { ap_fifo {  { vectorXStrm_dout fifo_data_in 0 64 }  { vectorXStrm_empty_n fifo_status 0 1 }  { vectorXStrm_read fifo_port_we 1 1 } } }
-	X_re { ap_memory {  { X_re_address0 mem_address 1 2 }  { X_re_ce0 mem_ce 1 1 }  { X_re_we0 mem_we 1 1 }  { X_re_d0 mem_din 1 32 } } }
-	X_im { ap_memory {  { X_im_address0 mem_address 1 2 }  { X_im_ce0 mem_ce 1 1 }  { X_im_we0 mem_we 1 1 }  { X_im_d0 mem_din 1 32 } } }
+	mux_case_338253_out { ap_vld {  { mux_case_338253_out out_data 1 32 }  { mux_case_338253_out_ap_vld out_vld 1 1 } } }
+	mux_case_237247_out { ap_vld {  { mux_case_237247_out out_data 1 32 }  { mux_case_237247_out_ap_vld out_vld 1 1 } } }
+	mux_case_136241_out { ap_vld {  { mux_case_136241_out out_data 1 32 }  { mux_case_136241_out_ap_vld out_vld 1 1 } } }
+	mux_case_035237_out { ap_vld {  { mux_case_035237_out out_data 1 32 }  { mux_case_035237_out_ap_vld out_vld 1 1 } } }
+	mux_case_3231_out { ap_vld {  { mux_case_3231_out out_data 1 32 }  { mux_case_3231_out_ap_vld out_vld 1 1 } } }
+	mux_case_2225_out { ap_vld {  { mux_case_2225_out out_data 1 32 }  { mux_case_2225_out_ap_vld out_vld 1 1 } } }
+	mux_case_1219_out { ap_vld {  { mux_case_1219_out out_data 1 32 }  { mux_case_1219_out_ap_vld out_vld 1 1 } } }
+	mux_case_0215_out { ap_vld {  { mux_case_0215_out out_data 1 32 }  { mux_case_0215_out_ap_vld out_vld 1 1 } } }
 }

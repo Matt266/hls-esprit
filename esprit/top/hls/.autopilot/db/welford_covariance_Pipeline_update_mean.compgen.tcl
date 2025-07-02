@@ -7,81 +7,245 @@ if {${::AESL::PGuard_autoexp_gen}} {
     AESL_LIB_XILADAPTER::native_axis_begin
 }
 
-# XIL_BRAM:
+# Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
-if {[info proc ::AESL_LIB_XILADAPTER::xil_bram_gen] == "::AESL_LIB_XILADAPTER::xil_bram_gen"} {
-eval "::AESL_LIB_XILADAPTER::xil_bram_gen { \
-    id 50 \
-    name mean_next_re \
-    reset_level 1 \
-    sync_rst true \
+eval "cg_default_interface_gen_dc { \
+    id 152 \
+    name mux_case_071328_reload \
+    type other \
     dir I \
-    corename mean_next_re \
-    op interface \
-    ports { mean_next_re_address0 { O 2 vector } mean_next_re_ce0 { O 1 bit } mean_next_re_q0 { I 32 vector } } \
-} "
-} else {
-puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'mean_next_re'"
-}
-}
-
-
-# XIL_BRAM:
-if {${::AESL::PGuard_autoexp_gen}} {
-if {[info proc ::AESL_LIB_XILADAPTER::xil_bram_gen] == "::AESL_LIB_XILADAPTER::xil_bram_gen"} {
-eval "::AESL_LIB_XILADAPTER::xil_bram_gen { \
-    id 51 \
-    name mean_next_im \
     reset_level 1 \
     sync_rst true \
+    corename dc_mux_case_071328_reload \
+    op interface \
+    ports { mux_case_071328_reload { I 32 vector } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 153 \
+    name mux_case_172333_reload \
+    type other \
     dir I \
-    corename mean_next_im \
-    op interface \
-    ports { mean_next_im_address0 { O 2 vector } mean_next_im_ce0 { O 1 bit } mean_next_im_q0 { I 32 vector } } \
-} "
-} else {
-puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'mean_next_im'"
-}
-}
-
-
-# XIL_BRAM:
-if {${::AESL::PGuard_autoexp_gen}} {
-if {[info proc ::AESL_LIB_XILADAPTER::xil_bram_gen] == "::AESL_LIB_XILADAPTER::xil_bram_gen"} {
-eval "::AESL_LIB_XILADAPTER::xil_bram_gen { \
-    id 52 \
-    name mean_re \
     reset_level 1 \
     sync_rst true \
-    dir O \
-    corename mean_re \
+    corename dc_mux_case_172333_reload \
     op interface \
-    ports { mean_re_address0 { O 2 vector } mean_re_ce0 { O 1 bit } mean_re_we0 { O 1 bit } mean_re_d0 { O 32 vector } } \
+    ports { mux_case_172333_reload { I 32 vector } } \
 } "
-} else {
-puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'mean_re'"
-}
 }
 
-
-# XIL_BRAM:
+# Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
-if {[info proc ::AESL_LIB_XILADAPTER::xil_bram_gen] == "::AESL_LIB_XILADAPTER::xil_bram_gen"} {
-eval "::AESL_LIB_XILADAPTER::xil_bram_gen { \
-    id 53 \
-    name mean_im \
+eval "cg_default_interface_gen_dc { \
+    id 154 \
+    name mux_case_273340_reload \
+    type other \
+    dir I \
     reset_level 1 \
     sync_rst true \
-    dir O \
-    corename mean_im \
+    corename dc_mux_case_273340_reload \
     op interface \
-    ports { mean_im_address0 { O 2 vector } mean_im_ce0 { O 1 bit } mean_im_we0 { O 1 bit } mean_im_d0 { O 32 vector } } \
+    ports { mux_case_273340_reload { I 32 vector } } \
 } "
-} else {
-puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'mean_im'"
-}
 }
 
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 155 \
+    name mux_case_374347_reload \
+    type other \
+    dir I \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_374347_reload \
+    op interface \
+    ports { mux_case_374347_reload { I 32 vector } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 156 \
+    name mux_case_075354_reload \
+    type other \
+    dir I \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_075354_reload \
+    op interface \
+    ports { mux_case_075354_reload { I 32 vector } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 157 \
+    name mux_case_176359_reload \
+    type other \
+    dir I \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_176359_reload \
+    op interface \
+    ports { mux_case_176359_reload { I 32 vector } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 158 \
+    name mux_case_277366_reload \
+    type other \
+    dir I \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_277366_reload \
+    op interface \
+    ports { mux_case_277366_reload { I 32 vector } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 159 \
+    name mux_case_378373_reload \
+    type other \
+    dir I \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_378373_reload \
+    op interface \
+    ports { mux_case_378373_reload { I 32 vector } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 160 \
+    name mux_case_346298_out \
+    type other \
+    dir O \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_346298_out \
+    op interface \
+    ports { mux_case_346298_out { O 32 vector } mux_case_346298_out_ap_vld { O 1 bit } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 161 \
+    name mux_case_245292_out \
+    type other \
+    dir O \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_245292_out \
+    op interface \
+    ports { mux_case_245292_out { O 32 vector } mux_case_245292_out_ap_vld { O 1 bit } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 162 \
+    name mux_case_144286_out \
+    type other \
+    dir O \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_144286_out \
+    op interface \
+    ports { mux_case_144286_out { O 32 vector } mux_case_144286_out_ap_vld { O 1 bit } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 163 \
+    name mux_case_043282_out \
+    type other \
+    dir O \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_043282_out \
+    op interface \
+    ports { mux_case_043282_out { O 32 vector } mux_case_043282_out_ap_vld { O 1 bit } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 164 \
+    name mux_case_342276_out \
+    type other \
+    dir O \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_342276_out \
+    op interface \
+    ports { mux_case_342276_out { O 32 vector } mux_case_342276_out_ap_vld { O 1 bit } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 165 \
+    name mux_case_241270_out \
+    type other \
+    dir O \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_241270_out \
+    op interface \
+    ports { mux_case_241270_out { O 32 vector } mux_case_241270_out_ap_vld { O 1 bit } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 166 \
+    name mux_case_140264_out \
+    type other \
+    dir O \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_140264_out \
+    op interface \
+    ports { mux_case_140264_out { O 32 vector } mux_case_140264_out_ap_vld { O 1 bit } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 167 \
+    name mux_case_039260_out \
+    type other \
+    dir O \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_039260_out \
+    op interface \
+    ports { mux_case_039260_out { O 32 vector } mux_case_039260_out_ap_vld { O 1 bit } } \
+} "
+}
 
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {

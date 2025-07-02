@@ -196,10 +196,10 @@ entry:5 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %ma
 
 <Node id="14" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="32" op_6_bw="32" op_7_bw="64" op_8_bw="64">
 <![CDATA[
-entry:7 %empty_52 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixRStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixRStrm, i64 %matrixRStrm
+entry:7 %empty_51 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixRStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixRStrm, i64 %matrixRStrm
 
 ]]></Node>
-<StgValue><ssdm name="empty_52"/></StgValue>
+<StgValue><ssdm name="empty_51"/></StgValue>
 </operation>
 
 <operation id="16" st_id="4" stage="1" lat="1">
@@ -467,23 +467,23 @@ entry:11 %ret_ln53 = ret
 </dataflow>
 <dataflow id="137" from="StgValue_58" to="specinterface_ln0" fromId="58" toId="14">
 </dataflow>
-<dataflow id="138" from="_ssdm_op_SpecChannel" to="empty_52" fromId="104" toId="15">
+<dataflow id="138" from="_ssdm_op_SpecChannel" to="empty_51" fromId="104" toId="15">
 </dataflow>
-<dataflow id="140" from="matrixRStrm_str" to="empty_52" fromId="139" toId="15">
+<dataflow id="140" from="matrixRStrm_str" to="empty_51" fromId="139" toId="15">
 </dataflow>
-<dataflow id="141" from="StgValue_108" to="empty_52" fromId="108" toId="15">
+<dataflow id="141" from="StgValue_108" to="empty_51" fromId="108" toId="15">
 </dataflow>
-<dataflow id="142" from="p_str" to="empty_52" fromId="110" toId="15">
+<dataflow id="142" from="p_str" to="empty_51" fromId="110" toId="15">
 </dataflow>
-<dataflow id="143" from="p_str" to="empty_52" fromId="110" toId="15">
+<dataflow id="143" from="p_str" to="empty_51" fromId="110" toId="15">
 </dataflow>
-<dataflow id="144" from="StgValue_113" to="empty_52" fromId="113" toId="15">
+<dataflow id="144" from="StgValue_113" to="empty_51" fromId="113" toId="15">
 </dataflow>
-<dataflow id="145" from="StgValue_113" to="empty_52" fromId="113" toId="15">
+<dataflow id="145" from="StgValue_113" to="empty_51" fromId="113" toId="15">
 </dataflow>
-<dataflow id="146" from="matrixRStrm" to="empty_52" fromId="6" toId="15">
+<dataflow id="146" from="matrixRStrm" to="empty_51" fromId="6" toId="15">
 </dataflow>
-<dataflow id="147" from="matrixRStrm" to="empty_52" fromId="6" toId="15">
+<dataflow id="147" from="matrixRStrm" to="empty_51" fromId="6" toId="15">
 </dataflow>
 <dataflow id="148" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="62" toId="16">
 </dataflow>

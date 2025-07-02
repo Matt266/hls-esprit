@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_Pipeline_update_mean'
 ================================================================
-* Date:           Wed Jul  2 09:32:13 2025
+* Date:           Wed Jul  2 10:52:06 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -41,7 +41,7 @@
         |               |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
         |   Loop Name   |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
         +---------------+---------+---------+----------+-----------+-----------+------+----------+
-        |- update_mean  |        4|        4|         2|          1|          1|     4|       yes|
+        |- update_mean  |        4|        4|         1|          1|          1|     4|       yes|
         +---------------+---------+---------+----------+-----------+-----------+------+----------+
 
 
@@ -54,14 +54,14 @@
 |       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
 +-----------------+---------+------+--------+--------+-----+
 |DSP              |        -|     -|       -|       -|    -|
-|Expression       |        -|     -|       0|      24|    -|
+|Expression       |        -|     -|       0|      22|    -|
 |FIFO             |        -|     -|       -|       -|    -|
-|Instance         |        -|     -|       -|       -|    -|
+|Instance         |        -|     -|       0|      40|    -|
 |Memory           |        -|     -|       -|       -|    -|
-|Multiplexer      |        -|     -|       0|      36|    -|
-|Register         |        -|     -|       9|       -|    -|
+|Multiplexer      |        -|     -|       0|      27|    -|
+|Register         |        -|     -|       5|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|     0|       9|      60|    0|
+|Total            |        0|     0|       5|      89|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
@@ -70,7 +70,14 @@
 
 + Detail: 
     * Instance: 
-    N/A
+    +---------------------------+----------------------+---------+----+---+----+-----+
+    |          Instance         |        Module        | BRAM_18K| DSP| FF| LUT| URAM|
+    +---------------------------+----------------------+---------+----+---+----+-----+
+    |sparsemux_9_2_32_1_1_U150  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
+    |sparsemux_9_2_32_1_1_U151  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
+    +---------------------------+----------------------+---------+----+---+----+-----+
+    |Total                      |                      |        0|   0|  0|  40|    0|
+    +---------------------------+----------------------+---------+----+---+----+-----+
 
     * DSP: 
     N/A
@@ -85,37 +92,33 @@
     +---------------------+----------+----+---+----+------------+------------+
     |    Variable Name    | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
     +---------------------+----------+----+---+----+------------+------------+
-    |add_ln29_fu_106_p2   |         +|   0|  0|  10|           3|           1|
-    |icmp_ln29_fu_100_p2  |      icmp|   0|  0|  12|           3|           4|
-    |ap_enable_pp0        |       xor|   0|  0|   2|           1|           2|
+    |add_ln33_fu_136_p2   |         +|   0|  0|  10|           3|           1|
+    |icmp_ln33_fu_130_p2  |      icmp|   0|  0|  12|           3|           4|
     +---------------------+----------+----+---+----+------------+------------+
-    |Total                |          |   0|  0|  24|           7|           7|
+    |Total                |          |   0|  0|  22|           6|           5|
     +---------------------+----------+----+---+----+------------+------------+
 
     * Multiplexer: 
-    +-------------------------+----+-----------+-----+-----------+
-    |           Name          | LUT| Input Size| Bits| Total Bits|
-    +-------------------------+----+-----------+-----+-----------+
-    |ap_done_int              |   9|          2|    1|          2|
-    |ap_enable_reg_pp0_iter1  |   9|          2|    1|          2|
-    |ap_sig_allocacmp_n_1     |   9|          2|    3|          6|
-    |n_fu_34                  |   9|          2|    3|          6|
-    +-------------------------+----+-----------+-----+-----------+
-    |Total                    |  36|          8|    8|         16|
-    +-------------------------+----+-----------+-----+-----------+
+    +----------------------+----+-----------+-----+-----------+
+    |         Name         | LUT| Input Size| Bits| Total Bits|
+    +----------------------+----+-----------+-----+-----------+
+    |ap_done_int           |   9|          2|    1|          2|
+    |ap_sig_allocacmp_n_1  |   9|          2|    3|          6|
+    |n_fu_70               |   9|          2|    3|          6|
+    +----------------------+----+-----------+-----+-----------+
+    |Total                 |  27|          6|    7|         14|
+    +----------------------+----+-----------+-----+-----------+
 
     * Register: 
-    +-------------------------+---+----+-----+-----------+
-    |           Name          | FF| LUT| Bits| Const Bits|
-    +-------------------------+---+----+-----+-----------+
-    |ap_CS_fsm                |  1|   0|    1|          0|
-    |ap_done_reg              |  1|   0|    1|          0|
-    |ap_enable_reg_pp0_iter1  |  1|   0|    1|          0|
-    |n_fu_34                  |  3|   0|    3|          0|
-    |zext_ln29_reg_133        |  3|   0|   64|         61|
-    +-------------------------+---+----+-----+-----------+
-    |Total                    |  9|   0|   70|         61|
-    +-------------------------+---+----+-----+-----------+
+    +-------------+---+----+-----+-----------+
+    |     Name    | FF| LUT| Bits| Const Bits|
+    +-------------+---+----+-----+-----------+
+    |ap_CS_fsm    |  1|   0|    1|          0|
+    |ap_done_reg  |  1|   0|    1|          0|
+    |n_fu_70      |  3|   0|    3|          0|
+    +-------------+---+----+-----+-----------+
+    |Total        |  5|   0|    5|          0|
+    +-------------+---+----+-----+-----------+
 
 
 
@@ -123,28 +126,38 @@
 == Interface
 ================================================================
 * Summary: 
-+-----------------------+-----+-----+------------+-----------------------------------------+--------------+
-|       RTL Ports       | Dir | Bits|  Protocol  |              Source Object              |    C Type    |
-+-----------------------+-----+-----+------------+-----------------------------------------+--------------+
-|ap_clk                 |   in|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_update_mean|  return value|
-|ap_rst                 |   in|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_update_mean|  return value|
-|ap_start               |   in|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_update_mean|  return value|
-|ap_done                |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_update_mean|  return value|
-|ap_idle                |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_update_mean|  return value|
-|ap_ready               |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_update_mean|  return value|
-|mean_next_re_address0  |  out|    2|   ap_memory|                             mean_next_re|         array|
-|mean_next_re_ce0       |  out|    1|   ap_memory|                             mean_next_re|         array|
-|mean_next_re_q0        |   in|   32|   ap_memory|                             mean_next_re|         array|
-|mean_next_im_address0  |  out|    2|   ap_memory|                             mean_next_im|         array|
-|mean_next_im_ce0       |  out|    1|   ap_memory|                             mean_next_im|         array|
-|mean_next_im_q0        |   in|   32|   ap_memory|                             mean_next_im|         array|
-|mean_re_address0       |  out|    2|   ap_memory|                                  mean_re|         array|
-|mean_re_ce0            |  out|    1|   ap_memory|                                  mean_re|         array|
-|mean_re_we0            |  out|    1|   ap_memory|                                  mean_re|         array|
-|mean_re_d0             |  out|   32|   ap_memory|                                  mean_re|         array|
-|mean_im_address0       |  out|    2|   ap_memory|                                  mean_im|         array|
-|mean_im_ce0            |  out|    1|   ap_memory|                                  mean_im|         array|
-|mean_im_we0            |  out|    1|   ap_memory|                                  mean_im|         array|
-|mean_im_d0             |  out|   32|   ap_memory|                                  mean_im|         array|
-+-----------------------+-----+-----+------------+-----------------------------------------+--------------+
++----------------------------+-----+-----+------------+-----------------------------------------+--------------+
+|          RTL Ports         | Dir | Bits|  Protocol  |              Source Object              |    C Type    |
++----------------------------+-----+-----+------------+-----------------------------------------+--------------+
+|ap_clk                      |   in|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_update_mean|  return value|
+|ap_rst                      |   in|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_update_mean|  return value|
+|ap_start                    |   in|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_update_mean|  return value|
+|ap_done                     |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_update_mean|  return value|
+|ap_idle                     |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_update_mean|  return value|
+|ap_ready                    |  out|    1|  ap_ctrl_hs|  welford_covariance_Pipeline_update_mean|  return value|
+|mux_case_071328_reload      |   in|   32|     ap_none|                   mux_case_071328_reload|        scalar|
+|mux_case_172333_reload      |   in|   32|     ap_none|                   mux_case_172333_reload|        scalar|
+|mux_case_273340_reload      |   in|   32|     ap_none|                   mux_case_273340_reload|        scalar|
+|mux_case_374347_reload      |   in|   32|     ap_none|                   mux_case_374347_reload|        scalar|
+|mux_case_075354_reload      |   in|   32|     ap_none|                   mux_case_075354_reload|        scalar|
+|mux_case_176359_reload      |   in|   32|     ap_none|                   mux_case_176359_reload|        scalar|
+|mux_case_277366_reload      |   in|   32|     ap_none|                   mux_case_277366_reload|        scalar|
+|mux_case_378373_reload      |   in|   32|     ap_none|                   mux_case_378373_reload|        scalar|
+|mux_case_346298_out         |  out|   32|      ap_vld|                      mux_case_346298_out|       pointer|
+|mux_case_346298_out_ap_vld  |  out|    1|      ap_vld|                      mux_case_346298_out|       pointer|
+|mux_case_245292_out         |  out|   32|      ap_vld|                      mux_case_245292_out|       pointer|
+|mux_case_245292_out_ap_vld  |  out|    1|      ap_vld|                      mux_case_245292_out|       pointer|
+|mux_case_144286_out         |  out|   32|      ap_vld|                      mux_case_144286_out|       pointer|
+|mux_case_144286_out_ap_vld  |  out|    1|      ap_vld|                      mux_case_144286_out|       pointer|
+|mux_case_043282_out         |  out|   32|      ap_vld|                      mux_case_043282_out|       pointer|
+|mux_case_043282_out_ap_vld  |  out|    1|      ap_vld|                      mux_case_043282_out|       pointer|
+|mux_case_342276_out         |  out|   32|      ap_vld|                      mux_case_342276_out|       pointer|
+|mux_case_342276_out_ap_vld  |  out|    1|      ap_vld|                      mux_case_342276_out|       pointer|
+|mux_case_241270_out         |  out|   32|      ap_vld|                      mux_case_241270_out|       pointer|
+|mux_case_241270_out_ap_vld  |  out|    1|      ap_vld|                      mux_case_241270_out|       pointer|
+|mux_case_140264_out         |  out|   32|      ap_vld|                      mux_case_140264_out|       pointer|
+|mux_case_140264_out_ap_vld  |  out|    1|      ap_vld|                      mux_case_140264_out|       pointer|
+|mux_case_039260_out         |  out|   32|      ap_vld|                      mux_case_039260_out|       pointer|
+|mux_case_039260_out_ap_vld  |  out|    1|      ap_vld|                      mux_case_039260_out|       pointer|
++----------------------------+-----+-----+------------+-----------------------------------------+--------------+
 

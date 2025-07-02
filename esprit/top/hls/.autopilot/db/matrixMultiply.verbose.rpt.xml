@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'matrixMultiply'" level="0">
-<item name = "Date">Wed Jul  2 09:32:28 2025
+<item name = "Date">Wed Jul  2 10:52:14 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -77,24 +77,24 @@
 </item>
 <item name = "Memory"><table name="" hasTotal="1">
 <keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+<column name="A_re_U">matrixMultiply_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="A_re_1_U">matrixMultiply_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="A_re_2_U">matrixMultiply_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="A_re_3_U">matrixMultiply_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="A_im_U">matrixMultiply_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="A_im_1_U">matrixMultiply_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="A_im_2_U">matrixMultiply_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="A_im_3_U">matrixMultiply_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="B_re_U">matrixMultiply_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="B_re_1_U">matrixMultiply_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="B_re_2_U">matrixMultiply_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="B_re_3_U">matrixMultiply_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="B_im_U">matrixMultiply_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="B_im_1_U">matrixMultiply_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="B_im_2_U">matrixMultiply_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="B_im_3_U">matrixMultiply_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
 <column name="C_re_U">matrixMultiply_C_re_RAM_AUTO_1R1W, 0, 32, 8, 0, 16, 32, 1, 512</column>
 <column name="C_im_U">matrixMultiply_C_re_RAM_AUTO_1R1W, 0, 32, 8, 0, 16, 32, 1, 512</column>
-<column name="A_re_U">welford_covariance_mean_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="A_re_1_U">welford_covariance_mean_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="A_re_2_U">welford_covariance_mean_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="A_re_3_U">welford_covariance_mean_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="A_im_U">welford_covariance_mean_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="A_im_1_U">welford_covariance_mean_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="A_im_2_U">welford_covariance_mean_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="A_im_3_U">welford_covariance_mean_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="B_re_U">welford_covariance_mean_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="B_re_1_U">welford_covariance_mean_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="B_re_2_U">welford_covariance_mean_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="B_re_3_U">welford_covariance_mean_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="B_im_U">welford_covariance_mean_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="B_im_1_U">welford_covariance_mean_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="B_im_2_U">welford_covariance_mean_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="B_im_3_U">welford_covariance_mean_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
 </table>
 </item>
 <item name = "FIFO"><table name="" hasTotal="1">

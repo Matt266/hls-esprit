@@ -92,10 +92,10 @@ attribute shreg_extract : string;
     signal q_i_im_ce0_local : STD_LOGIC;
     signal q_i_im_address0_local : STD_LOGIC_VECTOR (3 downto 0);
     signal r_i_re_we0_local : STD_LOGIC;
-    signal empty_36_fu_234_p1 : STD_LOGIC_VECTOR (31 downto 0);
+    signal empty_35_fu_234_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal r_i_re_ce0_local : STD_LOGIC;
     signal r_i_im_we0_local : STD_LOGIC;
-    signal empty_37_fu_239_p1 : STD_LOGIC_VECTOR (31 downto 0);
+    signal empty_36_fu_239_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal r_i_im_ce0_local : STD_LOGIC;
     signal zext_ln748_fu_187_p1 : STD_LOGIC_VECTOR (3 downto 0);
     signal add_ln748_fu_191_p2 : STD_LOGIC_VECTOR (3 downto 0);
@@ -319,8 +319,8 @@ begin
         end if; 
     end process;
 
-    empty_36_fu_234_p1 <= trunc_ln754_fu_220_p1;
-    empty_37_fu_239_p1 <= trunc_ln754_1_fu_224_p4;
+    empty_35_fu_234_p1 <= trunc_ln754_fu_220_p1;
+    empty_36_fu_239_p1 <= trunc_ln754_1_fu_224_p4;
     icmp_ln739_fu_181_p2 <= "1" when (ap_sig_allocacmp_c_2 = ap_const_lv3_4) else "0";
     icmp_ln745_fu_203_p2 <= "1" when (r_cast_fu_169_p1 = ap_sig_allocacmp_c_2) else "0";
 
@@ -454,7 +454,7 @@ begin
         end if; 
     end process;
 
-    r_i_im_d0 <= empty_37_fu_239_p1;
+    r_i_im_d0 <= empty_36_fu_239_p1;
     r_i_im_we0 <= r_i_im_we0_local;
 
     r_i_im_we0_local_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, ap_block_pp0_stage0_11001)
@@ -478,7 +478,7 @@ begin
         end if; 
     end process;
 
-    r_i_re_d0 <= empty_36_fu_234_p1;
+    r_i_re_d0 <= empty_35_fu_234_p1;
     r_i_re_we0 <= r_i_re_we0_local;
 
     r_i_re_we0_local_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, ap_block_pp0_stage0_11001)

@@ -95,11 +95,11 @@ qrf_require_extra_pass_complex:;
 }
 
 template <class T>
-bool is_zero(T a) {
+inline bool is_zero(T a) {
     return a == 0;
 }
 template <>
-bool is_zero<float>(float a) {
+inline bool is_zero<float>(float a) {
     union single_cast v;
     union single_cast zero_p;
     union single_cast zero_n;
@@ -109,7 +109,7 @@ bool is_zero<float>(float a) {
     return (v.i == zero_p.i || v.i == zero_n.i);
 }
 template <>
-bool is_zero<double>(double a) {
+inline bool is_zero<double>(double a) {
     union double_cast v;
     union double_cast zero_p;
     union double_cast zero_n;

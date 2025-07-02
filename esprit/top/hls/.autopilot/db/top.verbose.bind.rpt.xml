@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'top'" level="0">
-<item name = "Date">Wed Jul  2 09:32:08 2025
+<item name = "Date">Wed Jul  2 10:52:04 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -24,14 +24,14 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">40552, 82852, 1.622 ms, 3.314 ms, 40541, 82841, dataflow</column>
+<column name="">40545, 82845, 1.622 ms, 3.314 ms, 40541, 82841, dataflow</column>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="grp_welford_covariance_fu_68">welford_covariance, 28057, 28057, 1.122 ms, 1.122 ms, 28057, 28057, no</column>
+<column name="grp_welford_covariance_fu_68">welford_covariance, 23023, 23023, 0.921 ms, 0.921 ms, 23023, 23023, no</column>
 <column name="grp_qr_iteration_fu_75">qr_iteration, 40540, 82840, 1.622 ms, 3.314 ms, 40540, 82840, no</column>
 </table>
 </item>

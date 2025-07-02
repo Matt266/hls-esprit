@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'welford_covariance_Pipeline_read_data_vector'" level="0">
-<item name = "Date">Wed Jul  2 09:31:51 2025
+<item name = "Date">Wed Jul  2 10:51:53 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">40.00 ns, 2.313 ns, 10.80 ns</column>
+<column name="ap_clk">40.00 ns, 2.063 ns, 10.80 ns</column>
 </table>
 </item>
 </section>

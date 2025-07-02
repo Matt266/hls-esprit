@@ -20,8 +20,8 @@ obj/qr_iteration.o: ../../../../qr_iteration.cpp \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_ref.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_special.h \
   ../../../../top.hpp \
-  C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw/matrix_multiply.hpp \
-  C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw/utils/x_matrix_utils.hpp \
+  C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/matrix_multiply.hpp \
+  C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp \
   C:/Xilinx/Vitis_HLS/2024.1/include/utils/x_hls_utils.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/utils/std_complex_utils.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/utils/x_hls_defines.h \
@@ -51,4 +51,4 @@ obj/qr_iteration.o: ../../../../qr_iteration.cpp \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_cbrt_apfixed.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_hypot_apfixed.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_ldexp_apfixed.h \
-  C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/Vitis_Libraries/solver/L1/include/hw/qrf.hpp
+  C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/qrf.hpp

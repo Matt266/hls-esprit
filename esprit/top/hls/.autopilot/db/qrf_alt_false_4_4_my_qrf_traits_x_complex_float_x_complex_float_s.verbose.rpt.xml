@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qrf_alt_false_4_4_my_qrf_traits_x_complex_float_x_complex_float_s'" level="0">
-<item name = "Date">Wed Jul  2 09:32:23 2025
+<item name = "Date">Wed Jul  2 10:52:11 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -69,13 +69,13 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="fadd_32ns_32ns_32_2_full_dsp_1_U174">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
-<column name="faddfsub_32ns_32ns_32_2_full_dsp_1_U173">faddfsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
-<column name="faddfsub_32ns_32ns_32_2_full_dsp_1_U175">faddfsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U176">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U177">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U178">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U179">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fadd_32ns_32ns_32_2_full_dsp_1_U325">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="faddfsub_32ns_32ns_32_2_full_dsp_1_U324">faddfsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="faddfsub_32ns_32ns_32_2_full_dsp_1_U326">faddfsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="fmul_32ns_32ns_32_2_max_dsp_1_U327">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fmul_32ns_32ns_32_2_max_dsp_1_U328">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fmul_32ns_32ns_32_2_max_dsp_1_U329">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fmul_32ns_32ns_32_2_max_dsp_1_U330">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
 <column name="grp_qrf_alt_Pipeline_calc_rotations_fu_245">qrf_alt_Pipeline_calc_rotations, 0, 0, 6723, 1975, 0</column>
 <column name="grp_qrf_alt_Pipeline_col_assign_loop_fu_290">qrf_alt_Pipeline_col_assign_loop, 0, 0, 6, 96, 0</column>
 <column name="grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232">qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i, 0, 0, 10, 137, 0</column>
@@ -113,7 +113,7 @@
 <column name="add_ln760_fu_373_p2">+, 0, 0, 10, 3, 1</column>
 <column name="add_ln762_fu_403_p2">+, 0, 0, 9, 2, 2</column>
 <column name="add_ln826_fu_589_p2">+, 0, 0, 10, 3, 1</column>
-<column name="empty_45_fu_342_p2">+, 0, 0, 12, 4, 4</column>
+<column name="empty_44_fu_342_p2">+, 0, 0, 12, 4, 4</column>
 <column name="px_cnt_1_fu_435_p2">+, 0, 0, 9, 2, 1</column>
 <column name="seq_cnt_2_fu_418_p2">+, 0, 0, 39, 32, 32</column>
 <column name="cmp60_fu_384_p2">icmp, 0, 0, 12, 3, 4</column>
@@ -212,8 +212,8 @@
 <column name="ap_CS_fsm">11, 0, 11, 0</column>
 <column name="batch_num_fu_160">3, 0, 3, 0</column>
 <column name="cmp60_reg_714">1, 0, 1, 0</column>
-<column name="empty_45_reg_682">4, 0, 4, 0</column>
-<column name="empty_50_reg_795">32, 0, 32, 0</column>
+<column name="empty_44_reg_682">4, 0, 4, 0</column>
+<column name="empty_49_reg_795">32, 0, 32, 0</column>
 <column name="grp_qrf_alt_Pipeline_calc_rotations_fu_245_ap_start_reg">1, 0, 1, 0</column>
 <column name="grp_qrf_alt_Pipeline_col_assign_loop_fu_290_ap_start_reg">1, 0, 1, 0</column>
 <column name="grp_qrf_alt_false_4_4_my_qrf_traits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_232_ap_start_reg">1, 0, 1, 0</column>
@@ -226,7 +226,7 @@
 <column name="select_ln786_reg_742">32, 0, 32, 0</column>
 <column name="seq_cnt_fu_156">32, 0, 32, 0</column>
 <column name="tmp_12_reg_823">2, 0, 4, 2</column>
-<column name="tmp_28_reg_810">2, 0, 4, 2</column>
+<column name="tmp_35_reg_810">2, 0, 4, 2</column>
 <column name="tmp_reg_677">2, 0, 4, 2</column>
 <column name="tmp_s_reg_805">2, 0, 4, 2</column>
 <column name="trunc_ln739_reg_672">2, 0, 2, 0</column>

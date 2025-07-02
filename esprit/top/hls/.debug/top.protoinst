@@ -177,7 +177,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"welford_covariance_U0/grp_welford_covariance_Pipeline_1_fu_220/grp_welford_covariance_Pipeline_1_fu_220_activity": {
+				"welford_covariance_U0/grp_welford_covariance_Pipeline_calc_mean_next_fu_398/grp_welford_covariance_Pipeline_calc_mean_next_fu_398_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -187,7 +187,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"welford_covariance_U0/grp_welford_covariance_Pipeline_2_fu_226/grp_welford_covariance_Pipeline_2_fu_226_activity": {
+				"welford_covariance_U0/grp_welford_covariance_Pipeline_output_row_output_col_fu_360/grp_welford_covariance_Pipeline_output_row_output_col_fu_360_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -197,7 +197,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"welford_covariance_U0/grp_welford_covariance_Pipeline_3_fu_232/grp_welford_covariance_Pipeline_3_fu_232_activity": {
+				"welford_covariance_U0/grp_welford_covariance_Pipeline_read_data_vector_fu_338/grp_welford_covariance_Pipeline_read_data_vector_fu_338_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -207,7 +207,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"welford_covariance_U0/grp_welford_covariance_Pipeline_4_fu_239/grp_welford_covariance_Pipeline_4_fu_239_activity": {
+				"welford_covariance_U0/grp_welford_covariance_Pipeline_update_mean_fu_495/grp_welford_covariance_Pipeline_update_mean_fu_495_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -217,57 +217,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"welford_covariance_U0/grp_welford_covariance_Pipeline_5_fu_245/grp_welford_covariance_Pipeline_5_fu_245_activity": {
-					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
-					"ports": {
-						"AP_CLK": { "actual": "ap_clk"},
-						"AP_DONE": { "actual": "ap_done"},
-						"AP_READY": { "actual": "ap_ready"},
-						"AP_RESET": { "actual": "ap_rst"},
-						"AP_START": { "actual": "ap_start"}
-					}
-				},
-				"welford_covariance_U0/grp_welford_covariance_Pipeline_calc_mean_next_fu_267/grp_welford_covariance_Pipeline_calc_mean_next_fu_267_activity": {
-					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
-					"ports": {
-						"AP_CLK": { "actual": "ap_clk"},
-						"AP_DONE": { "actual": "ap_done"},
-						"AP_READY": { "actual": "ap_ready"},
-						"AP_RESET": { "actual": "ap_rst"},
-						"AP_START": { "actual": "ap_start"}
-					}
-				},
-				"welford_covariance_U0/grp_welford_covariance_Pipeline_output_row_output_col_fu_259/grp_welford_covariance_Pipeline_output_row_output_col_fu_259_activity": {
-					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
-					"ports": {
-						"AP_CLK": { "actual": "ap_clk"},
-						"AP_DONE": { "actual": "ap_done"},
-						"AP_READY": { "actual": "ap_ready"},
-						"AP_RESET": { "actual": "ap_rst"},
-						"AP_START": { "actual": "ap_start"}
-					}
-				},
-				"welford_covariance_U0/grp_welford_covariance_Pipeline_read_data_vector_fu_251/grp_welford_covariance_Pipeline_read_data_vector_fu_251_activity": {
-					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
-					"ports": {
-						"AP_CLK": { "actual": "ap_clk"},
-						"AP_DONE": { "actual": "ap_done"},
-						"AP_READY": { "actual": "ap_ready"},
-						"AP_RESET": { "actual": "ap_rst"},
-						"AP_START": { "actual": "ap_start"}
-					}
-				},
-				"welford_covariance_U0/grp_welford_covariance_Pipeline_update_mean_fu_290/grp_welford_covariance_Pipeline_update_mean_fu_290_activity": {
-					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
-					"ports": {
-						"AP_CLK": { "actual": "ap_clk"},
-						"AP_DONE": { "actual": "ap_done"},
-						"AP_READY": { "actual": "ap_ready"},
-						"AP_RESET": { "actual": "ap_rst"},
-						"AP_START": { "actual": "ap_start"}
-					}
-				},
-				"welford_covariance_U0/grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278/grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_278_activity": {
+				"welford_covariance_U0/grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_435/grp_welford_covariance_Pipeline_update_variance_row_update_variance_col_fu_435_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},

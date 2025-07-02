@@ -654,10 +654,10 @@ for.inc:7 %trunc_ln754_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, 
 
 <Node id="51" bw="32" op_0_bw="32">
 <![CDATA[
-for.inc:8 %empty_36 = bitcast i32 %trunc_ln754
+for.inc:8 %empty_35 = bitcast i32 %trunc_ln754
 
 ]]></Node>
-<StgValue><ssdm name="empty_36"/></StgValue>
+<StgValue><ssdm name="empty_35"/></StgValue>
 </operation>
 
 <operation id="45" st_id="2" stage="1" lat="1">
@@ -669,10 +669,10 @@ for.inc:8 %empty_36 = bitcast i32 %trunc_ln754
 
 <Node id="52" bw="32" op_0_bw="32">
 <![CDATA[
-for.inc:9 %empty_37 = bitcast i32 %trunc_ln754_1
+for.inc:9 %empty_36 = bitcast i32 %trunc_ln754_1
 
 ]]></Node>
-<StgValue><ssdm name="empty_37"/></StgValue>
+<StgValue><ssdm name="empty_36"/></StgValue>
 </operation>
 
 <operation id="46" st_id="2" stage="1" lat="1">
@@ -684,7 +684,7 @@ for.inc:9 %empty_37 = bitcast i32 %trunc_ln754_1
 
 <Node id="53" bw="0" op_0_bw="32" op_1_bw="4">
 <![CDATA[
-for.inc:10 %store_ln754 = store i32 %empty_36, i4 %r_i_re_addr_2
+for.inc:10 %store_ln754 = store i32 %empty_35, i4 %r_i_re_addr_2
 
 ]]></Node>
 <StgValue><ssdm name="store_ln754"/></StgValue>
@@ -699,7 +699,7 @@ for.inc:10 %store_ln754 = store i32 %empty_36, i4 %r_i_re_addr_2
 
 <Node id="54" bw="0" op_0_bw="32" op_1_bw="4">
 <![CDATA[
-for.inc:11 %store_ln754 = store i32 %empty_37, i4 %r_i_im_addr_2
+for.inc:11 %store_ln754 = store i32 %empty_36, i4 %r_i_im_addr_2
 
 ]]></Node>
 <StgValue><ssdm name="store_ln754"/></StgValue>

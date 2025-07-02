@@ -631,8 +631,8 @@
         <mDepth>-1</mDepth>
         <mMinTripCount>-1</mMinTripCount>
         <mMaxTripCount>-1</mMaxTripCount>
-        <mMinLatency>40552</mMinLatency>
-        <mMaxLatency>82852</mMaxLatency>
+        <mMinLatency>40545</mMinLatency>
+        <mMaxLatency>82845</mMaxLatency>
         <mIsDfPipe>1</mIsDfPipe>
         <mDfPipe class_id="23" tracking_level="1" version="0" object_id="_27">
           <port_list class_id="24" tracking_level="0" version="0">
@@ -1040,27 +1040,19 @@
         <item>
           <first>welford_covariance_U0 (welford_covariance)</first>
           <second>
-            <count>5</count>
+            <count>3</count>
             <item_version>0</item_version>
-            <item>
-              <first>BRAM</first>
-              <second>0</second>
-            </item>
             <item>
               <first>DSP</first>
               <second>28</second>
             </item>
             <item>
               <first>FF</first>
-              <second>2970</second>
+              <second>5401</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>4146</second>
-            </item>
-            <item>
-              <first>URAM</first>
-              <second>0</second>
+              <second>4841</second>
             </item>
           </second>
         </item>

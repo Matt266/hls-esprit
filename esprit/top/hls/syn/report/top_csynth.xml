@@ -22,9 +22,9 @@
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>40552</Best-caseLatency>
+<Best-caseLatency>40545</Best-caseLatency>
 <Average-caseLatency>undef</Average-caseLatency>
-<Worst-caseLatency>82852</Worst-caseLatency>
+<Worst-caseLatency>82845</Worst-caseLatency>
 <Best-caseRealTimeLatency>1.622 ms</Best-caseRealTimeLatency>
 <Average-caseRealTimeLatency>undef</Average-caseRealTimeLatency>
 <Worst-caseRealTimeLatency>3.314 ms</Worst-caseRealTimeLatency>
@@ -48,8 +48,8 @@
 <Resources>
 <BRAM_18K>0</BRAM_18K>
 <DSP>140</DSP>
-<FF>19593</FF>
-<LUT>18472</LUT>
+<FF>22024</FF>
+<LUT>19167</LUT>
 <URAM>0</URAM>
 </Resources>
 <AvailableResources>

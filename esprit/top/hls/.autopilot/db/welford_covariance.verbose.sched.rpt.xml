@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'welford_covariance'" level="0">
-<item name = "Date">Wed Jul  2 09:31:54 2025
+<item name = "Date">Wed Jul  2 10:51:56 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">28057, 28057, 1.122 ms, 1.122 ms, 28057, 28057, no</column>
+<column name="">23023, 23023, 0.921 ms, 0.921 ms, 23023, 23023, no</column>
 </table>
 </item>
 <item name = "Detail">
@@ -35,8 +35,7 @@
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- Loop 1">20, 20, 7, -, -, 3, no</column>
-<column name="- accumulate_variance">28000, 28000, 56, -, -, 500, no</column>
+<column name="- accumulate_variance">23000, 23000, 46, -, -, 500, no</column>
 </table>
 </item>
 </section>

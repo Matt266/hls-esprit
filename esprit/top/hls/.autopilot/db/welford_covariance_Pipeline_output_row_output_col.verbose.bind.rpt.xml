@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'welford_covariance_Pipeline_output_row_output_col'" level="0">
-<item name = "Date">Wed Jul  2 09:31:54 2025
+<item name = "Date">Wed Jul  2 10:51:55 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">40.00 ns, 19.665 ns, 10.80 ns</column>
+<column name="ap_clk">40.00 ns, 19.978 ns, 10.80 ns</column>
 </table>
 </item>
 </section>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">22, 22, 0.880 us, 0.880 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="">21, 21, 0.840 us, 0.840 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Detail">
@@ -35,7 +35,7 @@
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- output_row_output_col">20, 20, 6, 1, 1, 16, yes</column>
+<column name="- output_row_output_col">19, 19, 5, 1, 1, 16, yes</column>
 </table>
 </item>
 </section>

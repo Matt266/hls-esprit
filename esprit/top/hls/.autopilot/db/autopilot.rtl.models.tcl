@@ -1,15 +1,14 @@
 set SynModuleInfo {
-  {SRCNAME welford_covariance_Pipeline_1 MODELNAME welford_covariance_Pipeline_1 RTLNAME top_welford_covariance_Pipeline_1
+  {SRCNAME welford_covariance_Pipeline_read_data_vector MODELNAME welford_covariance_Pipeline_read_data_vector RTLNAME top_welford_covariance_Pipeline_read_data_vector
     SUBMODULES {
       {MODELNAME top_flow_control_loop_pipe_sequential_init RTLNAME top_flow_control_loop_pipe_sequential_init BINDTYPE interface TYPE internal_upc_flow_control INSTNAME top_flow_control_loop_pipe_sequential_init_U}
     }
   }
-  {SRCNAME welford_covariance_Pipeline_2 MODELNAME welford_covariance_Pipeline_2 RTLNAME top_welford_covariance_Pipeline_2}
-  {SRCNAME welford_covariance_Pipeline_3 MODELNAME welford_covariance_Pipeline_3 RTLNAME top_welford_covariance_Pipeline_3}
-  {SRCNAME welford_covariance_Pipeline_4 MODELNAME welford_covariance_Pipeline_4 RTLNAME top_welford_covariance_Pipeline_4}
-  {SRCNAME welford_covariance_Pipeline_5 MODELNAME welford_covariance_Pipeline_5 RTLNAME top_welford_covariance_Pipeline_5}
-  {SRCNAME welford_covariance_Pipeline_read_data_vector MODELNAME welford_covariance_Pipeline_read_data_vector RTLNAME top_welford_covariance_Pipeline_read_data_vector}
-  {SRCNAME welford_covariance_Pipeline_calc_mean_next MODELNAME welford_covariance_Pipeline_calc_mean_next RTLNAME top_welford_covariance_Pipeline_calc_mean_next}
+  {SRCNAME welford_covariance_Pipeline_calc_mean_next MODELNAME welford_covariance_Pipeline_calc_mean_next RTLNAME top_welford_covariance_Pipeline_calc_mean_next
+    SUBMODULES {
+      {MODELNAME top_sparsemux_9_2_32_1_1 RTLNAME top_sparsemux_9_2_32_1_1 BINDTYPE op TYPE sparsemux IMPL auto}
+    }
+  }
   {SRCNAME welford_covariance_Pipeline_update_variance_row_update_variance_col MODELNAME welford_covariance_Pipeline_update_variance_row_update_variance_col RTLNAME top_welford_covariance_Pipeline_update_variance_row_update_variance_col
     SUBMODULES {
       {MODELNAME top_fadd_32ns_32ns_32_2_full_dsp_1 RTLNAME top_fadd_32ns_32ns_32_2_full_dsp_1 BINDTYPE op TYPE fadd IMPL fulldsp LATENCY 1 ALLOW_PRAGMA 1}
@@ -24,9 +23,6 @@ set SynModuleInfo {
       {MODELNAME top_fsub_32ns_32ns_32_2_full_dsp_1 RTLNAME top_fsub_32ns_32ns_32_2_full_dsp_1 BINDTYPE op TYPE fsub IMPL fulldsp LATENCY 1 ALLOW_PRAGMA 1}
       {MODELNAME top_faddfsub_32ns_32ns_32_2_full_dsp_1 RTLNAME top_faddfsub_32ns_32ns_32_2_full_dsp_1 BINDTYPE op TYPE fadd IMPL fulldsp LATENCY 1 ALLOW_PRAGMA 1}
       {MODELNAME top_fdiv_32ns_32ns_32_5_no_dsp_1 RTLNAME top_fdiv_32ns_32ns_32_5_no_dsp_1 BINDTYPE op TYPE fdiv IMPL fabric LATENCY 4 ALLOW_PRAGMA 1}
-      {MODELNAME top_welford_covariance_X_re_RAM_AUTO_1R1W RTLNAME top_welford_covariance_X_re_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
-      {MODELNAME top_welford_covariance_R_re_RAM_AUTO_1R1W RTLNAME top_welford_covariance_R_re_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
-      {MODELNAME top_welford_covariance_mean_re_RAM_AUTO_1R1W RTLNAME top_welford_covariance_mean_re_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
     }
   }
   {SRCNAME qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2 MODELNAME qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2 RTLNAME top_qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2}
@@ -66,6 +62,7 @@ set SynModuleInfo {
   {SRCNAME matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6 MODELNAME matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6 RTLNAME top_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6}
   {SRCNAME matrixMultiply MODELNAME matrixMultiply RTLNAME top_matrixMultiply
     SUBMODULES {
+      {MODELNAME top_matrixMultiply_A_re_RAM_AUTO_1R1W RTLNAME top_matrixMultiply_A_re_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
       {MODELNAME top_matrixMultiply_C_re_RAM_AUTO_1R1W RTLNAME top_matrixMultiply_C_re_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
     }
   }

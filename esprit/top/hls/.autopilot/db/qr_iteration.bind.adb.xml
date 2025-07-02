@@ -114,10 +114,10 @@ entry:6 %matrixToutStrm = alloca i64 1
 
 <Node id="16" bw="32" op_0_bw="32">
 <![CDATA[
-entry:9 %empty_54 = wait i32 @_ssdm_op_Wait
+entry:9 %empty_53 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_54"/></StgValue>
+<StgValue><ssdm name="empty_53"/></StgValue>
 </operation>
 
 <operation id="13" st_id="1" stage="2" lat="2">
@@ -240,10 +240,10 @@ entry:5 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %ma
 
 <Node id="14" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="32" op_6_bw="32" op_7_bw="64" op_8_bw="64">
 <![CDATA[
-entry:7 %empty_53 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixToutStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixToutStrm, i64 %matrixToutStrm
+entry:7 %empty_52 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixToutStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixToutStrm, i64 %matrixToutStrm
 
 ]]></Node>
-<StgValue><ssdm name="empty_53"/></StgValue>
+<StgValue><ssdm name="empty_52"/></StgValue>
 </operation>
 
 <operation id="21" st_id="3" stage="1" lat="1">
@@ -270,10 +270,10 @@ entry:8 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %ma
 
 <Node id="18" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-entry:11 %empty_55 = wait i32 @_ssdm_op_Wait
+entry:11 %empty_54 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_55"/></StgValue>
+<StgValue><ssdm name="empty_54"/></StgValue>
 </operation>
 
 <operation id="23" st_id="3" stage="1" lat="1">
@@ -396,10 +396,10 @@ VITIS_LOOP_81_3.split:5 %store_ln78 = store i8 %i_2, i8 %i
 
 <Node id="35" bw="32" op_0_bw="32" op_1_bw="0">
 <![CDATA[
-for.body41.preheader:0 %empty_56 = wait i32 @_ssdm_op_Wait
+for.body41.preheader:0 %empty_55 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_56"/></StgValue>
+<StgValue><ssdm name="empty_55"/></StgValue>
 </operation>
 
 <operation id="31" st_id="4" stage="2" lat="2">
@@ -448,10 +448,10 @@ VITIS_LOOP_81_3.split:2 %call_ln79 = call void @qr_single_iteration, i64 %matrix
 
 <Node id="30" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-VITIS_LOOP_81_3.split:3 %empty_57 = wait i32 @_ssdm_op_Wait
+VITIS_LOOP_81_3.split:3 %empty_56 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_57"/></StgValue>
+<StgValue><ssdm name="empty_56"/></StgValue>
 </operation>
 
 <operation id="34" st_id="6" stage="2" lat="2">
@@ -601,7 +601,7 @@ for.body41.preheader:2 %ret_ln98 = ret
 </dataflow>
 <dataflow id="61" from="StgValue_59" to="matrixToutStrm" fromId="59" toId="11">
 </dataflow>
-<dataflow id="63" from="_ssdm_op_Wait" to="empty_54" fromId="62" toId="12">
+<dataflow id="63" from="_ssdm_op_Wait" to="empty_53" fromId="62" toId="12">
 </dataflow>
 <dataflow id="65" from="qr_iteration_Pipeline_VITIS_LOOP_71_1_VITIS_LOOP_72_2" to="call_ln0" fromId="64" toId="13">
 </dataflow>
@@ -757,23 +757,23 @@ for.body41.preheader:2 %ret_ln98 = ret
 </dataflow>
 <dataflow id="151" from="StgValue_79" to="specinterface_ln0" fromId="79" toId="19">
 </dataflow>
-<dataflow id="152" from="_ssdm_op_SpecChannel" to="empty_53" fromId="119" toId="20">
+<dataflow id="152" from="_ssdm_op_SpecChannel" to="empty_52" fromId="119" toId="20">
 </dataflow>
-<dataflow id="154" from="matrixToutStrm_str" to="empty_53" fromId="153" toId="20">
+<dataflow id="154" from="matrixToutStrm_str" to="empty_52" fromId="153" toId="20">
 </dataflow>
-<dataflow id="155" from="StgValue_57" to="empty_53" fromId="57" toId="20">
+<dataflow id="155" from="StgValue_57" to="empty_52" fromId="57" toId="20">
 </dataflow>
-<dataflow id="156" from="p_str" to="empty_53" fromId="124" toId="20">
+<dataflow id="156" from="p_str" to="empty_52" fromId="124" toId="20">
 </dataflow>
-<dataflow id="157" from="p_str" to="empty_53" fromId="124" toId="20">
+<dataflow id="157" from="p_str" to="empty_52" fromId="124" toId="20">
 </dataflow>
-<dataflow id="158" from="StgValue_127" to="empty_53" fromId="127" toId="20">
+<dataflow id="158" from="StgValue_127" to="empty_52" fromId="127" toId="20">
 </dataflow>
-<dataflow id="159" from="StgValue_127" to="empty_53" fromId="127" toId="20">
+<dataflow id="159" from="StgValue_127" to="empty_52" fromId="127" toId="20">
 </dataflow>
-<dataflow id="160" from="matrixToutStrm" to="empty_53" fromId="11" toId="20">
+<dataflow id="160" from="matrixToutStrm" to="empty_52" fromId="11" toId="20">
 </dataflow>
-<dataflow id="161" from="matrixToutStrm" to="empty_53" fromId="11" toId="20">
+<dataflow id="161" from="matrixToutStrm" to="empty_52" fromId="11" toId="20">
 </dataflow>
 <dataflow id="162" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="74" toId="21">
 </dataflow>
@@ -815,7 +815,7 @@ for.body41.preheader:2 %ret_ln98 = ret
 </dataflow>
 <dataflow id="181" from="StgValue_79" to="specinterface_ln0" fromId="79" toId="21">
 </dataflow>
-<dataflow id="182" from="_ssdm_op_Wait" to="empty_55" fromId="62" toId="22">
+<dataflow id="182" from="_ssdm_op_Wait" to="empty_54" fromId="62" toId="22">
 </dataflow>
 <dataflow id="183" from="i" to="i_1" fromId="9" toId="24">
 </dataflow>
@@ -847,7 +847,7 @@ for.body41.preheader:2 %ret_ln98 = ret
 </dataflow>
 <dataflow id="200" from="i" to="store_ln78" fromId="9" toId="29">
 </dataflow>
-<dataflow id="201" from="_ssdm_op_Wait" to="empty_56" fromId="62" toId="30">
+<dataflow id="201" from="_ssdm_op_Wait" to="empty_55" fromId="62" toId="30">
 </dataflow>
 <dataflow id="203" from="qr_iteration_Pipeline_VITIS_LOOP_89_5_VITIS_LOOP_90_6" to="call_ln0" fromId="202" toId="31">
 </dataflow>
@@ -869,7 +869,7 @@ for.body41.preheader:2 %ret_ln98 = ret
 </dataflow>
 <dataflow id="212" from="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2" to="call_ln79" fromId="56" toId="32">
 </dataflow>
-<dataflow id="213" from="_ssdm_op_Wait" to="empty_57" fromId="62" toId="33">
+<dataflow id="213" from="_ssdm_op_Wait" to="empty_56" fromId="62" toId="33">
 </dataflow>
 <dataflow id="215" from="qr_iteration_Pipeline_VITIS_LOOP_81_3_VITIS_LOOP_82_4" to="call_ln0" fromId="214" toId="34">
 </dataflow>

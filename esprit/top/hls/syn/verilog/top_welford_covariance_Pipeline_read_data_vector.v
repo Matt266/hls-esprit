@@ -16,14 +16,30 @@ module top_welford_covariance_Pipeline_read_data_vector (
         vectorXStrm_dout,
         vectorXStrm_empty_n,
         vectorXStrm_read,
-        X_re_address0,
-        X_re_ce0,
-        X_re_we0,
-        X_re_d0,
-        X_im_address0,
-        X_im_ce0,
-        X_im_we0,
-        X_im_d0
+        mux_case_338255,
+        mux_case_237249,
+        mux_case_136243,
+        mux_case_035239,
+        mux_case_3233,
+        mux_case_2227,
+        mux_case_1221,
+        mux_case_0217,
+        mux_case_338253_out,
+        mux_case_338253_out_ap_vld,
+        mux_case_237247_out,
+        mux_case_237247_out_ap_vld,
+        mux_case_136241_out,
+        mux_case_136241_out_ap_vld,
+        mux_case_035237_out,
+        mux_case_035237_out_ap_vld,
+        mux_case_3231_out,
+        mux_case_3231_out_ap_vld,
+        mux_case_2225_out,
+        mux_case_2225_out_ap_vld,
+        mux_case_1219_out,
+        mux_case_1219_out_ap_vld,
+        mux_case_0215_out,
+        mux_case_0215_out_ap_vld
 );
 
 parameter    ap_ST_fsm_pp0_stage0 = 1'd1;
@@ -37,16 +53,40 @@ output   ap_ready;
 input  [63:0] vectorXStrm_dout;
 input   vectorXStrm_empty_n;
 output   vectorXStrm_read;
-output  [1:0] X_re_address0;
-output   X_re_ce0;
-output   X_re_we0;
-output  [31:0] X_re_d0;
-output  [1:0] X_im_address0;
-output   X_im_ce0;
-output   X_im_we0;
-output  [31:0] X_im_d0;
+input  [31:0] mux_case_338255;
+input  [31:0] mux_case_237249;
+input  [31:0] mux_case_136243;
+input  [31:0] mux_case_035239;
+input  [31:0] mux_case_3233;
+input  [31:0] mux_case_2227;
+input  [31:0] mux_case_1221;
+input  [31:0] mux_case_0217;
+output  [31:0] mux_case_338253_out;
+output   mux_case_338253_out_ap_vld;
+output  [31:0] mux_case_237247_out;
+output   mux_case_237247_out_ap_vld;
+output  [31:0] mux_case_136241_out;
+output   mux_case_136241_out_ap_vld;
+output  [31:0] mux_case_035237_out;
+output   mux_case_035237_out_ap_vld;
+output  [31:0] mux_case_3231_out;
+output   mux_case_3231_out_ap_vld;
+output  [31:0] mux_case_2225_out;
+output   mux_case_2225_out_ap_vld;
+output  [31:0] mux_case_1219_out;
+output   mux_case_1219_out_ap_vld;
+output  [31:0] mux_case_0215_out;
+output   mux_case_0215_out_ap_vld;
 
 reg ap_idle;
+reg mux_case_338253_out_ap_vld;
+reg mux_case_237247_out_ap_vld;
+reg mux_case_136241_out_ap_vld;
+reg mux_case_035237_out_ap_vld;
+reg mux_case_3231_out_ap_vld;
+reg mux_case_2225_out_ap_vld;
+reg mux_case_1219_out_ap_vld;
+reg mux_case_0215_out_ap_vld;
 
 (* fsm_encoding = "none" *) reg   [0:0] ap_CS_fsm;
 wire    ap_CS_fsm_pp0_stage0;
@@ -55,28 +95,33 @@ reg    ap_enable_reg_pp0_iter1;
 reg    ap_idle_pp0;
 reg    ap_block_state2_pp0_stage0_iter1;
 reg    ap_block_pp0_stage0_subdone;
-wire   [0:0] icmp_ln12_fu_88_p2;
+wire   [0:0] icmp_ln16_fu_274_p2;
 reg    ap_condition_exit_pp0_iter0_stage0;
 wire    ap_loop_exit_ready;
 reg    ap_ready_int;
 reg    vectorXStrm_blk_n;
 wire    ap_block_pp0_stage0;
-reg   [2:0] n_2_reg_141;
+wire   [1:0] trunc_ln16_fu_286_p1;
+reg   [1:0] trunc_ln16_reg_455;
 reg    ap_block_pp0_stage0_11001;
-wire   [63:0] zext_ln12_fu_105_p1;
-reg   [2:0] n_fu_44;
-wire   [2:0] add_ln12_fu_94_p2;
+reg   [2:0] n_fu_80;
+wire   [2:0] add_ln16_fu_280_p2;
 wire    ap_loop_init;
 reg   [2:0] ap_sig_allocacmp_n_2;
+reg   [31:0] mux_case_0215_fu_84;
+wire   [31:0] X_re_fu_309_p1;
+reg   [31:0] mux_case_1219_fu_88;
+reg   [31:0] mux_case_2225_fu_92;
+reg   [31:0] mux_case_3231_fu_96;
+reg   [31:0] mux_case_035237_fu_100;
+wire   [31:0] X_im_fu_313_p1;
+reg   [31:0] mux_case_136241_fu_104;
+reg   [31:0] mux_case_237247_fu_108;
+reg   [31:0] mux_case_338253_fu_112;
 reg    vectorXStrm_read_local;
-reg    X_re_we0_local;
-wire   [31:0] empty_fu_124_p1;
-reg    X_re_ce0_local;
-reg    X_im_we0_local;
-wire   [31:0] empty_34_fu_129_p1;
-reg    X_im_ce0_local;
-wire   [31:0] trunc_ln14_fu_110_p1;
-wire   [31:0] trunc_ln14_1_fu_114_p4;
+reg    ap_block_pp0_stage0_01001;
+wire   [31:0] trunc_ln18_fu_295_p1;
+wire   [31:0] trunc_ln18_1_fu_299_p4;
 reg    ap_done_reg;
 wire    ap_continue_int;
 reg    ap_done_int;
@@ -91,7 +136,15 @@ wire    ap_ce_reg;
 initial begin
 #0 ap_CS_fsm = 1'd1;
 #0 ap_enable_reg_pp0_iter1 = 1'b0;
-#0 n_fu_44 = 3'd0;
+#0 n_fu_80 = 3'd0;
+#0 mux_case_0215_fu_84 = 32'd0;
+#0 mux_case_1219_fu_88 = 32'd0;
+#0 mux_case_2225_fu_92 = 32'd0;
+#0 mux_case_3231_fu_96 = 32'd0;
+#0 mux_case_035237_fu_100 = 32'd0;
+#0 mux_case_136241_fu_104 = 32'd0;
+#0 mux_case_237247_fu_108 = 32'd0;
+#0 mux_case_338253_fu_112 = 32'd0;
 #0 ap_done_reg = 1'b0;
 end
 
@@ -144,54 +197,102 @@ end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        if (((icmp_ln12_fu_88_p2 == 1'd0) & (ap_enable_reg_pp0_iter0 == 1'b1))) begin
-            n_fu_44 <= add_ln12_fu_94_p2;
-        end else if ((ap_loop_init == 1'b1)) begin
-            n_fu_44 <= 3'd0;
+        if ((ap_loop_init == 1'b1)) begin
+            mux_case_0215_fu_84 <= mux_case_0217;
+        end else if (((trunc_ln16_reg_455 == 2'd0) & (ap_enable_reg_pp0_iter1 == 1'b1))) begin
+            mux_case_0215_fu_84 <= X_re_fu_309_p1;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        n_2_reg_141 <= ap_sig_allocacmp_n_2;
+        if ((ap_loop_init == 1'b1)) begin
+            mux_case_035237_fu_100 <= mux_case_035239;
+        end else if (((trunc_ln16_reg_455 == 2'd0) & (ap_enable_reg_pp0_iter1 == 1'b1))) begin
+            mux_case_035237_fu_100 <= X_im_fu_313_p1;
+        end
+    end
+end
+
+always @ (posedge ap_clk) begin
+    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        if ((ap_loop_init == 1'b1)) begin
+            mux_case_1219_fu_88 <= mux_case_1221;
+        end else if (((trunc_ln16_reg_455 == 2'd1) & (ap_enable_reg_pp0_iter1 == 1'b1))) begin
+            mux_case_1219_fu_88 <= X_re_fu_309_p1;
+        end
+    end
+end
+
+always @ (posedge ap_clk) begin
+    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        if ((ap_loop_init == 1'b1)) begin
+            mux_case_136241_fu_104 <= mux_case_136243;
+        end else if (((trunc_ln16_reg_455 == 2'd1) & (ap_enable_reg_pp0_iter1 == 1'b1))) begin
+            mux_case_136241_fu_104 <= X_im_fu_313_p1;
+        end
+    end
+end
+
+always @ (posedge ap_clk) begin
+    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        if ((ap_loop_init == 1'b1)) begin
+            mux_case_2225_fu_92 <= mux_case_2227;
+        end else if (((trunc_ln16_reg_455 == 2'd2) & (ap_enable_reg_pp0_iter1 == 1'b1))) begin
+            mux_case_2225_fu_92 <= X_re_fu_309_p1;
+        end
+    end
+end
+
+always @ (posedge ap_clk) begin
+    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        if ((ap_loop_init == 1'b1)) begin
+            mux_case_237247_fu_108 <= mux_case_237249;
+        end else if (((trunc_ln16_reg_455 == 2'd2) & (ap_enable_reg_pp0_iter1 == 1'b1))) begin
+            mux_case_237247_fu_108 <= X_im_fu_313_p1;
+        end
+    end
+end
+
+always @ (posedge ap_clk) begin
+    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        if ((ap_loop_init == 1'b1)) begin
+            mux_case_3231_fu_96 <= mux_case_3233;
+        end else if (((trunc_ln16_reg_455 == 2'd3) & (ap_enable_reg_pp0_iter1 == 1'b1))) begin
+            mux_case_3231_fu_96 <= X_re_fu_309_p1;
+        end
+    end
+end
+
+always @ (posedge ap_clk) begin
+    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        if ((ap_loop_init == 1'b1)) begin
+            mux_case_338253_fu_112 <= mux_case_338255;
+        end else if (((trunc_ln16_reg_455 == 2'd3) & (ap_enable_reg_pp0_iter1 == 1'b1))) begin
+            mux_case_338253_fu_112 <= X_im_fu_313_p1;
+        end
+    end
+end
+
+always @ (posedge ap_clk) begin
+    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        if (((icmp_ln16_fu_274_p2 == 1'd0) & (ap_enable_reg_pp0_iter0 == 1'b1))) begin
+            n_fu_80 <= add_ln16_fu_280_p2;
+        end else if ((ap_loop_init == 1'b1)) begin
+            n_fu_80 <= 3'd0;
+        end
+    end
+end
+
+always @ (posedge ap_clk) begin
+    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        trunc_ln16_reg_455 <= trunc_ln16_fu_286_p1;
     end
 end
 
 always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        X_im_ce0_local = 1'b1;
-    end else begin
-        X_im_ce0_local = 1'b0;
-    end
-end
-
-always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        X_im_we0_local = 1'b1;
-    end else begin
-        X_im_we0_local = 1'b0;
-    end
-end
-
-always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        X_re_ce0_local = 1'b1;
-    end else begin
-        X_re_ce0_local = 1'b0;
-    end
-end
-
-always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        X_re_we0_local = 1'b1;
-    end else begin
-        X_re_we0_local = 1'b0;
-    end
-end
-
-always @ (*) begin
-    if (((icmp_ln12_fu_88_p2 == 1'd1) & (1'b0 == ap_block_pp0_stage0_subdone) & (ap_enable_reg_pp0_iter0 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+    if (((icmp_ln16_fu_274_p2 == 1'd1) & (1'b0 == ap_block_pp0_stage0_subdone) & (ap_enable_reg_pp0_iter0 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         ap_condition_exit_pp0_iter0_stage0 = 1'b1;
     end else begin
         ap_condition_exit_pp0_iter0_stage0 = 1'b0;
@@ -207,7 +308,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((ap_idle_pp0 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0) & (ap_start_int == 1'b0))) begin
+    if (((ap_idle_pp0 == 1'b1) & (ap_start_int == 1'b0) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         ap_idle = 1'b1;
     end else begin
         ap_idle = 1'b0;
@@ -234,7 +335,71 @@ always @ (*) begin
     if (((ap_loop_init == 1'b1) & (1'b0 == ap_block_pp0_stage0) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         ap_sig_allocacmp_n_2 = 3'd0;
     end else begin
-        ap_sig_allocacmp_n_2 = n_fu_44;
+        ap_sig_allocacmp_n_2 = n_fu_80;
+    end
+end
+
+always @ (*) begin
+    if (((ap_loop_exit_ready == 1'b1) & (icmp_ln16_fu_274_p2 == 1'd1) & (1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        mux_case_0215_out_ap_vld = 1'b1;
+    end else begin
+        mux_case_0215_out_ap_vld = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if (((ap_loop_exit_ready == 1'b1) & (icmp_ln16_fu_274_p2 == 1'd1) & (1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        mux_case_035237_out_ap_vld = 1'b1;
+    end else begin
+        mux_case_035237_out_ap_vld = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if (((ap_loop_exit_ready == 1'b1) & (icmp_ln16_fu_274_p2 == 1'd1) & (1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        mux_case_1219_out_ap_vld = 1'b1;
+    end else begin
+        mux_case_1219_out_ap_vld = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if (((ap_loop_exit_ready == 1'b1) & (icmp_ln16_fu_274_p2 == 1'd1) & (1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        mux_case_136241_out_ap_vld = 1'b1;
+    end else begin
+        mux_case_136241_out_ap_vld = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if (((ap_loop_exit_ready == 1'b1) & (icmp_ln16_fu_274_p2 == 1'd1) & (1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        mux_case_2225_out_ap_vld = 1'b1;
+    end else begin
+        mux_case_2225_out_ap_vld = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if (((ap_loop_exit_ready == 1'b1) & (icmp_ln16_fu_274_p2 == 1'd1) & (1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        mux_case_237247_out_ap_vld = 1'b1;
+    end else begin
+        mux_case_237247_out_ap_vld = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if (((ap_loop_exit_ready == 1'b1) & (icmp_ln16_fu_274_p2 == 1'd1) & (1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        mux_case_3231_out_ap_vld = 1'b1;
+    end else begin
+        mux_case_3231_out_ap_vld = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if (((ap_loop_exit_ready == 1'b1) & (icmp_ln16_fu_274_p2 == 1'd1) & (1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+        mux_case_338253_out_ap_vld = 1'b1;
+    end else begin
+        mux_case_338253_out_ap_vld = 1'b0;
     end
 end
 
@@ -265,27 +430,19 @@ always @ (*) begin
     endcase
 end
 
-assign X_im_address0 = zext_ln12_fu_105_p1;
+assign X_im_fu_313_p1 = trunc_ln18_1_fu_299_p4;
 
-assign X_im_ce0 = X_im_ce0_local;
+assign X_re_fu_309_p1 = trunc_ln18_fu_295_p1;
 
-assign X_im_d0 = empty_34_fu_129_p1;
-
-assign X_im_we0 = X_im_we0_local;
-
-assign X_re_address0 = zext_ln12_fu_105_p1;
-
-assign X_re_ce0 = X_re_ce0_local;
-
-assign X_re_d0 = empty_fu_124_p1;
-
-assign X_re_we0 = X_re_we0_local;
-
-assign add_ln12_fu_94_p2 = (ap_sig_allocacmp_n_2 + 3'd1);
+assign add_ln16_fu_280_p2 = (ap_sig_allocacmp_n_2 + 3'd1);
 
 assign ap_CS_fsm_pp0_stage0 = ap_CS_fsm[32'd0];
 
 assign ap_block_pp0_stage0 = ~(1'b1 == 1'b1);
+
+always @ (*) begin
+    ap_block_pp0_stage0_01001 = ((ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_block_state2_pp0_stage0_iter1));
+end
 
 always @ (*) begin
     ap_block_pp0_stage0_11001 = ((ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_block_state2_pp0_stage0_iter1));
@@ -309,18 +466,30 @@ assign ap_loop_exit_ready = ap_condition_exit_pp0_iter0_stage0;
 
 assign ap_ready = ap_ready_sig;
 
-assign empty_34_fu_129_p1 = trunc_ln14_1_fu_114_p4;
+assign icmp_ln16_fu_274_p2 = ((ap_sig_allocacmp_n_2 == 3'd4) ? 1'b1 : 1'b0);
 
-assign empty_fu_124_p1 = trunc_ln14_fu_110_p1;
+assign mux_case_0215_out = mux_case_0215_fu_84;
 
-assign icmp_ln12_fu_88_p2 = ((ap_sig_allocacmp_n_2 == 3'd4) ? 1'b1 : 1'b0);
+assign mux_case_035237_out = mux_case_035237_fu_100;
 
-assign trunc_ln14_1_fu_114_p4 = {{vectorXStrm_dout[63:32]}};
+assign mux_case_1219_out = mux_case_1219_fu_88;
 
-assign trunc_ln14_fu_110_p1 = vectorXStrm_dout[31:0];
+assign mux_case_136241_out = mux_case_136241_fu_104;
+
+assign mux_case_2225_out = mux_case_2225_fu_92;
+
+assign mux_case_237247_out = mux_case_237247_fu_108;
+
+assign mux_case_3231_out = mux_case_3231_fu_96;
+
+assign mux_case_338253_out = mux_case_338253_fu_112;
+
+assign trunc_ln16_fu_286_p1 = ap_sig_allocacmp_n_2[1:0];
+
+assign trunc_ln18_1_fu_299_p4 = {{vectorXStrm_dout[63:32]}};
+
+assign trunc_ln18_fu_295_p1 = vectorXStrm_dout[31:0];
 
 assign vectorXStrm_read = vectorXStrm_read_local;
-
-assign zext_ln12_fu_105_p1 = n_2_reg_141;
 
 endmodule //top_welford_covariance_Pipeline_read_data_vector
