@@ -75,8 +75,7 @@ fmt =
 raw"#ifndef __TEST_COVARIANCE_DATA_HPP__
 #define __TEST_COVARIANCE_DATA_HPP__
 
-#include \"top.hpp\"
-
+constexpr int N = {:d};
 constexpr int M = {:d};
 
 constexpr float X_real[N][M] = {:s};
@@ -87,7 +86,8 @@ constexpr float R_imag[N][M] = {:s};
 
 #endif //__TEST_COVARIANCE_DATA_HPP__"
 
-content = format(fmt, 
+content = format(fmt,
+    N,
     M,
     wrap_long_line(format_cpp_array(real.(s))),
     wrap_long_line(format_cpp_array(imag.(s))),
@@ -129,7 +129,7 @@ fmt =
 raw"#ifndef __TEST_EVD_DATA_HPP__
 #define __TEST_EVD_DATA_HPP__
 
-#include \"top.hpp\"
+constexpr int N = {:d};
 
 constexpr float A_real[N][N] = {:s};
 constexpr float A_imag[N][N] = {:s};
@@ -140,6 +140,7 @@ constexpr float Avals_imag[N] = {:s};
 #endif //__TEST_EVD_DATA_HPP__"
 
 content = format(fmt, 
+    N,
     wrap_long_line(format_cpp_array(real.(A))),
     wrap_long_line(format_cpp_array(imag.(A))),
     wrap_long_line(format_cpp_array(real.(Avals))),
@@ -147,6 +148,63 @@ content = format(fmt,
 )
 
 open(joinpath(@__DIR__,"test_evd_data.hpp"), "w") do file
+    write(file, content)
+end
+
+end
+
+if  "--ls" in ARGS || "--all" in ARGS
+#########################################################
+#   Generate Test Data for Least Squares (LS) Solver    #
+#########################################################
+function generate_ls_test_matrix(N, M, range; noise_strength = 0.1, noise_digits = 3)
+    max = maximum(range)
+    min = minimum(range)
+
+    # random least squares system
+    A = rand(min:max, N, M) + 1im*rand(min:max, N, M)
+    X = rand(min:max, M, M) + 1im*rand(min:max, M, M)
+    E = round.(randn(N, M) * noise_strength, digits=noise_digits) + 1im*round.(randn(N, M) * noise_strength, digits=noise_digits)
+    B = A*X + E
+    
+    return A, B, A\B
+end
+
+N = 4
+M = 3
+A, B, X = generate_ls_test_matrix(N, M, [-10 10])
+
+fmt = 
+raw"#ifndef __TEST_LS_DATA_HPP__
+#define __TEST_LS_DATA_HPP__
+
+constexpr int N = {:d};
+constexpr int M = {:d};
+
+constexpr float A_real[N][M] = {:s};
+constexpr float A_imag[N][M] = {:s};
+
+constexpr float B_real[N][M] = {:s};
+constexpr float B_imag[N][M] = {:s};
+
+// Least Squares Solution to: AX=B
+constexpr float X_real[M][M] = {:s};
+constexpr float X_imag[M][M] = {:s};
+
+#endif //__TEST_LS_DATA_HPP__"
+
+content = format(fmt,
+    N,
+    M,
+    wrap_long_line(format_cpp_array(real.(A))),
+    wrap_long_line(format_cpp_array(imag.(A))),
+    wrap_long_line(format_cpp_array(real.(B))),
+    wrap_long_line(format_cpp_array(imag.(B))),
+    wrap_long_line(format_cpp_array(imag.(X))),
+    wrap_long_line(format_cpp_array(imag.(X))),
+)
+
+open(joinpath(@__DIR__,"test_ls_data.hpp"), "w") do file
     write(file, content)
 end
 
