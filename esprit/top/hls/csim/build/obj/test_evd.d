@@ -1,5 +1,6 @@
 obj/test_evd.o: ../../../../test_evd.cpp ../../../../test_evd_data.hpp \
-  ../../../../top.hpp C:/Xilinx/Vitis_HLS/2024.1/include/hls_stream.h \
+  ../../../../qr_iteration.hpp \
+  C:/Xilinx/Vitis_HLS/2024.1/include/hls_stream.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h \
@@ -19,7 +20,6 @@ obj/test_evd.o: ../../../../test_evd.cpp ../../../../test_evd_data.hpp \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_special.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_ref.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_special.h \
-  ../../../../qr_iteration.hpp \
   C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/matrix_multiply.hpp \
   C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp \
   C:/Xilinx/Vitis_HLS/2024.1/include/utils/x_hls_utils.h \

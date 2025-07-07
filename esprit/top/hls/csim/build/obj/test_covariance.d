@@ -1,5 +1,6 @@
 obj/test_covariance.o: ../../../../test_covariance.cpp \
-  ../../../../test_covariance_data.hpp ../../../../top.hpp \
+  ../../../../test_covariance_data.hpp \
+  ../../../../welford_covariance.hpp \
   C:/Xilinx/Vitis_HLS/2024.1/include/hls_stream.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h \
@@ -19,5 +20,4 @@ obj/test_covariance.o: ../../../../test_covariance.cpp \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_special.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_ref.h \
-  C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_special.h \
-  ../../../../welford_covariance.hpp
+  C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_special.h
