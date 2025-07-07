@@ -12,7 +12,7 @@ module top_fifo_w32_d2_S
 #(parameter
     MEM_STYLE    = "shiftReg",
     DATA_WIDTH   = 32,
-    ADDR_WIDTH   = 1,
+    ADDR_WIDTH   = 2,
     DEPTH        = 2)
 (
     // system signal
@@ -26,6 +26,8 @@ module top_fifo_w32_d2_S
     input  wire [DATA_WIDTH-1:0] if_din,
     
     // read 
+    output wire [ADDR_WIDTH:0]   if_num_data_valid, // for FRP
+    output wire [ADDR_WIDTH:0]   if_fifo_cap,       // for FRP
 
     output wire                  if_empty_n,
     input  wire                  if_read_ce,
@@ -60,6 +62,8 @@ localparam
 
 //------------------------Body---------------------------
     // num_data_valid 
+    assign if_num_data_valid = mOutPtr;
+    assign if_fifo_cap       = DEPTH;
 
     // almost full/empty 
 
@@ -125,7 +129,7 @@ endmodule
 module top_fifo_w32_d2_S_ShiftReg
 #(parameter
     DATA_WIDTH  = 32,
-    ADDR_WIDTH  = 1,
+    ADDR_WIDTH  = 2,
     DEPTH       = 2)
 (
     input  wire                  clk,

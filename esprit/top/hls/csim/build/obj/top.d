@@ -51,4 +51,7 @@ obj/top.o: ../../../../top.cpp ../../../../top.hpp \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_cbrt_apfixed.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_hypot_apfixed.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_ldexp_apfixed.h \
-  C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/qrf.hpp
+  C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/qrf.hpp \
+  ../../../../least_squares.hpp \
+  C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/qr_inverse.hpp \
+  C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp

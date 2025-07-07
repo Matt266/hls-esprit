@@ -1,6 +1,7 @@
 #include "test_covariance.hpp"
 #include "test_evd.hpp"
 #include "test_ls.hpp"
+#include "test_doa_retrieval.hpp"
 
 #include "top.hpp"
 
@@ -20,6 +21,10 @@ int main () {
     ret = test_ls(1e-4);
 
     if (ret != 0) return ret+30;
+
+    ret = test_doa_retrieval(1e-4);
+
+    if (ret != 0) return ret+40;
 
     return ret;
 }

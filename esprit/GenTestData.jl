@@ -248,6 +248,9 @@ constexpr float Delta = {:f};
 constexpr float frequency = {:f};
 constexpr float c0 = {:f};
 
+constexpr float phasors_real[N] = {:s};
+constexpr float phasors_imag[N] = {:s};
+
 // for reference
 constexpr float angles[N] = {:s};
 
@@ -261,6 +264,8 @@ content = format(fmt,
     Δ,
     f,
     c0,
+    wrap_long_line(format_cpp_array(real.(Φ))),
+    wrap_long_line(format_cpp_array(imag.(Φ))),
     wrap_long_line(format_cpp_array(angles)),
     wrap_long_line(format_cpp_array(angles_est)),
 )

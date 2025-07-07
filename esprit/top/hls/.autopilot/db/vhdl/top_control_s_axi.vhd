@@ -35,8 +35,9 @@ port (
     RVALID                :out  STD_LOGIC;
     RREADY                :in   STD_LOGIC;
     interrupt             :out  STD_LOGIC;
-    args_a                :out  STD_LOGIC_VECTOR(31 downto 0);
-    args_b                :out  STD_LOGIC_VECTOR(31 downto 0);
+    args_Delta            :out  STD_LOGIC_VECTOR(31 downto 0);
+    args_frequency        :out  STD_LOGIC_VECTOR(31 downto 0);
+    args_c                :out  STD_LOGIC_VECTOR(31 downto 0);
     ap_start              :out  STD_LOGIC;
     ap_done               :in   STD_LOGIC;
     ap_ready              :in   STD_LOGIC;
@@ -70,12 +71,15 @@ end entity top_control_s_axi;
 --        others - reserved
 -- 0x10 : Auto Restart Counter 0
 --        bit 31~0 - auto_restart_counter_0 (Read/Write)
--- 0x14 : Data signal of args_a
---        bit 31~0 - args_a[31:0] (Read/Write)
+-- 0x14 : Data signal of args_Delta
+--        bit 31~0 - args_Delta[31:0] (Read/Write)
 -- 0x18 : reserved
--- 0x1c : Data signal of args_b
---        bit 31~0 - args_b[31:0] (Read/Write)
+-- 0x1c : Data signal of args_frequency
+--        bit 31~0 - args_frequency[31:0] (Read/Write)
 -- 0x20 : reserved
+-- 0x24 : Data signal of args_c
+--        bit 31~0 - args_c[31:0] (Read/Write)
+-- 0x28 : reserved
 -- (SC = Self Clear, COR = Clear on Read, TOW = Toggle on Write, COH = Clear on Handshake)
 
 architecture behave of top_control_s_axi is
@@ -88,10 +92,12 @@ architecture behave of top_control_s_axi is
     constant ADDR_IER                    : INTEGER := 16#08#;
     constant ADDR_ISR                    : INTEGER := 16#0c#;
     constant ADDR_AUTO_RESTART_COUNTER_0 : INTEGER := 16#10#;
-    constant ADDR_ARGS_A_DATA_0          : INTEGER := 16#14#;
-    constant ADDR_ARGS_A_CTRL            : INTEGER := 16#18#;
-    constant ADDR_ARGS_B_DATA_0          : INTEGER := 16#1c#;
-    constant ADDR_ARGS_B_CTRL            : INTEGER := 16#20#;
+    constant ADDR_ARGS_DELTA_DATA_0      : INTEGER := 16#14#;
+    constant ADDR_ARGS_DELTA_CTRL        : INTEGER := 16#18#;
+    constant ADDR_ARGS_FREQUENCY_DATA_0  : INTEGER := 16#1c#;
+    constant ADDR_ARGS_FREQUENCY_CTRL    : INTEGER := 16#20#;
+    constant ADDR_ARGS_C_DATA_0          : INTEGER := 16#24#;
+    constant ADDR_ARGS_C_CTRL            : INTEGER := 16#28#;
     constant ADDR_BITS         : INTEGER := 6;
 
     signal waddr               : UNSIGNED(ADDR_BITS-1 downto 0);
@@ -126,8 +132,9 @@ architecture behave of top_control_s_axi is
     signal INFINITE            : UNSIGNED(31 downto 0) := (others => '1');
     signal auto_restart_counter : UNSIGNED(31 downto 0) := (others => '0');
     signal auto_restart_enable : STD_LOGIC;
-    signal int_args_a          : UNSIGNED(31 downto 0) := (others => '0');
-    signal int_args_b          : UNSIGNED(31 downto 0) := (others => '0');
+    signal int_args_Delta      : UNSIGNED(31 downto 0) := (others => '0');
+    signal int_args_frequency  : UNSIGNED(31 downto 0) := (others => '0');
+    signal int_args_c          : UNSIGNED(31 downto 0) := (others => '0');
 
 
 begin
@@ -259,10 +266,12 @@ begin
                         rdata_data(1 downto 0) <= int_isr;
                     when ADDR_AUTO_RESTART_COUNTER_0 =>
                         rdata_data <= RESIZE(int_auto_restart_counter_0, 32);
-                    when ADDR_ARGS_A_DATA_0 =>
-                        rdata_data <= RESIZE(int_args_a(31 downto 0), 32);
-                    when ADDR_ARGS_B_DATA_0 =>
-                        rdata_data <= RESIZE(int_args_b(31 downto 0), 32);
+                    when ADDR_ARGS_DELTA_DATA_0 =>
+                        rdata_data <= RESIZE(int_args_Delta(31 downto 0), 32);
+                    when ADDR_ARGS_FREQUENCY_DATA_0 =>
+                        rdata_data <= RESIZE(int_args_frequency(31 downto 0), 32);
+                    when ADDR_ARGS_C_DATA_0 =>
+                        rdata_data <= RESIZE(int_args_c(31 downto 0), 32);
                     when others =>
                         NULL;
                     end case;
@@ -280,8 +289,9 @@ begin
     sw_reset             <= int_sw_reset;
     infnt_auto_restart   <= '1' when int_auto_restart = '1' or (int_auto_restart_counter_0 = INFINITE) else '0';
     auto_restart_enable  <= '1' when infnt_auto_restart = '1' or (auto_restart_counter < int_auto_restart_counter_0) else '0';
-    args_a               <= STD_LOGIC_VECTOR(int_args_a);
-    args_b               <= STD_LOGIC_VECTOR(int_args_b);
+    args_Delta           <= STD_LOGIC_VECTOR(int_args_Delta);
+    args_frequency       <= STD_LOGIC_VECTOR(int_args_frequency);
+    args_c               <= STD_LOGIC_VECTOR(int_args_c);
 
     process (ACLK)
     begin
@@ -500,10 +510,10 @@ begin
     begin
         if (ACLK'event and ACLK = '1') then
             if (ARESET = '1') then
-                int_args_a(31 downto 0) <= (others => '0');
+                int_args_Delta(31 downto 0) <= (others => '0');
             elsif (ACLK_EN = '1') then
-                if (w_hs = '1' and waddr = ADDR_ARGS_A_DATA_0) then
-                    int_args_a(31 downto 0) <= (UNSIGNED(WDATA(31 downto 0)) and wmask(31 downto 0)) or ((not wmask(31 downto 0)) and int_args_a(31 downto 0));
+                if (w_hs = '1' and waddr = ADDR_ARGS_DELTA_DATA_0) then
+                    int_args_Delta(31 downto 0) <= (UNSIGNED(WDATA(31 downto 0)) and wmask(31 downto 0)) or ((not wmask(31 downto 0)) and int_args_Delta(31 downto 0));
                 end if;
             end if;
         end if;
@@ -513,10 +523,23 @@ begin
     begin
         if (ACLK'event and ACLK = '1') then
             if (ARESET = '1') then
-                int_args_b(31 downto 0) <= (others => '0');
+                int_args_frequency(31 downto 0) <= (others => '0');
             elsif (ACLK_EN = '1') then
-                if (w_hs = '1' and waddr = ADDR_ARGS_B_DATA_0) then
-                    int_args_b(31 downto 0) <= (UNSIGNED(WDATA(31 downto 0)) and wmask(31 downto 0)) or ((not wmask(31 downto 0)) and int_args_b(31 downto 0));
+                if (w_hs = '1' and waddr = ADDR_ARGS_FREQUENCY_DATA_0) then
+                    int_args_frequency(31 downto 0) <= (UNSIGNED(WDATA(31 downto 0)) and wmask(31 downto 0)) or ((not wmask(31 downto 0)) and int_args_frequency(31 downto 0));
+                end if;
+            end if;
+        end if;
+    end process;
+
+    process (ACLK)
+    begin
+        if (ACLK'event and ACLK = '1') then
+            if (ARESET = '1') then
+                int_args_c(31 downto 0) <= (others => '0');
+            elsif (ACLK_EN = '1') then
+                if (w_hs = '1' and waddr = ADDR_ARGS_C_DATA_0) then
+                    int_args_c(31 downto 0) <= (UNSIGNED(WDATA(31 downto 0)) and wmask(31 downto 0)) or ((not wmask(31 downto 0)) and int_args_c(31 downto 0));
                 end if;
             end if;
         end if;

@@ -3,11 +3,11 @@
 #include "welford_covariance.hpp"
 #include "qr_iteration.hpp"
 #include "least_squares.hpp"
+#include "doa_retrieval.hpp"
 
 void top(top_axil_args *args, 
-        hls::stream<hls::x_complex<float>> &matrixXStrm,
-        hls::stream<hls::x_complex<float>> &matrixAStrm,
-        hls::stream<hls::x_complex<float>> &matrixBStrm){ 
+        hls::stream<hls::x_complex<float>> &vectorPhasorsStrm,
+        hls::stream<float> &vectorDoAsStrm){ 
         //hls::stream<hls::x_complex<float>> &vectorEigvalsStrm,
         //hls::stream<hls::x_complex<float>> &matrixEigvecsStrm){
     #pragma HLS INTERFACE mode=s_axilite port=return
@@ -15,8 +15,9 @@ void top(top_axil_args *args,
 
 
     #pragma HLS disaggregate variable = args
-    #pragma HLS interface s_axilite port = args->a
-    #pragma HLS interface s_axilite port = args->b
+    #pragma HLS interface s_axilite port = args->Delta
+    #pragma HLS interface s_axilite port = args->frequency
+    #pragma HLS interface s_axilite port = args->c
 
     #pragma HLS DATAFLOW
 
@@ -26,5 +27,6 @@ void top(top_axil_args *args,
     //welford_covariance<N>(num_snapshots, vectorXStrm, matrixRStrm);
     ////qr_iteration<N>(eigvec_iters, matrixRStrm, vectorEigvalsStrm);
     //qr_iteration<N>(eigvec_iters, matrixRStrm, vectorEigvalsStrm, matrixEigvecsStrm);
-    least_squares<N>(matrixAStrm, matrixBStrm, matrixXStrm);
+    //least_squares<N>(matrixAStrm, matrixBStrm, matrixXStrm);
+    retrieve_doas<N>(args->Delta, args->frequency, args->c, vectorPhasorsStrm, vectorDoAsStrm);
 }

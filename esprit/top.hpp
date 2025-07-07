@@ -9,10 +9,14 @@ constexpr int N = 4;
 
 constexpr int num_snapshots = 500;
 constexpr int eigvec_iters = 180;
+constexpr int eigval_iters = 180;
+
+constexpr float c0 = 299792458.000000;
 
 struct top_axil_args{
-    int a;
-    int b;
+    float Delta;
+    float frequency;
+    float c;
 };
 
 void top(top_axil_args *args, 

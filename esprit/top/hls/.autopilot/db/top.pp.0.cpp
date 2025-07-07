@@ -6191,13 +6191,17 @@ constexpr int N = 4;
 
 constexpr int num_snapshots = 500;
 constexpr int eigvec_iters = 180;
+constexpr int eigval_iters = 180;
+
+constexpr float c0 = 299792458.000000;
 
 struct top_axil_args{
-    int a;
-    int b;
+    float Delta;
+    float frequency;
+    float c;
 };
 
-__attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args,
+void top(top_axil_args *args,
         hls::stream<hls::x_complex<float>> &matrixXStrm,
         hls::stream<hls::x_complex<float>> &matrixAStrm,
         hls::stream<hls::x_complex<float>> &matrixBStrm);
@@ -55600,11 +55604,48 @@ void least_squares(hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<
         (matrixInverseAStrm, matrixBStrm, matrixXStrm);
 }
 # 6 "top.cpp" 2
+# 1 "./doa_retrieval.hpp" 1
+
+
+
+
+
+# 1 "C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/8.3.0/win64.o/nt\\lib\\gcc\\x86_64-w64-mingw32\\8.3.0\\include\\c++\\cmath" 1 3
+# 40 "C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/8.3.0/win64.o/nt\\lib\\gcc\\x86_64-w64-mingw32\\8.3.0\\include\\c++\\cmath" 3
+# 7 "./doa_retrieval.hpp" 2
+
+
+template<int N>
+void retrieve_doas(float Delta, float f, float c, hls::stream<hls::x_complex<float>> &vectorPhasorsStrm, hls::stream<float> &vectorDoAsStrm){
+    const float PI = 3.14159265359;
+    const float rad2deg = 180/PI;
+
+    hls::x_complex<float> Phasors[N];
+    float DoAs[N];
+
+    VITIS_LOOP_17_1: for(int i = 0; i < N; i++){
+#pragma HLS PIPELINE
+ Phasors[i] = vectorPhasorsStrm.read();
+    }
+
+    float k = 2*PI*f/c;
+
+    VITIS_LOOP_24_2: for(int i = 0; i < N; i++){
+#pragma HLS UNROLL
+ float angle = hls::atan2f(Phasors[i].imag(), Phasors[i].real());
+        DoAs[i] = rad2deg*hls::asinf(angle/(k*Delta));
+    }
+
+    VITIS_LOOP_30_3: for(int i = 0; i < N; i++){
+#pragma HLS PIPELINE
+ vectorDoAsStrm.write(DoAs[i]);
+    }
+}
+# 7 "top.cpp" 2
 
 __attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args,
-        hls::stream<hls::x_complex<float>> &matrixXStrm,
-        hls::stream<hls::x_complex<float>> &matrixAStrm,
-        hls::stream<hls::x_complex<float>> &matrixBStrm){
+        hls::stream<hls::x_complex<float>> &vectorPhasorsStrm,
+        hls::stream<float> &vectorDoAsStrm){
 #line 1 "directive"
 #pragma HLSDIRECTIVE TOP name=top
 # 10 "top.cpp"
@@ -55616,8 +55657,9 @@ __attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args,
 
 
 #pragma HLS disaggregate variable = args
-#pragma HLS interface s_axilite port = args->a
-#pragma HLS interface s_axilite port = args->b
+#pragma HLS interface s_axilite port = args->Delta
+#pragma HLS interface s_axilite port = args->frequency
+#pragma HLS interface s_axilite port = args->c
 
 #pragma HLS DATAFLOW
 
@@ -55627,5 +55669,6 @@ __attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args,
 
 
 
- least_squares<N>(matrixAStrm, matrixBStrm, matrixXStrm);
+
+ retrieve_doas<N>(args->Delta, args->frequency, args->c, vectorPhasorsStrm, vectorDoAsStrm);
 }

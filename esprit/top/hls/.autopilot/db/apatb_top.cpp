@@ -19,23 +19,22 @@
 using namespace std;
 
 // wrapc file define:
-#define AUTOTB_TVIN_args_a "../tv/cdatafile/c.top.autotvin_args_a.dat"
-#define AUTOTB_TVOUT_args_a "../tv/cdatafile/c.top.autotvout_args_a.dat"
-#define AUTOTB_TVIN_args_b "../tv/cdatafile/c.top.autotvin_args_b.dat"
-#define AUTOTB_TVOUT_args_b "../tv/cdatafile/c.top.autotvout_args_b.dat"
-#define AUTOTB_TVOUT_matrixXStrm "../tv/cdatafile/c.top.autotvout_matrixXStrm.dat"
-#define WRAPC_STREAM_SIZE_OUT_matrixXStrm "../tv/stream_size/stream_size_out_matrixXStrm.dat"
-#define WRAPC_STREAM_EGRESS_STATUS_matrixXStrm "../tv/stream_size/stream_egress_status_matrixXStrm.dat"
-#define AUTOTB_TVIN_matrixAStrm "../tv/cdatafile/c.top.autotvin_matrixAStrm.dat"
-#define WRAPC_STREAM_SIZE_IN_matrixAStrm "../tv/stream_size/stream_size_in_matrixAStrm.dat"
-#define WRAPC_STREAM_INGRESS_STATUS_matrixAStrm "../tv/stream_size/stream_ingress_status_matrixAStrm.dat"
-#define AUTOTB_TVIN_matrixBStrm "../tv/cdatafile/c.top.autotvin_matrixBStrm.dat"
-#define WRAPC_STREAM_SIZE_IN_matrixBStrm "../tv/stream_size/stream_size_in_matrixBStrm.dat"
-#define WRAPC_STREAM_INGRESS_STATUS_matrixBStrm "../tv/stream_size/stream_ingress_status_matrixBStrm.dat"
+#define AUTOTB_TVIN_args_Delta "../tv/cdatafile/c.top.autotvin_args_Delta.dat"
+#define AUTOTB_TVOUT_args_Delta "../tv/cdatafile/c.top.autotvout_args_Delta.dat"
+#define AUTOTB_TVIN_args_frequency "../tv/cdatafile/c.top.autotvin_args_frequency.dat"
+#define AUTOTB_TVOUT_args_frequency "../tv/cdatafile/c.top.autotvout_args_frequency.dat"
+#define AUTOTB_TVIN_args_c "../tv/cdatafile/c.top.autotvin_args_c.dat"
+#define AUTOTB_TVOUT_args_c "../tv/cdatafile/c.top.autotvout_args_c.dat"
+#define AUTOTB_TVIN_vectorPhasorsStrm "../tv/cdatafile/c.top.autotvin_vectorPhasorsStrm.dat"
+#define WRAPC_STREAM_SIZE_IN_vectorPhasorsStrm "../tv/stream_size/stream_size_in_vectorPhasorsStrm.dat"
+#define WRAPC_STREAM_INGRESS_STATUS_vectorPhasorsStrm "../tv/stream_size/stream_ingress_status_vectorPhasorsStrm.dat"
+#define AUTOTB_TVOUT_vectorDoAsStrm "../tv/cdatafile/c.top.autotvout_vectorDoAsStrm.dat"
+#define WRAPC_STREAM_SIZE_OUT_vectorDoAsStrm "../tv/stream_size/stream_size_out_vectorDoAsStrm.dat"
+#define WRAPC_STREAM_EGRESS_STATUS_vectorDoAsStrm "../tv/stream_size/stream_egress_status_vectorDoAsStrm.dat"
 
 
 // tvout file define:
-#define AUTOTB_TVOUT_PC_matrixXStrm "../tv/rtldatafile/rtl.top.autotvout_matrixXStrm.dat"
+#define AUTOTB_TVOUT_PC_vectorDoAsStrm "../tv/rtldatafile/rtl.top.autotvout_vectorDoAsStrm.dat"
 
 
 namespace hls::sim
@@ -1169,100 +1168,94 @@ extern "C"
 void top_hw_stub_wrapper(void*, void*, void*, void*, void*);
 
 extern "C"
-void apatb_top_hw(void* __xlx_apatb_param_args_a, void* __xlx_apatb_param_args_b, void* __xlx_apatb_param_matrixXStrm, void* __xlx_apatb_param_matrixAStrm, void* __xlx_apatb_param_matrixBStrm)
+void apatb_top_hw(void* __xlx_apatb_param_args_Delta, void* __xlx_apatb_param_args_frequency, void* __xlx_apatb_param_args_c, void* __xlx_apatb_param_vectorPhasorsStrm, void* __xlx_apatb_param_vectorDoAsStrm)
 {
   static hls::sim::Register port0 {
-    .name = "args_a",
+    .name = "args_Delta",
     .width = 32,
 #ifdef POST_CHECK
 #else
     .owriter = nullptr,
-    .iwriter = new hls::sim::Writer(AUTOTB_TVIN_args_a),
+    .iwriter = new hls::sim::Writer(AUTOTB_TVIN_args_Delta),
 #endif
   };
-  port0.param = __xlx_apatb_param_args_a;
+  port0.param = __xlx_apatb_param_args_Delta;
 
   static hls::sim::Register port1 {
-    .name = "args_b",
+    .name = "args_frequency",
     .width = 32,
 #ifdef POST_CHECK
 #else
     .owriter = nullptr,
-    .iwriter = new hls::sim::Writer(AUTOTB_TVIN_args_b),
+    .iwriter = new hls::sim::Writer(AUTOTB_TVIN_args_frequency),
 #endif
   };
-  port1.param = __xlx_apatb_param_args_b;
+  port1.param = __xlx_apatb_param_args_frequency;
 
-  static hls::sim::Stream<hls::sim::Byte<8>> port2 {
-    .width = 64,
-    .name = "matrixXStrm",
+  static hls::sim::Register port2 {
+    .name = "args_c",
+    .width = 32,
 #ifdef POST_CHECK
-    .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_matrixXStrm),
 #else
-    .writer = new hls::sim::Writer(AUTOTB_TVOUT_matrixXStrm),
-    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_OUT_matrixXStrm),
-    .gwriter = new hls::sim::Writer(WRAPC_STREAM_EGRESS_STATUS_matrixXStrm),
+    .owriter = nullptr,
+    .iwriter = new hls::sim::Writer(AUTOTB_TVIN_args_c),
 #endif
   };
-  port2.param = (hls::stream<hls::sim::Byte<8>>*)__xlx_apatb_param_matrixXStrm;
-  port2.hasWrite = true;
+  port2.param = __xlx_apatb_param_args_c;
 
   static hls::sim::Stream<hls::sim::Byte<8>> port3 {
     .width = 64,
-    .name = "matrixAStrm",
+    .name = "vectorPhasorsStrm",
 #ifdef POST_CHECK
-    .reader = new hls::sim::Reader(WRAPC_STREAM_SIZE_IN_matrixAStrm),
+    .reader = new hls::sim::Reader(WRAPC_STREAM_SIZE_IN_vectorPhasorsStrm),
 #else
-    .writer = new hls::sim::Writer(AUTOTB_TVIN_matrixAStrm),
-    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_IN_matrixAStrm),
-    .gwriter = new hls::sim::Writer(WRAPC_STREAM_INGRESS_STATUS_matrixAStrm),
+    .writer = new hls::sim::Writer(AUTOTB_TVIN_vectorPhasorsStrm),
+    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_IN_vectorPhasorsStrm),
+    .gwriter = new hls::sim::Writer(WRAPC_STREAM_INGRESS_STATUS_vectorPhasorsStrm),
 #endif
   };
-  port3.param = (hls::stream<hls::sim::Byte<8>>*)__xlx_apatb_param_matrixAStrm;
+  port3.param = (hls::stream<hls::sim::Byte<8>>*)__xlx_apatb_param_vectorPhasorsStrm;
   port3.hasWrite = false;
 
-  static hls::sim::Stream<hls::sim::Byte<8>> port4 {
-    .width = 64,
-    .name = "matrixBStrm",
+  static hls::sim::Stream<float> port4 {
+    .width = 32,
+    .name = "vectorDoAsStrm",
 #ifdef POST_CHECK
-    .reader = new hls::sim::Reader(WRAPC_STREAM_SIZE_IN_matrixBStrm),
+    .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_vectorDoAsStrm),
 #else
-    .writer = new hls::sim::Writer(AUTOTB_TVIN_matrixBStrm),
-    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_IN_matrixBStrm),
-    .gwriter = new hls::sim::Writer(WRAPC_STREAM_INGRESS_STATUS_matrixBStrm),
+    .writer = new hls::sim::Writer(AUTOTB_TVOUT_vectorDoAsStrm),
+    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_OUT_vectorDoAsStrm),
+    .gwriter = new hls::sim::Writer(WRAPC_STREAM_EGRESS_STATUS_vectorDoAsStrm),
 #endif
   };
-  port4.param = (hls::stream<hls::sim::Byte<8>>*)__xlx_apatb_param_matrixBStrm;
-  port4.hasWrite = false;
+  port4.param = (hls::stream<float>*)__xlx_apatb_param_vectorDoAsStrm;
+  port4.hasWrite = true;
 
   try {
 #ifdef POST_CHECK
     CodeState = ENTER_WRAPC_PC;
     check(port3);
     check(port4);
-    check(port2);
 #else
     static hls::sim::RefTCL tcl("../tv/cdatafile/ref.tcl");
     CodeState = DUMP_INPUTS;
     dump(port0, port0.iwriter, tcl.AESL_transaction);
     dump(port1, port1.iwriter, tcl.AESL_transaction);
+    dump(port2, port2.iwriter, tcl.AESL_transaction);
     port0.doTCL(tcl);
     port1.doTCL(tcl);
-    port3.markSize();
-    port4.markSize();
-    port3.buffer();
-    port4.buffer();
-    port2.markSize();
-    CodeState = CALL_C_DUT;
-    top_hw_stub_wrapper(__xlx_apatb_param_args_a, __xlx_apatb_param_args_b, __xlx_apatb_param_matrixXStrm, __xlx_apatb_param_matrixAStrm, __xlx_apatb_param_matrixBStrm);
-    port2.buffer();
-    dump(port3, tcl.AESL_transaction);
-    dump(port4, tcl.AESL_transaction);
-    port3.doTCL(tcl);
-    port4.doTCL(tcl);
-    CodeState = DUMP_OUTPUTS;
-    dump(port2, tcl.AESL_transaction);
     port2.doTCL(tcl);
+    port3.markSize();
+    port3.buffer();
+    port4.markSize();
+    CodeState = CALL_C_DUT;
+    top_hw_stub_wrapper(__xlx_apatb_param_args_Delta, __xlx_apatb_param_args_frequency, __xlx_apatb_param_args_c, __xlx_apatb_param_vectorPhasorsStrm, __xlx_apatb_param_vectorDoAsStrm);
+    port4.buffer();
+    dump(port3, tcl.AESL_transaction);
+    port3.doTCL(tcl);
+    CodeState = DUMP_OUTPUTS;
+    dump(port4, tcl.AESL_transaction);
+    port4.doTCL(tcl);
     tcl.AESL_transaction++;
 #endif
   } catch (const hls::sim::SimException &e) {

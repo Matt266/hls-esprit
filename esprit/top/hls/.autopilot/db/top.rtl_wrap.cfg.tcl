@@ -4,7 +4,7 @@ set moduleIsExternC "1"
 set rawDecl ""
 set globalVariable ""
 set PortList ""
-set PortName "args_a"
+set PortName "args_Delta"
 set BitWidth "32"
 set ArrayOpt ""
 set Const "0"
@@ -16,7 +16,7 @@ set Interface "wire"
 set DataType "void"
 set Port [list $PortName $Interface $DataType $Pointer $Dims $Const    $Volatile $ArrayOpt]
 lappend PortList $Port
-set PortName "args_b"
+set PortName "args_frequency"
 set BitWidth "32"
 set ArrayOpt ""
 set Const "0"
@@ -28,7 +28,19 @@ set Interface "wire"
 set DataType "void"
 set Port [list $PortName $Interface $DataType $Pointer $Dims $Const    $Volatile $ArrayOpt]
 lappend PortList $Port
-set PortName "matrixXStrm"
+set PortName "args_c"
+set BitWidth "32"
+set ArrayOpt ""
+set Const "0"
+set Volatile "1"
+set Pointer "1"
+set Reference "0"
+set Dims [list 0]
+set Interface "wire"
+set DataType "void"
+set Port [list $PortName $Interface $DataType $Pointer $Dims $Const    $Volatile $ArrayOpt]
+lappend PortList $Port
+set PortName "vectorPhasorsStrm"
 set BitWidth "32"
 set ArrayOpt ""
 set Const "0"
@@ -40,19 +52,7 @@ set Interface "[list AP_STREAM 0]"
 set DataType "int"
 set Port [list $PortName $Interface $DataType $Pointer $Dims $Const    $Volatile $ArrayOpt]
 lappend PortList $Port
-set PortName "matrixAStrm"
-set BitWidth "32"
-set ArrayOpt ""
-set Const "0"
-set Volatile "0"
-set Pointer "0"
-set Reference "0"
-set Dims [list 0]
-set Interface "[list AP_STREAM 0]"
-set DataType "int"
-set Port [list $PortName $Interface $DataType $Pointer $Dims $Const    $Volatile $ArrayOpt]
-lappend PortList $Port
-set PortName "matrixBStrm"
+set PortName "vectorDoAsStrm"
 set BitWidth "32"
 set ArrayOpt ""
 set Const "0"

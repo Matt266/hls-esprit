@@ -2,245 +2,62 @@
     <item name="Total Instructions per Compilation Phase">
         <table>
             <keys size="4">Phase, Step, Instructions, Description</keys>
-            <column name="Compile/Link">, 18524, After all functions are compiled and linked into a single design</column>
+            <column name="Compile/Link">, 37366, After all functions are compiled and linked into a single design</column>
             <column name="">, , </column>
             <column name="Unroll/Inline">, , After user unroll and inline pragmas are applied</column>
-            <column name="">(1) unroll,  4347, user unroll pragmas are applied</column>
-            <column name="">(2) simplification,  3388, simplification of applied user unroll pragmas</column>
-            <column name="">(3) inline,  3563, user inline pragmas are applied</column>
-            <column name="">(4) simplification,  1202, simplification of applied user inline pragmas</column>
+            <column name="">(1) unroll, 10949, user unroll pragmas are applied</column>
+            <column name="">(2) simplification,  7170, simplification of applied user unroll pragmas</column>
+            <column name="">(3) inline,  6652, user inline pragmas are applied</column>
+            <column name="">(4) simplification,  3556, simplification of applied user inline pragmas</column>
             <column name="">, , </column>
             <column name="Array/Struct">, , After user array partition and struct aggregate/disaggregate pragmas are applied</column>
-            <column name="">(1) array partition,  1400, user array partition pragmas are applied</column>
-            <column name="">(2) simplification,  1318, simplification of applied user array partition &amp; struct aggregate/disaggregate pragmas</column>
-            <column name="">(3) aggregate/disaggregate ,  1344, user struct aggregate/disaggregate pragmas are applied</column>
-            <column name="">(4) array reshape,  1501, apply array reshape pragmas</column>
-            <column name="">(5) access patterns,  1504, array access pattern optmizations</column>
+            <column name="">(1) array partition,  3554, user array partition pragmas are applied</column>
+            <column name="">(2) simplification,  3554, simplification of applied user array partition &amp; struct aggregate/disaggregate pragmas</column>
+            <column name="">(3) aggregate/disaggregate ,  3555, user struct aggregate/disaggregate pragmas are applied</column>
+            <column name="">(4) array reshape,  3562, apply array reshape pragmas</column>
+            <column name="">(5) access patterns,  3582, array access pattern optmizations</column>
             <column name="">, , </column>
             <column name="Performance">, , After transformations are applied to meet performance pragma targets</column>
-            <column name="">(1) loop simplification,  1474, loop and instruction simplification</column>
-            <column name="">(2) parallelization,  1412, loops are unrolled or pipelined to meet performance targets</column>
-            <column name="">(3) array partition,  1292, arrays are partitioned to meet performance targets</column>
-            <column name="">(4) simplification,  1286, simplification of design after performance transformations</column>
+            <column name="">(1) loop simplification,  3310, loop and instruction simplification</column>
+            <column name="">(2) parallelization,  3290, loops are unrolled or pipelined to meet performance targets</column>
+            <column name="">(3) array partition,  3290, arrays are partitioned to meet performance targets</column>
+            <column name="">(4) simplification,  3290, simplification of design after performance transformations</column>
             <column name="">, , </column>
             <column name="HW Transforms">, , After hardware transfomations</column>
-            <column name="">(1) lowering,  1344, initial conversion to HW specific instructions</column>
-            <column name="">(2) optimizations,  1422, high level synthesis optimizations</column>
+            <column name="">(1) lowering,  3313, initial conversion to HW specific instructions</column>
+            <column name="">(2) optimizations,  3312, high level synthesis optimizations</column>
         </table>
     </item>
     <item name="Instructions per Function for each Compilation Phase">
         <hiertable>
             <header size="7" col0="Function" col1="Location" col2="Compile/Link" col3="Unroll/Inline" col4="Array/Struct" col5="Performance" col6="HW Transforms"/>
             <rows>
-                <row id="0" col0="top" col1="top.cpp:7" col2="18524" col3="1202" col4="1504" col5="1286" col6="1422">
-                    <row id="50" col0="least_squares&lt;4&gt;" col1="least_squares.hpp:56" col2="18510" col3="1194" col4="1498" col5="1277" col6="1397">
-                        <row id="9" col0="qrInverse&lt;4, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt;, xf::solver::qrInverseTraits&lt;4, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt; &gt;" col1="qr_inverse.hpp:104" col2="18093" col3="946" col4="1137" col5="996" col6="1084">
-                            <row id="26" col0="qrf&lt;true, 4, 4, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt;, xf::solver::qrfTraits&gt;" col1="qrf.hpp:867" col2="17082" col3="617" col4="769" col5="630" col6="633">
-                                <row id="38" col0="qrf_alt&lt;true, 4, 4, xf::solver::qrfTraits, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;" col1="qrf.hpp:702" col2="17080" col3="615" col4="767" col5="628" col6="631">
-                                    <row id="2" col0="qrf_alt_config" col1="qrf.hpp:488" col2="263" col3="" col4="" col5="" col6=""/>
-                                    <row id="30" col0="x_complex" col1="hls_x_complex.h:50" col2="6" col3="" col4="" col5="" col6=""/>
-                                    <row id="43" col0="operator=" col1="hls_x_complex.h:75" col2="44" col2_disp="   44 (2 calls)" col3="" col4="" col5="" col6="">
-                                        <row id="37" col0="x_complex" col1="hls_x_complex.h:48" col2="14" col2_disp="   14 (2 calls)" col3="" col4="" col5="" col6=""/>
-                                    </row>
-                                    <row id="35" col0="qrf_givens&lt;float&gt;" col1="qrf.hpp:353" col2="15218" col3="173" col4="173" col5="" col6="">
-                                        <row id="30" col0="x_complex" col1="hls_x_complex.h:50" col2="6" col3="" col4="" col5="" col6=""/>
-                                        <row id="32" col0="qrf_magnitude&lt;float&gt;" col1="qrf.hpp:187" col2="7834" col2_disp="7,834 (2 calls)" col3="" col4="" col5="" col6="">
-                                            <row id="29" col0="real" col1="hls_x_complex.h:65" col2="8" col2_disp="    8 (4 calls)" col3="" col4="" col5="" col6=""/>
-                                            <row id="19" col0="abs" col1="absfloat.cpp:6" col2="7688" col2_disp="7,688 (8 calls)" col3="" col4="" col5="" col6="">
-                                                <row id="6" col0="generic_fabs&lt;float&gt;" col1="hls_fabs.h:12" col2="7672" col2_disp="7,672 (8 calls)" col3="" col4="" col5="" col6="">
-                                                    <row id="36" col0="generic_copysign&lt;float&gt;" col1="hls_copysign.h:10" col2="7656" col2_disp="7,656 (8 calls)" col3="" col4="" col5="" col6="">
-                                                        <row id="1" col0="fp_struct" col1="x_hls_utils.h:283" col2="5088" col2_disp="5,088 (16 calls)" col3="" col4="" col5="" col6=""/>
-                                                        <row id="33" col0="to_ieee" col1="x_hls_utils.h:346" col2="2424" col2_disp="2,424 (8 calls)" col3="" col4="" col5="" col6="">
-                                                            <row id="41" col0="to_float" col1="x_hls_utils.h:322" col2="2408" col2_disp="2,408 (8 calls)" col3="" col4="" col5="" col6="">
-                                                                <row id="47" col0="data" col1="x_hls_utils.h:309" col2="2232" col2_disp="2,232 (8 calls)" col3="" col4="" col5="" col6=""/>
-                                                            </row>
-                                                        </row>
-                                                    </row>
-                                                </row>
-                                            </row>
-                                            <row id="16" col0="imag" col1="hls_x_complex.h:70" col2="8" col2_disp="    8 (4 calls)" col3="" col4="" col5="" col6=""/>
-                                            <row id="28" col0="x_sqrt" col1="x_matrix_utils.hpp:80" col2="4" col2_disp="    4 (2 calls)" col3="" col4="" col5="" col6=""/>
-                                        </row>
-                                        <row id="29" col0="real" col1="hls_x_complex.h:65" col2="12" col2_disp="   12 (6 calls)" col3="" col4="" col5="" col6=""/>
-                                        <row id="19" col0="abs" col1="absfloat.cpp:6" col2="5766" col2_disp="5,766 (6 calls)" col3="40" col3_disp="  40 (5 calls)" col4="40" col4_disp="  40 (5 calls)" col5="" col6="">
-                                            <row id="6" col0="generic_fabs&lt;float&gt;" col1="hls_fabs.h:12" col2="5754" col2_disp="5,754 (6 calls)" col3="" col4="" col5="" col6="">
-                                                <row id="36" col0="generic_copysign&lt;float&gt;" col1="hls_copysign.h:10" col2="5742" col2_disp="5,742 (6 calls)" col3="" col4="" col5="" col6="">
-                                                    <row id="1" col0="fp_struct" col1="x_hls_utils.h:283" col2="3816" col2_disp="3,816 (12 calls)" col3="" col4="" col5="" col6=""/>
-                                                    <row id="33" col0="to_ieee" col1="x_hls_utils.h:346" col2="1818" col2_disp="1,818 (6 calls)" col3="" col4="" col5="" col6="">
-                                                        <row id="41" col0="to_float" col1="x_hls_utils.h:322" col2="1806" col2_disp="1,806 (6 calls)" col3="" col4="" col5="" col6="">
-                                                            <row id="47" col0="data" col1="x_hls_utils.h:309" col2="1674" col2_disp="1,674 (6 calls)" col3="" col4="" col5="" col6=""/>
-                                                        </row>
-                                                    </row>
+                <row id="0" col0="top" col1="top.cpp:8" col2="37366" col3="3556" col4="3582" col5="3290" col6="3312">
+                    <row id="17" col0="retrieve_doas&lt;4&gt;" col1="doa_retrieval.hpp:10" col2="37345" col3="3544" col4="3572" col5="3280" col6="3284">
+                        <row id="8" col0="imag" col1="hls_x_complex.h:70" col2="2" col3="" col4="" col5="" col6=""/>
+                        <row id="20" col0="real" col1="hls_x_complex.h:65" col2="2" col3="" col4="" col5="" col6=""/>
+                        <row id="21" col0="atan2f" col1="atan2float.cpp:10" col2="31725" col3="" col4="" col5="" col6="">
+                            <row id="2" col0="atan2" col1="atan2float.cpp:6" col2="31723" col3="" col4="" col5="" col6=""/>
+                        </row>
+                        <row id="1" col0="asinf" col1="asinfloat.cpp:10" col2="5537" col3="" col4="" col5="" col6="">
+                            <row id="25" col0="asin" col1="asinfloat.cpp:6" col2="5535" col3="" col4="" col5="" col6="">
+                                <row id="16" col0="asin" col1="hls_asinacos_float.cpp:37" col2="5533" col3="" col4="" col5="" col6="">
+                                    <row id="23" col0="generic_asin&lt;float&gt;" col1="hls_asin_acos.h:55" col2="5531" col3="" col4="" col5="" col6="">
+                                        <row id="19" col0="fp_struct" col1="x_hls_utils.h:283" col2="318" col3="" col4="" col5="" col6=""/>
+                                        <row id="6" col0="generic_nan&lt;float&gt;" col1="hls_nan.h:10" col2="1179" col2_disp="1,179 (3 calls)" col3="" col4="" col5="" col6="">
+                                            <row id="7" col0="fp_struct" col1="x_hls_utils.h:281" col2="12" col2_disp="   12 (3 calls)" col3="" col4="" col5="" col6=""/>
+                                            <row id="22" col0="to_ieee" col1="x_hls_utils.h:346" col2="909" col2_disp="  909 (3 calls)" col3="" col4="" col5="" col6="">
+                                                <row id="24" col0="to_float" col1="x_hls_utils.h:322" col2="903" col2_disp="  903 (3 calls)" col3="" col4="" col5="" col6="">
+                                                    <row id="10" col0="data" col1="x_hls_utils.h:309" col2="837" col2_disp="  837 (3 calls)" col3="" col4="" col5="" col6=""/>
                                                 </row>
                                             </row>
                                         </row>
-                                        <row id="44" col0="is_zero&lt;float&gt;" col1="qrf.hpp:102" col2="140" col2_disp="  140 (4 calls)" col3="" col4="" col5="" col6=""/>
-                                        <row id="16" col0="imag" col1="hls_x_complex.h:70" col2="6" col2_disp="    6 (3 calls)" col3="" col4="" col5="" col6=""/>
-                                        <row id="31" col0="x_copysign" col1="x_matrix_utils.hpp:92" col2="961" col3="" col4="" col5="" col6="">
-                                            <row id="53" col0="copysignf" col1="copysignfloat.cpp:6" col2="959" col3="" col4="" col5="" col6="">
-                                                <row id="36" col0="generic_copysign&lt;float&gt;" col1="hls_copysign.h:10" col2="957" col3="" col4="" col5="" col6="">
-                                                    <row id="1" col0="fp_struct" col1="x_hls_utils.h:283" col2="636" col2_disp="  636 (2 calls)" col3="" col4="" col5="" col6=""/>
-                                                    <row id="33" col0="to_ieee" col1="x_hls_utils.h:346" col2="303" col3="" col4="" col5="" col6="">
-                                                        <row id="41" col0="to_float" col1="x_hls_utils.h:322" col2="301" col3="" col4="" col5="" col6="">
-                                                            <row id="47" col0="data" col1="x_hls_utils.h:309" col2="279" col3="" col4="" col5="" col6=""/>
-                                                        </row>
-                                                    </row>
-                                                </row>
-                                            </row>
-                                        </row>
-                                        <row id="43" col0="operator=" col1="hls_x_complex.h:75" col2="132" col2_disp="  132 (6 calls)" col3="" col4="" col5="" col6="">
-                                            <row id="37" col0="x_complex" col1="hls_x_complex.h:48" col2="42" col2_disp="   42 (6 calls)" col3="" col4="" col5="" col6=""/>
-                                        </row>
-                                        <row id="10" col0="operator/" col1="hls_x_complex.h:155" col2="72" col2_disp="   72 (3 calls)" col3="" col4="" col5="" col6="">
-                                            <row id="48" col0="operator/=" col1="hls_x_complex.h:131" col2="60" col2_disp="   60 (3 calls)" col3="" col4="" col5="" col6=""/>
-                                        </row>
-                                        <row id="24" col0="x_conj&lt;float&gt;" col1="hls_x_complex.h:351" col2="84" col2_disp="   84 (3 calls)" col3="" col4="" col5="" col6="">
-                                            <row id="13" col0="x_conj&lt;float&gt;" col1="hls_x_complex.h:343" col2="57" col2_disp="   57 (3 calls)" col3="" col4="" col5="" col6="">
-                                                <row id="16" col0="imag" col1="hls_x_complex.h:70" col2="6" col2_disp="    6 (3 calls)" col3="" col4="" col5="" col6=""/>
-                                                <row id="18" col0="imag" col1="hls_x_complex.h:72" col2="12" col2_disp="   12 (3 calls)" col3="" col4="" col5="" col6=""/>
-                                            </row>
-                                        </row>
-                                        <row id="14" col0="operator-" col1="hls_x_complex.h:258" col2="35" col3="" col4="" col5="" col6="">
-                                            <row id="29" col0="real" col1="hls_x_complex.h:65" col2="2" col3="" col4="" col5="" col6=""/>
-                                            <row id="42" col0="real" col1="hls_x_complex.h:67" col2="4" col3="" col4="" col5="" col6=""/>
-                                            <row id="16" col0="imag" col1="hls_x_complex.h:70" col2="2" col3="" col4="" col5="" col6=""/>
-                                            <row id="18" col0="imag" col1="hls_x_complex.h:72" col2="4" col3="" col4="" col5="" col6=""/>
-                                        </row>
-                                    </row>
-                                    <row id="3" col0="qrf_mm_or_mag&lt;hls::x_complex&lt;float&gt; &gt;" col1="qrf.hpp:140" col2="568" col3="95" col4="95" col5="" col6="">
-                                        <row id="22" col0="qrf_vm&lt;hls::x_complex&lt;float&gt; &gt;" col1="qrf.hpp:124" col2="412" col2_disp="  412 (2 calls)" col3="34" col3_disp="  34 (2 calls)" col4="34" col4_disp="  34 (2 calls)" col5="" col6="">
-                                            <row id="4" col0="operator*" col1="hls_x_complex.h:119" col2="304" col2_disp="  304 (4 calls)" col3="" col4="" col5="" col6="">
-                                                <row id="20" col0="operator*=" col1="hls_x_complex.h:96" col2="288" col2_disp="  288 (4 calls)" col3="" col4="" col5="" col6="">
-                                                    <row id="29" col0="real" col1="hls_x_complex.h:65" col2="16" col2_disp="   16 (8 calls)" col3="" col4="" col5="" col6=""/>
-                                                    <row id="16" col0="imag" col1="hls_x_complex.h:70" col2="16" col2_disp="   16 (8 calls)" col3="" col4="" col5="" col6=""/>
-                                                    <row id="37" col0="x_complex" col1="hls_x_complex.h:48" col2="28" col2_disp="   28 (4 calls)" col3="" col4="" col5="" col6=""/>
-                                                </row>
-                                            </row>
-                                            <row id="46" col0="operator+" col1="hls_x_complex.h:201" col2="88" col2_disp="   88 (2 calls)" col3="" col4="" col5="" col6="">
-                                                <row id="25" col0="operator+=" col1="hls_x_complex.h:177" col2="70" col2_disp="   70 (2 calls)" col3="" col4="" col5="" col6="">
-                                                    <row id="29" col0="real" col1="hls_x_complex.h:65" col2="4" col2_disp="    4 (2 calls)" col3="" col4="" col5="" col6=""/>
-                                                    <row id="16" col0="imag" col1="hls_x_complex.h:70" col2="4" col2_disp="    4 (2 calls)" col3="" col4="" col5="" col6=""/>
-                                                </row>
-                                            </row>
-                                        </row>
-                                        <row id="15" col0="x_real&lt;float&gt;" col1="hls_x_complex.h:363" col2="10" col2_disp="   10 (2 calls)" col3="" col4="" col5="" col6="">
-                                            <row id="11" col0="real" col1="hls_x_complex.h:64" col2="6" col2_disp="    6 (2 calls)" col3="" col4="" col5="" col6=""/>
-                                        </row>
-                                        <row id="43" col0="operator=" col1="hls_x_complex.h:75" col2="66" col2_disp="   66 (3 calls)" col3="" col4="" col5="" col6="">
-                                            <row id="37" col0="x_complex" col1="hls_x_complex.h:48" col2="21" col2_disp="   21 (3 calls)" col3="" col4="" col5="" col6=""/>
-                                        </row>
-                                    </row>
-                                    <row id="12" col0="qrf_mm&lt;hls::x_complex&lt;float&gt; &gt;" col1="qrf.hpp:130" col2="461" col3="" col4="" col5="" col6="">
-                                        <row id="22" col0="qrf_vm&lt;hls::x_complex&lt;float&gt; &gt;" col1="qrf.hpp:124" col2="412" col2_disp="  412 (2 calls)" col3="" col4="" col5="" col6="">
-                                            <row id="4" col0="operator*" col1="hls_x_complex.h:119" col2="304" col2_disp="  304 (4 calls)" col3="" col4="" col5="" col6="">
-                                                <row id="20" col0="operator*=" col1="hls_x_complex.h:96" col2="288" col2_disp="  288 (4 calls)" col3="" col4="" col5="" col6="">
-                                                    <row id="29" col0="real" col1="hls_x_complex.h:65" col2="16" col2_disp="   16 (8 calls)" col3="" col4="" col5="" col6=""/>
-                                                    <row id="16" col0="imag" col1="hls_x_complex.h:70" col2="16" col2_disp="   16 (8 calls)" col3="" col4="" col5="" col6=""/>
-                                                    <row id="37" col0="x_complex" col1="hls_x_complex.h:48" col2="28" col2_disp="   28 (4 calls)" col3="" col4="" col5="" col6=""/>
-                                                </row>
-                                            </row>
-                                            <row id="46" col0="operator+" col1="hls_x_complex.h:201" col2="88" col2_disp="   88 (2 calls)" col3="" col4="" col5="" col6="">
-                                                <row id="25" col0="operator+=" col1="hls_x_complex.h:177" col2="70" col2_disp="   70 (2 calls)" col3="" col4="" col5="" col6="">
-                                                    <row id="29" col0="real" col1="hls_x_complex.h:65" col2="4" col2_disp="    4 (2 calls)" col3="" col4="" col5="" col6=""/>
-                                                    <row id="16" col0="imag" col1="hls_x_complex.h:70" col2="4" col2_disp="    4 (2 calls)" col3="" col4="" col5="" col6=""/>
-                                                </row>
-                                            </row>
-                                        </row>
-                                    </row>
-                                    <row id="22" col0="qrf_vm&lt;hls::x_complex&lt;float&gt; &gt;" col1="qrf.hpp:124" col2="" col3="34" col3_disp="  34 (2 calls)" col4="34" col4_disp="  34 (2 calls)" col5="" col6=""/>
-                                    <row id="19" col0="abs" col1="absfloat.cpp:6" col2="" col3="" col4="" col5="40" col5_disp="  40 (5 calls)" col6="40" col6_disp="  40 (5 calls)"/>
-                                </row>
-                            </row>
-                            <row id="52" col0="backSubstitute&lt;4, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt;, xf::solver::backSubstituteTraits&lt;4, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt; &gt;" col1="back_substitute.hpp:377" col2="560" col3="168" col4="182" col5="180" col6="230">
-                                <row id="27" col0="backSubstituteTop&lt;4, xf::solver::backSubstituteTraits&lt;4, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;" col1="back_substitute.hpp:347" col2="492" col3="" col4="" col5="" col6="">
-                                    <row id="21" col0="backSubstituteAlt&lt;4, xf::solver::backSubstituteTraits&lt;4, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;" col1="back_substitute.hpp:268" col2="490" col3="" col4="" col5="" col6="">
-                                        <row id="8" col0="back_substitute_recip&lt;float&gt;" col1="back_substitute.hpp:149" col2="36" col3="" col4="" col5="" col6="">
-                                            <row id="30" col0="x_complex" col1="hls_x_complex.h:50" col2="6" col3="" col4="" col5="" col6=""/>
-                                            <row id="11" col0="real" col1="hls_x_complex.h:64" col2="3" col3="" col4="" col5="" col6=""/>
-                                            <row id="29" col0="real" col1="hls_x_complex.h:65" col2="4" col2_disp="    4 (2 calls)" col3="" col4="" col5="" col6=""/>
-                                            <row id="16" col0="imag" col1="hls_x_complex.h:70" col2="2" col3="" col4="" col5="" col6=""/>
-                                        </row>
-                                        <row id="15" col0="x_real&lt;float&gt;" col1="hls_x_complex.h:363" col2="5" col3="" col4="" col5="" col6="">
-                                            <row id="11" col0="real" col1="hls_x_complex.h:64" col2="3" col3="" col4="" col5="" col6=""/>
-                                        </row>
-                                        <row id="5" col0="x_imag&lt;float&gt;" col1="hls_x_complex.h:365" col2="5" col3="" col4="" col5="" col6="">
-                                            <row id="51" col0="imag" col1="hls_x_complex.h:69" col2="3" col3="" col4="" col5="" col6=""/>
-                                        </row>
-                                        <row id="14" col0="operator-" col1="hls_x_complex.h:258" col2="35" col3="" col4="" col5="" col6="">
-                                            <row id="29" col0="real" col1="hls_x_complex.h:65" col2="2" col3="" col4="" col5="" col6=""/>
-                                            <row id="42" col0="real" col1="hls_x_complex.h:67" col2="4" col3="" col4="" col5="" col6=""/>
-                                            <row id="16" col0="imag" col1="hls_x_complex.h:70" col2="2" col3="" col4="" col5="" col6=""/>
-                                            <row id="18" col0="imag" col1="hls_x_complex.h:72" col2="4" col3="" col4="" col5="" col6=""/>
-                                        </row>
-                                        <row id="4" col0="operator*" col1="hls_x_complex.h:119" col2="152" col2_disp="  152 (2 calls)" col3="" col4="" col5="" col6="">
-                                            <row id="20" col0="operator*=" col1="hls_x_complex.h:96" col2="144" col2_disp="  144 (2 calls)" col3="" col4="" col5="" col6="">
-                                                <row id="29" col0="real" col1="hls_x_complex.h:65" col2="8" col2_disp="    8 (4 calls)" col3="" col4="" col5="" col6=""/>
-                                                <row id="16" col0="imag" col1="hls_x_complex.h:70" col2="8" col2_disp="    8 (4 calls)" col3="" col4="" col5="" col6=""/>
-                                                <row id="37" col0="x_complex" col1="hls_x_complex.h:48" col2="14" col2_disp="   14 (2 calls)" col3="" col4="" col5="" col6=""/>
-                                            </row>
-                                        </row>
-                                        <row id="46" col0="operator+" col1="hls_x_complex.h:201" col2="44" col3="" col4="" col5="" col6="">
-                                            <row id="25" col0="operator+=" col1="hls_x_complex.h:177" col2="35" col3="" col4="" col5="" col6="">
-                                                <row id="29" col0="real" col1="hls_x_complex.h:65" col2="2" col3="" col4="" col5="" col6=""/>
-                                                <row id="16" col0="imag" col1="hls_x_complex.h:70" col2="2" col3="" col4="" col5="" col6=""/>
-                                            </row>
-                                        </row>
-                                        <row id="43" col0="operator=" col1="hls_x_complex.h:75" col2="22" col3="" col4="" col5="" col6="">
-                                            <row id="37" col0="x_complex" col1="hls_x_complex.h:48" col2="7" col3="" col4="" col5="" col6=""/>
-                                        </row>
+                                        <row id="13" col0="doublecordic_apfixed&lt;55, 3, 0, 32&gt;" col1="hls_cordic_apfixed.h:107" col2="3283" col3="" col4="" col5="" col6=""/>
                                     </row>
                                 </row>
-                                <row id="21" col0="backSubstituteAlt&lt;4, xf::solver::backSubstituteTraits&lt;4, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;" col1="back_substitute.hpp:268" col2="" col3="122" col4="123" col5="121" col6="156"/>
-                            </row>
-                            <row id="39" col0="matrixMultiply&lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt;, xf::solver::matrixMultiplyTraits&lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt; &gt;" col1="matrix_multiply.hpp:652" col2="409" col3="134" col4="173" col5="173" col6="206">
-                                <row id="7" col0="matrixMultiplyTop&lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, xf::solver::matrixMultiplyTraits&lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;" col1="matrix_multiply.hpp:543" col2="308" col3="" col4="" col5="" col6="">
-                                    <row id="17" col0="matrixMultiplyAlt2&lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, xf::solver::matrixMultiplyTraits&lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;" col1="matrix_multiply.hpp:345" col2="306" col3="" col4="" col5="" col6="">
-                                        <row id="49" col0="GetMatrixElement&lt;xf::solver::NoTranspose, 4, 4, hls::x_complex&lt;float&gt; &gt;" col1="x_matrix_utils.hpp:68" col2="18" col2_disp="   18 (2 calls)" col3="" col4="" col5="" col6="">
-                                            <row id="45" col0="GetElement&lt;4, 4, hls::x_complex&lt;float&gt; &gt;" col1="x_matrix_utils.hpp:42" col2="14" col2_disp="   14 (2 calls)" col3="" col4="" col5="" col6=""/>
-                                        </row>
-                                        <row id="4" col0="operator*" col1="hls_x_complex.h:119" col2="76" col3="" col4="" col5="" col6="">
-                                            <row id="20" col0="operator*=" col1="hls_x_complex.h:96" col2="72" col3="" col4="" col5="" col6="">
-                                                <row id="29" col0="real" col1="hls_x_complex.h:65" col2="4" col2_disp="    4 (2 calls)" col3="" col4="" col5="" col6=""/>
-                                                <row id="16" col0="imag" col1="hls_x_complex.h:70" col2="4" col2_disp="    4 (2 calls)" col3="" col4="" col5="" col6=""/>
-                                                <row id="37" col0="x_complex" col1="hls_x_complex.h:48" col2="7" col3="" col4="" col5="" col6=""/>
-                                            </row>
-                                        </row>
-                                        <row id="46" col0="operator+" col1="hls_x_complex.h:201" col2="88" col2_disp="   88 (2 calls)" col3="" col4="" col5="" col6="">
-                                            <row id="25" col0="operator+=" col1="hls_x_complex.h:177" col2="70" col2_disp="   70 (2 calls)" col3="" col4="" col5="" col6="">
-                                                <row id="29" col0="real" col1="hls_x_complex.h:65" col2="4" col2_disp="    4 (2 calls)" col3="" col4="" col5="" col6=""/>
-                                                <row id="16" col0="imag" col1="hls_x_complex.h:70" col2="4" col2_disp="    4 (2 calls)" col3="" col4="" col5="" col6=""/>
-                                            </row>
-                                        </row>
-                                    </row>
-                                </row>
-                                <row id="17" col0="matrixMultiplyAlt2&lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, xf::solver::matrixMultiplyTraits&lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;" col1="matrix_multiply.hpp:345" col2="" col3="62" col4="74" col5="74" col6="84"/>
                             </row>
                         </row>
-                        <row id="23" col0="matrixMultiply&lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt;, my_least_squares_mmul_traits&lt;4&gt; &gt;" col1="matrix_multiply.hpp:652" col2="393" col3="233" col4="354" col5="274" col6="304">
-                            <row id="40" col0="matrixMultiplyTop&lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, my_least_squares_mmul_traits&lt;4&gt;, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;" col1="matrix_multiply.hpp:543" col2="292" col3="" col4="" col5="" col6="">
-                                <row id="34" col0="matrixMultiplyAddTree&lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, my_least_squares_mmul_traits&lt;4&gt;, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;" col1="matrix_multiply.hpp:407" col2="290" col3="" col4="" col5="" col6="">
-                                    <row id="49" col0="GetMatrixElement&lt;xf::solver::NoTranspose, 4, 4, hls::x_complex&lt;float&gt; &gt;" col1="x_matrix_utils.hpp:68" col2="18" col2_disp="   18 (2 calls)" col3="" col4="" col5="" col6="">
-                                        <row id="45" col0="GetElement&lt;4, 4, hls::x_complex&lt;float&gt; &gt;" col1="x_matrix_utils.hpp:42" col2="14" col2_disp="   14 (2 calls)" col3="" col4="" col5="" col6=""/>
-                                    </row>
-                                    <row id="4" col0="operator*" col1="hls_x_complex.h:119" col2="76" col3="" col4="" col5="" col6="">
-                                        <row id="20" col0="operator*=" col1="hls_x_complex.h:96" col2="72" col3="" col4="" col5="" col6="">
-                                            <row id="29" col0="real" col1="hls_x_complex.h:65" col2="4" col2_disp="    4 (2 calls)" col3="" col4="" col5="" col6=""/>
-                                            <row id="16" col0="imag" col1="hls_x_complex.h:70" col2="4" col2_disp="    4 (2 calls)" col3="" col4="" col5="" col6=""/>
-                                            <row id="37" col0="x_complex" col1="hls_x_complex.h:48" col2="7" col3="" col4="" col5="" col6=""/>
-                                        </row>
-                                    </row>
-                                    <row id="46" col0="operator+" col1="hls_x_complex.h:201" col2="44" col3="" col4="" col5="" col6="">
-                                        <row id="25" col0="operator+=" col1="hls_x_complex.h:177" col2="35" col3="" col4="" col5="" col6="">
-                                            <row id="29" col0="real" col1="hls_x_complex.h:65" col2="2" col3="" col4="" col5="" col6=""/>
-                                            <row id="16" col0="imag" col1="hls_x_complex.h:70" col2="2" col3="" col4="" col5="" col6=""/>
-                                        </row>
-                                    </row>
-                                </row>
-                            </row>
-                            <row id="34" col0="matrixMultiplyAddTree&lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, my_least_squares_mmul_traits&lt;4&gt;, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;" col1="matrix_multiply.hpp:407" col2="" col3="161" col4="161" col5="81" col6="88">
-                                <row id="4" col0="operator*" col1="hls_x_complex.h:119" col2="" col3="52" col3_disp="  52 (4 calls)" col4="52" col4_disp="  52 (4 calls)" col5="" col6=""/>
-                            </row>
-                        </row>
+                        <row id="23" col0="generic_asin&lt;float&gt;" col1="hls_asin_acos.h:55" col2="" col3="708" col3_disp=" 708 (4 calls)" col4="712" col4_disp=" 712 (4 calls)" col5="708" col5_disp=" 708 (4 calls)" col6="708" col6_disp=" 708 (4 calls)"/>
                     </row>
                 </row>
             </rows>

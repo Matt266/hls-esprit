@@ -1,19 +1,27 @@
 INFO: [SIM 2] *************** CSIM start ***************
 INFO: [SIM 4] CSIM will launch CLANG as the compiler.
+   Compiling ../../../../test_doa_retrieval.cpp in debug mode
    Compiling ../../../../test_ls.cpp in debug mode
    Compiling ../../../../test_covariance.cpp in debug mode
    Compiling ../../../../test_evd.cpp in debug mode
    Compiling ../../../../main.cpp in debug mode
    Compiling ../../../../top.cpp in debug mode
    Generating csim.exe
-LS Debug Start
-X Matrix: 
-| (4.0214591026 - j*3.9835419655)    (-5.9524402618 + j*9.9728231430)     (6.0135774612 + j*7.0098576546) |
-| (1.9922249317 - j*9.9869098663)     (7.0159406662 + j*1.0235486031)     (0.9988183975 + j*9.9966573715) |
-| (6.0334558487 + j*5.0094604492)     (2.0260438919 - j*5.0324974060)    (-3.9758367538 + j*7.9969749451) |
+DoA Retrieval Debug Start
+DoAs: 
+| (49.9999961853) |
+|(-26.9999961853) |
+| (37.9999961853) |
+| (75.9999847412) |
+| (74.9999771118) |
+|  (9.9999980927) |
+| (29.9999961853) |
+|(-74.9999771118) |
+|  (4.9999995232) |
+| (16.9999980927) |
 ...
 ...
-LS Debug End
+DoA Retrieval Debug End
 INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 2000
 INFO: [SIM 1] CSim done with 0 errors.
 INFO: [SIM 3] *************** CSIM finish ***************

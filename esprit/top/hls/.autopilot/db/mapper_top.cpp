@@ -242,25 +242,21 @@ class AESL_RUNTIME_BC {
     fstream file_token;
     string mName;
 };
-unsigned int ap_apatb_matrixXStrm_cap_bc;
-static AESL_RUNTIME_BC __xlx_matrixXStrm_V_size_Reader("../tv/stream_size/stream_size_out_matrixXStrm.dat");
-unsigned int ap_apatb_matrixAStrm_cap_bc;
-static AESL_RUNTIME_BC __xlx_matrixAStrm_V_size_Reader("../tv/stream_size/stream_size_in_matrixAStrm.dat");
-unsigned int ap_apatb_matrixBStrm_cap_bc;
-static AESL_RUNTIME_BC __xlx_matrixBStrm_V_size_Reader("../tv/stream_size/stream_size_in_matrixBStrm.dat");
+unsigned int ap_apatb_vectorPhasorsStrm_cap_bc;
+static AESL_RUNTIME_BC __xlx_vectorPhasorsStrm_V_size_Reader("../tv/stream_size/stream_size_in_vectorPhasorsStrm.dat");
+unsigned int ap_apatb_vectorDoAsStrm_cap_bc;
+static AESL_RUNTIME_BC __xlx_vectorDoAsStrm_V_size_Reader("../tv/stream_size/stream_size_out_vectorDoAsStrm.dat");
 using hls::sim::Byte;
-extern "C" void top(volatile void *, volatile void *, long long*, long long*, long long*);
-extern "C" void apatb_top_hw(volatile void * __xlx_apatb_param_args_a, volatile void * __xlx_apatb_param_args_b, volatile void * __xlx_apatb_param_matrixXStrm, volatile void * __xlx_apatb_param_matrixAStrm, volatile void * __xlx_apatb_param_matrixBStrm) {
+extern "C" void top(volatile void *, volatile void *, volatile void *, long long*, float*);
+extern "C" void apatb_top_hw(volatile void * __xlx_apatb_param_args_Delta, volatile void * __xlx_apatb_param_args_frequency, volatile void * __xlx_apatb_param_args_c, volatile void * __xlx_apatb_param_vectorPhasorsStrm, volatile void * __xlx_apatb_param_vectorDoAsStrm) {
 using hls::sim::createStream;
-  //Create input buffer for matrixXStrm
-  ap_apatb_matrixXStrm_cap_bc = __xlx_matrixXStrm_V_size_Reader.read_size();
-  long long* __xlx_matrixXStrm_input_buffer= new long long[ap_apatb_matrixXStrm_cap_bc];
-auto* smatrixXStrm = createStream((hls::stream<long long>*)__xlx_apatb_param_matrixXStrm);
-auto* smatrixAStrm = createStream((hls::stream<long long>*)__xlx_apatb_param_matrixAStrm);
-auto* smatrixBStrm = createStream((hls::stream<long long>*)__xlx_apatb_param_matrixBStrm);
+auto* svectorPhasorsStrm = createStream((hls::stream<long long>*)__xlx_apatb_param_vectorPhasorsStrm);
+  //Create input buffer for vectorDoAsStrm
+  ap_apatb_vectorDoAsStrm_cap_bc = __xlx_vectorDoAsStrm_V_size_Reader.read_size();
+  float* __xlx_vectorDoAsStrm_input_buffer= new float[ap_apatb_vectorDoAsStrm_cap_bc];
+auto* svectorDoAsStrm = createStream((hls::stream<float>*)__xlx_apatb_param_vectorDoAsStrm);
   // DUT call
-  top(__xlx_apatb_param_args_a, __xlx_apatb_param_args_b, smatrixXStrm->data<long long>(), smatrixAStrm->data<long long>(), smatrixBStrm->data<long long>());
-smatrixXStrm->transfer((hls::stream<long long>*)__xlx_apatb_param_matrixXStrm);
-smatrixAStrm->transfer((hls::stream<long long>*)__xlx_apatb_param_matrixAStrm);
-smatrixBStrm->transfer((hls::stream<long long>*)__xlx_apatb_param_matrixBStrm);
+  top(__xlx_apatb_param_args_Delta, __xlx_apatb_param_args_frequency, __xlx_apatb_param_args_c, svectorPhasorsStrm->data<long long>(), svectorDoAsStrm->data<float>());
+svectorPhasorsStrm->transfer((hls::stream<long long>*)__xlx_apatb_param_vectorPhasorsStrm);
+svectorDoAsStrm->transfer((hls::stream<float>*)__xlx_apatb_param_vectorDoAsStrm);
 }

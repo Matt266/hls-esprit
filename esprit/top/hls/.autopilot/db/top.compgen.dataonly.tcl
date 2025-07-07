@@ -2,7 +2,7 @@
 
 set axilite_register_dict [dict create]
 set port_control {
-args_a { 
+args_Delta { 
 	dir I
 	width 32
 	depth 1
@@ -10,13 +10,21 @@ args_a {
 	offset 20
 	offset_end 27
 }
-args_b { 
+args_frequency { 
 	dir I
 	width 32
 	depth 1
 	mode ap_none
 	offset 28
 	offset_end 35
+}
+args_c { 
+	dir I
+	width 32
+	depth 1
+	mode ap_none
+	offset 36
+	offset_end 43
 }
 ap_start { }
 ap_done { }

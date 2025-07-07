@@ -33,63 +33,129 @@ port (
     ap_clk : IN STD_LOGIC;
     ap_rst_n : IN STD_LOGIC;
     interrupt : OUT STD_LOGIC;
-    matrixXStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
-    matrixXStrm_full_n : IN STD_LOGIC;
-    matrixXStrm_write : OUT STD_LOGIC;
-    matrixAStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
-    matrixAStrm_empty_n : IN STD_LOGIC;
-    matrixAStrm_read : OUT STD_LOGIC;
-    matrixBStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
-    matrixBStrm_empty_n : IN STD_LOGIC;
-    matrixBStrm_read : OUT STD_LOGIC );
+    vectorPhasorsStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
+    vectorPhasorsStrm_empty_n : IN STD_LOGIC;
+    vectorPhasorsStrm_read : OUT STD_LOGIC;
+    vectorDoAsStrm_din : OUT STD_LOGIC_VECTOR (31 downto 0);
+    vectorDoAsStrm_full_n : IN STD_LOGIC;
+    vectorDoAsStrm_write : OUT STD_LOGIC );
 end;
 
 
 architecture behav of top is 
     attribute CORE_GENERATION_INFO : STRING;
     attribute CORE_GENERATION_INFO of behav : architecture is
-    "top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=40.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=27.701000,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=21140,HLS_SYN_LUT=19095,HLS_VERSION=2024_1}";
+    "top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=40.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=26.040000,HLS_SYN_LAT=77,HLS_SYN_TPT=77,HLS_SYN_MEM=16,HLS_SYN_DSP=0,HLS_SYN_FF=3533,HLS_SYN_LUT=16452,HLS_VERSION=2024_1}";
     constant C_S_AXI_DATA_WIDTH : INTEGER := 32;
     constant ap_const_logic_1 : STD_LOGIC := '1';
     constant ap_const_logic_0 : STD_LOGIC := '0';
+    constant ap_const_boolean_1 : BOOLEAN := true;
 
     signal ap_rst_int : STD_LOGIC;
     signal ap_rst_sw : STD_LOGIC;
     signal ap_rst_n_inv : STD_LOGIC;
-    signal args_a : STD_LOGIC_VECTOR (31 downto 0);
-    signal args_b : STD_LOGIC_VECTOR (31 downto 0);
+    signal args_Delta : STD_LOGIC_VECTOR (31 downto 0);
+    signal args_frequency : STD_LOGIC_VECTOR (31 downto 0);
+    signal args_c : STD_LOGIC_VECTOR (31 downto 0);
     signal ap_start : STD_LOGIC;
     signal ap_ready : STD_LOGIC;
     signal ap_done : STD_LOGIC;
     signal ap_idle : STD_LOGIC;
-    signal least_squares_4_U0_matrixAStrm_read : STD_LOGIC;
-    signal least_squares_4_U0_matrixBStrm_read : STD_LOGIC;
-    signal least_squares_4_U0_matrixXStrm_din : STD_LOGIC_VECTOR (63 downto 0);
-    signal least_squares_4_U0_matrixXStrm_write : STD_LOGIC;
-    signal least_squares_4_U0_ap_start : STD_LOGIC;
-    signal least_squares_4_U0_ap_done : STD_LOGIC;
-    signal least_squares_4_U0_ap_ready : STD_LOGIC;
-    signal least_squares_4_U0_ap_idle : STD_LOGIC;
-    signal least_squares_4_U0_ap_continue : STD_LOGIC;
+    signal Block_entry_split_proc_U0_ap_start : STD_LOGIC;
+    signal Block_entry_split_proc_U0_ap_done : STD_LOGIC;
+    signal Block_entry_split_proc_U0_ap_continue : STD_LOGIC;
+    signal Block_entry_split_proc_U0_ap_idle : STD_LOGIC;
+    signal Block_entry_split_proc_U0_ap_ready : STD_LOGIC;
+    signal Block_entry_split_proc_U0_ap_return_0 : STD_LOGIC_VECTOR (31 downto 0);
+    signal Block_entry_split_proc_U0_ap_return_1 : STD_LOGIC_VECTOR (31 downto 0);
+    signal Block_entry_split_proc_U0_ap_return_2 : STD_LOGIC_VECTOR (31 downto 0);
+    signal ap_channel_done_bitcast_ln31_2_loc_channel : STD_LOGIC;
+    signal bitcast_ln31_2_loc_channel_full_n : STD_LOGIC;
+    signal ap_sync_reg_channel_write_bitcast_ln31_2_loc_channel : STD_LOGIC := '0';
+    signal ap_sync_channel_write_bitcast_ln31_2_loc_channel : STD_LOGIC;
+    signal ap_channel_done_bitcast_ln31_1_loc_channel : STD_LOGIC;
+    signal bitcast_ln31_1_loc_channel_full_n : STD_LOGIC;
+    signal ap_sync_reg_channel_write_bitcast_ln31_1_loc_channel : STD_LOGIC := '0';
+    signal ap_sync_channel_write_bitcast_ln31_1_loc_channel : STD_LOGIC;
+    signal ap_channel_done_bitcast_ln31_loc_channel : STD_LOGIC;
+    signal bitcast_ln31_loc_channel_full_n : STD_LOGIC;
+    signal ap_sync_reg_channel_write_bitcast_ln31_loc_channel : STD_LOGIC := '0';
+    signal ap_sync_channel_write_bitcast_ln31_loc_channel : STD_LOGIC;
+    signal retrieve_doas_4_U0_ap_start : STD_LOGIC;
+    signal retrieve_doas_4_U0_ap_done : STD_LOGIC;
+    signal retrieve_doas_4_U0_ap_continue : STD_LOGIC;
+    signal retrieve_doas_4_U0_ap_idle : STD_LOGIC;
+    signal retrieve_doas_4_U0_ap_ready : STD_LOGIC;
+    signal retrieve_doas_4_U0_vectorPhasorsStrm_read : STD_LOGIC;
+    signal retrieve_doas_4_U0_vectorDoAsStrm_din : STD_LOGIC_VECTOR (31 downto 0);
+    signal retrieve_doas_4_U0_vectorDoAsStrm_write : STD_LOGIC;
+    signal bitcast_ln31_loc_channel_dout : STD_LOGIC_VECTOR (31 downto 0);
+    signal bitcast_ln31_loc_channel_num_data_valid : STD_LOGIC_VECTOR (2 downto 0);
+    signal bitcast_ln31_loc_channel_fifo_cap : STD_LOGIC_VECTOR (2 downto 0);
+    signal bitcast_ln31_loc_channel_empty_n : STD_LOGIC;
+    signal bitcast_ln31_1_loc_channel_dout : STD_LOGIC_VECTOR (31 downto 0);
+    signal bitcast_ln31_1_loc_channel_num_data_valid : STD_LOGIC_VECTOR (2 downto 0);
+    signal bitcast_ln31_1_loc_channel_fifo_cap : STD_LOGIC_VECTOR (2 downto 0);
+    signal bitcast_ln31_1_loc_channel_empty_n : STD_LOGIC;
+    signal bitcast_ln31_2_loc_channel_dout : STD_LOGIC_VECTOR (31 downto 0);
+    signal bitcast_ln31_2_loc_channel_num_data_valid : STD_LOGIC_VECTOR (2 downto 0);
+    signal bitcast_ln31_2_loc_channel_fifo_cap : STD_LOGIC_VECTOR (2 downto 0);
+    signal bitcast_ln31_2_loc_channel_empty_n : STD_LOGIC;
+    signal ap_ce_reg : STD_LOGIC;
 
-    component top_least_squares_4_s IS
+    component top_Block_entry_split_proc IS
     port (
-        matrixAStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
-        matrixAStrm_empty_n : IN STD_LOGIC;
-        matrixAStrm_read : OUT STD_LOGIC;
-        matrixBStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
-        matrixBStrm_empty_n : IN STD_LOGIC;
-        matrixBStrm_read : OUT STD_LOGIC;
-        matrixXStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
-        matrixXStrm_full_n : IN STD_LOGIC;
-        matrixXStrm_write : OUT STD_LOGIC;
         ap_clk : IN STD_LOGIC;
         ap_rst : IN STD_LOGIC;
         ap_start : IN STD_LOGIC;
         ap_done : OUT STD_LOGIC;
-        ap_ready : OUT STD_LOGIC;
+        ap_continue : IN STD_LOGIC;
         ap_idle : OUT STD_LOGIC;
-        ap_continue : IN STD_LOGIC );
+        ap_ready : OUT STD_LOGIC;
+        args_Delta : IN STD_LOGIC_VECTOR (31 downto 0);
+        args_frequency : IN STD_LOGIC_VECTOR (31 downto 0);
+        args_c : IN STD_LOGIC_VECTOR (31 downto 0);
+        ap_return_0 : OUT STD_LOGIC_VECTOR (31 downto 0);
+        ap_return_1 : OUT STD_LOGIC_VECTOR (31 downto 0);
+        ap_return_2 : OUT STD_LOGIC_VECTOR (31 downto 0) );
+    end component;
+
+
+    component top_retrieve_doas_4_s IS
+    port (
+        ap_clk : IN STD_LOGIC;
+        ap_rst : IN STD_LOGIC;
+        ap_start : IN STD_LOGIC;
+        ap_done : OUT STD_LOGIC;
+        ap_continue : IN STD_LOGIC;
+        ap_idle : OUT STD_LOGIC;
+        ap_ready : OUT STD_LOGIC;
+        p_read : IN STD_LOGIC_VECTOR (31 downto 0);
+        p_read1 : IN STD_LOGIC_VECTOR (31 downto 0);
+        p_read2 : IN STD_LOGIC_VECTOR (31 downto 0);
+        vectorPhasorsStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
+        vectorPhasorsStrm_empty_n : IN STD_LOGIC;
+        vectorPhasorsStrm_read : OUT STD_LOGIC;
+        vectorDoAsStrm_din : OUT STD_LOGIC_VECTOR (31 downto 0);
+        vectorDoAsStrm_full_n : IN STD_LOGIC;
+        vectorDoAsStrm_write : OUT STD_LOGIC );
+    end component;
+
+
+    component top_fifo_w32_d2_S IS
+    port (
+        clk : IN STD_LOGIC;
+        reset : IN STD_LOGIC;
+        if_read_ce : IN STD_LOGIC;
+        if_write_ce : IN STD_LOGIC;
+        if_din : IN STD_LOGIC_VECTOR (31 downto 0);
+        if_full_n : OUT STD_LOGIC;
+        if_write : IN STD_LOGIC;
+        if_dout : OUT STD_LOGIC_VECTOR (31 downto 0);
+        if_num_data_valid : OUT STD_LOGIC_VECTOR (2 downto 0);
+        if_fifo_cap : OUT STD_LOGIC_VECTOR (2 downto 0);
+        if_empty_n : OUT STD_LOGIC;
+        if_read : IN STD_LOGIC );
     end component;
 
 
@@ -119,8 +185,9 @@ architecture behav of top is
         ARESET : IN STD_LOGIC;
         sw_reset : OUT STD_LOGIC;
         ACLK_EN : IN STD_LOGIC;
-        args_a : OUT STD_LOGIC_VECTOR (31 downto 0);
-        args_b : OUT STD_LOGIC_VECTOR (31 downto 0);
+        args_Delta : OUT STD_LOGIC_VECTOR (31 downto 0);
+        args_frequency : OUT STD_LOGIC_VECTOR (31 downto 0);
+        args_c : OUT STD_LOGIC_VECTOR (31 downto 0);
         ap_start : OUT STD_LOGIC;
         interrupt : OUT STD_LOGIC;
         ap_ready : IN STD_LOGIC;
@@ -157,39 +224,154 @@ begin
         ARESET => ap_rst_int,
         sw_reset => ap_rst_sw,
         ACLK_EN => ap_const_logic_1,
-        args_a => args_a,
-        args_b => args_b,
+        args_Delta => args_Delta,
+        args_frequency => args_frequency,
+        args_c => args_c,
         ap_start => ap_start,
         interrupt => interrupt,
         ap_ready => ap_ready,
         ap_done => ap_done,
         ap_idle => ap_idle);
 
-    least_squares_4_U0 : component top_least_squares_4_s
+    Block_entry_split_proc_U0 : component top_Block_entry_split_proc
     port map (
-        matrixAStrm_dout => matrixAStrm_dout,
-        matrixAStrm_empty_n => matrixAStrm_empty_n,
-        matrixAStrm_read => least_squares_4_U0_matrixAStrm_read,
-        matrixBStrm_dout => matrixBStrm_dout,
-        matrixBStrm_empty_n => matrixBStrm_empty_n,
-        matrixBStrm_read => least_squares_4_U0_matrixBStrm_read,
-        matrixXStrm_din => least_squares_4_U0_matrixXStrm_din,
-        matrixXStrm_full_n => matrixXStrm_full_n,
-        matrixXStrm_write => least_squares_4_U0_matrixXStrm_write,
         ap_clk => ap_clk,
         ap_rst => ap_rst_int,
-        ap_start => least_squares_4_U0_ap_start,
-        ap_done => least_squares_4_U0_ap_done,
-        ap_ready => least_squares_4_U0_ap_ready,
-        ap_idle => least_squares_4_U0_ap_idle,
-        ap_continue => least_squares_4_U0_ap_continue);
+        ap_start => Block_entry_split_proc_U0_ap_start,
+        ap_done => Block_entry_split_proc_U0_ap_done,
+        ap_continue => Block_entry_split_proc_U0_ap_continue,
+        ap_idle => Block_entry_split_proc_U0_ap_idle,
+        ap_ready => Block_entry_split_proc_U0_ap_ready,
+        args_Delta => args_Delta,
+        args_frequency => args_frequency,
+        args_c => args_c,
+        ap_return_0 => Block_entry_split_proc_U0_ap_return_0,
+        ap_return_1 => Block_entry_split_proc_U0_ap_return_1,
+        ap_return_2 => Block_entry_split_proc_U0_ap_return_2);
+
+    retrieve_doas_4_U0 : component top_retrieve_doas_4_s
+    port map (
+        ap_clk => ap_clk,
+        ap_rst => ap_rst_int,
+        ap_start => retrieve_doas_4_U0_ap_start,
+        ap_done => retrieve_doas_4_U0_ap_done,
+        ap_continue => retrieve_doas_4_U0_ap_continue,
+        ap_idle => retrieve_doas_4_U0_ap_idle,
+        ap_ready => retrieve_doas_4_U0_ap_ready,
+        p_read => bitcast_ln31_loc_channel_dout,
+        p_read1 => bitcast_ln31_1_loc_channel_dout,
+        p_read2 => bitcast_ln31_2_loc_channel_dout,
+        vectorPhasorsStrm_dout => vectorPhasorsStrm_dout,
+        vectorPhasorsStrm_empty_n => vectorPhasorsStrm_empty_n,
+        vectorPhasorsStrm_read => retrieve_doas_4_U0_vectorPhasorsStrm_read,
+        vectorDoAsStrm_din => retrieve_doas_4_U0_vectorDoAsStrm_din,
+        vectorDoAsStrm_full_n => vectorDoAsStrm_full_n,
+        vectorDoAsStrm_write => retrieve_doas_4_U0_vectorDoAsStrm_write);
+
+    bitcast_ln31_loc_channel_U : component top_fifo_w32_d2_S
+    port map (
+        clk => ap_clk,
+        reset => ap_rst_int,
+        if_read_ce => ap_const_logic_1,
+        if_write_ce => ap_const_logic_1,
+        if_din => Block_entry_split_proc_U0_ap_return_0,
+        if_full_n => bitcast_ln31_loc_channel_full_n,
+        if_write => ap_channel_done_bitcast_ln31_loc_channel,
+        if_dout => bitcast_ln31_loc_channel_dout,
+        if_num_data_valid => bitcast_ln31_loc_channel_num_data_valid,
+        if_fifo_cap => bitcast_ln31_loc_channel_fifo_cap,
+        if_empty_n => bitcast_ln31_loc_channel_empty_n,
+        if_read => retrieve_doas_4_U0_ap_ready);
+
+    bitcast_ln31_1_loc_channel_U : component top_fifo_w32_d2_S
+    port map (
+        clk => ap_clk,
+        reset => ap_rst_int,
+        if_read_ce => ap_const_logic_1,
+        if_write_ce => ap_const_logic_1,
+        if_din => Block_entry_split_proc_U0_ap_return_1,
+        if_full_n => bitcast_ln31_1_loc_channel_full_n,
+        if_write => ap_channel_done_bitcast_ln31_1_loc_channel,
+        if_dout => bitcast_ln31_1_loc_channel_dout,
+        if_num_data_valid => bitcast_ln31_1_loc_channel_num_data_valid,
+        if_fifo_cap => bitcast_ln31_1_loc_channel_fifo_cap,
+        if_empty_n => bitcast_ln31_1_loc_channel_empty_n,
+        if_read => retrieve_doas_4_U0_ap_ready);
+
+    bitcast_ln31_2_loc_channel_U : component top_fifo_w32_d2_S
+    port map (
+        clk => ap_clk,
+        reset => ap_rst_int,
+        if_read_ce => ap_const_logic_1,
+        if_write_ce => ap_const_logic_1,
+        if_din => Block_entry_split_proc_U0_ap_return_2,
+        if_full_n => bitcast_ln31_2_loc_channel_full_n,
+        if_write => ap_channel_done_bitcast_ln31_2_loc_channel,
+        if_dout => bitcast_ln31_2_loc_channel_dout,
+        if_num_data_valid => bitcast_ln31_2_loc_channel_num_data_valid,
+        if_fifo_cap => bitcast_ln31_2_loc_channel_fifo_cap,
+        if_empty_n => bitcast_ln31_2_loc_channel_empty_n,
+        if_read => retrieve_doas_4_U0_ap_ready);
 
 
 
 
-    ap_done <= least_squares_4_U0_ap_done;
-    ap_idle <= least_squares_4_U0_ap_idle;
-    ap_ready <= least_squares_4_U0_ap_ready;
+
+    ap_sync_reg_channel_write_bitcast_ln31_1_loc_channel_assign_proc : process(ap_clk)
+    begin
+        if (ap_clk'event and ap_clk =  '1') then
+            if (ap_rst_n_inv = '1') then
+                ap_sync_reg_channel_write_bitcast_ln31_1_loc_channel <= ap_const_logic_0;
+            else
+                if (((Block_entry_split_proc_U0_ap_done and Block_entry_split_proc_U0_ap_continue) = ap_const_logic_1)) then 
+                    ap_sync_reg_channel_write_bitcast_ln31_1_loc_channel <= ap_const_logic_0;
+                else 
+                    ap_sync_reg_channel_write_bitcast_ln31_1_loc_channel <= ap_sync_channel_write_bitcast_ln31_1_loc_channel;
+                end if; 
+            end if;
+        end if;
+    end process;
+
+
+    ap_sync_reg_channel_write_bitcast_ln31_2_loc_channel_assign_proc : process(ap_clk)
+    begin
+        if (ap_clk'event and ap_clk =  '1') then
+            if (ap_rst_n_inv = '1') then
+                ap_sync_reg_channel_write_bitcast_ln31_2_loc_channel <= ap_const_logic_0;
+            else
+                if (((Block_entry_split_proc_U0_ap_done and Block_entry_split_proc_U0_ap_continue) = ap_const_logic_1)) then 
+                    ap_sync_reg_channel_write_bitcast_ln31_2_loc_channel <= ap_const_logic_0;
+                else 
+                    ap_sync_reg_channel_write_bitcast_ln31_2_loc_channel <= ap_sync_channel_write_bitcast_ln31_2_loc_channel;
+                end if; 
+            end if;
+        end if;
+    end process;
+
+
+    ap_sync_reg_channel_write_bitcast_ln31_loc_channel_assign_proc : process(ap_clk)
+    begin
+        if (ap_clk'event and ap_clk =  '1') then
+            if (ap_rst_n_inv = '1') then
+                ap_sync_reg_channel_write_bitcast_ln31_loc_channel <= ap_const_logic_0;
+            else
+                if (((Block_entry_split_proc_U0_ap_done and Block_entry_split_proc_U0_ap_continue) = ap_const_logic_1)) then 
+                    ap_sync_reg_channel_write_bitcast_ln31_loc_channel <= ap_const_logic_0;
+                else 
+                    ap_sync_reg_channel_write_bitcast_ln31_loc_channel <= ap_sync_channel_write_bitcast_ln31_loc_channel;
+                end if; 
+            end if;
+        end if;
+    end process;
+
+    Block_entry_split_proc_U0_ap_continue <= (ap_sync_channel_write_bitcast_ln31_loc_channel and ap_sync_channel_write_bitcast_ln31_2_loc_channel and ap_sync_channel_write_bitcast_ln31_1_loc_channel);
+    Block_entry_split_proc_U0_ap_start <= ap_start;
+    ap_channel_done_bitcast_ln31_1_loc_channel <= ((ap_sync_reg_channel_write_bitcast_ln31_1_loc_channel xor ap_const_logic_1) and Block_entry_split_proc_U0_ap_done);
+    ap_channel_done_bitcast_ln31_2_loc_channel <= ((ap_sync_reg_channel_write_bitcast_ln31_2_loc_channel xor ap_const_logic_1) and Block_entry_split_proc_U0_ap_done);
+    ap_channel_done_bitcast_ln31_loc_channel <= ((ap_sync_reg_channel_write_bitcast_ln31_loc_channel xor ap_const_logic_1) and Block_entry_split_proc_U0_ap_done);
+    ap_done <= retrieve_doas_4_U0_ap_done;
+    ap_idle <= (retrieve_doas_4_U0_ap_idle and (bitcast_ln31_2_loc_channel_empty_n xor ap_const_logic_1) and (bitcast_ln31_1_loc_channel_empty_n xor ap_const_logic_1) and (bitcast_ln31_loc_channel_empty_n xor ap_const_logic_1) and Block_entry_split_proc_U0_ap_idle);
+    ap_ready <= Block_entry_split_proc_U0_ap_ready;
 
     ap_rst_int_assign_proc : process(ap_rst_n, ap_rst_sw)
     begin
@@ -197,10 +379,12 @@ begin
     end process;
 
     ap_rst_n_inv <= ap_rst_int;
-    least_squares_4_U0_ap_continue <= ap_const_logic_1;
-    least_squares_4_U0_ap_start <= ap_start;
-    matrixAStrm_read <= least_squares_4_U0_matrixAStrm_read;
-    matrixBStrm_read <= least_squares_4_U0_matrixBStrm_read;
-    matrixXStrm_din <= least_squares_4_U0_matrixXStrm_din;
-    matrixXStrm_write <= least_squares_4_U0_matrixXStrm_write;
+    ap_sync_channel_write_bitcast_ln31_1_loc_channel <= ((bitcast_ln31_1_loc_channel_full_n and ap_channel_done_bitcast_ln31_1_loc_channel) or ap_sync_reg_channel_write_bitcast_ln31_1_loc_channel);
+    ap_sync_channel_write_bitcast_ln31_2_loc_channel <= ((bitcast_ln31_2_loc_channel_full_n and ap_channel_done_bitcast_ln31_2_loc_channel) or ap_sync_reg_channel_write_bitcast_ln31_2_loc_channel);
+    ap_sync_channel_write_bitcast_ln31_loc_channel <= ((bitcast_ln31_loc_channel_full_n and ap_channel_done_bitcast_ln31_loc_channel) or ap_sync_reg_channel_write_bitcast_ln31_loc_channel);
+    retrieve_doas_4_U0_ap_continue <= ap_const_logic_1;
+    retrieve_doas_4_U0_ap_start <= (bitcast_ln31_loc_channel_empty_n and bitcast_ln31_2_loc_channel_empty_n and bitcast_ln31_1_loc_channel_empty_n);
+    vectorDoAsStrm_din <= retrieve_doas_4_U0_vectorDoAsStrm_din;
+    vectorDoAsStrm_write <= retrieve_doas_4_U0_vectorDoAsStrm_write;
+    vectorPhasorsStrm_read <= retrieve_doas_4_U0_vectorPhasorsStrm_read;
 end behav;

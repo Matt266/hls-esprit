@@ -32,8 +32,9 @@ module top_control_s_axi
     output wire                          RVALID,
     input  wire                          RREADY,
     output wire                          interrupt,
-    output wire [31:0]                   args_a,
-    output wire [31:0]                   args_b,
+    output wire [31:0]                   args_Delta,
+    output wire [31:0]                   args_frequency,
+    output wire [31:0]                   args_c,
     output wire                          ap_start,
     input  wire                          ap_done,
     input  wire                          ap_ready,
@@ -65,12 +66,15 @@ module top_control_s_axi
 //        others - reserved
 // 0x10 : Auto Restart Counter 0
 //        bit 31~0 - auto_restart_counter_0 (Read/Write)
-// 0x14 : Data signal of args_a
-//        bit 31~0 - args_a[31:0] (Read/Write)
+// 0x14 : Data signal of args_Delta
+//        bit 31~0 - args_Delta[31:0] (Read/Write)
 // 0x18 : reserved
-// 0x1c : Data signal of args_b
-//        bit 31~0 - args_b[31:0] (Read/Write)
+// 0x1c : Data signal of args_frequency
+//        bit 31~0 - args_frequency[31:0] (Read/Write)
 // 0x20 : reserved
+// 0x24 : Data signal of args_c
+//        bit 31~0 - args_c[31:0] (Read/Write)
+// 0x28 : reserved
 // (SC = Self Clear, COR = Clear on Read, TOW = Toggle on Write, COH = Clear on Handshake)
 
 //------------------------Parameter----------------------
@@ -80,10 +84,12 @@ localparam
     ADDR_IER                    = 6'h08,
     ADDR_ISR                    = 6'h0c,
     ADDR_AUTO_RESTART_COUNTER_0 = 6'h10,
-    ADDR_ARGS_A_DATA_0          = 6'h14,
-    ADDR_ARGS_A_CTRL            = 6'h18,
-    ADDR_ARGS_B_DATA_0          = 6'h1c,
-    ADDR_ARGS_B_CTRL            = 6'h20,
+    ADDR_ARGS_DELTA_DATA_0      = 6'h14,
+    ADDR_ARGS_DELTA_CTRL        = 6'h18,
+    ADDR_ARGS_FREQUENCY_DATA_0  = 6'h1c,
+    ADDR_ARGS_FREQUENCY_CTRL    = 6'h20,
+    ADDR_ARGS_C_DATA_0          = 6'h24,
+    ADDR_ARGS_C_CTRL            = 6'h28,
     WRIDLE                      = 2'd0,
     WRDATA                      = 2'd1,
     WRRESP                      = 2'd2,
@@ -125,8 +131,9 @@ localparam
     wire                          infnt_auto_restart;
     reg  [31:0]                   auto_restart_counter = 'b0;
     wire                          auto_restart_enable;
-    reg  [31:0]                   int_args_a = 'b0;
-    reg  [31:0]                   int_args_b = 'b0;
+    reg  [31:0]                   int_args_Delta = 'b0;
+    reg  [31:0]                   int_args_frequency = 'b0;
+    reg  [31:0]                   int_args_c = 'b0;
 
 //------------------------Instantiation------------------
 
@@ -240,11 +247,14 @@ always @(posedge ACLK) begin
                 ADDR_AUTO_RESTART_COUNTER_0: begin
                     rdata <= int_auto_restart_counter_0;
                 end
-                ADDR_ARGS_A_DATA_0: begin
-                    rdata <= int_args_a[31:0];
+                ADDR_ARGS_DELTA_DATA_0: begin
+                    rdata <= int_args_Delta[31:0];
                 end
-                ADDR_ARGS_B_DATA_0: begin
-                    rdata <= int_args_b[31:0];
+                ADDR_ARGS_FREQUENCY_DATA_0: begin
+                    rdata <= int_args_frequency[31:0];
+                end
+                ADDR_ARGS_C_DATA_0: begin
+                    rdata <= int_args_c[31:0];
                 end
             endcase
         end
@@ -261,8 +271,9 @@ assign auto_restart_done   = auto_restart_status && (ap_idle && !int_ap_idle);
 assign sw_reset            = int_sw_reset;
 assign infnt_auto_restart  = int_auto_restart || (int_auto_restart_counter_0 == {32{1'b1}});
 assign auto_restart_enable = infnt_auto_restart || (auto_restart_counter < int_auto_restart_counter_0);
-assign args_a              = int_args_a;
-assign args_b              = int_args_b;
+assign args_Delta          = int_args_Delta;
+assign args_frequency      = int_args_frequency;
+assign args_c              = int_args_c;
 // int_interrupt
 always @(posedge ACLK) begin
     if (ARESET)
@@ -429,23 +440,33 @@ always @(posedge ACLK) begin
     end
 end
 
-// int_args_a[31:0]
+// int_args_Delta[31:0]
 always @(posedge ACLK) begin
     if (ARESET)
-        int_args_a[31:0] <= 0;
+        int_args_Delta[31:0] <= 0;
     else if (ACLK_EN) begin
-        if (w_hs && waddr == ADDR_ARGS_A_DATA_0)
-            int_args_a[31:0] <= (WDATA[31:0] & wmask) | (int_args_a[31:0] & ~wmask);
+        if (w_hs && waddr == ADDR_ARGS_DELTA_DATA_0)
+            int_args_Delta[31:0] <= (WDATA[31:0] & wmask) | (int_args_Delta[31:0] & ~wmask);
     end
 end
 
-// int_args_b[31:0]
+// int_args_frequency[31:0]
 always @(posedge ACLK) begin
     if (ARESET)
-        int_args_b[31:0] <= 0;
+        int_args_frequency[31:0] <= 0;
     else if (ACLK_EN) begin
-        if (w_hs && waddr == ADDR_ARGS_B_DATA_0)
-            int_args_b[31:0] <= (WDATA[31:0] & wmask) | (int_args_b[31:0] & ~wmask);
+        if (w_hs && waddr == ADDR_ARGS_FREQUENCY_DATA_0)
+            int_args_frequency[31:0] <= (WDATA[31:0] & wmask) | (int_args_frequency[31:0] & ~wmask);
+    end
+end
+
+// int_args_c[31:0]
+always @(posedge ACLK) begin
+    if (ARESET)
+        int_args_c[31:0] <= 0;
+    else if (ACLK_EN) begin
+        if (w_hs && waddr == ADDR_ARGS_C_DATA_0)
+            int_args_c[31:0] <= (WDATA[31:0] & wmask) | (int_args_c[31:0] & ~wmask);
     end
 end
 

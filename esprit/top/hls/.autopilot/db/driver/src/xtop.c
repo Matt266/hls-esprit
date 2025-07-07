@@ -76,37 +76,54 @@ void XTop_DisableAutoRestart(XTop *InstancePtr) {
     XTop_WriteReg(InstancePtr->Control_BaseAddress, XTOP_CONTROL_ADDR_AP_CTRL, 0);
 }
 
-void XTop_Set_args_a(XTop *InstancePtr, u32 Data) {
+void XTop_Set_args_Delta(XTop *InstancePtr, u32 Data) {
     Xil_AssertVoid(InstancePtr != NULL);
     Xil_AssertVoid(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);
 
-    XTop_WriteReg(InstancePtr->Control_BaseAddress, XTOP_CONTROL_ADDR_ARGS_A_DATA, Data);
+    XTop_WriteReg(InstancePtr->Control_BaseAddress, XTOP_CONTROL_ADDR_ARGS_DELTA_DATA, Data);
 }
 
-u32 XTop_Get_args_a(XTop *InstancePtr) {
+u32 XTop_Get_args_Delta(XTop *InstancePtr) {
     u32 Data;
 
     Xil_AssertNonvoid(InstancePtr != NULL);
     Xil_AssertNonvoid(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);
 
-    Data = XTop_ReadReg(InstancePtr->Control_BaseAddress, XTOP_CONTROL_ADDR_ARGS_A_DATA);
+    Data = XTop_ReadReg(InstancePtr->Control_BaseAddress, XTOP_CONTROL_ADDR_ARGS_DELTA_DATA);
     return Data;
 }
 
-void XTop_Set_args_b(XTop *InstancePtr, u32 Data) {
+void XTop_Set_args_frequency(XTop *InstancePtr, u32 Data) {
     Xil_AssertVoid(InstancePtr != NULL);
     Xil_AssertVoid(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);
 
-    XTop_WriteReg(InstancePtr->Control_BaseAddress, XTOP_CONTROL_ADDR_ARGS_B_DATA, Data);
+    XTop_WriteReg(InstancePtr->Control_BaseAddress, XTOP_CONTROL_ADDR_ARGS_FREQUENCY_DATA, Data);
 }
 
-u32 XTop_Get_args_b(XTop *InstancePtr) {
+u32 XTop_Get_args_frequency(XTop *InstancePtr) {
     u32 Data;
 
     Xil_AssertNonvoid(InstancePtr != NULL);
     Xil_AssertNonvoid(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);
 
-    Data = XTop_ReadReg(InstancePtr->Control_BaseAddress, XTOP_CONTROL_ADDR_ARGS_B_DATA);
+    Data = XTop_ReadReg(InstancePtr->Control_BaseAddress, XTOP_CONTROL_ADDR_ARGS_FREQUENCY_DATA);
+    return Data;
+}
+
+void XTop_Set_args_c(XTop *InstancePtr, u32 Data) {
+    Xil_AssertVoid(InstancePtr != NULL);
+    Xil_AssertVoid(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);
+
+    XTop_WriteReg(InstancePtr->Control_BaseAddress, XTOP_CONTROL_ADDR_ARGS_C_DATA, Data);
+}
+
+u32 XTop_Get_args_c(XTop *InstancePtr) {
+    u32 Data;
+
+    Xil_AssertNonvoid(InstancePtr != NULL);
+    Xil_AssertNonvoid(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);
+
+    Data = XTop_ReadReg(InstancePtr->Control_BaseAddress, XTOP_CONTROL_ADDR_ARGS_C_DATA);
     return Data;
 }
 
