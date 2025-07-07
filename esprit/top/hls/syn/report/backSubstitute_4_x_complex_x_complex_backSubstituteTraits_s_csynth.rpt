@@ -1,0 +1,180 @@
+
+
+================================================================
+== Vitis HLS Report for 'backSubstitute_4_x_complex_x_complex_backSubstituteTraits_s'
+================================================================
+* Date:           Mon Jul  7 11:53:00 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        top
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu48dr-ffvg1517-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  40.00 ns|  25.306 ns|    10.80 ns|
+    +--------+----------+-----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+-----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute)  |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max    | min | max |   Type  |
+    +---------+---------+----------+-----------+-----+-----+---------+
+    |       97|      257|  3.880 us|  10.280 us|   97|  257|       no|
+    +---------+---------+----------+-----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        +--------------------------------------------------------------------------------------+----------------------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+        |                                                                                      |                                                                            |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
+        |                                       Instance                                       |                                   Module                                   |   min   |   max   |    min   |    max   | min | max |                      Type                     |
+        +--------------------------------------------------------------------------------------+----------------------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+        |grp_backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2_fu_40                   |backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2                   |       18|       18|  0.720 us|  0.720 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50  |backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s  |       56|      216|  2.240 us|  8.640 us|   56|  216|                                             no|
+        |grp_backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4_fu_58                   |backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4                   |       18|       18|  0.720 us|  0.720 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        +--------------------------------------------------------------------------------------+----------------------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+------+--------+--------+-----+
+|       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
++-----------------+---------+------+--------+--------+-----+
+|DSP              |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       0|       2|    -|
+|FIFO             |        -|     -|       -|       -|    -|
+|Instance         |        0|    20|    2610|    2601|    0|
+|Memory           |        0|     -|     192|      32|    0|
+|Multiplexer      |        -|     -|       0|     248|    -|
+|Register         |        -|     -|      10|       -|    -|
++-----------------+---------+------+--------+--------+-----+
+|Total            |        0|    20|    2812|    2883|    0|
++-----------------+---------+------+--------+--------+-----+
+|Available        |     2160|  4272|  850560|  425280|   80|
++-----------------+---------+------+--------+--------+-----+
+|Utilization (%)  |        0|    ~0|      ~0|      ~0|    0|
++-----------------+---------+------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    +--------------------------------------------------------------------------------------+----------------------------------------------------------------------------+---------+----+------+------+-----+
+    |                                       Instance                                       |                                   Module                                   | BRAM_18K| DSP|  FF  |  LUT | URAM|
+    +--------------------------------------------------------------------------------------+----------------------------------------------------------------------------+---------+----+------+------+-----+
+    |grp_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50  |backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s  |        0|  20|  2582|  2299|    0|
+    |grp_backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2_fu_40                   |backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2                   |        0|   0|    14|   142|    0|
+    |grp_backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4_fu_58                   |backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4                   |        0|   0|    14|   160|    0|
+    +--------------------------------------------------------------------------------------+----------------------------------------------------------------------------+---------+----+------+------+-----+
+    |Total                                                                                 |                                                                            |        0|  20|  2610|  2601|    0|
+    +--------------------------------------------------------------------------------------+----------------------------------------------------------------------------+---------+----+------+------+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    +--------+--------------------------------------------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+    | Memory |                                     Module                                     | BRAM_18K| FF | LUT| URAM| Words| Bits| Banks| W*Bits*Banks|
+    +--------+--------------------------------------------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+    |A_re_U  |backSubstitute_4_x_complex_x_complex_backSubstituteTraits_s_A_re_RAM_AUTO_1R1W  |        0|  32|   8|    0|    16|   32|     1|          512|
+    |A_im_U  |backSubstitute_4_x_complex_x_complex_backSubstituteTraits_s_A_re_RAM_AUTO_1R1W  |        0|  32|   8|    0|    16|   32|     1|          512|
+    |B_re_U  |backSubstitute_4_x_complex_x_complex_backSubstituteTraits_s_B_re_RAM_AUTO_1R1W  |        0|  64|   8|    0|    16|   32|     1|          512|
+    |B_im_U  |backSubstitute_4_x_complex_x_complex_backSubstituteTraits_s_B_re_RAM_AUTO_1R1W  |        0|  64|   8|    0|    16|   32|     1|          512|
+    +--------+--------------------------------------------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+    |Total   |                                                                                |        0| 192|  32|    0|    64|  128|     4|         2048|
+    +--------+--------------------------------------------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +-----------------+----------+----+---+----+------------+------------+
+    |  Variable Name  | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +-----------------+----------+----+---+----+------------+------------+
+    |ap_block_state1  |        or|   0|  0|   2|           1|           1|
+    +-----------------+----------+----+---+----+------------+------------+
+    |Total            |          |   0|  0|   2|           1|           1|
+    +-----------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +--------------------------+----+-----------+-----+-----------+
+    |           Name           | LUT| Input Size| Bits| Total Bits|
+    +--------------------------+----+-----------+-----+-----------+
+    |A_im_address0             |  14|          3|    4|         12|
+    |A_im_ce0                  |  14|          3|    1|          3|
+    |A_im_we0                  |   9|          2|    1|          2|
+    |A_re_address0             |  14|          3|    4|         12|
+    |A_re_ce0                  |  14|          3|    1|          3|
+    |A_re_we0                  |   9|          2|    1|          2|
+    |B_im_address0             |  14|          3|    4|         12|
+    |B_im_ce0                  |  14|          3|    1|          3|
+    |B_im_ce1                  |   9|          2|    1|          2|
+    |B_im_we0                  |   9|          2|    1|          2|
+    |B_im_we1                  |   9|          2|    1|          2|
+    |B_re_address0             |  14|          3|    4|         12|
+    |B_re_ce0                  |  14|          3|    1|          3|
+    |B_re_ce1                  |   9|          2|    1|          2|
+    |B_re_we0                  |   9|          2|    1|          2|
+    |B_re_we1                  |   9|          2|    1|          2|
+    |ap_NS_fsm                 |  37|          7|    1|          7|
+    |ap_done                   |   9|          2|    1|          2|
+    |matrixInverseRStrm_write  |   9|          2|    1|          2|
+    |matrixRStrm_read          |   9|          2|    1|          2|
+    +--------------------------+----+-----------+-----+-----------+
+    |Total                     | 248|         53|   32|         89|
+    +--------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +---------------------------------------------------------------------------------------------------+---+----+-----+-----------+
+    |                                                Name                                               | FF| LUT| Bits| Const Bits|
+    +---------------------------------------------------------------------------------------------------+---+----+-----+-----------+
+    |ap_CS_fsm                                                                                          |  6|   0|    6|          0|
+    |ap_done_reg                                                                                        |  1|   0|    1|          0|
+    |grp_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50_ap_start_reg  |  1|   0|    1|          0|
+    |grp_backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2_fu_40_ap_start_reg                   |  1|   0|    1|          0|
+    |grp_backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4_fu_58_ap_start_reg                   |  1|   0|    1|          0|
+    +---------------------------------------------------------------------------------------------------+---+----+-----+-----------+
+    |Total                                                                                              | 10|   0|   10|          0|
+    +---------------------------------------------------------------------------------------------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-----------------------------------+-----+-----+------------+-------------------------------------------------------------+--------------+
+|             RTL Ports             | Dir | Bits|  Protocol  |                        Source Object                        |    C Type    |
++-----------------------------------+-----+-----+------------+-------------------------------------------------------------+--------------+
+|ap_clk                             |   in|    1|  ap_ctrl_hs|  backSubstitute<4,x_complex,x_complex,backSubstituteTraits >|  return value|
+|ap_rst                             |   in|    1|  ap_ctrl_hs|  backSubstitute<4,x_complex,x_complex,backSubstituteTraits >|  return value|
+|ap_start                           |   in|    1|  ap_ctrl_hs|  backSubstitute<4,x_complex,x_complex,backSubstituteTraits >|  return value|
+|ap_done                            |  out|    1|  ap_ctrl_hs|  backSubstitute<4,x_complex,x_complex,backSubstituteTraits >|  return value|
+|ap_continue                        |   in|    1|  ap_ctrl_hs|  backSubstitute<4,x_complex,x_complex,backSubstituteTraits >|  return value|
+|ap_idle                            |  out|    1|  ap_ctrl_hs|  backSubstitute<4,x_complex,x_complex,backSubstituteTraits >|  return value|
+|ap_ready                           |  out|    1|  ap_ctrl_hs|  backSubstitute<4,x_complex,x_complex,backSubstituteTraits >|  return value|
+|matrixRStrm_dout                   |   in|   64|     ap_fifo|                                                  matrixRStrm|       pointer|
+|matrixRStrm_num_data_valid         |   in|    5|     ap_fifo|                                                  matrixRStrm|       pointer|
+|matrixRStrm_fifo_cap               |   in|    5|     ap_fifo|                                                  matrixRStrm|       pointer|
+|matrixRStrm_empty_n                |   in|    1|     ap_fifo|                                                  matrixRStrm|       pointer|
+|matrixRStrm_read                   |  out|    1|     ap_fifo|                                                  matrixRStrm|       pointer|
+|matrixInverseRStrm_din             |  out|   64|     ap_fifo|                                           matrixInverseRStrm|       pointer|
+|matrixInverseRStrm_num_data_valid  |   in|    5|     ap_fifo|                                           matrixInverseRStrm|       pointer|
+|matrixInverseRStrm_fifo_cap        |   in|    5|     ap_fifo|                                           matrixInverseRStrm|       pointer|
+|matrixInverseRStrm_full_n          |   in|    1|     ap_fifo|                                           matrixInverseRStrm|       pointer|
+|matrixInverseRStrm_write           |  out|    1|     ap_fifo|                                           matrixInverseRStrm|       pointer|
++-----------------------------------+-----+-----+------------+-------------------------------------------------------------+--------------+
+

@@ -13,9 +13,11 @@ module top_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2 (
         ap_done,
         ap_idle,
         ap_ready,
-        matrixUinStrm_dout,
-        matrixUinStrm_empty_n,
-        matrixUinStrm_read,
+        matrixInverseAStrm_dout,
+        matrixInverseAStrm_num_data_valid,
+        matrixInverseAStrm_fifo_cap,
+        matrixInverseAStrm_empty_n,
+        matrixInverseAStrm_read,
         A_re_address0,
         A_re_ce0,
         A_re_we0,
@@ -58,9 +60,11 @@ input   ap_start;
 output   ap_done;
 output   ap_idle;
 output   ap_ready;
-input  [63:0] matrixUinStrm_dout;
-input   matrixUinStrm_empty_n;
-output   matrixUinStrm_read;
+input  [63:0] matrixInverseAStrm_dout;
+input  [4:0] matrixInverseAStrm_num_data_valid;
+input  [4:0] matrixInverseAStrm_fifo_cap;
+input   matrixInverseAStrm_empty_n;
+output   matrixInverseAStrm_read;
 output  [1:0] A_re_address0;
 output   A_re_ce0;
 output   A_re_we0;
@@ -107,7 +111,7 @@ wire   [0:0] icmp_ln659_fu_208_p2;
 reg    ap_condition_exit_pp0_iter0_stage0;
 wire    ap_loop_exit_ready;
 reg    ap_ready_int;
-reg    matrixUinStrm_blk_n;
+reg    matrixInverseAStrm_blk_n;
 wire    ap_block_pp0_stage0;
 wire   [63:0] zext_ln659_fu_259_p1;
 reg   [2:0] c_fu_68;
@@ -119,13 +123,13 @@ wire   [2:0] select_ln659_1_fu_251_p3;
 reg   [4:0] indvar_flatten_fu_76;
 wire   [4:0] add_ln659_1_fu_214_p2;
 reg   [4:0] ap_sig_allocacmp_indvar_flatten_load;
-reg    matrixUinStrm_read_local;
+reg    matrixInverseAStrm_read_local;
 reg    A_re_2_we0_local;
 wire   [1:0] trunc_ln660_fu_271_p1;
 wire   [31:0] empty_fu_289_p1;
 reg    A_re_2_ce0_local;
 reg    A_im_2_we0_local;
-wire   [31:0] empty_69_fu_297_p1;
+wire   [31:0] empty_56_fu_297_p1;
 reg    A_im_2_ce0_local;
 reg    A_re_1_we0_local;
 reg    A_re_1_ce0_local;
@@ -419,17 +423,17 @@ end
 
 always @ (*) begin
     if (((1'b0 == ap_block_pp0_stage0) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        matrixUinStrm_blk_n = matrixUinStrm_empty_n;
+        matrixInverseAStrm_blk_n = matrixInverseAStrm_empty_n;
     end else begin
-        matrixUinStrm_blk_n = 1'b1;
+        matrixInverseAStrm_blk_n = 1'b1;
     end
 end
 
 always @ (*) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        matrixUinStrm_read_local = 1'b1;
+        matrixInverseAStrm_read_local = 1'b1;
     end else begin
-        matrixUinStrm_read_local = 1'b0;
+        matrixInverseAStrm_read_local = 1'b0;
     end
 end
 
@@ -448,7 +452,7 @@ assign A_im_1_address0 = zext_ln659_fu_259_p1;
 
 assign A_im_1_ce0 = A_im_1_ce0_local;
 
-assign A_im_1_d0 = empty_69_fu_297_p1;
+assign A_im_1_d0 = empty_56_fu_297_p1;
 
 assign A_im_1_we0 = A_im_1_we0_local;
 
@@ -456,7 +460,7 @@ assign A_im_2_address0 = zext_ln659_fu_259_p1;
 
 assign A_im_2_ce0 = A_im_2_ce0_local;
 
-assign A_im_2_d0 = empty_69_fu_297_p1;
+assign A_im_2_d0 = empty_56_fu_297_p1;
 
 assign A_im_2_we0 = A_im_2_we0_local;
 
@@ -464,7 +468,7 @@ assign A_im_3_address0 = zext_ln659_fu_259_p1;
 
 assign A_im_3_ce0 = A_im_3_ce0_local;
 
-assign A_im_3_d0 = empty_69_fu_297_p1;
+assign A_im_3_d0 = empty_56_fu_297_p1;
 
 assign A_im_3_we0 = A_im_3_we0_local;
 
@@ -472,7 +476,7 @@ assign A_im_address0 = zext_ln659_fu_259_p1;
 
 assign A_im_ce0 = A_im_ce0_local;
 
-assign A_im_d0 = empty_69_fu_297_p1;
+assign A_im_d0 = empty_56_fu_297_p1;
 
 assign A_im_we0 = A_im_we0_local;
 
@@ -527,7 +531,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    ap_block_state2_pp0_stage0_iter1 = (matrixUinStrm_empty_n == 1'b0);
+    ap_block_state2_pp0_stage0_iter1 = (matrixInverseAStrm_empty_n == 1'b0);
 end
 
 assign ap_done = ap_done_sig;
@@ -540,7 +544,7 @@ assign ap_loop_exit_ready = ap_condition_exit_pp0_iter0_stage0;
 
 assign ap_ready = ap_ready_sig;
 
-assign empty_69_fu_297_p1 = trunc_ln662_2_fu_279_p4;
+assign empty_56_fu_297_p1 = trunc_ln662_2_fu_279_p4;
 
 assign empty_fu_289_p1 = trunc_ln662_fu_275_p1;
 
@@ -548,7 +552,7 @@ assign icmp_ln659_fu_208_p2 = ((ap_sig_allocacmp_indvar_flatten_load == 5'd16) ?
 
 assign icmp_ln660_fu_237_p2 = ((c_fu_68 == 3'd4) ? 1'b1 : 1'b0);
 
-assign matrixUinStrm_read = matrixUinStrm_read_local;
+assign matrixInverseAStrm_read = matrixInverseAStrm_read_local;
 
 assign select_ln659_1_fu_251_p3 = ((icmp_ln660_fu_237_p2[0:0] == 1'b1) ? add_ln659_fu_231_p2 : r_fu_72);
 
@@ -556,9 +560,9 @@ assign select_ln659_fu_243_p3 = ((icmp_ln660_fu_237_p2[0:0] == 1'b1) ? 3'd0 : c_
 
 assign trunc_ln660_fu_271_p1 = select_ln659_fu_243_p3[1:0];
 
-assign trunc_ln662_2_fu_279_p4 = {{matrixUinStrm_dout[63:32]}};
+assign trunc_ln662_2_fu_279_p4 = {{matrixInverseAStrm_dout[63:32]}};
 
-assign trunc_ln662_fu_275_p1 = matrixUinStrm_dout[31:0];
+assign trunc_ln662_fu_275_p1 = matrixInverseAStrm_dout[31:0];
 
 assign zext_ln659_fu_259_p1 = select_ln659_1_fu_251_p3;
 

@@ -40,10 +40,10 @@ newFuncRoot:0 %c = alloca i32 1
 
 <Node id="5" bw="3" op_0_bw="32">
 <![CDATA[
-newFuncRoot:1 %r_5 = alloca i32 1
+newFuncRoot:1 %r_3 = alloca i32 1
 
 ]]></Node>
-<StgValue><ssdm name="r_5"/></StgValue>
+<StgValue><ssdm name="r_3"/></StgValue>
 </operation>
 
 <operation id="7" st_id="1" stage="1" lat="1">
@@ -70,7 +70,7 @@ newFuncRoot:2 %indvar_flatten13 = alloca i32 1
 
 <Node id="7" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixUoutStrm, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
+newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixXStrm, void @empty_14, i32 0, i32 0, void @empty_17, i32 0, i32 0, void @empty_17, void @empty_17, void @empty_17, i32 0, i32 0, i32 0, i32 0, void @empty_17, void @empty_17, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -100,7 +100,7 @@ newFuncRoot:4 %store_ln0 = store i5 0, i5 %indvar_flatten13
 
 <Node id="9" bw="0" op_0_bw="3" op_1_bw="3">
 <![CDATA[
-newFuncRoot:5 %store_ln673 = store i3 0, i3 %r_5
+newFuncRoot:5 %store_ln673 = store i3 0, i3 %r_3
 
 ]]></Node>
 <StgValue><ssdm name="store_ln673"/></StgValue>
@@ -222,10 +222,10 @@ for.inc49:0 %c_load = load i3 %c
 
 <Node id="19" bw="3" op_0_bw="3" op_1_bw="0">
 <![CDATA[
-for.inc49:1 %r_5_load = load i3 %r_5
+for.inc49:1 %r_3_load = load i3 %r_3
 
 ]]></Node>
-<StgValue><ssdm name="r_5_load"/></StgValue>
+<StgValue><ssdm name="r_3_load"/></StgValue>
 </operation>
 
 <operation id="19" st_id="1" stage="1" lat="1">
@@ -238,7 +238,7 @@ for.inc49:1 %r_5_load = load i3 %r_5
 
 <Node id="20" bw="3" op_0_bw="3" op_1_bw="3">
 <![CDATA[
-for.inc49:2 %add_ln673 = add i3 %r_5_load, i3 1
+for.inc49:2 %add_ln673 = add i3 %r_3_load, i3 1
 
 ]]></Node>
 <StgValue><ssdm name="add_ln673"/></StgValue>
@@ -286,7 +286,7 @@ for.inc49:6 %select_ln673 = select i1 %icmp_ln674, i3 0, i3 %c_load
 
 <Node id="25" bw="3" op_0_bw="1" op_1_bw="3" op_2_bw="3">
 <![CDATA[
-for.inc49:7 %select_ln673_1 = select i1 %icmp_ln674, i3 %add_ln673, i3 %r_5_load
+for.inc49:7 %select_ln673_1 = select i1 %icmp_ln674, i3 %add_ln673, i3 %r_3_load
 
 ]]></Node>
 <StgValue><ssdm name="select_ln673_1"/></StgValue>
@@ -478,7 +478,7 @@ for.inc49:23 %store_ln673 = store i5 %add_ln673_1, i5 %indvar_flatten13
 
 <Node id="42" bw="0" op_0_bw="3" op_1_bw="3" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-for.inc49:24 %store_ln673 = store i3 %select_ln673_1, i3 %r_5
+for.inc49:24 %store_ln673 = store i3 %select_ln673_1, i3 %r_3
 
 ]]></Node>
 <StgValue><ssdm name="store_ln673"/></StgValue>
@@ -558,7 +558,7 @@ for.inc49:4 %speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTr
 
 <Node id="33" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc49:15 %specpipeline_ln675 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15
+for.inc49:15 %specpipeline_ln675 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_17
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln675"/></StgValue>
@@ -640,7 +640,7 @@ for.inc49:20 %p_0 = bitconcatenate i64 @_ssdm_op_BitConcatenate.i64.i32.i32, i32
 </operation>
 
 <operation id="44" st_id="2" stage="1" lat="1">
-<core>FIFO_SRL</core>
+<core>FIFO</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
@@ -648,7 +648,7 @@ for.inc49:20 %p_0 = bitconcatenate i64 @_ssdm_op_BitConcatenate.i64.i32.i32, i32
 
 <Node id="39" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64">
 <![CDATA[
-for.inc49:21 %write_ln676 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixUoutStrm, i64 %p_0
+for.inc49:21 %write_ln676 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixXStrm, i64 %p_0
 
 ]]></Node>
 <StgValue><ssdm name="write_ln676"/></StgValue>

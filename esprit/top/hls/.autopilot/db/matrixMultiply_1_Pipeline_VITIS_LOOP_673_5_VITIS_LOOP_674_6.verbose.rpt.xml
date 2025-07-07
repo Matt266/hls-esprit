@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6'" level="0">
-<item name = "Date">Wed Jul  2 16:12:51 2025
+<item name = "Date">Mon Jul  7 11:53:06 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -96,11 +96,11 @@
 <column name="ap_enable_reg_pp0_iter1">9, 2, 1, 2</column>
 <column name="ap_sig_allocacmp_c_load">9, 2, 3, 6</column>
 <column name="ap_sig_allocacmp_indvar_flatten13_load">9, 2, 5, 10</column>
-<column name="ap_sig_allocacmp_r_5_load">9, 2, 3, 6</column>
+<column name="ap_sig_allocacmp_r_3_load">9, 2, 3, 6</column>
 <column name="c_fu_50">9, 2, 3, 6</column>
 <column name="indvar_flatten13_fu_58">9, 2, 5, 10</column>
-<column name="matrixUoutStrm_blk_n">9, 2, 1, 2</column>
-<column name="r_5_fu_54">9, 2, 3, 6</column>
+<column name="matrixXStrm_blk_n">9, 2, 1, 2</column>
+<column name="r_3_fu_54">9, 2, 3, 6</column>
 </table>
 </item>
 <item name = "Register"><table name="" hasTotal="1">
@@ -110,7 +110,7 @@
 <column name="ap_enable_reg_pp0_iter1">1, 0, 1, 0</column>
 <column name="c_fu_50">3, 0, 3, 0</column>
 <column name="indvar_flatten13_fu_58">5, 0, 5, 0</column>
-<column name="r_5_fu_54">3, 0, 3, 0</column>
+<column name="r_3_fu_54">3, 0, 3, 0</column>
 </table>
 </item>
 </section>
@@ -126,9 +126,9 @@
 <column name="ap_done">out, 1, ap_ctrl_hs, matrixMultiply.1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6, return value</column>
 <column name="ap_idle">out, 1, ap_ctrl_hs, matrixMultiply.1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6, return value</column>
 <column name="ap_ready">out, 1, ap_ctrl_hs, matrixMultiply.1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6, return value</column>
-<column name="matrixUoutStrm_din">out, 64, ap_fifo, matrixUoutStrm, pointer</column>
-<column name="matrixUoutStrm_full_n">in, 1, ap_fifo, matrixUoutStrm, pointer</column>
-<column name="matrixUoutStrm_write">out, 1, ap_fifo, matrixUoutStrm, pointer</column>
+<column name="matrixXStrm_din">out, 64, ap_fifo, matrixXStrm, pointer</column>
+<column name="matrixXStrm_full_n">in, 1, ap_fifo, matrixXStrm, pointer</column>
+<column name="matrixXStrm_write">out, 1, ap_fifo, matrixXStrm, pointer</column>
 <column name="C_re_address0">out, 4, ap_memory, C_re, array</column>
 <column name="C_re_ce0">out, 1, ap_memory, C_re, array</column>
 <column name="C_re_q0">in, 32, ap_memory, C_re, array</column>

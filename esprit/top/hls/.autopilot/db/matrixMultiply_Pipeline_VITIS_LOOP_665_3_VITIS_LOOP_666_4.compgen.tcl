@@ -11,147 +11,14 @@ if {${::AESL::PGuard_autoexp_gen}} {
 if {${::AESL::PGuard_autoexp_gen}} {
 if {[info proc ::AESL_LIB_XILADAPTER::xil_bram_gen] == "::AESL_LIB_XILADAPTER::xil_bram_gen"} {
 eval "::AESL_LIB_XILADAPTER::xil_bram_gen { \
-    id 360 \
-    name B_im_3 \
-    reset_level 1 \
-    sync_rst true \
-    dir O \
-    corename B_im_3 \
-    op interface \
-    ports { B_im_3_address0 { O 2 vector } B_im_3_ce0 { O 1 bit } B_im_3_we0 { O 1 bit } B_im_3_d0 { O 32 vector } } \
-} "
-} else {
-puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'B_im_3'"
-}
-}
-
-
-# XIL_BRAM:
-if {${::AESL::PGuard_autoexp_gen}} {
-if {[info proc ::AESL_LIB_XILADAPTER::xil_bram_gen] == "::AESL_LIB_XILADAPTER::xil_bram_gen"} {
-eval "::AESL_LIB_XILADAPTER::xil_bram_gen { \
-    id 361 \
-    name B_im_2 \
-    reset_level 1 \
-    sync_rst true \
-    dir O \
-    corename B_im_2 \
-    op interface \
-    ports { B_im_2_address0 { O 2 vector } B_im_2_ce0 { O 1 bit } B_im_2_we0 { O 1 bit } B_im_2_d0 { O 32 vector } } \
-} "
-} else {
-puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'B_im_2'"
-}
-}
-
-
-# XIL_BRAM:
-if {${::AESL::PGuard_autoexp_gen}} {
-if {[info proc ::AESL_LIB_XILADAPTER::xil_bram_gen] == "::AESL_LIB_XILADAPTER::xil_bram_gen"} {
-eval "::AESL_LIB_XILADAPTER::xil_bram_gen { \
-    id 362 \
-    name B_im_1 \
-    reset_level 1 \
-    sync_rst true \
-    dir O \
-    corename B_im_1 \
-    op interface \
-    ports { B_im_1_address0 { O 2 vector } B_im_1_ce0 { O 1 bit } B_im_1_we0 { O 1 bit } B_im_1_d0 { O 32 vector } } \
-} "
-} else {
-puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'B_im_1'"
-}
-}
-
-
-# XIL_BRAM:
-if {${::AESL::PGuard_autoexp_gen}} {
-if {[info proc ::AESL_LIB_XILADAPTER::xil_bram_gen] == "::AESL_LIB_XILADAPTER::xil_bram_gen"} {
-eval "::AESL_LIB_XILADAPTER::xil_bram_gen { \
-    id 363 \
-    name B_im \
-    reset_level 1 \
-    sync_rst true \
-    dir O \
-    corename B_im \
-    op interface \
-    ports { B_im_address0 { O 2 vector } B_im_ce0 { O 1 bit } B_im_we0 { O 1 bit } B_im_d0 { O 32 vector } } \
-} "
-} else {
-puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'B_im'"
-}
-}
-
-
-# XIL_BRAM:
-if {${::AESL::PGuard_autoexp_gen}} {
-if {[info proc ::AESL_LIB_XILADAPTER::xil_bram_gen] == "::AESL_LIB_XILADAPTER::xil_bram_gen"} {
-eval "::AESL_LIB_XILADAPTER::xil_bram_gen { \
-    id 364 \
-    name B_re_3 \
-    reset_level 1 \
-    sync_rst true \
-    dir O \
-    corename B_re_3 \
-    op interface \
-    ports { B_re_3_address0 { O 2 vector } B_re_3_ce0 { O 1 bit } B_re_3_we0 { O 1 bit } B_re_3_d0 { O 32 vector } } \
-} "
-} else {
-puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'B_re_3'"
-}
-}
-
-
-# XIL_BRAM:
-if {${::AESL::PGuard_autoexp_gen}} {
-if {[info proc ::AESL_LIB_XILADAPTER::xil_bram_gen] == "::AESL_LIB_XILADAPTER::xil_bram_gen"} {
-eval "::AESL_LIB_XILADAPTER::xil_bram_gen { \
-    id 365 \
-    name B_re_2 \
-    reset_level 1 \
-    sync_rst true \
-    dir O \
-    corename B_re_2 \
-    op interface \
-    ports { B_re_2_address0 { O 2 vector } B_re_2_ce0 { O 1 bit } B_re_2_we0 { O 1 bit } B_re_2_d0 { O 32 vector } } \
-} "
-} else {
-puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'B_re_2'"
-}
-}
-
-
-# XIL_BRAM:
-if {${::AESL::PGuard_autoexp_gen}} {
-if {[info proc ::AESL_LIB_XILADAPTER::xil_bram_gen] == "::AESL_LIB_XILADAPTER::xil_bram_gen"} {
-eval "::AESL_LIB_XILADAPTER::xil_bram_gen { \
-    id 366 \
-    name B_re_1 \
-    reset_level 1 \
-    sync_rst true \
-    dir O \
-    corename B_re_1 \
-    op interface \
-    ports { B_re_1_address0 { O 2 vector } B_re_1_ce0 { O 1 bit } B_re_1_we0 { O 1 bit } B_re_1_d0 { O 32 vector } } \
-} "
-} else {
-puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'B_re_1'"
-}
-}
-
-
-# XIL_BRAM:
-if {${::AESL::PGuard_autoexp_gen}} {
-if {[info proc ::AESL_LIB_XILADAPTER::xil_bram_gen] == "::AESL_LIB_XILADAPTER::xil_bram_gen"} {
-eval "::AESL_LIB_XILADAPTER::xil_bram_gen { \
-    id 367 \
+    id 169 \
     name B_re \
     reset_level 1 \
     sync_rst true \
     dir O \
     corename B_re \
     op interface \
-    ports { B_re_address0 { O 2 vector } B_re_ce0 { O 1 bit } B_re_we0 { O 1 bit } B_re_d0 { O 32 vector } } \
+    ports { B_re_address0 { O 4 vector } B_re_ce0 { O 1 bit } B_re_we0 { O 1 bit } B_re_d0 { O 32 vector } } \
 } "
 } else {
 puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'B_re'"
@@ -159,18 +26,37 @@ puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored ge
 }
 
 
+# XIL_BRAM:
+if {${::AESL::PGuard_autoexp_gen}} {
+if {[info proc ::AESL_LIB_XILADAPTER::xil_bram_gen] == "::AESL_LIB_XILADAPTER::xil_bram_gen"} {
+eval "::AESL_LIB_XILADAPTER::xil_bram_gen { \
+    id 170 \
+    name B_im \
+    reset_level 1 \
+    sync_rst true \
+    dir O \
+    corename B_im \
+    op interface \
+    ports { B_im_address0 { O 4 vector } B_im_ce0 { O 1 bit } B_im_we0 { O 1 bit } B_im_d0 { O 32 vector } } \
+} "
+} else {
+puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'B_im'"
+}
+}
+
+
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 368 \
-    name matrixQStrm2 \
+    id 171 \
+    name matrixQStrm \
     type fifo \
     dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_matrixQStrm2 \
+    corename dc_matrixQStrm \
     op interface \
-    ports { matrixQStrm2_dout { I 64 vector } matrixQStrm2_num_data_valid { I 5 vector } matrixQStrm2_fifo_cap { I 5 vector } matrixQStrm2_empty_n { I 1 bit } matrixQStrm2_read { O 1 bit } } \
+    ports { matrixQStrm_dout { I 64 vector } matrixQStrm_num_data_valid { I 5 vector } matrixQStrm_fifo_cap { I 5 vector } matrixQStrm_empty_n { I 1 bit } matrixQStrm_read { O 1 bit } } \
 } "
 }
 

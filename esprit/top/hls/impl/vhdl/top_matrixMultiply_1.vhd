@@ -17,17 +17,17 @@ port (
     ap_continue : IN STD_LOGIC;
     ap_idle : OUT STD_LOGIC;
     ap_ready : OUT STD_LOGIC;
-    matrixUinStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
-    matrixUinStrm_empty_n : IN STD_LOGIC;
-    matrixUinStrm_read : OUT STD_LOGIC;
-    matrixQStrm3_dout : IN STD_LOGIC_VECTOR (63 downto 0);
-    matrixQStrm3_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
-    matrixQStrm3_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
-    matrixQStrm3_empty_n : IN STD_LOGIC;
-    matrixQStrm3_read : OUT STD_LOGIC;
-    matrixUoutStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
-    matrixUoutStrm_full_n : IN STD_LOGIC;
-    matrixUoutStrm_write : OUT STD_LOGIC );
+    matrixInverseAStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
+    matrixInverseAStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
+    matrixInverseAStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
+    matrixInverseAStrm_empty_n : IN STD_LOGIC;
+    matrixInverseAStrm_read : OUT STD_LOGIC;
+    matrixBStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
+    matrixBStrm_empty_n : IN STD_LOGIC;
+    matrixBStrm_read : OUT STD_LOGIC;
+    matrixXStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
+    matrixXStrm_full_n : IN STD_LOGIC;
+    matrixXStrm_write : OUT STD_LOGIC );
 end;
 
 
@@ -138,7 +138,7 @@ attribute shreg_extract : string;
     signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_ap_done : STD_LOGIC;
     signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_ap_idle : STD_LOGIC;
     signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_ap_ready : STD_LOGIC;
-    signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_matrixUinStrm_read : STD_LOGIC;
+    signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_matrixInverseAStrm_read : STD_LOGIC;
     signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_address0 : STD_LOGIC_VECTOR (1 downto 0);
     signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_ce0 : STD_LOGIC;
     signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_we0 : STD_LOGIC;
@@ -175,7 +175,7 @@ attribute shreg_extract : string;
     signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_done : STD_LOGIC;
     signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_idle : STD_LOGIC;
     signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_ready : STD_LOGIC;
-    signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm3_read : STD_LOGIC;
+    signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixBStrm_read : STD_LOGIC;
     signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_address0 : STD_LOGIC_VECTOR (1 downto 0);
     signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_ce0 : STD_LOGIC;
     signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_we0 : STD_LOGIC;
@@ -256,8 +256,8 @@ attribute shreg_extract : string;
     signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_done : STD_LOGIC;
     signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_idle : STD_LOGIC;
     signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_ready : STD_LOGIC;
-    signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixUoutStrm_din : STD_LOGIC_VECTOR (63 downto 0);
-    signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixUoutStrm_write : STD_LOGIC;
+    signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixXStrm_din : STD_LOGIC_VECTOR (63 downto 0);
+    signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixXStrm_write : STD_LOGIC;
     signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_C_re_address0 : STD_LOGIC_VECTOR (3 downto 0);
     signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_C_re_ce0 : STD_LOGIC;
     signal grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_C_im_address0 : STD_LOGIC_VECTOR (3 downto 0);
@@ -302,9 +302,11 @@ attribute shreg_extract : string;
         ap_done : OUT STD_LOGIC;
         ap_idle : OUT STD_LOGIC;
         ap_ready : OUT STD_LOGIC;
-        matrixUinStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
-        matrixUinStrm_empty_n : IN STD_LOGIC;
-        matrixUinStrm_read : OUT STD_LOGIC;
+        matrixInverseAStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
+        matrixInverseAStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
+        matrixInverseAStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
+        matrixInverseAStrm_empty_n : IN STD_LOGIC;
+        matrixInverseAStrm_read : OUT STD_LOGIC;
         A_re_address0 : OUT STD_LOGIC_VECTOR (1 downto 0);
         A_re_ce0 : OUT STD_LOGIC;
         A_re_we0 : OUT STD_LOGIC;
@@ -348,11 +350,9 @@ attribute shreg_extract : string;
         ap_done : OUT STD_LOGIC;
         ap_idle : OUT STD_LOGIC;
         ap_ready : OUT STD_LOGIC;
-        matrixQStrm3_dout : IN STD_LOGIC_VECTOR (63 downto 0);
-        matrixQStrm3_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
-        matrixQStrm3_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
-        matrixQStrm3_empty_n : IN STD_LOGIC;
-        matrixQStrm3_read : OUT STD_LOGIC;
+        matrixBStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
+        matrixBStrm_empty_n : IN STD_LOGIC;
+        matrixBStrm_read : OUT STD_LOGIC;
         B_im_3_address0 : OUT STD_LOGIC_VECTOR (1 downto 0);
         B_im_3_ce0 : OUT STD_LOGIC;
         B_im_3_we0 : OUT STD_LOGIC;
@@ -463,9 +463,9 @@ attribute shreg_extract : string;
         ap_done : OUT STD_LOGIC;
         ap_idle : OUT STD_LOGIC;
         ap_ready : OUT STD_LOGIC;
-        matrixUoutStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
-        matrixUoutStrm_full_n : IN STD_LOGIC;
-        matrixUoutStrm_write : OUT STD_LOGIC;
+        matrixXStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
+        matrixXStrm_full_n : IN STD_LOGIC;
+        matrixXStrm_write : OUT STD_LOGIC;
         C_re_address0 : OUT STD_LOGIC_VECTOR (3 downto 0);
         C_re_ce0 : OUT STD_LOGIC;
         C_re_q0 : IN STD_LOGIC_VECTOR (31 downto 0);
@@ -475,7 +475,7 @@ attribute shreg_extract : string;
     end component;
 
 
-    component top_matrixMultiply_1_A_re_RAM_AUTO_1R1W IS
+    component top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg IS
     generic (
         DataWidth : INTEGER;
         AddressRange : INTEGER;
@@ -509,7 +509,7 @@ attribute shreg_extract : string;
 
 
 begin
-    A_re_U : component top_matrixMultiply_1_A_re_RAM_AUTO_1R1W
+    A_re_U : component top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -523,7 +523,7 @@ begin
         d0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_d0,
         q0 => A_re_q0);
 
-    A_re_1_U : component top_matrixMultiply_1_A_re_RAM_AUTO_1R1W
+    A_re_1_U : component top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -537,7 +537,7 @@ begin
         d0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_1_d0,
         q0 => A_re_1_q0);
 
-    A_re_2_U : component top_matrixMultiply_1_A_re_RAM_AUTO_1R1W
+    A_re_2_U : component top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -551,7 +551,7 @@ begin
         d0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_2_d0,
         q0 => A_re_2_q0);
 
-    A_re_3_U : component top_matrixMultiply_1_A_re_RAM_AUTO_1R1W
+    A_re_3_U : component top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -565,7 +565,7 @@ begin
         d0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_3_d0,
         q0 => A_re_3_q0);
 
-    A_im_U : component top_matrixMultiply_1_A_re_RAM_AUTO_1R1W
+    A_im_U : component top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -579,7 +579,7 @@ begin
         d0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_im_d0,
         q0 => A_im_q0);
 
-    A_im_1_U : component top_matrixMultiply_1_A_re_RAM_AUTO_1R1W
+    A_im_1_U : component top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -593,7 +593,7 @@ begin
         d0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_im_1_d0,
         q0 => A_im_1_q0);
 
-    A_im_2_U : component top_matrixMultiply_1_A_re_RAM_AUTO_1R1W
+    A_im_2_U : component top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -607,7 +607,7 @@ begin
         d0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_im_2_d0,
         q0 => A_im_2_q0);
 
-    A_im_3_U : component top_matrixMultiply_1_A_re_RAM_AUTO_1R1W
+    A_im_3_U : component top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -621,7 +621,7 @@ begin
         d0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_im_3_d0,
         q0 => A_im_3_q0);
 
-    B_re_U : component top_matrixMultiply_1_A_re_RAM_AUTO_1R1W
+    B_re_U : component top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -635,7 +635,7 @@ begin
         d0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_re_d0,
         q0 => B_re_q0);
 
-    B_re_1_U : component top_matrixMultiply_1_A_re_RAM_AUTO_1R1W
+    B_re_1_U : component top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -649,7 +649,7 @@ begin
         d0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_re_1_d0,
         q0 => B_re_1_q0);
 
-    B_re_2_U : component top_matrixMultiply_1_A_re_RAM_AUTO_1R1W
+    B_re_2_U : component top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -663,7 +663,7 @@ begin
         d0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_re_2_d0,
         q0 => B_re_2_q0);
 
-    B_re_3_U : component top_matrixMultiply_1_A_re_RAM_AUTO_1R1W
+    B_re_3_U : component top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -677,7 +677,7 @@ begin
         d0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_re_3_d0,
         q0 => B_re_3_q0);
 
-    B_im_U : component top_matrixMultiply_1_A_re_RAM_AUTO_1R1W
+    B_im_U : component top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -691,7 +691,7 @@ begin
         d0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_d0,
         q0 => B_im_q0);
 
-    B_im_1_U : component top_matrixMultiply_1_A_re_RAM_AUTO_1R1W
+    B_im_1_U : component top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -705,7 +705,7 @@ begin
         d0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_1_d0,
         q0 => B_im_1_q0);
 
-    B_im_2_U : component top_matrixMultiply_1_A_re_RAM_AUTO_1R1W
+    B_im_2_U : component top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -719,7 +719,7 @@ begin
         d0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_2_d0,
         q0 => B_im_2_q0);
 
-    B_im_3_U : component top_matrixMultiply_1_A_re_RAM_AUTO_1R1W
+    B_im_3_U : component top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -769,9 +769,11 @@ begin
         ap_done => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_ap_done,
         ap_idle => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_ap_idle,
         ap_ready => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_ap_ready,
-        matrixUinStrm_dout => matrixUinStrm_dout,
-        matrixUinStrm_empty_n => matrixUinStrm_empty_n,
-        matrixUinStrm_read => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_matrixUinStrm_read,
+        matrixInverseAStrm_dout => matrixInverseAStrm_dout,
+        matrixInverseAStrm_num_data_valid => ap_const_lv5_0,
+        matrixInverseAStrm_fifo_cap => ap_const_lv5_0,
+        matrixInverseAStrm_empty_n => matrixInverseAStrm_empty_n,
+        matrixInverseAStrm_read => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_matrixInverseAStrm_read,
         A_re_address0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_address0,
         A_re_ce0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_ce0,
         A_re_we0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_we0,
@@ -813,11 +815,9 @@ begin
         ap_done => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_done,
         ap_idle => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_idle,
         ap_ready => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_ready,
-        matrixQStrm3_dout => matrixQStrm3_dout,
-        matrixQStrm3_num_data_valid => ap_const_lv5_0,
-        matrixQStrm3_fifo_cap => ap_const_lv5_0,
-        matrixQStrm3_empty_n => matrixQStrm3_empty_n,
-        matrixQStrm3_read => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm3_read,
+        matrixBStrm_dout => matrixBStrm_dout,
+        matrixBStrm_empty_n => matrixBStrm_empty_n,
+        matrixBStrm_read => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixBStrm_read,
         B_im_3_address0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_address0,
         B_im_3_ce0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_ce0,
         B_im_3_we0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_we0,
@@ -924,9 +924,9 @@ begin
         ap_done => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_done,
         ap_idle => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_idle,
         ap_ready => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_ready,
-        matrixUoutStrm_din => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixUoutStrm_din,
-        matrixUoutStrm_full_n => matrixUoutStrm_full_n,
-        matrixUoutStrm_write => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixUoutStrm_write,
+        matrixXStrm_din => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixXStrm_din,
+        matrixXStrm_full_n => matrixXStrm_full_n,
+        matrixXStrm_write => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixXStrm_write,
         C_re_address0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_C_re_address0,
         C_re_ce0 => grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_C_re_ce0,
         C_re_q0 => C_re_q0,
@@ -1796,33 +1796,33 @@ begin
     grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_start <= grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_start_reg;
     grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_start <= grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_start_reg;
 
-    matrixQStrm3_read_assign_proc : process(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm3_read, ap_CS_fsm_state5)
+    matrixBStrm_read_assign_proc : process(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixBStrm_read, ap_CS_fsm_state5)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state5)) then 
-            matrixQStrm3_read <= grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm3_read;
+            matrixBStrm_read <= grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixBStrm_read;
         else 
-            matrixQStrm3_read <= ap_const_logic_0;
+            matrixBStrm_read <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    matrixUinStrm_read_assign_proc : process(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_matrixUinStrm_read, ap_CS_fsm_state2)
+    matrixInverseAStrm_read_assign_proc : process(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_matrixInverseAStrm_read, ap_CS_fsm_state2)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state2)) then 
-            matrixUinStrm_read <= grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_matrixUinStrm_read;
+            matrixInverseAStrm_read <= grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_matrixInverseAStrm_read;
         else 
-            matrixUinStrm_read <= ap_const_logic_0;
+            matrixInverseAStrm_read <= ap_const_logic_0;
         end if; 
     end process;
 
-    matrixUoutStrm_din <= grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixUoutStrm_din;
+    matrixXStrm_din <= grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixXStrm_din;
 
-    matrixUoutStrm_write_assign_proc : process(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixUoutStrm_write, ap_CS_fsm_state9)
+    matrixXStrm_write_assign_proc : process(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixXStrm_write, ap_CS_fsm_state9)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state9)) then 
-            matrixUoutStrm_write <= grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixUoutStrm_write;
+            matrixXStrm_write <= grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixXStrm_write;
         else 
-            matrixUoutStrm_write <= ap_const_logic_0;
+            matrixXStrm_write <= ap_const_logic_0;
         end if; 
     end process;
 

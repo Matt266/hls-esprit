@@ -11,19 +11,19 @@ target triple = "fpga64-xilinx-none"
 declare void @llvm.sideeffect() #0
 
 ; Function Attrs: noinline
-define void @apatb_top_ir(%struct.top_axil_args* noalias nocapture nonnull readonly %args, %"class.hls::stream<hls::x_complex<float>, 0>"* noalias nocapture nonnull dereferenceable(8) %vectorXStrm, %"class.hls::stream<hls::x_complex<float>, 0>"* noalias nocapture nonnull dereferenceable(8) %vectorEigvalsStrm, %"class.hls::stream<hls::x_complex<float>, 0>"* noalias nocapture nonnull dereferenceable(8) %matrixEigvecsStrm) local_unnamed_addr #1 {
+define void @apatb_top_ir(%struct.top_axil_args* noalias nocapture nonnull readonly %args, %"class.hls::stream<hls::x_complex<float>, 0>"* noalias nocapture nonnull dereferenceable(8) %matrixXStrm, %"class.hls::stream<hls::x_complex<float>, 0>"* noalias nocapture nonnull dereferenceable(8) %matrixAStrm, %"class.hls::stream<hls::x_complex<float>, 0>"* noalias nocapture nonnull dereferenceable(8) %matrixBStrm) local_unnamed_addr #1 {
 entry:
   %args_copy.0 = alloca i32, align 512
   %args_copy.1 = alloca i32, align 512
-  %vectorXStrm_copy = alloca i64, align 512
-  call void @llvm.sideeffect() #9 [ "stream_interface"(i64* %vectorXStrm_copy, i32 0) ]
-  %vectorEigvalsStrm_copy = alloca i64, align 512
-  call void @llvm.sideeffect() #9 [ "stream_interface"(i64* %vectorEigvalsStrm_copy, i32 0) ]
-  %matrixEigvecsStrm_copy = alloca i64, align 512
-  call void @llvm.sideeffect() #9 [ "stream_interface"(i64* %matrixEigvecsStrm_copy, i32 0) ]
-  call fastcc void @copy_in(%struct.top_axil_args* nonnull %args, i32* nonnull align 512 %args_copy.0, i32* nonnull align 512 %args_copy.1, %"class.hls::stream<hls::x_complex<float>, 0>"* nonnull %vectorXStrm, i64* nonnull align 512 %vectorXStrm_copy, %"class.hls::stream<hls::x_complex<float>, 0>"* nonnull %vectorEigvalsStrm, i64* nonnull align 512 %vectorEigvalsStrm_copy, %"class.hls::stream<hls::x_complex<float>, 0>"* nonnull %matrixEigvecsStrm, i64* nonnull align 512 %matrixEigvecsStrm_copy)
-  call void @apatb_top_hw(i32* %args_copy.0, i32* %args_copy.1, i64* %vectorXStrm_copy, i64* %vectorEigvalsStrm_copy, i64* %matrixEigvecsStrm_copy)
-  call void @copy_back(%struct.top_axil_args* %args, i32* %args_copy.0, i32* %args_copy.1, %"class.hls::stream<hls::x_complex<float>, 0>"* %vectorXStrm, i64* %vectorXStrm_copy, %"class.hls::stream<hls::x_complex<float>, 0>"* %vectorEigvalsStrm, i64* %vectorEigvalsStrm_copy, %"class.hls::stream<hls::x_complex<float>, 0>"* %matrixEigvecsStrm, i64* %matrixEigvecsStrm_copy)
+  %matrixXStrm_copy = alloca i64, align 512
+  call void @llvm.sideeffect() #9 [ "stream_interface"(i64* %matrixXStrm_copy, i32 0) ]
+  %matrixAStrm_copy = alloca i64, align 512
+  call void @llvm.sideeffect() #9 [ "stream_interface"(i64* %matrixAStrm_copy, i32 0) ]
+  %matrixBStrm_copy = alloca i64, align 512
+  call void @llvm.sideeffect() #9 [ "stream_interface"(i64* %matrixBStrm_copy, i32 0) ]
+  call fastcc void @copy_in(%struct.top_axil_args* nonnull %args, i32* nonnull align 512 %args_copy.0, i32* nonnull align 512 %args_copy.1, %"class.hls::stream<hls::x_complex<float>, 0>"* nonnull %matrixXStrm, i64* nonnull align 512 %matrixXStrm_copy, %"class.hls::stream<hls::x_complex<float>, 0>"* nonnull %matrixAStrm, i64* nonnull align 512 %matrixAStrm_copy, %"class.hls::stream<hls::x_complex<float>, 0>"* nonnull %matrixBStrm, i64* nonnull align 512 %matrixBStrm_copy)
+  call void @apatb_top_hw(i32* %args_copy.0, i32* %args_copy.1, i64* %matrixXStrm_copy, i64* %matrixAStrm_copy, i64* %matrixBStrm_copy)
+  call void @copy_back(%struct.top_axil_args* %args, i32* %args_copy.0, i32* %args_copy.1, %"class.hls::stream<hls::x_complex<float>, 0>"* %matrixXStrm, i64* %matrixXStrm_copy, %"class.hls::stream<hls::x_complex<float>, 0>"* %matrixAStrm, i64* %matrixAStrm_copy, %"class.hls::stream<hls::x_complex<float>, 0>"* %matrixBStrm, i64* %matrixBStrm_copy)
   ret void
 }
 
@@ -31,9 +31,9 @@ entry:
 define internal fastcc void @copy_in(%struct.top_axil_args* noalias readonly "unpacked"="0", i32* noalias nocapture align 512 "unpacked"="1.0" %.0, i32* noalias nocapture align 512 "unpacked"="1.1" %.1, %"class.hls::stream<hls::x_complex<float>, 0>"* noalias "unpacked"="2", i64* noalias align 512 "unpacked"="3", %"class.hls::stream<hls::x_complex<float>, 0>"* noalias "unpacked"="4", i64* noalias align 512 "unpacked"="5", %"class.hls::stream<hls::x_complex<float>, 0>"* noalias "unpacked"="6", i64* noalias align 512 "unpacked"="7") unnamed_addr #2 {
 entry:
   call fastcc void @onebyonecpy_hls.p0struct.top_axil_args(i32* align 512 %.0, i32* align 512 %.1, %struct.top_axil_args* %0)
-  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.277"(i64* align 512 %2, %"class.hls::stream<hls::x_complex<float>, 0>"* %1)
-  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.277"(i64* align 512 %4, %"class.hls::stream<hls::x_complex<float>, 0>"* %3)
-  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.277"(i64* align 512 %6, %"class.hls::stream<hls::x_complex<float>, 0>"* %5)
+  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.266"(i64* align 512 %2, %"class.hls::stream<hls::x_complex<float>, 0>"* %1)
+  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.266"(i64* align 512 %4, %"class.hls::stream<hls::x_complex<float>, 0>"* %3)
+  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.266"(i64* align 512 %6, %"class.hls::stream<hls::x_complex<float>, 0>"* %5)
   ret void
 }
 
@@ -59,7 +59,7 @@ ret:                                              ; preds = %copy, %entry
 ; Function Attrs: argmemonly noinline willreturn
 define internal fastcc void @copy_out(%struct.top_axil_args* noalias "unpacked"="0", i32* noalias nocapture readonly align 512 "unpacked"="1.0" %.0, i32* noalias nocapture readonly align 512 "unpacked"="1.1" %.1, %"class.hls::stream<hls::x_complex<float>, 0>"* noalias "unpacked"="2", i64* noalias align 512 "unpacked"="3", %"class.hls::stream<hls::x_complex<float>, 0>"* noalias "unpacked"="4", i64* noalias align 512 "unpacked"="5", %"class.hls::stream<hls::x_complex<float>, 0>"* noalias "unpacked"="6", i64* noalias align 512 "unpacked"="7") unnamed_addr #4 {
 entry:
-  call fastcc void @onebyonecpy_hls.p0struct.top_axil_args.237(%struct.top_axil_args* %0, i32* align 512 %.0, i32* align 512 %.1)
+  call fastcc void @onebyonecpy_hls.p0struct.top_axil_args.236(%struct.top_axil_args* %0, i32* align 512 %.0, i32* align 512 %.1)
   call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>"(%"class.hls::stream<hls::x_complex<float>, 0>"* %1, i64* align 512 %2)
   call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>"(%"class.hls::stream<hls::x_complex<float>, 0>"* %3, i64* align 512 %4)
   call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>"(%"class.hls::stream<hls::x_complex<float>, 0>"* %5, i64* align 512 %6)
@@ -67,7 +67,7 @@ entry:
 }
 
 ; Function Attrs: argmemonly noinline norecurse willreturn
-define internal fastcc void @onebyonecpy_hls.p0struct.top_axil_args.237(%struct.top_axil_args* noalias "unpacked"="0" %dst, i32* noalias nocapture readonly align 512 "unpacked"="1.0" %src.01, i32* noalias nocapture readonly align 512 "unpacked"="1.1" %src.12) unnamed_addr #3 {
+define internal fastcc void @onebyonecpy_hls.p0struct.top_axil_args.236(%struct.top_axil_args* noalias "unpacked"="0" %dst, i32* noalias nocapture readonly align 512 "unpacked"="1.0" %src.01, i32* noalias nocapture readonly align 512 "unpacked"="1.1" %src.12) unnamed_addr #3 {
 entry:
   %0 = icmp eq %struct.top_axil_args* %dst, null
   br i1 %0, label %ret, label %copy
@@ -86,7 +86,7 @@ ret:                                              ; preds = %copy, %entry
 }
 
 ; Function Attrs: argmemonly noinline willreturn
-define internal fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.277"(i64* noalias align 512 %dst, %"class.hls::stream<hls::x_complex<float>, 0>"* noalias %src) unnamed_addr #5 {
+define internal fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.266"(i64* noalias align 512 %dst, %"class.hls::stream<hls::x_complex<float>, 0>"* noalias %src) unnamed_addr #5 {
 entry:
   %0 = icmp eq i64* %dst, null
   %1 = icmp eq %"class.hls::stream<hls::x_complex<float>, 0>"* %src, null
@@ -94,7 +94,7 @@ entry:
   br i1 %2, label %ret, label %copy
 
 copy:                                             ; preds = %entry
-  call fastcc void @"streamcpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.280"(i64* nonnull align 512 %dst, %"class.hls::stream<hls::x_complex<float>, 0>"* nonnull %src)
+  call fastcc void @"streamcpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.269"(i64* nonnull align 512 %dst, %"class.hls::stream<hls::x_complex<float>, 0>"* nonnull %src)
   br label %ret
 
 ret:                                              ; preds = %copy, %entry
@@ -102,7 +102,7 @@ ret:                                              ; preds = %copy, %entry
 }
 
 ; Function Attrs: argmemonly noinline willreturn
-define internal fastcc void @"streamcpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.280"(i64* noalias nocapture align 512, %"class.hls::stream<hls::x_complex<float>, 0>"* noalias nocapture) unnamed_addr #6 {
+define internal fastcc void @"streamcpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.269"(i64* noalias nocapture align 512, %"class.hls::stream<hls::x_complex<float>, 0>"* noalias nocapture) unnamed_addr #6 {
 entry:
   %2 = alloca %"class.hls::stream<hls::x_complex<float>, 0>"
   %3 = alloca i64
@@ -152,7 +152,7 @@ entry:
   br i1 %2, label %ret, label %copy
 
 copy:                                             ; preds = %entry
-  call fastcc void @"streamcpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.289"(%"class.hls::stream<hls::x_complex<float>, 0>"* nonnull %dst, i64* nonnull align 512 %src)
+  call fastcc void @"streamcpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.279"(%"class.hls::stream<hls::x_complex<float>, 0>"* nonnull %dst, i64* nonnull align 512 %src)
   br label %ret
 
 ret:                                              ; preds = %copy, %entry
@@ -160,7 +160,7 @@ ret:                                              ; preds = %copy, %entry
 }
 
 ; Function Attrs: argmemonly noinline willreturn
-define internal fastcc void @"streamcpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.289"(%"class.hls::stream<hls::x_complex<float>, 0>"* noalias nocapture, i64* noalias nocapture align 512) unnamed_addr #6 {
+define internal fastcc void @"streamcpy_hls.p0class.hls::stream<hls::x_complex<float>, 0>.279"(%"class.hls::stream<hls::x_complex<float>, 0>"* noalias nocapture, i64* noalias nocapture align 512) unnamed_addr #6 {
 entry:
   %2 = alloca i64
   %3 = alloca %"class.hls::stream<hls::x_complex<float>, 0>"

@@ -1,0 +1,48 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'qrInverse_4_x_complex_x_complex_qrInverseTraits_4_x_complex_x_complex_s'" level="0">
+<item name = "Date">Mon Jul  7 11:52:45 2025
+</item>
+<item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
+<item name = "Project">top</item>
+<item name = "Solution">hls (Vivado IP Flow Target)</item>
+<item name = "Product family">zynquplusRFSOC</item>
+<item name = "Target device">xczu48dr-ffvg1517-2-e</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">40.00 ns, 27.701 ns, 10.80 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">203, 438, 8.120 us, 17.520 us, 204, 439, dataflow</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+<column name="grp_qrf_true_4_4_x_complex_float_x_complex_float_qrfTraits_s_fu_58">qrf_true_4_4_x_complex_float_x_complex_float_qrfTraits_s, 203, 438, 8.120 us, 17.520 us, 203, 438, no</column>
+<column name="grp_backSubstitute_4_x_complex_x_complex_backSubstituteTraits_s_fu_74">backSubstitute_4_x_complex_x_complex_backSubstituteTraits_s, 97, 257, 3.880 us, 10.280 us, 97, 257, no</column>
+<column name="grp_matrixMultiply_fu_80">matrixMultiply, 132, 132, 5.280 us, 5.280 us, 132, 132, no</column>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+</profile>

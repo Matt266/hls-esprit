@@ -20,7 +20,7 @@ dict set ap_memory_interface_dict C_im { MEM_WIDTH 32 MEM_SIZE 64 MASTER_TYPE BR
 set C_modelArgList {
 	{ C_re float 32 regular {array 16 { 1 3 } 1 1 }  }
 	{ C_im float 32 regular {array 16 { 1 3 } 1 1 }  }
-	{ matrixUoutStrm int 64 regular {fifo 1 volatile }  }
+	{ matrixXStrm int 64 regular {fifo 1 volatile }  }
 }
 set hasAXIMCache 0
 set hasAXIML2Cache 0
@@ -28,7 +28,7 @@ set AXIMCacheInstDict [dict create]
 set C_modelArgMapList {[ 
 	{ "Name" : "C_re", "interface" : "memory", "bitwidth" : 32, "direction" : "READONLY"} , 
  	{ "Name" : "C_im", "interface" : "memory", "bitwidth" : 32, "direction" : "READONLY"} , 
- 	{ "Name" : "matrixUoutStrm", "interface" : "fifo", "bitwidth" : 64, "direction" : "WRITEONLY"} ]}
+ 	{ "Name" : "matrixXStrm", "interface" : "fifo", "bitwidth" : 64, "direction" : "WRITEONLY"} ]}
 # RTL Port declarations: 
 set portNum 15
 set portList { 
@@ -38,9 +38,9 @@ set portList {
 	{ ap_done sc_out sc_logic 1 predone -1 } 
 	{ ap_idle sc_out sc_logic 1 done -1 } 
 	{ ap_ready sc_out sc_logic 1 ready -1 } 
-	{ matrixUoutStrm_din sc_out sc_lv 64 signal 2 } 
-	{ matrixUoutStrm_full_n sc_in sc_logic 1 signal 2 } 
-	{ matrixUoutStrm_write sc_out sc_logic 1 signal 2 } 
+	{ matrixXStrm_din sc_out sc_lv 64 signal 2 } 
+	{ matrixXStrm_full_n sc_in sc_logic 1 signal 2 } 
+	{ matrixXStrm_write sc_out sc_logic 1 signal 2 } 
 	{ C_re_address0 sc_out sc_lv 4 signal 0 } 
 	{ C_re_ce0 sc_out sc_logic 1 signal 0 } 
 	{ C_re_q0 sc_in sc_lv 32 signal 0 } 
@@ -55,9 +55,9 @@ set NewPortList {[
  	{ "name": "ap_done", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "predone", "bundle":{"name": "ap_done", "role": "default" }} , 
  	{ "name": "ap_idle", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "done", "bundle":{"name": "ap_idle", "role": "default" }} , 
  	{ "name": "ap_ready", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "ready", "bundle":{"name": "ap_ready", "role": "default" }} , 
- 	{ "name": "matrixUoutStrm_din", "direction": "out", "datatype": "sc_lv", "bitwidth":64, "type": "signal", "bundle":{"name": "matrixUoutStrm", "role": "din" }} , 
- 	{ "name": "matrixUoutStrm_full_n", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "matrixUoutStrm", "role": "full_n" }} , 
- 	{ "name": "matrixUoutStrm_write", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "matrixUoutStrm", "role": "write" }} , 
+ 	{ "name": "matrixXStrm_din", "direction": "out", "datatype": "sc_lv", "bitwidth":64, "type": "signal", "bundle":{"name": "matrixXStrm", "role": "din" }} , 
+ 	{ "name": "matrixXStrm_full_n", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "matrixXStrm", "role": "full_n" }} , 
+ 	{ "name": "matrixXStrm_write", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "matrixXStrm", "role": "write" }} , 
  	{ "name": "C_re_address0", "direction": "out", "datatype": "sc_lv", "bitwidth":4, "type": "signal", "bundle":{"name": "C_re", "role": "address0" }} , 
  	{ "name": "C_re_ce0", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "C_re", "role": "ce0" }} , 
  	{ "name": "C_re_q0", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "C_re", "role": "q0" }} , 
@@ -83,9 +83,9 @@ set RtlHierarchyInfo {[
 		"Port" : [
 			{"Name" : "C_re", "Type" : "Memory", "Direction" : "I"},
 			{"Name" : "C_im", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "matrixUoutStrm", "Type" : "Fifo", "Direction" : "O",
+			{"Name" : "matrixXStrm", "Type" : "Fifo", "Direction" : "O",
 				"BlockSignal" : [
-					{"Name" : "matrixUoutStrm_blk_n", "Type" : "RtlSignal"}]}],
+					{"Name" : "matrixXStrm_blk_n", "Type" : "RtlSignal"}]}],
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_673_5_VITIS_LOOP_674_6", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
@@ -96,7 +96,7 @@ set ArgLastReadFirstWriteLatency {
 	matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6 {
 		C_re {Type I LastRead 0 FirstWrite -1}
 		C_im {Type I LastRead 0 FirstWrite -1}
-		matrixUoutStrm {Type O LastRead -1 FirstWrite 1}}}
+		matrixXStrm {Type O LastRead -1 FirstWrite 1}}}
 
 set hasDtUnsupportedChannel 0
 
@@ -112,5 +112,5 @@ set PipelineEnableSignalInfo {[
 set Spec2ImplPortList { 
 	C_re { ap_memory {  { C_re_address0 mem_address 1 4 }  { C_re_ce0 mem_ce 1 1 }  { C_re_q0 mem_dout 0 32 } } }
 	C_im { ap_memory {  { C_im_address0 mem_address 1 4 }  { C_im_ce0 mem_ce 1 1 }  { C_im_q0 mem_dout 0 32 } } }
-	matrixUoutStrm { ap_fifo {  { matrixUoutStrm_din fifo_data_in 1 64 }  { matrixUoutStrm_full_n fifo_status 0 1 }  { matrixUoutStrm_write fifo_port_we 1 1 } } }
+	matrixXStrm { ap_fifo {  { matrixXStrm_din fifo_data_in 1 64 }  { matrixXStrm_full_n fifo_status 0 1 }  { matrixXStrm_write fifo_port_we 1 1 } } }
 }

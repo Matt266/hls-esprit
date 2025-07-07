@@ -143,8 +143,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixUoutStrm_din</name>
-<Object>matrixUoutStrm</Object>
+<name>matrixXStrm_din</name>
+<Object>matrixXStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -154,8 +154,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixUoutStrm_full_n</name>
-<Object>matrixUoutStrm</Object>
+<name>matrixXStrm_full_n</name>
+<Object>matrixXStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -165,8 +165,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixUoutStrm_write</name>
-<Object>matrixUoutStrm</Object>
+<name>matrixXStrm_write</name>
+<Object>matrixXStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>

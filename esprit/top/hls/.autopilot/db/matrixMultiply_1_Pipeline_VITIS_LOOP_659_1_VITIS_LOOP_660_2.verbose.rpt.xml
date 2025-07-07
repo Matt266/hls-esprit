@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2'" level="0">
-<item name = "Date">Wed Jul  2 16:12:50 2025
+<item name = "Date">Mon Jul  7 11:53:04 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -96,7 +96,7 @@
 <column name="ap_sig_allocacmp_indvar_flatten_load">9, 2, 5, 10</column>
 <column name="c_fu_68">9, 2, 3, 6</column>
 <column name="indvar_flatten_fu_76">9, 2, 5, 10</column>
-<column name="matrixUinStrm_blk_n">9, 2, 1, 2</column>
+<column name="matrixInverseAStrm_blk_n">9, 2, 1, 2</column>
 <column name="r_fu_72">9, 2, 3, 6</column>
 </table>
 </item>
@@ -123,9 +123,11 @@
 <column name="ap_done">out, 1, ap_ctrl_hs, matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2, return value</column>
 <column name="ap_idle">out, 1, ap_ctrl_hs, matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2, return value</column>
 <column name="ap_ready">out, 1, ap_ctrl_hs, matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2, return value</column>
-<column name="matrixUinStrm_dout">in, 64, ap_fifo, matrixUinStrm, pointer</column>
-<column name="matrixUinStrm_empty_n">in, 1, ap_fifo, matrixUinStrm, pointer</column>
-<column name="matrixUinStrm_read">out, 1, ap_fifo, matrixUinStrm, pointer</column>
+<column name="matrixInverseAStrm_dout">in, 64, ap_fifo, matrixInverseAStrm, pointer</column>
+<column name="matrixInverseAStrm_num_data_valid">in, 5, ap_fifo, matrixInverseAStrm, pointer</column>
+<column name="matrixInverseAStrm_fifo_cap">in, 5, ap_fifo, matrixInverseAStrm, pointer</column>
+<column name="matrixInverseAStrm_empty_n">in, 1, ap_fifo, matrixInverseAStrm, pointer</column>
+<column name="matrixInverseAStrm_read">out, 1, ap_fifo, matrixInverseAStrm, pointer</column>
 <column name="A_re_address0">out, 2, ap_memory, A_re, array</column>
 <column name="A_re_ce0">out, 1, ap_memory, A_re, array</column>
 <column name="A_re_we0">out, 1, ap_memory, A_re, array</column>

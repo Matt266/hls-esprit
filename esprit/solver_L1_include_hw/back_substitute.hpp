@@ -379,8 +379,8 @@ void backSubstitute(hls::stream<InputType>& matrixAStrm, hls::stream<OutputType>
     OutputType B[RowsColsA][RowsColsA];
 
     for (int r = 0; r < RowsColsA; r++) {
-#pragma HLS PIPELINE
         for (int c = 0; c < RowsColsA; c++) {
+            #pragma HLS PIPELINE
             matrixAStrm.read(A[r][c]);
         }
     }
@@ -388,8 +388,8 @@ void backSubstitute(hls::stream<InputType>& matrixAStrm, hls::stream<OutputType>
     backSubstituteTop<RowsColsA, TRAITS, InputType, OutputType>(A, B, is_singular);
 
     for (int r = 0; r < RowsColsA; r++) {
-#pragma HLS PIPELINE
         for (int c = 0; c < RowsColsA; c++) {
+            #pragma HLS PIPELINE
             matrixBStrm.write(B[r][c]);
         }
     }

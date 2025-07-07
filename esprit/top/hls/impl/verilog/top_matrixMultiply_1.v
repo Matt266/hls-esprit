@@ -14,17 +14,17 @@ module top_matrixMultiply_1 (
         ap_continue,
         ap_idle,
         ap_ready,
-        matrixUinStrm_dout,
-        matrixUinStrm_empty_n,
-        matrixUinStrm_read,
-        matrixQStrm3_dout,
-        matrixQStrm3_num_data_valid,
-        matrixQStrm3_fifo_cap,
-        matrixQStrm3_empty_n,
-        matrixQStrm3_read,
-        matrixUoutStrm_din,
-        matrixUoutStrm_full_n,
-        matrixUoutStrm_write
+        matrixInverseAStrm_dout,
+        matrixInverseAStrm_num_data_valid,
+        matrixInverseAStrm_fifo_cap,
+        matrixInverseAStrm_empty_n,
+        matrixInverseAStrm_read,
+        matrixBStrm_dout,
+        matrixBStrm_empty_n,
+        matrixBStrm_read,
+        matrixXStrm_din,
+        matrixXStrm_full_n,
+        matrixXStrm_write
 );
 
 parameter    ap_ST_fsm_state1 = 9'd1;
@@ -44,24 +44,24 @@ output   ap_done;
 input   ap_continue;
 output   ap_idle;
 output   ap_ready;
-input  [63:0] matrixUinStrm_dout;
-input   matrixUinStrm_empty_n;
-output   matrixUinStrm_read;
-input  [63:0] matrixQStrm3_dout;
-input  [4:0] matrixQStrm3_num_data_valid;
-input  [4:0] matrixQStrm3_fifo_cap;
-input   matrixQStrm3_empty_n;
-output   matrixQStrm3_read;
-output  [63:0] matrixUoutStrm_din;
-input   matrixUoutStrm_full_n;
-output   matrixUoutStrm_write;
+input  [63:0] matrixInverseAStrm_dout;
+input  [4:0] matrixInverseAStrm_num_data_valid;
+input  [4:0] matrixInverseAStrm_fifo_cap;
+input   matrixInverseAStrm_empty_n;
+output   matrixInverseAStrm_read;
+input  [63:0] matrixBStrm_dout;
+input   matrixBStrm_empty_n;
+output   matrixBStrm_read;
+output  [63:0] matrixXStrm_din;
+input   matrixXStrm_full_n;
+output   matrixXStrm_write;
 
 reg ap_done;
 reg ap_idle;
 reg ap_ready;
-reg matrixUinStrm_read;
-reg matrixQStrm3_read;
-reg matrixUoutStrm_write;
+reg matrixInverseAStrm_read;
+reg matrixBStrm_read;
+reg matrixXStrm_write;
 
 reg    ap_done_reg;
 (* fsm_encoding = "none" *) reg   [8:0] ap_CS_fsm;
@@ -142,7 +142,7 @@ wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_a
 wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_ap_done;
 wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_ap_idle;
 wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_ap_ready;
-wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_matrixUinStrm_read;
+wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_matrixInverseAStrm_read;
 wire   [1:0] grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_address0;
 wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_ce0;
 wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_we0;
@@ -179,7 +179,7 @@ wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_a
 wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_done;
 wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_idle;
 wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_ready;
-wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm3_read;
+wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixBStrm_read;
 wire   [1:0] grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_address0;
 wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_ce0;
 wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_we0;
@@ -260,8 +260,8 @@ wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_a
 wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_done;
 wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_idle;
 wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_ready;
-wire   [63:0] grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixUoutStrm_din;
-wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixUoutStrm_write;
+wire   [63:0] grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixXStrm_din;
+wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixXStrm_write;
 wire   [3:0] grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_C_re_address0;
 wire    grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_C_re_ce0;
 wire   [3:0] grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_C_im_address0;
@@ -301,7 +301,7 @@ initial begin
 #0 grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_start_reg = 1'b0;
 end
 
-top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
+top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -315,7 +315,7 @@ A_re_U(
     .q0(A_re_q0)
 );
 
-top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
+top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -329,7 +329,7 @@ A_re_1_U(
     .q0(A_re_1_q0)
 );
 
-top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
+top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -343,7 +343,7 @@ A_re_2_U(
     .q0(A_re_2_q0)
 );
 
-top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
+top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -357,7 +357,7 @@ A_re_3_U(
     .q0(A_re_3_q0)
 );
 
-top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
+top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -371,7 +371,7 @@ A_im_U(
     .q0(A_im_q0)
 );
 
-top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
+top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -385,7 +385,7 @@ A_im_1_U(
     .q0(A_im_1_q0)
 );
 
-top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
+top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -399,7 +399,7 @@ A_im_2_U(
     .q0(A_im_2_q0)
 );
 
-top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
+top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -413,7 +413,7 @@ A_im_3_U(
     .q0(A_im_3_q0)
 );
 
-top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
+top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -427,7 +427,7 @@ B_re_U(
     .q0(B_re_q0)
 );
 
-top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
+top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -441,7 +441,7 @@ B_re_1_U(
     .q0(B_re_1_q0)
 );
 
-top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
+top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -455,7 +455,7 @@ B_re_2_U(
     .q0(B_re_2_q0)
 );
 
-top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
+top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -469,7 +469,7 @@ B_re_3_U(
     .q0(B_re_3_q0)
 );
 
-top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
+top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -483,7 +483,7 @@ B_im_U(
     .q0(B_im_q0)
 );
 
-top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
+top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -497,7 +497,7 @@ B_im_1_U(
     .q0(B_im_1_q0)
 );
 
-top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
+top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -511,7 +511,7 @@ B_im_2_U(
     .q0(B_im_2_q0)
 );
 
-top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
+top_backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -560,9 +560,11 @@ top_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2 grp_matrixMultip
     .ap_done(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_ap_done),
     .ap_idle(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_ap_idle),
     .ap_ready(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_ap_ready),
-    .matrixUinStrm_dout(matrixUinStrm_dout),
-    .matrixUinStrm_empty_n(matrixUinStrm_empty_n),
-    .matrixUinStrm_read(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_matrixUinStrm_read),
+    .matrixInverseAStrm_dout(matrixInverseAStrm_dout),
+    .matrixInverseAStrm_num_data_valid(5'd0),
+    .matrixInverseAStrm_fifo_cap(5'd0),
+    .matrixInverseAStrm_empty_n(matrixInverseAStrm_empty_n),
+    .matrixInverseAStrm_read(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_matrixInverseAStrm_read),
     .A_re_address0(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_address0),
     .A_re_ce0(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_ce0),
     .A_re_we0(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_we0),
@@ -604,11 +606,9 @@ top_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4 grp_matrixMultip
     .ap_done(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_done),
     .ap_idle(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_idle),
     .ap_ready(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_ready),
-    .matrixQStrm3_dout(matrixQStrm3_dout),
-    .matrixQStrm3_num_data_valid(5'd0),
-    .matrixQStrm3_fifo_cap(5'd0),
-    .matrixQStrm3_empty_n(matrixQStrm3_empty_n),
-    .matrixQStrm3_read(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm3_read),
+    .matrixBStrm_dout(matrixBStrm_dout),
+    .matrixBStrm_empty_n(matrixBStrm_empty_n),
+    .matrixBStrm_read(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixBStrm_read),
     .B_im_3_address0(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_address0),
     .B_im_3_ce0(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_ce0),
     .B_im_3_we0(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_3_we0),
@@ -715,9 +715,9 @@ top_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6 grp_matrixMultip
     .ap_done(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_done),
     .ap_idle(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_idle),
     .ap_ready(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_ready),
-    .matrixUoutStrm_din(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixUoutStrm_din),
-    .matrixUoutStrm_full_n(matrixUoutStrm_full_n),
-    .matrixUoutStrm_write(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixUoutStrm_write),
+    .matrixXStrm_din(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixXStrm_din),
+    .matrixXStrm_full_n(matrixXStrm_full_n),
+    .matrixXStrm_write(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixXStrm_write),
     .C_re_address0(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_C_re_address0),
     .C_re_ce0(grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_C_re_ce0),
     .C_re_q0(C_re_q0),
@@ -1372,25 +1372,25 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state5)) begin
-        matrixQStrm3_read = grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixQStrm3_read;
+        matrixBStrm_read = grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_matrixBStrm_read;
     end else begin
-        matrixQStrm3_read = 1'b0;
+        matrixBStrm_read = 1'b0;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state2)) begin
-        matrixUinStrm_read = grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_matrixUinStrm_read;
+        matrixInverseAStrm_read = grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_matrixInverseAStrm_read;
     end else begin
-        matrixUinStrm_read = 1'b0;
+        matrixInverseAStrm_read = 1'b0;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state9)) begin
-        matrixUoutStrm_write = grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixUoutStrm_write;
+        matrixXStrm_write = grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixXStrm_write;
     end else begin
-        matrixUoutStrm_write = 1'b0;
+        matrixXStrm_write = 1'b0;
     end
 end
 
@@ -1481,6 +1481,6 @@ assign grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap
 
 assign grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_start = grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_start_reg;
 
-assign matrixUoutStrm_din = grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixUoutStrm_din;
+assign matrixXStrm_din = grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_matrixXStrm_din;
 
 endmodule //top_matrixMultiply_1

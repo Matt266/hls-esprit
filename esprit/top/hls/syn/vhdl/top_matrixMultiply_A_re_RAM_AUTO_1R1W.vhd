@@ -12,8 +12,8 @@ entity top_matrixMultiply_A_re_RAM_AUTO_1R1W is
     generic(
         MEM_TYPE        : string    := "auto"; 
         DataWidth       : integer   := 32; 
-        AddressWidth    : integer   := 2;
-        AddressRange    : integer   := 4
+        AddressWidth    : integer   := 4;
+        AddressRange    : integer   := 16
     ); 
     port (
         address0    : in std_logic_vector(AddressWidth-1 downto 0); 

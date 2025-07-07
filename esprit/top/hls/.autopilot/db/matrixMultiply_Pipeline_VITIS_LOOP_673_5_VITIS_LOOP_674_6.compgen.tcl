@@ -11,7 +11,7 @@ if {${::AESL::PGuard_autoexp_gen}} {
 if {${::AESL::PGuard_autoexp_gen}} {
 if {[info proc ::AESL_LIB_XILADAPTER::xil_bram_gen] == "::AESL_LIB_XILADAPTER::xil_bram_gen"} {
 eval "::AESL_LIB_XILADAPTER::xil_bram_gen { \
-    id 417 \
+    id 187 \
     name C_re \
     reset_level 1 \
     sync_rst true \
@@ -30,7 +30,7 @@ puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored ge
 if {${::AESL::PGuard_autoexp_gen}} {
 if {[info proc ::AESL_LIB_XILADAPTER::xil_bram_gen] == "::AESL_LIB_XILADAPTER::xil_bram_gen"} {
 eval "::AESL_LIB_XILADAPTER::xil_bram_gen { \
-    id 418 \
+    id 188 \
     name C_im \
     reset_level 1 \
     sync_rst true \
@@ -48,15 +48,15 @@ puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored ge
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 419 \
-    name matrixToutStrm \
+    id 189 \
+    name matrixInverseAStrm \
     type fifo \
     dir O \
     reset_level 1 \
     sync_rst true \
-    corename dc_matrixToutStrm \
+    corename dc_matrixInverseAStrm \
     op interface \
-    ports { matrixToutStrm_din { O 64 vector } matrixToutStrm_full_n { I 1 bit } matrixToutStrm_write { O 1 bit } } \
+    ports { matrixInverseAStrm_din { O 64 vector } matrixInverseAStrm_num_data_valid { I 5 vector } matrixInverseAStrm_fifo_cap { I 5 vector } matrixInverseAStrm_full_n { I 1 bit } matrixInverseAStrm_write { O 1 bit } } \
 } "
 }
 

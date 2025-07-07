@@ -13,9 +13,11 @@ module top_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6 (
         ap_done,
         ap_idle,
         ap_ready,
-        matrixToutStrm_din,
-        matrixToutStrm_full_n,
-        matrixToutStrm_write,
+        matrixInverseAStrm_din,
+        matrixInverseAStrm_num_data_valid,
+        matrixInverseAStrm_fifo_cap,
+        matrixInverseAStrm_full_n,
+        matrixInverseAStrm_write,
         C_re_address0,
         C_re_ce0,
         C_re_q0,
@@ -32,9 +34,11 @@ input   ap_start;
 output   ap_done;
 output   ap_idle;
 output   ap_ready;
-output  [63:0] matrixToutStrm_din;
-input   matrixToutStrm_full_n;
-output   matrixToutStrm_write;
+output  [63:0] matrixInverseAStrm_din;
+input  [4:0] matrixInverseAStrm_num_data_valid;
+input  [4:0] matrixInverseAStrm_fifo_cap;
+input   matrixInverseAStrm_full_n;
+output   matrixInverseAStrm_write;
 output  [3:0] C_re_address0;
 output   C_re_ce0;
 input  [31:0] C_re_q0;
@@ -55,14 +59,14 @@ wire   [0:0] icmp_ln673_fu_113_p2;
 reg    ap_condition_exit_pp0_iter0_stage0;
 wire    ap_loop_exit_ready;
 reg    ap_ready_int;
-reg    matrixToutStrm_blk_n;
+reg    matrixInverseAStrm_blk_n;
 wire    ap_block_pp0_stage0;
 reg    ap_block_pp0_stage0_11001;
 wire   [63:0] zext_ln676_1_fu_181_p1;
-reg   [2:0] c_4_fu_50;
+reg   [2:0] c_fu_50;
 wire   [2:0] add_ln674_fu_187_p2;
 wire    ap_loop_init;
-reg   [2:0] ap_sig_allocacmp_c_4_load;
+reg   [2:0] ap_sig_allocacmp_c_load;
 reg   [2:0] r_3_fu_54;
 wire   [2:0] select_ln673_1_fu_151_p3;
 reg   [2:0] ap_sig_allocacmp_r_3_load;
@@ -71,14 +75,14 @@ wire   [4:0] add_ln673_1_fu_119_p2;
 reg   [4:0] ap_sig_allocacmp_indvar_flatten13_load;
 wire   [63:0] p_0_fu_216_p3;
 reg    ap_block_pp0_stage0_01001;
-reg    matrixToutStrm_write_local;
+reg    matrixInverseAStrm_write_local;
 reg    C_re_ce0_local;
 reg    C_im_ce0_local;
 wire   [0:0] icmp_ln674_fu_137_p2;
 wire   [2:0] add_ln673_fu_131_p2;
 wire   [1:0] trunc_ln676_fu_159_p1;
 wire   [2:0] select_ln673_fu_143_p3;
-wire   [3:0] tmp_fu_163_p3;
+wire   [3:0] tmp_s_fu_163_p3;
 wire   [3:0] zext_ln676_fu_171_p1;
 wire   [3:0] add_ln676_fu_175_p2;
 wire   [31:0] bitcast_ln676_1_fu_212_p1;
@@ -97,7 +101,7 @@ wire    ap_ce_reg;
 initial begin
 #0 ap_CS_fsm = 1'd1;
 #0 ap_enable_reg_pp0_iter1 = 1'b0;
-#0 c_4_fu_50 = 3'd0;
+#0 c_fu_50 = 3'd0;
 #0 r_3_fu_54 = 3'd0;
 #0 indvar_flatten13_fu_58 = 5'd0;
 #0 ap_done_reg = 1'b0;
@@ -153,9 +157,9 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         if (((icmp_ln673_fu_113_p2 == 1'd0) & (ap_enable_reg_pp0_iter0 == 1'b1))) begin
-            c_4_fu_50 <= add_ln674_fu_187_p2;
+            c_fu_50 <= add_ln674_fu_187_p2;
         end else if ((ap_loop_init == 1'b1)) begin
-            c_4_fu_50 <= 3'd0;
+            c_fu_50 <= 3'd0;
         end
     end
 end
@@ -238,9 +242,9 @@ end
 
 always @ (*) begin
     if (((ap_loop_init == 1'b1) & (1'b0 == ap_block_pp0_stage0) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        ap_sig_allocacmp_c_4_load = 3'd0;
+        ap_sig_allocacmp_c_load = 3'd0;
     end else begin
-        ap_sig_allocacmp_c_4_load = c_4_fu_50;
+        ap_sig_allocacmp_c_load = c_fu_50;
     end
 end
 
@@ -262,17 +266,17 @@ end
 
 always @ (*) begin
     if (((1'b0 == ap_block_pp0_stage0) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        matrixToutStrm_blk_n = matrixToutStrm_full_n;
+        matrixInverseAStrm_blk_n = matrixInverseAStrm_full_n;
     end else begin
-        matrixToutStrm_blk_n = 1'b1;
+        matrixInverseAStrm_blk_n = 1'b1;
     end
 end
 
 always @ (*) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        matrixToutStrm_write_local = 1'b1;
+        matrixInverseAStrm_write_local = 1'b1;
     end else begin
-        matrixToutStrm_write_local = 1'b0;
+        matrixInverseAStrm_write_local = 1'b0;
     end
 end
 
@@ -301,7 +305,7 @@ assign add_ln673_fu_131_p2 = (ap_sig_allocacmp_r_3_load + 3'd1);
 
 assign add_ln674_fu_187_p2 = (select_ln673_fu_143_p3 + 3'd1);
 
-assign add_ln676_fu_175_p2 = (tmp_fu_163_p3 + zext_ln676_fu_171_p1);
+assign add_ln676_fu_175_p2 = (tmp_s_fu_163_p3 + zext_ln676_fu_171_p1);
 
 assign ap_CS_fsm_pp0_stage0 = ap_CS_fsm[32'd0];
 
@@ -320,7 +324,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    ap_block_state2_pp0_stage0_iter1 = (matrixToutStrm_full_n == 1'b0);
+    ap_block_state2_pp0_stage0_iter1 = (matrixInverseAStrm_full_n == 1'b0);
 end
 
 assign ap_done = ap_done_sig;
@@ -339,19 +343,19 @@ assign bitcast_ln676_fu_208_p1 = C_re_q0;
 
 assign icmp_ln673_fu_113_p2 = ((ap_sig_allocacmp_indvar_flatten13_load == 5'd16) ? 1'b1 : 1'b0);
 
-assign icmp_ln674_fu_137_p2 = ((ap_sig_allocacmp_c_4_load == 3'd4) ? 1'b1 : 1'b0);
+assign icmp_ln674_fu_137_p2 = ((ap_sig_allocacmp_c_load == 3'd4) ? 1'b1 : 1'b0);
 
-assign matrixToutStrm_din = p_0_fu_216_p3;
+assign matrixInverseAStrm_din = p_0_fu_216_p3;
 
-assign matrixToutStrm_write = matrixToutStrm_write_local;
+assign matrixInverseAStrm_write = matrixInverseAStrm_write_local;
 
 assign p_0_fu_216_p3 = {{bitcast_ln676_1_fu_212_p1}, {bitcast_ln676_fu_208_p1}};
 
 assign select_ln673_1_fu_151_p3 = ((icmp_ln674_fu_137_p2[0:0] == 1'b1) ? add_ln673_fu_131_p2 : ap_sig_allocacmp_r_3_load);
 
-assign select_ln673_fu_143_p3 = ((icmp_ln674_fu_137_p2[0:0] == 1'b1) ? 3'd0 : ap_sig_allocacmp_c_4_load);
+assign select_ln673_fu_143_p3 = ((icmp_ln674_fu_137_p2[0:0] == 1'b1) ? 3'd0 : ap_sig_allocacmp_c_load);
 
-assign tmp_fu_163_p3 = {{trunc_ln676_fu_159_p1}, {2'd0}};
+assign tmp_s_fu_163_p3 = {{trunc_ln676_fu_159_p1}, {2'd0}};
 
 assign trunc_ln676_fu_159_p1 = select_ln673_1_fu_151_p3[1:0];
 

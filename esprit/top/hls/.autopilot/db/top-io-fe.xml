@@ -9,18 +9,18 @@
           <constraint constraint_type="pragma interface" mode="s_axilite" register_option="0" offset="28"/>
         </hw>
       </arg>
-      <arg id="1" access_type="r" src_name="vectorXStrm" src_type="stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;" src_isptr="1" src_bitwidth="64" src_size_or_depth="1">
-        <hw hw_usage="data" hw_interface="FIFO" hw_name="vectorXStrm" hw_bitwidth="64" hw_size_or_depth="0" hw_kernel_support="false">
+      <arg id="1" access_type="w" src_name="matrixXStrm" src_type="stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;" src_isptr="1" src_bitwidth="64" src_size_or_depth="1">
+        <hw hw_usage="data" hw_interface="FIFO" hw_name="matrixXStrm" hw_bitwidth="64" hw_size_or_depth="0" hw_kernel_support="false">
           <constraint constraint_type="pragma interface" mode="ap_fifo" register_option="0"/>
         </hw>
       </arg>
-      <arg id="2" access_type="w" src_name="vectorEigvalsStrm" src_type="stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;" src_isptr="1" src_bitwidth="64" src_size_or_depth="1">
-        <hw hw_usage="data" hw_interface="FIFO" hw_name="vectorEigvalsStrm" hw_bitwidth="64" hw_size_or_depth="0" hw_kernel_support="false">
+      <arg id="2" access_type="r" src_name="matrixAStrm" src_type="stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;" src_isptr="1" src_bitwidth="64" src_size_or_depth="1">
+        <hw hw_usage="data" hw_interface="FIFO" hw_name="matrixAStrm" hw_bitwidth="64" hw_size_or_depth="0" hw_kernel_support="false">
           <constraint constraint_type="pragma interface" mode="ap_fifo" register_option="0"/>
         </hw>
       </arg>
-      <arg id="3" access_type="w" src_name="matrixEigvecsStrm" src_type="stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;" src_isptr="1" src_bitwidth="64" src_size_or_depth="1">
-        <hw hw_usage="data" hw_interface="FIFO" hw_name="matrixEigvecsStrm" hw_bitwidth="64" hw_size_or_depth="0" hw_kernel_support="false">
+      <arg id="3" access_type="r" src_name="matrixBStrm" src_type="stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;" src_isptr="1" src_bitwidth="64" src_size_or_depth="1">
+        <hw hw_usage="data" hw_interface="FIFO" hw_name="matrixBStrm" hw_bitwidth="64" hw_size_or_depth="0" hw_kernel_support="false">
           <constraint constraint_type="pragma interface" mode="ap_fifo" register_option="0"/>
         </hw>
       </arg>

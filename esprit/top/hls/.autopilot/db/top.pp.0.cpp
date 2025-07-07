@@ -6197,7 +6197,10 @@ struct top_axil_args{
     int b;
 };
 
-void top(top_axil_args *args, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm);
+__attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args,
+        hls::stream<hls::x_complex<float>> &matrixXStrm,
+        hls::stream<hls::x_complex<float>> &matrixAStrm,
+        hls::stream<hls::x_complex<float>> &matrixBStrm);
 # 2 "top.cpp" 2
 
 # 1 "./welford_covariance.hpp" 1
@@ -54910,7 +54913,7 @@ void qrf(hls::stream<InputType>& matrixAStrm,
 
 
 template<int N>
-struct my_qrf_traits {
+struct my_qr_iteration_qrf_traits {
     static const int ARCH = 1;
     static const int CALC_ROT_II = 1;
     static const int UPDATE_II = 4;
@@ -54918,7 +54921,7 @@ struct my_qrf_traits {
 };
 
 template<int N>
-struct my_mmul_traits{
+struct my_qr_iteration_mmul_traits{
     static const int RowsATrans = N;
     static const int ColsATrans = N;
     static const int RowsBTrans = N;
@@ -54951,11 +54954,11 @@ void qr_single_iteration (hls::stream<hls::x_complex<float>> &matrixTinStrm, hls
 #pragma HLS STREAM variable = matrixRStrm depth = 16
 
  xf::solver::qrf
-        <false, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qrf_traits<N>>
+        <false, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_qrf_traits<N>>
         (matrixTinStrm, matrixQStrm, matrixRStrm);
 
     xf::solver::matrixMultiply
-        <xf::solver::NoTranspose, xf::solver::NoTranspose, N, N, N, N, N, N, hls::x_complex<float>, hls::x_complex<float>, my_mmul_traits<N>>
+        <xf::solver::NoTranspose, xf::solver::NoTranspose, N, N, N, N, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_mmul_traits<N>>
         (matrixRStrm, matrixQStrm, matrixToutStrm);
 }
 # 68 "./qr_iteration.hpp"
@@ -55025,7 +55028,7 @@ void qr_single_iteration(hls::stream<hls::x_complex<float>> &matrixTinStrm, hls:
 #pragma HLS STREAM variable = matrixRStrm depth = 16
 
  xf::solver::qrf
-        <false, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qrf_traits<N>>
+        <false, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_qrf_traits<N>>
         (matrixTinStrm, matrixQStrm1, matrixRStrm);
 
 
@@ -55033,12 +55036,12 @@ void qr_single_iteration(hls::stream<hls::x_complex<float>> &matrixTinStrm, hls:
 
 
     xf::solver::matrixMultiply
-        <xf::solver::NoTranspose, xf::solver::NoTranspose, N, N, N, N, N, N, hls::x_complex<float>, hls::x_complex<float>, my_mmul_traits<N>>
+        <xf::solver::NoTranspose, xf::solver::NoTranspose, N, N, N, N, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_mmul_traits<N>>
         (matrixRStrm, matrixQStrm2, matrixToutStrm);
 
 
     xf::solver::matrixMultiply
-        <xf::solver::NoTranspose, xf::solver::NoTranspose, N, N, N, N, N, N, hls::x_complex<float>, hls::x_complex<float>, my_mmul_traits<N>>
+        <xf::solver::NoTranspose, xf::solver::NoTranspose, N, N, N, N, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_mmul_traits<N>>
         (matrixUinStrm, matrixQStrm3, matrixUoutStrm);
 }
 # 160 "./qr_iteration.hpp"
@@ -55100,14 +55103,513 @@ void qr_iteration(int iters, hls::stream<hls::x_complex<float>> &matrixAStrm, hl
     }
 }
 # 5 "top.cpp" 2
+# 1 "./least_squares.hpp" 1
+
+
+
+
+
+
+# 1 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qr_inverse.hpp" 1
+# 30 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qr_inverse.hpp"
+# 1 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp" 1
+# 35 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp"
+namespace xf {
+namespace solver {
+
+
+
+template <int RowsColsA, typename InputType, typename OutputType>
+struct backSubstituteTraits {
+    typedef InputType RECIP_T;
+    typedef InputType MULT_T;
+    typedef InputType ADD_T;
+    typedef InputType MULTNEG_T;
+    static const int ARCH = 1;
+    static const int INNER_II = 1;
+    static const int DIAG_II = 1;
+};
+
+
+template <int RowsColsA,
+          int W1,
+          int I1,
+          ap_q_mode Q1,
+          ap_o_mode O1,
+          int N1,
+          int W2,
+          int I2,
+          ap_q_mode Q2,
+          ap_o_mode O2,
+          int N2>
+struct backSubstituteTraits<RowsColsA, ap_fixed<W1, I1, Q1, O1, N1>, ap_fixed<W2, I2, Q2, O2, N2> > {
+    static const int W =
+        W1 + (W1 - I1) + (W1 - I1);
+    static const int I = I1 + (W1 - I1);
+    typedef ap_fixed<W, I, AP_TRN, AP_WRAP, 0> RECIP_T;
+    typedef ap_fixed<2 * W, 2 * I, AP_TRN, AP_WRAP, 0> MULT_T;
+    typedef ap_fixed<(2 * W) + 1, (2 * I) + 1, AP_TRN, AP_WRAP, 0> ADD_T;
+    typedef ap_fixed<2 * W2, 2 * I2, AP_TRN, AP_WRAP, 0> MULTNEG_T;
+    static const int ARCH = 1;
+    static const int INNER_II = 1;
+    static const int DIAG_II = 1;
+};
+
+
+template <int RowsColsA,
+          int W1,
+          int I1,
+          ap_q_mode Q1,
+          ap_o_mode O1,
+          int N1,
+          int W2,
+          int I2,
+          ap_q_mode Q2,
+          ap_o_mode O2,
+          int N2>
+struct backSubstituteTraits<RowsColsA,
+                            hls::x_complex<ap_fixed<W1, I1, Q1, O1, N1> >,
+                            hls::x_complex<ap_fixed<W2, I2, Q2, O2, N2> > > {
+    static const int W =
+        W1 + (W1 - I1) + (W1 - I1);
+    static const int I = I1 + (W1 - I1);
+    typedef hls::x_complex<ap_fixed<W, I, AP_TRN, AP_WRAP, 0> > RECIP_T;
+    typedef hls::x_complex<ap_fixed<(2 * W) + 1, (2 * I) + 1, AP_TRN, AP_WRAP, 0> > MULT_T;
+    typedef hls::x_complex<ap_fixed<(2 * W) + 2, (2 * I) + 2, AP_TRN, AP_WRAP, 0> > ADD_T;
+    typedef hls::x_complex<ap_fixed<(2 * W2) + 1, (2 * I2) + 1, AP_TRN, AP_WRAP, 0> > MULTNEG_T;
+    static const int ARCH = 1;
+    static const int INNER_II = 1;
+    static const int DIAG_II = 1;
+};
+
+template <int RowsColsA,
+          int W1,
+          int I1,
+          ap_q_mode Q1,
+          ap_o_mode O1,
+          int N1,
+          int W2,
+          int I2,
+          ap_q_mode Q2,
+          ap_o_mode O2,
+          int N2>
+struct backSubstituteTraits<RowsColsA,
+                            std::complex<ap_fixed<W1, I1, Q1, O1, N1> >,
+                            std::complex<ap_fixed<W2, I2, Q2, O2, N2> > > {
+    static const int W =
+        W1 + (W1 - I1) + (W1 - I1);
+    static const int I = I1 + (W1 - I1);
+    typedef std::complex<ap_fixed<W, I, AP_TRN, AP_WRAP, 0> > RECIP_T;
+    typedef std::complex<ap_fixed<(2 * W) + 1, (2 * I) + 1, AP_TRN, AP_WRAP, 0> > MULT_T;
+    typedef std::complex<ap_fixed<(2 * W) + 2, (2 * I) + 2, AP_TRN, AP_WRAP, 0> > ADD_T;
+    typedef std::complex<ap_fixed<(2 * W2) + 1, (2 * I2) + 1, AP_TRN, AP_WRAP, 0> > MULTNEG_T;
+    static const int ARCH = 1;
+    static const int INNER_II = 1;
+    static const int DIAG_II = 1;
+};
+
+
+
+
+
+
+
+template <typename T>
+void back_substitute_recip(T x, T& one_over_x) {
+
+    const T ONE = 1.0;
+    one_over_x = ONE / x;
+}
+
+
+
+
+
+
+
+template <typename T>
+void back_substitute_recip(hls::x_complex<T> x, hls::x_complex<T>& one_over_x) {
+
+    T recip;
+    const hls::x_complex<T> ONE = 1.0;
+    recip = ONE.real() / x.real();
+    one_over_x.real() = recip;
+    one_over_x.imag() = 0.0;
+}
+
+template <typename T>
+void back_substitute_recip(std::complex<T> x, std::complex<T>& one_over_x) {
+
+    T recip;
+    const std::complex<T> ONE(1.0);
+    recip = ONE.real() / x.real();
+    one_over_x.real(recip);
+    one_over_x.imag(0.0);
+}
+
+template <int W1, int I1, ap_q_mode Q1, ap_o_mode O1, int N1, int W2, int I2, ap_q_mode Q2, ap_o_mode O2, int N2>
+void back_substitute_recip(ap_fixed<W1, I1, Q1, O1, N1> x, ap_fixed<W2, I2, Q2, O2, N2>& one_over_x) {
+    ap_fixed<W2, I2, Q2, O2, N2> ONE = 1;
+    one_over_x = ONE / x;
+}
+
+template <int W1, int I1, ap_q_mode Q1, ap_o_mode O1, int N1, int W2, int I2, ap_q_mode Q2, ap_o_mode O2, int N2>
+void back_substitute_recip(hls::x_complex<ap_fixed<W1, I1, Q1, O1, N1> > x,
+                           hls::x_complex<ap_fixed<W2, I2, Q2, O2, N2> >& one_over_x) {
+    hls::x_complex<ap_fixed<W2, I2, Q2, O2, N2> > ONE;
+    ONE.real() = 1;
+    ONE.imag() = 0;
+    one_over_x.real() = ONE.real() / x.real();
+    one_over_x.imag() = 0;
+}
+
+template <int W1, int I1, ap_q_mode Q1, ap_o_mode O1, int N1, int W2, int I2, ap_q_mode Q2, ap_o_mode O2, int N2>
+void back_substitute_recip(std::complex<ap_fixed<W1, I1, Q1, O1, N1> > x,
+                           std::complex<ap_fixed<W2, I2, Q2, O2, N2> >& one_over_x) {
+    std::complex<ap_fixed<W2, I2, Q2, O2, N2> > ONE;
+    ONE.real(1);
+    ONE.imag(0);
+    one_over_x.real(ONE.real() / x.real());
+    one_over_x.imag(0);
+}
+
+
+
+
+
+
+template <int RowsColsA, typename BackSubstituteTraits, typename InputType, typename OutputType>
+void backSubstituteBasic(const InputType A[RowsColsA][RowsColsA],
+                         OutputType B[RowsColsA][RowsColsA],
+                         int& is_singular) {
+    typename BackSubstituteTraits::RECIP_T diag_recip, diag_recip_calc;
+    OutputType subst_prod_m1;
+    OutputType subst_prod_m2;
+    typename BackSubstituteTraits::MULT_T subst_prod;
+    typename BackSubstituteTraits::ADD_T subst_prod_sum;
+    typename BackSubstituteTraits::ADD_T subst_sum;
+    typename BackSubstituteTraits::ADD_T diag_recip_low;
+    typename BackSubstituteTraits::MULTNEG_T neg_diag_prod;
+
+    is_singular = 0;
+back_substitute_j:
+    for (int j = 0; j < RowsColsA; j++) {
+        back_substitute_recip(A[j][j], diag_recip);
+        B[j][j] = diag_recip;
+        if (hls::x_real(diag_recip) == 0 && hls::x_imag(diag_recip) == 0) {
+            is_singular = 1;
+        }
+
+    back_substitute_i:
+        for (int i = 0; i < RowsColsA; i++) {
+            if (i >= j) {
+                if (i == j) {
+                    continue;
+                } else {
+                    B[i][j] = 0;
+                }
+            } else {
+                subst_sum = 0;
+
+            back_substitute_k:
+                for (int k = 0; k < RowsColsA; k++) {
+#pragma HLS PIPELINE II = BackSubstituteTraits::INNER_II
+
+ if (k >= j) {
+                        continue;
+                    } else {
+                        if (i > k) {
+                            continue;
+                        } else {
+                            subst_prod_m1 = A[k][j];
+                            subst_prod_m2 = B[i][k];
+                            subst_prod = subst_prod_m1 * subst_prod_m2;
+                            subst_prod_sum = subst_prod;
+                            subst_sum += subst_prod_sum;
+                        }
+                    }
+                    diag_recip_low =
+                        diag_recip;
+
+
+
+
+
+                    neg_diag_prod = -subst_sum * diag_recip_low;
+                    B[i][j] = neg_diag_prod;
+                }
+            }
+        }
+    }
+}
+
+
+
+
+template <int RowsColsA, typename BackSubstituteTraits, typename InputType, typename OutputType>
+void backSubstituteAlt(const InputType A[RowsColsA][RowsColsA], OutputType B[RowsColsA][RowsColsA], int& is_singular) {
+    typename BackSubstituteTraits::RECIP_T diag_recip, diag_recip_calc;
+    typename BackSubstituteTraits::RECIP_T diag[RowsColsA];
+
+    typename BackSubstituteTraits::MULT_T subst_prod;
+    typename BackSubstituteTraits::ADD_T subst_prod_sum;
+    typename BackSubstituteTraits::ADD_T final_sum;
+    typename BackSubstituteTraits::ADD_T subst_sum;
+    typename BackSubstituteTraits::ADD_T row_sum[RowsColsA][RowsColsA];
+
+    typename BackSubstituteTraits::ADD_T diag_recip_low;
+    typename BackSubstituteTraits::MULTNEG_T neg_diag_prod;
+    OutputType select_column_multiplier;
+    OutputType column_multiplier[RowsColsA];
+    OutputType subst_prod_m1;
+
+    is_singular = 0;
+diag_loop:
+    for (int i = 0; i < RowsColsA; i++) {
+#pragma HLS PIPELINE II = BackSubstituteTraits::DIAG_II
+ back_substitute_recip(A[i][i], diag_recip_calc);
+        if (hls::x_real(diag_recip_calc) == 0 && hls::x_imag(diag_recip_calc) == 0) {
+            is_singular = 1;
+        }
+        diag[i] = diag_recip_calc;
+    }
+a_col_b_row_loop:
+    for (int i = 0; i < RowsColsA; i++) {
+        diag_recip = diag[i];
+        diag_recip_low = diag_recip;
+    a_row_loop:
+        for (int j = 0; j < RowsColsA; j++) {
+            if (j >= i) {
+            b_col_loop:
+                for (int k = 0; k < RowsColsA; k++) {
+#pragma HLS PIPELINE II = BackSubstituteTraits::INNER_II
+
+
+
+ if (k <= i) {
+                        if (i == j) {
+
+                            if (k == i) {
+
+                                select_column_multiplier = diag_recip;
+                            } else {
+                                final_sum = row_sum[k][j];
+                                neg_diag_prod = -final_sum * diag_recip_low;
+                                select_column_multiplier = neg_diag_prod;
+                            }
+                            column_multiplier[k] = select_column_multiplier;
+                            B[k][i] = select_column_multiplier;
+                        } else {
+                            subst_prod_m1 = A[i][j];
+                            subst_prod = subst_prod_m1 * column_multiplier[k];
+                            subst_prod_sum = subst_prod;
+                            if (k == i) {
+
+                                subst_sum = subst_prod_sum;
+                            } else {
+                                subst_sum = row_sum[k][j] + subst_prod_sum;
+                            }
+                            row_sum[k][j] = subst_sum;
+                        }
+                    } else {
+                        B[k][i] = 0;
+                    }
+                }
+            } else {
+                continue;
+            }
+        }
+    }
+}
+
+
+
+
+template <int RowsColsA, typename BackSubstituteTraits, typename InputType, typename OutputType>
+void backSubstituteTop(const InputType A[RowsColsA][RowsColsA], OutputType B[RowsColsA][RowsColsA], int& is_singular) {
+    switch (BackSubstituteTraits::ARCH) {
+        case 0:
+            backSubstituteBasic<RowsColsA, BackSubstituteTraits, InputType, OutputType>(A, B, is_singular);
+            break;
+        case 1:
+            backSubstituteAlt<RowsColsA, BackSubstituteTraits, InputType, OutputType>(A, B, is_singular);
+            break;
+        default:
+            backSubstituteBasic<RowsColsA, BackSubstituteTraits, InputType, OutputType>(A, B, is_singular);
+            break;
+    }
+}
+# 373 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp"
+template <int RowsColsA,
+          typename InputType,
+          typename OutputType,
+          typename TRAITS = backSubstituteTraits<RowsColsA, InputType, OutputType> >
+void backSubstitute(hls::stream<InputType>& matrixAStrm, hls::stream<OutputType>& matrixBStrm, int& is_singular) {
+    InputType A[RowsColsA][RowsColsA];
+    OutputType B[RowsColsA][RowsColsA];
+
+    VITIS_LOOP_381_1: for (int r = 0; r < RowsColsA; r++) {
+        VITIS_LOOP_382_2: for (int c = 0; c < RowsColsA; c++) {
+#pragma HLS PIPELINE
+ matrixAStrm.read(A[r][c]);
+        }
+    }
+
+    backSubstituteTop<RowsColsA, TRAITS, InputType, OutputType>(A, B, is_singular);
+
+    VITIS_LOOP_390_3: for (int r = 0; r < RowsColsA; r++) {
+        VITIS_LOOP_391_4: for (int c = 0; c < RowsColsA; c++) {
+#pragma HLS PIPELINE
+ matrixBStrm.write(B[r][c]);
+        }
+    }
+}
+
+}
+}
+# 31 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qr_inverse.hpp" 2
+
+
+
+namespace xf {
+namespace solver {
+
+template <int RowsColsA, typename InputType, typename OutputType>
+struct qrInverseTraits {
+    typedef float InternalType;
+
+    typedef qrfTraits QRF_CONFIG;
+    typedef backSubstituteTraits<RowsColsA, InternalType, InternalType> BACK_SUB_CONFIG;
+    typedef matrixMultiplyTraits<NoTranspose,
+                                 NoTranspose,
+                                 RowsColsA,
+                                 RowsColsA,
+                                 RowsColsA,
+                                 RowsColsA,
+                                 InternalType,
+                                 OutputType>
+        MULTIPLIER_CONFIG;
+};
+
+template <int RowsColsA, typename InputType, typename OutputBaseType>
+struct qrInverseTraits<RowsColsA, InputType, hls::x_complex<OutputBaseType> > {
+    typedef hls::x_complex<float> InternalType;
+
+    typedef qrfTraits QRF_CONFIG;
+    typedef backSubstituteTraits<RowsColsA, InternalType, InternalType> BACK_SUB_CONFIG;
+    typedef matrixMultiplyTraits<NoTranspose,
+                                 NoTranspose,
+                                 RowsColsA,
+                                 RowsColsA,
+                                 RowsColsA,
+                                 RowsColsA,
+                                 InternalType,
+                                 hls::x_complex<OutputBaseType> >
+        MULTIPLIER_CONFIG;
+};
+
+template <int RowsColsA, typename InputType, typename OutputBaseType>
+struct qrInverseTraits<RowsColsA, InputType, std::complex<OutputBaseType> > {
+    typedef std::complex<float> InternalType;
+
+    typedef qrfTraits QRF_CONFIG;
+    typedef backSubstituteTraits<RowsColsA, InternalType, InternalType> BACK_SUB_CONFIG;
+    typedef matrixMultiplyTraits<NoTranspose,
+                                 NoTranspose,
+                                 RowsColsA,
+                                 RowsColsA,
+                                 RowsColsA,
+                                 RowsColsA,
+                                 InternalType,
+                                 hls::x_complex<OutputBaseType> >
+        MULTIPLIER_CONFIG;
+};
+# 100 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qr_inverse.hpp"
+template <int RowsColsA,
+          typename InputType,
+          typename OutputType,
+          typename QRInverseTraits = qrInverseTraits<RowsColsA, InputType, OutputType> >
+void qrInverse(hls::stream<InputType>& matrixAStrm, hls::stream<OutputType>& matrixInverseAStrm, int& A_singular) {
+#pragma HLS DATAFLOW
+
+ hls::stream<typename QRInverseTraits::InternalType> matrixQStrm;
+#pragma HLS STREAM variable = matrixQStrm depth = 16
+ hls::stream<typename QRInverseTraits::InternalType> matrixRStrm;
+#pragma HLS STREAM variable = matrixRStrm depth = 16
+ hls::stream<typename QRInverseTraits::InternalType> matrixInverseRStrm;
+#pragma HLS STREAM variable = matrixInverseRStrm depth = 16
+
+
+ const bool TRANSPOSED_Q = true;
+    qrf<TRANSPOSED_Q, RowsColsA, RowsColsA, InputType, typename QRInverseTraits::InternalType,
+        typename QRInverseTraits::QRF_CONFIG>(matrixAStrm, matrixQStrm, matrixRStrm);
+
+
+
+    backSubstitute<RowsColsA, typename QRInverseTraits::InternalType, typename QRInverseTraits::InternalType,
+                   typename QRInverseTraits::BACK_SUB_CONFIG>(matrixRStrm, matrixInverseRStrm, A_singular);
+
+
+    matrixMultiply<NoTranspose, NoTranspose, RowsColsA, RowsColsA, RowsColsA, RowsColsA, RowsColsA, RowsColsA,
+                   typename QRInverseTraits::InternalType, OutputType, typename QRInverseTraits::MULTIPLIER_CONFIG>(
+        matrixInverseRStrm, matrixQStrm, matrixInverseAStrm);
+}
+}
+}
+# 8 "./least_squares.hpp" 2
+# 22 "./least_squares.hpp"
+template<int N>
+struct my_least_squares_mmul_traits{
+    static const int RowsATrans = N;
+    static const int ColsATrans = N;
+    static const int RowsBTrans = N;
+    static const int ColsBTrans = N;
+    static const int B_UNROLL_DIM = 2;
+    static const int A_FULL_UNROLL_DIM = 2;
+
+    static const int B_FULL_UNROLL_DIM = 1;
+
+    typedef hls::x_complex<float> INPUT_T;
+    typedef typename hls::x_traits<hls::x_complex<float>, hls::x_complex<float>>::MULT_T MULT_T;
+    typedef typename hls::x_traits_d<hls::x_complex<float>, ColsATrans>::ACCUM_T ACCUM_T;
+    static const int ARCH = 3;
+
+
+
+
+
+    static const int INNER_II = 1;
+    static const int UNROLL_FACTOR = 16;
+};
+# 55 "./least_squares.hpp"
+template <int N>
+void least_squares(hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<hls::x_complex<float>> &matrixBStrm, hls::stream<hls::x_complex<float>> &matrixXStrm){
+#pragma HLS DATAFLOW
+
+ hls::stream<hls::x_complex<float>> matrixInverseAStrm;
+#pragma HLS STREAM variable = matrixInverseAStrm depth = 16
+
+ int A_singular_unused;
+
+
+        xf::solver::qrInverse<N, hls::x_complex<float>, hls::x_complex<float>>(matrixAStrm, matrixInverseAStrm, A_singular_unused);
+
+
+        xf::solver::matrixMultiply
+        <xf::solver::NoTranspose, xf::solver::NoTranspose, N, N, N, N, N, N, hls::x_complex<float>, hls::x_complex<float>, my_least_squares_mmul_traits<N>>
+        (matrixInverseAStrm, matrixBStrm, matrixXStrm);
+}
+# 6 "top.cpp" 2
 
 __attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args,
-        hls::stream<hls::x_complex<float>> &vectorXStrm,
-        hls::stream<hls::x_complex<float>> &vectorEigvalsStrm,
-        hls::stream<hls::x_complex<float>> &matrixEigvecsStrm){
+        hls::stream<hls::x_complex<float>> &matrixXStrm,
+        hls::stream<hls::x_complex<float>> &matrixAStrm,
+        hls::stream<hls::x_complex<float>> &matrixBStrm){
 #line 1 "directive"
 #pragma HLSDIRECTIVE TOP name=top
-# 9 "top.cpp"
+# 10 "top.cpp"
+
+
 
 #pragma HLS INTERFACE mode=s_axilite port=return
 #pragma HLS INTERFACE port=return mode=ap_ctrl_hs
@@ -55119,10 +55621,11 @@ __attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args,
 
 #pragma HLS DATAFLOW
 
- hls::stream<hls::x_complex<float>> matrixRStrm;
-#pragma HLS STREAM variable = matrixRStrm depth = 16
 
- welford_covariance<N>(num_snapshots, vectorXStrm, matrixRStrm);
 
-    qr_iteration<N>(eigvec_iters, matrixRStrm, vectorEigvalsStrm, matrixEigvecsStrm);
+
+
+
+
+ least_squares<N>(matrixAStrm, matrixBStrm, matrixXStrm);
 }

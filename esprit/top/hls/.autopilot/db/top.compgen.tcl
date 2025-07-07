@@ -1,15 +1,5 @@
 # This script segment is generated automatically by AutoPilot
 
-if {${::AESL::PGuard_rtl_comp_handler}} {
-	::AP::rtl_comp_handler top_fifo_w64_d16_S_x0 BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {matrixRStrm_U}
-}
-
-
-if {${::AESL::PGuard_rtl_comp_handler}} {
-	::AP::rtl_comp_handler top_start_for_qr_iteration_4_U0 BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {start_for_qr_iteration_4_U0_U}
-}
-
-
 # clear list
 if {${::AESL::PGuard_autoexp_gen}} {
     cg_default_interface_gen_dc_begin
@@ -58,7 +48,7 @@ dict set axilite_register_dict control $port_control
 if {${::AESL::PGuard_simmodel_gen}} {
 	if {[info proc ::AESL_LIB_XILADAPTER::s_axilite_gen] == "::AESL_LIB_XILADAPTER::s_axilite_gen"} {
 		eval "::AESL_LIB_XILADAPTER::s_axilite_gen { \
-			id 479 \
+			id 279 \
 			corename top_control_axilite \
 			name top_control_s_axi \
 			ports {$port_control} \
@@ -81,45 +71,45 @@ if {${::AESL::PGuard_rtl_comp_handler}} {
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 480 \
-    name vectorXStrm \
+    id 280 \
+    name matrixXStrm \
+    type fifo \
+    dir O \
+    reset_level 0 \
+    sync_rst true \
+    corename dc_matrixXStrm \
+    op interface \
+    ports { matrixXStrm_din { O 64 vector } matrixXStrm_full_n { I 1 bit } matrixXStrm_write { O 1 bit } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 281 \
+    name matrixAStrm \
     type fifo \
     dir I \
     reset_level 0 \
     sync_rst true \
-    corename dc_vectorXStrm \
+    corename dc_matrixAStrm \
     op interface \
-    ports { vectorXStrm_dout { I 64 vector } vectorXStrm_empty_n { I 1 bit } vectorXStrm_read { O 1 bit } } \
+    ports { matrixAStrm_dout { I 64 vector } matrixAStrm_empty_n { I 1 bit } matrixAStrm_read { O 1 bit } } \
 } "
 }
 
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 481 \
-    name vectorEigvalsStrm \
+    id 282 \
+    name matrixBStrm \
     type fifo \
-    dir O \
+    dir I \
     reset_level 0 \
     sync_rst true \
-    corename dc_vectorEigvalsStrm \
+    corename dc_matrixBStrm \
     op interface \
-    ports { vectorEigvalsStrm_din { O 64 vector } vectorEigvalsStrm_full_n { I 1 bit } vectorEigvalsStrm_write { O 1 bit } } \
-} "
-}
-
-# Direct connection:
-if {${::AESL::PGuard_autoexp_gen}} {
-eval "cg_default_interface_gen_dc { \
-    id 482 \
-    name matrixEigvecsStrm \
-    type fifo \
-    dir O \
-    reset_level 0 \
-    sync_rst true \
-    corename dc_matrixEigvecsStrm \
-    op interface \
-    ports { matrixEigvecsStrm_din { O 64 vector } matrixEigvecsStrm_full_n { I 1 bit } matrixEigvecsStrm_write { O 1 bit } } \
+    ports { matrixBStrm_dout { I 64 vector } matrixBStrm_empty_n { I 1 bit } matrixBStrm_read { O 1 bit } } \
 } "
 }
 

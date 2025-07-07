@@ -88,7 +88,7 @@
             <Obj>
               <type>1</type>
               <id>3</id>
-              <name>matrixToutStrm</name>
+              <name>matrixInverseAStrm</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -128,12 +128,12 @@
             <Obj>
               <type>0</type>
               <id>4</id>
-              <name>c_4</name>
+              <name>c</name>
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>674</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -145,7 +145,7 @@
                     <item class_id="12" tracking_level="0" version="0">
                       <first class_id="13" tracking_level="0" version="0">
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>674</second>
                     </item>
@@ -188,8 +188,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>673</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -201,7 +201,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>673</second>
                     </item>
@@ -329,8 +329,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>673</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -342,7 +342,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>673</second>
                     </item>
@@ -382,12 +382,12 @@
             <Obj>
               <type>0</type>
               <id>10</id>
-              <name>c_4_write_ln674</name>
+              <name>c_write_ln674</name>
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>674</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -399,7 +399,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>674</second>
                     </item>
@@ -485,8 +485,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>673</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -498,7 +498,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>673</second>
                     </item>
@@ -542,8 +542,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>673</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -555,7 +555,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>673</second>
                     </item>
@@ -599,8 +599,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>673</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -612,7 +612,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>673</second>
                     </item>
@@ -656,8 +656,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>673</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -669,7 +669,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>673</second>
                     </item>
@@ -710,12 +710,12 @@
             <Obj>
               <type>0</type>
               <id>18</id>
-              <name>c_4_load</name>
+              <name>c_load</name>
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>674</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -727,7 +727,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>674</second>
                     </item>
@@ -771,8 +771,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>673</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -784,7 +784,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>673</second>
                     </item>
@@ -828,8 +828,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>673</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -841,7 +841,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>673</second>
                     </item>
@@ -885,8 +885,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>674</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -898,7 +898,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>674</second>
                     </item>
@@ -942,8 +942,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>673</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -955,7 +955,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>673</second>
                     </item>
@@ -1000,8 +1000,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>673</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -1013,7 +1013,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>673</second>
                     </item>
@@ -1058,8 +1058,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>676</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -1071,7 +1071,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>676</second>
                     </item>
@@ -1110,12 +1110,12 @@
             <Obj>
               <type>0</type>
               <id>27</id>
-              <name>tmp</name>
+              <name>tmp_s</name>
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>676</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -1127,7 +1127,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>676</second>
                     </item>
@@ -1135,7 +1135,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>tmp_fu_163_p3</rtlName>
+              <rtlName>tmp_s_fu_163_p3</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1172,8 +1172,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>676</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -1185,7 +1185,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>676</second>
                     </item>
@@ -1228,8 +1228,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>676</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -1241,7 +1241,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>676</second>
                     </item>
@@ -1285,8 +1285,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>676</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -1298,7 +1298,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>676</second>
                     </item>
@@ -1341,8 +1341,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>676</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -1354,7 +1354,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>676</second>
                     </item>
@@ -1399,8 +1399,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>676</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -1412,7 +1412,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>676</second>
                     </item>
@@ -1457,8 +1457,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>676</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -1470,7 +1470,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>676</second>
                     </item>
@@ -1513,8 +1513,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>676</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -1526,7 +1526,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>676</second>
                     </item>
@@ -1569,8 +1569,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>676</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -1582,7 +1582,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>676</second>
                     </item>
@@ -1625,8 +1625,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>676</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -1638,7 +1638,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>676</second>
                     </item>
@@ -1681,8 +1681,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>676</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -1694,7 +1694,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>676</second>
                     </item>
@@ -1735,12 +1735,12 @@
             <Obj>
               <type>0</type>
               <id>39</id>
-              <name>matrixToutStrm_write_ln676</name>
+              <name>matrixInverseAStrm_write_ln676</name>
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>676</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -1752,7 +1752,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>676</second>
                     </item>
@@ -1797,8 +1797,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>674</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -1810,7 +1810,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>674</second>
                     </item>
@@ -1854,8 +1854,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>673</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -1867,7 +1867,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>673</second>
                     </item>
@@ -1913,8 +1913,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>673</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -1926,7 +1926,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>673</second>
                     </item>
@@ -1968,12 +1968,12 @@
             <Obj>
               <type>0</type>
               <id>43</id>
-              <name>c_4_write_ln674</name>
+              <name>c_write_ln674</name>
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>674</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -1985,7 +1985,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>674</second>
                     </item>
@@ -2031,8 +2031,8 @@
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>674</lineNumber>
-              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</contextFuncName>
-              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_my_mmul_traits_4_s</contextNormFuncName>
+              <contextFuncName>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</contextFuncName>
+              <contextNormFuncName>matrixMultiply_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_4_4_hls_x_complex_float_hls_x_complex_float_xf_solver_matrixMultiplyTraits_xf_solver_NoTranspose_xf_solver_NoTranspose_4_4_4_4_hls_x_complex_float_hls_x_complex_float_s</contextNormFuncName>
               <inlineStackInfo>
                 <count>1</count>
                 <item_version>0</item_version>
@@ -2044,7 +2044,7 @@
                     <item>
                       <first>
                         <first>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp</first>
-                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, my_mmul_traits&amp;lt;4&amp;gt; &amp;gt;</second>
+                        <second>matrixMultiply&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt;, xf::solver::matrixMultiplyTraits&amp;lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, hls::x_complex&amp;lt;float&amp;gt;, hls::x_complex&amp;lt;float&amp;gt; &amp;gt; &amp;gt;</second>
                       </first>
                       <second>674</second>
                     </item>
@@ -3747,7 +3747,7 @@
           </second>
         </item>
         <item>
-          <first>ap_sig_allocacmp_c_4_load</first>
+          <first>ap_sig_allocacmp_c_load</first>
           <second>
             <count>5</count>
             <item_version>0</item_version>
@@ -3828,7 +3828,7 @@
           </second>
         </item>
         <item>
-          <first>c_4_fu_50</first>
+          <first>c_fu_50</first>
           <second>
             <count>5</count>
             <item_version>0</item_version>
@@ -3882,7 +3882,7 @@
           </second>
         </item>
         <item>
-          <first>matrixToutStrm_blk_n</first>
+          <first>matrixInverseAStrm_blk_n</first>
           <second>
             <count>5</count>
             <item_version>0</item_version>
@@ -3997,7 +3997,7 @@
           </second>
         </item>
         <item>
-          <first>c_4_fu_50</first>
+          <first>c_fu_50</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -4789,7 +4789,7 @@
         </second>
       </item>
       <item>
-        <first>c_4_fu_50</first>
+        <first>c_fu_50</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -4853,7 +4853,7 @@
         </second>
       </item>
       <item>
-        <first>tmp_fu_163</first>
+        <first>tmp_s_fu_163</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -4893,7 +4893,7 @@
       <count>10</count>
       <item_version>0</item_version>
       <item>
-        <first>c_4_load_load_fu_125</first>
+        <first>c_load_load_fu_125</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -5069,7 +5069,7 @@
         </second>
       </item>
       <item>
-        <first>c_4_reg_225</first>
+        <first>c_reg_225</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -5137,7 +5137,7 @@
         </second>
       </item>
       <item>
-        <first>matrixToutStrm</first>
+        <first>matrixInverseAStrm</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>

@@ -15,6 +15,9 @@ struct top_axil_args{
     int b;
 };
 
-void top(top_axil_args *args, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm);
+void top(top_axil_args *args, 
+        hls::stream<hls::x_complex<float>> &matrixXStrm,
+        hls::stream<hls::x_complex<float>> &matrixAStrm,
+        hls::stream<hls::x_complex<float>> &matrixBStrm);
 
 #endif //__TOP_HPP_

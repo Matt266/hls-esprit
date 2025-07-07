@@ -16,9 +16,11 @@ port (
     ap_done : OUT STD_LOGIC;
     ap_idle : OUT STD_LOGIC;
     ap_ready : OUT STD_LOGIC;
-    matrixToutStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
-    matrixToutStrm_full_n : IN STD_LOGIC;
-    matrixToutStrm_write : OUT STD_LOGIC;
+    matrixInverseAStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
+    matrixInverseAStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
+    matrixInverseAStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
+    matrixInverseAStrm_full_n : IN STD_LOGIC;
+    matrixInverseAStrm_write : OUT STD_LOGIC;
     C_re_address0 : OUT STD_LOGIC_VECTOR (3 downto 0);
     C_re_ce0 : OUT STD_LOGIC;
     C_re_q0 : IN STD_LOGIC_VECTOR (31 downto 0);
@@ -60,14 +62,14 @@ attribute shreg_extract : string;
     signal ap_condition_exit_pp0_iter0_stage0 : STD_LOGIC;
     signal ap_loop_exit_ready : STD_LOGIC;
     signal ap_ready_int : STD_LOGIC;
-    signal matrixToutStrm_blk_n : STD_LOGIC;
+    signal matrixInverseAStrm_blk_n : STD_LOGIC;
     signal ap_block_pp0_stage0 : BOOLEAN;
     signal ap_block_pp0_stage0_11001 : BOOLEAN;
     signal zext_ln676_1_fu_181_p1 : STD_LOGIC_VECTOR (63 downto 0);
-    signal c_4_fu_50 : STD_LOGIC_VECTOR (2 downto 0) := "000";
+    signal c_fu_50 : STD_LOGIC_VECTOR (2 downto 0) := "000";
     signal add_ln674_fu_187_p2 : STD_LOGIC_VECTOR (2 downto 0);
     signal ap_loop_init : STD_LOGIC;
-    signal ap_sig_allocacmp_c_4_load : STD_LOGIC_VECTOR (2 downto 0);
+    signal ap_sig_allocacmp_c_load : STD_LOGIC_VECTOR (2 downto 0);
     signal r_3_fu_54 : STD_LOGIC_VECTOR (2 downto 0) := "000";
     signal select_ln673_1_fu_151_p3 : STD_LOGIC_VECTOR (2 downto 0);
     signal ap_sig_allocacmp_r_3_load : STD_LOGIC_VECTOR (2 downto 0);
@@ -76,14 +78,14 @@ attribute shreg_extract : string;
     signal ap_sig_allocacmp_indvar_flatten13_load : STD_LOGIC_VECTOR (4 downto 0);
     signal p_0_fu_216_p3 : STD_LOGIC_VECTOR (63 downto 0);
     signal ap_block_pp0_stage0_01001 : BOOLEAN;
-    signal matrixToutStrm_write_local : STD_LOGIC;
+    signal matrixInverseAStrm_write_local : STD_LOGIC;
     signal C_re_ce0_local : STD_LOGIC;
     signal C_im_ce0_local : STD_LOGIC;
     signal icmp_ln674_fu_137_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal add_ln673_fu_131_p2 : STD_LOGIC_VECTOR (2 downto 0);
     signal trunc_ln676_fu_159_p1 : STD_LOGIC_VECTOR (1 downto 0);
     signal select_ln673_fu_143_p3 : STD_LOGIC_VECTOR (2 downto 0);
-    signal tmp_fu_163_p3 : STD_LOGIC_VECTOR (3 downto 0);
+    signal tmp_s_fu_163_p3 : STD_LOGIC_VECTOR (3 downto 0);
     signal zext_ln676_fu_171_p1 : STD_LOGIC_VECTOR (3 downto 0);
     signal add_ln676_fu_175_p2 : STD_LOGIC_VECTOR (3 downto 0);
     signal bitcast_ln676_1_fu_212_p1 : STD_LOGIC_VECTOR (31 downto 0);
@@ -180,14 +182,14 @@ begin
     end process;
 
 
-    c_4_fu_50_assign_proc : process (ap_clk)
+    c_fu_50_assign_proc : process (ap_clk)
     begin
         if (ap_clk'event and ap_clk = '1') then
             if (((ap_const_boolean_0 = ap_block_pp0_stage0_11001) and (ap_const_logic_1 = ap_CS_fsm_pp0_stage0))) then
                 if (((icmp_ln673_fu_113_p2 = ap_const_lv1_0) and (ap_enable_reg_pp0_iter0 = ap_const_logic_1))) then 
-                    c_4_fu_50 <= add_ln674_fu_187_p2;
+                    c_fu_50 <= add_ln674_fu_187_p2;
                 elsif ((ap_loop_init = ap_const_logic_1)) then 
-                    c_4_fu_50 <= ap_const_lv3_0;
+                    c_fu_50 <= ap_const_lv3_0;
                 end if;
             end if; 
         end if;
@@ -255,7 +257,7 @@ begin
     add_ln673_1_fu_119_p2 <= std_logic_vector(unsigned(ap_sig_allocacmp_indvar_flatten13_load) + unsigned(ap_const_lv5_1));
     add_ln673_fu_131_p2 <= std_logic_vector(unsigned(ap_sig_allocacmp_r_3_load) + unsigned(ap_const_lv3_1));
     add_ln674_fu_187_p2 <= std_logic_vector(unsigned(select_ln673_fu_143_p3) + unsigned(ap_const_lv3_1));
-    add_ln676_fu_175_p2 <= std_logic_vector(unsigned(tmp_fu_163_p3) + unsigned(zext_ln676_fu_171_p1));
+    add_ln676_fu_175_p2 <= std_logic_vector(unsigned(tmp_s_fu_163_p3) + unsigned(zext_ln676_fu_171_p1));
     ap_CS_fsm_pp0_stage0 <= ap_CS_fsm(0);
         ap_block_pp0_stage0 <= not((ap_const_boolean_1 = ap_const_boolean_1));
 
@@ -277,9 +279,9 @@ begin
     end process;
 
 
-    ap_block_state2_pp0_stage0_iter1_assign_proc : process(matrixToutStrm_full_n)
+    ap_block_state2_pp0_stage0_iter1_assign_proc : process(matrixInverseAStrm_full_n)
     begin
-                ap_block_state2_pp0_stage0_iter1 <= (matrixToutStrm_full_n = ap_const_logic_0);
+                ap_block_state2_pp0_stage0_iter1 <= (matrixInverseAStrm_full_n = ap_const_logic_0);
     end process;
 
 
@@ -338,12 +340,12 @@ begin
     end process;
 
 
-    ap_sig_allocacmp_c_4_load_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_block_pp0_stage0, c_4_fu_50, ap_loop_init)
+    ap_sig_allocacmp_c_load_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_block_pp0_stage0, c_fu_50, ap_loop_init)
     begin
         if (((ap_loop_init = ap_const_logic_1) and (ap_const_boolean_0 = ap_block_pp0_stage0) and (ap_const_logic_1 = ap_CS_fsm_pp0_stage0))) then 
-            ap_sig_allocacmp_c_4_load <= ap_const_lv3_0;
+            ap_sig_allocacmp_c_load <= ap_const_lv3_0;
         else 
-            ap_sig_allocacmp_c_4_load <= c_4_fu_50;
+            ap_sig_allocacmp_c_load <= c_fu_50;
         end if; 
     end process;
 
@@ -370,26 +372,26 @@ begin
     bitcast_ln676_1_fu_212_p1 <= C_im_q0;
     bitcast_ln676_fu_208_p1 <= C_re_q0;
     icmp_ln673_fu_113_p2 <= "1" when (ap_sig_allocacmp_indvar_flatten13_load = ap_const_lv5_10) else "0";
-    icmp_ln674_fu_137_p2 <= "1" when (ap_sig_allocacmp_c_4_load = ap_const_lv3_4) else "0";
+    icmp_ln674_fu_137_p2 <= "1" when (ap_sig_allocacmp_c_load = ap_const_lv3_4) else "0";
 
-    matrixToutStrm_blk_n_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, matrixToutStrm_full_n, ap_block_pp0_stage0)
+    matrixInverseAStrm_blk_n_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, matrixInverseAStrm_full_n, ap_block_pp0_stage0)
     begin
         if (((ap_const_boolean_0 = ap_block_pp0_stage0) and (ap_enable_reg_pp0_iter1 = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_pp0_stage0))) then 
-            matrixToutStrm_blk_n <= matrixToutStrm_full_n;
+            matrixInverseAStrm_blk_n <= matrixInverseAStrm_full_n;
         else 
-            matrixToutStrm_blk_n <= ap_const_logic_1;
+            matrixInverseAStrm_blk_n <= ap_const_logic_1;
         end if; 
     end process;
 
-    matrixToutStrm_din <= p_0_fu_216_p3;
-    matrixToutStrm_write <= matrixToutStrm_write_local;
+    matrixInverseAStrm_din <= p_0_fu_216_p3;
+    matrixInverseAStrm_write <= matrixInverseAStrm_write_local;
 
-    matrixToutStrm_write_local_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, ap_block_pp0_stage0_11001)
+    matrixInverseAStrm_write_local_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, ap_block_pp0_stage0_11001)
     begin
         if (((ap_const_boolean_0 = ap_block_pp0_stage0_11001) and (ap_enable_reg_pp0_iter1 = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_pp0_stage0))) then 
-            matrixToutStrm_write_local <= ap_const_logic_1;
+            matrixInverseAStrm_write_local <= ap_const_logic_1;
         else 
-            matrixToutStrm_write_local <= ap_const_logic_0;
+            matrixInverseAStrm_write_local <= ap_const_logic_0;
         end if; 
     end process;
 
@@ -399,8 +401,8 @@ begin
         ap_sig_allocacmp_r_3_load;
     select_ln673_fu_143_p3 <= 
         ap_const_lv3_0 when (icmp_ln674_fu_137_p2(0) = '1') else 
-        ap_sig_allocacmp_c_4_load;
-    tmp_fu_163_p3 <= (trunc_ln676_fu_159_p1 & ap_const_lv2_0);
+        ap_sig_allocacmp_c_load;
+    tmp_s_fu_163_p3 <= (trunc_ln676_fu_159_p1 & ap_const_lv2_0);
     trunc_ln676_fu_159_p1 <= select_ln673_1_fu_151_p3(2 - 1 downto 0);
     zext_ln676_1_fu_181_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(add_ln676_fu_175_p2),64));
     zext_ln676_fu_171_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(select_ln673_fu_143_p3),4));

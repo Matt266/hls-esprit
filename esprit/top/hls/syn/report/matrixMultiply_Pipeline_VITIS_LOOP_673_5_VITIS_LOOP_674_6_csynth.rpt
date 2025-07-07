@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6'
 ================================================================
-* Date:           Wed Jul  2 16:12:50 2025
+* Date:           Mon Jul  7 11:53:02 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -105,12 +105,12 @@
     +----------------------------------------+----+-----------+-----+-----------+
     |ap_done_int                             |   9|          2|    1|          2|
     |ap_enable_reg_pp0_iter1                 |   9|          2|    1|          2|
-    |ap_sig_allocacmp_c_4_load               |   9|          2|    3|          6|
+    |ap_sig_allocacmp_c_load                 |   9|          2|    3|          6|
     |ap_sig_allocacmp_indvar_flatten13_load  |   9|          2|    5|         10|
     |ap_sig_allocacmp_r_3_load               |   9|          2|    3|          6|
-    |c_4_fu_50                               |   9|          2|    3|          6|
+    |c_fu_50                                 |   9|          2|    3|          6|
     |indvar_flatten13_fu_58                  |   9|          2|    5|         10|
-    |matrixToutStrm_blk_n                    |   9|          2|    1|          2|
+    |matrixInverseAStrm_blk_n                |   9|          2|    1|          2|
     |r_3_fu_54                               |   9|          2|    3|          6|
     +----------------------------------------+----+-----------+-----+-----------+
     |Total                                   |  81|         18|   25|         50|
@@ -123,7 +123,7 @@
     |ap_CS_fsm                |  1|   0|    1|          0|
     |ap_done_reg              |  1|   0|    1|          0|
     |ap_enable_reg_pp0_iter1  |  1|   0|    1|          0|
-    |c_4_fu_50                |  3|   0|    3|          0|
+    |c_fu_50                  |  3|   0|    3|          0|
     |indvar_flatten13_fu_58   |  5|   0|    5|          0|
     |r_3_fu_54                |  3|   0|    3|          0|
     +-------------------------+---+----+-----+-----------+
@@ -136,23 +136,25 @@
 == Interface
 ================================================================
 * Summary: 
-+-----------------------+-----+-----+------------+-----------------------------------------------------------+--------------+
-|       RTL Ports       | Dir | Bits|  Protocol  |                       Source Object                       |    C Type    |
-+-----------------------+-----+-----+------------+-----------------------------------------------------------+--------------+
-|ap_clk                 |   in|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6|  return value|
-|ap_rst                 |   in|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6|  return value|
-|ap_start               |   in|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6|  return value|
-|ap_done                |  out|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6|  return value|
-|ap_idle                |  out|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6|  return value|
-|ap_ready               |  out|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6|  return value|
-|matrixToutStrm_din     |  out|   64|     ap_fifo|                                             matrixToutStrm|       pointer|
-|matrixToutStrm_full_n  |   in|    1|     ap_fifo|                                             matrixToutStrm|       pointer|
-|matrixToutStrm_write   |  out|    1|     ap_fifo|                                             matrixToutStrm|       pointer|
-|C_re_address0          |  out|    4|   ap_memory|                                                       C_re|         array|
-|C_re_ce0               |  out|    1|   ap_memory|                                                       C_re|         array|
-|C_re_q0                |   in|   32|   ap_memory|                                                       C_re|         array|
-|C_im_address0          |  out|    4|   ap_memory|                                                       C_im|         array|
-|C_im_ce0               |  out|    1|   ap_memory|                                                       C_im|         array|
-|C_im_q0                |   in|   32|   ap_memory|                                                       C_im|         array|
-+-----------------------+-----+-----+------------+-----------------------------------------------------------+--------------+
++-----------------------------------+-----+-----+------------+-----------------------------------------------------------+--------------+
+|             RTL Ports             | Dir | Bits|  Protocol  |                       Source Object                       |    C Type    |
++-----------------------------------+-----+-----+------------+-----------------------------------------------------------+--------------+
+|ap_clk                             |   in|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6|  return value|
+|ap_rst                             |   in|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6|  return value|
+|ap_start                           |   in|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6|  return value|
+|ap_done                            |  out|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6|  return value|
+|ap_idle                            |  out|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6|  return value|
+|ap_ready                           |  out|    1|  ap_ctrl_hs|  matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6|  return value|
+|matrixInverseAStrm_din             |  out|   64|     ap_fifo|                                         matrixInverseAStrm|       pointer|
+|matrixInverseAStrm_num_data_valid  |   in|    5|     ap_fifo|                                         matrixInverseAStrm|       pointer|
+|matrixInverseAStrm_fifo_cap        |   in|    5|     ap_fifo|                                         matrixInverseAStrm|       pointer|
+|matrixInverseAStrm_full_n          |   in|    1|     ap_fifo|                                         matrixInverseAStrm|       pointer|
+|matrixInverseAStrm_write           |  out|    1|     ap_fifo|                                         matrixInverseAStrm|       pointer|
+|C_re_address0                      |  out|    4|   ap_memory|                                                       C_re|         array|
+|C_re_ce0                           |  out|    1|   ap_memory|                                                       C_re|         array|
+|C_re_q0                            |   in|   32|   ap_memory|                                                       C_re|         array|
+|C_im_address0                      |  out|    4|   ap_memory|                                                       C_im|         array|
+|C_im_ce0                           |  out|    1|   ap_memory|                                                       C_im|         array|
+|C_im_q0                            |   in|   32|   ap_memory|                                                       C_im|         array|
++-----------------------------------+-----+-----+------------+-----------------------------------------------------------+--------------+
 

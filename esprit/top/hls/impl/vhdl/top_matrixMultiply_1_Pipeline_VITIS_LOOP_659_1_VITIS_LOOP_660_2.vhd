@@ -16,9 +16,11 @@ port (
     ap_done : OUT STD_LOGIC;
     ap_idle : OUT STD_LOGIC;
     ap_ready : OUT STD_LOGIC;
-    matrixUinStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
-    matrixUinStrm_empty_n : IN STD_LOGIC;
-    matrixUinStrm_read : OUT STD_LOGIC;
+    matrixInverseAStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
+    matrixInverseAStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
+    matrixInverseAStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
+    matrixInverseAStrm_empty_n : IN STD_LOGIC;
+    matrixInverseAStrm_read : OUT STD_LOGIC;
     A_re_address0 : OUT STD_LOGIC_VECTOR (1 downto 0);
     A_re_ce0 : OUT STD_LOGIC;
     A_re_we0 : OUT STD_LOGIC;
@@ -91,7 +93,7 @@ attribute shreg_extract : string;
     signal ap_condition_exit_pp0_iter0_stage0 : STD_LOGIC;
     signal ap_loop_exit_ready : STD_LOGIC;
     signal ap_ready_int : STD_LOGIC;
-    signal matrixUinStrm_blk_n : STD_LOGIC;
+    signal matrixInverseAStrm_blk_n : STD_LOGIC;
     signal ap_block_pp0_stage0 : BOOLEAN;
     signal zext_ln659_fu_259_p1 : STD_LOGIC_VECTOR (63 downto 0);
     signal c_fu_68 : STD_LOGIC_VECTOR (2 downto 0) := "000";
@@ -103,13 +105,13 @@ attribute shreg_extract : string;
     signal indvar_flatten_fu_76 : STD_LOGIC_VECTOR (4 downto 0) := "00000";
     signal add_ln659_1_fu_214_p2 : STD_LOGIC_VECTOR (4 downto 0);
     signal ap_sig_allocacmp_indvar_flatten_load : STD_LOGIC_VECTOR (4 downto 0);
-    signal matrixUinStrm_read_local : STD_LOGIC;
+    signal matrixInverseAStrm_read_local : STD_LOGIC;
     signal A_re_2_we0_local : STD_LOGIC;
     signal trunc_ln660_fu_271_p1 : STD_LOGIC_VECTOR (1 downto 0);
     signal empty_fu_289_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal A_re_2_ce0_local : STD_LOGIC;
     signal A_im_2_we0_local : STD_LOGIC;
-    signal empty_69_fu_297_p1 : STD_LOGIC_VECTOR (31 downto 0);
+    signal empty_56_fu_297_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal A_im_2_ce0_local : STD_LOGIC;
     signal A_re_1_we0_local : STD_LOGIC;
     signal A_re_1_ce0_local : STD_LOGIC;
@@ -280,7 +282,7 @@ begin
         end if; 
     end process;
 
-    A_im_1_d0 <= empty_69_fu_297_p1;
+    A_im_1_d0 <= empty_56_fu_297_p1;
     A_im_1_we0 <= A_im_1_we0_local;
 
     A_im_1_we0_local_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, ap_block_pp0_stage0_11001, trunc_ln660_fu_271_p1)
@@ -304,7 +306,7 @@ begin
         end if; 
     end process;
 
-    A_im_2_d0 <= empty_69_fu_297_p1;
+    A_im_2_d0 <= empty_56_fu_297_p1;
     A_im_2_we0 <= A_im_2_we0_local;
 
     A_im_2_we0_local_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, ap_block_pp0_stage0_11001, trunc_ln660_fu_271_p1)
@@ -328,7 +330,7 @@ begin
         end if; 
     end process;
 
-    A_im_3_d0 <= empty_69_fu_297_p1;
+    A_im_3_d0 <= empty_56_fu_297_p1;
     A_im_3_we0 <= A_im_3_we0_local;
 
     A_im_3_we0_local_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, ap_block_pp0_stage0_11001, trunc_ln660_fu_271_p1)
@@ -352,7 +354,7 @@ begin
         end if; 
     end process;
 
-    A_im_d0 <= empty_69_fu_297_p1;
+    A_im_d0 <= empty_56_fu_297_p1;
     A_im_we0 <= A_im_we0_local;
 
     A_im_we0_local_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, ap_block_pp0_stage0_11001, trunc_ln660_fu_271_p1)
@@ -478,9 +480,9 @@ begin
     end process;
 
 
-    ap_block_state2_pp0_stage0_iter1_assign_proc : process(matrixUinStrm_empty_n)
+    ap_block_state2_pp0_stage0_iter1_assign_proc : process(matrixInverseAStrm_empty_n)
     begin
-                ap_block_state2_pp0_stage0_iter1 <= (matrixUinStrm_empty_n = ap_const_logic_0);
+                ap_block_state2_pp0_stage0_iter1 <= (matrixInverseAStrm_empty_n = ap_const_logic_0);
     end process;
 
 
@@ -548,28 +550,28 @@ begin
         end if; 
     end process;
 
-    empty_69_fu_297_p1 <= trunc_ln662_2_fu_279_p4;
+    empty_56_fu_297_p1 <= trunc_ln662_2_fu_279_p4;
     empty_fu_289_p1 <= trunc_ln662_fu_275_p1;
     icmp_ln659_fu_208_p2 <= "1" when (ap_sig_allocacmp_indvar_flatten_load = ap_const_lv5_10) else "0";
     icmp_ln660_fu_237_p2 <= "1" when (c_fu_68 = ap_const_lv3_4) else "0";
 
-    matrixUinStrm_blk_n_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, matrixUinStrm_empty_n, ap_block_pp0_stage0)
+    matrixInverseAStrm_blk_n_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, matrixInverseAStrm_empty_n, ap_block_pp0_stage0)
     begin
         if (((ap_const_boolean_0 = ap_block_pp0_stage0) and (ap_enable_reg_pp0_iter1 = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_pp0_stage0))) then 
-            matrixUinStrm_blk_n <= matrixUinStrm_empty_n;
+            matrixInverseAStrm_blk_n <= matrixInverseAStrm_empty_n;
         else 
-            matrixUinStrm_blk_n <= ap_const_logic_1;
+            matrixInverseAStrm_blk_n <= ap_const_logic_1;
         end if; 
     end process;
 
-    matrixUinStrm_read <= matrixUinStrm_read_local;
+    matrixInverseAStrm_read <= matrixInverseAStrm_read_local;
 
-    matrixUinStrm_read_local_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, ap_block_pp0_stage0_11001)
+    matrixInverseAStrm_read_local_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, ap_block_pp0_stage0_11001)
     begin
         if (((ap_const_boolean_0 = ap_block_pp0_stage0_11001) and (ap_enable_reg_pp0_iter1 = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_pp0_stage0))) then 
-            matrixUinStrm_read_local <= ap_const_logic_1;
+            matrixInverseAStrm_read_local <= ap_const_logic_1;
         else 
-            matrixUinStrm_read_local <= ap_const_logic_0;
+            matrixInverseAStrm_read_local <= ap_const_logic_0;
         end if; 
     end process;
 
@@ -580,7 +582,7 @@ begin
         ap_const_lv3_0 when (icmp_ln660_fu_237_p2(0) = '1') else 
         c_fu_68;
     trunc_ln660_fu_271_p1 <= select_ln659_fu_243_p3(2 - 1 downto 0);
-    trunc_ln662_2_fu_279_p4 <= matrixUinStrm_dout(63 downto 32);
-    trunc_ln662_fu_275_p1 <= matrixUinStrm_dout(32 - 1 downto 0);
+    trunc_ln662_2_fu_279_p4 <= matrixInverseAStrm_dout(63 downto 32);
+    trunc_ln662_fu_275_p1 <= matrixInverseAStrm_dout(32 - 1 downto 0);
     zext_ln659_fu_259_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(select_ln659_1_fu_251_p3),64));
 end behav;

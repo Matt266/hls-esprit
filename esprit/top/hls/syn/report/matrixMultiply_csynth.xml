@@ -18,18 +18,18 @@
 <PipelineType>no</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>25.306</EstimatedClockPeriod>
+<EstimatedClockPeriod>21.072</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>84</Best-caseLatency>
-<Average-caseLatency>84</Average-caseLatency>
-<Worst-caseLatency>84</Worst-caseLatency>
-<Best-caseRealTimeLatency>3.360 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>3.360 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>3.360 us</Worst-caseRealTimeLatency>
-<Interval-min>84</Interval-min>
-<Interval-max>84</Interval-max>
+<Best-caseLatency>132</Best-caseLatency>
+<Average-caseLatency>132</Average-caseLatency>
+<Worst-caseLatency>132</Worst-caseLatency>
+<Best-caseRealTimeLatency>5.280 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>5.280 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>5.280 us</Worst-caseRealTimeLatency>
+<Interval-min>132</Interval-min>
+<Interval-max>132</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
@@ -41,9 +41,9 @@
 <AreaEstimates>
 <Resources>
 <BRAM_18K>0</BRAM_18K>
-<DSP>76</DSP>
-<FF>5248</FF>
-<LUT>6283</LUT>
+<DSP>20</DSP>
+<FF>1859</FF>
+<LUT>2457</LUT>
 <URAM>0</URAM>
 </Resources>
 <AvailableResources>
@@ -134,8 +134,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixRStrm_dout</name>
-<Object>matrixRStrm</Object>
+<name>matrixInverseRStrm_dout</name>
+<Object>matrixInverseRStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -145,8 +145,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixRStrm_num_data_valid</name>
-<Object>matrixRStrm</Object>
+<name>matrixInverseRStrm_num_data_valid</name>
+<Object>matrixInverseRStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -156,8 +156,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixRStrm_fifo_cap</name>
-<Object>matrixRStrm</Object>
+<name>matrixInverseRStrm_fifo_cap</name>
+<Object>matrixInverseRStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -167,8 +167,8 @@
 <Attribute>unknown</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixRStrm_empty_n</name>
-<Object>matrixRStrm</Object>
+<name>matrixInverseRStrm_empty_n</name>
+<Object>matrixInverseRStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -178,8 +178,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixRStrm_read</name>
-<Object>matrixRStrm</Object>
+<name>matrixInverseRStrm_read</name>
+<Object>matrixInverseRStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -189,8 +189,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixQStrm2_dout</name>
-<Object>matrixQStrm2</Object>
+<name>matrixQStrm_dout</name>
+<Object>matrixQStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -200,8 +200,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixQStrm2_num_data_valid</name>
-<Object>matrixQStrm2</Object>
+<name>matrixQStrm_num_data_valid</name>
+<Object>matrixQStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -211,8 +211,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixQStrm2_fifo_cap</name>
-<Object>matrixQStrm2</Object>
+<name>matrixQStrm_fifo_cap</name>
+<Object>matrixQStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -222,8 +222,8 @@
 <Attribute>unknown</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixQStrm2_empty_n</name>
-<Object>matrixQStrm2</Object>
+<name>matrixQStrm_empty_n</name>
+<Object>matrixQStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -233,8 +233,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixQStrm2_read</name>
-<Object>matrixQStrm2</Object>
+<name>matrixQStrm_read</name>
+<Object>matrixQStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -244,8 +244,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixToutStrm_din</name>
-<Object>matrixToutStrm</Object>
+<name>matrixInverseAStrm_din</name>
+<Object>matrixInverseAStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -255,8 +255,30 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixToutStrm_full_n</name>
-<Object>matrixToutStrm</Object>
+<name>matrixInverseAStrm_num_data_valid</name>
+<Object>matrixInverseAStrm</Object>
+<Type>pointer</Type>
+<Scope></Scope>
+<IOProtocol>ap_fifo</IOProtocol>
+<IOConfig></IOConfig>
+<Dir>in</Dir>
+<Bits>5</Bits>
+<Attribute>control</Attribute>
+</RtlPorts>
+<RtlPorts>
+<name>matrixInverseAStrm_fifo_cap</name>
+<Object>matrixInverseAStrm</Object>
+<Type>pointer</Type>
+<Scope></Scope>
+<IOProtocol>ap_fifo</IOProtocol>
+<IOConfig></IOConfig>
+<Dir>in</Dir>
+<Bits>5</Bits>
+<Attribute>unknown</Attribute>
+</RtlPorts>
+<RtlPorts>
+<name>matrixInverseAStrm_full_n</name>
+<Object>matrixInverseAStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -266,8 +288,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>matrixToutStrm_write</name>
-<Object>matrixToutStrm</Object>
+<name>matrixInverseAStrm_write</name>
+<Object>matrixInverseAStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>

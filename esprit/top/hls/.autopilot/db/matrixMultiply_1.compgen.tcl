@@ -1,11 +1,6 @@
 # This script segment is generated automatically by AutoPilot
 
 if {${::AESL::PGuard_rtl_comp_handler}} {
-	::AP::rtl_comp_handler top_matrixMultiply_1_A_re_RAM_AUTO_1R1W BINDTYPE {storage} TYPE {ram} IMPL {auto} LATENCY 2 ALLOW_PRAGMA 1
-}
-
-
-if {${::AESL::PGuard_rtl_comp_handler}} {
 	::AP::rtl_comp_handler top_matrixMultiply_1_C_re_RAM_AUTO_1R1W BINDTYPE {storage} TYPE {ram} IMPL {auto} LATENCY 2 ALLOW_PRAGMA 1
 }
 
@@ -20,45 +15,45 @@ if {${::AESL::PGuard_autoexp_gen}} {
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 448 \
-    name matrixUinStrm \
+    id 271 \
+    name matrixInverseAStrm \
     type fifo \
     dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_matrixUinStrm \
+    corename dc_matrixInverseAStrm \
     op interface \
-    ports { matrixUinStrm_dout { I 64 vector } matrixUinStrm_empty_n { I 1 bit } matrixUinStrm_read { O 1 bit } } \
+    ports { matrixInverseAStrm_dout { I 64 vector } matrixInverseAStrm_num_data_valid { I 5 vector } matrixInverseAStrm_fifo_cap { I 5 vector } matrixInverseAStrm_empty_n { I 1 bit } matrixInverseAStrm_read { O 1 bit } } \
 } "
 }
 
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 449 \
-    name matrixQStrm3 \
+    id 272 \
+    name matrixBStrm \
     type fifo \
     dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_matrixQStrm3 \
+    corename dc_matrixBStrm \
     op interface \
-    ports { matrixQStrm3_dout { I 64 vector } matrixQStrm3_num_data_valid { I 5 vector } matrixQStrm3_fifo_cap { I 5 vector } matrixQStrm3_empty_n { I 1 bit } matrixQStrm3_read { O 1 bit } } \
+    ports { matrixBStrm_dout { I 64 vector } matrixBStrm_empty_n { I 1 bit } matrixBStrm_read { O 1 bit } } \
 } "
 }
 
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 450 \
-    name matrixUoutStrm \
+    id 273 \
+    name matrixXStrm \
     type fifo \
     dir O \
     reset_level 1 \
     sync_rst true \
-    corename dc_matrixUoutStrm \
+    corename dc_matrixXStrm \
     op interface \
-    ports { matrixUoutStrm_din { O 64 vector } matrixUoutStrm_full_n { I 1 bit } matrixUoutStrm_write { O 1 bit } } \
+    ports { matrixXStrm_din { O 64 vector } matrixXStrm_full_n { I 1 bit } matrixXStrm_write { O 1 bit } } \
 } "
 }
 

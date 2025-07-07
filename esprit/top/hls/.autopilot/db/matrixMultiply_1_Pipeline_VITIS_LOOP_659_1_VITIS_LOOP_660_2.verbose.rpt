@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2'
 ================================================================
-* Date:           Wed Jul  2 16:12:50 2025
+* Date:           Mon Jul  7 11:53:04 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -107,7 +107,7 @@
     |ap_sig_allocacmp_indvar_flatten_load  |   9|          2|    5|         10|
     |c_fu_68                               |   9|          2|    3|          6|
     |indvar_flatten_fu_76                  |   9|          2|    5|         10|
-    |matrixUinStrm_blk_n                   |   9|          2|    1|          2|
+    |matrixInverseAStrm_blk_n              |   9|          2|    1|          2|
     |r_fu_72                               |   9|          2|    3|          6|
     +--------------------------------------+----+-----------+-----+-----------+
     |Total                                 |  63|         14|   19|         38|
@@ -133,51 +133,53 @@
 == Interface
 ================================================================
 * Summary: 
-+-----------------------+-----+-----+------------+-------------------------------------------------------------+--------------+
-|       RTL Ports       | Dir | Bits|  Protocol  |                        Source Object                        |    C Type    |
-+-----------------------+-----+-----+------------+-------------------------------------------------------------+--------------+
-|ap_clk                 |   in|    1|  ap_ctrl_hs|  matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2|  return value|
-|ap_rst                 |   in|    1|  ap_ctrl_hs|  matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2|  return value|
-|ap_start               |   in|    1|  ap_ctrl_hs|  matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2|  return value|
-|ap_done                |  out|    1|  ap_ctrl_hs|  matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2|  return value|
-|ap_idle                |  out|    1|  ap_ctrl_hs|  matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2|  return value|
-|ap_ready               |  out|    1|  ap_ctrl_hs|  matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2|  return value|
-|matrixUinStrm_dout     |   in|   64|     ap_fifo|                                                matrixUinStrm|       pointer|
-|matrixUinStrm_empty_n  |   in|    1|     ap_fifo|                                                matrixUinStrm|       pointer|
-|matrixUinStrm_read     |  out|    1|     ap_fifo|                                                matrixUinStrm|       pointer|
-|A_re_address0          |  out|    2|   ap_memory|                                                         A_re|         array|
-|A_re_ce0               |  out|    1|   ap_memory|                                                         A_re|         array|
-|A_re_we0               |  out|    1|   ap_memory|                                                         A_re|         array|
-|A_re_d0                |  out|   32|   ap_memory|                                                         A_re|         array|
-|A_re_1_address0        |  out|    2|   ap_memory|                                                       A_re_1|         array|
-|A_re_1_ce0             |  out|    1|   ap_memory|                                                       A_re_1|         array|
-|A_re_1_we0             |  out|    1|   ap_memory|                                                       A_re_1|         array|
-|A_re_1_d0              |  out|   32|   ap_memory|                                                       A_re_1|         array|
-|A_re_2_address0        |  out|    2|   ap_memory|                                                       A_re_2|         array|
-|A_re_2_ce0             |  out|    1|   ap_memory|                                                       A_re_2|         array|
-|A_re_2_we0             |  out|    1|   ap_memory|                                                       A_re_2|         array|
-|A_re_2_d0              |  out|   32|   ap_memory|                                                       A_re_2|         array|
-|A_re_3_address0        |  out|    2|   ap_memory|                                                       A_re_3|         array|
-|A_re_3_ce0             |  out|    1|   ap_memory|                                                       A_re_3|         array|
-|A_re_3_we0             |  out|    1|   ap_memory|                                                       A_re_3|         array|
-|A_re_3_d0              |  out|   32|   ap_memory|                                                       A_re_3|         array|
-|A_im_address0          |  out|    2|   ap_memory|                                                         A_im|         array|
-|A_im_ce0               |  out|    1|   ap_memory|                                                         A_im|         array|
-|A_im_we0               |  out|    1|   ap_memory|                                                         A_im|         array|
-|A_im_d0                |  out|   32|   ap_memory|                                                         A_im|         array|
-|A_im_1_address0        |  out|    2|   ap_memory|                                                       A_im_1|         array|
-|A_im_1_ce0             |  out|    1|   ap_memory|                                                       A_im_1|         array|
-|A_im_1_we0             |  out|    1|   ap_memory|                                                       A_im_1|         array|
-|A_im_1_d0              |  out|   32|   ap_memory|                                                       A_im_1|         array|
-|A_im_2_address0        |  out|    2|   ap_memory|                                                       A_im_2|         array|
-|A_im_2_ce0             |  out|    1|   ap_memory|                                                       A_im_2|         array|
-|A_im_2_we0             |  out|    1|   ap_memory|                                                       A_im_2|         array|
-|A_im_2_d0              |  out|   32|   ap_memory|                                                       A_im_2|         array|
-|A_im_3_address0        |  out|    2|   ap_memory|                                                       A_im_3|         array|
-|A_im_3_ce0             |  out|    1|   ap_memory|                                                       A_im_3|         array|
-|A_im_3_we0             |  out|    1|   ap_memory|                                                       A_im_3|         array|
-|A_im_3_d0              |  out|   32|   ap_memory|                                                       A_im_3|         array|
-+-----------------------+-----+-----+------------+-------------------------------------------------------------+--------------+
++-----------------------------------+-----+-----+------------+-------------------------------------------------------------+--------------+
+|             RTL Ports             | Dir | Bits|  Protocol  |                        Source Object                        |    C Type    |
++-----------------------------------+-----+-----+------------+-------------------------------------------------------------+--------------+
+|ap_clk                             |   in|    1|  ap_ctrl_hs|  matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2|  return value|
+|ap_rst                             |   in|    1|  ap_ctrl_hs|  matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2|  return value|
+|ap_start                           |   in|    1|  ap_ctrl_hs|  matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2|  return value|
+|ap_done                            |  out|    1|  ap_ctrl_hs|  matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2|  return value|
+|ap_idle                            |  out|    1|  ap_ctrl_hs|  matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2|  return value|
+|ap_ready                           |  out|    1|  ap_ctrl_hs|  matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2|  return value|
+|matrixInverseAStrm_dout            |   in|   64|     ap_fifo|                                           matrixInverseAStrm|       pointer|
+|matrixInverseAStrm_num_data_valid  |   in|    5|     ap_fifo|                                           matrixInverseAStrm|       pointer|
+|matrixInverseAStrm_fifo_cap        |   in|    5|     ap_fifo|                                           matrixInverseAStrm|       pointer|
+|matrixInverseAStrm_empty_n         |   in|    1|     ap_fifo|                                           matrixInverseAStrm|       pointer|
+|matrixInverseAStrm_read            |  out|    1|     ap_fifo|                                           matrixInverseAStrm|       pointer|
+|A_re_address0                      |  out|    2|   ap_memory|                                                         A_re|         array|
+|A_re_ce0                           |  out|    1|   ap_memory|                                                         A_re|         array|
+|A_re_we0                           |  out|    1|   ap_memory|                                                         A_re|         array|
+|A_re_d0                            |  out|   32|   ap_memory|                                                         A_re|         array|
+|A_re_1_address0                    |  out|    2|   ap_memory|                                                       A_re_1|         array|
+|A_re_1_ce0                         |  out|    1|   ap_memory|                                                       A_re_1|         array|
+|A_re_1_we0                         |  out|    1|   ap_memory|                                                       A_re_1|         array|
+|A_re_1_d0                          |  out|   32|   ap_memory|                                                       A_re_1|         array|
+|A_re_2_address0                    |  out|    2|   ap_memory|                                                       A_re_2|         array|
+|A_re_2_ce0                         |  out|    1|   ap_memory|                                                       A_re_2|         array|
+|A_re_2_we0                         |  out|    1|   ap_memory|                                                       A_re_2|         array|
+|A_re_2_d0                          |  out|   32|   ap_memory|                                                       A_re_2|         array|
+|A_re_3_address0                    |  out|    2|   ap_memory|                                                       A_re_3|         array|
+|A_re_3_ce0                         |  out|    1|   ap_memory|                                                       A_re_3|         array|
+|A_re_3_we0                         |  out|    1|   ap_memory|                                                       A_re_3|         array|
+|A_re_3_d0                          |  out|   32|   ap_memory|                                                       A_re_3|         array|
+|A_im_address0                      |  out|    2|   ap_memory|                                                         A_im|         array|
+|A_im_ce0                           |  out|    1|   ap_memory|                                                         A_im|         array|
+|A_im_we0                           |  out|    1|   ap_memory|                                                         A_im|         array|
+|A_im_d0                            |  out|   32|   ap_memory|                                                         A_im|         array|
+|A_im_1_address0                    |  out|    2|   ap_memory|                                                       A_im_1|         array|
+|A_im_1_ce0                         |  out|    1|   ap_memory|                                                       A_im_1|         array|
+|A_im_1_we0                         |  out|    1|   ap_memory|                                                       A_im_1|         array|
+|A_im_1_d0                          |  out|   32|   ap_memory|                                                       A_im_1|         array|
+|A_im_2_address0                    |  out|    2|   ap_memory|                                                       A_im_2|         array|
+|A_im_2_ce0                         |  out|    1|   ap_memory|                                                       A_im_2|         array|
+|A_im_2_we0                         |  out|    1|   ap_memory|                                                       A_im_2|         array|
+|A_im_2_d0                          |  out|   32|   ap_memory|                                                       A_im_2|         array|
+|A_im_3_address0                    |  out|    2|   ap_memory|                                                       A_im_3|         array|
+|A_im_3_ce0                         |  out|    1|   ap_memory|                                                       A_im_3|         array|
+|A_im_3_we0                         |  out|    1|   ap_memory|                                                       A_im_3|         array|
+|A_im_3_d0                          |  out|   32|   ap_memory|                                                       A_im_3|         array|
++-----------------------------------+-----+-----+------------+-------------------------------------------------------------+--------------+
 
 ============================================================
 + Verbose Summary: Synthesis Manager
@@ -223,7 +225,7 @@ State 1 <SV = 0> <Delay = 1.64>
 ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%c = alloca i32 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:660]   --->   Operation 5 'alloca' 'c' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%r = alloca i32 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:659]   --->   Operation 6 'alloca' 'r' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%indvar_flatten = alloca i32 1"   --->   Operation 7 'alloca' 'indvar_flatten' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixUinStrm, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 8 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseAStrm, void @empty_14, i32 0, i32 0, void @empty_17, i32 0, i32 0, void @empty_17, void @empty_17, void @empty_17, i32 0, i32 0, i32 0, i32 0, void @empty_17, void @empty_17, i32 4294967295, i32 0, i32 0"   --->   Operation 8 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 9 [1/1] (0.42ns)   --->   "%store_ln0 = store i5 0, i5 %indvar_flatten"   --->   Operation 9 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 10 [1/1] (0.42ns)   --->   "%store_ln659 = store i3 0, i3 %r" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:659]   --->   Operation 10 'store' 'store_ln659' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 11 [1/1] (0.42ns)   --->   "%store_ln660 = store i3 0, i3 %c" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:660]   --->   Operation 11 'store' 'store_ln660' <Predicate = true> <Delay = 0.42>
@@ -254,24 +256,24 @@ ST_2 : Operation 32 [1/1] (0.00ns)   --->   "%A_im_1_addr = getelementptr i32 %A
 ST_2 : Operation 33 [1/1] (0.00ns)   --->   "%A_im_2_addr = getelementptr i32 %A_im_2, i64 0, i64 %zext_ln659" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:659]   --->   Operation 33 'getelementptr' 'A_im_2_addr' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 34 [1/1] (0.00ns)   --->   "%A_im_3_addr = getelementptr i32 %A_im_3, i64 0, i64 %zext_ln659" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:659]   --->   Operation 34 'getelementptr' 'A_im_3_addr' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 35 [1/1] (0.00ns)   --->   "%trunc_ln660 = trunc i3 %select_ln659" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:660]   --->   Operation 35 'trunc' 'trunc_ln660' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 36 [1/1] (0.00ns)   --->   "%specpipeline_ln661 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:661]   --->   Operation 36 'specpipeline' 'specpipeline_ln661' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 37 [1/1] (2.04ns)   --->   "%matrixUinStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %matrixUinStrm" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 37 'read' 'matrixUinStrm_read' <Predicate = true> <Delay = 2.04> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
-ST_2 : Operation 38 [1/1] (0.00ns)   --->   "%trunc_ln662 = trunc i64 %matrixUinStrm_read" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 38 'trunc' 'trunc_ln662' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 39 [1/1] (0.00ns)   --->   "%trunc_ln662_2 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %matrixUinStrm_read, i32 32, i32 63" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 39 'partselect' 'trunc_ln662_2' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 36 [1/1] (0.00ns)   --->   "%specpipeline_ln661 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_17" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:661]   --->   Operation 36 'specpipeline' 'specpipeline_ln661' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 37 [1/1] (2.04ns)   --->   "%matrixInverseAStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %matrixInverseAStrm" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 37 'read' 'matrixInverseAStrm_read' <Predicate = true> <Delay = 2.04> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
+ST_2 : Operation 38 [1/1] (0.00ns)   --->   "%trunc_ln662 = trunc i64 %matrixInverseAStrm_read" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 38 'trunc' 'trunc_ln662' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 39 [1/1] (0.00ns)   --->   "%trunc_ln662_2 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %matrixInverseAStrm_read, i32 32, i32 63" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 39 'partselect' 'trunc_ln662_2' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 40 [1/1] (0.00ns)   --->   "%empty = bitcast i32 %trunc_ln662" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 40 'bitcast' 'empty' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 41 [1/1] (0.00ns)   --->   "%empty_69 = bitcast i32 %trunc_ln662_2" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 41 'bitcast' 'empty_69' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 41 [1/1] (0.00ns)   --->   "%empty_56 = bitcast i32 %trunc_ln662_2" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 41 'bitcast' 'empty_56' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 42 [1/1] (0.73ns)   --->   "%switch_ln662 = switch i2 %trunc_ln660, void %arrayidx63.111.case.3, i2 0, void %arrayidx63.111.case.0, i2 1, void %arrayidx63.111.case.1, i2 2, void %arrayidx63.111.case.2" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 42 'switch' 'switch_ln662' <Predicate = true> <Delay = 0.73>
 ST_2 : Operation 43 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty, i2 %A_re_2_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 43 'store' 'store_ln662' <Predicate = (trunc_ln660 == 2)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
-ST_2 : Operation 44 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty_69, i2 %A_im_2_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 44 'store' 'store_ln662' <Predicate = (trunc_ln660 == 2)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_2 : Operation 44 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty_56, i2 %A_im_2_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 44 'store' 'store_ln662' <Predicate = (trunc_ln660 == 2)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
 ST_2 : Operation 45 [1/1] (0.00ns)   --->   "%br_ln662 = br void %arrayidx63.111.exit" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 45 'br' 'br_ln662' <Predicate = (trunc_ln660 == 2)> <Delay = 0.00>
 ST_2 : Operation 46 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty, i2 %A_re_1_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 46 'store' 'store_ln662' <Predicate = (trunc_ln660 == 1)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
-ST_2 : Operation 47 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty_69, i2 %A_im_1_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 47 'store' 'store_ln662' <Predicate = (trunc_ln660 == 1)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_2 : Operation 47 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty_56, i2 %A_im_1_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 47 'store' 'store_ln662' <Predicate = (trunc_ln660 == 1)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
 ST_2 : Operation 48 [1/1] (0.00ns)   --->   "%br_ln662 = br void %arrayidx63.111.exit" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 48 'br' 'br_ln662' <Predicate = (trunc_ln660 == 1)> <Delay = 0.00>
 ST_2 : Operation 49 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty, i2 %A_re_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 49 'store' 'store_ln662' <Predicate = (trunc_ln660 == 0)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
-ST_2 : Operation 50 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty_69, i2 %A_im_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 50 'store' 'store_ln662' <Predicate = (trunc_ln660 == 0)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_2 : Operation 50 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty_56, i2 %A_im_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 50 'store' 'store_ln662' <Predicate = (trunc_ln660 == 0)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
 ST_2 : Operation 51 [1/1] (0.00ns)   --->   "%br_ln662 = br void %arrayidx63.111.exit" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 51 'br' 'br_ln662' <Predicate = (trunc_ln660 == 0)> <Delay = 0.00>
 ST_2 : Operation 52 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty, i2 %A_re_3_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 52 'store' 'store_ln662' <Predicate = (trunc_ln660 == 3)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
-ST_2 : Operation 53 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty_69, i2 %A_im_3_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 53 'store' 'store_ln662' <Predicate = (trunc_ln660 == 3)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_2 : Operation 53 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty_56, i2 %A_im_3_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 53 'store' 'store_ln662' <Predicate = (trunc_ln660 == 3)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
 ST_2 : Operation 54 [1/1] (0.00ns)   --->   "%br_ln662 = br void %arrayidx63.111.exit" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 54 'br' 'br_ln662' <Predicate = (trunc_ln660 == 3)> <Delay = 0.00>
 ST_2 : Operation 55 [1/1] (0.67ns)   --->   "%add_ln660 = add i3 %select_ln659, i3 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:660]   --->   Operation 55 'add' 'add_ln660' <Predicate = true> <Delay = 0.67> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.67> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_2 : Operation 56 [1/1] (0.42ns)   --->   "%store_ln659 = store i3 %select_ln659_1, i3 %r" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:659]   --->   Operation 56 'store' 'store_ln659' <Predicate = true> <Delay = 0.42>
@@ -298,68 +300,68 @@ Port [ A_im]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; exter
 Port [ A_im_1]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=1; pingpong=0; private_global=0; MemPort=[03]; IO mode=ap_memory:ce=0
 Port [ A_im_2]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=1; pingpong=0; private_global=0; MemPort=[03]; IO mode=ap_memory:ce=0
 Port [ A_im_3]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=1; pingpong=0; private_global=0; MemPort=[03]; IO mode=ap_memory:ce=0
-Port [ matrixUinStrm]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+Port [ matrixInverseAStrm]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
 ---------------- STG Properties END ------------------
 
 ---------------- Datapath Model BEGIN ----------------
 
 <LifeTime>
 <method=bitvector/>
-c                     (alloca           ) [ 011]
-r                     (alloca           ) [ 011]
-indvar_flatten        (alloca           ) [ 010]
-specinterface_ln0     (specinterface    ) [ 000]
-store_ln0             (store            ) [ 000]
-store_ln659           (store            ) [ 000]
-store_ln660           (store            ) [ 000]
-br_ln659              (br               ) [ 000]
-indvar_flatten_load   (load             ) [ 000]
-icmp_ln659            (icmp             ) [ 010]
-add_ln659_1           (add              ) [ 000]
-br_ln659              (br               ) [ 000]
-store_ln659           (store            ) [ 000]
-c_load                (load             ) [ 000]
-r_load                (load             ) [ 000]
-add_ln659             (add              ) [ 000]
-specloopname_ln0      (specloopname     ) [ 000]
-speclooptripcount_ln0 (speclooptripcount) [ 000]
-icmp_ln660            (icmp             ) [ 000]
-select_ln659          (select           ) [ 000]
-select_ln659_1        (select           ) [ 000]
-zext_ln659            (zext             ) [ 000]
-A_re_addr             (getelementptr    ) [ 000]
-A_re_1_addr           (getelementptr    ) [ 000]
-A_re_2_addr           (getelementptr    ) [ 000]
-A_re_3_addr           (getelementptr    ) [ 000]
-A_im_addr             (getelementptr    ) [ 000]
-A_im_1_addr           (getelementptr    ) [ 000]
-A_im_2_addr           (getelementptr    ) [ 000]
-A_im_3_addr           (getelementptr    ) [ 000]
-trunc_ln660           (trunc            ) [ 011]
-specpipeline_ln661    (specpipeline     ) [ 000]
-matrixUinStrm_read    (read             ) [ 000]
-trunc_ln662           (trunc            ) [ 000]
-trunc_ln662_2         (partselect       ) [ 000]
-empty                 (bitcast          ) [ 000]
-empty_69              (bitcast          ) [ 000]
-switch_ln662          (switch           ) [ 000]
-store_ln662           (store            ) [ 000]
-store_ln662           (store            ) [ 000]
-br_ln662              (br               ) [ 000]
-store_ln662           (store            ) [ 000]
-store_ln662           (store            ) [ 000]
-br_ln662              (br               ) [ 000]
-store_ln662           (store            ) [ 000]
-store_ln662           (store            ) [ 000]
-br_ln662              (br               ) [ 000]
-store_ln662           (store            ) [ 000]
-store_ln662           (store            ) [ 000]
-br_ln662              (br               ) [ 000]
-add_ln660             (add              ) [ 000]
-store_ln659           (store            ) [ 000]
-store_ln660           (store            ) [ 000]
-br_ln660              (br               ) [ 000]
-ret_ln0               (ret              ) [ 000]
+c                       (alloca           ) [ 011]
+r                       (alloca           ) [ 011]
+indvar_flatten          (alloca           ) [ 010]
+specinterface_ln0       (specinterface    ) [ 000]
+store_ln0               (store            ) [ 000]
+store_ln659             (store            ) [ 000]
+store_ln660             (store            ) [ 000]
+br_ln659                (br               ) [ 000]
+indvar_flatten_load     (load             ) [ 000]
+icmp_ln659              (icmp             ) [ 010]
+add_ln659_1             (add              ) [ 000]
+br_ln659                (br               ) [ 000]
+store_ln659             (store            ) [ 000]
+c_load                  (load             ) [ 000]
+r_load                  (load             ) [ 000]
+add_ln659               (add              ) [ 000]
+specloopname_ln0        (specloopname     ) [ 000]
+speclooptripcount_ln0   (speclooptripcount) [ 000]
+icmp_ln660              (icmp             ) [ 000]
+select_ln659            (select           ) [ 000]
+select_ln659_1          (select           ) [ 000]
+zext_ln659              (zext             ) [ 000]
+A_re_addr               (getelementptr    ) [ 000]
+A_re_1_addr             (getelementptr    ) [ 000]
+A_re_2_addr             (getelementptr    ) [ 000]
+A_re_3_addr             (getelementptr    ) [ 000]
+A_im_addr               (getelementptr    ) [ 000]
+A_im_1_addr             (getelementptr    ) [ 000]
+A_im_2_addr             (getelementptr    ) [ 000]
+A_im_3_addr             (getelementptr    ) [ 000]
+trunc_ln660             (trunc            ) [ 011]
+specpipeline_ln661      (specpipeline     ) [ 000]
+matrixInverseAStrm_read (read             ) [ 000]
+trunc_ln662             (trunc            ) [ 000]
+trunc_ln662_2           (partselect       ) [ 000]
+empty                   (bitcast          ) [ 000]
+empty_56                (bitcast          ) [ 000]
+switch_ln662            (switch           ) [ 000]
+store_ln662             (store            ) [ 000]
+store_ln662             (store            ) [ 000]
+br_ln662                (br               ) [ 000]
+store_ln662             (store            ) [ 000]
+store_ln662             (store            ) [ 000]
+br_ln662                (br               ) [ 000]
+store_ln662             (store            ) [ 000]
+store_ln662             (store            ) [ 000]
+br_ln662                (br               ) [ 000]
+store_ln662             (store            ) [ 000]
+store_ln662             (store            ) [ 000]
+br_ln662                (br               ) [ 000]
+add_ln660               (add              ) [ 000]
+store_ln659             (store            ) [ 000]
+store_ln660             (store            ) [ 000]
+br_ln660                (br               ) [ 000]
+ret_ln0                 (ret              ) [ 000]
 </LifeTime>
 
 <model>
@@ -445,12 +447,12 @@ ret_ln0               (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="16" class="1000" name="matrixUinStrm">
+<comp id="16" class="1000" name="matrixInverseAStrm">
 <pin_list>
 <pin id="17" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="matrixUinStrm"/></StgValue>
+<StgValue><ssdm name="matrixInverseAStrm"/></StgValue>
 </bind>
 </comp>
 
@@ -477,7 +479,7 @@ ret_ln0               (ret              ) [ 000]
 <pin id="23" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_22"/></StgValue>
+<StgValue><ssdm name="empty_14"/></StgValue>
 </bind>
 </comp>
 
@@ -495,7 +497,7 @@ ret_ln0               (ret              ) [ 000]
 <pin id="27" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_15"/></StgValue>
+<StgValue><ssdm name="empty_17"/></StgValue>
 </bind>
 </comp>
 
@@ -712,7 +714,7 @@ ret_ln0               (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="80" class="1004" name="matrixUinStrm_read_read_fu_80">
+<comp id="80" class="1004" name="matrixInverseAStrm_read_read_fu_80">
 <pin_list>
 <pin id="81" dir="0" index="0" bw="64" slack="0"/>
 <pin id="82" dir="0" index="1" bw="64" slack="0"/>
@@ -720,7 +722,7 @@ ret_ln0               (ret              ) [ 000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="matrixUinStrm_read/2 "/>
+<opset="matrixInverseAStrm_read/2 "/>
 </bind>
 </comp>
 
@@ -1145,14 +1147,14 @@ ret_ln0               (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="297" class="1004" name="empty_69_fu_297">
+<comp id="297" class="1004" name="empty_56_fu_297">
 <pin_list>
 <pin id="298" dir="0" index="0" bw="32" slack="0"/>
 <pin id="299" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="bitcast(44) " fcode="bitcast"/>
-<opset="empty_69/2 "/>
+<opset="empty_56/2 "/>
 </bind>
 </comp>
 
@@ -1416,9 +1418,9 @@ ret_ln0               (ret              ) [ 000]
 	Port: A_im_1 | {2 }
 	Port: A_im_2 | {2 }
 	Port: A_im_3 | {2 }
-	Port: matrixUinStrm | {}
+	Port: matrixInverseAStrm | {}
  - Input state : 
-	Port: matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2 : matrixUinStrm | {2 }
+	Port: matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2 : matrixInverseAStrm | {2 }
   - Chain level:
 	State 1
 		store_ln0 : 1
@@ -1445,7 +1447,7 @@ ret_ln0               (ret              ) [ 000]
 		A_im_3_addr : 4
 		trunc_ln660 : 3
 		empty : 1
-		empty_69 : 1
+		empty_56 : 1
 		switch_ln662 : 4
 		store_ln662 : 5
 		store_ln662 : 5
@@ -1465,30 +1467,30 @@ ret_ln0               (ret              ) [ 000]
 ============================================================
 
 * Functional unit list:
-|----------|-------------------------------|---------|---------|
-| Operation|        Functional Unit        |    FF   |   LUT   |
-|----------|-------------------------------|---------|---------|
-|          |       add_ln659_1_fu_214      |    0    |    12   |
-|    add   |        add_ln659_fu_231       |    0    |    10   |
-|          |        add_ln660_fu_305       |    0    |    10   |
-|----------|-------------------------------|---------|---------|
-|   icmp   |       icmp_ln659_fu_208       |    0    |    12   |
-|          |       icmp_ln660_fu_237       |    0    |    10   |
-|----------|-------------------------------|---------|---------|
-|  select  |      select_ln659_fu_243      |    0    |    3    |
-|          |     select_ln659_1_fu_251     |    0    |    3    |
-|----------|-------------------------------|---------|---------|
-|   read   | matrixUinStrm_read_read_fu_80 |    0    |    0    |
-|----------|-------------------------------|---------|---------|
-|   zext   |       zext_ln659_fu_259       |    0    |    0    |
-|----------|-------------------------------|---------|---------|
-|   trunc  |       trunc_ln660_fu_271      |    0    |    0    |
-|          |       trunc_ln662_fu_275      |    0    |    0    |
-|----------|-------------------------------|---------|---------|
-|partselect|      trunc_ln662_2_fu_279     |    0    |    0    |
-|----------|-------------------------------|---------|---------|
-|   Total  |                               |    0    |    60   |
-|----------|-------------------------------|---------|---------|
+|----------|------------------------------------|---------|---------|
+| Operation|           Functional Unit          |    FF   |   LUT   |
+|----------|------------------------------------|---------|---------|
+|          |         add_ln659_1_fu_214         |    0    |    12   |
+|    add   |          add_ln659_fu_231          |    0    |    10   |
+|          |          add_ln660_fu_305          |    0    |    10   |
+|----------|------------------------------------|---------|---------|
+|   icmp   |          icmp_ln659_fu_208         |    0    |    12   |
+|          |          icmp_ln660_fu_237         |    0    |    10   |
+|----------|------------------------------------|---------|---------|
+|  select  |         select_ln659_fu_243        |    0    |    3    |
+|          |        select_ln659_1_fu_251       |    0    |    3    |
+|----------|------------------------------------|---------|---------|
+|   read   | matrixInverseAStrm_read_read_fu_80 |    0    |    0    |
+|----------|------------------------------------|---------|---------|
+|   zext   |          zext_ln659_fu_259         |    0    |    0    |
+|----------|------------------------------------|---------|---------|
+|   trunc  |         trunc_ln660_fu_271         |    0    |    0    |
+|          |         trunc_ln662_fu_275         |    0    |    0    |
+|----------|------------------------------------|---------|---------|
+|partselect|        trunc_ln662_2_fu_279        |    0    |    0    |
+|----------|------------------------------------|---------|---------|
+|   Total  |                                    |    0    |    60   |
+|----------|------------------------------------|---------|---------|
 
 Memories:
 N/A

@@ -5,11 +5,6 @@ if {${::AESL::PGuard_rtl_comp_handler}} {
 }
 
 
-if {${::AESL::PGuard_rtl_comp_handler}} {
-	::AP::rtl_comp_handler top_matrixMultiply_C_re_RAM_AUTO_1R1W BINDTYPE {storage} TYPE {ram} IMPL {auto} LATENCY 2 ALLOW_PRAGMA 1
-}
-
-
 # clear list
 if {${::AESL::PGuard_autoexp_gen}} {
     cg_default_interface_gen_dc_begin
@@ -20,45 +15,45 @@ if {${::AESL::PGuard_autoexp_gen}} {
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 422 \
-    name matrixRStrm \
+    id 191 \
+    name matrixInverseRStrm \
     type fifo \
     dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_matrixRStrm \
+    corename dc_matrixInverseRStrm \
     op interface \
-    ports { matrixRStrm_dout { I 64 vector } matrixRStrm_num_data_valid { I 5 vector } matrixRStrm_fifo_cap { I 5 vector } matrixRStrm_empty_n { I 1 bit } matrixRStrm_read { O 1 bit } } \
+    ports { matrixInverseRStrm_dout { I 64 vector } matrixInverseRStrm_num_data_valid { I 5 vector } matrixInverseRStrm_fifo_cap { I 5 vector } matrixInverseRStrm_empty_n { I 1 bit } matrixInverseRStrm_read { O 1 bit } } \
 } "
 }
 
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 423 \
-    name matrixQStrm2 \
+    id 192 \
+    name matrixQStrm \
     type fifo \
     dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_matrixQStrm2 \
+    corename dc_matrixQStrm \
     op interface \
-    ports { matrixQStrm2_dout { I 64 vector } matrixQStrm2_num_data_valid { I 5 vector } matrixQStrm2_fifo_cap { I 5 vector } matrixQStrm2_empty_n { I 1 bit } matrixQStrm2_read { O 1 bit } } \
+    ports { matrixQStrm_dout { I 64 vector } matrixQStrm_num_data_valid { I 5 vector } matrixQStrm_fifo_cap { I 5 vector } matrixQStrm_empty_n { I 1 bit } matrixQStrm_read { O 1 bit } } \
 } "
 }
 
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 424 \
-    name matrixToutStrm \
+    id 193 \
+    name matrixInverseAStrm \
     type fifo \
     dir O \
     reset_level 1 \
     sync_rst true \
-    corename dc_matrixToutStrm \
+    corename dc_matrixInverseAStrm \
     op interface \
-    ports { matrixToutStrm_din { O 64 vector } matrixToutStrm_full_n { I 1 bit } matrixToutStrm_write { O 1 bit } } \
+    ports { matrixInverseAStrm_din { O 64 vector } matrixInverseAStrm_num_data_valid { I 5 vector } matrixInverseAStrm_fifo_cap { I 5 vector } matrixInverseAStrm_full_n { I 1 bit } matrixInverseAStrm_write { O 1 bit } } \
 } "
 }
 

@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4'" level="0">
-<item name = "Date">Wed Jul  2 16:12:51 2025
+<item name = "Date">Mon Jul  7 11:53:05 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">40.00 ns, 2.721 ns, 10.80 ns</column>
+<column name="ap_clk">40.00 ns, 2.313 ns, 10.80 ns</column>
 </table>
 </item>
 </section>
@@ -96,8 +96,8 @@
 <column name="ap_sig_allocacmp_indvar_flatten6_load">9, 2, 5, 10</column>
 <column name="c_fu_68">9, 2, 3, 6</column>
 <column name="indvar_flatten6_fu_76">9, 2, 5, 10</column>
-<column name="matrixQStrm3_blk_n">9, 2, 1, 2</column>
-<column name="r_4_fu_72">9, 2, 3, 6</column>
+<column name="matrixBStrm_blk_n">9, 2, 1, 2</column>
+<column name="r_2_fu_72">9, 2, 3, 6</column>
 </table>
 </item>
 <item name = "Register"><table name="" hasTotal="1">
@@ -107,7 +107,7 @@
 <column name="ap_enable_reg_pp0_iter1">1, 0, 1, 0</column>
 <column name="c_fu_68">3, 0, 3, 0</column>
 <column name="indvar_flatten6_fu_76">5, 0, 5, 0</column>
-<column name="r_4_fu_72">3, 0, 3, 0</column>
+<column name="r_2_fu_72">3, 0, 3, 0</column>
 </table>
 </item>
 </section>
@@ -123,11 +123,9 @@
 <column name="ap_done">out, 1, ap_ctrl_hs, matrixMultiply.1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4, return value</column>
 <column name="ap_idle">out, 1, ap_ctrl_hs, matrixMultiply.1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4, return value</column>
 <column name="ap_ready">out, 1, ap_ctrl_hs, matrixMultiply.1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4, return value</column>
-<column name="matrixQStrm3_dout">in, 64, ap_fifo, matrixQStrm3, pointer</column>
-<column name="matrixQStrm3_num_data_valid">in, 5, ap_fifo, matrixQStrm3, pointer</column>
-<column name="matrixQStrm3_fifo_cap">in, 5, ap_fifo, matrixQStrm3, pointer</column>
-<column name="matrixQStrm3_empty_n">in, 1, ap_fifo, matrixQStrm3, pointer</column>
-<column name="matrixQStrm3_read">out, 1, ap_fifo, matrixQStrm3, pointer</column>
+<column name="matrixBStrm_dout">in, 64, ap_fifo, matrixBStrm, pointer</column>
+<column name="matrixBStrm_empty_n">in, 1, ap_fifo, matrixBStrm, pointer</column>
+<column name="matrixBStrm_read">out, 1, ap_fifo, matrixBStrm, pointer</column>
 <column name="B_im_3_address0">out, 2, ap_memory, B_im_3, array</column>
 <column name="B_im_3_ce0">out, 1, ap_memory, B_im_3, array</column>
 <column name="B_im_3_we0">out, 1, ap_memory, B_im_3, array</column>

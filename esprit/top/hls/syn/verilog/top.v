@@ -6,7 +6,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=40.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=27.701000,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=27696,HLS_SYN_LUT=26121,HLS_VERSION=2024_1}" *)
+(* CORE_GENERATION_INFO="top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=40.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=27.701000,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=21140,HLS_SYN_LUT=19095,HLS_VERSION=2024_1}" *)
 
 module top (
         s_axi_control_AWVALID,
@@ -29,15 +29,15 @@ module top (
         ap_clk,
         ap_rst_n,
         interrupt,
-        vectorXStrm_dout,
-        vectorXStrm_empty_n,
-        vectorXStrm_read,
-        vectorEigvalsStrm_din,
-        vectorEigvalsStrm_full_n,
-        vectorEigvalsStrm_write,
-        matrixEigvecsStrm_din,
-        matrixEigvecsStrm_full_n,
-        matrixEigvecsStrm_write
+        matrixXStrm_din,
+        matrixXStrm_full_n,
+        matrixXStrm_write,
+        matrixAStrm_dout,
+        matrixAStrm_empty_n,
+        matrixAStrm_read,
+        matrixBStrm_dout,
+        matrixBStrm_empty_n,
+        matrixBStrm_read
 );
 
 parameter    C_S_AXI_CONTROL_DATA_WIDTH = 32;
@@ -67,15 +67,15 @@ output  [1:0] s_axi_control_BRESP;
 input   ap_clk;
 input   ap_rst_n;
 output   interrupt;
-input  [63:0] vectorXStrm_dout;
-input   vectorXStrm_empty_n;
-output   vectorXStrm_read;
-output  [63:0] vectorEigvalsStrm_din;
-input   vectorEigvalsStrm_full_n;
-output   vectorEigvalsStrm_write;
-output  [63:0] matrixEigvecsStrm_din;
-input   matrixEigvecsStrm_full_n;
-output   matrixEigvecsStrm_write;
+output  [63:0] matrixXStrm_din;
+input   matrixXStrm_full_n;
+output   matrixXStrm_write;
+input  [63:0] matrixAStrm_dout;
+input   matrixAStrm_empty_n;
+output   matrixAStrm_read;
+input  [63:0] matrixBStrm_dout;
+input   matrixBStrm_empty_n;
+output   matrixBStrm_read;
 
 reg    ap_rst_int;
 wire    ap_rst_sw;
@@ -86,35 +86,15 @@ wire    ap_start;
 wire    ap_ready;
 wire    ap_done;
 wire    ap_idle;
-wire    welford_covariance_4_U0_ap_start;
-wire    welford_covariance_4_U0_ap_done;
-wire    welford_covariance_4_U0_ap_continue;
-wire    welford_covariance_4_U0_ap_idle;
-wire    welford_covariance_4_U0_ap_ready;
-wire    welford_covariance_4_U0_start_out;
-wire    welford_covariance_4_U0_start_write;
-wire    welford_covariance_4_U0_vectorXStrm_read;
-wire   [63:0] welford_covariance_4_U0_matrixRStrm_din;
-wire    welford_covariance_4_U0_matrixRStrm_write;
-wire    qr_iteration_4_U0_ap_start;
-wire    qr_iteration_4_U0_ap_done;
-wire    qr_iteration_4_U0_ap_continue;
-wire    qr_iteration_4_U0_ap_idle;
-wire    qr_iteration_4_U0_ap_ready;
-wire    qr_iteration_4_U0_matrixRStrm_read;
-wire   [63:0] qr_iteration_4_U0_vectorEigvalsStrm_din;
-wire    qr_iteration_4_U0_vectorEigvalsStrm_write;
-wire   [63:0] qr_iteration_4_U0_matrixEigvecsStrm_din;
-wire    qr_iteration_4_U0_matrixEigvecsStrm_write;
-wire    matrixRStrm_full_n;
-wire   [63:0] matrixRStrm_dout;
-wire   [4:0] matrixRStrm_num_data_valid;
-wire   [4:0] matrixRStrm_fifo_cap;
-wire    matrixRStrm_empty_n;
-wire   [0:0] start_for_qr_iteration_4_U0_din;
-wire    start_for_qr_iteration_4_U0_full_n;
-wire   [0:0] start_for_qr_iteration_4_U0_dout;
-wire    start_for_qr_iteration_4_U0_empty_n;
+wire    least_squares_4_U0_matrixAStrm_read;
+wire    least_squares_4_U0_matrixBStrm_read;
+wire   [63:0] least_squares_4_U0_matrixXStrm_din;
+wire    least_squares_4_U0_matrixXStrm_write;
+wire    least_squares_4_U0_ap_start;
+wire    least_squares_4_U0_ap_done;
+wire    least_squares_4_U0_ap_ready;
+wire    least_squares_4_U0_ap_idle;
+wire    least_squares_4_U0_ap_continue;
 
 top_control_s_axi #(
     .C_S_AXI_ADDR_WIDTH( C_S_AXI_CONTROL_ADDR_WIDTH ),
@@ -150,81 +130,30 @@ control_s_axi_U(
     .ap_idle(ap_idle)
 );
 
-top_welford_covariance_4_s welford_covariance_4_U0(
+top_least_squares_4_s least_squares_4_U0(
+    .matrixAStrm_dout(matrixAStrm_dout),
+    .matrixAStrm_empty_n(matrixAStrm_empty_n),
+    .matrixAStrm_read(least_squares_4_U0_matrixAStrm_read),
+    .matrixBStrm_dout(matrixBStrm_dout),
+    .matrixBStrm_empty_n(matrixBStrm_empty_n),
+    .matrixBStrm_read(least_squares_4_U0_matrixBStrm_read),
+    .matrixXStrm_din(least_squares_4_U0_matrixXStrm_din),
+    .matrixXStrm_full_n(matrixXStrm_full_n),
+    .matrixXStrm_write(least_squares_4_U0_matrixXStrm_write),
     .ap_clk(ap_clk),
     .ap_rst(ap_rst_int),
-    .ap_start(welford_covariance_4_U0_ap_start),
-    .start_full_n(start_for_qr_iteration_4_U0_full_n),
-    .ap_done(welford_covariance_4_U0_ap_done),
-    .ap_continue(welford_covariance_4_U0_ap_continue),
-    .ap_idle(welford_covariance_4_U0_ap_idle),
-    .ap_ready(welford_covariance_4_U0_ap_ready),
-    .start_out(welford_covariance_4_U0_start_out),
-    .start_write(welford_covariance_4_U0_start_write),
-    .vectorXStrm_dout(vectorXStrm_dout),
-    .vectorXStrm_empty_n(vectorXStrm_empty_n),
-    .vectorXStrm_read(welford_covariance_4_U0_vectorXStrm_read),
-    .matrixRStrm_din(welford_covariance_4_U0_matrixRStrm_din),
-    .matrixRStrm_num_data_valid(matrixRStrm_num_data_valid),
-    .matrixRStrm_fifo_cap(matrixRStrm_fifo_cap),
-    .matrixRStrm_full_n(matrixRStrm_full_n),
-    .matrixRStrm_write(welford_covariance_4_U0_matrixRStrm_write)
+    .ap_start(least_squares_4_U0_ap_start),
+    .ap_done(least_squares_4_U0_ap_done),
+    .ap_ready(least_squares_4_U0_ap_ready),
+    .ap_idle(least_squares_4_U0_ap_idle),
+    .ap_continue(least_squares_4_U0_ap_continue)
 );
 
-top_qr_iteration_4_s qr_iteration_4_U0(
-    .ap_clk(ap_clk),
-    .ap_rst(ap_rst_int),
-    .ap_start(qr_iteration_4_U0_ap_start),
-    .ap_done(qr_iteration_4_U0_ap_done),
-    .ap_continue(qr_iteration_4_U0_ap_continue),
-    .ap_idle(qr_iteration_4_U0_ap_idle),
-    .ap_ready(qr_iteration_4_U0_ap_ready),
-    .matrixRStrm_dout(matrixRStrm_dout),
-    .matrixRStrm_num_data_valid(matrixRStrm_num_data_valid),
-    .matrixRStrm_fifo_cap(matrixRStrm_fifo_cap),
-    .matrixRStrm_empty_n(matrixRStrm_empty_n),
-    .matrixRStrm_read(qr_iteration_4_U0_matrixRStrm_read),
-    .vectorEigvalsStrm_din(qr_iteration_4_U0_vectorEigvalsStrm_din),
-    .vectorEigvalsStrm_full_n(vectorEigvalsStrm_full_n),
-    .vectorEigvalsStrm_write(qr_iteration_4_U0_vectorEigvalsStrm_write),
-    .matrixEigvecsStrm_din(qr_iteration_4_U0_matrixEigvecsStrm_din),
-    .matrixEigvecsStrm_full_n(matrixEigvecsStrm_full_n),
-    .matrixEigvecsStrm_write(qr_iteration_4_U0_matrixEigvecsStrm_write)
-);
+assign ap_done = least_squares_4_U0_ap_done;
 
-top_fifo_w64_d16_S_x0 matrixRStrm_U(
-    .clk(ap_clk),
-    .reset(ap_rst_int),
-    .if_read_ce(1'b1),
-    .if_write_ce(1'b1),
-    .if_din(welford_covariance_4_U0_matrixRStrm_din),
-    .if_full_n(matrixRStrm_full_n),
-    .if_write(welford_covariance_4_U0_matrixRStrm_write),
-    .if_dout(matrixRStrm_dout),
-    .if_num_data_valid(matrixRStrm_num_data_valid),
-    .if_fifo_cap(matrixRStrm_fifo_cap),
-    .if_empty_n(matrixRStrm_empty_n),
-    .if_read(qr_iteration_4_U0_matrixRStrm_read)
-);
+assign ap_idle = least_squares_4_U0_ap_idle;
 
-top_start_for_qr_iteration_4_U0 start_for_qr_iteration_4_U0_U(
-    .clk(ap_clk),
-    .reset(ap_rst_int),
-    .if_read_ce(1'b1),
-    .if_write_ce(1'b1),
-    .if_din(start_for_qr_iteration_4_U0_din),
-    .if_full_n(start_for_qr_iteration_4_U0_full_n),
-    .if_write(welford_covariance_4_U0_start_write),
-    .if_dout(start_for_qr_iteration_4_U0_dout),
-    .if_empty_n(start_for_qr_iteration_4_U0_empty_n),
-    .if_read(qr_iteration_4_U0_ap_ready)
-);
-
-assign ap_done = qr_iteration_4_U0_ap_done;
-
-assign ap_idle = (welford_covariance_4_U0_ap_idle & qr_iteration_4_U0_ap_idle);
-
-assign ap_ready = welford_covariance_4_U0_ap_ready;
+assign ap_ready = least_squares_4_U0_ap_ready;
 
 always @ (*) begin
     ap_rst_int = (~ap_rst_n | ap_rst_sw);
@@ -232,24 +161,16 @@ end
 
 assign ap_rst_n_inv = ap_rst_int;
 
-assign matrixEigvecsStrm_din = qr_iteration_4_U0_matrixEigvecsStrm_din;
+assign least_squares_4_U0_ap_continue = 1'b1;
 
-assign matrixEigvecsStrm_write = qr_iteration_4_U0_matrixEigvecsStrm_write;
+assign least_squares_4_U0_ap_start = ap_start;
 
-assign qr_iteration_4_U0_ap_continue = 1'b1;
+assign matrixAStrm_read = least_squares_4_U0_matrixAStrm_read;
 
-assign qr_iteration_4_U0_ap_start = start_for_qr_iteration_4_U0_empty_n;
+assign matrixBStrm_read = least_squares_4_U0_matrixBStrm_read;
 
-assign start_for_qr_iteration_4_U0_din = 1'b1;
+assign matrixXStrm_din = least_squares_4_U0_matrixXStrm_din;
 
-assign vectorEigvalsStrm_din = qr_iteration_4_U0_vectorEigvalsStrm_din;
-
-assign vectorEigvalsStrm_write = qr_iteration_4_U0_vectorEigvalsStrm_write;
-
-assign vectorXStrm_read = welford_covariance_4_U0_vectorXStrm_read;
-
-assign welford_covariance_4_U0_ap_continue = 1'b1;
-
-assign welford_covariance_4_U0_ap_start = ap_start;
+assign matrixXStrm_write = least_squares_4_U0_matrixXStrm_write;
 
 endmodule //top

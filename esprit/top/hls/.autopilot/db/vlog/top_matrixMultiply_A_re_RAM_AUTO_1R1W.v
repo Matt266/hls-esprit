@@ -13,8 +13,8 @@ module top_matrixMultiply_A_re_RAM_AUTO_1R1W (
     reset, clk);
 
 parameter DataWidth = 32;
-parameter AddressWidth = 2;
-parameter AddressRange = 4;
+parameter AddressWidth = 4;
+parameter AddressRange = 16;
  
 input[AddressWidth-1:0] address0;
 input ce0;

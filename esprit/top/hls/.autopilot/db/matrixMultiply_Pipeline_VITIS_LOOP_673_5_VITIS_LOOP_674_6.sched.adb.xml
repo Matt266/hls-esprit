@@ -25,10 +25,10 @@
 
 <Node id="4" bw="3" op_0_bw="32">
 <![CDATA[
-newFuncRoot:0 %c_4 = alloca i32 1
+newFuncRoot:0 %c = alloca i32 1
 
 ]]></Node>
-<StgValue><ssdm name="c_4"/></StgValue>
+<StgValue><ssdm name="c"/></StgValue>
 </operation>
 
 <operation id="6" st_id="1" stage="1" lat="1">
@@ -70,7 +70,7 @@ newFuncRoot:2 %indvar_flatten13 = alloca i32 1
 
 <Node id="7" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixToutStrm, void @empty_22, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
+newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseAStrm, void @empty_14, i32 0, i32 0, void @empty_17, i32 0, i32 0, void @empty_17, void @empty_17, void @empty_17, i32 0, i32 0, i32 0, i32 0, void @empty_17, void @empty_17, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -115,7 +115,7 @@ newFuncRoot:5 %store_ln673 = store i3 0, i3 %r_3
 
 <Node id="10" bw="0" op_0_bw="3" op_1_bw="3">
 <![CDATA[
-newFuncRoot:6 %store_ln674 = store i3 0, i3 %c_4
+newFuncRoot:6 %store_ln674 = store i3 0, i3 %c
 
 ]]></Node>
 <StgValue><ssdm name="store_ln674"/></StgValue>
@@ -206,10 +206,10 @@ for.inc46:3 %br_ln673 = br i1 %icmp_ln673, void %for.inc49, void %for.end51.exit
 
 <Node id="18" bw="3" op_0_bw="3" op_1_bw="0">
 <![CDATA[
-for.inc49:0 %c_4_load = load i3 %c_4
+for.inc49:0 %c_load = load i3 %c
 
 ]]></Node>
-<StgValue><ssdm name="c_4_load"/></StgValue>
+<StgValue><ssdm name="c_load"/></StgValue>
 </operation>
 
 <operation id="18" st_id="1" stage="1" lat="1">
@@ -254,7 +254,7 @@ for.inc49:2 %add_ln673 = add i3 %r_3_load, i3 1
 
 <Node id="23" bw="1" op_0_bw="3" op_1_bw="3">
 <![CDATA[
-for.inc49:5 %icmp_ln674 = icmp_eq  i3 %c_4_load, i3 4
+for.inc49:5 %icmp_ln674 = icmp_eq  i3 %c_load, i3 4
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln674"/></StgValue>
@@ -270,7 +270,7 @@ for.inc49:5 %icmp_ln674 = icmp_eq  i3 %c_4_load, i3 4
 
 <Node id="24" bw="3" op_0_bw="1" op_1_bw="3" op_2_bw="3">
 <![CDATA[
-for.inc49:6 %select_ln673 = select i1 %icmp_ln674, i3 0, i3 %c_4_load
+for.inc49:6 %select_ln673 = select i1 %icmp_ln674, i3 0, i3 %c_load
 
 ]]></Node>
 <StgValue><ssdm name="select_ln673"/></StgValue>
@@ -318,10 +318,10 @@ for.inc49:8 %trunc_ln676 = trunc i3 %select_ln673_1
 
 <Node id="27" bw="4" op_0_bw="4" op_1_bw="2" op_2_bw="2">
 <![CDATA[
-for.inc49:9 %tmp = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %trunc_ln676, i2 0
+for.inc49:9 %tmp_s = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %trunc_ln676, i2 0
 
 ]]></Node>
-<StgValue><ssdm name="tmp"/></StgValue>
+<StgValue><ssdm name="tmp_s"/></StgValue>
 </operation>
 
 <operation id="25" st_id="1" stage="1" lat="1">
@@ -350,7 +350,7 @@ for.inc49:10 %zext_ln676 = zext i3 %select_ln673
 
 <Node id="29" bw="4" op_0_bw="4" op_1_bw="4">
 <![CDATA[
-for.inc49:11 %add_ln676 = add i4 %tmp, i4 %zext_ln676
+for.inc49:11 %add_ln676 = add i4 %tmp_s, i4 %zext_ln676
 
 ]]></Node>
 <StgValue><ssdm name="add_ln676"/></StgValue>
@@ -494,7 +494,7 @@ for.inc49:24 %store_ln673 = store i3 %select_ln673_1, i3 %r_3
 
 <Node id="43" bw="0" op_0_bw="3" op_1_bw="3" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-for.inc49:25 %store_ln674 = store i3 %add_ln674, i3 %c_4
+for.inc49:25 %store_ln674 = store i3 %add_ln674, i3 %c
 
 ]]></Node>
 <StgValue><ssdm name="store_ln674"/></StgValue>
@@ -558,7 +558,7 @@ for.inc49:4 %speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTr
 
 <Node id="33" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc49:15 %specpipeline_ln675 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15
+for.inc49:15 %specpipeline_ln675 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_17
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln675"/></StgValue>
@@ -648,7 +648,7 @@ for.inc49:20 %p_0 = bitconcatenate i64 @_ssdm_op_BitConcatenate.i64.i32.i32, i32
 
 <Node id="39" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64">
 <![CDATA[
-for.inc49:21 %write_ln676 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixToutStrm, i64 %p_0
+for.inc49:21 %write_ln676 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixInverseAStrm, i64 %p_0
 
 ]]></Node>
 <StgValue><ssdm name="write_ln676"/></StgValue>

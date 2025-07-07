@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'matrixMultiply_1'" level="0">
-<item name = "Date">Wed Jul  2 16:12:52 2025
+<item name = "Date">Mon Jul  7 11:53:07 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -77,22 +77,22 @@
 </item>
 <item name = "Memory"><table name="" hasTotal="1">
 <keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
-<column name="A_re_U">matrixMultiply_1_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="A_re_1_U">matrixMultiply_1_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="A_re_2_U">matrixMultiply_1_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="A_re_3_U">matrixMultiply_1_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="A_im_U">matrixMultiply_1_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="A_im_1_U">matrixMultiply_1_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="A_im_2_U">matrixMultiply_1_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="A_im_3_U">matrixMultiply_1_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="B_re_U">matrixMultiply_1_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="B_re_1_U">matrixMultiply_1_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="B_re_2_U">matrixMultiply_1_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="B_re_3_U">matrixMultiply_1_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="B_im_U">matrixMultiply_1_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="B_im_1_U">matrixMultiply_1_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="B_im_2_U">matrixMultiply_1_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
-<column name="B_im_3_U">matrixMultiply_1_A_re_RAM_AUTO_1R1W, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="A_re_U">backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="A_re_1_U">backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="A_re_2_U">backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="A_re_3_U">backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="A_im_U">backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="A_im_1_U">backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="A_im_2_U">backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="A_im_3_U">backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="B_re_U">backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="B_re_1_U">backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="B_re_2_U">backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="B_re_3_U">backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="B_im_U">backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="B_im_1_U">backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="B_im_2_U">backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg, 0, 32, 2, 0, 4, 32, 1, 128</column>
+<column name="B_im_3_U">backSubstituteAlt_4_backSubstituteTraits_x_complex_float_x_complex_float_s_dincg, 0, 32, 2, 0, 4, 32, 1, 128</column>
 <column name="C_re_U">matrixMultiply_1_C_re_RAM_AUTO_1R1W, 0, 32, 8, 0, 16, 32, 1, 512</column>
 <column name="C_im_U">matrixMultiply_1_C_re_RAM_AUTO_1R1W, 0, 32, 8, 0, 16, 32, 1, 512</column>
 </table>
@@ -164,9 +164,9 @@
 <column name="C_re_we0">9, 2, 1, 2</column>
 <column name="ap_NS_fsm">54, 10, 1, 10</column>
 <column name="ap_done">9, 2, 1, 2</column>
-<column name="matrixQStrm3_read">9, 2, 1, 2</column>
-<column name="matrixUinStrm_read">9, 2, 1, 2</column>
-<column name="matrixUoutStrm_write">9, 2, 1, 2</column>
+<column name="matrixBStrm_read">9, 2, 1, 2</column>
+<column name="matrixInverseAStrm_read">9, 2, 1, 2</column>
+<column name="matrixXStrm_write">9, 2, 1, 2</column>
 </table>
 </item>
 <item name = "Register"><table name="" hasTotal="1">
@@ -193,17 +193,17 @@
 <column name="ap_continue">in, 1, ap_ctrl_hs, matrixMultiply.1, return value</column>
 <column name="ap_idle">out, 1, ap_ctrl_hs, matrixMultiply.1, return value</column>
 <column name="ap_ready">out, 1, ap_ctrl_hs, matrixMultiply.1, return value</column>
-<column name="matrixUinStrm_dout">in, 64, ap_fifo, matrixUinStrm, pointer</column>
-<column name="matrixUinStrm_empty_n">in, 1, ap_fifo, matrixUinStrm, pointer</column>
-<column name="matrixUinStrm_read">out, 1, ap_fifo, matrixUinStrm, pointer</column>
-<column name="matrixQStrm3_dout">in, 64, ap_fifo, matrixQStrm3, pointer</column>
-<column name="matrixQStrm3_num_data_valid">in, 5, ap_fifo, matrixQStrm3, pointer</column>
-<column name="matrixQStrm3_fifo_cap">in, 5, ap_fifo, matrixQStrm3, pointer</column>
-<column name="matrixQStrm3_empty_n">in, 1, ap_fifo, matrixQStrm3, pointer</column>
-<column name="matrixQStrm3_read">out, 1, ap_fifo, matrixQStrm3, pointer</column>
-<column name="matrixUoutStrm_din">out, 64, ap_fifo, matrixUoutStrm, pointer</column>
-<column name="matrixUoutStrm_full_n">in, 1, ap_fifo, matrixUoutStrm, pointer</column>
-<column name="matrixUoutStrm_write">out, 1, ap_fifo, matrixUoutStrm, pointer</column>
+<column name="matrixInverseAStrm_dout">in, 64, ap_fifo, matrixInverseAStrm, pointer</column>
+<column name="matrixInverseAStrm_num_data_valid">in, 5, ap_fifo, matrixInverseAStrm, pointer</column>
+<column name="matrixInverseAStrm_fifo_cap">in, 5, ap_fifo, matrixInverseAStrm, pointer</column>
+<column name="matrixInverseAStrm_empty_n">in, 1, ap_fifo, matrixInverseAStrm, pointer</column>
+<column name="matrixInverseAStrm_read">out, 1, ap_fifo, matrixInverseAStrm, pointer</column>
+<column name="matrixBStrm_dout">in, 64, ap_fifo, matrixBStrm, pointer</column>
+<column name="matrixBStrm_empty_n">in, 1, ap_fifo, matrixBStrm, pointer</column>
+<column name="matrixBStrm_read">out, 1, ap_fifo, matrixBStrm, pointer</column>
+<column name="matrixXStrm_din">out, 64, ap_fifo, matrixXStrm, pointer</column>
+<column name="matrixXStrm_full_n">in, 1, ap_fifo, matrixXStrm, pointer</column>
+<column name="matrixXStrm_write">out, 1, ap_fifo, matrixXStrm, pointer</column>
 </table>
 </item>
 </section>
