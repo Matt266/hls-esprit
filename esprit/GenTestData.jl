@@ -210,3 +210,63 @@ open(joinpath(@__DIR__,"test_ls_data.hpp"), "w") do file
 end
 
 end
+
+if  "--doa" in ARGS || "--all" in ARGS
+#########################################################
+#   Generate Test Data for DoA retrieval from phasors   #
+#########################################################
+function generate_doa_test_vector(angles, Δ, f, c, range)
+    max = maximum(range)
+    min = minimum(range)
+
+    amplitudes = rand(min:max, length(angles))
+
+    k = 2π*f/c
+    ψ = sind.(angles)*k*Δ
+    Φ = amplitudes.*exp.(1im*ψ)
+    return Φ
+end
+
+N = 10
+angles = rand(-90:90, N)
+Δ = 0.04
+f = 3750000000.0
+c0 = 299792458.0
+
+Φ = generate_doa_test_vector(angles, Δ, f, c0, 0.7:0.1:1.3)
+# calculate the directions of arrival (DoAs) from Φ
+k = (2π*f)/c0
+# for displacement along y-axis:
+angles_est = rad2deg.(asin.(angle.(Φ)/(k*norm(Δ))))
+
+fmt = 
+raw"#ifndef __TEST_DOA_RETRIEVAL_DATA_HPP__
+#define __TEST_DOA_RETRIEVAL_DATA_HPP__
+
+constexpr int N = {:d};
+constexpr float Delta = {:f};
+constexpr float frequency = {:f};
+constexpr float c0 = {:f};
+
+// for reference
+constexpr float angles[N] = {:s};
+
+// for actual comparison
+constexpr float angles_est[N] = {:s};
+
+#endif //__TEST_DOA_RETRIEVAL_DATA_HPP__"
+
+content = format(fmt,
+    N,
+    Δ,
+    f,
+    c0,
+    wrap_long_line(format_cpp_array(angles)),
+    wrap_long_line(format_cpp_array(angles_est)),
+)
+
+open(joinpath(@__DIR__,"test_doa_retrieval_data.hpp"), "w") do file
+    write(file, content)
+end
+
+end
