@@ -1,6 +1,7 @@
 {
   "workspaceRoot": "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit",
   "mapping": {
+    "esprit\\test_ls.cpp": "esprit",
     "esprit\\test_evd.cpp": "esprit",
     "esprit\\qr_iteration.hpp": "esprit",
     "esprit\\main.cpp": "esprit",

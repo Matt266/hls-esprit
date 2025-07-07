@@ -8,7 +8,7 @@
 #include "utils/x_matrix_utils.hpp"
 
 template<int N>
-struct my_qrf_traits {
+struct my_qr_iteration_qrf_traits {
     static const int ARCH = 1;        // Select implementation. 0=Basic. 1=Lower latency/thoughput architecture.
     static const int CALC_ROT_II = 1; // Specify the rotation calculation loop target II of the QRF_ALT architecture(1)
     static const int UPDATE_II = 4;   // Specify the pipelining target for the Q & R update loops
@@ -16,7 +16,7 @@ struct my_qrf_traits {
 };
 
 template<int N>
-struct my_mmul_traits{
+struct my_qr_iteration_mmul_traits{
     static const int RowsATrans = N;
     static const int ColsATrans = N;
     static const int RowsBTrans = N;
@@ -49,11 +49,11 @@ void qr_single_iteration (hls::stream<hls::x_complex<float>> &matrixTinStrm, hls
     #pragma HLS STREAM variable = matrixRStrm depth = 16
 
     xf::solver::qrf
-        <false, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qrf_traits<N>>
+        <false, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_qrf_traits<N>>
         (matrixTinStrm, matrixQStrm, matrixRStrm);
             
     xf::solver::matrixMultiply
-        <xf::solver::NoTranspose, xf::solver::NoTranspose, N, N, N, N, N, N, hls::x_complex<float>, hls::x_complex<float>, my_mmul_traits<N>>
+        <xf::solver::NoTranspose, xf::solver::NoTranspose, N, N, N, N, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_mmul_traits<N>>
         (matrixRStrm, matrixQStrm, matrixToutStrm);
 }
 
@@ -131,7 +131,7 @@ void qr_single_iteration(hls::stream<hls::x_complex<float>> &matrixTinStrm, hls:
     #pragma HLS STREAM variable = matrixRStrm depth = 16
 
     xf::solver::qrf
-        <false, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qrf_traits<N>>
+        <false, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_qrf_traits<N>>
         (matrixTinStrm, matrixQStrm1, matrixRStrm);
 
     // split the one output FIFOs into two identical
@@ -139,12 +139,12 @@ void qr_single_iteration(hls::stream<hls::x_complex<float>> &matrixTinStrm, hls:
             
     // T = R*Q for next iteration
     xf::solver::matrixMultiply
-        <xf::solver::NoTranspose, xf::solver::NoTranspose, N, N, N, N, N, N, hls::x_complex<float>, hls::x_complex<float>, my_mmul_traits<N>>
+        <xf::solver::NoTranspose, xf::solver::NoTranspose, N, N, N, N, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_mmul_traits<N>>
         (matrixRStrm, matrixQStrm2, matrixToutStrm);
 
     // U = U*Q for accumulating eigenvectors
     xf::solver::matrixMultiply
-        <xf::solver::NoTranspose, xf::solver::NoTranspose, N, N, N, N, N, N, hls::x_complex<float>, hls::x_complex<float>, my_mmul_traits<N>>
+        <xf::solver::NoTranspose, xf::solver::NoTranspose, N, N, N, N, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_mmul_traits<N>>
         (matrixUinStrm, matrixQStrm3, matrixUoutStrm);
 }
 
