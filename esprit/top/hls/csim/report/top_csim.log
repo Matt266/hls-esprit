@@ -8,5 +8,13 @@ INFO: [SIM 4] CSIM will launch CLANG as the compiler.
    Compiling ../../../../main.cpp in debug mode
    Compiling ../../../../top.cpp in debug mode
    Generating csim.exe
-INFO: [SIM 1] CSim file generation done with 0 errors.
+Running Test Cases...
+Covariance Return Value: 0
+EVD Return Value: 0
+Least Squares Return Value: 0
+DoA Retrieval Return Value: 0
+MDL Return Value: 0
+Finished All Test Cases!
+INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 2000
+INFO: [SIM 1] CSim done with 0 errors.
 INFO: [SIM 3] *************** CSIM finish ***************

@@ -10,7 +10,7 @@ inline float arithmetic_mean(int N, float array[N]){
     float sum = 0;
     for(int i = 0; i < N; i++){
     #pragma HLS PIPELINE
-        sum += array[N];
+        sum += array[i];
     }
     return sum/N;
 }
@@ -19,7 +19,7 @@ inline float geometric_mean(int N, float array[N]){
     float product = 1;
     for(int i = 0; i < N; i++){
     #pragma HLS PIPELINE
-        product *= array[N];
+        product *= array[i];
     }
     return hls::powf(product, 1.0/N);
 }
@@ -61,7 +61,6 @@ void mdl(float tol, int numberSnapshots, hls::stream<hls::x_complex<float>> &vec
         float L = ((N-d)*numberSnapshots) * hls::logf(amean/gmean);
         mdl_costs[d] = L + 0.5*(d*(2*N-d)+1)*hls::logf(numberSnapshots);
     }
-
     numberSources = minimum_index(N, mdl_costs);
 }
 

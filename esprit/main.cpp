@@ -17,7 +17,7 @@ int main () {
     if (ret != 0) return ret+10;
 
     ret = test_evd(eigvec_iters, 1e-4);
-    printf("EVD Return Value: %d", ret);
+    printf("EVD Return Value: %d\n", ret);
     if (ret != 0) return ret+20;
 
     ret = test_ls(1e-4);

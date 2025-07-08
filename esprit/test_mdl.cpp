@@ -12,7 +12,7 @@ int test_mdl (void){
 
     for(int r = 0; r < N; r++){
             vectorEigvals3Strm.write(hls::x_complex<float>(eigvals_3_sources_real[r], eigvals_3_sources_real[r]));
-            vectorEigvals2Strm.write(hls::x_complex<float>(eigvals_3_sources_real[r], eigvals_3_sources_real[r]));
+            vectorEigvals2Strm.write(hls::x_complex<float>(eigvals_2_sources_real[r], eigvals_2_sources_real[r]));
             vectorEigvals1Strm.write(hls::x_complex<float>(eigvals_1_sources_real[r], eigvals_1_sources_real[r]));
     }
 

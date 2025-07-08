@@ -1,0 +1,16 @@
+11:30:22 INFO  : updated workspace path: C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit
+11:30:22 INFO  : created .gitignore file for the project C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit
+11:30:22 INFO  : cmd.exe, /C, empyro.bat repo -st   C:\Xilinx\2025.1\Vitis\data\embeddedsw
+11:30:25 INFO  : [INFO]: Initializing repositories
+11:30:25 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details.
+11:30:25 INFO  : Successfully created repository data at C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit/_ide\.wsdata
+11:30:25 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\Users\matt\AppData\Local\Temp\rigel_lopper_matt5994372177599828678 -r C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\_ide\.wsdata\.repo.yaml
+11:30:25 INFO  : Embedded Template List generated successfully
+11:59:56 ERROR : Invalid project location 'null'.
+12:00:01 ERROR : Invalid project location 'null'.
+12:00:01 ERROR : Invalid project location 'null'.
+12:05:49 INFO  : connection terminated
+12:05:49 INFO  : connection terminated
+12:05:49 INFO  : scheduling shutdown timer for 2 seconds ...
+12:05:51 INFO  : Terminating Vitis C++ Server
+12:05:51 INFO  : Vitis C++ Server terminated

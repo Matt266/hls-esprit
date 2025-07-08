@@ -1,0 +1,3060 @@
+2025-07-08 11:30:22 [debug] : --------------------------------------------------------------------------------- 
+2025-07-08 11:30:22 [debug] : C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit 
+2025-07-08 11:30:22 [debug] : --------------------------------------------------------------------------------- 
+2025-07-08 11:30:22 [debug] : [Logger] Previous user logs are stored in the file - C:\Users\matt\.Xilinx\Vitis\2025.1\logs\ide.log 
+2025-07-08 11:30:22 [debug] : [Logger] Previous debug logs are stored in the file - C:\Users\matt\.Xilinx\Vitis\2025.1\.wsdata\ide_verbose.log 
+2025-07-08 11:30:22 [debug] : RIGEL SERVER 11:30:22 INFO  : updated workspace path: C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit 
+2025-07-08 11:30:22 [debug] : RIGEL SERVER 11:30:22 INFO  : created .gitignore file for the project C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit 
+2025-07-08 11:30:22 [debug] : [Application Examples Provider]  updating the embedded templates on workspace event. 
+2025-07-08 11:30:22 [debug] : [Application Examples Provider] refresh requested. 
+2025-07-08 11:30:22 [debug] : Received event from notification service: ON_DID_UPDATE_WORKSPACE. 
+2025-07-08 11:30:22 [debug] : [Repository Server] Executing method:getEmbeddedExampleTemplateTree with connection:(object). {"0":"request:","1":{"wrappers_":null,"arrayIndexOffset_":-1,"array":[],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 11:30:22 [debug] : [Logger Client] log levelchanged to  {"0":"Info"}
+2025-07-08 11:30:22 [debug] : [Logger UI]  Update Log Level  called 
+2025-07-08 11:30:22 [debug] : [Application Examples Provider] common calling method requested. 
+2025-07-08 11:30:22 [debug] : [Application Examples Provider] Repositories model update requested. 
+2025-07-08 11:30:22 [debug] : [Application Examples Provider] Repositories model update completed. 
+2025-07-08 11:30:22 [debug] : [ProjectCache] fetching projects for project-cache 
+2025-07-08 11:30:22 [debug] : [Application Examples Provider] Templates model update requested. 
+2025-07-08 11:30:22 [debug] : [Repository Service] Executing method:getEmbeddedExampleTemplateTree from frontend. {"0":"request:"}
+2025-07-08 11:30:22 [debug] : [Logger UI]  Update Log Level success {"0":{"success":true,"error":""}}
+2025-07-08 11:30:22 [debug] : Received event from notification service: ON_DID_OPEN_COMPONENT. 
+2025-07-08 11:30:22 [debug] : Received event from notification service: ON_DID_UPDATE_SUMMARY. 
+2025-07-08 11:30:22 [debug] : Received event from notification service: ON_DID_UPDATE_SUMMARY. 
+2025-07-08 11:30:22 [debug] : RIGEL SERVER 11:30:22 INFO  : cmd.exe, /C, empyro.bat repo -st   C:\Xilinx\2025.1\Vitis\data\embeddedsw 
+2025-07-08 11:30:22 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["0969f922-d843-42a6-b072-37250e610410",null,54,null,null,null,null,"refresh-summaries"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 11:30:22 [debug] : Received event from notification service: ON_DID_REFRESH_WORKSPACE_SUMMARIES. 
+2025-07-08 11:30:22 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["26611ca7-536c-4838-ae81-fa514118cb26",null,53,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 11:30:22 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["9b02ddb0-8f20-40c0-8afd-3c8bb8e143ff",null,53,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 11:30:22 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-08 11:30:22 [debug] : Received event from notification service: ON_START_ANALYSIS_PROGRESS. 
+2025-07-08 11:30:22 [debug] : Received event from notification service: ON_START_ANALYSIS_PROGRESS. 
+2025-07-08 11:30:22 [debug] : [ProjectDecorator] tree decoration updated 
+2025-07-08 11:30:22 [debug] : [ProjectCache] Project location updated to C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit 
+2025-07-08 11:30:22 [debug] : [ProjectDecorator] tree decoration updated 
+2025-07-08 11:30:22 [debug] : >>>>>fetching >>>getComponentIncludes>>>>>>> {"0":"C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit"}
+2025-07-08 11:30:22 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["cf373db7-0931-4771-b398-939bce36635c",null,54,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 11:30:22 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["d80b1089-264c-451d-9ff1-64b2c6f1d606",null,54,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 11:30:22 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-08 11:30:22 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-08 11:30:22 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 2,
+        "startColumn": 29,
+        "endLineNumber": 12,
+        "endColumn": 6
+      },
+      "rangeLength": 768,
+      "text": "[\r\n        \"-IC:\\\\Users\\\\matt\\\\.Xilinx\\\\Vitis\\\\2024.1\\\\vitis_libraries\\\\solver\\\\L1\\\\include\\\\hw\",\r\n        \"-IC:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\include\",\r\n        \"-IC:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\include\\\\etc\",\r\n        \"-IC:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\include\\\\ap_sysc\",\r\n        \"-IC:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\win64\\\\tools\\\\auto_cc\\\\include\",\r\n        \"-IC:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\win64\\\\tools\\\\systemc\\\\include\",\r\n        \"-IC:\\\\Users\\\\matt\\\\OneDrive\\\\Dokumente\\\\__Master\\\\Vitis_HLS\\\\hls-esprit\\\\esprit\\\\Vitis_Libraries\\\\solver\\\\L1\\\\include\\\\hw\",\r\n        \"-IC:\\\\Users\\\\matt\\\\OneDrive\\\\Dokumente\\\\__Master\\\\Vitis_HLS\\\\hls-esprit\\\\esprit\\\\solver_L1_include_hw\",\r\n        \"-IC:\\\\Users\\\\matt\\\\.Xilinx\\\\Vitis\\\\2024.1\\\\vitis_libraries\\\\solver\\\\L1\\\\include\",\r\n        \"-IC:\\\\Xilinx\\\\2025.1\\\\Vitis\\\\include\",\r\n        \"-IC:\\\\Xilinx\\\\2025.1\\\\Vitis\\\\include\\\\etc\",\r\n        \"-IC:\\\\Xilinx\\\\2025.1\\\\Vitis\\\\include\\\\ap_sysc\",\r\n        \"-IC:\\\\Xilinx\\\\2025.1\\\\Vitis\\\\win64\\\\tools\\\\auto_cc\\\\include\",\r\n        \"-IC:\\\\Xilinx\\\\2025.1\\\\Vitis\\\\win64\\\\tools\\\\systemc\\\\include\"\r\n    ]",
+      "rangeOffset": 31,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 2,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/settings.json"}
+2025-07-08 11:30:22 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/settings.json"}
+2025-07-08 11:30:22 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/settings.json"}
+2025-07-08 11:30:22 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/settings.json"}
+2025-07-08 11:30:22 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/settings.json"}
+2025-07-08 11:30:22 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/settings.json"}
+2025-07-08 11:30:22 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/settings.json"}
+2025-07-08 11:30:23 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/settings.json"}
+2025-07-08 11:30:23 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/settings.json"}
+2025-07-08 11:30:23 [debug] : [hosted-plugin: 14768] PLUGIN_HOST(14768): PluginManagerExtImpl/loadPlugin(C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\vitis-output-0.0.1\extension\lib\extension.js) 
+2025-07-08 11:30:23 [debug] : [hosted-plugin: 14768] calling activation function on amd.vitis-output 
+2025-07-08 11:30:24 [debug] : [ProjectCache] fetching projects for project-cache 
+2025-07-08 11:30:24 [debug] : [ProjectDecorator] tree decoration updated 
+2025-07-08 11:30:25 [debug] : RIGEL SERVER 11:30:25 INFO  : [INFO]: Initializing repositories 
+2025-07-08 11:30:25 [debug] : RIGEL SERVER 11:30:25 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details.
+11:30:25 INFO  : Successfully created repository data at C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit/_ide\.wsdata 
+2025-07-08 11:30:25 [debug] : RIGEL SERVER 11:30:25 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\Users\matt\AppData\Local\Temp\rigel_lopper_matt5994372177599828678 -r C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\_ide\.wsdata\.repo.yaml 
+2025-07-08 11:30:25 [debug] : RIGEL SERVER 11:30:25 INFO  : Embedded Template List generated successfully 
+2025-07-08 11:30:25 [debug] : [Application Examples Provider] Templates model update completed. 
+2025-07-08 11:30:25 [debug] : [Application Examples Provider] common calling method completed. 
+2025-07-08 11:30:25 [debug] : [Application Examples Provider] refresh completed. 
+2025-07-08 11:30:27 [debug] : [ProjectDecorator] tree decoration updated 
+2025-07-08 11:30:27 [debug] : [ProjectCache] Project location updated to C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit 
+2025-07-08 11:30:32 [debug] : [hosted-plugin: 14768] PLUGIN_HOST(14768): PluginManagerExtImpl/loadPlugin(C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\vscode-clangd\extension\out\bundle) 
+2025-07-08 11:30:32 [debug] : [hosted-plugin: 14768] PLUGIN_HOST(14768): PluginManagerExtImpl/loadPlugin(C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\vitis-hls-verilog-vhdl-support-0.0.1\extension\lib\extension.js) 
+2025-07-08 11:30:32 [debug] : [hosted-plugin: 14768] PLUGIN_HOST(14768): PluginManagerExtImpl/loadPlugin(C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\vitis-hls-pragma-0.6.0\extension\out\extension.js) 
+2025-07-08 11:30:37 [debug] : [hosted-plugin: 14768] PLUGIN_HOST(14768): PluginManagerExtImpl/loadPlugin(C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\vitis-hls-l1-library-0.0.1\extension\lib\extension.js) 
+2025-07-08 11:30:37 [debug] : [hosted-plugin: 14768] Starting extension "vitis-hls-pragma"! 
+2025-07-08 11:30:37 [debug] : [hosted-plugin: 14768] calling activation function on amd.vitis-hls-verilog-vhdl-support 
+2025-07-08 11:30:37 [debug] : [hosted-plugin: 14768] calling activation function on amd.vitis-hls-l1-library 
+2025-07-08 11:30:37 [debug] : [hosted-plugin: 14768] There is no document for breakpointinput:vs.editor.ICodeEditor%3A3 
+2025-07-08 11:30:37 [debug] : [hosted-plugin: 14768] TypeError: Cannot read properties of undefined (reading 'replace')
+    at ee.onActiveLinesChanged (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\eamodio-gitlens\extension\dist\gitlens.js:35:1404)
+    at Te.<computed> (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\eamodio-gitlens\extension\dist\gitlens.js:209:4816)
+    at C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:15380
+    at s.invoke (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:15470)
+    at a.fire (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:17273)
+    at Ji.fireLinesChanged (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\eamodio-gitlens\extension\dist\gitlens.js:39:6138)
+    at Ji.fireLinesChanged (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\eamodio-gitlens\extension\dist\gitlens.js:39:8100)
+    at Ji.onLinesChanged (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\eamodio-gitlens\extension\dist\gitlens.js:39:6753)
+    at Ji.trigger (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\eamodio-gitlens\extension\dist\gitlens.js:39:6162)
+    at Ji.onTextEditorSelectionChanged (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\eamodio-gitlens\extension\dist\gitlens.js:39:4322)
+    at C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:15380
+    at s.invoke (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:15470)
+    at a.fire (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:17273)
+    at t.TextEditorsExtImpl.$acceptEditorPropertiesChanged (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\276.js:1:565523)
+    at t.RPCProtocolImpl.handleRequest (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\557.js:1:80161)
+    at c.requestHandler (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\557.js:1:79732) 
+2025-07-08 11:30:37 [debug] : [hosted-plugin: 14768] Clang Language Server is now active! 
+2025-07-08 11:30:37 [debug] : [hosted-plugin: 14768] calling activation function on clangd 
+2025-07-08 11:30:38 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 31,
+        "startColumn": 5,
+        "endLineNumber": 31,
+        "endColumn": 5
+      },
+      "rangeLength": 0,
+      "text": "/",
+      "rangeOffset": 760,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 2,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:30:38 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:30:38 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:30:38 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:30:38 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:30:38 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 31,
+        "startColumn": 6,
+        "endLineNumber": 31,
+        "endColumn": 6
+      },
+      "rangeLength": 0,
+      "text": "/",
+      "rangeOffset": 761,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 3,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:30:38 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:30:38 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:30:38 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:30:38 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:30:39 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:30:40 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:30:40 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:30:40 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:30:41 [debug] : Error: Aborted onWillSaveTextDocument-event after 1750ms
+    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8336930 
+2025-07-08 11:30:42 [debug] : [hosted-plugin: 14768] calling activation function on amd.vitis-hls-pragma 
+2025-07-08 11:30:49 [debug] : [Hls Flow Server] Executing method:runOperation with connection:(object). {"0":"request:","1":{"componentLocation":"C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit","operationType":0}}
+2025-07-08 11:30:49 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 14,
+        "startColumn": 1,
+        "endLineNumber": 14,
+        "endColumn": 6
+      },
+      "rangeLength": 5,
+      "text": "    },\r\n    \"vitis.hLSFlowConfigDialog.cSimulation\": false",
+      "rangeOffset": 429,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 2,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"user-storage:/user/settings.json"}
+2025-07-08 11:30:49 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"user-storage:/user/settings.json"}
+2025-07-08 11:30:49 [debug] : MonacoEditorModel.cancelSync {"0":"user-storage:/user/settings.json"}
+2025-07-08 11:30:49 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"user-storage:/user/settings.json"}
+2025-07-08 11:30:49 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"user-storage:/user/settings.json"}
+2025-07-08 11:30:49 [debug] : MonacoEditorModel.cancelSave {"0":"user-storage:/user/settings.json"}
+2025-07-08 11:30:49 [debug] : MonacoEditorModel.cancelSave {"0":"user-storage:/user/settings.json"}
+2025-07-08 11:30:49 [debug] : Received event from notification service: ON_DID_LAUNCH_START. 
+2025-07-08 11:30:50 [debug] : MonacoEditorModel.cancelSync {"0":"user-storage:/user/settings.json"}
+2025-07-08 11:30:50 [debug] : MonacoEditorModel.cancelSave {"0":"user-storage:/user/settings.json"}
+2025-07-08 11:30:52 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:30:59 [debug] : [hosted-plugin: 14768] There is no document for breakpointinput:vs.editor.ICodeEditor%3A3 
+2025-07-08 11:31:02 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 11:31:02 [debug] : MonacoEditorModel.doSync - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 11:31:02 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 11:31:02 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 11:31:02 [debug] : MonacoEditorModel.doSync - exit - cancelled while looking for a resource {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 11:31:02 [debug] : MonacoEditorModel.doSync - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 11:31:02 [debug] : MonacoEditorModel.doSync - exit - cancelled {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 11:31:02 [debug] : MonacoEditorModel.doSync - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 11:31:02 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 4,
+        "startColumn": 1,
+        "endLineNumber": 4,
+        "endColumn": 1
+      },
+      "rangeLength": 0,
+      "text": "11:30:25 INFO  : [INFO]: Initializing repositories\r\n11:30:25 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details.\r\n11:30:25 INFO  : Successfully created repository data at C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit/_ide\\.wsdata\r\n11:30:25 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\\Users\\matt\\AppData\\Local\\Temp\\rigel_lopper_matt5994372177599828678 -r C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\_ide\\.wsdata\\.repo.yaml\r\n11:30:25 INFO  : Embedded Template List generated successfully\r\n",
+      "rangeOffset": 318,
+      "forceMoveMarkers": true
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 2,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 11:31:02 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 11:31:02 [debug] : MonacoEditorModel.markAsDirty - exit - ignoring dirty changes enabled {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 11:31:02 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 11:31:02 [debug] : MonacoEditorModel.doSync - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 11:31:11 [debug] : Received event from notification service: ON_DID_UPDATE_SUMMARY. 
+2025-07-08 11:31:11 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["01035b61-6785-4e08-96fe-8126d3408e18",null,53,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 11:31:11 [debug] : Received event from notification service: ON_START_ANALYSIS_PROGRESS. 
+2025-07-08 11:31:11 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["1e2c3d76-8758-4b46-9387-13d66e1eb80b",null,54,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 11:31:11 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-08 11:32:24 [debug] : Received event from notification service: ON_DID_UPDATE_SUMMARY. 
+2025-07-08 11:32:24 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["6f4632b0-75e5-47d7-8e09-835620d73326",null,53,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 11:32:24 [debug] : Received event from notification service: ON_START_ANALYSIS_PROGRESS. 
+2025-07-08 11:32:24 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["25b3ab0b-b240-4a12-889a-145f8298ec00",null,54,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 11:32:24 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-08 11:32:24 [debug] : [Hls Flow Server] Executing method:cancelOperation with connection:(object). {"0":"request:","1":{"componentLocation":"C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit","operationType":0}}
+2025-07-08 11:32:24 [debug] : Received event from notification service: ON_DID_LAUNCH_STOP. 
+2025-07-08 11:32:24 [debug] : Received event from notification service: ON_DID_UPDATE_SUMMARY. 
+2025-07-08 11:32:25 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["ffc4d279-a000-4577-bc06-15496d4b2079",null,53,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 11:32:25 [debug] : Received event from notification service: ON_START_ANALYSIS_PROGRESS. 
+2025-07-08 11:32:25 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["cec39cc4-a6f9-4d2a-97e3-85f1ce3712e2",null,54,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 11:32:25 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-08 11:56:35 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 31,
+        "startColumn": 5,
+        "endLineNumber": 31,
+        "endColumn": 6
+      },
+      "rangeLength": 1,
+      "text": "",
+      "rangeOffset": 760,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 4,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:56:35 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:56:35 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:56:35 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:56:35 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:56:35 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 31,
+        "startColumn": 5,
+        "endLineNumber": 31,
+        "endColumn": 6
+      },
+      "rangeLength": 1,
+      "text": "",
+      "rangeOffset": 760,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 5,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:56:35 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:56:35 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:56:35 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:56:35 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:56:36 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:56:36 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:56:36 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:56:37 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:56:37 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:58:15 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:58:17 [debug] : [hosted-plugin: 14768] TextEditor is disposed! 
+2025-07-08 11:58:17 [debug] : [hosted-plugin: 14768] TextEditor is disposed! 
+2025-07-08 11:58:18 [debug] : [hosted-plugin: 14768] There is no document for breakpointinput:vs.editor.ICodeEditor%3A6 
+2025-07-08 11:58:21 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Xilinx/2025.1/Vitis/include/gmp.h"}
+2025-07-08 11:58:21 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Xilinx/2025.1/Vitis/include/gmp.h"}
+2025-07-08 11:58:22 [debug] : [hosted-plugin: 14768] TextEditor is disposed! 
+2025-07-08 11:58:22 [debug] : [hosted-plugin: 14768] TextEditor is disposed! 
+2025-07-08 11:58:23 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:58:23 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Xilinx/2025.1/tps/mingw/10.0.0/win64.o/nt/x86_64-w64-mingw32/include/stdio.h"}
+2025-07-08 11:58:23 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Xilinx/2025.1/tps/mingw/10.0.0/win64.o/nt/x86_64-w64-mingw32/include/stdio.h"}
+2025-07-08 11:58:25 [debug] : Widget was activated, but did not accept focus after 2000ms: outputView 
+2025-07-08 11:58:25 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:58:25 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.cpp"}
+2025-07-08 11:58:25 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.cpp"}
+2025-07-08 11:58:26 [debug] : [Hls Flow Server] Executing method:runOperation with connection:(object). {"0":"request:","1":{"componentLocation":"C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit","operationType":0}}
+2025-07-08 11:58:27 [debug] : Received event from notification service: ON_DID_LAUNCH_START. 
+2025-07-08 11:58:39 [debug] : Received event from notification service: ON_DID_UPDATE_SUMMARY. 
+2025-07-08 11:58:39 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["b20c248d-9f24-4754-9e75-da9e13f4d5df",null,53,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 11:58:39 [debug] : Received event from notification service: ON_START_ANALYSIS_PROGRESS. 
+2025-07-08 11:58:39 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["a201f085-3c7a-490b-bdbd-60fe03ec4f4c",null,54,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 11:58:39 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-08 11:59:20 [debug] : [Hls Flow Server] Executing method:cancelOperation with connection:(object). {"0":"request:","1":{"componentLocation":"C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit","operationType":0}}
+2025-07-08 11:59:20 [debug] : Received event from notification service: ON_DID_LAUNCH_STOP. 
+2025-07-08 11:59:20 [debug] : Received event from notification service: ON_DID_UPDATE_SUMMARY. 
+2025-07-08 11:59:20 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["7a7101f8-fe24-4097-ab8d-d94bf65e9ffb",null,53,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 11:59:20 [debug] : Received event from notification service: ON_START_ANALYSIS_PROGRESS. 
+2025-07-08 11:59:20 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["4b491295-0783-4fbe-b72b-0c6bedac463f",null,54,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 11:59:21 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-08 11:59:31 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Xilinx/2025.1/tps/mingw/10.0.0/win64.o/nt/x86_64-w64-mingw32/include/stdio.h"}
+2025-07-08 11:59:31 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Xilinx/2025.1/tps/mingw/10.0.0/win64.o/nt/x86_64-w64-mingw32/include/stdio.h"}
+2025-07-08 11:59:31 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp"}
+2025-07-08 11:59:42 [debug] : [hosted-plugin: 14768] TextEditor is disposed! 
+2025-07-08 11:59:42 [debug] : [hosted-plugin: 14768] There is no document for breakpointinput:vs.editor.ICodeEditor%3A8 
+2025-07-08 11:59:42 [debug] : [hosted-plugin: 14768] TextEditor is disposed! 
+2025-07-08 11:59:47 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 11:59:47 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 11:59:47 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 11:59:47 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 11:59:47 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 11:59:48 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 11:59:53 [debug] : [Debug Manager] Configuration: esprit [esprit] 
+2025-07-08 11:59:53 [debug] : [Debug Manager] Validating the launch configuration  'esprit [esprit]'. 
+2025-07-08 11:59:53 [info] : [Debug Manager] Starting launch in 'debug' mode using configuration: {"name":"esprit","type":"gdb","request":"launch","target":"${workspaceFolder}\\esprit\\top\\hls\\csim\\build\\csim.exe","cwd":"${workspaceFolder}\\esprit\\top\\hls\\csim\\build","gdbpath":"${env:XILINX_HLS}\\tps\\win64\\msys64\\mingw64\\bin\\gdb.exe","debugger_args":["--init-command=${env:XILINX_HLS}\\tps\\win64\\msys64\\mingw64\\bin\\gdbinit"],"valuesFormatting":"prettyPrinters","env":{"PATH":"C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fpo_v7_1;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fft_v9_1;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fir_v7_0;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\dds_v6_0;C:\\Xilinx\\Vitis_HLS\\2024.1\\tps\\mingw\\10.0.0\\win64.o\\nt\\bin"},"__configUri":"file:///c%3A/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/_ide/launch.json"} 
+2025-07-08 11:59:53 [debug] : [Debug Manager] Selecting the launch 'esprit [esprit]' in debug configuration UI 
+2025-07-08 11:59:53 [debug] : [hosted-plugin: 14768] Creating local connection: b3be9571-e8b7-497f-832c-11c966ef91d6 
+2025-07-08 11:59:53 [debug] : Creating plugin connection: b3be9571-e8b7-497f-832c-11c966ef91d6 
+2025-07-08 11:59:53 [debug] : [hosted-plugin: 14768] starting debug adapter session 'b3be9571-e8b7-497f-832c-11c966ef91d6' 
+2025-07-08 11:59:53 [debug] : Creating local connection: b3be9571-e8b7-497f-832c-11c966ef91d6 
+2025-07-08 11:59:53 [debug] : [Debug Manager] Received pre launch event on configuration:esprit [esprit] 
+2025-07-08 11:59:53 [debug] : [Debug Manager] Event{"name":"esprit","type":"gdb","request":"launch","target":"c:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls\\csim\\build\\csim.exe","cwd":"c:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls\\csim\\build","gdbpath":"C:/Xilinx/2025.1/Vitis\\tps\\win64\\msys64\\mingw64\\bin\\gdb.exe","debugger_args":["--init-command=C:/Xilinx/2025.1/Vitis\\tps\\win64\\msys64\\mingw64\\bin\\gdbinit"],"valuesFormatting":"prettyPrinters","env":{"PATH":"C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fpo_v7_1;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fft_v9_1;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fir_v7_0;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\dds_v6_0;C:\\Xilinx\\Vitis_HLS\\2024.1\\tps\\mingw\\10.0.0\\win64.o\\nt\\bin"},"__configUri":"file:///c%3A/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/_ide/launch.json"} 
+2025-07-08 11:59:53 [debug] : [Debug Manager] Validating the launch configuration  'esprit [esprit]'. 
+2025-07-08 11:59:53 [debug] : [Debug Manager] Adding breakpoints: main 
+2025-07-08 11:59:53 [debug] : [Debug Manager] Existing breakpoints:  
+2025-07-08 11:59:53 [info] : [Debug Manager] Added breakpoint:main 
+2025-07-08 11:59:53 [debug] : [Debug Manager] Updated the functional breakpoints {"0":[{"id":"1f74e7ef-8d01-401d-973e-005ba86dd20d","enabled":true,"raw":{"name":"main"}}]}
+2025-07-08 11:59:53 [debug] : [Debug Manager] Started debug session: esprit [esprit] 
+2025-07-08 11:59:53 [debug] : [hosted-plugin: 14768] Creating plugin connection: b3be9571-e8b7-497f-832c-11c966ef91d6 
+2025-07-08 11:59:53 [debug] : [Debug Manager] Work directory for the configuration 'esprit [esprit]' already exists - c:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\csim\build. 
+2025-07-08 11:59:53 [debug] : [hosted-plugin: 14768] There is no document for debugconsole:/ 
+2025-07-08 11:59:55 [debug] : [Debug Manager] Updated current debug session to 'esprit [esprit]' in the manager: 
+2025-07-08 11:59:56 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["f12c7758-627a-4f3d-a15c-0fbfef4f3ea4",null,11,null,null,null,null,"{\"name\":\"esprit\",\"type\":\"gdb\",\"request\":\"launch\",\"target\":\"c:\\\\Users\\\\matt\\\\OneDrive\\\\Dokumente\\\\__Master\\\\Vitis_HLS\\\\hls-esprit\\\\esprit\\\\top\\\\hls\\\\csim\\\\build\\\\csim.exe\",\"cwd\":\"c:\\\\Users\\\\matt\\\\OneDrive\\\\Dokumente\\\\__Master\\\\Vitis_HLS\\\\hls-esprit\\\\esprit\\\\top\\\\hls\\\\csim\\\\build\",\"gdbpath\":\"C:/Xilinx/2025.1/Vitis\\\\tps\\\\win64\\\\msys64\\\\mingw64\\\\bin\\\\gdb.exe\",\"debugger_args\":[\"--init-command=C:/Xilinx/2025.1/Vitis\\\\tps\\\\win64\\\\msys64\\\\mingw64\\\\bin\\\\gdbinit\"],\"valuesFormatting\":\"prettyPrinters\",\"env\":{\"PATH\":\"C:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\win64\\\\tools\\\\fpo_v7_1;C:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\win64\\\\tools\\\\fft_v9_1;C:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\win64\\\\tools\\\\fir_v7_0;C:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\win64\\\\tools\\\\dds_v6_0;C:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\tps\\\\mingw\\\\10.0.0\\\\win64.o\\\\nt\\\\bin\"},\"__configUri\":\"file:///c%3A/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/_ide/launch.json\"}"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 11:59:56 [info] : [Debug Manager] Launch session has started on the configuration 'esprit [esprit]' 
+2025-07-08 11:59:56 [debug] : [Debug Manager] Start event received for launch configuration JSON: {"name":"esprit","type":"gdb","request":"launch","target":"c:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls\\csim\\build\\csim.exe","cwd":"c:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls\\csim\\build","gdbpath":"C:/Xilinx/2025.1/Vitis\\tps\\win64\\msys64\\mingw64\\bin\\gdb.exe","debugger_args":["--init-command=C:/Xilinx/2025.1/Vitis\\tps\\win64\\msys64\\mingw64\\bin\\gdbinit"],"valuesFormatting":"prettyPrinters","env":{"PATH":"C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fpo_v7_1;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fft_v9_1;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fir_v7_0;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\dds_v6_0;C:\\Xilinx\\Vitis_HLS\\2024.1\\tps\\mingw\\10.0.0\\win64.o\\nt\\bin"},"__configUri":"file:///c%3A/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/_ide/launch.json"} 
+2025-07-08 11:59:56 [debug] : [Debug Manager] Launch event posted to server using notification service - ON_DID_DC_HOST_LAUNCH_START 
+2025-07-08 11:59:56 [debug] : RIGEL SERVER 11:59:56 ERROR : Invalid project location 'null'. 
+2025-07-08 11:59:56 [debug] : Received event from notification service: ON_DID_DC_HOST_LAUNCH_START. 
+2025-07-08 11:59:56 [debug] : Received event from notification service: ON_DID_LAUNCH_START. 
+2025-07-08 12:00:00 [debug] : [hosted-plugin: 14768] Failed to unlink debug server 
+2025-07-08 12:00:01 [debug] : [hosted-plugin: 14768] stopping debug adapter session: 'b3be9571-e8b7-497f-832c-11c966ef91d6' 
+2025-07-08 12:00:01 [debug] : [Debug Manager] Configuration: esprit [esprit] 
+2025-07-08 12:00:01 [debug] : [hosted-plugin: 14768] onDebugAdapterExit session: 'b3be9571-e8b7-497f-832c-11c966ef91d6' 
+2025-07-08 12:00:01 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["a19c9497-8189-43fd-bba9-de76e12d4b5b",null,12,null,null,null,null,"{\"name\":\"esprit\",\"type\":\"gdb\",\"request\":\"launch\",\"target\":\"c:\\\\Users\\\\matt\\\\OneDrive\\\\Dokumente\\\\__Master\\\\Vitis_HLS\\\\hls-esprit\\\\esprit\\\\top\\\\hls\\\\csim\\\\build\\\\csim.exe\",\"cwd\":\"c:\\\\Users\\\\matt\\\\OneDrive\\\\Dokumente\\\\__Master\\\\Vitis_HLS\\\\hls-esprit\\\\esprit\\\\top\\\\hls\\\\csim\\\\build\",\"gdbpath\":\"C:/Xilinx/2025.1/Vitis\\\\tps\\\\win64\\\\msys64\\\\mingw64\\\\bin\\\\gdb.exe\",\"debugger_args\":[\"--init-command=C:/Xilinx/2025.1/Vitis\\\\tps\\\\win64\\\\msys64\\\\mingw64\\\\bin\\\\gdbinit\"],\"valuesFormatting\":\"prettyPrinters\",\"env\":{\"PATH\":\"C:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\win64\\\\tools\\\\fpo_v7_1;C:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\win64\\\\tools\\\\fft_v9_1;C:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\win64\\\\tools\\\\fir_v7_0;C:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\win64\\\\tools\\\\dds_v6_0;C:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\tps\\\\mingw\\\\10.0.0\\\\win64.o\\\\nt\\\\bin\"},\"__configUri\":\"file:///c%3A/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/_ide/launch.json\",\"__restart\":true}"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 12:00:01 [debug] : Deleting plugin connection: b3be9571-e8b7-497f-832c-11c966ef91d6 
+2025-07-08 12:00:01 [info] : [Debug Manager] Launch session has terminated on the configuration 'esprit [esprit]' 
+2025-07-08 12:00:01 [debug] : [Debug Manager] Stop event received for launch configuration JSON: {"name":"esprit","type":"gdb","request":"launch","target":"c:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls\\csim\\build\\csim.exe","cwd":"c:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls\\csim\\build","gdbpath":"C:/Xilinx/2025.1/Vitis\\tps\\win64\\msys64\\mingw64\\bin\\gdb.exe","debugger_args":["--init-command=C:/Xilinx/2025.1/Vitis\\tps\\win64\\msys64\\mingw64\\bin\\gdbinit"],"valuesFormatting":"prettyPrinters","env":{"PATH":"C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fpo_v7_1;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fft_v9_1;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fir_v7_0;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\dds_v6_0;C:\\Xilinx\\Vitis_HLS\\2024.1\\tps\\mingw\\10.0.0\\win64.o\\nt\\bin"},"__configUri":"file:///c%3A/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/_ide/launch.json","__restart":true} 
+2025-07-08 12:00:01 [debug] : RIGEL SERVER 12:00:01 ERROR : Invalid project location 'null'. 
+2025-07-08 12:00:01 [debug] : [Debug Manager] Launch event posted to server using notification service - ON_DID_DC_HOST_LAUNCH_STOP 
+2025-07-08 12:00:01 [debug] : Received event from notification service: ON_DID_DC_HOST_LAUNCH_STOP. 
+2025-07-08 12:00:01 [debug] : Received event from notification service: ON_DID_LAUNCH_STOP. 
+2025-07-08 12:00:01 [debug] : [Debug Manager] Validating the launch configuration  'esprit [esprit]'. 
+2025-07-08 12:00:01 [info] : [Debug Manager] Starting launch in 'debug' mode using configuration: {"name":"esprit","type":"gdb","request":"launch","target":"${workspaceFolder}\\esprit\\top\\hls\\csim\\build\\csim.exe","cwd":"${workspaceFolder}\\esprit\\top\\hls\\csim\\build","gdbpath":"${env:XILINX_HLS}\\tps\\win64\\msys64\\mingw64\\bin\\gdb.exe","debugger_args":["--init-command=${env:XILINX_HLS}\\tps\\win64\\msys64\\mingw64\\bin\\gdbinit"],"valuesFormatting":"prettyPrinters","env":{"PATH":"C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fpo_v7_1;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fft_v9_1;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fir_v7_0;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\dds_v6_0;C:\\Xilinx\\Vitis_HLS\\2024.1\\tps\\mingw\\10.0.0\\win64.o\\nt\\bin"},"__configUri":"file:///c%3A/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/_ide/launch.json"} 
+2025-07-08 12:00:01 [debug] : [Debug Manager] Selecting the launch 'esprit [esprit]' in debug configuration UI 
+2025-07-08 12:00:01 [debug] : [hosted-plugin: 14768] Creating local connection: 31ebd09c-b97f-4769-9730-b0c405074543 
+2025-07-08 12:00:01 [debug] : Creating plugin connection: 31ebd09c-b97f-4769-9730-b0c405074543 
+2025-07-08 12:00:01 [debug] : [hosted-plugin: 14768] starting debug adapter session '31ebd09c-b97f-4769-9730-b0c405074543' 
+2025-07-08 12:00:01 [debug] : Creating local connection: 31ebd09c-b97f-4769-9730-b0c405074543 
+2025-07-08 12:00:01 [debug] : [Debug Manager] Received pre launch event on configuration:esprit [esprit] 
+2025-07-08 12:00:01 [debug] : [Debug Manager] Event{"name":"esprit","type":"gdb","request":"launch","target":"c:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls\\csim\\build\\csim.exe","cwd":"c:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls\\csim\\build","gdbpath":"C:/Xilinx/2025.1/Vitis\\tps\\win64\\msys64\\mingw64\\bin\\gdb.exe","debugger_args":["--init-command=C:/Xilinx/2025.1/Vitis\\tps\\win64\\msys64\\mingw64\\bin\\gdbinit"],"valuesFormatting":"prettyPrinters","env":{"PATH":"C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fpo_v7_1;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fft_v9_1;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fir_v7_0;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\dds_v6_0;C:\\Xilinx\\Vitis_HLS\\2024.1\\tps\\mingw\\10.0.0\\win64.o\\nt\\bin"},"__configUri":"file:///c%3A/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/_ide/launch.json"} 
+2025-07-08 12:00:01 [debug] : [Debug Manager] Validating the launch configuration  'esprit [esprit]'. 
+2025-07-08 12:00:01 [debug] : [Debug Manager] Adding breakpoints: main 
+2025-07-08 12:00:01 [debug] : [Debug Manager] Existing breakpoints: main 
+2025-07-08 12:00:01 [debug] : [Debug Manager] Breakpoint already exists : main 
+2025-07-08 12:00:01 [debug] : [Debug Manager] Updated the functional breakpoints {"0":[{"id":"1f74e7ef-8d01-401d-973e-005ba86dd20d","enabled":true,"raw":{"name":"main"}}]}
+2025-07-08 12:00:01 [debug] : [Debug Manager] Started debug session: esprit [esprit] 
+2025-07-08 12:00:01 [debug] : [hosted-plugin: 14768] Creating plugin connection: 31ebd09c-b97f-4769-9730-b0c405074543 
+2025-07-08 12:00:01 [debug] : [Debug Manager] Work directory for the configuration 'esprit [esprit]' already exists - c:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\csim\build. 
+2025-07-08 12:00:01 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["d7939f0a-0c67-43dd-b346-8d83cf3d6e27",null,11,null,null,null,null,"{\"name\":\"esprit\",\"type\":\"gdb\",\"request\":\"launch\",\"target\":\"c:\\\\Users\\\\matt\\\\OneDrive\\\\Dokumente\\\\__Master\\\\Vitis_HLS\\\\hls-esprit\\\\esprit\\\\top\\\\hls\\\\csim\\\\build\\\\csim.exe\",\"cwd\":\"c:\\\\Users\\\\matt\\\\OneDrive\\\\Dokumente\\\\__Master\\\\Vitis_HLS\\\\hls-esprit\\\\esprit\\\\top\\\\hls\\\\csim\\\\build\",\"gdbpath\":\"C:/Xilinx/2025.1/Vitis\\\\tps\\\\win64\\\\msys64\\\\mingw64\\\\bin\\\\gdb.exe\",\"debugger_args\":[\"--init-command=C:/Xilinx/2025.1/Vitis\\\\tps\\\\win64\\\\msys64\\\\mingw64\\\\bin\\\\gdbinit\"],\"valuesFormatting\":\"prettyPrinters\",\"env\":{\"PATH\":\"C:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\win64\\\\tools\\\\fpo_v7_1;C:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\win64\\\\tools\\\\fft_v9_1;C:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\win64\\\\tools\\\\fir_v7_0;C:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\win64\\\\tools\\\\dds_v6_0;C:\\\\Xilinx\\\\Vitis_HLS\\\\2024.1\\\\tps\\\\mingw\\\\10.0.0\\\\win64.o\\\\nt\\\\bin\"},\"__configUri\":\"file:///c%3A/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/_ide/launch.json\"}"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 12:00:01 [info] : [Debug Manager] Launch session has started on the configuration 'esprit [esprit]' 
+2025-07-08 12:00:01 [debug] : [Debug Manager] Start event received for launch configuration JSON: {"name":"esprit","type":"gdb","request":"launch","target":"c:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls\\csim\\build\\csim.exe","cwd":"c:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls\\csim\\build","gdbpath":"C:/Xilinx/2025.1/Vitis\\tps\\win64\\msys64\\mingw64\\bin\\gdb.exe","debugger_args":["--init-command=C:/Xilinx/2025.1/Vitis\\tps\\win64\\msys64\\mingw64\\bin\\gdbinit"],"valuesFormatting":"prettyPrinters","env":{"PATH":"C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fpo_v7_1;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fft_v9_1;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\fir_v7_0;C:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\dds_v6_0;C:\\Xilinx\\Vitis_HLS\\2024.1\\tps\\mingw\\10.0.0\\win64.o\\nt\\bin"},"__configUri":"file:///c%3A/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/_ide/launch.json"} 
+2025-07-08 12:00:01 [debug] : RIGEL SERVER 12:00:01 ERROR : Invalid project location 'null'. 
+2025-07-08 12:00:01 [debug] : [Debug Manager] Launch event posted to server using notification service - ON_DID_DC_HOST_LAUNCH_START 
+2025-07-08 12:00:01 [debug] : Received event from notification service: ON_DID_DC_HOST_LAUNCH_START. 
+2025-07-08 12:00:01 [debug] : Received event from notification service: ON_DID_LAUNCH_START. 
+2025-07-08 12:00:03 [debug] : [Debug Manager] Updated current debug session to 'esprit [esprit]' in the manager: 
+2025-07-08 12:00:17 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:00:19 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:00:20 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Xilinx/2025.1/Vitis/include/hls_stream.h"}
+2025-07-08 12:00:20 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Xilinx/2025.1/Vitis/include/hls_stream.h"}
+2025-07-08 12:00:29 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 12:00:29 [debug] : MonacoEditorModel.doSync - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 12:00:29 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 12:00:29 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 12:00:29 [debug] : MonacoEditorModel.doSync - exit - cancelled while looking for a resource {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 12:00:29 [debug] : MonacoEditorModel.doSync - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 12:00:29 [debug] : MonacoEditorModel.doSync - exit - cancelled {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 12:00:29 [debug] : MonacoEditorModel.doSync - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 12:00:29 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 9,
+        "startColumn": 1,
+        "endLineNumber": 9,
+        "endColumn": 1
+      },
+      "rangeLength": 0,
+      "text": "11:59:56 ERROR : Invalid project location 'null'.\r\n12:00:01 ERROR : Invalid project location 'null'.\r\n12:00:01 ERROR : Invalid project location 'null'.\r\n",
+      "rangeOffset": 890,
+      "forceMoveMarkers": true
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 3,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 12:00:29 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 12:00:29 [debug] : MonacoEditorModel.markAsDirty - exit - ignoring dirty changes enabled {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 12:00:29 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 12:00:29 [debug] : MonacoEditorModel.doSync - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-08 12:01:21 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:21 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Xilinx/2025.1/Vitis/include/hls_stream.h"}
+2025-07-08 12:01:21 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Xilinx/2025.1/Vitis/include/hls_stream.h"}
+2025-07-08 12:01:35 [debug] : [hosted-plugin: 14768] TextEditor is disposed! 
+2025-07-08 12:01:35 [debug] : [hosted-plugin: 14768] There is no document for breakpointinput:vs.editor.ICodeEditor%3A12 
+2025-07-08 12:01:35 [debug] : [hosted-plugin: 14768] TextEditor is disposed! 
+2025-07-08 12:01:39 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance_data.hpp"}
+2025-07-08 12:01:39 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance_data.hpp"}
+2025-07-08 12:01:39 [debug] : [hosted-plugin: 14768] TextEditor is disposed! 
+2025-07-08 12:01:39 [debug] : [hosted-plugin: 14768] There is no document for breakpointinput:vs.editor.ICodeEditor%3A14 
+2025-07-08 12:01:40 [debug] : [hosted-plugin: 14768] TextEditor is disposed! 
+2025-07-08 12:01:41 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.hpp"}
+2025-07-08 12:01:41 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.hpp"}
+2025-07-08 12:01:41 [debug] : [hosted-plugin: 14768] TextEditor is disposed! 
+2025-07-08 12:01:41 [debug] : [hosted-plugin: 14768] There is no document for breakpointinput:vs.editor.ICodeEditor%3A16 
+2025-07-08 12:01:41 [debug] : [hosted-plugin: 14768] TextEditor is disposed! 
+2025-07-08 12:01:47 [debug] : [hosted-plugin: 14768] TextEditor is disposed! 
+2025-07-08 12:01:47 [debug] : [hosted-plugin: 14768] TextEditor is disposed! 
+2025-07-08 12:01:47 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 37,
+        "startColumn": 1,
+        "endLineNumber": 37,
+        "endColumn": 1
+      },
+      "rangeLength": 0,
+      "text": "\r\n",
+      "rangeOffset": 787,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 2,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:47 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:47 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:47 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:47 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:48 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 38,
+        "startColumn": 1,
+        "endLineNumber": 38,
+        "endColumn": 1
+      },
+      "rangeLength": 0,
+      "text": "\r\n",
+      "rangeOffset": 789,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 3,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:48 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:48 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:48 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:48 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:49 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:49 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 39,
+        "startColumn": 1,
+        "endLineNumber": 39,
+        "endColumn": 1
+      },
+      "rangeLength": 0,
+      "text": "    //#include \"utils/x_matrix_utils.hpp\"\r\n    //printf(\"LS Debug Start\\n\");\r\n    //printf(\"X Matrix: \\n\");\r\n    //xf::solver::print_matrix<N, N, hls::x_complex<float>, xf::solver::NoTranspose>(matrixX);\r\n    //printf(\"...\\n\");\r\n    //printf(\"...\\n\");\r\n    //printf(\"LS Debug End\\n\");",
+      "rangeOffset": 791,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 4,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:49 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:49 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:49 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:49 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:50 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:54 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 43,
+        "startColumn": 1,
+        "endLineNumber": 45,
+        "endColumn": 32
+      },
+      "rangeLength": 79,
+      "text": "",
+      "rangeOffset": 996,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 5,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:54 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:54 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:54 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:54 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:54 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 42,
+        "startColumn": 95,
+        "endLineNumber": 43,
+        "endColumn": 1
+      },
+      "rangeLength": 2,
+      "text": "",
+      "rangeOffset": 994,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 6,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:54 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:54 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:54 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:54 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:55 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:55 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 40,
+        "startColumn": 1,
+        "endLineNumber": 41,
+        "endColumn": 30
+      },
+      "rangeLength": 64,
+      "text": "",
+      "rangeOffset": 834,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 7,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:55 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:55 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:55 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:55 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:56 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 39,
+        "startColumn": 42,
+        "endLineNumber": 40,
+        "endColumn": 1
+      },
+      "rangeLength": 2,
+      "text": "",
+      "rangeOffset": 832,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 8,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:56 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:56 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:56 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:56 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:57 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:58 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 40,
+        "startColumn": 1,
+        "endLineNumber": 40,
+        "endColumn": 7
+      },
+      "rangeLength": 6,
+      "text": "",
+      "rangeOffset": 834,
+      "forceMoveMarkers": false
+    },
+    {
+      "range": {
+        "startLineNumber": 39,
+        "startColumn": 1,
+        "endLineNumber": 39,
+        "endColumn": 7
+      },
+      "rangeLength": 6,
+      "text": "",
+      "rangeOffset": 791,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 9,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:58 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:58 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:58 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:58 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:59 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:59 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 40,
+        "startColumn": 89,
+        "endLineNumber": 40,
+        "endColumn": 89
+      },
+      "rangeLength": 0,
+      "text": "\r\n",
+      "rangeOffset": 916,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 10,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:59 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:59 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:59 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:01:59 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:01 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:13 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 45,
+        "startColumn": 24,
+        "endLineNumber": 45,
+        "endColumn": 24
+      },
+      "rangeLength": 0,
+      "text": "\r\n    ",
+      "rangeOffset": 1102,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 11,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:13 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:13 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:13 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:13 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:13 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 46,
+        "startColumn": 5,
+        "endLineNumber": 46,
+        "endColumn": 5
+      },
+      "rangeLength": 0,
+      "text": "\r\n    ",
+      "rangeOffset": 1108,
+      "forceMoveMarkers": false
+    },
+    {
+      "range": {
+        "startLineNumber": 46,
+        "startColumn": 1,
+        "endLineNumber": 46,
+        "endColumn": 5
+      },
+      "rangeLength": 4,
+      "text": "",
+      "rangeOffset": 1104,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 12,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:13 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:13 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:13 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:13 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 5,
+        "endLineNumber": 47,
+        "endColumn": 5
+      },
+      "rangeLength": 0,
+      "text": "f",
+      "rangeOffset": 1110,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 13,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 6,
+        "endLineNumber": 47,
+        "endColumn": 6
+      },
+      "rangeLength": 0,
+      "text": "l",
+      "rangeOffset": 1111,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 14,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 7,
+        "endLineNumber": 47,
+        "endColumn": 7
+      },
+      "rangeLength": 0,
+      "text": "o",
+      "rangeOffset": 1112,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 15,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 8,
+        "endLineNumber": 47,
+        "endColumn": 8
+      },
+      "rangeLength": 0,
+      "text": "a",
+      "rangeOffset": 1113,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 16,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 9,
+        "endLineNumber": 47,
+        "endColumn": 9
+      },
+      "rangeLength": 0,
+      "text": "t",
+      "rangeOffset": 1114,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 17,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 10,
+        "endLineNumber": 47,
+        "endColumn": 10
+      },
+      "rangeLength": 0,
+      "text": " ",
+      "rangeOffset": 1115,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 18,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:14 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:15 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 11,
+        "endLineNumber": 47,
+        "endColumn": 11
+      },
+      "rangeLength": 0,
+      "text": "d",
+      "rangeOffset": 1116,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 19,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:15 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:15 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:15 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:15 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:16 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 12,
+        "endLineNumber": 47,
+        "endColumn": 12
+      },
+      "rangeLength": 0,
+      "text": "b",
+      "rangeOffset": 1117,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 20,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:16 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:16 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:16 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:16 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:16 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 13,
+        "endLineNumber": 47,
+        "endColumn": 13
+      },
+      "rangeLength": 0,
+      "text": "g",
+      "rangeOffset": 1118,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 21,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:16 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:16 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:16 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:16 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:16 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 14,
+        "endLineNumber": 47,
+        "endColumn": 14
+      },
+      "rangeLength": 0,
+      "text": "_",
+      "rangeOffset": 1119,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 22,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:16 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:16 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:16 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:16 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 15,
+        "endLineNumber": 47,
+        "endColumn": 15
+      },
+      "rangeLength": 0,
+      "text": "e",
+      "rangeOffset": 1120,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 23,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 16,
+        "endLineNumber": 47,
+        "endColumn": 16
+      },
+      "rangeLength": 0,
+      "text": "i",
+      "rangeOffset": 1121,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 24,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 17,
+        "endLineNumber": 47,
+        "endColumn": 17
+      },
+      "rangeLength": 0,
+      "text": "g",
+      "rangeOffset": 1122,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 25,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 18,
+        "endLineNumber": 47,
+        "endColumn": 18
+      },
+      "rangeLength": 0,
+      "text": "v",
+      "rangeOffset": 1123,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 26,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 19,
+        "endLineNumber": 47,
+        "endColumn": 19
+      },
+      "rangeLength": 0,
+      "text": "a",
+      "rangeOffset": 1124,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 27,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 20,
+        "endLineNumber": 47,
+        "endColumn": 20
+      },
+      "rangeLength": 0,
+      "text": "l",
+      "rangeOffset": 1125,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 28,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 21,
+        "endLineNumber": 47,
+        "endColumn": 21
+      },
+      "rangeLength": 0,
+      "text": "s",
+      "rangeOffset": 1126,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 29,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:17 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:18 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 22,
+        "endLineNumber": 47,
+        "endColumn": 22
+      },
+      "rangeLength": 0,
+      "text": "[]",
+      "rangeOffset": 1127,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 30,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:18 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:18 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:18 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:18 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:19 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 23,
+        "endLineNumber": 47,
+        "endColumn": 23
+      },
+      "rangeLength": 0,
+      "text": "N",
+      "rangeOffset": 1128,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 31,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:19 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:19 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:19 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:19 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:20 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:20 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 25,
+        "endLineNumber": 47,
+        "endColumn": 25
+      },
+      "rangeLength": 0,
+      "text": "\r\n    ",
+      "rangeOffset": 1130,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 32,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:20 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:20 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:20 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:20 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 48,
+        "startColumn": 5,
+        "endLineNumber": 48,
+        "endColumn": 5
+      },
+      "rangeLength": 0,
+      "text": "f",
+      "rangeOffset": 1136,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 33,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 48,
+        "startColumn": 6,
+        "endLineNumber": 48,
+        "endColumn": 6
+      },
+      "rangeLength": 0,
+      "text": "l",
+      "rangeOffset": 1137,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 34,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 48,
+        "startColumn": 7,
+        "endLineNumber": 48,
+        "endColumn": 7
+      },
+      "rangeLength": 0,
+      "text": "o",
+      "rangeOffset": 1138,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 35,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 48,
+        "startColumn": 8,
+        "endLineNumber": 48,
+        "endColumn": 8
+      },
+      "rangeLength": 0,
+      "text": "a",
+      "rangeOffset": 1139,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 36,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 48,
+        "startColumn": 9,
+        "endLineNumber": 48,
+        "endColumn": 9
+      },
+      "rangeLength": 0,
+      "text": "t",
+      "rangeOffset": 1140,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 37,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 48,
+        "startColumn": 10,
+        "endLineNumber": 48,
+        "endColumn": 10
+      },
+      "rangeLength": 0,
+      "text": " ",
+      "rangeOffset": 1141,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 38,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:21 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:22 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 48,
+        "startColumn": 11,
+        "endLineNumber": 48,
+        "endColumn": 11
+      },
+      "rangeLength": 0,
+      "text": "m",
+      "rangeOffset": 1142,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 39,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:22 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:22 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:22 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:22 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:22 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 48,
+        "startColumn": 12,
+        "endLineNumber": 48,
+        "endColumn": 12
+      },
+      "rangeLength": 0,
+      "text": "d",
+      "rangeOffset": 1143,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 40,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:22 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:22 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:22 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:22 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:22 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 48,
+        "startColumn": 13,
+        "endLineNumber": 48,
+        "endColumn": 13
+      },
+      "rangeLength": 0,
+      "text": "l",
+      "rangeOffset": 1144,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 41,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:22 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:22 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:22 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:22 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:23 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:24 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 48,
+        "startColumn": 11,
+        "endLineNumber": 48,
+        "endColumn": 14
+      },
+      "rangeLength": 3,
+      "text": "mdl_costs",
+      "rangeOffset": 1142,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 42,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:24 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:24 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:24 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:24 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 48,
+        "startColumn": 11,
+        "endLineNumber": 48,
+        "endColumn": 11
+      },
+      "rangeLength": 0,
+      "text": "d",
+      "rangeOffset": 1142,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 43,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 48,
+        "startColumn": 12,
+        "endLineNumber": 48,
+        "endColumn": 12
+      },
+      "rangeLength": 0,
+      "text": "b",
+      "rangeOffset": 1143,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 44,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 48,
+        "startColumn": 13,
+        "endLineNumber": 48,
+        "endColumn": 13
+      },
+      "rangeLength": 0,
+      "text": "g",
+      "rangeOffset": 1144,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 45,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 48,
+        "startColumn": 14,
+        "endLineNumber": 48,
+        "endColumn": 14
+      },
+      "rangeLength": 0,
+      "text": "_",
+      "rangeOffset": 1145,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 46,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:25 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:26 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:29 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 48,
+        "startColumn": 24,
+        "endLineNumber": 48,
+        "endColumn": 24
+      },
+      "rangeLength": 0,
+      "text": "[]",
+      "rangeOffset": 1155,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 47,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:29 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:29 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:29 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:29 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:30 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:31 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 25,
+        "endLineNumber": 47,
+        "endColumn": 25
+      },
+      "rangeLength": 0,
+      "text": "[]",
+      "rangeOffset": 1130,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 48,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:31 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:31 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:31 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:31 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:32 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 48,
+        "startColumn": 26,
+        "endLineNumber": 48,
+        "endColumn": 26
+      },
+      "rangeLength": 0,
+      "text": "[]",
+      "rangeOffset": 1159,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 49,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:32 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:32 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:32 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:32 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:33 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:33 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 26,
+        "endLineNumber": 47,
+        "endColumn": 26
+      },
+      "rangeLength": 0,
+      "text": "1",
+      "rangeOffset": 1131,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 50,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:33 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:33 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:33 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:33 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:35 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 48,
+        "startColumn": 27,
+        "endLineNumber": 48,
+        "endColumn": 27
+      },
+      "rangeLength": 0,
+      "text": "1",
+      "rangeOffset": 1161,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 51,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:35 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:35 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:35 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:35 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:36 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:38 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 48,
+        "startColumn": 25,
+        "endLineNumber": 48,
+        "endColumn": 25
+      },
+      "rangeLength": 0,
+      "text": "N",
+      "rangeOffset": 1159,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 52,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:38 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:38 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:38 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:38 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:40 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:42 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 47,
+        "startColumn": 28,
+        "endLineNumber": 47,
+        "endColumn": 28
+      },
+      "rangeLength": 0,
+      "text": ";",
+      "rangeOffset": 1133,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 53,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:42 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:42 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:42 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:42 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:44 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:47 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 48,
+        "startColumn": 30,
+        "endLineNumber": 48,
+        "endColumn": 30
+      },
+      "rangeLength": 0,
+      "text": ";",
+      "rangeOffset": 1165,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 54,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:47 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:47 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:47 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:47 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:48 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:50 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 53,
+        "startColumn": 50,
+        "endLineNumber": 53,
+        "endColumn": 50
+      },
+      "rangeLength": 0,
+      "text": "\r\n        ",
+      "rangeOffset": 1335,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 55,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:50 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:50 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:50 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:50 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:51 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 54,
+        "startColumn": 9,
+        "endLineNumber": 54,
+        "endColumn": 9
+      },
+      "rangeLength": 0,
+      "text": "dbg_eigvals[N][1]",
+      "rangeOffset": 1345,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 56,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:51 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:51 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:51 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:51 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:52 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:53 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 54,
+        "startColumn": 24,
+        "endLineNumber": 54,
+        "endColumn": 25
+      },
+      "rangeLength": 1,
+      "text": "",
+      "rangeOffset": 1360,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 57,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:53 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:53 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:53 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:53 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:53 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 54,
+        "startColumn": 24,
+        "endLineNumber": 54,
+        "endColumn": 24
+      },
+      "rangeLength": 0,
+      "text": "0",
+      "rangeOffset": 1360,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 58,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:53 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:53 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:53 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:53 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:56 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 54,
+        "startColumn": 21,
+        "endLineNumber": 54,
+        "endColumn": 22
+      },
+      "rangeLength": 1,
+      "text": "",
+      "rangeOffset": 1357,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 59,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:56 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:56 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:56 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:56 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:56 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 54,
+        "startColumn": 21,
+        "endLineNumber": 54,
+        "endColumn": 21
+      },
+      "rangeLength": 0,
+      "text": "i",
+      "rangeOffset": 1357,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 60,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:56 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:56 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:56 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:56 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:57 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 54,
+        "startColumn": 26,
+        "endLineNumber": 54,
+        "endColumn": 26
+      },
+      "rangeLength": 0,
+      "text": " ",
+      "rangeOffset": 1362,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 61,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:57 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:57 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:57 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:57 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:58 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 54,
+        "startColumn": 27,
+        "endLineNumber": 54,
+        "endColumn": 27
+      },
+      "rangeLength": 0,
+      "text": "=",
+      "rangeOffset": 1363,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 62,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:58 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:58 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:58 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:58 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:58 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 54,
+        "startColumn": 28,
+        "endLineNumber": 54,
+        "endColumn": 28
+      },
+      "rangeLength": 0,
+      "text": " ",
+      "rangeOffset": 1364,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 63,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:58 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:58 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:58 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:02:58 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:00 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:02 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 54,
+        "startColumn": 29,
+        "endLineNumber": 54,
+        "endColumn": 29
+      },
+      "rangeLength": 0,
+      "text": "eigvals[i]",
+      "rangeOffset": 1365,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 64,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:02 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:02 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:02 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:02 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:02 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Xilinx/2025.1/Vitis/include/hls_x_complex.h"}
+2025-07-08 12:03:02 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Xilinx/2025.1/Vitis/include/hls_x_complex.h"}
+2025-07-08 12:03:03 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:03 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 54,
+        "startColumn": 39,
+        "endLineNumber": 54,
+        "endColumn": 39
+      },
+      "rangeLength": 0,
+      "text": ";",
+      "rangeOffset": 1375,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 65,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:03 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:03 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:03 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:03 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:03 [debug] : onWillSave listeners should provide edits, not directly alter the document. 
+2025-07-08 12:03:04 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:05 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:05 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:26 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 70,
+        "startColumn": 73,
+        "endLineNumber": 70,
+        "endColumn": 73
+      },
+      "rangeLength": 0,
+      "text": "\r\n        ",
+      "rangeOffset": 1871,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 66,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:26 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:26 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:26 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:26 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:27 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Xilinx/2025.1/Vitis/include/hls_math.h"}
+2025-07-08 12:03:27 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Xilinx/2025.1/Vitis/include/hls_math.h"}
+2025-07-08 12:03:27 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 71,
+        "startColumn": 9,
+        "endLineNumber": 71,
+        "endColumn": 9
+      },
+      "rangeLength": 0,
+      "text": "dbg_mdl_costs[N][1]",
+      "rangeOffset": 1881,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 67,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:27 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:27 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:27 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:27 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:27 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Xilinx/2025.1/Vitis/include/hls_math.h"}
+2025-07-08 12:03:27 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Xilinx/2025.1/Vitis/include/hls_math.h"}
+2025-07-08 12:03:28 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:29 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 71,
+        "startColumn": 26,
+        "endLineNumber": 71,
+        "endColumn": 27
+      },
+      "rangeLength": 1,
+      "text": "",
+      "rangeOffset": 1898,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 68,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:29 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:29 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:29 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:29 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:30 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 71,
+        "startColumn": 26,
+        "endLineNumber": 71,
+        "endColumn": 26
+      },
+      "rangeLength": 0,
+      "text": "0",
+      "rangeOffset": 1898,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 69,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:30 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:30 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:30 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:30 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:31 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:34 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 71,
+        "startColumn": 23,
+        "endLineNumber": 71,
+        "endColumn": 24
+      },
+      "rangeLength": 1,
+      "text": "",
+      "rangeOffset": 1895,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 70,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:34 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:34 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:34 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:34 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:34 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 71,
+        "startColumn": 23,
+        "endLineNumber": 71,
+        "endColumn": 23
+      },
+      "rangeLength": 0,
+      "text": "d",
+      "rangeOffset": 1895,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 71,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:34 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:34 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:34 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:34 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:36 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:36 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 71,
+        "startColumn": 27,
+        "endLineNumber": 71,
+        "endColumn": 27
+      },
+      "rangeLength": 0,
+      "text": " ",
+      "rangeOffset": 1899,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 72,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:36 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:36 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:36 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:36 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:36 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 71,
+        "startColumn": 27,
+        "endLineNumber": 71,
+        "endColumn": 28
+      },
+      "rangeLength": 1,
+      "text": "",
+      "rangeOffset": 1899,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 73,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:36 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:36 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:36 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:36 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:37 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 71,
+        "startColumn": 28,
+        "endLineNumber": 71,
+        "endColumn": 28
+      },
+      "rangeLength": 0,
+      "text": " ",
+      "rangeOffset": 1900,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 74,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:37 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:37 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:37 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:37 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:37 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 71,
+        "startColumn": 29,
+        "endLineNumber": 71,
+        "endColumn": 29
+      },
+      "rangeLength": 0,
+      "text": "=",
+      "rangeOffset": 1901,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 75,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:37 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:37 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:37 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:37 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:37 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 71,
+        "startColumn": 30,
+        "endLineNumber": 71,
+        "endColumn": 30
+      },
+      "rangeLength": 0,
+      "text": " ",
+      "rangeOffset": 1902,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 76,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:37 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:37 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:37 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:37 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:38 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:41 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 71,
+        "startColumn": 31,
+        "endLineNumber": 71,
+        "endColumn": 31
+      },
+      "rangeLength": 0,
+      "text": "dbg_mdl_costs",
+      "rangeOffset": 1903,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 77,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:41 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:41 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:41 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:41 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:42 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:45 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 71,
+        "startColumn": 31,
+        "endLineNumber": 71,
+        "endColumn": 35
+      },
+      "rangeLength": 4,
+      "text": "",
+      "rangeOffset": 1903,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 78,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:45 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:45 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:45 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:45 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:46 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:47 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 71,
+        "startColumn": 40,
+        "endLineNumber": 71,
+        "endColumn": 40
+      },
+      "rangeLength": 0,
+      "text": "[]",
+      "rangeOffset": 1912,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 79,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:47 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:47 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:47 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:47 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:47 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 71,
+        "startColumn": 41,
+        "endLineNumber": 71,
+        "endColumn": 41
+      },
+      "rangeLength": 0,
+      "text": "d",
+      "rangeOffset": 1913,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 80,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:47 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:47 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:47 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:47 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:48 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:49 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 71,
+        "startColumn": 43,
+        "endLineNumber": 71,
+        "endColumn": 43
+      },
+      "rangeLength": 0,
+      "text": ";",
+      "rangeOffset": 1915,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 81,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:49 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:49 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:49 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:49 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:51 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:03:52 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:01 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 40,
+        "startColumn": 1,
+        "endLineNumber": 40,
+        "endColumn": 89
+      },
+      "rangeLength": 88,
+      "text": "",
+      "rangeOffset": 828,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 82,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:01 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:01 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:01 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:01 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:03 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 39,
+        "startColumn": 36,
+        "endLineNumber": 40,
+        "endColumn": 1
+      },
+      "rangeLength": 2,
+      "text": "",
+      "rangeOffset": 826,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 83,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:03 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:03 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:03 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:03 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:04 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:06 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 72,
+        "startColumn": 1,
+        "endLineNumber": 72,
+        "endColumn": 1
+      },
+      "rangeLength": 0,
+      "text": "\r\n",
+      "rangeOffset": 1835,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 84,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:06 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:06 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:06 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:06 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:07 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 73,
+        "startColumn": 1,
+        "endLineNumber": 73,
+        "endColumn": 1
+      },
+      "rangeLength": 0,
+      "text": "    ",
+      "rangeOffset": 1837,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 85,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:07 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:07 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:07 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:07 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:07 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 73,
+        "startColumn": 5,
+        "endLineNumber": 73,
+        "endColumn": 5
+      },
+      "rangeLength": 0,
+      "text": "xf::solver::print_matrix<N, N, hls::x_complex<float>, xf::solver::NoTranspose>(matrixX);",
+      "rangeOffset": 1841,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 86,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:07 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:07 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:07 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:07 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:08 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:10 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 73,
+        "startColumn": 33,
+        "endLineNumber": 73,
+        "endColumn": 34
+      },
+      "rangeLength": 1,
+      "text": "",
+      "rangeOffset": 1869,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 87,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:10 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:10 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:10 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:10 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:10 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 73,
+        "startColumn": 33,
+        "endLineNumber": 73,
+        "endColumn": 33
+      },
+      "rangeLength": 0,
+      "text": "1",
+      "rangeOffset": 1869,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 88,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:10 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:10 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:10 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:10 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:11 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:13 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 73,
+        "startColumn": 84,
+        "endLineNumber": 73,
+        "endColumn": 91
+      },
+      "rangeLength": 7,
+      "text": "dbg_eigvals",
+      "rangeOffset": 1920,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 89,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:13 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:13 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:13 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:13 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:14 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:15 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp"}
+2025-07-08 12:04:15 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp"}
+2025-07-08 12:04:16 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp"}
+2025-07-08 12:04:16 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp"}
+2025-07-08 12:04:20 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 73,
+        "startColumn": 97,
+        "endLineNumber": 73,
+        "endColumn": 97
+      },
+      "rangeLength": 0,
+      "text": "\r\n    ",
+      "rangeOffset": 1933,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 90,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:20 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:20 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:20 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:20 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:23 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:23 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 74,
+        "startColumn": 5,
+        "endLineNumber": 74,
+        "endColumn": 5
+      },
+      "rangeLength": 0,
+      "text": "xf::solver::print_matrix<N, 1, hls::x_complex<float>, xf::solver::NoTranspose>(dbg_eigvals);",
+      "rangeOffset": 1939,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 91,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:23 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:23 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:23 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:23 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:24 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp"}
+2025-07-08 12:04:24 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp"}
+2025-07-08 12:04:27 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 74,
+        "startColumn": 84,
+        "endLineNumber": 74,
+        "endColumn": 95
+      },
+      "rangeLength": 11,
+      "text": "dbg_mdl_costs",
+      "rangeOffset": 2018,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 92,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:27 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:27 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:27 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:27 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:28 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:28 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:29 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:29 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:30 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:30 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:30 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp"}
+2025-07-08 12:04:30 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp"}
+2025-07-08 12:04:30 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:04:32 [debug] : [Hls Flow Server] Executing method:runOperation with connection:(object). {"0":"request:","1":{"componentLocation":"C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit","operationType":0}}
+2025-07-08 12:04:32 [debug] : Received event from notification service: ON_DID_LAUNCH_START. 
+2025-07-08 12:04:51 [debug] : Received event from notification service: ON_DID_UPDATE_SUMMARY. 
+2025-07-08 12:04:51 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["c700ae40-5515-4f56-aee5-de8355dc0ae0",null,53,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 12:04:51 [debug] : Received event from notification service: ON_START_ANALYSIS_PROGRESS. 
+2025-07-08 12:04:51 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["53155351-5bd6-49de-9557-d0fd189541e9",null,54,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 12:04:51 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-08 12:04:51 [debug] : [Hls Flow Server] Executing method:cancelOperation with connection:(object). {"0":"request:","1":{"componentLocation":"C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit","operationType":0}}
+2025-07-08 12:04:51 [debug] : Received event from notification service: ON_DID_LAUNCH_STOP. 
+2025-07-08 12:04:51 [debug] : Received event from notification service: ON_DID_UPDATE_SUMMARY. 
+2025-07-08 12:04:53 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["8c87cb57-4647-4706-90ce-c5591b58cc24",null,53,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 12:04:53 [debug] : Received event from notification service: ON_START_ANALYSIS_PROGRESS. 
+2025-07-08 12:04:53 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["9855bc51-067c-4fe8-aa35-52e72376a438",null,54,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 12:04:54 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-08 12:05:00 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:05:00 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:05:00 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:05:01 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp"}
+2025-07-08 12:05:01 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp"}
+2025-07-08 12:05:05 [debug] : [Hls Flow Server] Executing method:runOperation with connection:(object). {"0":"request:","1":{"componentLocation":"C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit","operationType":0}}
+2025-07-08 12:05:05 [debug] : Received event from notification service: ON_DID_LAUNCH_START. 
+2025-07-08 12:05:20 [debug] : Received event from notification service: ON_DID_UPDATE_SUMMARY. 
+2025-07-08 12:05:21 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["adcbb48b-a030-4e74-8dcc-8e0874bfff36",null,53,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 12:05:23 [debug] : Received event from notification service: ON_DID_UPDATE_SUMMARY. 
+2025-07-08 12:05:23 [debug] : [Hls Flow Server] Executing method:cancelOperation with connection:(object). {"0":"request:","1":{"componentLocation":"C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit","operationType":0}}
+2025-07-08 12:05:23 [debug] : Received event from notification service: ON_DID_LAUNCH_STOP. 
+2025-07-08 12:05:23 [debug] : Received event from notification service: ON_DID_UPDATE_SUMMARY. 
+2025-07-08 12:05:23 [debug] : Received event from notification service: ON_START_ANALYSIS_PROGRESS. 
+2025-07-08 12:05:23 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["65dbe39c-62cb-4f81-8680-e5fb0dc06455",null,54,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 12:05:23 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["f93c0af7-4701-47af-ac07-3cdc704dc10e",null,53,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 12:05:24 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["63d4b930-f201-4cdf-82ff-c3e6f76e4e93",null,53,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 12:05:24 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-08 12:05:24 [debug] : Received event from notification service: ON_START_ANALYSIS_PROGRESS. 
+2025-07-08 12:05:24 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["d0ea682e-d522-4dfe-a43e-825369deb7a1",null,54,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 12:05:24 [debug] : Received event from notification service: ON_START_ANALYSIS_PROGRESS. 
+2025-07-08 12:05:24 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-08 12:05:24 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["869f776d-65bb-4a56-afbd-2dbec8a5cf54",null,54,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-08 12:05:25 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-08 12:05:40 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:05:40 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:05:43 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:05:43 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:05:43 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:05:44 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp"}
+2025-07-08 12:05:49 [debug] : socked closed 
+2025-07-08 12:05:49 [debug] : closing connection for 1 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/localization-server'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/os'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/commands'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/keyboard'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/logger'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/messageService'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/ChannelCloseService'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/startup-workspace'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/rigel-workspace'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/remote-filesystem'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/envs'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/workspace'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/stopwatch'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/rigel-utils'. 
+2025-07-08 12:05:49 [debug] : [Rigel Utils Server] Disposing objects in backend. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/application'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/i18n'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/quickInput'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/project'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/component'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/feature-registry'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/debugger'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/debug'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/shell-terminal'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/quickPick'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/task'. 
+2025-07-08 12:05:49 [debug] : a client has disconnected - removed from list: 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/search'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/hostedPlugin'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/plugin-ext'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/plugin-paths'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/vsx-environment'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/request-service'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/cli-preferences'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/server'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/repository'. 
+2025-07-08 12:05:49 [debug] : [Repository Server] Disposing objects in backend. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/program_flash'. 
+2025-07-08 12:05:49 [debug] : [Program Flash Server] Disposing objects in backend. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/build'. 
+2025-07-08 12:05:49 [debug] : [Build Server] Disposing objects in backend. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path 'services/rigel-backend-helper'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/aie'. 
+2025-07-08 12:05:49 [debug] : [AIE Server] Disposing objects in backend. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/analysis'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/notification'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/recent-summaries'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/platform'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/hls/l1library/service'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/elf-reader'. 
+2025-07-08 12:05:49 [debug] : [Elf Reader Server] Disposing objects in backend. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/rigel_explorer'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/linker-script'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/rigel-logger'. 
+2025-07-08 12:05:49 [debug] : [Logger Server] Disposing objects in backend. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/vitis-hls'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/device'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/vcxx'. 
+2025-07-08 12:05:49 [debug] : [Rigel Vcxx Server] Disposing objects in backend. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/mini-browser-service'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/hls/report'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/hls/common/data/info'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/flow_navigator'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/hls/common/file/service'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/hls/dataflow/info'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/hls/directive'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/hls_flow'. 
+2025-07-08 12:05:49 [debug] : [Hls Flow Server] Disposing objects in backend. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/project-utils'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/bootgen'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/cdo-utils'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/report-model'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/hls/wave/open'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/search-in-workspace'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/keyStore'. 
+2025-07-08 12:05:49 [debug] : Closing channel on service path '/services/languagePackService'. 
+2025-07-08 12:05:49 [debug] : Uncaught Exception:  {"0":"Error: client namespace disconnect"}
+2025-07-08 12:05:49 [debug] : Error: client namespace disconnect
+    at C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:44345
+    at Map.forEach (<anonymous>)
+    at C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:44324
+    at C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:15380
+    at s.invoke (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:15470)
+    at a.fire (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:17273)
+    at C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:38965
+    at Map.forEach (<anonymous>)
+    at Object.<anonymous> (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:38935)
+    at e.dispose (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:13001)
+    at t.DisposableCollection.dispose (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:12718)
+    at t.ChannelMultiplexer.dispose (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:40869)
+    at t.ChannelMultiplexer.onUnderlyingChannelClose (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:39093)
+    at C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:38603
+    at C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:15380
+    at s.invoke (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:15470) 
+2025-07-08 12:05:49 [debug] : [hosted-plugin: 14768] DEACTIVATE CONFIG LSP EXTENSION 
