@@ -38,6 +38,7 @@ inline int minimum_index(int N, float array[N]){
 template <int N>
 void mdl(float tol, int numberSnapshots, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm, int& numberSources){
     float eigvals[N];
+    float noise_eigvals[N][N]; // only first N-d will be used. Local array 'noise_eigvals[N-d]' can't be synthesized: "he GCC/LLVM intrinsic function 'stacksave' is not supported"
     float mdl_costs[N];
 
     for(int i = 0; i < N; i++){
@@ -48,15 +49,13 @@ void mdl(float tol, int numberSnapshots, hls::stream<hls::x_complex<float>> &vec
 
     for(int d = 0; d < N; d++){
     #pragma HLS UNROLL
-
-        float noise_eigvals[N-d];
         for(int i = 0; i < (N-d); i++){
         #pragma HLS UNROLL
-            noise_eigvals[i] = eigvals[d+i];
+            noise_eigvals[d][i] = eigvals[d+i];
         }
 
-        float amean = arithmetic_mean(N-d, noise_eigvals);
-        float gmean = geometric_mean(N-d, noise_eigvals);
+        float amean = arithmetic_mean(N-d, noise_eigvals[d]);
+        float gmean = geometric_mean(N-d, noise_eigvals[d]);
 
         float L = ((N-d)*numberSnapshots) * hls::logf(amean/gmean);
         mdl_costs[d] = L + 0.5*(d*(2*N-d)+1)*hls::logf(numberSnapshots);

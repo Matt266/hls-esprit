@@ -124,7 +124,7 @@
 					<Obj>
 						<type>1</type>
 						<id>4</id>
-						<name>vectorPhasorsStrm</name>
+						<name>vectorEigvalsStrm</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -160,7 +160,7 @@
 					<Obj>
 						<type>1</type>
 						<id>5</id>
-						<name>vectorDoAsStrm</name>
+						<name>NumberSourcesStrm</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -170,7 +170,7 @@
 							<count>0</count>
 							<item_version>0</item_version>
 						</inlineStackInfo>
-						<originalName>vectorDoAsStrm</originalName>
+						<originalName>NumberSourcesStrm</originalName>
 						<rtlName></rtlName>
 						<control></control>
 						<opType></opType>
@@ -193,24 +193,38 @@
 			</item>
 		</ports>
 		<nodes class_id="8" tracking_level="0" version="0">
-			<count>6</count>
+			<count>3</count>
 			<item_version>0</item_version>
 			<item class_id="9" tracking_level="1" version="0" object_id="_6">
 				<Value>
 					<Obj>
 						<type>0</type>
-						<id>25</id>
-						<name>call_ret</name>
-						<fileName></fileName>
-						<fileDirectory></fileDirectory>
-						<lineNumber>0</lineNumber>
-						<contextFuncName></contextFuncName>
-						<contextNormFuncName></contextNormFuncName>
+						<id>30</id>
+						<name>numberSources</name>
+						<fileName>top.cpp</fileName>
+						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
+						<lineNumber>32</lineNumber>
+						<contextFuncName>top</contextFuncName>
+						<contextNormFuncName>top</contextNormFuncName>
 						<inlineStackInfo>
-							<count>0</count>
+							<count>1</count>
 							<item_version>0</item_version>
+							<item class_id="10" tracking_level="0" version="0">
+								<first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
+								<second class_id="11" tracking_level="0" version="0">
+									<count>1</count>
+									<item_version>0</item_version>
+									<item class_id="12" tracking_level="0" version="0">
+										<first class_id="13" tracking_level="0" version="0">
+											<first>top.cpp</first>
+											<second>top</second>
+										</first>
+										<second>32</second>
+									</item>
+								</second>
+							</item>
 						</inlineStackInfo>
-						<originalName></originalName>
+						<originalName>numberSources</originalName>
 						<rtlName></rtlName>
 						<control></control>
 						<opType></opType>
@@ -221,15 +235,20 @@
 						<coreId>4294967295</coreId>
 						<rtlModuleName></rtlModuleName>
 					</Obj>
-					<bitwidth>96</bitwidth>
+					<bitwidth>32</bitwidth>
 				</Value>
 				<oprand_edges>
-					<count>4</count>
+					<count>9</count>
 					<item_version>0</item_version>
-					<item>33</item>
-					<item>34</item>
 					<item>35</item>
 					<item>36</item>
+					<item>41</item>
+					<item>42</item>
+					<item>43</item>
+					<item>44</item>
+					<item>45</item>
+					<item>46</item>
+					<item>47</item>
 				</oprand_edges>
 				<opcode>call</opcode>
 				<m_Display>0</m_Display>
@@ -244,196 +263,7 @@
 				<Value>
 					<Obj>
 						<type>0</type>
-						<id>26</id>
-						<name>bitcast_ln31_loc_channel</name>
-						<fileName></fileName>
-						<fileDirectory></fileDirectory>
-						<lineNumber>0</lineNumber>
-						<contextFuncName></contextFuncName>
-						<contextNormFuncName></contextNormFuncName>
-						<inlineStackInfo>
-							<count>0</count>
-							<item_version>0</item_version>
-						</inlineStackInfo>
-						<originalName></originalName>
-						<rtlName></rtlName>
-						<control></control>
-						<opType></opType>
-						<implIndex></implIndex>
-						<coreName></coreName>
-						<isStorage>0</isStorage>
-						<storageDepth>0</storageDepth>
-						<coreId>4294967295</coreId>
-						<rtlModuleName></rtlModuleName>
-					</Obj>
-					<bitwidth>32</bitwidth>
-				</Value>
-				<oprand_edges>
-					<count>1</count>
-					<item_version>0</item_version>
-					<item>37</item>
-				</oprand_edges>
-				<opcode>extractvalue</opcode>
-				<m_Display>0</m_Display>
-				<m_isOnCriticalPath>0</m_isOnCriticalPath>
-				<m_isLCDNode>0</m_isLCDNode>
-				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>0.00</m_delay>
-				<m_topoIndex>2</m_topoIndex>
-				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
-			</item>
-			<item class_id_reference="9" object_id="_8">
-				<Value>
-					<Obj>
-						<type>0</type>
-						<id>27</id>
-						<name>bitcast_ln31_1_loc_channel</name>
-						<fileName></fileName>
-						<fileDirectory></fileDirectory>
-						<lineNumber>0</lineNumber>
-						<contextFuncName></contextFuncName>
-						<contextNormFuncName></contextNormFuncName>
-						<inlineStackInfo>
-							<count>0</count>
-							<item_version>0</item_version>
-						</inlineStackInfo>
-						<originalName></originalName>
-						<rtlName></rtlName>
-						<control></control>
-						<opType></opType>
-						<implIndex></implIndex>
-						<coreName></coreName>
-						<isStorage>0</isStorage>
-						<storageDepth>0</storageDepth>
-						<coreId>4294967295</coreId>
-						<rtlModuleName></rtlModuleName>
-					</Obj>
-					<bitwidth>32</bitwidth>
-				</Value>
-				<oprand_edges>
-					<count>1</count>
-					<item_version>0</item_version>
-					<item>38</item>
-				</oprand_edges>
-				<opcode>extractvalue</opcode>
-				<m_Display>0</m_Display>
-				<m_isOnCriticalPath>0</m_isOnCriticalPath>
-				<m_isLCDNode>0</m_isLCDNode>
-				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>0.00</m_delay>
-				<m_topoIndex>3</m_topoIndex>
-				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
-			</item>
-			<item class_id_reference="9" object_id="_9">
-				<Value>
-					<Obj>
-						<type>0</type>
-						<id>28</id>
-						<name>bitcast_ln31_2_loc_channel</name>
-						<fileName></fileName>
-						<fileDirectory></fileDirectory>
-						<lineNumber>0</lineNumber>
-						<contextFuncName></contextFuncName>
-						<contextNormFuncName></contextNormFuncName>
-						<inlineStackInfo>
-							<count>0</count>
-							<item_version>0</item_version>
-						</inlineStackInfo>
-						<originalName></originalName>
-						<rtlName></rtlName>
-						<control></control>
-						<opType></opType>
-						<implIndex></implIndex>
-						<coreName></coreName>
-						<isStorage>0</isStorage>
-						<storageDepth>0</storageDepth>
-						<coreId>4294967295</coreId>
-						<rtlModuleName></rtlModuleName>
-					</Obj>
-					<bitwidth>32</bitwidth>
-				</Value>
-				<oprand_edges>
-					<count>1</count>
-					<item_version>0</item_version>
-					<item>39</item>
-				</oprand_edges>
-				<opcode>extractvalue</opcode>
-				<m_Display>0</m_Display>
-				<m_isOnCriticalPath>0</m_isOnCriticalPath>
-				<m_isLCDNode>0</m_isLCDNode>
-				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>0.00</m_delay>
-				<m_topoIndex>4</m_topoIndex>
-				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
-			</item>
-			<item class_id_reference="9" object_id="_10">
-				<Value>
-					<Obj>
-						<type>0</type>
-						<id>29</id>
-						<name>_ln31</name>
-						<fileName>top.cpp</fileName>
-						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>31</lineNumber>
-						<contextFuncName>top</contextFuncName>
-						<contextNormFuncName>top</contextNormFuncName>
-						<inlineStackInfo>
-							<count>1</count>
-							<item_version>0</item_version>
-							<item class_id="11" tracking_level="0" version="0">
-								<first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
-								<second class_id="12" tracking_level="0" version="0">
-									<count>1</count>
-									<item_version>0</item_version>
-									<item class_id="13" tracking_level="0" version="0">
-										<first class_id="14" tracking_level="0" version="0">
-											<first>top.cpp</first>
-											<second>top</second>
-										</first>
-										<second>31</second>
-									</item>
-								</second>
-							</item>
-						</inlineStackInfo>
-						<originalName></originalName>
-						<rtlName></rtlName>
-						<control></control>
-						<opType></opType>
-						<implIndex></implIndex>
-						<coreName></coreName>
-						<isStorage>0</isStorage>
-						<storageDepth>0</storageDepth>
-						<coreId>4294967295</coreId>
-						<rtlModuleName></rtlModuleName>
-					</Obj>
-					<bitwidth>0</bitwidth>
-				</Value>
-				<oprand_edges>
-					<count>8</count>
-					<item_version>0</item_version>
-					<item>41</item>
-					<item>42</item>
-					<item>43</item>
-					<item>44</item>
-					<item>45</item>
-					<item>46</item>
-					<item>47</item>
-					<item>48</item>
-				</oprand_edges>
-				<opcode>call</opcode>
-				<m_Display>0</m_Display>
-				<m_isOnCriticalPath>0</m_isOnCriticalPath>
-				<m_isLCDNode>0</m_isLCDNode>
-				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>10.2</m_delay>
-				<m_topoIndex>5</m_topoIndex>
-				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
-			</item>
-			<item class_id_reference="9" object_id="_11">
-				<Value>
-					<Obj>
-						<type>0</type>
-						<id>30</id>
+						<id>31</id>
 						<name>_ln32</name>
 						<fileName>top.cpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
@@ -472,6 +302,64 @@
 					<bitwidth>0</bitwidth>
 				</Value>
 				<oprand_edges>
+					<count>3</count>
+					<item_version>0</item_version>
+					<item>38</item>
+					<item>39</item>
+					<item>40</item>
+				</oprand_edges>
+				<opcode>call</opcode>
+				<m_Display>0</m_Display>
+				<m_isOnCriticalPath>0</m_isOnCriticalPath>
+				<m_isLCDNode>0</m_isLCDNode>
+				<m_isStartOfPath>0</m_isStartOfPath>
+				<m_delay>3.47</m_delay>
+				<m_topoIndex>2</m_topoIndex>
+				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
+			</item>
+			<item class_id_reference="9" object_id="_8">
+				<Value>
+					<Obj>
+						<type>0</type>
+						<id>32</id>
+						<name>_ln34</name>
+						<fileName>top.cpp</fileName>
+						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
+						<lineNumber>34</lineNumber>
+						<contextFuncName>top</contextFuncName>
+						<contextNormFuncName>top</contextNormFuncName>
+						<inlineStackInfo>
+							<count>1</count>
+							<item_version>0</item_version>
+							<item>
+								<first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
+								<second>
+									<count>1</count>
+									<item_version>0</item_version>
+									<item>
+										<first>
+											<first>top.cpp</first>
+											<second>top</second>
+										</first>
+										<second>34</second>
+									</item>
+								</second>
+							</item>
+						</inlineStackInfo>
+						<originalName></originalName>
+						<rtlName></rtlName>
+						<control></control>
+						<opType></opType>
+						<implIndex></implIndex>
+						<coreName></coreName>
+						<isStorage>0</isStorage>
+						<storageDepth>0</storageDepth>
+						<coreId>4294967295</coreId>
+						<rtlModuleName></rtlModuleName>
+					</Obj>
+					<bitwidth>0</bitwidth>
+				</Value>
+				<oprand_edges>
 					<count>0</count>
 					<item_version>0</item_version>
 				</oprand_edges>
@@ -481,19 +369,19 @@
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
 				<m_delay>0.00</m_delay>
-				<m_topoIndex>6</m_topoIndex>
+				<m_topoIndex>3</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
 		</nodes>
 		<consts class_id="15" tracking_level="0" version="0">
 			<count>2</count>
 			<item_version>0</item_version>
-			<item class_id="16" tracking_level="1" version="0" object_id="_12">
+			<item class_id="16" tracking_level="1" version="0" object_id="_9">
 				<Value>
 					<Obj>
 						<type>2</type>
-						<id>32</id>
-						<name>Block_entry_split_proc</name>
+						<id>34</id>
+						<name>mdl_4_s</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -514,17 +402,17 @@
 						<coreId>4294967295</coreId>
 						<rtlModuleName></rtlModuleName>
 					</Obj>
-					<bitwidth>96</bitwidth>
+					<bitwidth>32</bitwidth>
 				</Value>
 				<const_type>6</const_type>
-				<content>&lt;constant:Block_entry.split_proc&gt;</content>
+				<content>&lt;constant:mdl&lt;4&gt;&gt;</content>
 			</item>
-			<item class_id_reference="16" object_id="_13">
+			<item class_id_reference="16" object_id="_10">
 				<Value>
 					<Obj>
 						<type>2</type>
-						<id>40</id>
-						<name>retrieve_doas_4_s</name>
+						<id>37</id>
+						<name>Block_entry_split_split_split_proc1</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -548,16 +436,16 @@
 					<bitwidth>0</bitwidth>
 				</Value>
 				<const_type>6</const_type>
-				<content>&lt;constant:retrieve_doas&lt;4&gt;&gt;</content>
+				<content>&lt;constant:Block_entry.split.split.split_proc1&gt;</content>
 			</item>
 		</consts>
 		<blocks class_id="17" tracking_level="0" version="0">
 			<count>1</count>
 			<item_version>0</item_version>
-			<item class_id="18" tracking_level="1" version="0" object_id="_14">
+			<item class_id="18" tracking_level="1" version="0" object_id="_11">
 				<Obj>
 					<type>3</type>
-					<id>31</id>
+					<id>33</id>
 					<name>top</name>
 					<fileName></fileName>
 					<fileDirectory></fileDirectory>
@@ -580,123 +468,99 @@
 					<rtlModuleName></rtlModuleName>
 				</Obj>
 				<node_objs>
-					<count>6</count>
+					<count>3</count>
 					<item_version>0</item_version>
-					<item>25</item>
-					<item>26</item>
-					<item>27</item>
-					<item>28</item>
-					<item>29</item>
 					<item>30</item>
+					<item>31</item>
+					<item>32</item>
 				</node_objs>
 			</item>
 		</blocks>
 		<edges class_id="19" tracking_level="0" version="0">
-			<count>15</count>
+			<count>12</count>
 			<item_version>0</item_version>
-			<item class_id="20" tracking_level="1" version="0" object_id="_15">
-				<id>33</id>
+			<item class_id="20" tracking_level="1" version="0" object_id="_12">
+				<id>35</id>
 				<edge_type>1</edge_type>
-				<source_obj>32</source_obj>
-				<sink_obj>25</sink_obj>
+				<source_obj>34</source_obj>
+				<sink_obj>30</sink_obj>
+				<is_back_edge>0</is_back_edge>
+			</item>
+			<item class_id_reference="20" object_id="_13">
+				<id>36</id>
+				<edge_type>1</edge_type>
+				<source_obj>4</source_obj>
+				<sink_obj>30</sink_obj>
+				<is_back_edge>0</is_back_edge>
+			</item>
+			<item class_id_reference="20" object_id="_14">
+				<id>38</id>
+				<edge_type>1</edge_type>
+				<source_obj>37</source_obj>
+				<sink_obj>31</sink_obj>
+				<is_back_edge>0</is_back_edge>
+			</item>
+			<item class_id_reference="20" object_id="_15">
+				<id>39</id>
+				<edge_type>1</edge_type>
+				<source_obj>30</source_obj>
+				<sink_obj>31</sink_obj>
 				<is_back_edge>0</is_back_edge>
 			</item>
 			<item class_id_reference="20" object_id="_16">
-				<id>34</id>
+				<id>40</id>
 				<edge_type>1</edge_type>
-				<source_obj>1</source_obj>
-				<sink_obj>25</sink_obj>
+				<source_obj>5</source_obj>
+				<sink_obj>31</sink_obj>
 				<is_back_edge>0</is_back_edge>
 			</item>
 			<item class_id_reference="20" object_id="_17">
-				<id>35</id>
+				<id>41</id>
 				<edge_type>1</edge_type>
-				<source_obj>2</source_obj>
-				<sink_obj>25</sink_obj>
+				<source_obj>6</source_obj>
+				<sink_obj>30</sink_obj>
 				<is_back_edge>0</is_back_edge>
 			</item>
 			<item class_id_reference="20" object_id="_18">
-				<id>36</id>
+				<id>42</id>
 				<edge_type>1</edge_type>
-				<source_obj>3</source_obj>
-				<sink_obj>25</sink_obj>
+				<source_obj>7</source_obj>
+				<sink_obj>30</sink_obj>
 				<is_back_edge>0</is_back_edge>
 			</item>
 			<item class_id_reference="20" object_id="_19">
-				<id>37</id>
+				<id>43</id>
 				<edge_type>1</edge_type>
-				<source_obj>25</source_obj>
-				<sink_obj>26</sink_obj>
+				<source_obj>8</source_obj>
+				<sink_obj>30</sink_obj>
 				<is_back_edge>0</is_back_edge>
 			</item>
 			<item class_id_reference="20" object_id="_20">
-				<id>38</id>
+				<id>44</id>
 				<edge_type>1</edge_type>
-				<source_obj>25</source_obj>
-				<sink_obj>27</sink_obj>
+				<source_obj>9</source_obj>
+				<sink_obj>30</sink_obj>
 				<is_back_edge>0</is_back_edge>
 			</item>
 			<item class_id_reference="20" object_id="_21">
-				<id>39</id>
+				<id>45</id>
 				<edge_type>1</edge_type>
-				<source_obj>25</source_obj>
-				<sink_obj>28</sink_obj>
+				<source_obj>10</source_obj>
+				<sink_obj>30</sink_obj>
 				<is_back_edge>0</is_back_edge>
 			</item>
 			<item class_id_reference="20" object_id="_22">
-				<id>41</id>
+				<id>46</id>
 				<edge_type>1</edge_type>
-				<source_obj>40</source_obj>
-				<sink_obj>29</sink_obj>
+				<source_obj>11</source_obj>
+				<sink_obj>30</sink_obj>
 				<is_back_edge>0</is_back_edge>
 			</item>
 			<item class_id_reference="20" object_id="_23">
-				<id>42</id>
-				<edge_type>1</edge_type>
-				<source_obj>26</source_obj>
-				<sink_obj>29</sink_obj>
-				<is_back_edge>0</is_back_edge>
-			</item>
-			<item class_id_reference="20" object_id="_24">
-				<id>43</id>
-				<edge_type>1</edge_type>
-				<source_obj>27</source_obj>
-				<sink_obj>29</sink_obj>
-				<is_back_edge>0</is_back_edge>
-			</item>
-			<item class_id_reference="20" object_id="_25">
-				<id>44</id>
-				<edge_type>1</edge_type>
-				<source_obj>28</source_obj>
-				<sink_obj>29</sink_obj>
-				<is_back_edge>0</is_back_edge>
-			</item>
-			<item class_id_reference="20" object_id="_26">
-				<id>45</id>
-				<edge_type>1</edge_type>
-				<source_obj>4</source_obj>
-				<sink_obj>29</sink_obj>
-				<is_back_edge>0</is_back_edge>
-			</item>
-			<item class_id_reference="20" object_id="_27">
-				<id>46</id>
-				<edge_type>1</edge_type>
-				<source_obj>5</source_obj>
-				<sink_obj>29</sink_obj>
-				<is_back_edge>0</is_back_edge>
-			</item>
-			<item class_id_reference="20" object_id="_28">
 				<id>47</id>
 				<edge_type>1</edge_type>
-				<source_obj>6</source_obj>
-				<sink_obj>29</sink_obj>
-				<is_back_edge>0</is_back_edge>
-			</item>
-			<item class_id_reference="20" object_id="_29">
-				<id>48</id>
-				<edge_type>1</edge_type>
-				<source_obj>7</source_obj>
-				<sink_obj>29</sink_obj>
+				<source_obj>12</source_obj>
+				<sink_obj>30</sink_obj>
 				<is_back_edge>0</is_back_edge>
 			</item>
 		</edges>
@@ -704,7 +568,7 @@
 	<cdfg_regions class_id="21" tracking_level="0" version="0">
 		<count>1</count>
 		<item_version>0</item_version>
-		<item class_id="22" tracking_level="1" version="0" object_id="_30">
+		<item class_id="22" tracking_level="1" version="0" object_id="_24">
 			<mId>1</mId>
 			<mTag>top</mTag>
 			<mNormTag>top</mNormTag>
@@ -716,53 +580,53 @@
 			<basic_blocks>
 				<count>1</count>
 				<item_version>0</item_version>
-				<item>31</item>
+				<item>33</item>
 			</basic_blocks>
 			<mII>-1</mII>
 			<mDepth>-1</mDepth>
 			<mMinTripCount>-1</mMinTripCount>
 			<mMaxTripCount>-1</mMaxTripCount>
-			<mMinLatency>37</mMinLatency>
-			<mMaxLatency>253</mMaxLatency>
+			<mMinLatency>56</mMinLatency>
+			<mMaxLatency>56</mMaxLatency>
 			<mIsDfPipe>1</mIsDfPipe>
-			<mDfPipe class_id="23" tracking_level="1" version="0" object_id="_31">
+			<mDfPipe class_id="23" tracking_level="1" version="0" object_id="_25">
 				<port_list class_id="24" tracking_level="0" version="0">
 					<count>5</count>
 					<item_version>0</item_version>
-					<item class_id="25" tracking_level="1" version="0" object_id="_32">
+					<item class_id="25" tracking_level="1" version="0" object_id="_26">
 						<name>args_Delta</name>
 						<dir>0</dir>
 						<type>3</type>
-						<need_hs>1</need_hs>
+						<need_hs>0</need_hs>
 						<top_port class_id="-1"></top_port>
 						<chan class_id="-1"></chan>
 					</item>
-					<item class_id_reference="25" object_id="_33">
+					<item class_id_reference="25" object_id="_27">
 						<name>args_frequency</name>
 						<dir>0</dir>
 						<type>3</type>
-						<need_hs>1</need_hs>
+						<need_hs>0</need_hs>
 						<top_port class_id="-1"></top_port>
 						<chan class_id="-1"></chan>
 					</item>
-					<item class_id_reference="25" object_id="_34">
+					<item class_id_reference="25" object_id="_28">
 						<name>args_c</name>
 						<dir>0</dir>
 						<type>3</type>
-						<need_hs>1</need_hs>
+						<need_hs>0</need_hs>
 						<top_port class_id="-1"></top_port>
 						<chan class_id="-1"></chan>
 					</item>
-					<item class_id_reference="25" object_id="_35">
-						<name>vectorPhasorsStrm</name>
+					<item class_id_reference="25" object_id="_29">
+						<name>vectorEigvalsStrm</name>
 						<dir>0</dir>
 						<type>0</type>
 						<need_hs>0</need_hs>
 						<top_port class_id="-1"></top_port>
 						<chan class_id="-1"></chan>
 					</item>
-					<item class_id_reference="25" object_id="_36">
-						<name>vectorDoAsStrm</name>
+					<item class_id_reference="25" object_id="_30">
+						<name>NumberSourcesStrm</name>
 						<dir>1</dir>
 						<type>0</type>
 						<need_hs>0</need_hs>
@@ -773,101 +637,68 @@
 				<process_list class_id="27" tracking_level="0" version="0">
 					<count>2</count>
 					<item_version>0</item_version>
-					<item class_id="28" tracking_level="1" version="0" object_id="_37">
+					<item class_id="28" tracking_level="1" version="0" object_id="_31">
 						<type>0</type>
-						<name>Block_entry_split_proc_U0</name>
-						<ssdmobj_id>25</ssdmobj_id>
+						<name>mdl_4_U0</name>
+						<ssdmobj_id>30</ssdmobj_id>
 						<pins class_id="29" tracking_level="0" version="0">
-							<count>3</count>
+							<count>1</count>
 							<item_version>0</item_version>
-							<item class_id="30" tracking_level="1" version="0" object_id="_38">
-								<port class_id_reference="25" object_id="_39">
-									<name>args_Delta</name>
+							<item class_id="30" tracking_level="1" version="0" object_id="_32">
+								<port class_id_reference="25" object_id="_33">
+									<name>vectorEigvalsStrm</name>
 									<dir>0</dir>
-									<type>3</type>
-									<need_hs>1</need_hs>
-									<top_port class_id_reference="25" object_id_reference="_32"></top_port>
-									<chan class_id="-1"></chan>
-								</port>
-								<inst class_id="31" tracking_level="1" version="0" object_id="_40">
 									<type>0</type>
-									<name>Block_entry_split_proc_U0</name>
-									<ssdmobj_id>25</ssdmobj_id>
+									<need_hs>0</need_hs>
+									<top_port class_id_reference="25" object_id_reference="_29"></top_port>
+									<chan class_id="-1"></chan>
+								</port>
+								<inst class_id="31" tracking_level="1" version="0" object_id="_34">
+									<type>0</type>
+									<name>mdl_4_U0</name>
+									<ssdmobj_id>30</ssdmobj_id>
 								</inst>
-							</item>
-							<item class_id_reference="30" object_id="_41">
-								<port class_id_reference="25" object_id="_42">
-									<name>args_frequency</name>
-									<dir>0</dir>
-									<type>3</type>
-									<need_hs>1</need_hs>
-									<top_port class_id_reference="25" object_id_reference="_33"></top_port>
-									<chan class_id="-1"></chan>
-								</port>
-								<inst class_id_reference="31" object_id_reference="_40"></inst>
-							</item>
-							<item class_id_reference="30" object_id="_43">
-								<port class_id_reference="25" object_id="_44">
-									<name>args_c</name>
-									<dir>0</dir>
-									<type>3</type>
-									<need_hs>1</need_hs>
-									<top_port class_id_reference="25" object_id_reference="_34"></top_port>
-									<chan class_id="-1"></chan>
-								</port>
-								<inst class_id_reference="31" object_id_reference="_40"></inst>
 							</item>
 						</pins>
 						<in_source_fork>1</in_source_fork>
 						<in_sink_join>0</in_sink_join>
 						<flag_in_gui>0</flag_in_gui>
 					</item>
-					<item class_id_reference="28" object_id="_45">
+					<item class_id_reference="28" object_id="_35">
 						<type>0</type>
-						<name>retrieve_doas_4_U0</name>
-						<ssdmobj_id>29</ssdmobj_id>
+						<name>Block_entry_split_split_split_proc1_U0</name>
+						<ssdmobj_id>31</ssdmobj_id>
 						<pins>
-							<count>2</count>
+							<count>1</count>
 							<item_version>0</item_version>
-							<item class_id_reference="30" object_id="_46">
-								<port class_id_reference="25" object_id="_47">
-									<name>vectorPhasorsStrm</name>
-									<dir>0</dir>
-									<type>0</type>
-									<need_hs>0</need_hs>
-									<top_port class_id_reference="25" object_id_reference="_35"></top_port>
-									<chan class_id="-1"></chan>
-								</port>
-								<inst class_id_reference="31" object_id="_48">
-									<type>0</type>
-									<name>retrieve_doas_4_U0</name>
-									<ssdmobj_id>29</ssdmobj_id>
-								</inst>
-							</item>
-							<item class_id_reference="30" object_id="_49">
-								<port class_id_reference="25" object_id="_50">
-									<name>vectorDoAsStrm</name>
+							<item class_id_reference="30" object_id="_36">
+								<port class_id_reference="25" object_id="_37">
+									<name>NumberSourcesStrm</name>
 									<dir>1</dir>
 									<type>0</type>
 									<need_hs>0</need_hs>
-									<top_port class_id_reference="25" object_id_reference="_36"></top_port>
+									<top_port class_id_reference="25" object_id_reference="_30"></top_port>
 									<chan class_id="-1"></chan>
 								</port>
-								<inst class_id_reference="31" object_id_reference="_48"></inst>
+								<inst class_id_reference="31" object_id="_38">
+									<type>0</type>
+									<name>Block_entry_split_split_split_proc1_U0</name>
+									<ssdmobj_id>31</ssdmobj_id>
+								</inst>
 							</item>
 						</pins>
 						<in_source_fork>0</in_source_fork>
 						<in_sink_join>1</in_sink_join>
-						<flag_in_gui>1</flag_in_gui>
+						<flag_in_gui>0</flag_in_gui>
 					</item>
 				</process_list>
 				<channel_list class_id="32" tracking_level="0" version="0">
-					<count>3</count>
+					<count>1</count>
 					<item_version>0</item_version>
-					<item class_id="26" tracking_level="1" version="0" object_id="_51">
+					<item class_id="26" tracking_level="1" version="0" object_id="_39">
 						<type>1</type>
-						<name>bitcast_ln31_loc_channel</name>
-						<ssdmobj_id>26</ssdmobj_id>
+						<name>numberSources</name>
+						<ssdmobj_id>30</ssdmobj_id>
 						<ctype>0</ctype>
 						<depth>2</depth>
 						<bitwidth>32</bitwidth>
@@ -876,8 +707,8 @@
 						<source_list>
 							<count>1</count>
 							<item_version>0</item_version>
-							<item class_id_reference="30" object_id="_52">
-								<port class_id_reference="25" object_id="_53">
+							<item class_id_reference="30" object_id="_40">
+								<port class_id_reference="25" object_id="_41">
 									<name>in</name>
 									<dir>0</dir>
 									<type>3</type>
@@ -885,14 +716,14 @@
 									<top_port class_id="-1"></top_port>
 									<chan class_id="-1"></chan>
 								</port>
-								<inst class_id_reference="31" object_id_reference="_40"></inst>
+								<inst class_id_reference="31" object_id_reference="_34"></inst>
 							</item>
 						</source_list>
 						<sink_list>
 							<count>1</count>
 							<item_version>0</item_version>
-							<item class_id_reference="30" object_id="_54">
-								<port class_id_reference="25" object_id="_55">
+							<item class_id_reference="30" object_id="_42">
+								<port class_id_reference="25" object_id="_43">
 									<name>out</name>
 									<dir>1</dir>
 									<type>3</type>
@@ -900,93 +731,7 @@
 									<top_port class_id="-1"></top_port>
 									<chan class_id="-1"></chan>
 								</port>
-								<inst class_id_reference="31" object_id_reference="_48"></inst>
-							</item>
-						</sink_list>
-						<bram_cost>0</bram_cost>
-						<uram_cost>0</uram_cost>
-						<storage_size>32 2 1</storage_size>
-					</item>
-					<item class_id_reference="26" object_id="_56">
-						<type>1</type>
-						<name>bitcast_ln31_1_loc_channel</name>
-						<ssdmobj_id>27</ssdmobj_id>
-						<ctype>0</ctype>
-						<depth>2</depth>
-						<bitwidth>32</bitwidth>
-						<suggested_type>1</suggested_type>
-						<suggested_depth>2</suggested_depth>
-						<source_list>
-							<count>1</count>
-							<item_version>0</item_version>
-							<item class_id_reference="30" object_id="_57">
-								<port class_id_reference="25" object_id="_58">
-									<name>in</name>
-									<dir>0</dir>
-									<type>3</type>
-									<need_hs>0</need_hs>
-									<top_port class_id="-1"></top_port>
-									<chan class_id="-1"></chan>
-								</port>
-								<inst class_id_reference="31" object_id_reference="_40"></inst>
-							</item>
-						</source_list>
-						<sink_list>
-							<count>1</count>
-							<item_version>0</item_version>
-							<item class_id_reference="30" object_id="_59">
-								<port class_id_reference="25" object_id="_60">
-									<name>out</name>
-									<dir>1</dir>
-									<type>3</type>
-									<need_hs>0</need_hs>
-									<top_port class_id="-1"></top_port>
-									<chan class_id="-1"></chan>
-								</port>
-								<inst class_id_reference="31" object_id_reference="_48"></inst>
-							</item>
-						</sink_list>
-						<bram_cost>0</bram_cost>
-						<uram_cost>0</uram_cost>
-						<storage_size>32 2 1</storage_size>
-					</item>
-					<item class_id_reference="26" object_id="_61">
-						<type>1</type>
-						<name>bitcast_ln31_2_loc_channel</name>
-						<ssdmobj_id>28</ssdmobj_id>
-						<ctype>0</ctype>
-						<depth>2</depth>
-						<bitwidth>32</bitwidth>
-						<suggested_type>1</suggested_type>
-						<suggested_depth>2</suggested_depth>
-						<source_list>
-							<count>1</count>
-							<item_version>0</item_version>
-							<item class_id_reference="30" object_id="_62">
-								<port class_id_reference="25" object_id="_63">
-									<name>in</name>
-									<dir>0</dir>
-									<type>3</type>
-									<need_hs>0</need_hs>
-									<top_port class_id="-1"></top_port>
-									<chan class_id="-1"></chan>
-								</port>
-								<inst class_id_reference="31" object_id_reference="_40"></inst>
-							</item>
-						</source_list>
-						<sink_list>
-							<count>1</count>
-							<item_version>0</item_version>
-							<item class_id_reference="30" object_id="_64">
-								<port class_id_reference="25" object_id="_65">
-									<name>out</name>
-									<dir>1</dir>
-									<type>3</type>
-									<need_hs>0</need_hs>
-									<top_port class_id="-1"></top_port>
-									<chan class_id="-1"></chan>
-								</port>
-								<inst class_id_reference="31" object_id_reference="_48"></inst>
+								<inst class_id_reference="31" object_id_reference="_38"></inst>
 							</item>
 						</sink_list>
 						<bram_cost>0</bram_cost>
@@ -1004,45 +749,24 @@
 	<fsm class_id="-1"></fsm>
 	<res class_id="-1"></res>
 	<node_label_latency class_id="36" tracking_level="0" version="0">
-		<count>6</count>
+		<count>3</count>
 		<item_version>0</item_version>
 		<item class_id="37" tracking_level="0" version="0">
-			<first>25</first>
+			<first>30</first>
 			<second class_id="38" tracking_level="0" version="0">
-				<first>0</first>
-				<second>0</second>
-			</second>
-		</item>
-		<item>
-			<first>26</first>
-			<second>
-				<first>0</first>
-				<second>0</second>
-			</second>
-		</item>
-		<item>
-			<first>27</first>
-			<second>
-				<first>0</first>
-				<second>0</second>
-			</second>
-		</item>
-		<item>
-			<first>28</first>
-			<second>
-				<first>0</first>
-				<second>0</second>
-			</second>
-		</item>
-		<item>
-			<first>29</first>
-			<second>
 				<first>0</first>
 				<second>1</second>
 			</second>
 		</item>
 		<item>
-			<first>30</first>
+			<first>31</first>
+			<second>
+				<first>1</first>
+				<second>0</second>
+			</second>
+		</item>
+		<item>
+			<first>32</first>
 			<second>
 				<first>1</first>
 				<second>0</second>
@@ -1053,7 +777,7 @@
 		<count>1</count>
 		<item_version>0</item_version>
 		<item class_id="40" tracking_level="0" version="0">
-			<first>31</first>
+			<first>33</first>
 			<second class_id="41" tracking_level="0" version="0">
 				<first>0</first>
 				<second>1</second>
@@ -1063,21 +787,16 @@
 	<regions class_id="42" tracking_level="0" version="0">
 		<count>1</count>
 		<item_version>0</item_version>
-		<item class_id="43" tracking_level="1" version="0" object_id="_66">
+		<item class_id="43" tracking_level="1" version="0" object_id="_44">
 			<region_name>top</region_name>
 			<basic_blocks>
 				<count>1</count>
 				<item_version>0</item_version>
-				<item>31</item>
+				<item>33</item>
 			</basic_blocks>
 			<nodes>
-				<count>23</count>
+				<count>20</count>
 				<item_version>0</item_version>
-				<item>8</item>
-				<item>9</item>
-				<item>10</item>
-				<item>11</item>
-				<item>12</item>
 				<item>13</item>
 				<item>14</item>
 				<item>15</item>
@@ -1096,6 +815,8 @@
 				<item>28</item>
 				<item>29</item>
 				<item>30</item>
+				<item>31</item>
+				<item>32</item>
 			</nodes>
 			<anchor_node>-1</anchor_node>
 			<region_type>16</region_type>

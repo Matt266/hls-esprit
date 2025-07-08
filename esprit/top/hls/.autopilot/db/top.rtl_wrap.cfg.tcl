@@ -40,7 +40,7 @@ set Interface "wire"
 set DataType "void"
 set Port [list $PortName $Interface $DataType $Pointer $Dims $Const    $Volatile $ArrayOpt]
 lappend PortList $Port
-set PortName "vectorPhasorsStrm"
+set PortName "vectorEigvalsStrm"
 set BitWidth "32"
 set ArrayOpt ""
 set Const "0"
@@ -52,7 +52,7 @@ set Interface "[list AP_STREAM 0]"
 set DataType "int"
 set Port [list $PortName $Interface $DataType $Pointer $Dims $Const    $Volatile $ArrayOpt]
 lappend PortList $Port
-set PortName "vectorDoAsStrm"
+set PortName "NumberSourcesStrm"
 set BitWidth "32"
 set ArrayOpt ""
 set Const "0"

@@ -1,83 +1,242 @@
 {
   "0": {
     "basicblocks": 1,
-    "calls": "24",
+    "calls": "9",
     "file": "top.cpp",
-    "fileloc": 8,
-    "instructions": 21,
-    "loads": {
-      "T": 3
-    },
+    "fileloc": 9,
+    "instructions": 25,
     "name": "top",
-    "total_instructions": 37366
+    "total_instructions": 18866
   },
   "1": {
     "basicblocks": 1,
-    "calls": "7",
-    "file": "asinfloat.cpp",
-    "fileloc": 10,
-    "instructions": 2,
-    "name": "asinf",
-    "total_instructions": 5537
+    "calls": "7 13 14",
+    "file": "hls_pow.h",
+    "fileloc": 130,
+    "instructions": 37,
+    "loads": {
+      "L": 3
+    },
+    "name": "log_range_reduction<39>",
+    "stores": {
+      "L": 3
+    },
+    "total_instructions": 4399
   },
   "10": {
     "basicblocks": 1,
     "calls": "",
-    "file": "atan2float.cpp",
-    "fileloc": 6,
-    "instructions": 2,
-    "name": "atan2",
-    "total_instructions": 31723
+    "file": "hls_pow_tables.h",
+    "fileloc": 868,
+    "instructions": 65,
+    "name": "__cxx_global_var_init.428",
+    "total_instructions": 1089
   },
   "11": {
     "basicblocks": 1,
     "calls": "",
-    "file": "hls_cordic_apfixed.cpp",
-    "fileloc": 41,
-    "instructions": 129,
-    "name": "__cxx_global_var_init",
-    "total_instructions": 2177
+    "file": "hls_pow_tables.h",
+    "fileloc": 39,
+    "instructions": 17,
+    "name": "__cxx_global_var_init.16",
+    "total_instructions": 273
   },
   "12": {
     "basicblocks": 1,
-    "calls": "13",
-    "file": "hls_abs.h",
-    "fileloc": 13,
-    "instructions": 2,
-    "name": "generic_abs<float>",
-    "total_instructions": 959
+    "calls": "",
+    "file": "hls_pow_tables.h",
+    "fileloc": 16,
+    "instructions": 17,
+    "name": "__cxx_global_var_init",
+    "total_instructions": 273
   },
   "13": {
     "basicblocks": 1,
-    "calls": "26 26 4",
-    "file": "hls_copysign.h",
-    "fileloc": 10,
+    "calls": "",
+    "file": "hls_pow.h",
+    "fileloc": 30,
+    "instructions": 89,
+    "loads": {
+      "G": 1,
+      "L": 1
+    },
+    "name": "log_range_reduce<ap_fixed<65, 9, AP_TRN, AP_WRAP, 0>, 7, 6, 41, 44>",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 1242
+  },
+  "14": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_pow.h",
+    "fileloc": 30,
+    "instructions": 89,
+    "loads": {
+      "G": 1,
+      "L": 1
+    },
+    "name": "log_range_reduce<ap_fixed<65, 9, AP_TRN, AP_WRAP, 0>, 12, 6, 44, 39>",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 1240
+  },
+  "15": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_pow.h",
+    "fileloc": 156,
+    "instructions": 40,
+    "name": "exp_Z1P_m_1",
+    "total_instructions": 360
+  },
+  "16": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_x_complex.h",
+    "fileloc": 65,
+    "instructions": 2,
+    "name": "real",
+    "total_instructions": 2
+  },
+  "17": {
+    "basicblocks": 7,
+    "calls": "",
+    "file": "mdl.hpp",
+    "fileloc": 9,
     "instructions": 18,
     "loads": {
       "L": 1
     },
-    "name": "generic_copysign<float>",
+    "name": "arithmetic_mean",
+    "total_instructions": 18
+  },
+  "18": {
+    "basicblocks": 1,
+    "calls": "32",
+    "file": "powfloat.cpp",
+    "fileloc": 10,
+    "instructions": 2,
+    "name": "powf",
+    "total_instructions": 18658
+  },
+  "19": {
+    "basicblocks": 3,
+    "calls": "33",
+    "file": "hls_isnan.h",
+    "fileloc": 16,
+    "instructions": 18,
+    "name": "generic_isnan<float>",
+    "total_instructions": 389
+  },
+  "2": {
+    "basicblocks": 1,
+    "calls": "3",
+    "file": "x_hls_utils.h",
+    "fileloc": 322,
+    "instructions": 18,
+    "loads": {
+      "L": 1
+    },
+    "name": "to_float",
     "stores": {
       "L": 1
     },
-    "total_instructions": 957
+    "total_instructions": 301
   },
-  "14": {
-    "basicblocks": 1,
-    "calls": "15 4",
-    "file": "hls_nan.h",
-    "fileloc": 10,
-    "instructions": 35,
+  "20": {
+    "basicblocks": 71,
+    "calls": "33 33 29 28 28 22 19 19 22 30 30 30 30 30 1 15 30 30 30 30",
+    "file": "hls_pow.h",
+    "fileloc": 291,
+    "instructions": 1064,
     "loads": {
-      "L": 3
+      "G": 3,
+      "L": 23
     },
-    "name": "generic_nan<float>",
+    "name": "pow_generic<float>",
     "stores": {
-      "L": 3
+      "L": 26
     },
-    "total_instructions": 393
+    "total_instructions": 18654
   },
-  "15": {
+  "21": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_log_float.cpp",
+    "fileloc": 7,
+    "instructions": 2,
+    "name": "log",
+    "total_instructions": 2
+  },
+  "22": {
+    "basicblocks": 3,
+    "calls": "33",
+    "file": "hls_isinf.h",
+    "fileloc": 16,
+    "instructions": 18,
+    "name": "generic_isinf<float>",
+    "total_instructions": 388
+  },
+  "23": {
+    "basicblocks": 9,
+    "calls": "",
+    "file": "mdl.hpp",
+    "fileloc": 27,
+    "instructions": 22,
+    "loads": {
+      "L": 2
+    },
+    "name": "minimum_index",
+    "total_instructions": 22
+  },
+  "24": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_pow_tables.h",
+    "fileloc": 679,
+    "instructions": 65,
+    "name": "__cxx_global_var_init.341",
+    "total_instructions": 1089
+  },
+  "25": {
+    "basicblocks": 1,
+    "calls": "12 11 43 31 40 27 42 8 4 37 41 24 10 39 5 26 6 34 38",
+    "file": "powfloat.pp.cpp",
+    "fileloc": 0,
+    "instructions": 20,
+    "name": "",
+    "total_instructions": 39479
+  },
+  "26": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_pow_tables.h",
+    "fileloc": 1634,
+    "instructions": 513,
+    "name": "__cxx_global_var_init.1010",
+    "total_instructions": 8705
+  },
+  "27": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_pow_tables.h",
+    "fileloc": 232,
+    "instructions": 65,
+    "name": "__cxx_global_var_init.83",
+    "total_instructions": 1089
+  },
+  "28": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 316,
+    "instructions": 8,
+    "name": "expv",
+    "total_instructions": 109
+  },
+  "29": {
     "basicblocks": 1,
     "calls": "",
     "file": "x_hls_utils.h",
@@ -86,25 +245,7 @@
     "name": "fp_struct",
     "total_instructions": 4
   },
-  "16": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "hls_x_complex.h",
-    "fileloc": 70,
-    "instructions": 2,
-    "name": "imag",
-    "total_instructions": 2
-  },
-  "17": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "x_hls_utils.h",
-    "fileloc": 303,
-    "instructions": 46,
-    "name": "fp_struct",
-    "total_instructions": 309
-  },
-  "18": {
+  "3": {
     "basicblocks": 1,
     "calls": "",
     "file": "x_hls_utils.h",
@@ -113,91 +254,34 @@
     "name": "data",
     "total_instructions": 279
   },
-  "19": {
-    "basicblocks": 3,
-    "calls": "26",
-    "file": "hls_isinf.h",
-    "fileloc": 16,
-    "instructions": 18,
-    "name": "generic_isinf<float>",
-    "total_instructions": 388
-  },
-  "2": {
+  "30": {
     "basicblocks": 1,
-    "calls": "",
+    "calls": "2",
     "file": "x_hls_utils.h",
-    "fileloc": 340,
-    "instructions": 24,
-    "name": "mantissa",
-    "total_instructions": 178
-  },
-  "20": {
-    "basicblocks": 17,
-    "calls": "",
-    "file": "hls_cordic_apfixed.h",
-    "fileloc": 107,
-    "instructions": 314,
-    "loads": {
-      "L": 12
-    },
-    "name": "doublecordic_apfixed<55, 3, 0, 32>",
-    "stores": {
-      "L": 11
-    },
-    "total_instructions": 3283
-  },
-  "21": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "x_hls_utils.h",
-    "fileloc": 349,
-    "instructions": 4,
-    "name": "__signbit",
-    "total_instructions": 9
-  },
-  "22": {
-    "basicblocks": 3,
-    "calls": "26",
-    "file": "hls_isnan.h",
-    "fileloc": 16,
-    "instructions": 18,
-    "name": "generic_isnan<float>",
-    "total_instructions": 389
-  },
-  "23": {
-    "basicblocks": 1,
-    "calls": "5",
-    "file": "hls_asinacos_float.cpp",
-    "fileloc": 37,
+    "fileloc": 346,
     "instructions": 2,
-    "name": "asin",
-    "total_instructions": 5533
+    "name": "to_ieee",
+    "total_instructions": 303
   },
-  "24": {
-    "basicblocks": 19,
-    "calls": "16 27 3 1",
-    "file": "doa_retrieval.hpp",
-    "fileloc": 10,
-    "instructions": 69,
-    "loads": {
-      "L": 3
-    },
-    "name": "retrieve_doas<4>",
-    "stores": {
-      "L": 2
-    },
-    "total_instructions": 37345
-  },
-  "25": {
+  "31": {
     "basicblocks": 1,
     "calls": "",
-    "file": "hls_cordic_tablescirc.cpp",
-    "fileloc": 166,
-    "instructions": 129,
-    "name": "__cxx_global_var_init.127",
-    "total_instructions": 2177
+    "file": "hls_pow_tables.h",
+    "fileloc": 88,
+    "instructions": 65,
+    "name": "__cxx_global_var_init.18",
+    "total_instructions": 1089
   },
-  "26": {
+  "32": {
+    "basicblocks": 1,
+    "calls": "20",
+    "file": "powfloat.cpp",
+    "fileloc": 6,
+    "instructions": 2,
+    "name": "pow",
+    "total_instructions": 18656
+  },
+  "33": {
     "basicblocks": 1,
     "calls": "",
     "file": "x_hls_utils.h",
@@ -212,88 +296,164 @@
     },
     "total_instructions": 318
   },
-  "27": {
+  "34": {
     "basicblocks": 1,
     "calls": "",
-    "file": "hls_x_complex.h",
-    "fileloc": 65,
-    "instructions": 2,
-    "name": "real",
-    "total_instructions": 2
+    "file": "hls_pow_tables.h",
+    "fileloc": 2459,
+    "instructions": 257,
+    "name": "__cxx_global_var_init.1300",
+    "total_instructions": 4353
   },
-  "3": {
+  "35": {
     "basicblocks": 1,
-    "calls": "10",
-    "file": "atan2float.cpp",
-    "fileloc": 10,
+    "calls": "21",
+    "file": "logfloat.cpp",
+    "fileloc": 28,
     "instructions": 2,
-    "name": "atan2f",
-    "total_instructions": 31725
+    "name": "logf",
+    "total_instructions": 4
+  },
+  "36": {
+    "basicblocks": 7,
+    "calls": "18",
+    "file": "mdl.hpp",
+    "fileloc": 18,
+    "instructions": 20,
+    "loads": {
+      "L": 1
+    },
+    "name": "geometric_mean",
+    "total_instructions": 18678
+  },
+  "37": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_pow_tables.h",
+    "fileloc": 529,
+    "instructions": 65,
+    "name": "__cxx_global_var_init.213",
+    "total_instructions": 1089
+  },
+  "38": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_pow_tables.h",
+    "fileloc": 2726,
+    "instructions": 257,
+    "name": "__cxx_global_var_init.1556",
+    "total_instructions": 4353
+  },
+  "39": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_pow_tables.h",
+    "fileloc": 1041,
+    "instructions": 65,
+    "name": "__cxx_global_var_init.474",
+    "total_instructions": 1089
   },
   "4": {
     "basicblocks": 1,
-    "calls": "6",
-    "file": "x_hls_utils.h",
-    "fileloc": 346,
-    "instructions": 2,
-    "name": "to_ieee",
-    "total_instructions": 303
+    "calls": "",
+    "file": "hls_pow_tables.h",
+    "fileloc": 454,
+    "instructions": 65,
+    "name": "__cxx_global_var_init.149",
+    "total_instructions": 1089
+  },
+  "40": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_pow_tables.h",
+    "fileloc": 160,
+    "instructions": 65,
+    "name": "__cxx_global_var_init.82",
+    "total_instructions": 1089
+  },
+  "41": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_pow_tables.h",
+    "fileloc": 604,
+    "instructions": 65,
+    "name": "__cxx_global_var_init.277",
+    "total_instructions": 1089
+  },
+  "42": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_pow_tables.h",
+    "fileloc": 307,
+    "instructions": 65,
+    "name": "__cxx_global_var_init.84",
+    "total_instructions": 1089
+  },
+  "43": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_pow_tables.h",
+    "fileloc": 62,
+    "instructions": 17,
+    "name": "__cxx_global_var_init.17",
+    "total_instructions": 273
   },
   "5": {
-    "basicblocks": 24,
-    "calls": "26 14 14 14 20",
-    "file": "hls_asin_acos.h",
-    "fileloc": 55,
-    "instructions": 96,
-    "loads": {
-      "L": 1
-    },
-    "name": "generic_asin<float>",
-    "stores": {
-      "L": 1
-    },
-    "total_instructions": 5531
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_pow_tables.h",
+    "fileloc": 1115,
+    "instructions": 513,
+    "name": "__cxx_global_var_init.497",
+    "total_instructions": 8705
   },
   "6": {
     "basicblocks": 1,
-    "calls": "18",
-    "file": "x_hls_utils.h",
-    "fileloc": 322,
-    "instructions": 18,
-    "loads": {
-      "L": 1
-    },
-    "name": "to_float",
-    "stores": {
-      "L": 1
-    },
-    "total_instructions": 301
+    "calls": "",
+    "file": "hls_pow_tables.h",
+    "fileloc": 2420,
+    "instructions": 33,
+    "name": "__cxx_global_var_init.1268",
+    "total_instructions": 545
   },
   "7": {
     "basicblocks": 1,
-    "calls": "23",
-    "file": "asinfloat.cpp",
-    "fileloc": 6,
-    "instructions": 2,
-    "name": "asin",
-    "total_instructions": 5535
+    "calls": "",
+    "file": "hls_pow.h",
+    "fileloc": 30,
+    "instructions": 102,
+    "loads": {
+      "G": 1,
+      "L": 1
+    },
+    "name": "log_range_reduce<ap_fixed<65, 9, AP_TRN, AP_WRAP, 0>, 4, 4, 39, 41>",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 1265
   },
   "8": {
     "basicblocks": 1,
-    "calls": "25",
-    "file": "hls_cordic_tablescirc.pp.cpp",
-    "fileloc": 0,
-    "instructions": 2,
-    "name": "",
-    "total_instructions": 2179
+    "calls": "",
+    "file": "hls_pow_tables.h",
+    "fileloc": 379,
+    "instructions": 65,
+    "name": "__cxx_global_var_init.148",
+    "total_instructions": 1089
   },
   "9": {
-    "basicblocks": 1,
-    "calls": "11",
-    "file": "hls_cordic_apfixed.pp.cpp",
-    "fileloc": 0,
-    "instructions": 2,
-    "name": "",
-    "total_instructions": 2179
+    "basicblocks": 22,
+    "calls": "16 17 36 35 35 23",
+    "file": "mdl.hpp",
+    "fileloc": 39,
+    "instructions": 103,
+    "loads": {
+      "L": 2
+    },
+    "name": "mdl<4>",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 18837
   }
 }

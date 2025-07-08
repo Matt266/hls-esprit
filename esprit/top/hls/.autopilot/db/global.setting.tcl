@@ -13,7 +13,7 @@ set FftOrFirFlag 0
 set NbRWValue 0
 set intNbAccess 0
 set NewDSPMapping 1
-set HasDSPModule 0
+set HasDSPModule 1
 set ResetLevelFlag 0
 set ResetStyle control
 set ResetSyncFlag 1
@@ -45,12 +45,12 @@ set TargetInfo xczu48dr:-ffvg1517:-2-e
 set SourceFiles {sc {} c ../../top.cpp}
 set SourceFlags {sc {} c -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw}
 set DirectiveFile {}
-set TBFiles {verilog {../../test_doa_retrieval.cpp ../../test_doa_retrieval.hpp ../../test_doa_retrieval_data.hpp ../../test_ls.cpp ../../test_ls.hpp ../../test_ls_data.hpp ../../test_covariance.hpp ../../test_covariance.cpp ../../test_evd.cpp ../../test_evd.hpp ../../main.cpp ../../test_evd_data.hpp ../../test_covariance_data.hpp} bc {../../test_doa_retrieval.cpp ../../test_doa_retrieval.hpp ../../test_doa_retrieval_data.hpp ../../test_ls.cpp ../../test_ls.hpp ../../test_ls_data.hpp ../../test_covariance.hpp ../../test_covariance.cpp ../../test_evd.cpp ../../test_evd.hpp ../../main.cpp ../../test_evd_data.hpp ../../test_covariance_data.hpp} vhdl {../../test_doa_retrieval.cpp ../../test_doa_retrieval.hpp ../../test_doa_retrieval_data.hpp ../../test_ls.cpp ../../test_ls.hpp ../../test_ls_data.hpp ../../test_covariance.hpp ../../test_covariance.cpp ../../test_evd.cpp ../../test_evd.hpp ../../main.cpp ../../test_evd_data.hpp ../../test_covariance_data.hpp} sc {../../test_doa_retrieval.cpp ../../test_doa_retrieval.hpp ../../test_doa_retrieval_data.hpp ../../test_ls.cpp ../../test_ls.hpp ../../test_ls_data.hpp ../../test_covariance.hpp ../../test_covariance.cpp ../../test_evd.cpp ../../test_evd.hpp ../../main.cpp ../../test_evd_data.hpp ../../test_covariance_data.hpp} cas {../../test_doa_retrieval.cpp ../../test_doa_retrieval.hpp ../../test_doa_retrieval_data.hpp ../../test_ls.cpp ../../test_ls.hpp ../../test_ls_data.hpp ../../test_covariance.hpp ../../test_covariance.cpp ../../test_evd.cpp ../../test_evd.hpp ../../main.cpp ../../test_evd_data.hpp ../../test_covariance_data.hpp} c {}}
+set TBFiles {verilog {../../test_mdl.cpp ../../test_mdl.hpp ../../test_mdl_data.hpp ../../test_doa_retrieval.cpp ../../test_doa_retrieval.hpp ../../test_doa_retrieval_data.hpp ../../test_ls.cpp ../../test_ls.hpp ../../test_ls_data.hpp ../../test_covariance.hpp ../../test_covariance.cpp ../../test_evd.cpp ../../test_evd.hpp ../../main.cpp ../../test_evd_data.hpp ../../test_covariance_data.hpp} bc {../../test_mdl.cpp ../../test_mdl.hpp ../../test_mdl_data.hpp ../../test_doa_retrieval.cpp ../../test_doa_retrieval.hpp ../../test_doa_retrieval_data.hpp ../../test_ls.cpp ../../test_ls.hpp ../../test_ls_data.hpp ../../test_covariance.hpp ../../test_covariance.cpp ../../test_evd.cpp ../../test_evd.hpp ../../main.cpp ../../test_evd_data.hpp ../../test_covariance_data.hpp} sc {../../test_mdl.cpp ../../test_mdl.hpp ../../test_mdl_data.hpp ../../test_doa_retrieval.cpp ../../test_doa_retrieval.hpp ../../test_doa_retrieval_data.hpp ../../test_ls.cpp ../../test_ls.hpp ../../test_ls_data.hpp ../../test_covariance.hpp ../../test_covariance.cpp ../../test_evd.cpp ../../test_evd.hpp ../../main.cpp ../../test_evd_data.hpp ../../test_covariance_data.hpp} vhdl {../../test_mdl.cpp ../../test_mdl.hpp ../../test_mdl_data.hpp ../../test_doa_retrieval.cpp ../../test_doa_retrieval.hpp ../../test_doa_retrieval_data.hpp ../../test_ls.cpp ../../test_ls.hpp ../../test_ls_data.hpp ../../test_covariance.hpp ../../test_covariance.cpp ../../test_evd.cpp ../../test_evd.hpp ../../main.cpp ../../test_evd_data.hpp ../../test_covariance_data.hpp} c {} cas {../../test_mdl.cpp ../../test_mdl.hpp ../../test_mdl_data.hpp ../../test_doa_retrieval.cpp ../../test_doa_retrieval.hpp ../../test_doa_retrieval_data.hpp ../../test_ls.cpp ../../test_ls.hpp ../../test_ls_data.hpp ../../test_covariance.hpp ../../test_covariance.cpp ../../test_evd.cpp ../../test_evd.hpp ../../main.cpp ../../test_evd_data.hpp ../../test_covariance_data.hpp}}
 set SpecLanguage C
 set TVInFiles {bc {} c {} sc {} cas {} vhdl {} verilog {}}
 set TVOutFiles {bc {} c {} sc {} cas {} vhdl {} verilog {}}
-set TBTops {verilog {} bc {} vhdl {} sc {} cas {} c {}}
-set TBInstNames {verilog {} bc {} vhdl {} sc {} cas {} c {}}
+set TBTops {verilog {} bc {} sc {} vhdl {} c {} cas {}}
+set TBInstNames {verilog {} bc {} sc {} vhdl {} c {} cas {}}
 set XDCFiles {}
 set ExtraGlobalOptions {"area_timing" 1 "clock_gate" 1 "impl_flow" map "power_gate" 0}
 set TBTVFileNotFound {}

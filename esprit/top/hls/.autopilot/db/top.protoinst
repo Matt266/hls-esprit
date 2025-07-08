@@ -13,7 +13,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"Block_entry_split_proc_U0/Block_entry_split_proc_U0_activity": {
+				"Block_entry_split_split_split_proc1_U0/Block_entry_split_split_split_proc1_U0_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -24,7 +24,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"retrieve_doas_4_U0/grp_atan2_cordic_float_s_fu_209/grp_atan2_cordic_float_s_fu_209_activity": {
+				"mdl_4_U0/grp_mdl_4_Pipeline_VITIS_LOOP_11_11_fu_398/grp_mdl_4_Pipeline_VITIS_LOOP_11_11_fu_398_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -34,7 +34,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"retrieve_doas_4_U0/grp_atan2_cordic_float_s_fu_209/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity": {
+				"mdl_4_U0/grp_mdl_4_Pipeline_VITIS_LOOP_11_13_fu_404/grp_mdl_4_Pipeline_VITIS_LOOP_11_13_fu_404_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -44,7 +44,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"retrieve_doas_4_U0/grp_atan2_cordic_float_s_fu_209/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity": {
+				"mdl_4_U0/grp_mdl_4_Pipeline_VITIS_LOOP_11_1_fu_392/grp_mdl_4_Pipeline_VITIS_LOOP_11_1_fu_392_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -54,7 +54,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"retrieve_doas_4_U0/grp_atan2_cordic_float_s_fu_219/grp_atan2_cordic_float_s_fu_219_activity": {
+				"mdl_4_U0/grp_mdl_4_Pipeline_VITIS_LOOP_20_12_fu_416/grp_mdl_4_Pipeline_VITIS_LOOP_20_12_fu_416_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -64,7 +64,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"retrieve_doas_4_U0/grp_atan2_cordic_float_s_fu_219/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity": {
+				"mdl_4_U0/grp_mdl_4_Pipeline_VITIS_LOOP_20_14_fu_422/grp_mdl_4_Pipeline_VITIS_LOOP_20_14_fu_422_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -74,7 +74,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"retrieve_doas_4_U0/grp_atan2_cordic_float_s_fu_219/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity": {
+				"mdl_4_U0/grp_mdl_4_Pipeline_VITIS_LOOP_20_1_fu_410/grp_mdl_4_Pipeline_VITIS_LOOP_20_1_fu_410_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -84,7 +84,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"retrieve_doas_4_U0/grp_generic_asin_float_s_fu_229/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity": {
+				"mdl_4_U0/grp_mdl_4_Pipeline_VITIS_LOOP_29_1_fu_428/grp_mdl_4_Pipeline_VITIS_LOOP_29_1_fu_428_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -94,7 +94,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"retrieve_doas_4_U0/grp_generic_asin_float_s_fu_229/grp_generic_asin_float_s_fu_229_activity": {
+				"mdl_4_U0/grp_mdl_4_Pipeline_VITIS_LOOP_44_1_fu_319/grp_mdl_4_Pipeline_VITIS_LOOP_44_1_fu_319_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -104,47 +104,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"retrieve_doas_4_U0/grp_generic_asin_float_s_fu_236/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity": {
-					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
-					"ports": {
-						"AP_CLK": { "actual": "ap_clk"},
-						"AP_DONE": { "actual": "ap_done"},
-						"AP_READY": { "actual": "ap_ready"},
-						"AP_RESET": { "actual": "ap_rst"},
-						"AP_START": { "actual": "ap_start"}
-					}
-				},
-				"retrieve_doas_4_U0/grp_generic_asin_float_s_fu_236/grp_generic_asin_float_s_fu_236_activity": {
-					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
-					"ports": {
-						"AP_CLK": { "actual": "ap_clk"},
-						"AP_DONE": { "actual": "ap_done"},
-						"AP_READY": { "actual": "ap_ready"},
-						"AP_RESET": { "actual": "ap_rst"},
-						"AP_START": { "actual": "ap_start"}
-					}
-				},
-				"retrieve_doas_4_U0/grp_retrieve_doas_4_Pipeline_VITIS_LOOP_17_1_fu_201/grp_retrieve_doas_4_Pipeline_VITIS_LOOP_17_1_fu_201_activity": {
-					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
-					"ports": {
-						"AP_CLK": { "actual": "ap_clk"},
-						"AP_DONE": { "actual": "ap_done"},
-						"AP_READY": { "actual": "ap_ready"},
-						"AP_RESET": { "actual": "ap_rst"},
-						"AP_START": { "actual": "ap_start"}
-					}
-				},
-				"retrieve_doas_4_U0/grp_retrieve_doas_4_Pipeline_VITIS_LOOP_30_3_fu_243/grp_retrieve_doas_4_Pipeline_VITIS_LOOP_30_3_fu_243_activity": {
-					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
-					"ports": {
-						"AP_CLK": { "actual": "ap_clk"},
-						"AP_DONE": { "actual": "ap_done"},
-						"AP_READY": { "actual": "ap_ready"},
-						"AP_RESET": { "actual": "ap_rst"},
-						"AP_START": { "actual": "ap_start"}
-					}
-				},
-				"retrieve_doas_4_U0/retrieve_doas_4_U0_activity": {
+				"mdl_4_U0/mdl_4_U0_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},

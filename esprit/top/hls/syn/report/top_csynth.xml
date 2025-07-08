@@ -18,38 +18,33 @@
 <PipelineType>dataflow</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>26.040</EstimatedClockPeriod>
+<EstimatedClockPeriod>28.391</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>37</Best-caseLatency>
-<Average-caseLatency>77</Average-caseLatency>
-<Worst-caseLatency>253</Worst-caseLatency>
-<Best-caseRealTimeLatency>1.480 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>3.080 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>10.120 us</Worst-caseRealTimeLatency>
-<DataflowPipelineThroughput>
-<range>
-<min>37</min>
-<max>253</max>
-</range>
-</DataflowPipelineThroughput>
-<Interval-min>37</Interval-min>
-<Interval-max>253</Interval-max>
+<Best-caseLatency>56</Best-caseLatency>
+<Average-caseLatency>56</Average-caseLatency>
+<Worst-caseLatency>56</Worst-caseLatency>
+<Best-caseRealTimeLatency>2.240 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>2.240 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>2.240 us</Worst-caseRealTimeLatency>
+<DataflowPipelineThroughput>57</DataflowPipelineThroughput>
+<Interval-min>57</Interval-min>
+<Interval-max>57</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>top.cpp:22</SourceLocation>
+<SourceLocation>top.cpp:21</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 
 <AreaEstimates>
 <Resources>
-<BRAM_18K>16</BRAM_18K>
-<DSP>10</DSP>
-<FF>3533</FF>
-<LUT>16452</LUT>
+<BRAM_18K>21</BRAM_18K>
+<DSP>108</DSP>
+<FF>6053</FF>
+<LUT>17147</LUT>
 <URAM>0</URAM>
 </Resources>
 <AvailableResources>
@@ -283,8 +278,8 @@
 <Attribute>unknown</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>vectorPhasorsStrm_dout</name>
-<Object>vectorPhasorsStrm</Object>
+<name>vectorEigvalsStrm_dout</name>
+<Object>vectorEigvalsStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -295,8 +290,8 @@
 <CType>int</CType>
 </RtlPorts>
 <RtlPorts>
-<name>vectorPhasorsStrm_empty_n</name>
-<Object>vectorPhasorsStrm</Object>
+<name>vectorEigvalsStrm_empty_n</name>
+<Object>vectorEigvalsStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -307,8 +302,8 @@
 <CType>int</CType>
 </RtlPorts>
 <RtlPorts>
-<name>vectorPhasorsStrm_read</name>
-<Object>vectorPhasorsStrm</Object>
+<name>vectorEigvalsStrm_read</name>
+<Object>vectorEigvalsStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -319,8 +314,8 @@
 <CType>int</CType>
 </RtlPorts>
 <RtlPorts>
-<name>vectorDoAsStrm_din</name>
-<Object>vectorDoAsStrm</Object>
+<name>NumberSourcesStrm_din</name>
+<Object>NumberSourcesStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -331,8 +326,8 @@
 <CType>int</CType>
 </RtlPorts>
 <RtlPorts>
-<name>vectorDoAsStrm_full_n</name>
-<Object>vectorDoAsStrm</Object>
+<name>NumberSourcesStrm_full_n</name>
+<Object>NumberSourcesStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>
@@ -343,8 +338,8 @@
 <CType>int</CType>
 </RtlPorts>
 <RtlPorts>
-<name>vectorDoAsStrm_write</name>
-<Object>vectorDoAsStrm</Object>
+<name>NumberSourcesStrm_write</name>
+<Object>NumberSourcesStrm</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_fifo</IOProtocol>

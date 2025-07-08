@@ -242,21 +242,21 @@ class AESL_RUNTIME_BC {
     fstream file_token;
     string mName;
 };
-unsigned int ap_apatb_vectorPhasorsStrm_cap_bc;
-static AESL_RUNTIME_BC __xlx_vectorPhasorsStrm_V_size_Reader("../tv/stream_size/stream_size_in_vectorPhasorsStrm.dat");
-unsigned int ap_apatb_vectorDoAsStrm_cap_bc;
-static AESL_RUNTIME_BC __xlx_vectorDoAsStrm_V_size_Reader("../tv/stream_size/stream_size_out_vectorDoAsStrm.dat");
+unsigned int ap_apatb_vectorEigvalsStrm_cap_bc;
+static AESL_RUNTIME_BC __xlx_vectorEigvalsStrm_V_size_Reader("../tv/stream_size/stream_size_in_vectorEigvalsStrm.dat");
+unsigned int ap_apatb_NumberSourcesStrm_cap_bc;
+static AESL_RUNTIME_BC __xlx_NumberSourcesStrm_V_size_Reader("../tv/stream_size/stream_size_out_NumberSourcesStrm.dat");
 using hls::sim::Byte;
-extern "C" void top(volatile void *, volatile void *, volatile void *, long long*, float*);
-extern "C" void apatb_top_hw(volatile void * __xlx_apatb_param_args_Delta, volatile void * __xlx_apatb_param_args_frequency, volatile void * __xlx_apatb_param_args_c, volatile void * __xlx_apatb_param_vectorPhasorsStrm, volatile void * __xlx_apatb_param_vectorDoAsStrm) {
+extern "C" void top(volatile void *, volatile void *, volatile void *, long long*, int*);
+extern "C" void apatb_top_hw(volatile void * __xlx_apatb_param_args_Delta, volatile void * __xlx_apatb_param_args_frequency, volatile void * __xlx_apatb_param_args_c, volatile void * __xlx_apatb_param_vectorEigvalsStrm, volatile void * __xlx_apatb_param_NumberSourcesStrm) {
 using hls::sim::createStream;
-auto* svectorPhasorsStrm = createStream((hls::stream<long long>*)__xlx_apatb_param_vectorPhasorsStrm);
-  //Create input buffer for vectorDoAsStrm
-  ap_apatb_vectorDoAsStrm_cap_bc = __xlx_vectorDoAsStrm_V_size_Reader.read_size();
-  float* __xlx_vectorDoAsStrm_input_buffer= new float[ap_apatb_vectorDoAsStrm_cap_bc];
-auto* svectorDoAsStrm = createStream((hls::stream<float>*)__xlx_apatb_param_vectorDoAsStrm);
+auto* svectorEigvalsStrm = createStream((hls::stream<long long>*)__xlx_apatb_param_vectorEigvalsStrm);
+  //Create input buffer for NumberSourcesStrm
+  ap_apatb_NumberSourcesStrm_cap_bc = __xlx_NumberSourcesStrm_V_size_Reader.read_size();
+  int* __xlx_NumberSourcesStrm_input_buffer= new int[ap_apatb_NumberSourcesStrm_cap_bc];
+auto* sNumberSourcesStrm = createStream((hls::stream<int>*)__xlx_apatb_param_NumberSourcesStrm);
   // DUT call
-  top(__xlx_apatb_param_args_Delta, __xlx_apatb_param_args_frequency, __xlx_apatb_param_args_c, svectorPhasorsStrm->data<long long>(), svectorDoAsStrm->data<float>());
-svectorPhasorsStrm->transfer((hls::stream<long long>*)__xlx_apatb_param_vectorPhasorsStrm);
-svectorDoAsStrm->transfer((hls::stream<float>*)__xlx_apatb_param_vectorDoAsStrm);
+  top(__xlx_apatb_param_args_Delta, __xlx_apatb_param_args_frequency, __xlx_apatb_param_args_c, svectorEigvalsStrm->data<long long>(), sNumberSourcesStrm->data<int>());
+svectorEigvalsStrm->transfer((hls::stream<long long>*)__xlx_apatb_param_vectorEigvalsStrm);
+sNumberSourcesStrm->transfer((hls::stream<int>*)__xlx_apatb_param_NumberSourcesStrm);
 }

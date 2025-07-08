@@ -1,17 +1,48 @@
 {
   "0": {
     "basicblocks": 1,
-    "calls": "3",
+    "calls": "2",
     "file": "top.cpp",
-    "fileloc": 8,
-    "instructions": 12,
+    "fileloc": 9,
+    "instructions": 16,
     "loads": {
-      "T": 3
+      "L": 1
     },
     "name": "top",
-    "total_instructions": 6652
+    "total_instructions": 3246
   },
   "1": {
+    "basicblocks": 43,
+    "calls": "3 3 3 3 3 3 3 3 3",
+    "file": "hls_pow.h",
+    "fileloc": 291,
+    "instructions": 621,
+    "loads": {
+      "G": 7,
+      "L": 25
+    },
+    "name": "pow_generic<float>",
+    "stores": {
+      "L": 46
+    },
+    "total_instructions": 765
+  },
+  "2": {
+    "basicblocks": 21,
+    "calls": "1 1 1 1",
+    "file": "mdl.hpp",
+    "fileloc": 39,
+    "instructions": 170,
+    "loads": {
+      "L": 14
+    },
+    "name": "mdl<4>",
+    "stores": {
+      "L": 16
+    },
+    "total_instructions": 3230
+  },
+  "3": {
     "basicblocks": 1,
     "calls": "",
     "file": "x_hls_utils.h",
@@ -25,51 +56,5 @@
       "L": 1
     },
     "total_instructions": 16
-  },
-  "2": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "hls_copysign.h",
-    "fileloc": 10,
-    "instructions": 38,
-    "loads": {
-      "L": 5
-    },
-    "name": "generic_copysign<float>",
-    "stores": {
-      "L": 8
-    },
-    "total_instructions": 38
-  },
-  "3": {
-    "basicblocks": 5,
-    "calls": "4 4 4 4",
-    "file": "doa_retrieval.hpp",
-    "fileloc": 10,
-    "instructions": 68,
-    "loads": {
-      "L": 9
-    },
-    "name": "retrieve_doas<4>",
-    "stores": {
-      "L": 6
-    },
-    "total_instructions": 6640
-  },
-  "4": {
-    "basicblocks": 41,
-    "calls": "",
-    "file": "hls_asin_acos.h",
-    "fileloc": 55,
-    "instructions": 263,
-    "loads": {
-      "G": 1,
-      "L": 12
-    },
-    "name": "generic_asin<float>",
-    "stores": {
-      "L": 21
-    },
-    "total_instructions": 263
   }
 }

@@ -55610,9 +55610,6 @@ void least_squares(hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<
 
 
 
-# 1 "C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/8.3.0/win64.o/nt\\lib\\gcc\\x86_64-w64-mingw32\\8.3.0\\include\\c++\\cmath" 1 3
-# 40 "C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/8.3.0/win64.o/nt\\lib\\gcc\\x86_64-w64-mingw32\\8.3.0\\include\\c++\\cmath" 3
-# 7 "./doa_retrieval.hpp" 2
 
 
 template<int N>
@@ -55623,34 +55620,100 @@ void retrieve_doas(float Delta, float f, float c, hls::stream<hls::x_complex<flo
     hls::x_complex<float> Phasors[N];
     float DoAs[N];
 
-    VITIS_LOOP_17_1: for(int i = 0; i < N; i++){
+    VITIS_LOOP_16_1: for(int i = 0; i < N; i++){
 #pragma HLS PIPELINE
  Phasors[i] = vectorPhasorsStrm.read();
     }
 
     float k = 2*PI*f/c;
 
-    VITIS_LOOP_24_2: for(int i = 0; i < N; i++){
+    VITIS_LOOP_23_2: for(int i = 0; i < N; i++){
 #pragma HLS UNROLL
  float angle = hls::atan2f(Phasors[i].imag(), Phasors[i].real());
         DoAs[i] = rad2deg*hls::asinf(angle/(k*Delta));
     }
 
-    VITIS_LOOP_30_3: for(int i = 0; i < N; i++){
+    VITIS_LOOP_29_3: for(int i = 0; i < N; i++){
 #pragma HLS PIPELINE
  vectorDoAsStrm.write(DoAs[i]);
     }
 }
 # 7 "top.cpp" 2
+# 1 "./mdl.hpp" 1
+
+
+
+
+
+# 1 "C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/8.3.0/win64.o/nt\\lib\\gcc\\x86_64-w64-mingw32\\8.3.0\\include\\c++\\cmath" 1 3
+# 40 "C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/8.3.0/win64.o/nt\\lib\\gcc\\x86_64-w64-mingw32\\8.3.0\\include\\c++\\cmath" 3
+# 7 "./mdl.hpp" 2
+
+
+inline float arithmetic_mean(int N, float array[N]){
+    float sum = 0;
+    VITIS_LOOP_11_1: for(int i = 0; i < N; i++){
+#pragma HLS PIPELINE
+ sum += array[i];
+    }
+    return sum/N;
+}
+
+inline float geometric_mean(int N, float array[N]){
+    float product = 1;
+    VITIS_LOOP_20_1: for(int i = 0; i < N; i++){
+#pragma HLS PIPELINE
+ product *= array[i];
+    }
+    return hls::powf(product, 1.0/N);
+}
+
+inline int minimum_index(int N, float array[N]){
+    int min_idx = 0;
+    VITIS_LOOP_29_1: for(int i = 1; i < N; i++){
+#pragma HLS PIPELINE
+ if(array[i] < array[min_idx]){
+            min_idx = i;
+        }
+    }
+    return min_idx;
+}
+
+template <int N>
+void mdl(float tol, int numberSnapshots, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm, int& numberSources){
+    float eigvals[N];
+    float noise_eigvals[N][N];
+    float mdl_costs[N];
+
+    VITIS_LOOP_44_1: for(int i = 0; i < N; i++){
+#pragma HLS PIPELINE
+ float eigval = vectorEigvalsStrm.read().real();
+        eigvals[i] = eigval > tol ? eigval : tol;
+    }
+
+    VITIS_LOOP_50_2: for(int d = 0; d < N; d++){
+#pragma HLS UNROLL
+ VITIS_LOOP_52_3: for(int i = 0; i < (N-d); i++){
+#pragma HLS UNROLL
+ noise_eigvals[d][i] = eigvals[d+i];
+        }
+
+        float amean = arithmetic_mean(N-d, noise_eigvals[d]);
+        float gmean = geometric_mean(N-d, noise_eigvals[d]);
+
+        float L = ((N-d)*numberSnapshots) * hls::logf(amean/gmean);
+        mdl_costs[d] = L + 0.5*(d*(2*N-d)+1)*hls::logf(numberSnapshots);
+    }
+    numberSources = minimum_index(N, mdl_costs);
+}
+# 8 "top.cpp" 2
 
 __attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args,
-        hls::stream<hls::x_complex<float>> &vectorPhasorsStrm,
-        hls::stream<float> &vectorDoAsStrm){
+        hls::stream<hls::x_complex<float>> &vectorEigvalsStrm,
+        hls::stream<int> &NumberSourcesStrm){
 #line 1 "directive"
 #pragma HLSDIRECTIVE TOP name=top
-# 10 "top.cpp"
-
-
+# 11 "top.cpp"
 
 #pragma HLS INTERFACE mode=s_axilite port=return
 #pragma HLS INTERFACE port=return mode=ap_ctrl_hs
@@ -55662,13 +55725,8 @@ __attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args,
 #pragma HLS interface s_axilite port = args->c
 
 #pragma HLS DATAFLOW
-
-
-
-
-
-
-
-
- retrieve_doas<N>(args->Delta, args->frequency, args->c, vectorPhasorsStrm, vectorDoAsStrm);
+# 31 "top.cpp"
+ int numberSources;
+    mdl<N>(1e-6, num_snapshots, vectorEigvalsStrm, numberSources);
+    NumberSourcesStrm.write(numberSources);
 }

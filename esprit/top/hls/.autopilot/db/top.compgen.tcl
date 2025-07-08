@@ -1,17 +1,7 @@
 # This script segment is generated automatically by AutoPilot
 
 if {${::AESL::PGuard_rtl_comp_handler}} {
-	::AP::rtl_comp_handler top_fifo_w32_d2_S BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {bitcast_ln31_loc_channel_U}
-}
-
-
-if {${::AESL::PGuard_rtl_comp_handler}} {
-	::AP::rtl_comp_handler top_fifo_w32_d2_S BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {bitcast_ln31_1_loc_channel_U}
-}
-
-
-if {${::AESL::PGuard_rtl_comp_handler}} {
-	::AP::rtl_comp_handler top_fifo_w32_d2_S BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {bitcast_ln31_2_loc_channel_U}
+	::AP::rtl_comp_handler top_fifo_w32_d2_S BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {numberSources_U}
 }
 
 
@@ -71,7 +61,7 @@ dict set axilite_register_dict control $port_control
 if {${::AESL::PGuard_simmodel_gen}} {
 	if {[info proc ::AESL_LIB_XILADAPTER::s_axilite_gen] == "::AESL_LIB_XILADAPTER::s_axilite_gen"} {
 		eval "::AESL_LIB_XILADAPTER::s_axilite_gen { \
-			id 45 \
+			id 89 \
 			corename top_control_axilite \
 			name top_control_s_axi \
 			ports {$port_control} \
@@ -94,30 +84,30 @@ if {${::AESL::PGuard_rtl_comp_handler}} {
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 46 \
-    name vectorPhasorsStrm \
+    id 90 \
+    name vectorEigvalsStrm \
     type fifo \
     dir I \
     reset_level 0 \
     sync_rst true \
-    corename dc_vectorPhasorsStrm \
+    corename dc_vectorEigvalsStrm \
     op interface \
-    ports { vectorPhasorsStrm_dout { I 64 vector } vectorPhasorsStrm_empty_n { I 1 bit } vectorPhasorsStrm_read { O 1 bit } } \
+    ports { vectorEigvalsStrm_dout { I 64 vector } vectorEigvalsStrm_empty_n { I 1 bit } vectorEigvalsStrm_read { O 1 bit } } \
 } "
 }
 
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 47 \
-    name vectorDoAsStrm \
+    id 91 \
+    name NumberSourcesStrm \
     type fifo \
     dir O \
     reset_level 0 \
     sync_rst true \
-    corename dc_vectorDoAsStrm \
+    corename dc_NumberSourcesStrm \
     op interface \
-    ports { vectorDoAsStrm_din { O 32 vector } vectorDoAsStrm_full_n { I 1 bit } vectorDoAsStrm_write { O 1 bit } } \
+    ports { NumberSourcesStrm_din { O 32 vector } NumberSourcesStrm_full_n { I 1 bit } NumberSourcesStrm_write { O 1 bit } } \
 } "
 }
 

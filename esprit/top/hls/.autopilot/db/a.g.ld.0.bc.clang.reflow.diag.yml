@@ -1,25 +1,55 @@
 --- !Passed
 Pass:            inline
 Name:            AlwaysInline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                   Line: 700, Column: 5 }
-Function:        _ZN7cordic_13atan2_genericIfEET_S1_S1_
+DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp', 
+                   Line: 30, Column: 9 }
+Function:        _ZN3hls4logfEf
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'void cordic_::cordic_circ_v1<42, 1, 0, 0, 43, 4, 40, 1>(ap_fixed<43, 4, (ap_q_mode)5, (ap_o_mode)3, 0>&, ap_fixed<43, 4, (ap_q_mode)5, (ap_o_mode)3, 0>&, ap_fixed<40, 1, (ap_q_mode)5, (ap_o_mode)3, 0>&)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                       Line: 120, Column: 0 }
+  - Callee:          'log_reduce::log(float)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp', 
+                       Line: 7, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float cordic_::atan2_generic<float>(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                       Line: 648, Column: 0 }
+  - Caller:          'hls::logf(float)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp', 
+                       Line: 28, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: ./mdl.hpp, Line: 60, Column: 45 }
+Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::logf(float)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp', 
+                       Line: 28, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void mdl<4>(float, int, hls::stream<hls::x_complex<float>, 0>&, int&)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: ./mdl.hpp, Line: 61, Column: 46 }
+Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::logf(float)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp', 
+                       Line: 28, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void mdl<4>(float, int, hls::stream<hls::x_complex<float>, 0>&, int&)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-disaggr
 Name:            DisaggrSucc
-DebugLoc:        { File: top.cpp, Line: 10, Column: 0 }
-Function:        _Z3topP13top_axil_argsRN3hls6streamINS1_9x_complexIfEELi0EEERNS2_IfLi0EEE
+DebugLoc:        { File: top.cpp, Line: 11, Column: 0 }
+Function:        _Z3topP13top_axil_argsRN3hls6streamINS1_9x_complexIfEELi0EEERNS2_IiLi0EEE
 Args:            
   - String:          'Disaggregating variable '''
   - Name:            args
@@ -28,18 +58,99 @@ Args:
 --- !Passed
 Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
-DebugLoc:        { File: ./doa_retrieval.hpp, Line: 10, Column: 0 }
-Function:        _Z13retrieve_doasILi4EEvfffRN3hls6streamINS0_9x_complexIfEELi0EEERNS1_IfLi0EEE
+DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
+Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
 Args:            
   - String:          'Unrolling loop '''
-  - LoopName:        VITIS_LOOP_24_2
+  - LoopName:        VITIS_LOOP_50_2
   - String:          ''' ('
-  - LoopLoc:         './doa_retrieval.hpp:24:22'
+  - LoopLoc:         './mdl.hpp:50:22'
   - String:          ') '
   - String:          'in function '''
-  - String:          'retrieve_doas<4>'
+  - String:          'mdl<4>'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
+Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_52_3
+  - String:          ''' ('
+  - LoopLoc:         './mdl.hpp:52:19'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'mdl<4>'
+  - String:          ''' completely with a factor of '
+  - Factor:          '1'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
+Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_52_3
+  - String:          ''' ('
+  - LoopLoc:         './mdl.hpp:52:19'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'mdl<4>'
+  - String:          ''' completely with a factor of '
+  - Factor:          '2'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
+Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_52_3
+  - String:          ''' ('
+  - LoopLoc:         './mdl.hpp:52:19'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'mdl<4>'
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
+Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_52_3
+  - String:          ''' ('
+  - LoopLoc:         './mdl.hpp:52:19'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'mdl<4>'
+  - String:          ''' completely with a factor of '
+  - Factor:          '4'
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_isinf.h', 
+                   Line: 16, Column: 0 }
+Function:        _Z13generic_isinfIfEiT_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'fp_struct<float>::fp_struct(float)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h', 
+                       Line: 283, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'int generic_isinf<float>(float)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_isinf.h', 
+                       Line: 16, Column: 0 }
+  - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
@@ -63,14 +174,14 @@ Pass:            reflow-inliner
 Name:            Inline
 DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h', 
                    Line: 322, Column: 0 }
-Function:        _ZNK9fp_structIfE8to_floatEv.34.43.52.61
+Function:        _ZNK9fp_structIfE8to_floatEv.59.69.79.112
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'fp_struct<float>::data() const (.28.37.46.55.64)'
+  - Callee:          'fp_struct<float>::data() const (.62.72.82.115)'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h', 
                        Line: 309, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'fp_struct<float>::to_float() const (.34.43.52.61)'
+  - Caller:          'fp_struct<float>::to_float() const (.59.69.79.112)'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h', 
                        Line: 322, Column: 0 }
   - String:          ''''
@@ -83,7 +194,7 @@ DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hl
 Function:        _ZNK9fp_structIfE7to_ieeeEv
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'fp_struct<float>::to_float() const (.34.43.52.61)'
+  - Callee:          'fp_struct<float>::to_float() const (.59.69.79.112)'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h', 
                        Line: 322, Column: 0 }
   - String:          ''' into '''
@@ -95,504 +206,243 @@ Args:
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_nan.h', 
-                   Line: 10, Column: 0 }
-Function:        _Z11generic_nanIfET_PKc
+DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                   Line: 130, Column: 0 }
+Function:        _ZN10pow_reduce10pow_traitsIfE19log_range_reductionILi39EEE9ap_ufixedILi39ELin17EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_IXT_ELin4ELS4_5ELS5_3ELi0EER8ap_fixedILi65ELi9ELS4_5ELS5_3ELi0EE
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'fp_struct<float>::to_ieee() const'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h', 
-                       Line: 346, Column: 0 }
+  - Callee:          'void pow_reduce::log_range_reduce<ap_fixed<65, 9, (ap_q_mode)5, (ap_o_mode)3, 0>, 4, 4, 39, 41>(ap_ufixed<39, -(4), (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<65, 9, (ap_q_mode)5, (ap_o_mode)3, 0>&, ap_ufixed<41, -(((4) + (4)) - (1)), (ap_q_mode)5, (ap_o_mode)3, 0>&)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                       Line: 31, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float generic_nan<float>(char const*)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_nan.h', 
-                       Line: 10, Column: 0 }
+  - Caller:          'ap_ufixed<39, -17, (ap_q_mode)5, (ap_o_mode)3, 0> pow_reduce::pow_traits<float>::log_range_reduction<39>(ap_ufixed<39, -4, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<65, 9, (ap_q_mode)5, (ap_o_mode)3, 0>&)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                       Line: 130, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint/hls_copysign.h', 
-                   Line: 10, Column: 0 }
-Function:        _Z16generic_copysignIfET_S0_S0_
+DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                   Line: 130, Column: 0 }
+Function:        _ZN10pow_reduce10pow_traitsIfE19log_range_reductionILi39EEE9ap_ufixedILi39ELin17EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_IXT_ELin4ELS4_5ELS5_3ELi0EER8ap_fixedILi65ELi9ELS4_5ELS5_3ELi0EE
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'fp_struct<float>::fp_struct(float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h', 
-                       Line: 283, Column: 0 }
+  - Callee:          'void pow_reduce::log_range_reduce<ap_fixed<65, 9, (ap_q_mode)5, (ap_o_mode)3, 0>, 7, 6, 41, 44>(ap_ufixed<41, -(7), (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<65, 9, (ap_q_mode)5, (ap_o_mode)3, 0>&, ap_ufixed<44, -(((7) + (6)) - (1)), (ap_q_mode)5, (ap_o_mode)3, 0>&)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                       Line: 31, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float generic_copysign<float>(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint/hls_copysign.h', 
-                       Line: 10, Column: 0 }
+  - Caller:          'ap_ufixed<39, -17, (ap_q_mode)5, (ap_o_mode)3, 0> pow_reduce::pow_traits<float>::log_range_reduction<39>(ap_ufixed<39, -4, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<65, 9, (ap_q_mode)5, (ap_o_mode)3, 0>&)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                       Line: 130, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint/hls_copysign.h', 
-                   Line: 10, Column: 0 }
-Function:        _Z16generic_copysignIfET_S0_S0_
+DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                   Line: 130, Column: 0 }
+Function:        _ZN10pow_reduce10pow_traitsIfE19log_range_reductionILi39EEE9ap_ufixedILi39ELin17EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_IXT_ELin4ELS4_5ELS5_3ELi0EER8ap_fixedILi65ELi9ELS4_5ELS5_3ELi0EE
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'fp_struct<float>::to_ieee() const'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h', 
-                       Line: 346, Column: 0 }
+  - Callee:          'void pow_reduce::log_range_reduce<ap_fixed<65, 9, (ap_q_mode)5, (ap_o_mode)3, 0>, 12, 6, 44, 39>(ap_ufixed<44, -(12), (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<65, 9, (ap_q_mode)5, (ap_o_mode)3, 0>&, ap_ufixed<39, -(((12) + (6)) - (1)), (ap_q_mode)5, (ap_o_mode)3, 0>&)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                       Line: 31, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float generic_copysign<float>(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint/hls_copysign.h', 
-                       Line: 10, Column: 0 }
+  - Caller:          'ap_ufixed<39, -17, (ap_q_mode)5, (ap_o_mode)3, 0> pow_reduce::pow_traits<float>::log_range_reduction<39>(ap_ufixed<39, -4, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<65, 9, (ap_q_mode)5, (ap_o_mode)3, 0>&)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                       Line: 130, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_isinf.h', 
-                   Line: 16, Column: 0 }
-Function:        _Z13generic_isinfIfEiT_
-Args:            
-  - String:          'Inlining function '''
-  - Callee:          'fp_struct<float>::fp_struct(float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h', 
-                       Line: 283, Column: 0 }
-  - String:          ''' into '''
-  - Caller:          'int generic_isinf<float>(float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_isinf.h', 
-                       Line: 16, Column: 0 }
-  - String:          ''''
-...
---- !Passed
-Pass:            reflow-inliner
-Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint/hls_abs.h', 
-                   Line: 13, Column: 0 }
-Function:        _Z11generic_absIfET_S0_
-Args:            
-  - String:          'Inlining function '''
-  - Callee:          'float generic_copysign<float>(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint/hls_copysign.h', 
-                       Line: 10, Column: 0 }
-  - String:          ''' into '''
-  - Caller:          'float generic_abs<float>(float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint/hls_abs.h', 
-                       Line: 13, Column: 0 }
-  - String:          ''''
-...
---- !Passed
-Pass:            reflow-inliner
-Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                   Line: 648, Column: 0 }
-Function:        _ZN7cordic_13atan2_genericIfEET_S1_S1_
+DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                   Line: 292, Column: 0 }
+Function:        _ZN10pow_reduce11pow_genericIfEET_S1_S1_
 Args:            
   - String:          'Inlining function '''
   - Callee:          'fp_struct<float>::fp_struct(float)'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h', 
                        Line: 283, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float cordic_::atan2_generic<float>(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                       Line: 648, Column: 0 }
+  - Caller:          'float pow_reduce::pow_generic<float>(float, float)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                       Line: 292, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                   Line: 648, Column: 0 }
-Function:        _ZN7cordic_13atan2_genericIfEET_S1_S1_
+DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                   Line: 292, Column: 0 }
+Function:        _ZN10pow_reduce11pow_genericIfEET_S1_S1_
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'cordic_::atan_traits<float>::div(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                       Line: 530, Column: 0 }
-  - String:          ''' into '''
-  - Caller:          'float cordic_::atan2_generic<float>(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                       Line: 648, Column: 0 }
-  - String:          ''''
-...
---- !Passed
-Pass:            reflow-inliner
-Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                   Line: 648, Column: 0 }
-Function:        _ZN7cordic_13atan2_genericIfEET_S1_S1_
-Args:            
-  - String:          'Inlining function '''
-  - Callee:          'fp_struct<float>::mantissa() const'
+  - Callee:          'fp_struct<float>::expv() const'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h', 
-                       Line: 340, Column: 0 }
+                       Line: 316, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float cordic_::atan2_generic<float>(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                       Line: 648, Column: 0 }
+  - Caller:          'float pow_reduce::pow_generic<float>(float, float)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                       Line: 292, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                   Line: 711, Column: 0 }
-Function:        _ZN7cordic_L15atan2_cordic_Q1IfEET_S1_S1_
-Args:            
-  - String:          'Inlining function '''
-  - Callee:          'fp_struct<float>::fp_struct(float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h', 
-                       Line: 283, Column: 0 }
-  - String:          ''' into '''
-  - Caller:          'float cordic_::atan2_cordic_Q1<float>(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                       Line: 711, Column: 0 }
-  - String:          ''''
-...
---- !Passed
-Pass:            reflow-inliner
-Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                   Line: 711, Column: 0 }
-Function:        _ZN7cordic_L15atan2_cordic_Q1IfEET_S1_S1_
-Args:            
-  - String:          'Inlining function '''
-  - Callee:          'fp_struct<float>::data() const (.28.37.46.55.64)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h', 
-                       Line: 309, Column: 0 }
-  - String:          ''' into '''
-  - Caller:          'float cordic_::atan2_cordic_Q1<float>(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                       Line: 711, Column: 0 }
-  - String:          ''''
-...
---- !Passed
-Pass:            reflow-inliner
-Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                   Line: 711, Column: 0 }
-Function:        _ZN7cordic_L15atan2_cordic_Q1IfEET_S1_S1_
-Args:            
-  - String:          'Inlining function '''
-  - Callee:          'fp_struct<float>::to_ieee() const'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h', 
-                       Line: 346, Column: 0 }
-  - String:          ''' into '''
-  - Caller:          'float cordic_::atan2_cordic_Q1<float>(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                       Line: 711, Column: 0 }
-  - String:          ''''
-...
---- !Passed
-Pass:            reflow-inliner
-Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                   Line: 725, Column: 0 }
-Function:        _ZN7cordic_12atan2_cordicIfEET_S1_S1_
-Args:            
-  - String:          'Inlining function '''
-  - Callee:          'fp_struct<float>::fp_struct(float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h', 
-                       Line: 283, Column: 0 }
-  - String:          ''' into '''
-  - Caller:          'float cordic_::atan2_cordic<float>(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                       Line: 725, Column: 0 }
-  - String:          ''''
-...
---- !Passed
-Pass:            reflow-inliner
-Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                   Line: 725, Column: 0 }
-Function:        _ZN7cordic_12atan2_cordicIfEET_S1_S1_
-Args:            
-  - String:          'Inlining function '''
-  - Callee:          'int generic_isnan<float>(float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_isnan.h', 
-                       Line: 16, Column: 0 }
-  - String:          ''' into '''
-  - Caller:          'float cordic_::atan2_cordic<float>(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                       Line: 725, Column: 0 }
-  - String:          ''''
-...
---- !Passed
-Pass:            reflow-inliner
-Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                   Line: 725, Column: 0 }
-Function:        _ZN7cordic_12atan2_cordicIfEET_S1_S1_
-Args:            
-  - String:          'Inlining function '''
-  - Callee:          'float generic_nan<float>(char const*)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_nan.h', 
-                       Line: 10, Column: 0 }
-  - String:          ''' into '''
-  - Caller:          'float cordic_::atan2_cordic<float>(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                       Line: 725, Column: 0 }
-  - String:          ''''
-...
---- !Passed
-Pass:            reflow-inliner
-Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                   Line: 725, Column: 0 }
-Function:        _ZN7cordic_12atan2_cordicIfEET_S1_S1_
-Args:            
-  - String:          'Inlining function '''
-  - Callee:          'fp_struct<float>::__signbit() const'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h', 
-                       Line: 349, Column: 0 }
-  - String:          ''' into '''
-  - Caller:          'float cordic_::atan2_cordic<float>(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                       Line: 725, Column: 0 }
-  - String:          ''''
-...
---- !Passed
-Pass:            reflow-inliner
-Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                   Line: 725, Column: 0 }
-Function:        _ZN7cordic_12atan2_cordicIfEET_S1_S1_
+DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                   Line: 292, Column: 0 }
+Function:        _ZN10pow_reduce11pow_genericIfEET_S1_S1_
 Args:            
   - String:          'Inlining function '''
   - Callee:          'int generic_isinf<float>(float)'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_isinf.h', 
                        Line: 16, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float cordic_::atan2_cordic<float>(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                       Line: 725, Column: 0 }
+  - Caller:          'float pow_reduce::pow_generic<float>(float, float)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                       Line: 292, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                   Line: 725, Column: 0 }
-Function:        _ZN7cordic_12atan2_cordicIfEET_S1_S1_
+DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                   Line: 292, Column: 0 }
+Function:        _ZN10pow_reduce11pow_genericIfEET_S1_S1_
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'float generic_abs<float>(float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint/hls_abs.h', 
-                       Line: 13, Column: 0 }
+  - Callee:          'int generic_isnan<float>(float)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_isnan.h', 
+                       Line: 16, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float cordic_::atan2_cordic<float>(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                       Line: 725, Column: 0 }
+  - Caller:          'float pow_reduce::pow_generic<float>(float, float)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                       Line: 292, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                   Line: 725, Column: 0 }
-Function:        _ZN7cordic_12atan2_cordicIfEET_S1_S1_
+DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                   Line: 292, Column: 0 }
+Function:        _ZN10pow_reduce11pow_genericIfEET_S1_S1_
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'float cordic_::atan2_cordic_Q1<float>(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                       Line: 711, Column: 0 }
+  - Callee:          'ap_ufixed<39, -17, (ap_q_mode)5, (ap_o_mode)3, 0> pow_reduce::pow_traits<float>::log_range_reduction<39>(ap_ufixed<39, -4, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<65, 9, (ap_q_mode)5, (ap_o_mode)3, 0>&)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                       Line: 130, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float cordic_::atan2_cordic<float>(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h', 
-                       Line: 725, Column: 0 }
+  - Caller:          'float pow_reduce::pow_generic<float>(float, float)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                       Line: 292, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp', 
+DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                   Line: 292, Column: 0 }
+Function:        _ZN10pow_reduce11pow_genericIfEET_S1_S1_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'pow_reduce::pow_traits<float>::exp_Z1P_m_1(ap_ufixed<18, -9, (ap_q_mode)5, (ap_o_mode)3, 0>)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                       Line: 156, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'float pow_reduce::pow_generic<float>(float, float)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h', 
+                       Line: 292, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp', 
                    Line: 10, Column: 0 }
-Function:        _ZN3hls6atan2fEff
+Function:        _ZN3hls4powfEff
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::atan2(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp', 
+  - Callee:          'hls::pow(float, float)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp', 
                        Line: 6, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'hls::atan2f(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp', 
+  - Caller:          'hls::powf(float, float)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp', 
                        Line: 10, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h', 
-                   Line: 55, Column: 0 }
-Function:        _ZN16asin_acos_approx12generic_asinIfEET_S1_
+DebugLoc:        { File: ./mdl.hpp, Line: 18, Column: 0 }
+Function:        _Z14geometric_meaniPf
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'fp_struct<float>::fp_struct(float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h', 
-                       Line: 283, Column: 0 }
-  - String:          ''' into '''
-  - Caller:          'float asin_acos_approx::generic_asin<float>(float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h', 
-                       Line: 55, Column: 0 }
-  - String:          ''''
-...
---- !Passed
-Pass:            reflow-inliner
-Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h', 
-                   Line: 55, Column: 0 }
-Function:        _ZN16asin_acos_approx12generic_asinIfEET_S1_
-Args:            
-  - String:          'Inlining function '''
-  - Callee:          'float generic_nan<float>(char const*)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_nan.h', 
+  - Callee:          'hls::powf(float, float)'
+    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp', 
                        Line: 10, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float asin_acos_approx::generic_asin<float>(float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h', 
-                       Line: 55, Column: 0 }
+  - Caller:          'geometric_mean(int, float*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 18, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h', 
-                   Line: 55, Column: 0 }
-Function:        _ZN16asin_acos_approx12generic_asinIfEET_S1_
+DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
+Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'void cordic_apfixed::doublecordic_apfixed<55, 3, 0, 32>(ap_fixed<55, 3, (ap_q_mode)5, (ap_o_mode)3, 0>&, ap_fixed<55, 3, (ap_q_mode)5, (ap_o_mode)3, 0>&, ap_fixed<55, 3, (ap_q_mode)5, (ap_o_mode)3, 0>&, ap_fixed<55, 3, (ap_q_mode)5, (ap_o_mode)3, 0>&)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include\etc/hls_cordic_apfixed.h', 
-                       Line: 110, Column: 0 }
+  - Callee:          'arithmetic_mean(int, float*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 9, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float asin_acos_approx::generic_asin<float>(float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h', 
-                       Line: 55, Column: 0 }
+  - Caller:          'void mdl<4>(float, int, hls::stream<hls::x_complex<float>, 0>&, int&)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp', 
-                   Line: 6, Column: 0 }
-Function:        _ZN3hls4asinEf
+DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
+Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'asin_acos_approx::asin(float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp', 
-                       Line: 37, Column: 0 }
+  - Callee:          'geometric_mean(int, float*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 18, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'hls::asin(float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp', 
-                       Line: 6, Column: 0 }
+  - Caller:          'void mdl<4>(float, int, hls::stream<hls::x_complex<float>, 0>&, int&)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp', 
-                   Line: 10, Column: 0 }
-Function:        _ZN3hls5asinfEf
+DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
+Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::asin(float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp', 
-                       Line: 6, Column: 0 }
+  - Callee:          'minimum_index(int, float*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 27, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'hls::asinf(float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp', 
-                       Line: 10, Column: 0 }
-  - String:          ''''
-...
---- !Passed
-Pass:            reflow-inliner
-Name:            Inline
-DebugLoc:        { File: ./doa_retrieval.hpp, Line: 10, Column: 0 }
-Function:        _Z13retrieve_doasILi4EEvfffRN3hls6streamINS0_9x_complexIfEELi0EEERNS1_IfLi0EEE
-Args:            
-  - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::imag()'
-    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
-                       Line: 70, Column: 0 }
-  - String:          ''' into '''
-  - Caller:          'void retrieve_doas<4>(float, float, float, hls::stream<hls::x_complex<float>, 0>&, hls::stream<float, 0>&)'
-    DebugLoc:        { File: ./doa_retrieval.hpp, Line: 10, Column: 0 }
-  - String:          ''''
-...
---- !Passed
-Pass:            reflow-inliner
-Name:            Inline
-DebugLoc:        { File: ./doa_retrieval.hpp, Line: 10, Column: 0 }
-Function:        _Z13retrieve_doasILi4EEvfffRN3hls6streamINS0_9x_complexIfEELi0EEERNS1_IfLi0EEE
-Args:            
-  - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::real()'
-    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
-                       Line: 65, Column: 0 }
-  - String:          ''' into '''
-  - Caller:          'void retrieve_doas<4>(float, float, float, hls::stream<hls::x_complex<float>, 0>&, hls::stream<float, 0>&)'
-    DebugLoc:        { File: ./doa_retrieval.hpp, Line: 10, Column: 0 }
-  - String:          ''''
-...
---- !Passed
-Pass:            reflow-inliner
-Name:            Inline
-DebugLoc:        { File: ./doa_retrieval.hpp, Line: 10, Column: 0 }
-Function:        _Z13retrieve_doasILi4EEvfffRN3hls6streamINS0_9x_complexIfEELi0EEERNS1_IfLi0EEE
-Args:            
-  - String:          'Inlining function '''
-  - Callee:          'hls::atan2f(float, float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp', 
-                       Line: 10, Column: 0 }
-  - String:          ''' into '''
-  - Caller:          'void retrieve_doas<4>(float, float, float, hls::stream<hls::x_complex<float>, 0>&, hls::stream<float, 0>&)'
-    DebugLoc:        { File: ./doa_retrieval.hpp, Line: 10, Column: 0 }
-  - String:          ''''
-...
---- !Passed
-Pass:            reflow-inliner
-Name:            Inline
-DebugLoc:        { File: ./doa_retrieval.hpp, Line: 10, Column: 0 }
-Function:        _Z13retrieve_doasILi4EEvfffRN3hls6streamINS0_9x_complexIfEELi0EEERNS1_IfLi0EEE
-Args:            
-  - String:          'Inlining function '''
-  - Callee:          'hls::asinf(float)'
-    DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp', 
-                       Line: 10, Column: 0 }
-  - String:          ''' into '''
-  - Caller:          'void retrieve_doas<4>(float, float, float, hls::stream<hls::x_complex<float>, 0>&, hls::stream<float, 0>&)'
-    DebugLoc:        { File: ./doa_retrieval.hpp, Line: 10, Column: 0 }
+  - Caller:          'void mdl<4>(float, int, hls::stream<hls::x_complex<float>, 0>&, int&)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: top.cpp, Line: 10, Column: 0 }
-Function:        _Z3topP13top_axil_argsRN3hls6streamINS1_9x_complexIfEELi0EEERNS2_IfLi0EEE
+DebugLoc:        { File: top.cpp, Line: 11, Column: 0 }
+Function:        _Z3topP13top_axil_argsRN3hls6streamINS1_9x_complexIfEELi0EEERNS2_IiLi0EEE
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
   - String:          ' variable '''
-  - Name:            vectorPhasorsStrm
+  - Name:            vectorEigvalsStrm
   - String:          ''' with '
   - AggregateTypeName: 'compact=bit'
   - String:          ' mode in '
   - Bitwidth:        '64'
   - String:          '-bits'
-...
---- !HLSReportInfo
-Pass:            auto-loop-pipeline
-Name:            AutoLoopPipeline
-Args:            
-  - String:          'automatically set the pipeline for Loop< '
-  - LoopName:        unknown
-  - String:          '> at '
-  - LoopLoc:         'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include\etc/hls_cordic_apfixed.h:114:5'
-  - String:          ' '
-...
---- !HLSReportInfo
-Pass:            auto-loop-pipeline
-Name:            AutoLoopPipeline
-Args:            
-  - String:          'automatically set the pipeline for Loop< '
-  - LoopName:        unknown
-  - String:          '> at '
-  - LoopLoc:         'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h:138:2'
-  - String:          ' '
 ...

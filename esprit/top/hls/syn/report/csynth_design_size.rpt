@@ -6,55 +6,65 @@
 +---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
 | Phase         | Step                        | Instructions | Description                                                                            |
 +---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
-| Compile/Link  |                             | 37,366       | After all functions are compiled and linked into a single design                       |
+| Compile/Link  |                             | 18,866       | After all functions are compiled and linked into a single design                       |
 |               |                             |              |                                                                                        |
 | Unroll/Inline |                             |              | After user unroll and inline pragmas are applied                                       |
-|               | (1) unroll                  | 10,949       | user unroll pragmas are applied                                                        |
-|               | (2) simplification          |  7,170       | simplification of applied user unroll pragmas                                          |
-|               | (3) inline                  |  6,652       | user inline pragmas are applied                                                        |
-|               | (4) simplification          |  3,556       | simplification of applied user inline pragmas                                          |
+|               | (1) unroll                  |  6,692       | user unroll pragmas are applied                                                        |
+|               | (2) simplification          |  3,286       | simplification of applied user unroll pragmas                                          |
+|               | (3) inline                  |  3,246       | user inline pragmas are applied                                                        |
+|               | (4) simplification          |  2,254       | simplification of applied user inline pragmas                                          |
 |               |                             |              |                                                                                        |
 | Array/Struct  |                             |              | After user array partition and struct aggregate/disaggregate pragmas are applied       |
-|               | (1) array partition         |  3,554       | user array partition pragmas are applied                                               |
-|               | (2) simplification          |  3,554       | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
-|               | (3) aggregate/disaggregate  |  3,555       | user struct aggregate/disaggregate pragmas are applied                                 |
-|               | (4) array reshape           |  3,562       | apply array reshape pragmas                                                            |
-|               | (5) access patterns         |  3,582       | array access pattern optmizations                                                      |
+|               | (1) array partition         |  2,187       | user array partition pragmas are applied                                               |
+|               | (2) simplification          |  2,187       | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
+|               | (3) aggregate/disaggregate  |  2,188       | user struct aggregate/disaggregate pragmas are applied                                 |
+|               | (4) array reshape           |  2,195       | apply array reshape pragmas                                                            |
+|               | (5) access patterns         |  2,196       | array access pattern optmizations                                                      |
 |               |                             |              |                                                                                        |
 | Performance   |                             |              | After transformations are applied to meet performance pragma targets                   |
-|               | (1) loop simplification     |  3,310       | loop and instruction simplification                                                    |
-|               | (2) parallelization         |  3,290       | loops are unrolled or pipelined to meet performance targets                            |
-|               | (3) array partition         |  3,290       | arrays are partitioned to meet performance targets                                     |
-|               | (4) simplification          |  3,290       | simplification of design after performance transformations                             |
+|               | (1) loop simplification     |  2,020       | loop and instruction simplification                                                    |
+|               | (2) parallelization         |  1,949       | loops are unrolled or pipelined to meet performance targets                            |
+|               | (3) array partition         |  1,949       | arrays are partitioned to meet performance targets                                     |
+|               | (4) simplification          |  1,949       | simplification of design after performance transformations                             |
 |               |                             |              |                                                                                        |
 | HW Transforms |                             |              | After hardware transfomations                                                          |
-|               | (1) lowering                |  3,313       | initial conversion to HW specific instructions                                         |
-|               | (2) optimizations           |  3,312       | high level synthesis optimizations                                                     |
+|               | (1) lowering                |  1,961       | initial conversion to HW specific instructions                                         |
+|               | (2) optimizations           |  1,996       | high level synthesis optimizations                                                     |
 +---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
 
 * Instructions per Function for each Compilation Phase
-+-----------------------------------------+---------------------------+-----------------+----------------+----------------+----------------+----------------+
-| Function                                | Location                  | Compile/Link    | Unroll/Inline  | Array/Struct   | Performance    | HW Transforms  |
-+-----------------------------------------+---------------------------+-----------------+----------------+----------------+----------------+----------------+
-| + top                                   | top.cpp:8                 | 37,366          | 3,556          | 3,582          | 3,290          | 3,312          |
-|  + retrieve_doas<4>                     | doa_retrieval.hpp:10      | 37,345          | 3,544          | 3,572          | 3,280          | 3,284          |
-|     imag                                | hls_x_complex.h:70        |     2           |                |                |                |                |
-|     real                                | hls_x_complex.h:65        |     2           |                |                |                |                |
-|   + atan2f                              | atan2float.cpp:10         | 31,725          |                |                |                |                |
-|      atan2                              | atan2float.cpp:6          | 31,723          |                |                |                |                |
-|   + asinf                               | asinfloat.cpp:10          | 5,537           |                |                |                |                |
-|    + asin                               | asinfloat.cpp:6           | 5,535           |                |                |                |                |
-|     + asin                              | hls_asinacos_float.cpp:37 | 5,533           |                |                |                |                |
-|      + generic_asin<float>              | hls_asin_acos.h:55        | 5,531           |                |                |                |                |
-|         fp_struct                       | x_hls_utils.h:283         |   318           |                |                |                |                |
-|       + generic_nan<float>              | hls_nan.h:10              | 1,179 (3 calls) |                |                |                |                |
-|          fp_struct                      | x_hls_utils.h:281         |    12 (3 calls) |                |                |                |                |
-|        + to_ieee                        | x_hls_utils.h:346         |   909 (3 calls) |                |                |                |                |
-|         + to_float                      | x_hls_utils.h:322         |   903 (3 calls) |                |                |                |                |
-|            data                         | x_hls_utils.h:309         |   837 (3 calls) |                |                |                |                |
-|         doublecordic_apfixed<55, 3, ... | hls_cordic_apfixed.h:107  | 3,283           |                |                |                |                |
-|     generic_asin<float>                 | hls_asin_acos.h:55        |                 |  708 (4 calls) |  712 (4 calls) |  708 (4 calls) |  708 (4 calls) |
-+-----------------------------------------+---------------------------+-----------------+----------------+----------------+----------------+----------------+
++------------------------------------------+---------------------+-----------------+-----------------+-----------------+-----------------+-----------------+
+| Function                                 | Location            | Compile/Link    | Unroll/Inline   | Array/Struct    | Performance     | HW Transforms   |
++------------------------------------------+---------------------+-----------------+-----------------+-----------------+-----------------+-----------------+
+| + top                                    | top.cpp:9           | 18,866          | 2,254           | 2,196           | 1,949           | 1,996           |
+|  + mdl<4>                                | mdl.hpp:39          | 18,837          | 2,238           | 2,186           | 1,939           | 1,969           |
+|     real                                 | hls_x_complex.h:65  |     2           |                 |                 |                 |                 |
+|     arithmetic_mean                      | mdl.hpp:9           |    18           |                 |                 |                 |                 |
+|   + geometric_mean                       | mdl.hpp:18          | 18,678          |                 |                 |                 |                 |
+|    + powf                                | powfloat.cpp:10     | 18,658          |                 |                 |                 |                 |
+|     + pow                                | powfloat.cpp:6      | 18,656          |                 |                 |                 |                 |
+|      + pow_generic<float>                | hls_pow.h:291       | 18,654          |                 |                 |                 |                 |
+|         fp_struct                        | x_hls_utils.h:283   |   636 (2 calls) |                 |                 |                 |                 |
+|         fp_struct                        | x_hls_utils.h:281   |     4           |                 |                 |                 |                 |
+|         expv                             | x_hls_utils.h:316   |   218 (2 calls) |                 |                 |                 |                 |
+|       + generic_isinf<float>             | hls_isinf.h:16      |   776 (2 calls) |                 |                 |                 |                 |
+|          fp_struct                       | x_hls_utils.h:283   |   636 (2 calls) |                 |                 |                 |                 |
+|       + generic_isnan<float>             | hls_isnan.h:16      |   778 (2 calls) |                 |                 |                 |                 |
+|          fp_struct                       | x_hls_utils.h:283   |   636 (2 calls) |                 |                 |                 |                 |
+|       + to_ieee                          | x_hls_utils.h:346   | 2,727 (9 calls) |                 |                 |                 |                 |
+|        + to_float                        | x_hls_utils.h:322   | 2,709 (9 calls) |                 |                 |                 |                 |
+|           data                           | x_hls_utils.h:309   | 2,511 (9 calls) |                 |                 |                 |                 |
+|       + log_range_reduction<39>          | hls_pow.h:130       | 4,399           |                 |                 |                 |                 |
+|          log_range_reduce<ap_fixed<65... | hls_pow.h:30        | 1,265           |                 |                 |                 |                 |
+|          log_range_reduce<ap_fixed<65... | hls_pow.h:30        | 1,242           |                 |                 |                 |                 |
+|          log_range_reduce<ap_fixed<65... | hls_pow.h:30        | 1,240           |                 |                 |                 |                 |
+|         exp_Z1P_m_1                      | hls_pow.h:156       |   360           |                 |                 |                 |                 |
+|   + logf                                 | logfloat.cpp:28     |     8 (2 calls) |                 |                 |                 |                 |
+|      log                                 | hls_log_float.cpp:7 |     4 (2 calls) |                 |                 |                 |                 |
+|     minimum_index                        | mdl.hpp:27          |    22           |                 |                 |                 |                 |
+|   + pow_generic<float>                   | hls_pow.h:291       |                 | 2,068 (4 calls) | 2,024 (4 calls) | 1,784 (4 calls) | 1,788 (4 calls) |
+|      to_ieee                             | x_hls_utils.h:346   |                 |  324 (36 calls) |  324 (36 calls) |  216 (36 calls) |  216 (36 calls) |
++------------------------------------------+---------------------+-----------------+-----------------+-----------------+-----------------+-----------------+
 
 * Design Size Message Settings
 +---------------------------------------------+--------+------------------------------------------------------------------+

@@ -20,11 +20,11 @@ const Port_Property HLS_Design_Meta::port_props[]={
 	Port_Property("ap_clk", 1, hls_in, -1, "", "", 1),
 	Port_Property("ap_rst_n", 1, hls_in, -1, "", "", 1),
 	Port_Property("interrupt", 1, hls_out, -1, "", "", 1),
-	Port_Property("vectorPhasorsStrm_dout", 64, hls_in, 3, "ap_fifo", "fifo_data_in", 1),
-	Port_Property("vectorPhasorsStrm_empty_n", 1, hls_in, 3, "ap_fifo", "fifo_status", 1),
-	Port_Property("vectorPhasorsStrm_read", 1, hls_out, 3, "ap_fifo", "fifo_port_we", 1),
-	Port_Property("vectorDoAsStrm_din", 32, hls_out, 4, "ap_fifo", "fifo_data_in", 1),
-	Port_Property("vectorDoAsStrm_full_n", 1, hls_in, 4, "ap_fifo", "fifo_status", 1),
-	Port_Property("vectorDoAsStrm_write", 1, hls_out, 4, "ap_fifo", "fifo_port_we", 1),
+	Port_Property("vectorEigvalsStrm_dout", 64, hls_in, 3, "ap_fifo", "fifo_data_in", 1),
+	Port_Property("vectorEigvalsStrm_empty_n", 1, hls_in, 3, "ap_fifo", "fifo_status", 1),
+	Port_Property("vectorEigvalsStrm_read", 1, hls_out, 3, "ap_fifo", "fifo_port_we", 1),
+	Port_Property("NumberSourcesStrm_din", 32, hls_out, 4, "ap_fifo", "fifo_data_in", 1),
+	Port_Property("NumberSourcesStrm_full_n", 1, hls_in, 4, "ap_fifo", "fifo_status", 1),
+	Port_Property("NumberSourcesStrm_write", 1, hls_out, 4, "ap_fifo", "fifo_port_we", 1),
 };
 const char* HLS_Design_Meta::dut_name = "top";
