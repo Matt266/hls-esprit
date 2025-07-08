@@ -1,7 +1,7 @@
 {
   "0": {
     "basicblocks": 1,
-    "calls": "4",
+    "calls": "10",
     "file": "top.cpp",
     "fileloc": 9,
     "instructions": 16,
@@ -12,73 +12,42 @@
     "total_instructions": 6692
   },
   "1": {
-    "basicblocks": 369,
-    "calls": "6 6 19 19 9 20 20 9 10 10 10 10 10 11 5 10 10 10 10",
-    "file": "hls_pow.h",
-    "fileloc": 291,
-    "instructions": 803,
-    "loads": {
-      "G": 3,
-      "L": 19
-    },
-    "name": "pow_generic<float>",
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 283,
+    "instructions": 8,
+    "name": "fp_struct",
     "stores": {
-      "L": 15
+      "L": 3
     },
-    "total_instructions": 1578
+    "total_instructions": 8
   },
   "10": {
-    "basicblocks": 1,
-    "calls": "3",
-    "file": "x_hls_utils.h",
-    "fileloc": 346,
-    "instructions": 2,
-    "name": "to_ieee",
-    "total_instructions": 21
+    "basicblocks": 23,
+    "calls": "16 18 6 13 18 6 18 6 18 6",
+    "file": "mdl.hpp",
+    "fileloc": 43,
+    "instructions": 143,
+    "loads": {
+      "L": 11
+    },
+    "name": "mdl<4, default_mdl_traits>",
+    "stores": {
+      "L": 18
+    },
+    "total_instructions": 6676
   },
   "11": {
-    "basicblocks": 46,
-    "calls": "14 12 17",
-    "file": "hls_pow.h",
-    "fileloc": 130,
-    "instructions": 102,
-    "loads": {
-      "L": 14
-    },
-    "name": "log_range_reduction<39>",
-    "stores": {
-      "L": 6
-    },
-    "total_instructions": 427
+    "basicblocks": 1,
+    "calls": "3",
+    "file": "powfloat.cpp",
+    "fileloc": 6,
+    "instructions": 2,
+    "name": "pow",
+    "total_instructions": 1580
   },
   "12": {
-    "basicblocks": 61,
-    "calls": "",
-    "file": "hls_pow.h",
-    "fileloc": 30,
-    "instructions": 107,
-    "loads": {
-      "G": 1
-    },
-    "name": "log_range_reduce<ap_fixed<65, 9, AP_TRN, AP_WRAP, 0>, 7, 6, 41, 44>",
-    "stores": {
-      "L": 2
-    },
-    "total_instructions": 107
-  },
-  "13": {
-    "basicblocks": 7,
-    "calls": "2",
-    "file": "mdl.hpp",
-    "fileloc": 18,
-    "instructions": 24,
-    "loads": {
-      "L": 1
-    },
-    "name": "geometric_mean",
-    "total_instructions": 1606
-  },
-  "14": {
     "basicblocks": 61,
     "calls": "",
     "file": "hls_pow.h",
@@ -93,7 +62,7 @@
     },
     "total_instructions": 111
   },
-  "15": {
+  "13": {
     "basicblocks": 7,
     "calls": "",
     "file": "mdl.hpp",
@@ -105,22 +74,19 @@
     "name": "minimum_index",
     "total_instructions": 20
   },
-  "16": {
+  "14": {
     "basicblocks": 1,
-    "calls": "",
+    "calls": "2",
     "file": "x_hls_utils.h",
-    "fileloc": 309,
-    "instructions": 14,
+    "fileloc": 322,
+    "instructions": 5,
     "loads": {
-      "L": 4
+      "L": 1
     },
-    "name": "data",
-    "stores": {
-      "L": 3
-    },
-    "total_instructions": 14
+    "name": "to_float",
+    "total_instructions": 19
   },
-  "17": {
+  "15": {
     "basicblocks": 61,
     "calls": "",
     "file": "hls_pow.h",
@@ -129,11 +95,35 @@
     "loads": {
       "G": 1
     },
-    "name": "log_range_reduce<ap_fixed<65, 9, AP_TRN, AP_WRAP, 0>, 12, 6, 44, 39>",
+    "name": "log_range_reduce<ap_fixed<65, 9, AP_TRN, AP_WRAP, 0>, 7, 6, 41, 44>",
     "stores": {
       "L": 2
     },
     "total_instructions": 107
+  },
+  "16": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_x_complex.h",
+    "fileloc": 65,
+    "instructions": 1,
+    "name": "real",
+    "total_instructions": 1
+  },
+  "17": {
+    "basicblocks": 46,
+    "calls": "12 15 4",
+    "file": "hls_pow.h",
+    "fileloc": 130,
+    "instructions": 102,
+    "loads": {
+      "L": 14
+    },
+    "name": "log_range_reduction<39>",
+    "stores": {
+      "L": 6
+    },
+    "total_instructions": 427
   },
   "18": {
     "basicblocks": 7,
@@ -161,16 +151,62 @@
   },
   "2": {
     "basicblocks": 1,
-    "calls": "8",
-    "file": "powfloat.cpp",
-    "fileloc": 10,
-    "instructions": 2,
-    "name": "powf",
-    "total_instructions": 1582
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 309,
+    "instructions": 14,
+    "loads": {
+      "L": 4
+    },
+    "name": "data",
+    "stores": {
+      "L": 3
+    },
+    "total_instructions": 14
   },
   "20": {
+    "basicblocks": 1,
+    "calls": "14",
+    "file": "x_hls_utils.h",
+    "fileloc": 346,
+    "instructions": 2,
+    "name": "to_ieee",
+    "total_instructions": 21
+  },
+  "3": {
+    "basicblocks": 369,
+    "calls": "1 1 19 19 8 5 5 8 20 20 20 20 20 17 7 20 20 20 20",
+    "file": "hls_pow.h",
+    "fileloc": 291,
+    "instructions": 803,
+    "loads": {
+      "G": 3,
+      "L": 19
+    },
+    "name": "pow_generic<float>",
+    "stores": {
+      "L": 15
+    },
+    "total_instructions": 1578
+  },
+  "4": {
+    "basicblocks": 61,
+    "calls": "",
+    "file": "hls_pow.h",
+    "fileloc": 30,
+    "instructions": 107,
+    "loads": {
+      "G": 1
+    },
+    "name": "log_range_reduce<ap_fixed<65, 9, AP_TRN, AP_WRAP, 0>, 12, 6, 44, 39>",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 107
+  },
+  "5": {
     "basicblocks": 3,
-    "calls": "6",
+    "calls": "1",
     "file": "hls_isnan.h",
     "fileloc": 16,
     "instructions": 14,
@@ -180,34 +216,19 @@
     "name": "generic_isnan<float>",
     "total_instructions": 22
   },
-  "3": {
-    "basicblocks": 1,
-    "calls": "16",
-    "file": "x_hls_utils.h",
-    "fileloc": 322,
-    "instructions": 5,
+  "6": {
+    "basicblocks": 7,
+    "calls": "9",
+    "file": "mdl.hpp",
+    "fileloc": 18,
+    "instructions": 24,
     "loads": {
       "L": 1
     },
-    "name": "to_float",
-    "total_instructions": 19
+    "name": "geometric_mean",
+    "total_instructions": 1606
   },
-  "4": {
-    "basicblocks": 23,
-    "calls": "7 18 13 15 18 13 18 13 18 13",
-    "file": "mdl.hpp",
-    "fileloc": 39,
-    "instructions": 143,
-    "loads": {
-      "L": 11
-    },
-    "name": "mdl<4>",
-    "stores": {
-      "L": 18
-    },
-    "total_instructions": 6676
-  },
-  "5": {
+  "7": {
     "basicblocks": 20,
     "calls": "",
     "file": "hls_pow.h",
@@ -222,39 +243,9 @@
     },
     "total_instructions": 49
   },
-  "6": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "x_hls_utils.h",
-    "fileloc": 283,
-    "instructions": 8,
-    "name": "fp_struct",
-    "stores": {
-      "L": 3
-    },
-    "total_instructions": 8
-  },
-  "7": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "hls_x_complex.h",
-    "fileloc": 65,
-    "instructions": 1,
-    "name": "real",
-    "total_instructions": 1
-  },
   "8": {
-    "basicblocks": 1,
-    "calls": "1",
-    "file": "powfloat.cpp",
-    "fileloc": 6,
-    "instructions": 2,
-    "name": "pow",
-    "total_instructions": 1580
-  },
-  "9": {
     "basicblocks": 3,
-    "calls": "6",
+    "calls": "1",
     "file": "hls_isinf.h",
     "fileloc": 16,
     "instructions": 13,
@@ -263,5 +254,14 @@
     },
     "name": "generic_isinf<float>",
     "total_instructions": 21
+  },
+  "9": {
+    "basicblocks": 1,
+    "calls": "11",
+    "file": "powfloat.cpp",
+    "fileloc": 10,
+    "instructions": 2,
+    "name": "powf",
+    "total_instructions": 1582
   }
 }

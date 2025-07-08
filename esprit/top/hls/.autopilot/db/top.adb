@@ -381,7 +381,7 @@
             <Obj>
               <type>2</type>
               <id>34</id>
-              <name>mdl_4_s</name>
+              <name>mdl_4_default_mdl_traits_s</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -405,7 +405,7 @@
             <bitwidth>32</bitwidth>
           </Value>
           <const_type>6</const_type>
-          <content>&lt;constant:mdl&lt;4&gt;&gt;</content>
+          <content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;&gt;</content>
         </item>
         <item class_id_reference="16" object_id="_10">
           <Value>
@@ -639,7 +639,7 @@
             <item_version>0</item_version>
             <item class_id="28" tracking_level="1" version="0" object_id="_31">
               <type>0</type>
-              <name>mdl_4_U0</name>
+              <name>mdl_4_default_mdl_traits_U0</name>
               <ssdmobj_id>30</ssdmobj_id>
               <pins class_id="29" tracking_level="0" version="0">
                 <count>1</count>
@@ -655,7 +655,7 @@
                   </port>
                   <inst class_id="31" tracking_level="1" version="0" object_id="_34">
                     <type>0</type>
-                    <name>mdl_4_U0</name>
+                    <name>mdl_4_default_mdl_traits_U0</name>
                     <ssdmobj_id>30</ssdmobj_id>
                   </inst>
                 </item>
@@ -933,7 +933,7 @@
           </second>
         </item>
         <item>
-          <first>mdl_4_U0 (mdl_4_s)</first>
+          <first>mdl_4_default_mdl_traits_U0 (mdl_4_default_mdl_traits_s)</first>
           <second>
             <count>5</count>
             <item_version>0</item_version>
@@ -1071,7 +1071,7 @@
           </second>
         </item>
         <item>
-          <first>mdl_4_U0</first>
+          <first>mdl_4_default_mdl_traits_U0</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -1090,7 +1090,7 @@
           </second>
         </item>
         <item>
-          <first>mdl_4_U0 (mdl_4_s)</first>
+          <first>mdl_4_default_mdl_traits_U0 (mdl_4_default_mdl_traits_s)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -1236,7 +1236,7 @@
         </second>
       </item>
       <item>
-        <first>grp_mdl_4_s_fu_62</first>
+        <first>grp_mdl_4_default_mdl_traits_s_fu_62</first>
         <second>
           <count>2</count>
           <item_version>0</item_version>

@@ -896,13 +896,13 @@
     <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./mdl.hpp:30:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="minimum_index" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./mdl.hpp:45:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./mdl.hpp:49:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="mdl" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./mdl.hpp:51:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./mdl.hpp:55:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="mdl" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./mdl.hpp:53:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./mdl.hpp:57:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="mdl" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
     <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="directive:1:9" msg_body="HLS pragma dump">
@@ -932,29 +932,29 @@
     <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp:30:9" msg_body="Inlining function 'log_reduce::log(float)' into 'hls::logf(float)'">
         <args Callee="log_reduce::log(float)" Callee-DebugLoc="File {C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp} Line 7 Column 0" Caller="hls::logf(float)" Caller-DebugLoc="File {C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp} Line 28 Column 0"/>
     </msg>
-    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="./mdl.hpp:60:45" msg_body="Inlining function 'hls::logf(float)' into 'void mdl&lt;4&gt;(float, int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)'">
-        <args Callee="hls::logf(float)" Callee-DebugLoc="File {C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp} Line 28 Column 0" Caller="void mdl&lt;4&gt;(float, int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)" Caller-DebugLoc="File ./mdl.hpp Line 39 Column 0"/>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="./mdl.hpp:64:45" msg_body="Inlining function 'hls::logf(float)' into 'void mdl&lt;4, default_mdl_traits&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)'">
+        <args Callee="hls::logf(float)" Callee-DebugLoc="File {C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp} Line 28 Column 0" Caller="void mdl&lt;4, default_mdl_traits&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)" Caller-DebugLoc="File ./mdl.hpp Line 43 Column 0"/>
     </msg>
-    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="./mdl.hpp:61:46" msg_body="Inlining function 'hls::logf(float)' into 'void mdl&lt;4&gt;(float, int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)'">
-        <args Callee="hls::logf(float)" Callee-DebugLoc="File {C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp} Line 28 Column 0" Caller="void mdl&lt;4&gt;(float, int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)" Caller-DebugLoc="File ./mdl.hpp Line 39 Column 0"/>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="./mdl.hpp:65:46" msg_body="Inlining function 'hls::logf(float)' into 'void mdl&lt;4, default_mdl_traits&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)'">
+        <args Callee="hls::logf(float)" Callee-DebugLoc="File {C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp} Line 28 Column 0" Caller="void mdl&lt;4, default_mdl_traits&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)" Caller-DebugLoc="File ./mdl.hpp Line 43 Column 0"/>
     </msg>
     <msg msg_groups="PRAGMA_DISAGGREGATE" msg_id="214-210" msg_severity="INFO" msg_loc="top.cpp:11:0" msg_body="Disaggregating variable 'args'">
         <args Name="args"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:39:0" msg_body="Unrolling loop 'VITIS_LOOP_50_2' (./mdl.hpp:50:22) in function 'mdl&lt;4&gt;' completely with a factor of 4">
-        <args Factor="4" LoopLoc="./mdl.hpp:50:22" LoopName="VITIS_LOOP_50_2"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:43:0" msg_body="Unrolling loop 'VITIS_LOOP_54_2' (./mdl.hpp:54:22) in function 'mdl&lt;4, default_mdl_traits&gt;' completely with a factor of 4">
+        <args Factor="4" LoopLoc="./mdl.hpp:54:22" LoopName="VITIS_LOOP_54_2"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:39:0" msg_body="Unrolling loop 'VITIS_LOOP_52_3' (./mdl.hpp:52:19) in function 'mdl&lt;4&gt;' completely with a factor of 1">
-        <args Factor="1" LoopLoc="./mdl.hpp:52:19" LoopName="VITIS_LOOP_52_3"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:43:0" msg_body="Unrolling loop 'VITIS_LOOP_56_3' (./mdl.hpp:56:19) in function 'mdl&lt;4, default_mdl_traits&gt;' completely with a factor of 1">
+        <args Factor="1" LoopLoc="./mdl.hpp:56:19" LoopName="VITIS_LOOP_56_3"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:39:0" msg_body="Unrolling loop 'VITIS_LOOP_52_3' (./mdl.hpp:52:19) in function 'mdl&lt;4&gt;' completely with a factor of 2">
-        <args Factor="2" LoopLoc="./mdl.hpp:52:19" LoopName="VITIS_LOOP_52_3"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:43:0" msg_body="Unrolling loop 'VITIS_LOOP_56_3' (./mdl.hpp:56:19) in function 'mdl&lt;4, default_mdl_traits&gt;' completely with a factor of 2">
+        <args Factor="2" LoopLoc="./mdl.hpp:56:19" LoopName="VITIS_LOOP_56_3"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:39:0" msg_body="Unrolling loop 'VITIS_LOOP_52_3' (./mdl.hpp:52:19) in function 'mdl&lt;4&gt;' completely with a factor of 3">
-        <args Factor="3" LoopLoc="./mdl.hpp:52:19" LoopName="VITIS_LOOP_52_3"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:43:0" msg_body="Unrolling loop 'VITIS_LOOP_56_3' (./mdl.hpp:56:19) in function 'mdl&lt;4, default_mdl_traits&gt;' completely with a factor of 3">
+        <args Factor="3" LoopLoc="./mdl.hpp:56:19" LoopName="VITIS_LOOP_56_3"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:39:0" msg_body="Unrolling loop 'VITIS_LOOP_52_3' (./mdl.hpp:52:19) in function 'mdl&lt;4&gt;' completely with a factor of 4">
-        <args Factor="4" LoopLoc="./mdl.hpp:52:19" LoopName="VITIS_LOOP_52_3"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:43:0" msg_body="Unrolling loop 'VITIS_LOOP_56_3' (./mdl.hpp:56:19) in function 'mdl&lt;4, default_mdl_traits&gt;' completely with a factor of 4">
+        <args Factor="4" LoopLoc="./mdl.hpp:56:19" LoopName="VITIS_LOOP_56_3"/>
     </msg>
     <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_isinf.h:16:0" msg_body="Inlining function 'fp_struct&lt;float&gt;::fp_struct(float)' into 'int generic_isinf&lt;float&gt;(float)'">
         <args Callee="fp_struct&lt;float&gt;::fp_struct(float)" Callee-DebugLoc="File {C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h} Line 283 Column 0" Caller="int generic_isinf&lt;float&gt;(float)" Caller-DebugLoc="File {C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_isinf.h} Line 16 Column 0"/>
@@ -1001,14 +1001,14 @@
     <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="./mdl.hpp:18:0" msg_body="Inlining function 'hls::powf(float, float)' into 'geometric_mean(int, float*)'">
         <args Callee="hls::powf(float, float)" Callee-DebugLoc="File {C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp} Line 10 Column 0" Caller="geometric_mean(int, float*)" Caller-DebugLoc="File ./mdl.hpp Line 18 Column 0"/>
     </msg>
-    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="./mdl.hpp:39:0" msg_body="Inlining function 'arithmetic_mean(int, float*)' into 'void mdl&lt;4&gt;(float, int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)'">
-        <args Callee="arithmetic_mean(int, float*)" Callee-DebugLoc="File ./mdl.hpp Line 9 Column 0" Caller="void mdl&lt;4&gt;(float, int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)" Caller-DebugLoc="File ./mdl.hpp Line 39 Column 0"/>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="./mdl.hpp:43:0" msg_body="Inlining function 'arithmetic_mean(int, float*)' into 'void mdl&lt;4, default_mdl_traits&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)'">
+        <args Callee="arithmetic_mean(int, float*)" Callee-DebugLoc="File ./mdl.hpp Line 9 Column 0" Caller="void mdl&lt;4, default_mdl_traits&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)" Caller-DebugLoc="File ./mdl.hpp Line 43 Column 0"/>
     </msg>
-    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="./mdl.hpp:39:0" msg_body="Inlining function 'geometric_mean(int, float*)' into 'void mdl&lt;4&gt;(float, int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)'">
-        <args Callee="geometric_mean(int, float*)" Callee-DebugLoc="File ./mdl.hpp Line 18 Column 0" Caller="void mdl&lt;4&gt;(float, int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)" Caller-DebugLoc="File ./mdl.hpp Line 39 Column 0"/>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="./mdl.hpp:43:0" msg_body="Inlining function 'geometric_mean(int, float*)' into 'void mdl&lt;4, default_mdl_traits&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)'">
+        <args Callee="geometric_mean(int, float*)" Callee-DebugLoc="File ./mdl.hpp Line 18 Column 0" Caller="void mdl&lt;4, default_mdl_traits&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)" Caller-DebugLoc="File ./mdl.hpp Line 43 Column 0"/>
     </msg>
-    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="./mdl.hpp:39:0" msg_body="Inlining function 'minimum_index(int, float*)' into 'void mdl&lt;4&gt;(float, int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)'">
-        <args Callee="minimum_index(int, float*)" Callee-DebugLoc="File ./mdl.hpp Line 27 Column 0" Caller="void mdl&lt;4&gt;(float, int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)" Caller-DebugLoc="File ./mdl.hpp Line 39 Column 0"/>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="./mdl.hpp:43:0" msg_body="Inlining function 'minimum_index(int, float*)' into 'void mdl&lt;4, default_mdl_traits&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)'">
+        <args Callee="minimum_index(int, float*)" Callee-DebugLoc="File ./mdl.hpp Line 27 Column 0" Caller="void mdl&lt;4, default_mdl_traits&gt;(int, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, int&amp;)" Caller-DebugLoc="File ./mdl.hpp Line 43 Column 0"/>
     </msg>
     <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="top.cpp:11:0" msg_body="Aggregating fifo (hls::stream) variable 'vectorEigvalsStrm' with compact=bit mode in 64-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="64" HwTyName="fifo (hls::stream)" Name="vectorEigvalsStrm"/>

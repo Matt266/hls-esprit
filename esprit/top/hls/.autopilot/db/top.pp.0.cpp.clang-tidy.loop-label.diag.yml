@@ -1626,30 +1626,30 @@ Diagnostics:
         Length:          0
         ReplacementText: 'VITIS_LOOP_29_1: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_44_1:  '
-    FileOffset:      44
+    Message:         'Added loop label VITIS_LOOP_48_1:  '
+    FileOffset:      48
     FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\mdl.hpp'
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2493903
+        Offset:          2494004
         Length:          0
-        ReplacementText: 'VITIS_LOOP_44_1: '
+        ReplacementText: 'VITIS_LOOP_48_1: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_50_2:  '
-    FileOffset:      50
+    Message:         'Added loop label VITIS_LOOP_54_2:  '
+    FileOffset:      54
     FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\mdl.hpp'
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2494062
+        Offset:          2494187
         Length:          0
-        ReplacementText: 'VITIS_LOOP_50_2: '
+        ReplacementText: 'VITIS_LOOP_54_2: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_52_3:  '
-    FileOffset:      52
+    Message:         'Added loop label VITIS_LOOP_56_3:  '
+    FileOffset:      56
     FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\mdl.hpp'
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2494110
+        Offset:          2494235
         Length:          0
-        ReplacementText: 'VITIS_LOOP_52_3: '
+        ReplacementText: 'VITIS_LOOP_56_3: '
 ...

@@ -1,26 +1,35 @@
 {
+    "0": {
+        "name": "top",
+        "file": "top.cpp",
+        "fileloc": "9",
+        "instructions": "20",
+        "total_instructions": "1567",
+        "calls": "7 5",
+        "basicblocks": "1"
+    },
     "1": {
-        "name": "mdl<4>_Pipeline_VITIS_LOOP_29_1",
+        "name": "mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_48_1",
         "file": ".\/mdl.hpp",
-        "fileloc": "63",
-        "instructions": "43",
-        "total_instructions": "43",
+        "fileloc": "48",
+        "instructions": "28",
+        "total_instructions": "28",
         "calls": "",
         "basicblocks": "4",
         "loads": {
-            "L": "5"
+            "L": "1"
         },
         "stores": {
-            "L": "4"
+            "L": "3"
         },
         "loops": {
             "L": "1"
         }
     },
     "2": {
-        "name": "mdl<4>_Pipeline_VITIS_LOOP_20_14",
+        "name": "mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_14",
         "file": ".\/mdl.hpp",
-        "fileloc": "58",
+        "fileloc": "62",
         "instructions": "23",
         "total_instructions": "23",
         "calls": "",
@@ -36,9 +45,9 @@
         }
     },
     "3": {
-        "name": "mdl<4>_Pipeline_VITIS_LOOP_20_1",
+        "name": "mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_1",
         "file": ".\/mdl.hpp",
-        "fileloc": "58",
+        "fileloc": "61",
         "instructions": "23",
         "total_instructions": "23",
         "calls": "",
@@ -54,45 +63,36 @@
         }
     },
     "4": {
-        "name": "mdl<4>_Pipeline_VITIS_LOOP_44_1",
+        "name": "mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_29_1",
         "file": ".\/mdl.hpp",
-        "fileloc": "44",
-        "instructions": "28",
-        "total_instructions": "28",
+        "fileloc": "67",
+        "instructions": "43",
+        "total_instructions": "43",
         "calls": "",
         "basicblocks": "4",
         "loads": {
-            "L": "1"
+            "L": "5"
         },
         "stores": {
-            "L": "3"
+            "L": "4"
         },
         "loops": {
             "L": "1"
         }
     },
     "5": {
-        "name": "mdl<4>_Pipeline_VITIS_LOOP_11_1",
-        "file": ".\/mdl.hpp",
-        "fileloc": "57",
-        "instructions": "23",
-        "total_instructions": "23",
+        "name": "Block_entry.split.split.split_proc1",
+        "file": "top.cpp",
+        "fileloc": "33",
+        "instructions": "4",
+        "total_instructions": "4",
         "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "4"
-        },
-        "stores": {
-            "L": "4"
-        },
-        "loops": {
-            "L": "1"
-        }
+        "basicblocks": "1"
     },
     "6": {
-        "name": "mdl<4>_Pipeline_VITIS_LOOP_11_13",
+        "name": "mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_11",
         "file": ".\/mdl.hpp",
-        "fileloc": "57",
+        "fileloc": "61",
         "instructions": "23",
         "total_instructions": "23",
         "calls": "",
@@ -108,12 +108,12 @@
         }
     },
     "7": {
-        "name": "mdl<4>",
+        "name": "mdl<4, default_mdl_traits>",
         "file": ".\/mdl.hpp",
-        "fileloc": "40",
+        "fileloc": "44",
         "instructions": "90",
         "total_instructions": "1543",
-        "calls": "4 5 3 11 8 9 11 6 2 11 11 1",
+        "calls": "1 3 9 10 6 8 10 11 2 10 10 4",
         "basicblocks": "1",
         "loads": {
             "L": "11"
@@ -122,19 +122,10 @@
             "L": "13"
         }
     },
-    "0": {
-        "name": "top",
-        "file": "top.cpp",
-        "fileloc": "9",
-        "instructions": "20",
-        "total_instructions": "1567",
-        "calls": "7 10",
-        "basicblocks": "1"
-    },
     "8": {
-        "name": "mdl<4>_Pipeline_VITIS_LOOP_11_11",
+        "name": "mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_12",
         "file": ".\/mdl.hpp",
-        "fileloc": "57",
+        "fileloc": "62",
         "instructions": "23",
         "total_instructions": "23",
         "calls": "",
@@ -150,9 +141,9 @@
         }
     },
     "9": {
-        "name": "mdl<4>_Pipeline_VITIS_LOOP_20_12",
+        "name": "mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_1",
         "file": ".\/mdl.hpp",
-        "fileloc": "58",
+        "fileloc": "62",
         "instructions": "23",
         "total_instructions": "23",
         "calls": "",
@@ -168,15 +159,6 @@
         }
     },
     "10": {
-        "name": "Block_entry.split.split.split_proc1",
-        "file": "top.cpp",
-        "fileloc": "33",
-        "instructions": "4",
-        "total_instructions": "4",
-        "calls": "",
-        "basicblocks": "1"
-    },
-    "11": {
         "name": "pow_generic<float>",
         "file": "hls_pow.h",
         "fileloc": "291",
@@ -186,6 +168,24 @@
         "basicblocks": "1",
         "loads": {
             "G": "7"
+        }
+    },
+    "11": {
+        "name": "mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_13",
+        "file": ".\/mdl.hpp",
+        "fileloc": "61",
+        "instructions": "23",
+        "total_instructions": "23",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "4"
+        },
+        "stores": {
+            "L": "4"
+        },
+        "loops": {
+            "L": "1"
         }
     }
 }

@@ -37,7 +37,7 @@
 | Function                                 | Location            | Compile/Link    | Unroll/Inline   | Array/Struct    | Performance     | HW Transforms   |
 +------------------------------------------+---------------------+-----------------+-----------------+-----------------+-----------------+-----------------+
 | + top                                    | top.cpp:9           | 18,866          | 2,254           | 2,196           | 1,949           | 1,996           |
-|  + mdl<4>                                | mdl.hpp:39          | 18,837          | 2,238           | 2,186           | 1,939           | 1,969           |
+|  + mdl<4, default_mdl_traits>            | mdl.hpp:43          | 18,837          | 2,238           | 2,186           | 1,939           | 1,969           |
 |     real                                 | hls_x_complex.h:65  |     2           |                 |                 |                 |                 |
 |     arithmetic_mean                      | mdl.hpp:9           |    18           |                 |                 |                 |                 |
 |   + geometric_mean                       | mdl.hpp:18          | 18,678          |                 |                 |                 |                 |

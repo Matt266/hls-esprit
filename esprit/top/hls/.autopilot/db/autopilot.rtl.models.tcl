@@ -1,16 +1,16 @@
 set SynModuleInfo {
-  {SRCNAME mdl<4>_Pipeline_VITIS_LOOP_44_1 MODELNAME mdl_4_Pipeline_VITIS_LOOP_44_1 RTLNAME top_mdl_4_Pipeline_VITIS_LOOP_44_1
+  {SRCNAME {mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_48_1} MODELNAME mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_48_1 RTLNAME top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_48_1
     SUBMODULES {
       {MODELNAME top_fcmp_32ns_32ns_1_1_no_dsp_1 RTLNAME top_fcmp_32ns_32ns_1_1_no_dsp_1 BINDTYPE op TYPE fcmp IMPL auto LATENCY 0 ALLOW_PRAGMA 1}
       {MODELNAME top_flow_control_loop_pipe_sequential_init RTLNAME top_flow_control_loop_pipe_sequential_init BINDTYPE interface TYPE internal_upc_flow_control INSTNAME top_flow_control_loop_pipe_sequential_init_U}
     }
   }
-  {SRCNAME mdl<4>_Pipeline_VITIS_LOOP_11_1 MODELNAME mdl_4_Pipeline_VITIS_LOOP_11_1 RTLNAME top_mdl_4_Pipeline_VITIS_LOOP_11_1
+  {SRCNAME {mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_1} MODELNAME mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_1 RTLNAME top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_1
     SUBMODULES {
       {MODELNAME top_fadd_32ns_32ns_32_2_full_dsp_1 RTLNAME top_fadd_32ns_32ns_32_2_full_dsp_1 BINDTYPE op TYPE fadd IMPL fulldsp LATENCY 1 ALLOW_PRAGMA 1}
     }
   }
-  {SRCNAME mdl<4>_Pipeline_VITIS_LOOP_20_1 MODELNAME mdl_4_Pipeline_VITIS_LOOP_20_1 RTLNAME top_mdl_4_Pipeline_VITIS_LOOP_20_1}
+  {SRCNAME {mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_1} MODELNAME mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_1 RTLNAME top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_1}
   {SRCNAME pow_generic<float> MODELNAME pow_generic_float_s RTLNAME top_pow_generic_float_s
     SUBMODULES {
       {MODELNAME top_mul_6ns_41ns_47_1_0 RTLNAME top_mul_6ns_41ns_47_1_0 BINDTYPE op TYPE mul IMPL auto LATENCY 0 ALLOW_PRAGMA 1}
@@ -34,12 +34,12 @@ set SynModuleInfo {
       {MODELNAME top_pow_generic_float_s_pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_arrayhbi RTLNAME top_pow_generic_float_s_pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_arrayhbi BINDTYPE storage TYPE rom IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
     }
   }
-  {SRCNAME mdl<4>_Pipeline_VITIS_LOOP_11_11 MODELNAME mdl_4_Pipeline_VITIS_LOOP_11_11 RTLNAME top_mdl_4_Pipeline_VITIS_LOOP_11_11}
-  {SRCNAME mdl<4>_Pipeline_VITIS_LOOP_20_12 MODELNAME mdl_4_Pipeline_VITIS_LOOP_20_12 RTLNAME top_mdl_4_Pipeline_VITIS_LOOP_20_12}
-  {SRCNAME mdl<4>_Pipeline_VITIS_LOOP_11_13 MODELNAME mdl_4_Pipeline_VITIS_LOOP_11_13 RTLNAME top_mdl_4_Pipeline_VITIS_LOOP_11_13}
-  {SRCNAME mdl<4>_Pipeline_VITIS_LOOP_20_14 MODELNAME mdl_4_Pipeline_VITIS_LOOP_20_14 RTLNAME top_mdl_4_Pipeline_VITIS_LOOP_20_14}
-  {SRCNAME mdl<4>_Pipeline_VITIS_LOOP_29_1 MODELNAME mdl_4_Pipeline_VITIS_LOOP_29_1 RTLNAME top_mdl_4_Pipeline_VITIS_LOOP_29_1}
-  {SRCNAME mdl<4> MODELNAME mdl_4_s RTLNAME top_mdl_4_s
+  {SRCNAME {mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_11} MODELNAME mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_11 RTLNAME top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_11}
+  {SRCNAME {mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_12} MODELNAME mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_12 RTLNAME top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_12}
+  {SRCNAME {mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_13} MODELNAME mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_13 RTLNAME top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_13}
+  {SRCNAME {mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_14} MODELNAME mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_14 RTLNAME top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_14}
+  {SRCNAME {mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_29_1} MODELNAME mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_29_1 RTLNAME top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_29_1}
+  {SRCNAME {mdl<4, default_mdl_traits>} MODELNAME mdl_4_default_mdl_traits_s RTLNAME top_mdl_4_default_mdl_traits_s
     SUBMODULES {
       {MODELNAME top_fmul_32ns_32ns_32_2_max_dsp_1 RTLNAME top_fmul_32ns_32ns_32_2_max_dsp_1 BINDTYPE op TYPE fmul IMPL maxdsp LATENCY 1 ALLOW_PRAGMA 1}
       {MODELNAME top_fdiv_32ns_32ns_32_5_no_dsp_1 RTLNAME top_fdiv_32ns_32ns_32_5_no_dsp_1 BINDTYPE op TYPE fdiv IMPL fabric LATENCY 4 ALLOW_PRAGMA 1}
@@ -47,9 +47,9 @@ set SynModuleInfo {
       {MODELNAME top_fpext_32ns_64_1_no_dsp_1 RTLNAME top_fpext_32ns_64_1_no_dsp_1 BINDTYPE op TYPE fpext IMPL auto LATENCY 0 ALLOW_PRAGMA 1}
       {MODELNAME top_flog_32ns_32ns_32_3_full_dsp_1 RTLNAME top_flog_32ns_32ns_32_3_full_dsp_1 BINDTYPE op TYPE flog IMPL fulldsp LATENCY 2 ALLOW_PRAGMA 1}
       {MODELNAME top_dadd_64ns_64ns_64_2_full_dsp_1 RTLNAME top_dadd_64ns_64ns_64_2_full_dsp_1 BINDTYPE op TYPE dadd IMPL fulldsp LATENCY 1 ALLOW_PRAGMA 1}
-      {MODELNAME top_mdl_4_s_eigvals_RAM_AUTO_1R1W RTLNAME top_mdl_4_s_eigvals_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
-      {MODELNAME top_mdl_4_s_noise_eigvals_0_RAM_AUTO_1R1W RTLNAME top_mdl_4_s_noise_eigvals_0_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
-      {MODELNAME top_mdl_4_s_mdl_costs_RAM_AUTO_1R1W RTLNAME top_mdl_4_s_mdl_costs_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
+      {MODELNAME top_mdl_4_default_mdl_traits_s_eigvals_RAM_AUTO_1R1W RTLNAME top_mdl_4_default_mdl_traits_s_eigvals_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
+      {MODELNAME top_mdl_4_default_mdl_traits_s_noise_eigvals_0_RAM_AUTO_1R1W RTLNAME top_mdl_4_default_mdl_traits_s_noise_eigvals_0_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
+      {MODELNAME top_mdl_4_default_mdl_traits_s_mdl_costs_RAM_AUTO_1R1W RTLNAME top_mdl_4_default_mdl_traits_s_mdl_costs_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
     }
   }
   {SRCNAME Block_entry.split.split.split_proc1 MODELNAME Block_entry_split_split_split_proc1 RTLNAME top_Block_entry_split_split_split_proc1}

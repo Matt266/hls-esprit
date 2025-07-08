@@ -35,8 +35,12 @@ inline int minimum_index(int N, float array[N]){
     return min_idx;
 }
 
-template <int N>
-void mdl(float tol, int numberSnapshots, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm, int& numberSources){
+struct default_mdl_traits{
+    static constexpr float tol = 1e-6;
+};
+
+template <int N, typename MDL_TRAITS = default_mdl_traits>
+void mdl(int numberSnapshots, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm, int& numberSources){
     float eigvals[N];
     float noise_eigvals[N][N]; // only first N-d will be used. Local array 'noise_eigvals[N-d]' can't be synthesized: "he GCC/LLVM intrinsic function 'stacksave' is not supported"
     float mdl_costs[N];
@@ -44,7 +48,7 @@ void mdl(float tol, int numberSnapshots, hls::stream<hls::x_complex<float>> &vec
     for(int i = 0; i < N; i++){
     #pragma HLS PIPELINE
         float eigval = vectorEigvalsStrm.read().real();
-        eigvals[i] = eigval > tol ? eigval : tol;
+        eigvals[i] = eigval > MDL_TRAITS::tol ? eigval : MDL_TRAITS::tol;
     }
 
     for(int d = 0; d < N; d++){

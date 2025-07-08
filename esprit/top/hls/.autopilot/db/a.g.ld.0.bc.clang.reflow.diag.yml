@@ -18,31 +18,31 @@ Args:
 --- !Passed
 Pass:            inline
 Name:            AlwaysInline
-DebugLoc:        { File: ./mdl.hpp, Line: 60, Column: 45 }
-Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
+DebugLoc:        { File: ./mdl.hpp, Line: 64, Column: 45 }
+Function:        _Z3mdlILi4E18default_mdl_traitsEviRN3hls6streamINS1_9x_complexIfEELi0EEERi
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::logf(float)'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp', 
                        Line: 28, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'void mdl<4>(float, int, hls::stream<hls::x_complex<float>, 0>&, int&)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
+  - Caller:          'void mdl<4, default_mdl_traits>(int, hls::stream<hls::x_complex<float>, 0>&, int&)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 43, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            inline
 Name:            AlwaysInline
-DebugLoc:        { File: ./mdl.hpp, Line: 61, Column: 46 }
-Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
+DebugLoc:        { File: ./mdl.hpp, Line: 65, Column: 46 }
+Function:        _Z3mdlILi4E18default_mdl_traitsEviRN3hls6streamINS1_9x_complexIfEELi0EEERi
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::logf(float)'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp', 
                        Line: 28, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'void mdl<4>(float, int, hls::stream<hls::x_complex<float>, 0>&, int&)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
+  - Caller:          'void mdl<4, default_mdl_traits>(int, hls::stream<hls::x_complex<float>, 0>&, int&)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 43, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
@@ -58,80 +58,80 @@ Args:
 --- !Passed
 Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
-DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
-Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
+DebugLoc:        { File: ./mdl.hpp, Line: 43, Column: 0 }
+Function:        _Z3mdlILi4E18default_mdl_traitsEviRN3hls6streamINS1_9x_complexIfEELi0EEERi
 Args:            
   - String:          'Unrolling loop '''
-  - LoopName:        VITIS_LOOP_50_2
+  - LoopName:        VITIS_LOOP_54_2
   - String:          ''' ('
-  - LoopLoc:         './mdl.hpp:50:22'
+  - LoopLoc:         './mdl.hpp:54:22'
   - String:          ') '
   - String:          'in function '''
-  - String:          'mdl<4>'
+  - String:          'mdl<4, default_mdl_traits>'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
 --- !Passed
 Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
-DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
-Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
+DebugLoc:        { File: ./mdl.hpp, Line: 43, Column: 0 }
+Function:        _Z3mdlILi4E18default_mdl_traitsEviRN3hls6streamINS1_9x_complexIfEELi0EEERi
 Args:            
   - String:          'Unrolling loop '''
-  - LoopName:        VITIS_LOOP_52_3
+  - LoopName:        VITIS_LOOP_56_3
   - String:          ''' ('
-  - LoopLoc:         './mdl.hpp:52:19'
+  - LoopLoc:         './mdl.hpp:56:19'
   - String:          ') '
   - String:          'in function '''
-  - String:          'mdl<4>'
+  - String:          'mdl<4, default_mdl_traits>'
   - String:          ''' completely with a factor of '
   - Factor:          '1'
 ...
 --- !Passed
 Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
-DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
-Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
+DebugLoc:        { File: ./mdl.hpp, Line: 43, Column: 0 }
+Function:        _Z3mdlILi4E18default_mdl_traitsEviRN3hls6streamINS1_9x_complexIfEELi0EEERi
 Args:            
   - String:          'Unrolling loop '''
-  - LoopName:        VITIS_LOOP_52_3
+  - LoopName:        VITIS_LOOP_56_3
   - String:          ''' ('
-  - LoopLoc:         './mdl.hpp:52:19'
+  - LoopLoc:         './mdl.hpp:56:19'
   - String:          ') '
   - String:          'in function '''
-  - String:          'mdl<4>'
+  - String:          'mdl<4, default_mdl_traits>'
   - String:          ''' completely with a factor of '
   - Factor:          '2'
 ...
 --- !Passed
 Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
-DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
-Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
+DebugLoc:        { File: ./mdl.hpp, Line: 43, Column: 0 }
+Function:        _Z3mdlILi4E18default_mdl_traitsEviRN3hls6streamINS1_9x_complexIfEELi0EEERi
 Args:            
   - String:          'Unrolling loop '''
-  - LoopName:        VITIS_LOOP_52_3
+  - LoopName:        VITIS_LOOP_56_3
   - String:          ''' ('
-  - LoopLoc:         './mdl.hpp:52:19'
+  - LoopLoc:         './mdl.hpp:56:19'
   - String:          ') '
   - String:          'in function '''
-  - String:          'mdl<4>'
+  - String:          'mdl<4, default_mdl_traits>'
   - String:          ''' completely with a factor of '
   - Factor:          '3'
 ...
 --- !Passed
 Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
-DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
-Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
+DebugLoc:        { File: ./mdl.hpp, Line: 43, Column: 0 }
+Function:        _Z3mdlILi4E18default_mdl_traitsEviRN3hls6streamINS1_9x_complexIfEELi0EEERi
 Args:            
   - String:          'Unrolling loop '''
-  - LoopName:        VITIS_LOOP_52_3
+  - LoopName:        VITIS_LOOP_56_3
   - String:          ''' ('
-  - LoopLoc:         './mdl.hpp:52:19'
+  - LoopLoc:         './mdl.hpp:56:19'
   - String:          ') '
   - String:          'in function '''
-  - String:          'mdl<4>'
+  - String:          'mdl<4, default_mdl_traits>'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -391,43 +391,43 @@ Args:
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
-Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
+DebugLoc:        { File: ./mdl.hpp, Line: 43, Column: 0 }
+Function:        _Z3mdlILi4E18default_mdl_traitsEviRN3hls6streamINS1_9x_complexIfEELi0EEERi
 Args:            
   - String:          'Inlining function '''
   - Callee:          'arithmetic_mean(int, float*)'
     DebugLoc:        { File: ./mdl.hpp, Line: 9, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'void mdl<4>(float, int, hls::stream<hls::x_complex<float>, 0>&, int&)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
+  - Caller:          'void mdl<4, default_mdl_traits>(int, hls::stream<hls::x_complex<float>, 0>&, int&)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 43, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
-Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
+DebugLoc:        { File: ./mdl.hpp, Line: 43, Column: 0 }
+Function:        _Z3mdlILi4E18default_mdl_traitsEviRN3hls6streamINS1_9x_complexIfEELi0EEERi
 Args:            
   - String:          'Inlining function '''
   - Callee:          'geometric_mean(int, float*)'
     DebugLoc:        { File: ./mdl.hpp, Line: 18, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'void mdl<4>(float, int, hls::stream<hls::x_complex<float>, 0>&, int&)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
+  - Caller:          'void mdl<4, default_mdl_traits>(int, hls::stream<hls::x_complex<float>, 0>&, int&)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 43, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
-Function:        _Z3mdlILi4EEvfiRN3hls6streamINS0_9x_complexIfEELi0EEERi
+DebugLoc:        { File: ./mdl.hpp, Line: 43, Column: 0 }
+Function:        _Z3mdlILi4E18default_mdl_traitsEviRN3hls6streamINS1_9x_complexIfEELi0EEERi
 Args:            
   - String:          'Inlining function '''
   - Callee:          'minimum_index(int, float*)'
     DebugLoc:        { File: ./mdl.hpp, Line: 27, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'void mdl<4>(float, int, hls::stream<hls::x_complex<float>, 0>&, int&)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 39, Column: 0 }
+  - Caller:          'void mdl<4, default_mdl_traits>(int, hls::stream<hls::x_complex<float>, 0>&, int&)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 43, Column: 0 }
   - String:          ''''
 ...
 --- !Passed

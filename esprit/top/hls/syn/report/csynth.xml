@@ -350,17 +350,17 @@
             <ModuleName>top</ModuleName>
             <InstancesList>
                 <Instance>
-                    <InstName>mdl_4_U0</InstName>
-                    <ModuleName>mdl_4_s</ModuleName>
+                    <InstName>mdl_4_default_mdl_traits_U0</InstName>
+                    <ModuleName>mdl_4_default_mdl_traits_s</ModuleName>
                     <IsCompInst>true</IsCompInst>
                     <ID>62</ID>
                     <InstancesList>
                         <Instance>
-                            <InstName>grp_mdl_4_Pipeline_VITIS_LOOP_44_1_fu_319</InstName>
-                            <ModuleName>mdl_4_Pipeline_VITIS_LOOP_44_1</ModuleName>
+                            <InstName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_48_1_fu_319</InstName>
+                            <ModuleName>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_48_1</ModuleName>
                             <IsCompInst>true</IsCompInst>
                             <ID>319</ID>
-                            <BindInstances>icmp_ln44_fu_84_p2 add_ln44_fu_90_p2 icmp_ln47_fu_128_p2 icmp_ln47_1_fu_134_p2 or_ln47_fu_140_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U1 and_ln47_fu_146_p2 select_ln47_fu_152_p3</BindInstances>
+                            <BindInstances>icmp_ln48_fu_84_p2 add_ln48_fu_90_p2 icmp_ln51_fu_128_p2 icmp_ln51_1_fu_134_p2 or_ln51_fu_140_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U1 and_ln51_fu_146_p2 select_ln51_fu_152_p3</BindInstances>
                         </Instance>
                         <Instance>
                             <InstName>grp_pow_generic_float_s_fu_327</InstName>
@@ -370,43 +370,43 @@
                             <BindInstances>b_exp_fu_950_p2 m_exp_fu_960_p2 y_is_0_fu_970_p2 icmp_ln340_fu_976_p2 icmp_ln340_1_fu_493_p2 x_is_1_fu_982_p2 xor_ln341_fu_987_p2 x_is_p1_fu_992_p2 x_is_n1_fu_998_p2 icmp_ln18_fu_1003_p2 icmp_ln18_1_fu_1009_p2 y_is_inf_fu_1015_p2 xor_ln18_fu_1021_p2 y_is_NaN_fu_1027_p2 icmp_ln18_2_fu_1033_p2 xor_ln18_1_fu_1038_p2 x_is_NaN_fu_1043_p2 x_is_0_fu_1049_p2 x_is_inf_fu_1054_p2 or_ln357_fu_1059_p2 xor_ln357_fu_1065_p2 x_is_neg_fu_1071_p2 icmp_ln372_fu_1076_p2 add_ln373_fu_1100_p2 lshr_ln373_fu_1110_p2 and_ln373_1_fu_1116_p2 phi_ln_fu_1148_p4 or_ln373_fu_1128_p2 xor_ln373_fu_1134_p2 sparsemux_7_2_1_1_0_U20 and_ln378_fu_1168_p2 or_ln378_fu_1174_p2 or_ln378_1_fu_1180_p2 xor_ln386_fu_1186_p2 and_ln386_fu_1192_p2 and_ln386_1_fu_1198_p2 or_ln386_fu_1204_p2 or_ln386_2_fu_1210_p2 icmp_ln386_fu_1224_p2 y_is_pos_fu_1230_p2 y_is_pinf_fu_1236_p2 y_is_ninf_fu_1242_p2 x_abs_greater_1_fu_1256_p2 icmp_ln421_fu_1262_p2 icmp_ln422_fu_1268_p2 icmp_ln422_1_fu_1274_p2 sub_ln422_fu_1280_p2 xor_ln421_fu_1298_p2 and_ln422_fu_1304_p2 and_ln422_1_fu_1310_p2 sparsemux_7_2_1_1_0_U21 r_sign_fu_1344_p2 and_ln431_fu_1350_p2 and_ln431_1_fu_1356_p2 and_ln431_2_fu_1362_p2 and_ln431_3_fu_1368_p2 or_ln431_fu_1374_p2 or_ln431_1_fu_1380_p2 or_ln431_2_fu_1386_p2 icmp_ln431_fu_1400_p2 and_ln438_fu_1406_p2 and_ln438_1_fu_1412_p2 and_ln438_2_fu_1418_p2 and_ln438_3_fu_1424_p2 or_ln438_fu_1430_p2 or_ln438_1_fu_1436_p2 or_ln438_3_fu_1442_p2 icmp_ln438_fu_1456_p2 b_exp_1_fu_1462_p2 b_frac_2_fu_518_p3 b_exp_2_fu_1468_p3 mul_9s_45ns_52_1_0_U14 mul_25ns_6ns_31_1_0_U18 eZ_fu_609_p3 mul_39ns_4ns_43_1_0_U19 mul_6ns_41ns_47_1_0_U12 mul_6ns_44ns_50_1_0_U13 add_ln142_fu_1492_p2 add_ln142_1_fu_1497_p2 mul_23ns_23ns_46_1_0_U16 sub_ln522_fu_906_p2 add_ln525_1_fu_1534_p2 e_frac_1_fu_1562_p2 e_frac_2_fu_1568_p3 mul_42s_25s_66_1_0_U17 sub_ln545_fu_1590_p2 select_ln545_fu_1600_p3 ashr_ln545_fu_1616_p2 shl_ln545_fu_1626_p2 m_fix_l_fu_1632_p3 shl_ln546_fu_1644_p2 ashr_ln546_fu_1650_p2 m_fix_back_fu_1656_p3 shl_ln552_fu_1668_p2 select_ln553_fu_1682_p3 shl_ln553_fu_1698_p2 ashr_ln553_fu_1704_p2 select_ln553_1_fu_1710_p3 select_ln553_2_fu_1718_p3 mac_muladd_13s_12ns_16s_25_4_0_U24 mac_muladd_13s_12ns_16s_25_4_0_U24 icmp_ln563_fu_1810_p2 add_ln563_1_fu_1816_p2 select_ln563_fu_1822_p3 r_exp_fu_1830_p3 mul_10s_36s_36_1_0_U15 sub_ln574_fu_1853_p2 add_ln160_fu_1932_p2 add_ln616_fu_1958_p2 mul_18ns_18ns_36_1_0_U22 add_ln616_1_fu_1990_p2 r_exp_1_fu_2004_p2 r_exp_2_fu_2009_p3 icmp_ln628_fu_1766_p2 and_ln628_fu_2016_p2 icmp_ln628_1_fu_2030_p2 or_ln628_fu_2036_p2 icmp_ln645_fu_2042_p2 out_sig_fu_2068_p3 out_exp_fu_2080_p2 xor_ln378_fu_2099_p2 and_ln386_2_fu_2104_p2 and_ln342_fu_2109_p2 or_ln386_3_fu_2114_p2 xor_ln386_1_fu_2118_p2 xor_ln342_fu_2124_p2 and_ln342_1_fu_2129_p2 xor_ln431_fu_2135_p2 and_ln431_4_fu_2140_p2 and_ln431_5_fu_2146_p2 xor_ln438_fu_2151_p2 and_ln438_4_fu_2156_p2 and_ln438_5_fu_2162_p2 and_ln628_1_fu_2167_p2 and_ln629_fu_2173_p2 xor_ln629_fu_2178_p2 and_ln629_1_fu_2183_p2 xor_ln628_fu_2189_p2 and_ln645_fu_2195_p2 and_ln645_1_fu_2201_p2 sparsemux_19_8_32_1_0_U23 pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array_U pow_reduce_anonymous_namespace_log0_lut_table_array_U pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array_U pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array_U pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array_U pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array_U pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array_U</BindInstances>
                         </Instance>
                         <Instance>
-                            <InstName>grp_mdl_4_Pipeline_VITIS_LOOP_11_1_fu_392</InstName>
-                            <ModuleName>mdl_4_Pipeline_VITIS_LOOP_11_1</ModuleName>
+                            <InstName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_1_fu_392</InstName>
+                            <ModuleName>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_1</ModuleName>
                             <IsCompInst>true</IsCompInst>
                             <ID>392</ID>
                             <BindInstances>icmp_ln11_fu_80_p2 add_ln11_fu_86_p2 fadd_32ns_32ns_32_2_full_dsp_1_U5</BindInstances>
                         </Instance>
                         <Instance>
-                            <InstName>grp_mdl_4_Pipeline_VITIS_LOOP_11_11_fu_398</InstName>
-                            <ModuleName>mdl_4_Pipeline_VITIS_LOOP_11_11</ModuleName>
+                            <InstName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_11_fu_398</InstName>
+                            <ModuleName>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_11</ModuleName>
                             <IsCompInst>true</IsCompInst>
                             <ID>398</ID>
                             <BindInstances>icmp_ln11_fu_80_p2 add_ln11_fu_86_p2</BindInstances>
                         </Instance>
                         <Instance>
-                            <InstName>grp_mdl_4_Pipeline_VITIS_LOOP_11_13_fu_404</InstName>
-                            <ModuleName>mdl_4_Pipeline_VITIS_LOOP_11_13</ModuleName>
+                            <InstName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_13_fu_404</InstName>
+                            <ModuleName>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_13</ModuleName>
                             <IsCompInst>true</IsCompInst>
                             <ID>404</ID>
                             <BindInstances>icmp_ln11_fu_80_p2 add_ln11_fu_86_p2</BindInstances>
                         </Instance>
                         <Instance>
-                            <InstName>grp_mdl_4_Pipeline_VITIS_LOOP_20_1_fu_410</InstName>
-                            <ModuleName>mdl_4_Pipeline_VITIS_LOOP_20_1</ModuleName>
+                            <InstName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_1_fu_410</InstName>
+                            <ModuleName>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_1</ModuleName>
                             <IsCompInst>true</IsCompInst>
                             <ID>410</ID>
                             <BindInstances>icmp_ln20_fu_80_p2 add_ln20_fu_86_p2</BindInstances>
                         </Instance>
                         <Instance>
-                            <InstName>grp_mdl_4_Pipeline_VITIS_LOOP_20_12_fu_416</InstName>
-                            <ModuleName>mdl_4_Pipeline_VITIS_LOOP_20_12</ModuleName>
+                            <InstName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_12_fu_416</InstName>
+                            <ModuleName>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_12</ModuleName>
                             <IsCompInst>true</IsCompInst>
                             <ID>416</ID>
                             <BindInstances>icmp_ln20_fu_80_p2 add_ln20_fu_86_p2</BindInstances>
                         </Instance>
                         <Instance>
-                            <InstName>grp_mdl_4_Pipeline_VITIS_LOOP_20_14_fu_422</InstName>
-                            <ModuleName>mdl_4_Pipeline_VITIS_LOOP_20_14</ModuleName>
+                            <InstName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_14_fu_422</InstName>
+                            <ModuleName>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_14</ModuleName>
                             <IsCompInst>true</IsCompInst>
                             <ID>422</ID>
                             <BindInstances>icmp_ln20_fu_80_p2 add_ln20_fu_86_p2</BindInstances>
@@ -426,8 +426,8 @@
                             <BindInstances>b_exp_fu_950_p2 m_exp_fu_960_p2 y_is_0_fu_970_p2 icmp_ln340_fu_976_p2 icmp_ln340_1_fu_493_p2 x_is_1_fu_982_p2 xor_ln341_fu_987_p2 x_is_p1_fu_992_p2 x_is_n1_fu_998_p2 icmp_ln18_fu_1003_p2 icmp_ln18_1_fu_1009_p2 y_is_inf_fu_1015_p2 xor_ln18_fu_1021_p2 y_is_NaN_fu_1027_p2 icmp_ln18_2_fu_1033_p2 xor_ln18_1_fu_1038_p2 x_is_NaN_fu_1043_p2 x_is_0_fu_1049_p2 x_is_inf_fu_1054_p2 or_ln357_fu_1059_p2 xor_ln357_fu_1065_p2 x_is_neg_fu_1071_p2 icmp_ln372_fu_1076_p2 add_ln373_fu_1100_p2 lshr_ln373_fu_1110_p2 and_ln373_1_fu_1116_p2 phi_ln_fu_1148_p4 or_ln373_fu_1128_p2 xor_ln373_fu_1134_p2 sparsemux_7_2_1_1_0_U20 and_ln378_fu_1168_p2 or_ln378_fu_1174_p2 or_ln378_1_fu_1180_p2 xor_ln386_fu_1186_p2 and_ln386_fu_1192_p2 and_ln386_1_fu_1198_p2 or_ln386_fu_1204_p2 or_ln386_2_fu_1210_p2 icmp_ln386_fu_1224_p2 y_is_pos_fu_1230_p2 y_is_pinf_fu_1236_p2 y_is_ninf_fu_1242_p2 x_abs_greater_1_fu_1256_p2 icmp_ln421_fu_1262_p2 icmp_ln422_fu_1268_p2 icmp_ln422_1_fu_1274_p2 sub_ln422_fu_1280_p2 xor_ln421_fu_1298_p2 and_ln422_fu_1304_p2 and_ln422_1_fu_1310_p2 sparsemux_7_2_1_1_0_U21 r_sign_fu_1344_p2 and_ln431_fu_1350_p2 and_ln431_1_fu_1356_p2 and_ln431_2_fu_1362_p2 and_ln431_3_fu_1368_p2 or_ln431_fu_1374_p2 or_ln431_1_fu_1380_p2 or_ln431_2_fu_1386_p2 icmp_ln431_fu_1400_p2 and_ln438_fu_1406_p2 and_ln438_1_fu_1412_p2 and_ln438_2_fu_1418_p2 and_ln438_3_fu_1424_p2 or_ln438_fu_1430_p2 or_ln438_1_fu_1436_p2 or_ln438_3_fu_1442_p2 icmp_ln438_fu_1456_p2 b_exp_1_fu_1462_p2 b_frac_2_fu_518_p3 b_exp_2_fu_1468_p3 mul_9s_45ns_52_1_0_U14 mul_25ns_6ns_31_1_0_U18 eZ_fu_609_p3 mul_39ns_4ns_43_1_0_U19 mul_6ns_41ns_47_1_0_U12 mul_6ns_44ns_50_1_0_U13 add_ln142_fu_1492_p2 add_ln142_1_fu_1497_p2 mul_23ns_23ns_46_1_0_U16 sub_ln522_fu_906_p2 add_ln525_1_fu_1534_p2 e_frac_1_fu_1562_p2 e_frac_2_fu_1568_p3 mul_42s_25s_66_1_0_U17 sub_ln545_fu_1590_p2 select_ln545_fu_1600_p3 ashr_ln545_fu_1616_p2 shl_ln545_fu_1626_p2 m_fix_l_fu_1632_p3 shl_ln546_fu_1644_p2 ashr_ln546_fu_1650_p2 m_fix_back_fu_1656_p3 shl_ln552_fu_1668_p2 select_ln553_fu_1682_p3 shl_ln553_fu_1698_p2 ashr_ln553_fu_1704_p2 select_ln553_1_fu_1710_p3 select_ln553_2_fu_1718_p3 mac_muladd_13s_12ns_16s_25_4_0_U24 mac_muladd_13s_12ns_16s_25_4_0_U24 icmp_ln563_fu_1810_p2 add_ln563_1_fu_1816_p2 select_ln563_fu_1822_p3 r_exp_fu_1830_p3 mul_10s_36s_36_1_0_U15 sub_ln574_fu_1853_p2 add_ln160_fu_1932_p2 add_ln616_fu_1958_p2 mul_18ns_18ns_36_1_0_U22 add_ln616_1_fu_1990_p2 r_exp_1_fu_2004_p2 r_exp_2_fu_2009_p3 icmp_ln628_fu_1766_p2 and_ln628_fu_2016_p2 icmp_ln628_1_fu_2030_p2 or_ln628_fu_2036_p2 icmp_ln645_fu_2042_p2 out_sig_fu_2068_p3 out_exp_fu_2080_p2 xor_ln378_fu_2099_p2 and_ln386_2_fu_2104_p2 and_ln342_fu_2109_p2 or_ln386_3_fu_2114_p2 xor_ln386_1_fu_2118_p2 xor_ln342_fu_2124_p2 and_ln342_1_fu_2129_p2 xor_ln431_fu_2135_p2 and_ln431_4_fu_2140_p2 and_ln431_5_fu_2146_p2 xor_ln438_fu_2151_p2 and_ln438_4_fu_2156_p2 and_ln438_5_fu_2162_p2 and_ln628_1_fu_2167_p2 and_ln629_fu_2173_p2 xor_ln629_fu_2178_p2 and_ln629_1_fu_2183_p2 xor_ln628_fu_2189_p2 and_ln645_fu_2195_p2 and_ln645_1_fu_2201_p2 sparsemux_19_8_32_1_0_U23 pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array_U pow_reduce_anonymous_namespace_log0_lut_table_array_U pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array_U pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array_U pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array_U pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array_U pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array_U</BindInstances>
                         </Instance>
                         <Instance>
-                            <InstName>grp_mdl_4_Pipeline_VITIS_LOOP_29_1_fu_428</InstName>
-                            <ModuleName>mdl_4_Pipeline_VITIS_LOOP_29_1</ModuleName>
+                            <InstName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_29_1_fu_428</InstName>
+                            <ModuleName>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_29_1</ModuleName>
                             <IsCompInst>true</IsCompInst>
                             <ID>428</ID>
                             <BindInstances>icmp_ln29_fu_99_p2 icmp_ln31_fu_165_p2 icmp_ln31_1_fu_171_p2 or_ln31_fu_177_p2 icmp_ln31_2_fu_183_p2 icmp_ln31_3_fu_189_p2 or_ln31_1_fu_195_p2 and_ln31_fu_201_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U59 and_ln31_1_fu_207_p2 min_idx_4_fu_220_p3 add_ln29_fu_118_p2</BindInstances>
@@ -447,9 +447,9 @@
     </RTLDesignHierarchy>
     <ModuleInformation>
         <Module>
-            <Name>mdl_4_Pipeline_VITIS_LOOP_44_1</Name>
+            <Name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_48_1</Name>
             <Loops>
-                <VITIS_LOOP_44_1/>
+                <VITIS_LOOP_48_1/>
             </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
@@ -468,8 +468,8 @@
                     <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
                 </SummaryOfOverallLatency>
                 <SummaryOfLoopLatency>
-                    <VITIS_LOOP_44_1>
-                        <Name>VITIS_LOOP_44_1</Name>
+                    <VITIS_LOOP_48_1>
+                        <Name>VITIS_LOOP_48_1</Name>
                         <Slack>29.20</Slack>
                         <TripCount>4</TripCount>
                         <Latency>4</Latency>
@@ -478,19 +478,19 @@
                         <PipelineDepth>2</PipelineDepth>
                         <PipelineType>yes</PipelineType>
                         <InstanceList/>
-                    </VITIS_LOOP_44_1>
+                    </VITIS_LOOP_48_1>
                 </SummaryOfLoopLatency>
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>./mdl.hpp:44</SourceLocation>
+                    <SourceLocation>./mdl.hpp:48</SourceLocation>
                     <SummaryOfLoopViolations>
-                        <VITIS_LOOP_44_1>
-                            <Name>VITIS_LOOP_44_1</Name>
+                        <VITIS_LOOP_48_1>
+                            <Name>VITIS_LOOP_48_1</Name>
                             <IssueType>-</IssueType>
                             <ViolationType>-</ViolationType>
-                            <SourceLocation>./mdl.hpp:44</SourceLocation>
-                        </VITIS_LOOP_44_1>
+                            <SourceLocation>./mdl.hpp:48</SourceLocation>
+                        </VITIS_LOOP_48_1>
                     </SummaryOfLoopViolations>
                 </SummaryOfViolations>
             </PerformanceEstimates>
@@ -514,18 +514,18 @@
                 </Resources>
             </AreaEstimates>
             <BindNodes>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_44_1" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln44_fu_84_p2" SOURCE="./mdl.hpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln44" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_44_1" OPTYPE="add" PRAGMA="" RTLNAME="add_ln44_fu_90_p2" SOURCE="./mdl.hpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln44" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_44_1" OPTYPE="setne" PRAGMA="" RTLNAME="icmp_ln47_fu_128_p2" SOURCE="./mdl.hpp:47" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln47" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_44_1" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln47_1_fu_134_p2" SOURCE="./mdl.hpp:47" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln47_1" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_44_1" OPTYPE="or" PRAGMA="" RTLNAME="or_ln47_fu_140_p2" SOURCE="./mdl.hpp:47" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln47" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_44_1" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_1_U1" SOURCE="./mdl.hpp:47" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_13" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_44_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln47_fu_146_p2" SOURCE="./mdl.hpp:47" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln47" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_44_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln47_fu_152_p3" SOURCE="./mdl.hpp:47" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln47" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_48_1" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln48_fu_84_p2" SOURCE="./mdl.hpp:48" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln48" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_48_1" OPTYPE="add" PRAGMA="" RTLNAME="add_ln48_fu_90_p2" SOURCE="./mdl.hpp:48" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln48" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_48_1" OPTYPE="setne" PRAGMA="" RTLNAME="icmp_ln51_fu_128_p2" SOURCE="./mdl.hpp:51" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln51" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_48_1" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln51_1_fu_134_p2" SOURCE="./mdl.hpp:51" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln51_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_48_1" OPTYPE="or" PRAGMA="" RTLNAME="or_ln51_fu_140_p2" SOURCE="./mdl.hpp:51" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln51" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fcmp" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_48_1" OPTYPE="fcmp" PRAGMA="" RTLNAME="fcmp_32ns_32ns_1_1_no_dsp_1_U1" SOURCE="./mdl.hpp:51" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_13" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_48_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln51_fu_146_p2" SOURCE="./mdl.hpp:51" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln51" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_48_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln51_fu_152_p3" SOURCE="./mdl.hpp:51" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln51" VISIBLE="false"/>
             </BindNodes>
         </Module>
         <Module>
-            <Name>mdl_4_Pipeline_VITIS_LOOP_11_1</Name>
+            <Name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_1</Name>
             <Loops>
                 <VITIS_LOOP_11_1/>
             </Loops>
@@ -561,13 +561,13 @@
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>./mdl.hpp:10~./mdl.hpp:57</SourceLocation>
+                    <SourceLocation>./mdl.hpp:10~./mdl.hpp:61</SourceLocation>
                     <SummaryOfLoopViolations>
                         <VITIS_LOOP_11_1>
                             <Name>VITIS_LOOP_11_1</Name>
                             <IssueType>-</IssueType>
                             <ViolationType>-</ViolationType>
-                            <SourceLocation>./mdl.hpp:11~./mdl.hpp:57</SourceLocation>
+                            <SourceLocation>./mdl.hpp:11~./mdl.hpp:61</SourceLocation>
                         </VITIS_LOOP_11_1>
                     </SummaryOfLoopViolations>
                 </SummaryOfViolations>
@@ -598,7 +598,7 @@
             </BindNodes>
         </Module>
         <Module>
-            <Name>mdl_4_Pipeline_VITIS_LOOP_20_1</Name>
+            <Name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_1</Name>
             <Loops>
                 <VITIS_LOOP_20_1/>
             </Loops>
@@ -634,13 +634,13 @@
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>./mdl.hpp:19~./mdl.hpp:58</SourceLocation>
+                    <SourceLocation>./mdl.hpp:19~./mdl.hpp:62</SourceLocation>
                     <SummaryOfLoopViolations>
                         <VITIS_LOOP_20_1>
                             <Name>VITIS_LOOP_20_1</Name>
                             <IssueType>-</IssueType>
                             <ViolationType>-</ViolationType>
-                            <SourceLocation>./mdl.hpp:20~./mdl.hpp:58</SourceLocation>
+                            <SourceLocation>./mdl.hpp:20~./mdl.hpp:62</SourceLocation>
                         </VITIS_LOOP_20_1>
                     </SummaryOfLoopViolations>
                 </SummaryOfViolations>
@@ -866,7 +866,7 @@
             </BindNodes>
         </Module>
         <Module>
-            <Name>mdl_4_Pipeline_VITIS_LOOP_11_11</Name>
+            <Name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_11</Name>
             <Loops>
                 <VITIS_LOOP_11_1/>
             </Loops>
@@ -902,13 +902,13 @@
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>./mdl.hpp:10~./mdl.hpp:57</SourceLocation>
+                    <SourceLocation>./mdl.hpp:10~./mdl.hpp:61</SourceLocation>
                     <SummaryOfLoopViolations>
                         <VITIS_LOOP_11_1>
                             <Name>VITIS_LOOP_11_1</Name>
                             <IssueType>-</IssueType>
                             <ViolationType>-</ViolationType>
-                            <SourceLocation>./mdl.hpp:11~./mdl.hpp:57</SourceLocation>
+                            <SourceLocation>./mdl.hpp:11~./mdl.hpp:61</SourceLocation>
                         </VITIS_LOOP_11_1>
                     </SummaryOfLoopViolations>
                 </SummaryOfViolations>
@@ -938,7 +938,7 @@
             </BindNodes>
         </Module>
         <Module>
-            <Name>mdl_4_Pipeline_VITIS_LOOP_20_12</Name>
+            <Name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_12</Name>
             <Loops>
                 <VITIS_LOOP_20_1/>
             </Loops>
@@ -974,13 +974,13 @@
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>./mdl.hpp:19~./mdl.hpp:58</SourceLocation>
+                    <SourceLocation>./mdl.hpp:19~./mdl.hpp:62</SourceLocation>
                     <SummaryOfLoopViolations>
                         <VITIS_LOOP_20_1>
                             <Name>VITIS_LOOP_20_1</Name>
                             <IssueType>-</IssueType>
                             <ViolationType>-</ViolationType>
-                            <SourceLocation>./mdl.hpp:20~./mdl.hpp:58</SourceLocation>
+                            <SourceLocation>./mdl.hpp:20~./mdl.hpp:62</SourceLocation>
                         </VITIS_LOOP_20_1>
                     </SummaryOfLoopViolations>
                 </SummaryOfViolations>
@@ -1010,7 +1010,7 @@
             </BindNodes>
         </Module>
         <Module>
-            <Name>mdl_4_Pipeline_VITIS_LOOP_11_13</Name>
+            <Name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_13</Name>
             <Loops>
                 <VITIS_LOOP_11_1/>
             </Loops>
@@ -1046,13 +1046,13 @@
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>./mdl.hpp:10~./mdl.hpp:57</SourceLocation>
+                    <SourceLocation>./mdl.hpp:10~./mdl.hpp:61</SourceLocation>
                     <SummaryOfLoopViolations>
                         <VITIS_LOOP_11_1>
                             <Name>VITIS_LOOP_11_1</Name>
                             <IssueType>-</IssueType>
                             <ViolationType>-</ViolationType>
-                            <SourceLocation>./mdl.hpp:11~./mdl.hpp:57</SourceLocation>
+                            <SourceLocation>./mdl.hpp:11~./mdl.hpp:61</SourceLocation>
                         </VITIS_LOOP_11_1>
                     </SummaryOfLoopViolations>
                 </SummaryOfViolations>
@@ -1082,7 +1082,7 @@
             </BindNodes>
         </Module>
         <Module>
-            <Name>mdl_4_Pipeline_VITIS_LOOP_20_14</Name>
+            <Name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_14</Name>
             <Loops>
                 <VITIS_LOOP_20_1/>
             </Loops>
@@ -1118,13 +1118,13 @@
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>./mdl.hpp:19~./mdl.hpp:58</SourceLocation>
+                    <SourceLocation>./mdl.hpp:19~./mdl.hpp:62</SourceLocation>
                     <SummaryOfLoopViolations>
                         <VITIS_LOOP_20_1>
                             <Name>VITIS_LOOP_20_1</Name>
                             <IssueType>-</IssueType>
                             <ViolationType>-</ViolationType>
-                            <SourceLocation>./mdl.hpp:20~./mdl.hpp:58</SourceLocation>
+                            <SourceLocation>./mdl.hpp:20~./mdl.hpp:62</SourceLocation>
                         </VITIS_LOOP_20_1>
                     </SummaryOfLoopViolations>
                 </SummaryOfViolations>
@@ -1154,7 +1154,7 @@
             </BindNodes>
         </Module>
         <Module>
-            <Name>mdl_4_Pipeline_VITIS_LOOP_29_1</Name>
+            <Name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_29_1</Name>
             <Loops>
                 <VITIS_LOOP_29_1/>
             </Loops>
@@ -1190,13 +1190,13 @@
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>./mdl.hpp:28~./mdl.hpp:63</SourceLocation>
+                    <SourceLocation>./mdl.hpp:28~./mdl.hpp:67</SourceLocation>
                     <SummaryOfLoopViolations>
                         <VITIS_LOOP_29_1>
                             <Name>VITIS_LOOP_29_1</Name>
                             <IssueType>-</IssueType>
                             <ViolationType>-</ViolationType>
-                            <SourceLocation>./mdl.hpp:31~./mdl.hpp:63</SourceLocation>
+                            <SourceLocation>./mdl.hpp:31~./mdl.hpp:67</SourceLocation>
                         </VITIS_LOOP_29_1>
                     </SummaryOfLoopViolations>
                 </SummaryOfViolations>
@@ -1236,7 +1236,7 @@
             </BindNodes>
         </Module>
         <Module>
-            <Name>mdl_4_s</Name>
+            <Name>mdl_4_default_mdl_traits_s</Name>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
                     <TargetClockPeriod>40.00</TargetClockPeriod>
@@ -1256,7 +1256,7 @@
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>./mdl.hpp:40</SourceLocation>
+                    <SourceLocation>./mdl.hpp:44</SourceLocation>
                 </SummaryOfViolations>
             </PerformanceEstimates>
             <AreaEstimates>
@@ -1279,33 +1279,33 @@
                 </Resources>
             </AreaEstimates>
             <BindNodes>
-                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_s2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_s2p" PRAGMA="" RTLNAME="eigvals_U" SOURCE="./mdl.hpp:40" STORAGESIZE="32 4 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_s2p array" URAM="0" VARIABLE="eigvals" VISIBLE="true"/>
-                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_t2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_t2p" PRAGMA="" RTLNAME="noise_eigvals_0_U" SOURCE="./mdl.hpp:41" STORAGESIZE="32 4 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_t2p array" URAM="0" VARIABLE="noise_eigvals_0" VISIBLE="true"/>
-                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_t2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_t2p" PRAGMA="" RTLNAME="noise_eigvals_1_U" SOURCE="./mdl.hpp:41" STORAGESIZE="32 4 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_t2p array" URAM="0" VARIABLE="noise_eigvals_1" VISIBLE="true"/>
-                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_t2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_t2p" PRAGMA="" RTLNAME="noise_eigvals_2_U" SOURCE="./mdl.hpp:41" STORAGESIZE="32 4 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_t2p array" URAM="0" VARIABLE="noise_eigvals_2" VISIBLE="true"/>
-                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_t2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_t2p" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U66" SOURCE="./mdl.hpp:42" STORAGESIZE="32 4 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_t2p array" URAM="0" VARIABLE="mdl_costs" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_s2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_s2p" PRAGMA="" RTLNAME="eigvals_U" SOURCE="./mdl.hpp:44" STORAGESIZE="32 4 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_s2p array" URAM="0" VARIABLE="eigvals" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_t2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_t2p" PRAGMA="" RTLNAME="noise_eigvals_0_U" SOURCE="./mdl.hpp:45" STORAGESIZE="32 4 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_t2p array" URAM="0" VARIABLE="noise_eigvals_0" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_t2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_t2p" PRAGMA="" RTLNAME="noise_eigvals_1_U" SOURCE="./mdl.hpp:45" STORAGESIZE="32 4 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_t2p array" URAM="0" VARIABLE="noise_eigvals_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_t2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_t2p" PRAGMA="" RTLNAME="noise_eigvals_2_U" SOURCE="./mdl.hpp:45" STORAGESIZE="32 4 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_t2p array" URAM="0" VARIABLE="noise_eigvals_2" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_t2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_t2p" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U66" SOURCE="./mdl.hpp:46" STORAGESIZE="32 4 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_t2p array" URAM="0" VARIABLE="mdl_costs" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U64" SOURCE="./mdl.hpp:15" STORAGESUBTYPE="" URAM="0" VARIABLE="amean" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U67" SOURCE="./mdl.hpp:60" STORAGESUBTYPE="" URAM="0" VARIABLE="x_assign_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U67" SOURCE="./mdl.hpp:64" STORAGESUBTYPE="" URAM="0" VARIABLE="x_assign_1" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op flog" DSP="13" ID="" IMPL="fulldsp" LATENCY="2" LOOP="" OPTYPE="flog" PRAGMA="" RTLNAME="flog_32ns_32ns_32_3_full_dsp_1_U72" SOURCE="C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U64" SOURCE="./mdl.hpp:61" STORAGESUBTYPE="" URAM="0" VARIABLE="L" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U62" SOURCE="./mdl.hpp:61" STORAGESUBTYPE="" URAM="0" VARIABLE="conv" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U64" SOURCE="./mdl.hpp:65" STORAGESUBTYPE="" URAM="0" VARIABLE="L" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U62" SOURCE="./mdl.hpp:65" STORAGESUBTYPE="" URAM="0" VARIABLE="conv" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U67" SOURCE="./mdl.hpp:15" STORAGESUBTYPE="" URAM="0" VARIABLE="amean_1" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U68" SOURCE="./mdl.hpp:60" STORAGESUBTYPE="" URAM="0" VARIABLE="x_assign_2" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U68" SOURCE="./mdl.hpp:64" STORAGESUBTYPE="" URAM="0" VARIABLE="x_assign_2" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op flog" DSP="13" ID="" IMPL="fulldsp" LATENCY="2" LOOP="" OPTYPE="flog" PRAGMA="" RTLNAME="flog_32ns_32ns_32_3_full_dsp_1_U73" SOURCE="C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_s" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U65" SOURCE="./mdl.hpp:61" STORAGESUBTYPE="" URAM="0" VARIABLE="L_1" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U63" SOURCE="./mdl.hpp:61" STORAGESUBTYPE="" URAM="0" VARIABLE="conv43_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U65" SOURCE="./mdl.hpp:65" STORAGESUBTYPE="" URAM="0" VARIABLE="L_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U63" SOURCE="./mdl.hpp:65" STORAGESUBTYPE="" URAM="0" VARIABLE="conv43_1" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U65" SOURCE="./mdl.hpp:15" STORAGESUBTYPE="" URAM="0" VARIABLE="amean_2" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U69" SOURCE="./mdl.hpp:60" STORAGESUBTYPE="" URAM="0" VARIABLE="x_assign_3" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U69" SOURCE="./mdl.hpp:64" STORAGESUBTYPE="" URAM="0" VARIABLE="x_assign_3" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op flog" DSP="13" ID="" IMPL="fulldsp" LATENCY="2" LOOP="" OPTYPE="flog" PRAGMA="" RTLNAME="flog_32ns_32ns_32_3_full_dsp_1_U74" SOURCE="C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_11" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U66" SOURCE="./mdl.hpp:60" STORAGESUBTYPE="" URAM="0" VARIABLE="L_2" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fpext" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fpext" PRAGMA="" RTLNAME="fpext_32ns_64_1_no_dsp_1_U71" SOURCE="./mdl.hpp:61" STORAGESUBTYPE="" URAM="0" VARIABLE="conv32_2" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op dadd" DSP="3" ID="" IMPL="fulldsp" LATENCY="1" LOOP="" OPTYPE="dadd" PRAGMA="" RTLNAME="dadd_64ns_64ns_64_2_full_dsp_1_U75" SOURCE="./mdl.hpp:61" STORAGESUBTYPE="" URAM="0" VARIABLE="add42_2" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fptrunc" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fptrunc" PRAGMA="" RTLNAME="fptrunc_64ns_32_1_no_dsp_1_U70" SOURCE="./mdl.hpp:61" STORAGESUBTYPE="" URAM="0" VARIABLE="conv43_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U66" SOURCE="./mdl.hpp:64" STORAGESUBTYPE="" URAM="0" VARIABLE="L_2" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fpext" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fpext" PRAGMA="" RTLNAME="fpext_32ns_64_1_no_dsp_1_U71" SOURCE="./mdl.hpp:65" STORAGESUBTYPE="" URAM="0" VARIABLE="conv32_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op dadd" DSP="3" ID="" IMPL="fulldsp" LATENCY="1" LOOP="" OPTYPE="dadd" PRAGMA="" RTLNAME="dadd_64ns_64ns_64_2_full_dsp_1_U75" SOURCE="./mdl.hpp:65" STORAGESUBTYPE="" URAM="0" VARIABLE="add42_2" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fptrunc" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="fptrunc" PRAGMA="" RTLNAME="fptrunc_64ns_32_1_no_dsp_1_U70" SOURCE="./mdl.hpp:65" STORAGESUBTYPE="" URAM="0" VARIABLE="conv43_2" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U62" SOURCE="./mdl.hpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="sum" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U68" SOURCE="./mdl.hpp:60" STORAGESUBTYPE="" URAM="0" VARIABLE="x_assign_5" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fdiv" DSP="0" ID="" IMPL="fabric" LATENCY="4" LOOP="" OPTYPE="fdiv" PRAGMA="" RTLNAME="fdiv_32ns_32ns_32_5_no_dsp_1_U68" SOURCE="./mdl.hpp:64" STORAGESUBTYPE="" URAM="0" VARIABLE="x_assign_5" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op flog" DSP="13" ID="" IMPL="fulldsp" LATENCY="2" LOOP="" OPTYPE="flog" PRAGMA="" RTLNAME="flog_32ns_32ns_32_3_full_dsp_1_U72" SOURCE="C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_12" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U64" SOURCE="./mdl.hpp:61" STORAGESUBTYPE="" URAM="0" VARIABLE="L_3" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U62" SOURCE="./mdl.hpp:61" STORAGESUBTYPE="" URAM="0" VARIABLE="conv43_3" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fmul" DSP="3" ID="" IMPL="maxdsp" LATENCY="1" LOOP="" OPTYPE="fmul" PRAGMA="" RTLNAME="fmul_32ns_32ns_32_2_max_dsp_1_U64" SOURCE="./mdl.hpp:65" STORAGESUBTYPE="" URAM="0" VARIABLE="L_3" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op fadd" DSP="2" ID="" IMPL="fulldsp" LATENCY="1" LOOP="" OPTYPE="fadd" PRAGMA="" RTLNAME="fadd_32ns_32ns_32_2_full_dsp_1_U62" SOURCE="./mdl.hpp:65" STORAGESUBTYPE="" URAM="0" VARIABLE="conv43_3" VISIBLE="true"/>
             </BindNodes>
         </Module>
         <Module>
@@ -1645,9 +1645,9 @@
         <Pragma type="pipeline" location="./mdl.hpp:12" status="valid" parentFunction="arithmetic_mean" variable="" isDirective="0" options=""/>
         <Pragma type="pipeline" location="./mdl.hpp:21" status="valid" parentFunction="geometric_mean" variable="" isDirective="0" options=""/>
         <Pragma type="pipeline" location="./mdl.hpp:30" status="valid" parentFunction="minimum_index" variable="" isDirective="0" options=""/>
-        <Pragma type="pipeline" location="./mdl.hpp:45" status="valid" parentFunction="mdl" variable="" isDirective="0" options=""/>
-        <Pragma type="unroll" location="./mdl.hpp:51" status="valid" parentFunction="mdl" variable="" isDirective="0" options=""/>
-        <Pragma type="unroll" location="./mdl.hpp:53" status="valid" parentFunction="mdl" variable="" isDirective="0" options=""/>
+        <Pragma type="pipeline" location="./mdl.hpp:49" status="valid" parentFunction="mdl" variable="" isDirective="0" options=""/>
+        <Pragma type="unroll" location="./mdl.hpp:55" status="valid" parentFunction="mdl" variable="" isDirective="0" options=""/>
+        <Pragma type="unroll" location="./mdl.hpp:57" status="valid" parentFunction="mdl" variable="" isDirective="0" options=""/>
         <Pragma type="dataflow" location="./qr_iteration.hpp:44" status="valid" parentFunction="qr_single_iteration" variable="" isDirective="0" options=""/>
         <Pragma type="stream" location="./qr_iteration.hpp:47" status="valid" parentFunction="qr_single_iteration" variable="" isDirective="0" options="variable = matrixQStrm depth = 16"/>
         <Pragma type="stream" location="./qr_iteration.hpp:49" status="valid" parentFunction="qr_single_iteration" variable="" isDirective="0" options="variable = matrixRStrm depth = 16"/>

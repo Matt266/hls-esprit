@@ -1,7 +1,7 @@
 {
   "0": {
     "basicblocks": 1,
-    "calls": "1",
+    "calls": "2",
     "file": "top.cpp",
     "fileloc": 9,
     "instructions": 27,
@@ -15,21 +15,6 @@
     "total_instructions": 1996
   },
   "1": {
-    "basicblocks": 25,
-    "calls": "3 3 3 3",
-    "file": "mdl.hpp",
-    "fileloc": 39,
-    "instructions": 181,
-    "loads": {
-      "L": 13
-    },
-    "name": "mdl<4>",
-    "stores": {
-      "L": 16
-    },
-    "total_instructions": 1969
-  },
-  "2": {
     "basicblocks": 1,
     "calls": "",
     "file": "x_hls_utils.h",
@@ -38,9 +23,24 @@
     "name": "to_ieee",
     "total_instructions": 6
   },
+  "2": {
+    "basicblocks": 25,
+    "calls": "3 3 3 3",
+    "file": "mdl.hpp",
+    "fileloc": 43,
+    "instructions": 181,
+    "loads": {
+      "L": 13
+    },
+    "name": "mdl<4, default_mdl_traits>",
+    "stores": {
+      "L": 16
+    },
+    "total_instructions": 1969
+  },
   "3": {
     "basicblocks": 31,
-    "calls": "2 2 2 2 2 2 2 2 2",
+    "calls": "1 1 1 1 1 1 1 1 1",
     "file": "hls_pow.h",
     "fileloc": 291,
     "instructions": 393,

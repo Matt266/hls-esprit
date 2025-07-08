@@ -1,0 +1,526 @@
+
+
+================================================================
+== Vitis HLS Report for 'mdl_4_default_mdl_traits_s'
+================================================================
+* Date:           Tue Jul  8 14:28:52 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        top
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu48dr-ffvg1517-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  40.00 ns|  28.391 ns|    10.80 ns|
+    +--------+----------+-----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |       56|       56|  2.240 us|  2.240 us|   56|   56|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 2
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 32
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 6 
+6 --> 7 
+7 --> 8 
+8 --> 9 
+9 --> 10 
+10 --> 11 
+11 --> 12 
+12 --> 13 
+13 --> 14 
+14 --> 15 
+15 --> 16 
+16 --> 17 
+17 --> 18 
+18 --> 19 
+19 --> 20 
+20 --> 21 
+21 --> 22 
+22 --> 23 
+23 --> 24 
+24 --> 25 
+25 --> 26 
+26 --> 27 
+27 --> 28 
+28 --> 29 
+29 --> 30 
+30 --> 31 
+31 --> 32 
+32 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 0.00>
+ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%min_idx_loc = alloca i64 1"   --->   Operation 33 'alloca' 'min_idx_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%product_5_loc = alloca i64 1"   --->   Operation 34 'alloca' 'product_5_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%sum_4_loc = alloca i64 1"   --->   Operation 35 'alloca' 'sum_4_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%product_2_loc = alloca i64 1"   --->   Operation 36 'alloca' 'product_2_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 37 [1/1] (0.00ns)   --->   "%sum_2_loc = alloca i64 1"   --->   Operation 37 'alloca' 'sum_2_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 38 [1/1] (0.00ns)   --->   "%product_loc = alloca i64 1"   --->   Operation 38 'alloca' 'product_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 39 [1/1] (0.00ns)   --->   "%sum_loc = alloca i64 1"   --->   Operation 39 'alloca' 'sum_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 40 [1/1] (0.00ns)   --->   "%eigvals = alloca i64 1" [./mdl.hpp:44]   --->   Operation 40 'alloca' 'eigvals' <Predicate = true> <Delay = 0.00> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_1 : Operation 41 [1/1] (0.00ns)   --->   "%noise_eigvals_0 = alloca i64 1" [./mdl.hpp:45]   --->   Operation 41 'alloca' 'noise_eigvals_0' <Predicate = true> <Delay = 0.00> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_1 : Operation 42 [1/1] (0.00ns)   --->   "%noise_eigvals_1 = alloca i64 1" [./mdl.hpp:45]   --->   Operation 42 'alloca' 'noise_eigvals_1' <Predicate = true> <Delay = 0.00> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_1 : Operation 43 [1/1] (0.00ns)   --->   "%noise_eigvals_2 = alloca i64 1" [./mdl.hpp:45]   --->   Operation 43 'alloca' 'noise_eigvals_2' <Predicate = true> <Delay = 0.00> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_1 : Operation 44 [1/1] (0.00ns)   --->   "%mdl_costs = alloca i64 1" [./mdl.hpp:46]   --->   Operation 44 'alloca' 'mdl_costs' <Predicate = true> <Delay = 0.00> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_1 : Operation 45 [1/1] (0.00ns)   --->   "%empty = wait i32 @_ssdm_op_Wait"   --->   Operation 45 'wait' 'empty' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 46 [2/2] (0.00ns)   --->   "%call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_48_1, i64 %vectorEigvalsStrm, i32 %eigvals"   --->   Operation 46 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 2 <SV = 1> <Delay = 1.52>
+ST_2 : Operation 47 [1/2] (1.52ns)   --->   "%call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_48_1, i64 %vectorEigvalsStrm, i32 %eigvals"   --->   Operation 47 'call' 'call_ln0' <Predicate = true> <Delay = 1.52> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 3 <SV = 2> <Delay = 0.67>
+ST_3 : Operation 48 [1/1] (0.00ns)   --->   "%eigvals_addr = getelementptr i32 %eigvals, i64 0, i64 0" [./mdl.hpp:58]   --->   Operation 48 'getelementptr' 'eigvals_addr' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 49 [2/2] (0.67ns)   --->   "%eigvals_load = load i2 %eigvals_addr" [./mdl.hpp:58]   --->   Operation 49 'load' 'eigvals_load' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_3 : Operation 50 [1/1] (0.00ns)   --->   "%eigvals_addr_1 = getelementptr i32 %eigvals, i64 0, i64 1" [./mdl.hpp:58]   --->   Operation 50 'getelementptr' 'eigvals_addr_1' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 51 [2/2] (0.67ns)   --->   "%eigvals_load_1 = load i2 %eigvals_addr_1" [./mdl.hpp:58]   --->   Operation 51 'load' 'eigvals_load_1' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+
+State 4 <SV = 3> <Delay = 1.35>
+ST_4 : Operation 52 [1/2] (0.67ns)   --->   "%eigvals_load = load i2 %eigvals_addr" [./mdl.hpp:58]   --->   Operation 52 'load' 'eigvals_load' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_4 : Operation 53 [1/1] (0.00ns)   --->   "%noise_eigvals_0_addr_3 = getelementptr i32 %noise_eigvals_0, i64 0, i64 0" [./mdl.hpp:58]   --->   Operation 53 'getelementptr' 'noise_eigvals_0_addr_3' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 54 [1/1] (0.67ns)   --->   "%store_ln58 = store i32 %eigvals_load, i2 %noise_eigvals_0_addr_3" [./mdl.hpp:58]   --->   Operation 54 'store' 'store_ln58' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_4 : Operation 55 [1/2] (0.67ns)   --->   "%eigvals_load_1 = load i2 %eigvals_addr_1" [./mdl.hpp:58]   --->   Operation 55 'load' 'eigvals_load_1' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_4 : Operation 56 [1/1] (0.00ns)   --->   "%noise_eigvals_0_addr = getelementptr i32 %noise_eigvals_0, i64 0, i64 1" [./mdl.hpp:58]   --->   Operation 56 'getelementptr' 'noise_eigvals_0_addr' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 57 [1/1] (0.67ns)   --->   "%store_ln58 = store i32 %eigvals_load_1, i2 %noise_eigvals_0_addr" [./mdl.hpp:58]   --->   Operation 57 'store' 'store_ln58' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_4 : Operation 58 [1/1] (0.00ns)   --->   "%eigvals_addr_2 = getelementptr i32 %eigvals, i64 0, i64 2" [./mdl.hpp:58]   --->   Operation 58 'getelementptr' 'eigvals_addr_2' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 59 [2/2] (0.67ns)   --->   "%eigvals_load_2 = load i2 %eigvals_addr_2" [./mdl.hpp:58]   --->   Operation 59 'load' 'eigvals_load_2' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_4 : Operation 60 [1/1] (0.00ns)   --->   "%eigvals_addr_3 = getelementptr i32 %eigvals, i64 0, i64 3" [./mdl.hpp:58]   --->   Operation 60 'getelementptr' 'eigvals_addr_3' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 61 [2/2] (0.67ns)   --->   "%product = load i2 %eigvals_addr_3" [./mdl.hpp:58]   --->   Operation 61 'load' 'product' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_4 : Operation 62 [1/1] (0.00ns)   --->   "%noise_eigvals_1_addr_2 = getelementptr i32 %noise_eigvals_1, i64 0, i64 0" [./mdl.hpp:58]   --->   Operation 62 'getelementptr' 'noise_eigvals_1_addr_2' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 63 [1/1] (0.67ns)   --->   "%store_ln58 = store i32 %eigvals_load_1, i2 %noise_eigvals_1_addr_2" [./mdl.hpp:58]   --->   Operation 63 'store' 'store_ln58' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+
+State 5 <SV = 4> <Delay = 1.91>
+ST_5 : Operation 64 [1/2] (0.67ns)   --->   "%eigvals_load_2 = load i2 %eigvals_addr_2" [./mdl.hpp:58]   --->   Operation 64 'load' 'eigvals_load_2' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_5 : Operation 65 [1/1] (0.00ns)   --->   "%noise_eigvals_0_addr_1 = getelementptr i32 %noise_eigvals_0, i64 0, i64 2" [./mdl.hpp:58]   --->   Operation 65 'getelementptr' 'noise_eigvals_0_addr_1' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 66 [1/1] (0.67ns)   --->   "%store_ln58 = store i32 %eigvals_load_2, i2 %noise_eigvals_0_addr_1" [./mdl.hpp:58]   --->   Operation 66 'store' 'store_ln58' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_5 : Operation 67 [1/2] (0.67ns)   --->   "%product = load i2 %eigvals_addr_3" [./mdl.hpp:58]   --->   Operation 67 'load' 'product' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_5 : Operation 68 [1/1] (0.00ns)   --->   "%noise_eigvals_0_addr_2 = getelementptr i32 %noise_eigvals_0, i64 0, i64 3" [./mdl.hpp:58]   --->   Operation 68 'getelementptr' 'noise_eigvals_0_addr_2' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 69 [1/1] (0.67ns)   --->   "%store_ln58 = store i32 %product, i2 %noise_eigvals_0_addr_2" [./mdl.hpp:58]   --->   Operation 69 'store' 'store_ln58' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_5 : Operation 70 [1/1] (0.00ns)   --->   "%noise_eigvals_1_addr = getelementptr i32 %noise_eigvals_1, i64 0, i64 1" [./mdl.hpp:58]   --->   Operation 70 'getelementptr' 'noise_eigvals_1_addr' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 71 [1/1] (0.67ns)   --->   "%store_ln58 = store i32 %eigvals_load_2, i2 %noise_eigvals_1_addr" [./mdl.hpp:58]   --->   Operation 71 'store' 'store_ln58' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_5 : Operation 72 [1/1] (0.00ns)   --->   "%noise_eigvals_1_addr_1 = getelementptr i32 %noise_eigvals_1, i64 0, i64 2" [./mdl.hpp:58]   --->   Operation 72 'getelementptr' 'noise_eigvals_1_addr_1' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 73 [1/1] (0.67ns)   --->   "%store_ln58 = store i32 %product, i2 %noise_eigvals_1_addr_1" [./mdl.hpp:58]   --->   Operation 73 'store' 'store_ln58' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_5 : Operation 74 [1/1] (0.00ns)   --->   "%noise_eigvals_2_addr_1 = getelementptr i32 %noise_eigvals_2, i64 0, i64 0" [./mdl.hpp:58]   --->   Operation 74 'getelementptr' 'noise_eigvals_2_addr_1' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 75 [1/1] (0.67ns)   --->   "%store_ln58 = store i32 %eigvals_load_2, i2 %noise_eigvals_2_addr_1" [./mdl.hpp:58]   --->   Operation 75 'store' 'store_ln58' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_5 : Operation 76 [1/1] (0.00ns)   --->   "%noise_eigvals_2_addr = getelementptr i32 %noise_eigvals_2, i64 0, i64 1" [./mdl.hpp:58]   --->   Operation 76 'getelementptr' 'noise_eigvals_2_addr' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 77 [1/1] (0.67ns)   --->   "%store_ln58 = store i32 %product, i2 %noise_eigvals_2_addr" [./mdl.hpp:58]   --->   Operation 77 'store' 'store_ln58' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_5 : Operation 78 [8/8] (1.23ns)   --->   "%gmean_3 = call i32 @pow_generic<float>, i32 %product, i32 1, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 78 'call' 'gmean_3' <Predicate = true> <Delay = 1.23> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 6 <SV = 5> <Delay = 20.7>
+ST_6 : Operation 79 [2/2] (0.00ns)   --->   "%call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_1, i32 %noise_eigvals_0, i32 %sum_loc"   --->   Operation 79 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_6 : Operation 80 [2/2] (0.00ns)   --->   "%call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_11, i32 %noise_eigvals_1, i32 %sum_2_loc"   --->   Operation 80 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_6 : Operation 81 [2/2] (0.00ns)   --->   "%call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_13, i32 %noise_eigvals_2, i32 %sum_4_loc"   --->   Operation 81 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_6 : Operation 82 [7/8] (20.7ns)   --->   "%gmean_3 = call i32 @pow_generic<float>, i32 %product, i32 1, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 82 'call' 'gmean_3' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 7 <SV = 6> <Delay = 20.7>
+ST_7 : Operation 83 [1/2] (0.00ns)   --->   "%call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_1, i32 %noise_eigvals_0, i32 %sum_loc"   --->   Operation 83 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_7 : Operation 84 [1/2] (0.00ns)   --->   "%call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_11, i32 %noise_eigvals_1, i32 %sum_2_loc"   --->   Operation 84 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_7 : Operation 85 [1/2] (0.00ns)   --->   "%call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_13, i32 %noise_eigvals_2, i32 %sum_4_loc"   --->   Operation 85 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_7 : Operation 86 [6/8] (20.7ns)   --->   "%gmean_3 = call i32 @pow_generic<float>, i32 %product, i32 1, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 86 'call' 'gmean_3' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 8 <SV = 7> <Delay = 20.7>
+ST_8 : Operation 87 [2/2] (0.00ns)   --->   "%call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_1, i32 %noise_eigvals_0, i32 %product_loc"   --->   Operation 87 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_8 : Operation 88 [2/2] (0.00ns)   --->   "%call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_12, i32 %noise_eigvals_1, i32 %product_2_loc"   --->   Operation 88 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_8 : Operation 89 [2/2] (0.00ns)   --->   "%call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_14, i32 %noise_eigvals_2, i32 %product_5_loc"   --->   Operation 89 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_8 : Operation 90 [5/8] (20.7ns)   --->   "%gmean_3 = call i32 @pow_generic<float>, i32 %product, i32 1, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 90 'call' 'gmean_3' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 9 <SV = 8> <Delay = 20.7>
+ST_9 : Operation 91 [1/2] (0.00ns)   --->   "%call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_1, i32 %noise_eigvals_0, i32 %product_loc"   --->   Operation 91 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_9 : Operation 92 [1/2] (0.00ns)   --->   "%call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_12, i32 %noise_eigvals_1, i32 %product_2_loc"   --->   Operation 92 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_9 : Operation 93 [1/2] (0.00ns)   --->   "%call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_14, i32 %noise_eigvals_2, i32 %product_5_loc"   --->   Operation 93 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_9 : Operation 94 [4/8] (20.7ns)   --->   "%gmean_3 = call i32 @pow_generic<float>, i32 %product, i32 1, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 94 'call' 'gmean_3' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 10 <SV = 9> <Delay = 20.7>
+ST_10 : Operation 95 [1/1] (0.00ns)   --->   "%product_loc_load = load i32 %product_loc"   --->   Operation 95 'load' 'product_loc_load' <Predicate = true> <Delay = 0.00>
+ST_10 : Operation 96 [8/8] (1.23ns)   --->   "%gmean = call i32 @pow_generic<float>, i32 %product_loc_load, i32 0.25, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 96 'call' 'gmean' <Predicate = true> <Delay = 1.23> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_10 : Operation 97 [1/1] (0.00ns)   --->   "%product_2_loc_load = load i32 %product_2_loc"   --->   Operation 97 'load' 'product_2_loc_load' <Predicate = true> <Delay = 0.00>
+ST_10 : Operation 98 [8/8] (1.23ns)   --->   "%gmean_1 = call i32 @pow_generic<float>, i32 %product_2_loc_load, i32 0.333333, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 98 'call' 'gmean_1' <Predicate = true> <Delay = 1.23> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_10 : Operation 99 [1/1] (0.00ns)   --->   "%product_5_loc_load = load i32 %product_5_loc"   --->   Operation 99 'load' 'product_5_loc_load' <Predicate = true> <Delay = 0.00>
+ST_10 : Operation 100 [8/8] (1.23ns)   --->   "%gmean_2 = call i32 @pow_generic<float>, i32 %product_5_loc_load, i32 0.5, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 100 'call' 'gmean_2' <Predicate = true> <Delay = 1.23> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_10 : Operation 101 [2/2] (12.6ns)   --->   "%sum = fadd i32 %product, i32 0" [./mdl.hpp:13->./mdl.hpp:61]   --->   Operation 101 'fadd' 'sum' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_10 : Operation 102 [3/8] (20.7ns)   --->   "%gmean_3 = call i32 @pow_generic<float>, i32 %product, i32 1, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 102 'call' 'gmean_3' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 11 <SV = 10> <Delay = 20.7>
+ST_11 : Operation 103 [7/8] (20.7ns)   --->   "%gmean = call i32 @pow_generic<float>, i32 %product_loc_load, i32 0.25, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 103 'call' 'gmean' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_11 : Operation 104 [7/8] (20.7ns)   --->   "%gmean_1 = call i32 @pow_generic<float>, i32 %product_2_loc_load, i32 0.333333, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 104 'call' 'gmean_1' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_11 : Operation 105 [7/8] (20.7ns)   --->   "%gmean_2 = call i32 @pow_generic<float>, i32 %product_5_loc_load, i32 0.5, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 105 'call' 'gmean_2' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_11 : Operation 106 [1/2] (12.6ns)   --->   "%sum = fadd i32 %product, i32 0" [./mdl.hpp:13->./mdl.hpp:61]   --->   Operation 106 'fadd' 'sum' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_11 : Operation 107 [2/8] (20.7ns)   --->   "%gmean_3 = call i32 @pow_generic<float>, i32 %product, i32 1, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 107 'call' 'gmean_3' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 12 <SV = 11> <Delay = 25.3>
+ST_12 : Operation 108 [6/8] (20.7ns)   --->   "%gmean = call i32 @pow_generic<float>, i32 %product_loc_load, i32 0.25, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 108 'call' 'gmean' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_12 : Operation 109 [1/1] (0.00ns)   --->   "%sum_2_loc_load = load i32 %sum_2_loc"   --->   Operation 109 'load' 'sum_2_loc_load' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 110 [5/5] (17.6ns)   --->   "%amean_1 = fdiv i32 %sum_2_loc_load, i32 3" [./mdl.hpp:15->./mdl.hpp:61]   --->   Operation 110 'fdiv' 'amean_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_12 : Operation 111 [6/8] (20.7ns)   --->   "%gmean_1 = call i32 @pow_generic<float>, i32 %product_2_loc_load, i32 0.333333, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 111 'call' 'gmean_1' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_12 : Operation 112 [6/8] (20.7ns)   --->   "%gmean_2 = call i32 @pow_generic<float>, i32 %product_5_loc_load, i32 0.5, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 112 'call' 'gmean_2' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_12 : Operation 113 [1/8] (7.72ns)   --->   "%gmean_3 = call i32 @pow_generic<float>, i32 %product, i32 1, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 113 'call' 'gmean_3' <Predicate = true> <Delay = 7.72> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_12 : Operation 114 [5/5] (17.6ns)   --->   "%x_assign_5 = fdiv i32 %sum, i32 %gmean_3" [./mdl.hpp:64]   --->   Operation 114 'fdiv' 'x_assign_5' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+
+State 13 <SV = 12> <Delay = 20.7>
+ST_13 : Operation 115 [5/8] (20.7ns)   --->   "%gmean = call i32 @pow_generic<float>, i32 %product_loc_load, i32 0.25, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 115 'call' 'gmean' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_13 : Operation 116 [4/5] (17.6ns)   --->   "%amean_1 = fdiv i32 %sum_2_loc_load, i32 3" [./mdl.hpp:15->./mdl.hpp:61]   --->   Operation 116 'fdiv' 'amean_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_13 : Operation 117 [5/8] (20.7ns)   --->   "%gmean_1 = call i32 @pow_generic<float>, i32 %product_2_loc_load, i32 0.333333, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 117 'call' 'gmean_1' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_13 : Operation 118 [5/8] (20.7ns)   --->   "%gmean_2 = call i32 @pow_generic<float>, i32 %product_5_loc_load, i32 0.5, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 118 'call' 'gmean_2' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_13 : Operation 119 [4/5] (17.6ns)   --->   "%x_assign_5 = fdiv i32 %sum, i32 %gmean_3" [./mdl.hpp:64]   --->   Operation 119 'fdiv' 'x_assign_5' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+
+State 14 <SV = 13> <Delay = 20.7>
+ST_14 : Operation 120 [4/8] (20.7ns)   --->   "%gmean = call i32 @pow_generic<float>, i32 %product_loc_load, i32 0.25, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 120 'call' 'gmean' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_14 : Operation 121 [3/5] (17.6ns)   --->   "%amean_1 = fdiv i32 %sum_2_loc_load, i32 3" [./mdl.hpp:15->./mdl.hpp:61]   --->   Operation 121 'fdiv' 'amean_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_14 : Operation 122 [4/8] (20.7ns)   --->   "%gmean_1 = call i32 @pow_generic<float>, i32 %product_2_loc_load, i32 0.333333, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 122 'call' 'gmean_1' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_14 : Operation 123 [4/8] (20.7ns)   --->   "%gmean_2 = call i32 @pow_generic<float>, i32 %product_5_loc_load, i32 0.5, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 123 'call' 'gmean_2' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_14 : Operation 124 [3/5] (17.6ns)   --->   "%x_assign_5 = fdiv i32 %sum, i32 %gmean_3" [./mdl.hpp:64]   --->   Operation 124 'fdiv' 'x_assign_5' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+
+State 15 <SV = 14> <Delay = 20.7>
+ST_15 : Operation 125 [3/8] (20.7ns)   --->   "%gmean = call i32 @pow_generic<float>, i32 %product_loc_load, i32 0.25, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 125 'call' 'gmean' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_15 : Operation 126 [2/5] (17.6ns)   --->   "%amean_1 = fdiv i32 %sum_2_loc_load, i32 3" [./mdl.hpp:15->./mdl.hpp:61]   --->   Operation 126 'fdiv' 'amean_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_15 : Operation 127 [3/8] (20.7ns)   --->   "%gmean_1 = call i32 @pow_generic<float>, i32 %product_2_loc_load, i32 0.333333, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 127 'call' 'gmean_1' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_15 : Operation 128 [3/8] (20.7ns)   --->   "%gmean_2 = call i32 @pow_generic<float>, i32 %product_5_loc_load, i32 0.5, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 128 'call' 'gmean_2' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_15 : Operation 129 [2/5] (17.6ns)   --->   "%x_assign_5 = fdiv i32 %sum, i32 %gmean_3" [./mdl.hpp:64]   --->   Operation 129 'fdiv' 'x_assign_5' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+
+State 16 <SV = 15> <Delay = 20.7>
+ST_16 : Operation 130 [1/1] (0.00ns)   --->   "%sum_loc_load = load i32 %sum_loc"   --->   Operation 130 'load' 'sum_loc_load' <Predicate = true> <Delay = 0.00>
+ST_16 : Operation 131 [2/2] (8.41ns)   --->   "%amean = fmul i32 %sum_loc_load, i32 0.25" [./mdl.hpp:15->./mdl.hpp:61]   --->   Operation 131 'fmul' 'amean' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_16 : Operation 132 [2/8] (20.7ns)   --->   "%gmean = call i32 @pow_generic<float>, i32 %product_loc_load, i32 0.25, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 132 'call' 'gmean' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_16 : Operation 133 [1/5] (17.6ns)   --->   "%amean_1 = fdiv i32 %sum_2_loc_load, i32 3" [./mdl.hpp:15->./mdl.hpp:61]   --->   Operation 133 'fdiv' 'amean_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_16 : Operation 134 [2/8] (20.7ns)   --->   "%gmean_1 = call i32 @pow_generic<float>, i32 %product_2_loc_load, i32 0.333333, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 134 'call' 'gmean_1' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_16 : Operation 135 [1/1] (0.00ns)   --->   "%sum_4_loc_load = load i32 %sum_4_loc"   --->   Operation 135 'load' 'sum_4_loc_load' <Predicate = true> <Delay = 0.00>
+ST_16 : Operation 136 [2/2] (8.41ns)   --->   "%amean_2 = fmul i32 %sum_4_loc_load, i32 0.5" [./mdl.hpp:15->./mdl.hpp:61]   --->   Operation 136 'fmul' 'amean_2' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_16 : Operation 137 [2/8] (20.7ns)   --->   "%gmean_2 = call i32 @pow_generic<float>, i32 %product_5_loc_load, i32 0.5, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 137 'call' 'gmean_2' <Predicate = true> <Delay = 20.7> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_16 : Operation 138 [1/5] (17.6ns)   --->   "%x_assign_5 = fdiv i32 %sum, i32 %gmean_3" [./mdl.hpp:64]   --->   Operation 138 'fdiv' 'x_assign_5' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+
+State 17 <SV = 16> <Delay = 27.0>
+ST_17 : Operation 139 [1/2] (8.41ns)   --->   "%amean = fmul i32 %sum_loc_load, i32 0.25" [./mdl.hpp:15->./mdl.hpp:61]   --->   Operation 139 'fmul' 'amean' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_17 : Operation 140 [1/8] (7.72ns)   --->   "%gmean = call i32 @pow_generic<float>, i32 %product_loc_load, i32 0.25, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 140 'call' 'gmean' <Predicate = true> <Delay = 7.72> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_17 : Operation 141 [5/5] (17.6ns)   --->   "%x_assign_1 = fdiv i32 %amean, i32 %gmean" [./mdl.hpp:64]   --->   Operation 141 'fdiv' 'x_assign_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_17 : Operation 142 [1/8] (7.72ns)   --->   "%gmean_1 = call i32 @pow_generic<float>, i32 %product_2_loc_load, i32 0.333333, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 142 'call' 'gmean_1' <Predicate = true> <Delay = 7.72> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_17 : Operation 143 [5/5] (17.6ns)   --->   "%x_assign_2 = fdiv i32 %amean_1, i32 %gmean_1" [./mdl.hpp:64]   --->   Operation 143 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_17 : Operation 144 [1/2] (8.41ns)   --->   "%amean_2 = fmul i32 %sum_4_loc_load, i32 0.5" [./mdl.hpp:15->./mdl.hpp:61]   --->   Operation 144 'fmul' 'amean_2' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_17 : Operation 145 [1/8] (7.72ns)   --->   "%gmean_2 = call i32 @pow_generic<float>, i32 %product_5_loc_load, i32 0.5, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62]   --->   Operation 145 'call' 'gmean_2' <Predicate = true> <Delay = 7.72> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_17 : Operation 146 [5/5] (17.6ns)   --->   "%x_assign_3 = fdiv i32 %amean_2, i32 %gmean_2" [./mdl.hpp:64]   --->   Operation 146 'fdiv' 'x_assign_3' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_17 : Operation 147 [3/3] (27.0ns)   --->   "%tmp_12 = flog i32 @llvm.log.f32, i32 %x_assign_5" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp:30->./mdl.hpp:64]   --->   Operation 147 'flog' 'tmp_12' <Predicate = true> <Delay = 27.0> <CoreInst = "FLog_fulldsp">   --->   Core 26 'FLog_fulldsp' <Latency = 2> <II = 1> <Delay = 27.0> <FuncUnit> <Opcode : 'flog'> <InPorts = 1> <OutPorts = 1>
+
+State 18 <SV = 17> <Delay = 27.0>
+ST_18 : Operation 148 [4/5] (17.6ns)   --->   "%x_assign_1 = fdiv i32 %amean, i32 %gmean" [./mdl.hpp:64]   --->   Operation 148 'fdiv' 'x_assign_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_18 : Operation 149 [4/5] (17.6ns)   --->   "%x_assign_2 = fdiv i32 %amean_1, i32 %gmean_1" [./mdl.hpp:64]   --->   Operation 149 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_18 : Operation 150 [4/5] (17.6ns)   --->   "%x_assign_3 = fdiv i32 %amean_2, i32 %gmean_2" [./mdl.hpp:64]   --->   Operation 150 'fdiv' 'x_assign_3' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_18 : Operation 151 [2/3] (27.0ns)   --->   "%tmp_12 = flog i32 @llvm.log.f32, i32 %x_assign_5" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp:30->./mdl.hpp:64]   --->   Operation 151 'flog' 'tmp_12' <Predicate = true> <Delay = 27.0> <CoreInst = "FLog_fulldsp">   --->   Core 26 'FLog_fulldsp' <Latency = 2> <II = 1> <Delay = 27.0> <FuncUnit> <Opcode : 'flog'> <InPorts = 1> <OutPorts = 1>
+
+State 19 <SV = 18> <Delay = 27.0>
+ST_19 : Operation 152 [3/5] (17.6ns)   --->   "%x_assign_1 = fdiv i32 %amean, i32 %gmean" [./mdl.hpp:64]   --->   Operation 152 'fdiv' 'x_assign_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_19 : Operation 153 [3/5] (17.6ns)   --->   "%x_assign_2 = fdiv i32 %amean_1, i32 %gmean_1" [./mdl.hpp:64]   --->   Operation 153 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_19 : Operation 154 [3/5] (17.6ns)   --->   "%x_assign_3 = fdiv i32 %amean_2, i32 %gmean_2" [./mdl.hpp:64]   --->   Operation 154 'fdiv' 'x_assign_3' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_19 : Operation 155 [1/3] (27.0ns)   --->   "%tmp_12 = flog i32 @llvm.log.f32, i32 %x_assign_5" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp:30->./mdl.hpp:64]   --->   Operation 155 'flog' 'tmp_12' <Predicate = true> <Delay = 27.0> <CoreInst = "FLog_fulldsp">   --->   Core 26 'FLog_fulldsp' <Latency = 2> <II = 1> <Delay = 27.0> <FuncUnit> <Opcode : 'flog'> <InPorts = 1> <OutPorts = 1>
+
+State 20 <SV = 19> <Delay = 17.6>
+ST_20 : Operation 156 [2/5] (17.6ns)   --->   "%x_assign_1 = fdiv i32 %amean, i32 %gmean" [./mdl.hpp:64]   --->   Operation 156 'fdiv' 'x_assign_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_20 : Operation 157 [2/5] (17.6ns)   --->   "%x_assign_2 = fdiv i32 %amean_1, i32 %gmean_1" [./mdl.hpp:64]   --->   Operation 157 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_20 : Operation 158 [2/5] (17.6ns)   --->   "%x_assign_3 = fdiv i32 %amean_2, i32 %gmean_2" [./mdl.hpp:64]   --->   Operation 158 'fdiv' 'x_assign_3' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_20 : Operation 159 [2/2] (8.41ns)   --->   "%L_3 = fmul i32 %tmp_12, i32 500" [./mdl.hpp:65]   --->   Operation 159 'fmul' 'L_3' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+
+State 21 <SV = 20> <Delay = 21.0>
+ST_21 : Operation 160 [1/5] (17.6ns)   --->   "%x_assign_1 = fdiv i32 %amean, i32 %gmean" [./mdl.hpp:64]   --->   Operation 160 'fdiv' 'x_assign_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_21 : Operation 161 [1/5] (17.6ns)   --->   "%x_assign_2 = fdiv i32 %amean_1, i32 %gmean_1" [./mdl.hpp:64]   --->   Operation 161 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_21 : Operation 162 [1/5] (17.6ns)   --->   "%x_assign_3 = fdiv i32 %amean_2, i32 %gmean_2" [./mdl.hpp:64]   --->   Operation 162 'fdiv' 'x_assign_3' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_21 : Operation 163 [1/2] (8.41ns)   --->   "%L_3 = fmul i32 %tmp_12, i32 500" [./mdl.hpp:65]   --->   Operation 163 'fmul' 'L_3' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_21 : Operation 164 [2/2] (12.6ns)   --->   "%conv43_3 = fadd i32 %L_3, i32 49.7169" [./mdl.hpp:65]   --->   Operation 164 'fadd' 'conv43_3' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+
+State 22 <SV = 21> <Delay = 27.0>
+ST_22 : Operation 165 [3/3] (27.0ns)   --->   "%tmp = flog i32 @llvm.log.f32, i32 %x_assign_1" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp:30->./mdl.hpp:64]   --->   Operation 165 'flog' 'tmp' <Predicate = true> <Delay = 27.0> <CoreInst = "FLog_fulldsp">   --->   Core 26 'FLog_fulldsp' <Latency = 2> <II = 1> <Delay = 27.0> <FuncUnit> <Opcode : 'flog'> <InPorts = 1> <OutPorts = 1>
+ST_22 : Operation 166 [3/3] (27.0ns)   --->   "%tmp_s = flog i32 @llvm.log.f32, i32 %x_assign_2" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp:30->./mdl.hpp:64]   --->   Operation 166 'flog' 'tmp_s' <Predicate = true> <Delay = 27.0> <CoreInst = "FLog_fulldsp">   --->   Core 26 'FLog_fulldsp' <Latency = 2> <II = 1> <Delay = 27.0> <FuncUnit> <Opcode : 'flog'> <InPorts = 1> <OutPorts = 1>
+ST_22 : Operation 167 [3/3] (27.0ns)   --->   "%tmp_11 = flog i32 @llvm.log.f32, i32 %x_assign_3" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp:30->./mdl.hpp:64]   --->   Operation 167 'flog' 'tmp_11' <Predicate = true> <Delay = 27.0> <CoreInst = "FLog_fulldsp">   --->   Core 26 'FLog_fulldsp' <Latency = 2> <II = 1> <Delay = 27.0> <FuncUnit> <Opcode : 'flog'> <InPorts = 1> <OutPorts = 1>
+ST_22 : Operation 168 [1/2] (12.6ns)   --->   "%conv43_3 = fadd i32 %L_3, i32 49.7169" [./mdl.hpp:65]   --->   Operation 168 'fadd' 'conv43_3' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_22 : Operation 169 [1/1] (0.00ns)   --->   "%mdl_costs_addr_3 = getelementptr i32 %mdl_costs, i64 0, i64 3" [./mdl.hpp:65]   --->   Operation 169 'getelementptr' 'mdl_costs_addr_3' <Predicate = true> <Delay = 0.00>
+ST_22 : Operation 170 [1/1] (0.67ns)   --->   "%store_ln65 = store i32 %conv43_3, i2 %mdl_costs_addr_3" [./mdl.hpp:65]   --->   Operation 170 'store' 'store_ln65' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+
+State 23 <SV = 22> <Delay = 27.0>
+ST_23 : Operation 171 [2/3] (27.0ns)   --->   "%tmp = flog i32 @llvm.log.f32, i32 %x_assign_1" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp:30->./mdl.hpp:64]   --->   Operation 171 'flog' 'tmp' <Predicate = true> <Delay = 27.0> <CoreInst = "FLog_fulldsp">   --->   Core 26 'FLog_fulldsp' <Latency = 2> <II = 1> <Delay = 27.0> <FuncUnit> <Opcode : 'flog'> <InPorts = 1> <OutPorts = 1>
+ST_23 : Operation 172 [2/3] (27.0ns)   --->   "%tmp_s = flog i32 @llvm.log.f32, i32 %x_assign_2" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp:30->./mdl.hpp:64]   --->   Operation 172 'flog' 'tmp_s' <Predicate = true> <Delay = 27.0> <CoreInst = "FLog_fulldsp">   --->   Core 26 'FLog_fulldsp' <Latency = 2> <II = 1> <Delay = 27.0> <FuncUnit> <Opcode : 'flog'> <InPorts = 1> <OutPorts = 1>
+ST_23 : Operation 173 [2/3] (27.0ns)   --->   "%tmp_11 = flog i32 @llvm.log.f32, i32 %x_assign_3" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp:30->./mdl.hpp:64]   --->   Operation 173 'flog' 'tmp_11' <Predicate = true> <Delay = 27.0> <CoreInst = "FLog_fulldsp">   --->   Core 26 'FLog_fulldsp' <Latency = 2> <II = 1> <Delay = 27.0> <FuncUnit> <Opcode : 'flog'> <InPorts = 1> <OutPorts = 1>
+
+State 24 <SV = 23> <Delay = 27.0>
+ST_24 : Operation 174 [1/3] (27.0ns)   --->   "%tmp = flog i32 @llvm.log.f32, i32 %x_assign_1" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp:30->./mdl.hpp:64]   --->   Operation 174 'flog' 'tmp' <Predicate = true> <Delay = 27.0> <CoreInst = "FLog_fulldsp">   --->   Core 26 'FLog_fulldsp' <Latency = 2> <II = 1> <Delay = 27.0> <FuncUnit> <Opcode : 'flog'> <InPorts = 1> <OutPorts = 1>
+ST_24 : Operation 175 [1/3] (27.0ns)   --->   "%tmp_s = flog i32 @llvm.log.f32, i32 %x_assign_2" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp:30->./mdl.hpp:64]   --->   Operation 175 'flog' 'tmp_s' <Predicate = true> <Delay = 27.0> <CoreInst = "FLog_fulldsp">   --->   Core 26 'FLog_fulldsp' <Latency = 2> <II = 1> <Delay = 27.0> <FuncUnit> <Opcode : 'flog'> <InPorts = 1> <OutPorts = 1>
+ST_24 : Operation 176 [1/3] (27.0ns)   --->   "%tmp_11 = flog i32 @llvm.log.f32, i32 %x_assign_3" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp:30->./mdl.hpp:64]   --->   Operation 176 'flog' 'tmp_11' <Predicate = true> <Delay = 27.0> <CoreInst = "FLog_fulldsp">   --->   Core 26 'FLog_fulldsp' <Latency = 2> <II = 1> <Delay = 27.0> <FuncUnit> <Opcode : 'flog'> <InPorts = 1> <OutPorts = 1>
+
+State 25 <SV = 24> <Delay = 8.41>
+ST_25 : Operation 177 [2/2] (8.41ns)   --->   "%L = fmul i32 %tmp, i32 2000" [./mdl.hpp:65]   --->   Operation 177 'fmul' 'L' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_25 : Operation 178 [2/2] (8.41ns)   --->   "%L_1 = fmul i32 %tmp_s, i32 1500" [./mdl.hpp:65]   --->   Operation 178 'fmul' 'L_1' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_25 : Operation 179 [2/2] (8.41ns)   --->   "%L_2 = fmul i32 %tmp_11, i32 1000" [./mdl.hpp:64]   --->   Operation 179 'fmul' 'L_2' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+
+State 26 <SV = 25> <Delay = 21.0>
+ST_26 : Operation 180 [1/2] (8.41ns)   --->   "%L = fmul i32 %tmp, i32 2000" [./mdl.hpp:65]   --->   Operation 180 'fmul' 'L' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_26 : Operation 181 [2/2] (12.6ns)   --->   "%conv = fadd i32 %L, i32 3.1073" [./mdl.hpp:65]   --->   Operation 181 'fadd' 'conv' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_26 : Operation 182 [1/2] (8.41ns)   --->   "%L_1 = fmul i32 %tmp_s, i32 1500" [./mdl.hpp:65]   --->   Operation 182 'fmul' 'L_1' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_26 : Operation 183 [2/2] (12.6ns)   --->   "%conv43_1 = fadd i32 %L_1, i32 24.8584" [./mdl.hpp:65]   --->   Operation 183 'fadd' 'conv43_1' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_26 : Operation 184 [1/2] (8.41ns)   --->   "%L_2 = fmul i32 %tmp_11, i32 1000" [./mdl.hpp:64]   --->   Operation 184 'fmul' 'L_2' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+
+State 27 <SV = 26> <Delay = 28.3>
+ST_27 : Operation 185 [1/2] (12.6ns)   --->   "%conv = fadd i32 %L, i32 3.1073" [./mdl.hpp:65]   --->   Operation 185 'fadd' 'conv' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_27 : Operation 186 [1/1] (0.00ns)   --->   "%mdl_costs_addr = getelementptr i32 %mdl_costs, i64 0, i64 0" [./mdl.hpp:65]   --->   Operation 186 'getelementptr' 'mdl_costs_addr' <Predicate = true> <Delay = 0.00>
+ST_27 : Operation 187 [1/1] (0.67ns)   --->   "%store_ln65 = store i32 %conv, i2 %mdl_costs_addr" [./mdl.hpp:65]   --->   Operation 187 'store' 'store_ln65' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_27 : Operation 188 [1/2] (12.6ns)   --->   "%conv43_1 = fadd i32 %L_1, i32 24.8584" [./mdl.hpp:65]   --->   Operation 188 'fadd' 'conv43_1' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_27 : Operation 189 [1/1] (0.00ns)   --->   "%mdl_costs_addr_1 = getelementptr i32 %mdl_costs, i64 0, i64 1" [./mdl.hpp:65]   --->   Operation 189 'getelementptr' 'mdl_costs_addr_1' <Predicate = true> <Delay = 0.00>
+ST_27 : Operation 190 [1/1] (0.67ns)   --->   "%store_ln65 = store i32 %conv43_1, i2 %mdl_costs_addr_1" [./mdl.hpp:65]   --->   Operation 190 'store' 'store_ln65' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+ST_27 : Operation 191 [1/1] (9.61ns)   --->   "%conv32_2 = fpext i32 %L_2" [./mdl.hpp:65]   --->   Operation 191 'fpext' 'conv32_2' <Predicate = true> <Delay = 9.61> <CoreInst = "Float2Double">   --->   Core 64 'Float2Double' <Latency = 0> <II = 1> <Delay = 9.61> <FuncUnit> <Opcode : 'fpext'> <InPorts = 1> <OutPorts = 1>
+ST_27 : Operation 192 [2/2] (18.7ns)   --->   "%add42_2 = dadd i64 %conv32_2, i64 40.395" [./mdl.hpp:65]   --->   Operation 192 'dadd' 'add42_2' <Predicate = true> <Delay = 18.7> <CoreInst = "DAddSub_fulldsp">   --->   Core 37 'DAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 18.7> <FuncUnit> <Opcode : 'dadd' 'dsub'> <InPorts = 2> <OutPorts = 1>
+
+State 28 <SV = 27> <Delay = 18.7>
+ST_28 : Operation 193 [1/2] (18.7ns)   --->   "%add42_2 = dadd i64 %conv32_2, i64 40.395" [./mdl.hpp:65]   --->   Operation 193 'dadd' 'add42_2' <Predicate = true> <Delay = 18.7> <CoreInst = "DAddSub_fulldsp">   --->   Core 37 'DAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 18.7> <FuncUnit> <Opcode : 'dadd' 'dsub'> <InPorts = 2> <OutPorts = 1>
+
+State 29 <SV = 28> <Delay = 12.7>
+ST_29 : Operation 194 [1/1] (12.0ns)   --->   "%conv43_2 = fptrunc i64 %add42_2" [./mdl.hpp:65]   --->   Operation 194 'fptrunc' 'conv43_2' <Predicate = true> <Delay = 12.0> <CoreInst = "Double2Float">   --->   Core 67 'Double2Float' <Latency = 0> <II = 1> <Delay = 12.0> <FuncUnit> <Opcode : 'fptrunc'> <InPorts = 1> <OutPorts = 1>
+ST_29 : Operation 195 [1/1] (0.00ns)   --->   "%mdl_costs_addr_2 = getelementptr i32 %mdl_costs, i64 0, i64 2" [./mdl.hpp:65]   --->   Operation 195 'getelementptr' 'mdl_costs_addr_2' <Predicate = true> <Delay = 0.00>
+ST_29 : Operation 196 [1/1] (0.67ns)   --->   "%store_ln65 = store i32 %conv43_2, i2 %mdl_costs_addr_2" [./mdl.hpp:65]   --->   Operation 196 'store' 'store_ln65' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
+
+State 30 <SV = 29> <Delay = 0.00>
+ST_30 : Operation 197 [2/2] (0.00ns)   --->   "%call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_29_1, i32 %mdl_costs, i32 %min_idx_loc"   --->   Operation 197 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 31 <SV = 30> <Delay = 1.09>
+ST_31 : Operation 198 [1/2] (1.09ns)   --->   "%call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_29_1, i32 %mdl_costs, i32 %min_idx_loc"   --->   Operation 198 'call' 'call_ln0' <Predicate = true> <Delay = 1.09> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 32 <SV = 31> <Delay = 0.00>
+ST_32 : Operation 199 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorEigvalsStrm, void @empty_7, i32 0, i32 0, void @empty_3, i32 0, i32 0, void @empty_3, void @empty_3, void @empty_3, i32 0, i32 0, i32 0, i32 0, void @empty_3, void @empty_3, i32 4294967295, i32 0, i32 0"   --->   Operation 199 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_32 : Operation 200 [1/1] (0.00ns)   --->   "%min_idx_loc_load = load i32 %min_idx_loc"   --->   Operation 200 'load' 'min_idx_loc_load' <Predicate = true> <Delay = 0.00>
+ST_32 : Operation 201 [1/1] (0.00ns)   --->   "%ret_ln68 = ret i32 %min_idx_loc_load" [./mdl.hpp:68]   --->   Operation 201 'ret' 'ret_ln68' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 40.000ns, clock uncertainty: 10.800ns.
+
+ <State 1>: 0.000ns
+The critical path consists of the following:
+
+ <State 2>: 1.527ns
+The critical path consists of the following:
+	'call' operation 0 bit ('call_ln0') to 'mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_48_1' [23]  (1.527 ns)
+
+ <State 3>: 0.677ns
+The critical path consists of the following:
+	'getelementptr' operation 2 bit ('eigvals_addr', ./mdl.hpp:58) [24]  (0.000 ns)
+	'load' operation 32 bit ('eigvals_load', ./mdl.hpp:58) on array 'eigvals', ./mdl.hpp:44 [25]  (0.677 ns)
+
+ <State 4>: 1.354ns
+The critical path consists of the following:
+	'load' operation 32 bit ('eigvals_load', ./mdl.hpp:58) on array 'eigvals', ./mdl.hpp:44 [25]  (0.677 ns)
+	'store' operation 0 bit ('store_ln58', ./mdl.hpp:58) of variable 'eigvals_load', ./mdl.hpp:58 on array 'noise_eigvals[0]', ./mdl.hpp:45 [27]  (0.677 ns)
+
+ <State 5>: 1.914ns
+The critical path consists of the following:
+	'load' operation 32 bit ('product', ./mdl.hpp:58) on array 'eigvals', ./mdl.hpp:44 [37]  (0.677 ns)
+	'call' operation 32 bit ('gmean', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62) to 'pow_generic<float>' [89]  (1.237 ns)
+
+ <State 6>: 20.744ns
+The critical path consists of the following:
+	'call' operation 32 bit ('gmean', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62) to 'pow_generic<float>' [89]  (20.744 ns)
+
+ <State 7>: 20.744ns
+The critical path consists of the following:
+	'call' operation 32 bit ('gmean', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62) to 'pow_generic<float>' [89]  (20.744 ns)
+
+ <State 8>: 20.744ns
+The critical path consists of the following:
+	'call' operation 32 bit ('gmean', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62) to 'pow_generic<float>' [89]  (20.744 ns)
+
+ <State 9>: 20.744ns
+The critical path consists of the following:
+	'call' operation 32 bit ('gmean', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62) to 'pow_generic<float>' [89]  (20.744 ns)
+
+ <State 10>: 20.744ns
+The critical path consists of the following:
+	'call' operation 32 bit ('gmean', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62) to 'pow_generic<float>' [89]  (20.744 ns)
+
+ <State 11>: 20.744ns
+The critical path consists of the following:
+	'call' operation 32 bit ('gmean', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62) to 'pow_generic<float>' [45]  (20.744 ns)
+
+ <State 12>: 25.344ns
+The critical path consists of the following:
+	'call' operation 32 bit ('gmean', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62) to 'pow_generic<float>' [89]  (7.723 ns)
+	'fdiv' operation 32 bit ('x', ./mdl.hpp:64) [90]  (17.621 ns)
+
+ <State 13>: 20.744ns
+The critical path consists of the following:
+	'call' operation 32 bit ('gmean', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62) to 'pow_generic<float>' [45]  (20.744 ns)
+
+ <State 14>: 20.744ns
+The critical path consists of the following:
+	'call' operation 32 bit ('gmean', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62) to 'pow_generic<float>' [45]  (20.744 ns)
+
+ <State 15>: 20.744ns
+The critical path consists of the following:
+	'call' operation 32 bit ('gmean', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62) to 'pow_generic<float>' [45]  (20.744 ns)
+
+ <State 16>: 20.744ns
+The critical path consists of the following:
+	'call' operation 32 bit ('gmean', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp:11->./mdl.hpp:24->./mdl.hpp:62) to 'pow_generic<float>' [45]  (20.744 ns)
+
+ <State 17>: 27.019ns
+The critical path consists of the following:
+	'flog' operation 32 bit ('tmp_12', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp:30->./mdl.hpp:64) [91]  (27.019 ns)
+
+ <State 18>: 27.019ns
+The critical path consists of the following:
+	'flog' operation 32 bit ('tmp_12', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp:30->./mdl.hpp:64) [91]  (27.019 ns)
+
+ <State 19>: 27.019ns
+The critical path consists of the following:
+	'flog' operation 32 bit ('tmp_12', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp:30->./mdl.hpp:64) [91]  (27.019 ns)
+
+ <State 20>: 17.621ns
+The critical path consists of the following:
+	'fdiv' operation 32 bit ('x', ./mdl.hpp:64) [46]  (17.621 ns)
+
+ <State 21>: 21.072ns
+The critical path consists of the following:
+	'fmul' operation 32 bit ('L', ./mdl.hpp:65) [92]  (8.419 ns)
+	'fadd' operation 32 bit ('conv43_3', ./mdl.hpp:65) [93]  (12.653 ns)
+
+ <State 22>: 27.019ns
+The critical path consists of the following:
+	'flog' operation 32 bit ('tmp', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp:30->./mdl.hpp:64) [47]  (27.019 ns)
+
+ <State 23>: 27.019ns
+The critical path consists of the following:
+	'flog' operation 32 bit ('tmp', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp:30->./mdl.hpp:64) [47]  (27.019 ns)
+
+ <State 24>: 27.019ns
+The critical path consists of the following:
+	'flog' operation 32 bit ('tmp', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp:9->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp:30->./mdl.hpp:64) [47]  (27.019 ns)
+
+ <State 25>: 8.419ns
+The critical path consists of the following:
+	'fmul' operation 32 bit ('L', ./mdl.hpp:65) [48]  (8.419 ns)
+
+ <State 26>: 21.072ns
+The critical path consists of the following:
+	'fmul' operation 32 bit ('L', ./mdl.hpp:65) [48]  (8.419 ns)
+	'fadd' operation 32 bit ('conv', ./mdl.hpp:65) [49]  (12.653 ns)
+
+ <State 27>: 28.391ns
+The critical path consists of the following:
+	'fpext' operation 64 bit ('conv32_2', ./mdl.hpp:65) [83]  (9.610 ns)
+	'dadd' operation 64 bit ('add42_2', ./mdl.hpp:65) [84]  (18.781 ns)
+
+ <State 28>: 18.781ns
+The critical path consists of the following:
+	'dadd' operation 64 bit ('add42_2', ./mdl.hpp:65) [84]  (18.781 ns)
+
+ <State 29>: 12.722ns
+The critical path consists of the following:
+	'fptrunc' operation 32 bit ('conv43_2', ./mdl.hpp:65) [85]  (12.045 ns)
+	'store' operation 0 bit ('store_ln65', ./mdl.hpp:65) of variable 'conv43_2', ./mdl.hpp:65 on array 'mdl_costs', ./mdl.hpp:46 [87]  (0.677 ns)
+
+ <State 30>: 0.000ns
+The critical path consists of the following:
+
+ <State 31>: 1.100ns
+The critical path consists of the following:
+	'call' operation 0 bit ('call_ln0') to 'mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_29_1' [96]  (1.100 ns)
+
+ <State 32>: 0.000ns
+The critical path consists of the following:
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+	State 5
+	State 6
+	State 7
+	State 8
+	State 9
+	State 10
+	State 11
+	State 12
+	State 13
+	State 14
+	State 15
+	State 16
+	State 17
+	State 18
+	State 19
+	State 20
+	State 21
+	State 22
+	State 23
+	State 24
+	State 25
+	State 26
+	State 27
+	State 28
+	State 29
+	State 30
+	State 31
+	State 32
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

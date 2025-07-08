@@ -31,12 +31,12 @@
     "basicblocks": 21,
     "calls": "1 1 1 1",
     "file": "mdl.hpp",
-    "fileloc": 39,
+    "fileloc": 43,
     "instructions": 170,
     "loads": {
       "L": 14
     },
-    "name": "mdl<4>",
+    "name": "mdl<4, default_mdl_traits>",
     "stores": {
       "L": 16
     },

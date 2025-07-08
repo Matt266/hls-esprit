@@ -29,6 +29,6 @@ void top(top_axil_args *args,
     //least_squares<N>(matrixAStrm, matrixBStrm, matrixXStrm);
     //retrieve_doas<N>(args->Delta, args->frequency, args->c, vectorPhasorsStrm, vectorDoAsStrm);
     int numberSources;
-    mdl<N>(1e-6, num_snapshots, vectorEigvalsStrm, numberSources);
+    mdl<N>(num_snapshots, vectorEigvalsStrm, numberSources);
     NumberSourcesStrm.write(numberSources);
 }

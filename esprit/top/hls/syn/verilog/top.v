@@ -81,13 +81,13 @@ wire    ap_start;
 wire    ap_ready;
 wire    ap_done;
 wire    ap_idle;
-wire    mdl_4_U0_ap_start;
-wire    mdl_4_U0_ap_done;
-wire    mdl_4_U0_ap_continue;
-wire    mdl_4_U0_ap_idle;
-wire    mdl_4_U0_ap_ready;
-wire    mdl_4_U0_vectorEigvalsStrm_read;
-wire   [31:0] mdl_4_U0_ap_return;
+wire    mdl_4_default_mdl_traits_U0_ap_start;
+wire    mdl_4_default_mdl_traits_U0_ap_done;
+wire    mdl_4_default_mdl_traits_U0_ap_continue;
+wire    mdl_4_default_mdl_traits_U0_ap_idle;
+wire    mdl_4_default_mdl_traits_U0_ap_ready;
+wire    mdl_4_default_mdl_traits_U0_vectorEigvalsStrm_read;
+wire   [31:0] mdl_4_default_mdl_traits_U0_ap_return;
 wire    numberSources_full_n;
 wire    Block_entry_split_split_split_proc1_U0_ap_start;
 wire    Block_entry_split_split_split_proc1_U0_ap_done;
@@ -136,18 +136,18 @@ control_s_axi_U(
     .ap_idle(ap_idle)
 );
 
-top_mdl_4_s mdl_4_U0(
+top_mdl_4_default_mdl_traits_s mdl_4_default_mdl_traits_U0(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst_int),
-    .ap_start(mdl_4_U0_ap_start),
-    .ap_done(mdl_4_U0_ap_done),
-    .ap_continue(mdl_4_U0_ap_continue),
-    .ap_idle(mdl_4_U0_ap_idle),
-    .ap_ready(mdl_4_U0_ap_ready),
+    .ap_start(mdl_4_default_mdl_traits_U0_ap_start),
+    .ap_done(mdl_4_default_mdl_traits_U0_ap_done),
+    .ap_continue(mdl_4_default_mdl_traits_U0_ap_continue),
+    .ap_idle(mdl_4_default_mdl_traits_U0_ap_idle),
+    .ap_ready(mdl_4_default_mdl_traits_U0_ap_ready),
     .vectorEigvalsStrm_dout(vectorEigvalsStrm_dout),
     .vectorEigvalsStrm_empty_n(vectorEigvalsStrm_empty_n),
-    .vectorEigvalsStrm_read(mdl_4_U0_vectorEigvalsStrm_read),
-    .ap_return(mdl_4_U0_ap_return)
+    .vectorEigvalsStrm_read(mdl_4_default_mdl_traits_U0_vectorEigvalsStrm_read),
+    .ap_return(mdl_4_default_mdl_traits_U0_ap_return)
 );
 
 top_Block_entry_split_split_split_proc1 Block_entry_split_split_split_proc1_U0(
@@ -169,9 +169,9 @@ top_fifo_w32_d2_S numberSources_U(
     .reset(ap_rst_int),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(mdl_4_U0_ap_return),
+    .if_din(mdl_4_default_mdl_traits_U0_ap_return),
     .if_full_n(numberSources_full_n),
-    .if_write(mdl_4_U0_ap_done),
+    .if_write(mdl_4_default_mdl_traits_U0_ap_done),
     .if_dout(numberSources_dout),
     .if_num_data_valid(numberSources_num_data_valid),
     .if_fifo_cap(numberSources_fifo_cap),
@@ -189,9 +189,9 @@ assign NumberSourcesStrm_write = Block_entry_split_split_split_proc1_U0_NumberSo
 
 assign ap_done = Block_entry_split_split_split_proc1_U0_ap_done;
 
-assign ap_idle = (mdl_4_U0_ap_idle & (numberSources_empty_n ^ 1'b1) & Block_entry_split_split_split_proc1_U0_ap_idle);
+assign ap_idle = (mdl_4_default_mdl_traits_U0_ap_idle & (numberSources_empty_n ^ 1'b1) & Block_entry_split_split_split_proc1_U0_ap_idle);
 
-assign ap_ready = mdl_4_U0_ap_ready;
+assign ap_ready = mdl_4_default_mdl_traits_U0_ap_ready;
 
 always @ (*) begin
     ap_rst_int = (~ap_rst_n | ap_rst_sw);
@@ -199,10 +199,10 @@ end
 
 assign ap_rst_n_inv = ap_rst_int;
 
-assign mdl_4_U0_ap_continue = numberSources_full_n;
+assign mdl_4_default_mdl_traits_U0_ap_continue = numberSources_full_n;
 
-assign mdl_4_U0_ap_start = ap_start;
+assign mdl_4_default_mdl_traits_U0_ap_start = ap_start;
 
-assign vectorEigvalsStrm_read = mdl_4_U0_vectorEigvalsStrm_read;
+assign vectorEigvalsStrm_read = mdl_4_default_mdl_traits_U0_vectorEigvalsStrm_read;
 
 endmodule //top

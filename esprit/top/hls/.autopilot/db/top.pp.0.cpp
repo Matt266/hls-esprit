@@ -55679,21 +55679,25 @@ inline int minimum_index(int N, float array[N]){
     return min_idx;
 }
 
-template <int N>
-void mdl(float tol, int numberSnapshots, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm, int& numberSources){
+struct default_mdl_traits{
+    static constexpr float tol = 1e-6;
+};
+
+template <int N, typename MDL_TRAITS = default_mdl_traits>
+void mdl(int numberSnapshots, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm, int& numberSources){
     float eigvals[N];
     float noise_eigvals[N][N];
     float mdl_costs[N];
 
-    VITIS_LOOP_44_1: for(int i = 0; i < N; i++){
+    VITIS_LOOP_48_1: for(int i = 0; i < N; i++){
 #pragma HLS PIPELINE
  float eigval = vectorEigvalsStrm.read().real();
-        eigvals[i] = eigval > tol ? eigval : tol;
+        eigvals[i] = eigval > MDL_TRAITS::tol ? eigval : MDL_TRAITS::tol;
     }
 
-    VITIS_LOOP_50_2: for(int d = 0; d < N; d++){
+    VITIS_LOOP_54_2: for(int d = 0; d < N; d++){
 #pragma HLS UNROLL
- VITIS_LOOP_52_3: for(int i = 0; i < (N-d); i++){
+ VITIS_LOOP_56_3: for(int i = 0; i < (N-d); i++){
 #pragma HLS UNROLL
  noise_eigvals[d][i] = eigvals[d+i];
         }
@@ -55727,6 +55731,6 @@ __attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args,
 #pragma HLS DATAFLOW
 # 31 "top.cpp"
  int numberSources;
-    mdl<N>(1e-6, num_snapshots, vectorEigvalsStrm, numberSources);
+    mdl<N>(num_snapshots, vectorEigvalsStrm, numberSources);
     NumberSourcesStrm.write(numberSources);
 }

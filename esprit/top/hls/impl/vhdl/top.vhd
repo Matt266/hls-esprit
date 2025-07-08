@@ -60,13 +60,13 @@ architecture behav of top is
     signal ap_ready : STD_LOGIC;
     signal ap_done : STD_LOGIC;
     signal ap_idle : STD_LOGIC;
-    signal mdl_4_U0_ap_start : STD_LOGIC;
-    signal mdl_4_U0_ap_done : STD_LOGIC;
-    signal mdl_4_U0_ap_continue : STD_LOGIC;
-    signal mdl_4_U0_ap_idle : STD_LOGIC;
-    signal mdl_4_U0_ap_ready : STD_LOGIC;
-    signal mdl_4_U0_vectorEigvalsStrm_read : STD_LOGIC;
-    signal mdl_4_U0_ap_return : STD_LOGIC_VECTOR (31 downto 0);
+    signal mdl_4_default_mdl_traits_U0_ap_start : STD_LOGIC;
+    signal mdl_4_default_mdl_traits_U0_ap_done : STD_LOGIC;
+    signal mdl_4_default_mdl_traits_U0_ap_continue : STD_LOGIC;
+    signal mdl_4_default_mdl_traits_U0_ap_idle : STD_LOGIC;
+    signal mdl_4_default_mdl_traits_U0_ap_ready : STD_LOGIC;
+    signal mdl_4_default_mdl_traits_U0_vectorEigvalsStrm_read : STD_LOGIC;
+    signal mdl_4_default_mdl_traits_U0_ap_return : STD_LOGIC_VECTOR (31 downto 0);
     signal numberSources_full_n : STD_LOGIC;
     signal Block_entry_split_split_split_proc1_U0_ap_start : STD_LOGIC;
     signal Block_entry_split_split_split_proc1_U0_ap_done : STD_LOGIC;
@@ -80,7 +80,7 @@ architecture behav of top is
     signal numberSources_fifo_cap : STD_LOGIC_VECTOR (2 downto 0);
     signal numberSources_empty_n : STD_LOGIC;
 
-    component top_mdl_4_s IS
+    component top_mdl_4_default_mdl_traits_s IS
     port (
         ap_clk : IN STD_LOGIC;
         ap_rst : IN STD_LOGIC;
@@ -203,19 +203,19 @@ begin
         ap_done => ap_done,
         ap_idle => ap_idle);
 
-    mdl_4_U0 : component top_mdl_4_s
+    mdl_4_default_mdl_traits_U0 : component top_mdl_4_default_mdl_traits_s
     port map (
         ap_clk => ap_clk,
         ap_rst => ap_rst_int,
-        ap_start => mdl_4_U0_ap_start,
-        ap_done => mdl_4_U0_ap_done,
-        ap_continue => mdl_4_U0_ap_continue,
-        ap_idle => mdl_4_U0_ap_idle,
-        ap_ready => mdl_4_U0_ap_ready,
+        ap_start => mdl_4_default_mdl_traits_U0_ap_start,
+        ap_done => mdl_4_default_mdl_traits_U0_ap_done,
+        ap_continue => mdl_4_default_mdl_traits_U0_ap_continue,
+        ap_idle => mdl_4_default_mdl_traits_U0_ap_idle,
+        ap_ready => mdl_4_default_mdl_traits_U0_ap_ready,
         vectorEigvalsStrm_dout => vectorEigvalsStrm_dout,
         vectorEigvalsStrm_empty_n => vectorEigvalsStrm_empty_n,
-        vectorEigvalsStrm_read => mdl_4_U0_vectorEigvalsStrm_read,
-        ap_return => mdl_4_U0_ap_return);
+        vectorEigvalsStrm_read => mdl_4_default_mdl_traits_U0_vectorEigvalsStrm_read,
+        ap_return => mdl_4_default_mdl_traits_U0_ap_return);
 
     Block_entry_split_split_split_proc1_U0 : component top_Block_entry_split_split_split_proc1
     port map (
@@ -237,9 +237,9 @@ begin
         reset => ap_rst_int,
         if_read_ce => ap_const_logic_1,
         if_write_ce => ap_const_logic_1,
-        if_din => mdl_4_U0_ap_return,
+        if_din => mdl_4_default_mdl_traits_U0_ap_return,
         if_full_n => numberSources_full_n,
-        if_write => mdl_4_U0_ap_done,
+        if_write => mdl_4_default_mdl_traits_U0_ap_done,
         if_dout => numberSources_dout,
         if_num_data_valid => numberSources_num_data_valid,
         if_fifo_cap => numberSources_fifo_cap,
@@ -254,8 +254,8 @@ begin
     NumberSourcesStrm_din <= Block_entry_split_split_split_proc1_U0_NumberSourcesStrm_din;
     NumberSourcesStrm_write <= Block_entry_split_split_split_proc1_U0_NumberSourcesStrm_write;
     ap_done <= Block_entry_split_split_split_proc1_U0_ap_done;
-    ap_idle <= (mdl_4_U0_ap_idle and (numberSources_empty_n xor ap_const_logic_1) and Block_entry_split_split_split_proc1_U0_ap_idle);
-    ap_ready <= mdl_4_U0_ap_ready;
+    ap_idle <= (mdl_4_default_mdl_traits_U0_ap_idle and (numberSources_empty_n xor ap_const_logic_1) and Block_entry_split_split_split_proc1_U0_ap_idle);
+    ap_ready <= mdl_4_default_mdl_traits_U0_ap_ready;
 
     ap_rst_int_assign_proc : process(ap_rst_n, ap_rst_sw)
     begin
@@ -263,7 +263,7 @@ begin
     end process;
 
     ap_rst_n_inv <= ap_rst_int;
-    mdl_4_U0_ap_continue <= numberSources_full_n;
-    mdl_4_U0_ap_start <= ap_start;
-    vectorEigvalsStrm_read <= mdl_4_U0_vectorEigvalsStrm_read;
+    mdl_4_default_mdl_traits_U0_ap_continue <= numberSources_full_n;
+    mdl_4_default_mdl_traits_U0_ap_start <= ap_start;
+    vectorEigvalsStrm_read <= mdl_4_default_mdl_traits_U0_vectorEigvalsStrm_read;
 end behav;

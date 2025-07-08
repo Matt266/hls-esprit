@@ -18,9 +18,9 @@ int test_mdl (void){
 
     float tol = 1e-6;
     int estimate_3, estimate_2, estimate_1;
-    mdl<N>(tol, numberSnapshots, vectorEigvals3Strm, estimate_3);
-    mdl<N>(tol, numberSnapshots, vectorEigvals2Strm, estimate_2);
-    mdl<N>(tol, numberSnapshots, vectorEigvals1Strm, estimate_1);
+    mdl<N>(numberSnapshots, vectorEigvals3Strm, estimate_3);
+    mdl<N>(numberSnapshots, vectorEigvals2Strm, estimate_2);
+    mdl<N>(numberSnapshots, vectorEigvals1Strm, estimate_1);
 
     if(estimate_3 != mdl_3_sources){
         printf("Wrong MDL Estimate for 3 sources. Got: '%d'\n", estimate_3);
