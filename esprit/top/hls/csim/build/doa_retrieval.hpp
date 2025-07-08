@@ -3,7 +3,6 @@
 
 #include "hls_stream.h"
 #include "hls_x_complex.h"
-#include <cmath>
 #include <hls_math.h>
 
 template<int N>

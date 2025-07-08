@@ -8,7 +8,7 @@
 int test_doa_retrieval (float tol){
     hls::stream<hls::x_complex<float>> vectorPhasorsStrm;
     hls::stream<float> vectorDoAsStrm;
-    float DoAs[N][1];
+    float DoAs[N];
 
     for(int r = 0; r < N; r++){
             vectorPhasorsStrm.write(hls::x_complex<float>(phasors_real[r], phasors_imag[r]));
@@ -17,7 +17,7 @@ int test_doa_retrieval (float tol){
     retrieve_doas<N>(Delta, frequency, c0, vectorPhasorsStrm, vectorDoAsStrm);
 
     for(int r = 0; r < N; r++){
-        DoAs[r][0] = vectorDoAsStrm.read();
+        DoAs[r] = vectorDoAsStrm.read();
     }
 
     //printf("DoA Retrieval Debug Start\n");
@@ -28,7 +28,7 @@ int test_doa_retrieval (float tol){
     //printf("DoA Retrieval Debug End\n");
 
     for(int r = 0; r < N; r++){
-        if (abs(DoAs[r][0] - angles_est[r]) > tol){
+        if (abs(DoAs[r] - angles_est[r]) > tol){
             return 1;
         }
     }

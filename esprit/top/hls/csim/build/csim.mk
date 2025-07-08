@@ -23,7 +23,7 @@ __USE_VCXX_CLANG__ = 1
 
 ObjDir = obj
 
-HLS_SOURCES = ../../../../test_doa_retrieval.cpp ../../../../test_ls.cpp ../../../../test_covariance.cpp ../../../../test_evd.cpp ../../../../main.cpp ../../../../top.cpp
+HLS_SOURCES = ../../../../test_mdl.cpp ../../../../test_doa_retrieval.cpp ../../../../test_ls.cpp ../../../../test_covariance.cpp ../../../../test_evd.cpp ../../../../main.cpp ../../../../top.cpp
 
 override TARGET := csim.exe
 
@@ -83,6 +83,12 @@ include ./Makefile.rules
 all: $(TARGET)
 
 
+
+$(ObjDir)/test_mdl.o: ../../../../test_mdl.cpp $(ObjDir)/.dir
+	$(Echo) "   Compiling ../../../../test_mdl.cpp in $(BuildMode) mode" $(AVE_DIR_DLOG)
+	$(Verb)  $(CXX) -std=gnu++14 ${CCFLAG} -c -MMD -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw -Wno-unknown-pragmas -Wno-unknown-pragmas  $(IFLAG) $(DFLAG) $< -o $@ ; \
+
+-include $(ObjDir)/test_mdl.d
 
 $(ObjDir)/test_doa_retrieval.o: ../../../../test_doa_retrieval.cpp $(ObjDir)/.dir
 	$(Echo) "   Compiling ../../../../test_doa_retrieval.cpp in $(BuildMode) mode" $(AVE_DIR_DLOG)

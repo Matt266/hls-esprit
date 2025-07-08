@@ -9,17 +9,19 @@
 <ENTRY>
 {
  "type": "ET_CmdStep",
- "dateTimestamp": "07/07/25 13:57:58",
- "timestampMillis": "3837789307",
+ "dateTimestamp": "07/08/25 10:18:05",
+ "timestampMillis": "3910996514",
  "buildStep": {
-  "cmdId": "e711e8a0-a8c4-4aaf-8938-f2ebd340f8a9",
+  "cmdId": "84294eba-e615-46ed-a032-26317df7aabc",
   "name": "vitis-run",
   "logFile": "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\logs\\top.steps.log",
-  "commandLine": "C:/Xilinx/Vitis/2024.1/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\hls_config.cfg --work_dir top ",
+  "commandLine": "C:/Xilinx/Vitis/2024.1/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls-debug.cfg --config C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\hls_config.cfg --work_dir top ",
   "args": [
    "--mode",
    "hls",
    "--csim",
+   "--config",
+   "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls-debug.cfg",
    "--config",
    "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\hls_config.cfg",
    "--work_dir",
@@ -33,10 +35,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "07/07/25 13:57:58",
- "timestampMillis": "3837789308",
+ "dateTimestamp": "07/08/25 10:18:05",
+ "timestampMillis": "3910996515",
  "status": {
-  "cmdId": "e711e8a0-a8c4-4aaf-8938-f2ebd340f8a9",
+  "cmdId": "84294eba-e615-46ed-a032-26317df7aabc",
   "state": "CS_RUNNING"
  }
 }
@@ -44,8 +46,8 @@
 <ENTRY>
 {
  "type": "ET_FlowMetaData",
- "dateTimestamp": "07/07/25 13:58:09",
- "timestampMillis": "3837800238",
+ "dateTimestamp": "07/08/25 10:18:13",
+ "timestampMillis": "3911003719",
  "buildSummary": {
   "hardwarePlatform": "",
   "hardwareDsa": "",
@@ -69,7 +71,8 @@
      "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top.cpp",
      "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top.hpp",
      "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\least_squares.hpp",
-     "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\doa_retrieval.hpp"
+     "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\doa_retrieval.hpp",
+     "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\mdl.hpp"
     ],
     "psSources": [],
     "cuNames": [],
@@ -85,10 +88,10 @@
 <ENTRY>
 {
  "type": "ET_SubCmdStep",
- "dateTimestamp": "07/07/25 13:58:09",
- "timestampMillis": "3837800243",
+ "dateTimestamp": "07/08/25 10:18:13",
+ "timestampMillis": "3911003723",
  "buildStep": {
-  "cmdId": "a633fa6e-bd0a-4b67-bbf8-fe9ae2dbf81b",
+  "cmdId": "ae8db0f4-b4f3-42dc-91f4-cdd76c02414a",
   "name": "csim_design",
   "logFile": "C:/Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\top\\hls\\hls.log",
   "commandLine": "csim_design",
@@ -101,10 +104,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "07/07/25 13:58:09",
- "timestampMillis": "3837800245",
+ "dateTimestamp": "07/08/25 10:18:13",
+ "timestampMillis": "3911003724",
  "status": {
-  "cmdId": "a633fa6e-bd0a-4b67-bbf8-fe9ae2dbf81b",
+  "cmdId": "ae8db0f4-b4f3-42dc-91f4-cdd76c02414a",
   "state": "CS_RUNNING"
  }
 }
@@ -112,10 +115,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "07/07/25 13:59:06",
- "timestampMillis": "3837857483",
+ "dateTimestamp": "07/08/25 10:18:51",
+ "timestampMillis": "3911041843",
  "status": {
-  "cmdId": "a633fa6e-bd0a-4b67-bbf8-fe9ae2dbf81b",
+  "cmdId": "ae8db0f4-b4f3-42dc-91f4-cdd76c02414a",
   "state": "CS_PASSED"
  }
 }
@@ -123,10 +126,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "07/07/25 13:59:07",
- "timestampMillis": "3837857731",
+ "dateTimestamp": "07/08/25 10:18:51",
+ "timestampMillis": "3911041999",
  "status": {
-  "cmdId": "e711e8a0-a8c4-4aaf-8938-f2ebd340f8a9",
+  "cmdId": "84294eba-e615-46ed-a032-26317df7aabc",
   "state": "CS_PASSED"
  }
 }
@@ -134,8 +137,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "07/07/25 13:59:07",
- "timestampMillis": "3837857732",
+ "dateTimestamp": "07/08/25 10:18:51",
+ "timestampMillis": "3911042000",
  "report": {
   "path": "",
   "name": "",
@@ -148,8 +151,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "07/07/25 13:59:07",
- "timestampMillis": "3837857732",
+ "dateTimestamp": "07/08/25 10:18:51",
+ "timestampMillis": "3911042000",
  "report": {
   "path": "",
   "name": "",

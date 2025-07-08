@@ -353,6 +353,7 @@ raw"#ifndef __TEST_MDL_DATA_HPP__
 #define __TEST_MDL_DATA_HPP__
 
 constexpr int N = {:d};
+constexpr int numberSnapshots = {:d};
 
 constexpr float eigvals_3_sources_real[N] = {:s};
 constexpr float eigvals_3_sources_imag[N] = {:s};
@@ -371,6 +372,7 @@ constexpr int mdl_1_sources = {:d};
 #endif //__TEST_MDL_DATA_HPP__"
 
 content = format(fmt,
+    length(pa),
     N,
     wrap_long_line(format_cpp_array(real.(λ_3_sources))),
     wrap_long_line(format_cpp_array(imag.(λ_3_sources))),

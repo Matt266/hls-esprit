@@ -1,7 +1,7 @@
 obj/main.o: ../../../../main.cpp ../../../../test_covariance.hpp \
   ../../../../test_evd.hpp ../../../../test_ls.hpp \
-  ../../../../test_doa_retrieval.hpp ../../../../top.hpp \
-  C:/Xilinx/Vitis_HLS/2024.1/include/hls_stream.h \
+  ../../../../test_doa_retrieval.hpp ../../../../test_mdl.hpp \
+  ../../../../top.hpp C:/Xilinx/Vitis_HLS/2024.1/include/hls_stream.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h \

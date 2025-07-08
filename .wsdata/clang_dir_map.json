@@ -1,7 +1,9 @@
 {
   "workspaceRoot": "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit",
   "mapping": {
+    "esprit\\mdl.hpp": "esprit",
     "esprit\\test_covariance_data.hpp": "esprit",
+    "esprit\\test_mdl.cpp": "esprit",
     "esprit\\doa_retrieval.hpp": "esprit",
     "esprit\\test_covariance.cpp": "esprit",
     "esprit\\test_doa_retrieval_data.hpp": "esprit",
@@ -17,6 +19,8 @@
     "esprit\\test_doa_retrieval.cpp": "esprit",
     "esprit\\top.hpp": "esprit",
     "esprit\\test_doa_retrieval.hpp": "esprit",
+    "esprit\\test_mdl.hpp": "esprit",
+    "esprit\\test_mdl_data.hpp": "esprit",
     "esprit\\top.cpp": "esprit",
     "esprit\\test_evd_data.hpp": "esprit",
     "esprit\\test_ls_data.hpp": "esprit"
