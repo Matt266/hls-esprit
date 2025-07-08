@@ -1,5 +1,6 @@
 using BeamLib
 using LinearAlgebra
+using StatsBase
 using JSON
 using Format
 
@@ -98,7 +99,6 @@ content = format(fmt,
 open(joinpath(@__DIR__,"test_covariance_data.hpp"), "w") do file
     write(file, content)
 end
-
 end
 
 if "--evd" in ARGS || "--all" in ARGS
@@ -150,7 +150,6 @@ content = format(fmt,
 open(joinpath(@__DIR__,"test_evd_data.hpp"), "w") do file
     write(file, content)
 end
-
 end
 
 if  "--ls" in ARGS || "--all" in ARGS
@@ -208,7 +207,6 @@ content = format(fmt,
 open(joinpath(@__DIR__,"test_ls_data.hpp"), "w") do file
     write(file, content)
 end
-
 end
 
 if  "--doa" in ARGS || "--all" in ARGS
@@ -273,5 +271,119 @@ content = format(fmt,
 open(joinpath(@__DIR__,"test_doa_retrieval_data.hpp"), "w") do file
     write(file, content)
 end
+end
 
+if  "--mdl" in ARGS || "--all" in ARGS
+#########################################################
+#   Generate Test Data for Minimum Description Length   #
+#########################################################
+function internal_mdl(λ, K)
+    # mdl with sorted eigenvalues and snapshotsize as input
+    # (--> formula: Van Trees)
+    N = size(λ, 1)
+    λ = real(λ)
+    λ = max.(λ, 1e-6)
+
+    mdl = zeros(N)
+
+    for d in 0:N-1
+        λ_n = λ[d+1:end]
+        L = ((N-d)K)*log(mean(λ_n)/StatsBase.geomean(λ_n))
+        mdl[d+1] = L + 0.5*(d*(2N-d)+1)log(K)
+    end
+    
+    return (0:N-1)[argmin(mdl)]
+end
+
+function snr2σ²(SNR) 
+    return 10^-(SNR/10)
+end
+
+function qr_eigvals(A; iters = 180)
+# 180 as default to match HLS code 
+    U = I(size(A,1))
+    for _ in 1:iters
+        Q, R = qr(A)
+        A = R*Q
+        U = U*Q
+    end
+    return diag(A)
+end
+
+pa = IsotropicArray([0 0 0 0; -6e-2 -2e-2 2e-2 6e-2])
+Δ = mean(pa.r[:,2:4], dims=2)-mean(pa.r[:,1:3], dims=2)
+f = 3.75e9
+N = Int(500)
+SNR = 10 #dB
+
+# 3 sources
+A = steer(pa, f, deg2rad.([-20 -35 5]))
+P = [1.0 0.5 0.7
+     0.5 1.0 0.5
+     0.7 0.5 1.0]
+s = unconditional_signals(P, N)
+n = sqrt(snr2σ²(SNR)/2)*(randn(length(pa), N) + 1im*randn(length(pa), N))
+X = A*s+n
+Rxx = X*X'/N
+λ_3_sources = qr_eigvals(Rxx)
+mdl_3_sources = internal_mdl(λ_3_sources, N)
+
+# 2 sources
+A = steer(pa, f, deg2rad.([-20 -35]))
+P = [1.0 0.3; 0.3 1.0]
+s = unconditional_signals(P, N)
+n = sqrt(snr2σ²(SNR)/2)*(randn(length(pa), N) + 1im*randn(length(pa), N))
+X = A*s+n
+Rxx = X*X'/N
+λ_2_sources = qr_eigvals(Rxx)
+mdl_2_sources = internal_mdl(λ_2_sources, N)
+
+# 1 sources
+A = steer(pa, f, deg2rad.(-20))
+P = I(1)
+s = unconditional_signals(P, N)
+n = sqrt(snr2σ²(SNR)/2)*(randn(length(pa), N) + 1im*randn(length(pa), N))
+X = A*s+n
+Rxx = X*X'/N
+λ_1_sources = qr_eigvals(Rxx)
+mdl_1_sources = internal_mdl(λ_1_sources, N)
+
+fmt = 
+raw"#ifndef __TEST_MDL_DATA_HPP__
+#define __TEST_MDL_DATA_HPP__
+
+constexpr int N = {:d};
+
+constexpr float eigvals_3_sources_real[N] = {:s};
+constexpr float eigvals_3_sources_imag[N] = {:s};
+
+constexpr float eigvals_2_sources_real[N] = {:s};
+constexpr float eigvals_2_sources_imag[N] = {:s};
+
+constexpr float eigvals_1_sources_real[N] = {:s};
+constexpr float eigvals_1_sources_imag[N] = {:s};
+
+// compare to result of mdl - not true value
+constexpr int mdl_3_sources = {:d};
+constexpr int mdl_2_sources = {:d};
+constexpr int mdl_1_sources = {:d};
+
+#endif //__TEST_MDL_DATA_HPP__"
+
+content = format(fmt,
+    N,
+    wrap_long_line(format_cpp_array(real.(λ_3_sources))),
+    wrap_long_line(format_cpp_array(imag.(λ_3_sources))),
+    wrap_long_line(format_cpp_array(real.(λ_2_sources))),
+    wrap_long_line(format_cpp_array(imag.(λ_2_sources))),
+    wrap_long_line(format_cpp_array(real.(λ_1_sources))),
+    wrap_long_line(format_cpp_array(imag.(λ_1_sources))),
+    mdl_3_sources,
+    mdl_2_sources,
+    mdl_1_sources,
+)
+
+open(joinpath(@__DIR__,"test_mdl_data.hpp"), "w") do file
+    write(file, content)
+end
 end
