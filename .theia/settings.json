@@ -1,0 +1,12 @@
+{
+    "clangd.fallbackFlags": [
+        "-IC:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\solver_L1_include_hw",
+        "-IC:\\Users\\matt\\.Xilinx\\Vitis\\2024.1\\vitis_libraries\\solver\\L1\\include",
+        "-IC:\\Users\\matt\\.Xilinx\\Vitis\\2024.1\\vitis_libraries\\solver\\L1\\include\\hw",
+        "-IC:\\Xilinx\\Vitis_HLS\\2024.1\\include",
+        "-IC:\\Xilinx\\Vitis_HLS\\2024.1\\include\\etc",
+        "-IC:\\Xilinx\\Vitis_HLS\\2024.1\\include\\ap_sysc",
+        "-IC:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\auto_cc\\include",
+        "-IC:\\Xilinx\\Vitis_HLS\\2024.1\\win64\\tools\\systemc\\include"
+    ]
+}
