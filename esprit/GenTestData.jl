@@ -466,8 +466,8 @@ c0 = 299792458.0
 N = Int(500)
 SNR = 10 #dB
 
-vec_iters = 80
-val_iters = 100
+vec_iters = 180
+val_iters = 180
 loading_val = 1e-9
 clipping_tol = 1e-9
 
