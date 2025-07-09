@@ -16,7 +16,7 @@ int main () {
     printf("Covariance Return Value: %d\n", ret);
     if (ret != 0) return ret+10;
 
-    ret = test_evd(eigvec_iters, 1e-4);
+    ret = test_evd(1e-4);
     printf("EVD Return Value: %d\n", ret);
     if (ret != 0) return ret+20;
 

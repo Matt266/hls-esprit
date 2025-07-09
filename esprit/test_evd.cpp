@@ -3,7 +3,7 @@
 #include <hls_math.h>
 #include <utils/std_complex_utils.h>
 
-int test_eigvals (int iters, float tol) {
+int test_eigvals (float tol) {
     
     hls::stream<hls::x_complex<float>> matrixAStrm;
     hls::stream<hls::x_complex<float>> vectorEigvalsStrm;
@@ -14,7 +14,7 @@ int test_eigvals (int iters, float tol) {
         }
     }
 
-    qr_iteration<N>(iters, matrixAStrm, vectorEigvalsStrm);
+    qr_iteration<N>(matrixAStrm, vectorEigvalsStrm);
 
     for(int r = 0; r < N; r++){
         hls::x_complex<float> eigval = vectorEigvalsStrm.read();
@@ -38,7 +38,7 @@ int test_eigvals (int iters, float tol) {
 
 //#include "utils/x_matrix_utils.hpp"
 
-int test_eigvecs (int iters, float tol) {
+int test_eigvecs (float tol) {
     hls::x_complex<float> matrixA[N][N];
     hls::x_complex<float> matrixEigvecs[N][N];
     hls::x_complex<float> vectorEigvals[N];
@@ -56,7 +56,7 @@ int test_eigvecs (int iters, float tol) {
         }
     }
 
-    qr_iteration<N>(iters, matrixAStrm, vectorEigvalsStrm, matrixEigvecsStrm);
+    qr_iteration<N>(matrixAStrm, vectorEigvalsStrm, matrixEigvecsStrm);
 
     // validate eigvals
     for(int r = 0; r < N; r++){
@@ -122,14 +122,14 @@ int test_eigvecs (int iters, float tol) {
     return 0;
 }
 
-int test_evd (int iters, float tol) {
+int test_evd (float tol) {
     int ret=0;
  
-    ret = test_eigvals(iters, tol);
+    ret = test_eigvals(tol);
 
     if (ret != 0) return ret;
 
-    ret = test_eigvecs(iters, tol);
+    ret = test_eigvecs(tol);
 
     if (ret != 0) return ret+4;
 

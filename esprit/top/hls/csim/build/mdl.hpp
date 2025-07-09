@@ -3,7 +3,6 @@
 
 #include "hls_stream.h"
 #include "hls_x_complex.h"
-#include <cmath>
 #include <hls_math.h>
 
 inline float arithmetic_mean(int N, float array[N]){
