@@ -1,0 +1,897 @@
+INFO: [vitis-run 60-1548] Creating build summary session with primary output C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top\top.hlsrun_csim_summary, at 07/09/25 19:14:47
+INFO: [vitis-run 82-31] Launching vitis_hls: vitis_hls -nolog -run csim -work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top -config C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg -cmdlineconfig C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/config.cmdline
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2024.1 (64-bit)
+  **** SW Build 5069499 on May 21 2024
+  **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+  **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+  **** Start of session at: Wed Jul  9 19:14:50 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source C:/Xilinx/Vitis_HLS/2024.1/scripts/vitis_hls/hls.tcl -notrace
+INFO: [HLS 200-10] For user 'matt' on host 'laptop-matt' (Windows NT_amd64 version 10.0) on Wed Jul 09 19:14:52 +0200 2025
+INFO: [HLS 200-10] In directory 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit'
+INFO: [HLS 200-2005] Using work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'syn.file=welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=qr_iteration.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=least_squares.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/least_squares.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(22)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/doa_retrieval.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(23)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit_utils.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(24)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(25)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(16)
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(31)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(32)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=main.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(33)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(34)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(35)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(36)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(37)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(38)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(39)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(40)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(41)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(42)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(43)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(44)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(45)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(46)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(47)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(48)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(49)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15)
+INFO: [HLS 200-1465] Applying ini 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7)
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'part=xczu48dr-ffvg1517-2-e' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xczu48dr-ffvg1517-2-e'
+INFO: [HLS 200-1465] Applying ini 'clock=25MHz' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(8)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 40ns.
+INFO: [HLS 200-1465] Applying ini 'cosim.rtl=vhdl' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(14)
+INFO: [HLS 200-1465] Applying ini 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(12)
+INFO: [HLS 200-1465] Applying ini 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13)
+INFO: [HLS 200-1465] Applying ini 'package.ip.description=ESPRIT DoA Estimator for Fixed-size ULAs' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(26)
+INFO: [HLS 200-1465] Applying ini 'package.ip.display_name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(27)
+INFO: [HLS 200-1465] Applying ini 'package.ip.library=othr' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(28)
+INFO: [HLS 200-1465] Applying ini 'package.ip.name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(29)
+INFO: [HLS 200-1465] Applying ini 'package.ip.version=1.0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(30)
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5)
+INFO: [HLS 200-1465] Applying ini 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11)
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_auto_restart_counter=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(9)
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_sw_reset=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(10)
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+   Compiling ../../../../test_esprit.cpp in debug mode
+   Compiling ../../../../test_mdl.cpp in debug mode
+   Compiling ../../../../test_doa_retrieval.cpp in debug mode
+   Compiling ../../../../test_ls.cpp in debug mode
+   Compiling ../../../../test_covariance.cpp in debug mode
+   Compiling ../../../../test_evd.cpp in debug mode
+   Compiling ../../../../main.cpp in debug mode
+   Compiling ../../../../top.cpp in debug mode
+   Generating csim.exe
+In file included from ../../../../test_esprit.cpp:2:
+In file included from ../../../../esprit.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../test_mdl.cpp:2:
+In file included from ../../../../mdl.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../test_doa_retrieval.cpp:2:
+In file included from ../../../../doa_retrieval.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../test_ls.cpp:2:
+In file included from ../../../../least_squares.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../test_covariance.cpp:2:
+In file included from ../../../../welford_covariance.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../test_evd.cpp:2:
+In file included from ../../../../qr_iteration.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../main.cpp:8:
+In file included from ../../../../top.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../top.cpp:1:
+In file included from ../../../../top.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+Running Test Cases...
+ESPRIT Debug Test 3
+
+Debug QR Iteration iter='0'
+ar:     0.654772 | ai:   5.4593e-10 | br:     0.395415 | bi:     0.718495 | mag:      1.04943
+ar:     0.253315 | ai:     0.502013 | br:    0.0622327 | bi:     0.108703 | mag:     0.576086
+ar:     0.677752 | ai:  3.24583e-09 | br:      0.52455 | bi:    0.0292046 | mag:     0.857527
+ar:      1.04943 | ai:            0 | br:     0.576086 | bi:            0 | mag:      1.19716
+ar:     0.857527 | ai:            0 | br:    0.0219994 | bi:     0.661106 | mag:        1.083
+ar:     0.105093 | ai:     0.142709 | br:     0.139633 | bi:    0.0685319 | mag:     0.235805
+ar:            0 | ai:            0 | br:     0.204715 | bi:  1.11759e-08 | mag:     0.204715
+
+Debug QR Iteration iter='1'
+ar:      3.84042 | ai:  2.98023e-08 | br:     0.464676 | bi:      1.35634 | mag:      4.09932
+ar:    0.0736109 | ai:    0.0991402 | br:    0.0106418 | bi:    0.0185883 | mag:     0.125324
+ar:     0.793004 | ai:  3.37172e-08 | br:    0.0897762 | bi:   0.00499834 | mag:     0.798085
+ar:      4.09932 | ai:            0 | br:     0.125324 | bi:            0 | mag:      4.10123
+ar:     0.798085 | ai:            0 | br:    0.0599333 | bi:     0.180419 | mag:     0.820416
+ar:    0.0841363 | ai:     0.106349 | br:    0.0249388 | bi:    0.0052482 | mag:      0.13798
+ar:            0 | ai:            0 | br:     0.134809 | bi:  1.49012e-08 | mag:     0.134809
+
+Debug QR Iteration iter='2'
+ar:      4.48682 | ai:  3.44589e-08 | br:    0.0908215 | bi:     0.277993 | mag:      4.49634
+ar:   0.00286458 | ai:   0.00345087 | br:  0.000349801 | bi:  0.000611004 | mag:   0.00453982
+ar:     0.785709 | ai:  1.60098e-08 | br:    0.0137007 | bi:  0.000762796 | mag:     0.785829
+ar:      4.49634 | ai:            0 | br:   0.00453982 | bi:            0 | mag:      4.49634
+ar:     0.785829 | ai:            0 | br:    0.0178262 | bi:     0.036632 | mag:     0.786884
+ar:    0.0976771 | ai:     0.113233 | br:    0.0187354 | bi:   0.00364213 | mag:     0.150754
+ar:            0 | ai:            0 | br:      0.11734 | bi:  1.39698e-09 | mag:      0.11734
+
+Debug QR Iteration iter='3'
+ar:      4.50922 | ai:  3.57056e-08 | br:    0.0158723 | bi:     0.048695 | mag:      4.50951
+ar:  0.000105394 | ai:  0.000118805 | br:  9.12865e-06 | bi:  1.59452e-05 | mag:  0.000159875
+ar:      0.78626 | ai:  1.32423e-08 | br:   0.00194512 | bi:  0.000108296 | mag:     0.786262
+ar:      4.50951 | ai:            0 | br:  0.000159875 | bi:            0 | mag:      4.50951
+ar:     0.786262 | ai:            0 | br:   0.00440661 | bi:   0.00782936 | mag:     0.786313
+ar:     0.108915 | ai:      0.12046 | br:    0.0137619 | bi:   0.00267439 | mag:     0.163002
+ar:            0 | ai:            0 | br:     0.108285 | bi:   9.0804e-09 | mag:     0.108285
+
+Debug QR Iteration iter='4'
+ar:       4.5099 | ai:   3.5935e-08 | br:   0.00276742 | bi:   0.00849118 | mag:      4.50991
+ar:  3.98388e-06 | ai:  4.35245e-06 | br:  2.19202e-07 | bi:  3.82885e-07 | mag:  5.91691e-06
+ar:     0.786321 | ai:  1.27894e-08 | br:  0.000261619 | bi:  1.45657e-05 | mag:     0.786321
+ar:      4.50991 | ai:            0 | br:  5.91691e-06 | bi:            0 | mag:      4.50991
+ar:     0.786321 | ai:            0 | br:   0.00101297 | bi:   0.00170518 | mag:     0.786323
+ar:     0.114487 | ai:     0.124125 | br:   0.00892539 | bi:   0.00173459 | mag:     0.169107
+ar:            0 | ai:            0 | br:     0.104365 | bi:  8.14907e-10 | mag:     0.104365
+
+Debug QR Iteration iter='5'
+ar:      4.50992 | ai:   3.5977e-08 | br:   0.00048251 | bi:   0.00148048 | mag:      4.50992
+ar:  1.52061e-07 | ai:  1.64096e-07 | br:  5.07263e-09 | bi:  8.86047e-09 | mag:  2.23951e-07
+ar:     0.786325 | ai:  1.27117e-08 | br:  3.43999e-05 | bi:  1.91523e-06 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  2.23951e-07 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  0.000226368 | bi:  0.000373782 | mag:     0.786325
+ar:     0.116718 | ai:     0.125602 | br:   0.00545693 | bi:   0.00106053 | mag:     0.171552
+ar:            0 | ai:            0 | br:     0.102877 | bi:  1.74623e-10 | mag:     0.102877
+
+Debug QR Iteration iter='6'
+ar:      4.50992 | ai:  3.59845e-08 | br:  8.41278e-05 | bi:  0.000258128 | mag:      4.50992
+ar:  5.82194e-09 | ai:  6.25457e-09 | br:  1.15713e-10 | bi:  2.02119e-10 | mag:  8.54803e-09
+ar:     0.786325 | ai:  1.26977e-08 | br:  4.48527e-06 | bi:  2.49719e-07 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  8.54803e-09 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  5.00668e-05 | bi:  8.21127e-05 | mag:     0.786325
+ar:     0.117537 | ai:     0.126145 | br:   0.00326126 | bi:  0.000633809 | mag:     0.172448
+ar:            0 | ai:            0 | br:     0.102342 | bi:  2.80852e-09 | mag:     0.102342
+
+Debug QR Iteration iter='7'
+ar:      4.50992 | ai:  3.59858e-08 | br:  1.46681e-05 | bi:  4.50057e-05 | mag:      4.50992
+ar:   2.2313e-10 | ai:   2.3933e-10 | br:  2.62585e-12 | bi:  4.58663e-12 | mag:  3.27252e-10
+ar:     0.786325 | ai:  1.26951e-08 | br:  2.09327e-07 | bi:   7.4803e-07 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  3.27252e-10 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  2.07195e-05 | bi:   4.2475e-06 | mag:     0.786325
+ar:     0.172722 | ai:  1.44221e-08 | br:  0.000767544 | bi:   0.00382273 | mag:     0.172766
+ar:            0 | ai:            0 | br:     0.102154 | bi:   4.4559e-09 | mag:     0.102154
+
+Debug QR Iteration iter='8'
+ar:      4.50992 | ai:  3.59861e-08 | br:  2.55744e-06 | bi:  7.84695e-06 | mag:      4.50992
+ar:  1.25364e-11 | ai:            0 | br:            0 | bi:            0 | mag:  1.25364e-11
+ar:     0.786325 | ai:  1.26945e-08 | br:  2.71944e-08 | bi:   9.7179e-08 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  1.25364e-11 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  4.55848e-06 | bi:  9.32776e-07 | mag:     0.786325
+ar:     0.172862 | ai:  1.62012e-08 | br:  0.000453837 | bi:   0.00226032 | mag:     0.172878
+ar:            0 | ai:            0 | br:     0.102088 | bi:  4.45203e-09 | mag:     0.102088
+
+Debug QR Iteration iter='9'
+ar:      4.50992 | ai:  3.59861e-08 | br:  4.45901e-07 | bi:  1.36815e-06 | mag:      4.50992
+ar:  4.80554e-13 | ai:            0 | br:            0 | bi:            0 | mag:  4.80554e-13
+ar:     0.786325 | ai:  1.26944e-08 | br:  3.53063e-09 | bi:  1.26167e-08 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  4.80554e-13 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  1.00267e-06 | bi:  2.05041e-07 | mag:     0.786325
+ar:     0.172911 | ai:  1.72435e-08 | br:  0.000268001 | bi:   0.00133477 | mag:     0.172917
+ar:            0 | ai:            0 | br:     0.102065 | bi:  4.45063e-09 | mag:     0.102065
+
+Debug QR Iteration iter='10'
+ar:      4.50992 | ai:  3.59861e-08 | br:  7.77449e-08 | bi:  2.38543e-07 | mag:      4.50992
+ar:  1.84251e-14 | ai:            0 | br:            0 | bi:            0 | mag:  1.84251e-14
+ar:     0.786325 | ai:  1.26944e-08 | br:  4.58277e-10 | bi:  1.63765e-09 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  1.84251e-14 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  2.20529e-07 | bi:  4.50867e-08 | mag:     0.786325
+ar:     0.172928 | ai:  1.78556e-08 | br:  0.000158189 | bi:  0.000787857 | mag:      0.17293
+ar:            0 | ai:            0 | br:     0.102057 | bi:  4.45031e-09 | mag:     0.102057
+
+Debug QR Iteration iter='11'
+ar:      4.50992 | ai:  3.59861e-08 | br:  1.35552e-08 | bi:   4.1591e-08 | mag:      4.50992
+ar:  7.06499e-16 | ai:            0 | br:            0 | bi:            0 | mag:  7.06499e-16
+ar:     0.786325 | ai:  1.26944e-08 | br:  5.94799e-11 | bi:  2.12551e-10 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  7.06499e-16 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  4.85019e-08 | bi:  9.91535e-09 | mag:     0.786325
+ar:     0.172934 | ai:  1.82153e-08 | br:  9.33578e-05 | bi:  0.000464965 | mag:     0.172935
+ar:            0 | ai:            0 | br:     0.102054 | bi:  4.45011e-09 | mag:     0.102054
+
+Debug QR Iteration iter='12'
+ar:      4.50992 | ai:  3.59861e-08 | br:   2.3634e-09 | bi:  7.25158e-09 | mag:      4.50992
+ar:   2.7091e-17 | ai:            0 | br:            0 | bi:            0 | mag:   2.7091e-17
+ar:     0.786325 | ai:  1.26944e-08 | br:  7.71969e-12 | bi:  2.75863e-11 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:   2.7091e-17 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  1.06671e-08 | bi:  2.18065e-09 | mag:     0.786325
+ar:     0.172936 | ai:  1.84271e-08 | br:  5.50934e-05 | bi:  0.000274391 | mag:     0.172936
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45005e-09 | mag:     0.102053
+
+Debug QR Iteration iter='13'
+ar:      4.50992 | ai:  3.59861e-08 | br:   4.1207e-10 | bi:  1.26435e-09 | mag:      4.50992
+ar:  1.03883e-18 | ai:            0 | br:            0 | bi:            0 | mag:  1.03883e-18
+ar:     0.786325 | ai:  1.26944e-08 | br:   1.0019e-12 | bi:  3.58029e-12 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  1.03883e-18 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  2.34604e-09 | bi:  4.79588e-10 | mag:     0.786325
+ar:     0.172937 | ai:  1.85519e-08 | br:  3.25118e-05 | bi:  0.000161924 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45003e-09 | mag:     0.102053
+
+Debug QR Iteration iter='14'
+ar:      4.50992 | ai:  3.59861e-08 | br:  7.18462e-11 | bi:  2.20444e-10 | mag:      4.50992
+ar:  3.98347e-20 | ai:            0 | br:            0 | bi:            0 | mag:  3.98347e-20
+ar:     0.786325 | ai:  1.26944e-08 | br:  1.30032e-13 | bi:  4.64668e-13 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  3.98347e-20 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  5.15967e-10 | bi:  1.05476e-10 | mag:     0.786325
+ar:     0.172937 | ai:  1.86255e-08 | br:  1.91858e-05 | bi:  9.55541e-05 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45003e-09 | mag:     0.102053
+
+Debug QR Iteration iter='15'
+ar:      4.50992 | ai:  3.59861e-08 | br:  1.25267e-11 | bi:  3.84354e-11 | mag:      4.50992
+ar:   1.5275e-21 | ai:            0 | br:            0 | bi:            0 | mag:   1.5275e-21
+ar:     0.786325 | ai:  1.26944e-08 | br:  1.68762e-14 | bi:  6.03069e-14 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:   1.5275e-21 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  1.13477e-10 | bi:  2.31975e-11 | mag:     0.786325
+ar:     0.172937 | ai:   1.8669e-08 | br:  1.13218e-05 | bi:   5.6388e-05 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45003e-09 | mag:     0.102053
+
+Debug QR Iteration iter='16'
+ar:      4.50992 | ai:  3.59861e-08 | br:  2.18409e-12 | bi:  6.70139e-12 | mag:      4.50992
+ar:  5.85734e-23 | ai:            0 | br:            0 | bi:            0 | mag:  5.85734e-23
+ar:     0.786325 | ai:  1.26944e-08 | br:  2.19027e-15 | bi:  7.82691e-15 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  5.85734e-23 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  2.49572e-11 | bi:  5.10185e-12 | mag:     0.786325
+ar:     0.172937 | ai:  1.86946e-08 | br:  6.68118e-06 | bi:  3.32754e-05 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45003e-09 | mag:     0.102053
+
+Debug QR Iteration iter='17'
+ar:      4.50992 | ai:  3.59861e-08 | br:  3.80805e-13 | bi:  1.16842e-12 | mag:      4.50992
+ar:  2.24605e-24 | ai:            0 | br:            0 | bi:            0 | mag:  2.24605e-24
+ar:     0.786325 | ai:  1.26944e-08 | br:  2.84263e-16 | bi:  1.01581e-15 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  2.24605e-24 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  5.48887e-12 | bi:  1.12206e-12 | mag:     0.786325
+ar:     0.172937 | ai:  1.87097e-08 | br:  3.94267e-06 | bi:  1.96363e-05 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45003e-09 | mag:     0.102053
+
+Debug QR Iteration iter='18'
+ar:      4.50992 | ai:  3.59861e-08 | br:   6.6395e-14 | bi:  2.03719e-13 | mag:      4.50992
+ar:  8.61272e-26 | ai:            0 | br:            0 | bi:            0 | mag:  8.61272e-26
+ar:     0.786325 | ai:  1.26944e-08 | br:  3.68931e-17 | bi:  1.31837e-16 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  8.61272e-26 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  1.20717e-12 | bi:  2.46775e-13 | mag:     0.786325
+ar:     0.172937 | ai:  1.87186e-08 | br:  2.32663e-06 | bi:  1.15877e-05 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='19'
+ar:      4.50992 | ai:  3.59861e-08 | br:  1.15763e-14 | bi:  3.55192e-14 | mag:      4.50992
+ar:  3.30263e-27 | ai:            0 | br:            0 | bi:            0 | mag:  3.30263e-27
+ar:     0.786325 | ai:  1.26944e-08 | br:  4.78816e-18 | bi:  1.71104e-17 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  3.30263e-27 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  2.65495e-13 | bi:  5.42735e-14 | mag:     0.786325
+ar:     0.172937 | ai:  1.87239e-08 | br:  1.37298e-06 | bi:  6.83807e-06 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='20'
+ar:      4.50992 | ai:  3.59861e-08 | br:  2.01837e-15 | bi:  6.19294e-15 | mag:      4.50992
+ar:  1.26643e-28 | ai:            0 | br:            0 | bi:            0 | mag:  1.26643e-28
+ar:     0.786325 | ai:  1.26944e-08 | br:   6.2143e-19 | bi:  2.22067e-18 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  1.26643e-28 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  5.83906e-14 | bi:  1.19364e-14 | mag:     0.786325
+ar:     0.172937 | ai:   1.8727e-08 | br:  8.10216e-07 | bi:  4.03525e-06 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='21'
+ar:      4.50992 | ai:  3.59861e-08 | br:  3.51912e-16 | bi:  1.07977e-15 | mag:      4.50992
+ar:  4.85623e-30 | ai:            0 | br:            0 | bi:            0 | mag:  4.85623e-30
+ar:     0.786325 | ai:  1.26944e-08 | br:  8.06521e-20 | bi:   2.8821e-19 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  4.85623e-30 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  1.28419e-14 | bi:  2.62519e-15 | mag:     0.786325
+ar:     0.172937 | ai:  1.87288e-08 | br:  4.78121e-07 | bi:  2.38126e-06 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='22'
+ar:      4.50992 | ai:  3.59861e-08 | br:  6.13575e-17 | bi:  1.88262e-16 | mag:      4.50992
+ar:  1.86217e-31 | ai:            0 | br:            0 | bi:            0 | mag:  1.86217e-31
+ar:     0.786325 | ai:  1.26944e-08 | br:  1.04674e-20 | bi:  3.74052e-20 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  1.86217e-31 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  2.82434e-15 | bi:  5.77362e-16 | mag:     0.786325
+ar:     0.172937 | ai:  1.87299e-08 | br:  2.82146e-07 | bi:  1.40522e-06 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='23'
+ar:      4.50992 | ai:  3.59861e-08 | br:  1.06979e-17 | bi:  3.28243e-17 | mag:      4.50992
+ar:  7.14067e-33 | ai:            0 | br:            0 | bi:            0 | mag:  7.14067e-33
+ar:     0.786325 | ai:  1.26944e-08 | br:  1.35851e-21 | bi:  4.85463e-21 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  7.14067e-33 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:   6.2116e-16 | bi:   1.2698e-16 | mag:     0.786325
+ar:     0.172937 | ai:  1.87305e-08 | br:  1.66499e-07 | bi:  8.29242e-07 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='24'
+ar:      4.50992 | ai:  3.59861e-08 | br:  1.86523e-18 | bi:  5.72306e-18 | mag:      4.50992
+ar:  2.73816e-34 | ai:            0 | br:            0 | bi:            0 | mag:  2.73816e-34
+ar:     0.786325 | ai:  1.26944e-08 | br:  1.76314e-22 | bi:  6.30056e-22 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  2.73816e-34 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  1.36612e-16 | bi:  2.79268e-17 | mag:     0.786325
+ar:     0.172937 | ai:  1.87309e-08 | br:  9.82535e-08 | bi:  4.89348e-07 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='25'
+ar:      4.50992 | ai:  3.59861e-08 | br:  3.25212e-19 | bi:  9.97842e-19 | mag:      4.50992
+ar:  1.04997e-35 | ai:            0 | br:            0 | bi:            0 | mag:  1.04997e-35
+ar:     0.786325 | ai:  1.26944e-08 | br:  2.28828e-23 | bi:  8.17717e-23 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  1.04997e-35 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  3.00453e-17 | bi:  6.14198e-18 | mag:     0.786325
+ar:     0.172937 | ai:  1.87311e-08 | br:  5.79809e-08 | bi:  2.88772e-07 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='26'
+ar:      4.50992 | ai:  3.59861e-08 | br:  5.67021e-20 | bi:  1.73978e-19 | mag:      4.50992
+ar:  4.02623e-37 | ai:            0 | br:            0 | bi:            0 | mag:  4.02623e-37
+ar:     0.786325 | ai:  1.26944e-08 | br:  2.96984e-24 | bi:  1.06127e-23 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  4.02623e-37 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  6.60791e-18 | bi:  1.35081e-18 | mag:     0.786325
+ar:     0.172937 | ai:  1.87312e-08 | br:  3.42154e-08 | bi:  1.70409e-07 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='27'
+ar:      4.50992 | ai:  3.59861e-08 | br:  9.88627e-21 | bi:  3.03339e-20 | mag:      4.50992
+ar:   1.5439e-38 | ai:            0 | br:            0 | bi:            0 | mag:   1.5439e-38
+ar:     0.786325 | ai:  1.26944e-08 | br:   3.8544e-25 | bi:  1.37737e-24 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:   1.5439e-38 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  1.45328e-18 | bi:  2.97086e-19 | mag:     0.786325
+ar:     0.172937 | ai:  1.87313e-08 | br:   2.0191e-08 | bi:  1.00561e-07 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='28'
+ar:      4.50992 | ai:  3.59861e-08 | br:  1.72372e-21 | bi:  5.28884e-21 | mag:      4.50992
+ar:  5.92022e-40 | ai:            0 | br:            0 | bi:            0 | mag:  5.92022e-40
+ar:     0.786325 | ai:  1.26944e-08 | br:  5.00243e-26 | bi:  1.78761e-25 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  5.92022e-40 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  3.19623e-19 | bi:  6.53385e-20 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:   1.1915e-08 | bi:  5.93424e-08 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='29'
+ar:      4.50992 | ai:  3.59861e-08 | br:  3.00537e-22 | bi:  9.22133e-22 | mag:      4.50992
+ar:   2.2701e-41 | ai:            0 | br:            0 | bi:            0 | mag:   2.2701e-41
+ar:     0.786325 | ai:  1.26944e-08 | br:  6.49239e-27 | bi:  2.32005e-26 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:   2.2701e-41 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:   7.0295e-20 | bi:    1.437e-20 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  7.03124e-09 | bi:  3.50189e-08 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='30'
+ar:      4.50992 | ai:  3.59861e-08 | br:     5.24e-23 | bi:  1.60778e-22 | mag:      4.50992
+ar:  8.70206e-43 | ai:            0 | br:            0 | bi:            0 | mag:  8.70206e-43
+ar:     0.786325 | ai:  1.26944e-08 | br:  8.42613e-28 | bi:  3.01107e-27 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  8.70206e-43 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  1.54601e-20 | bi:   3.1604e-21 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  4.14924e-09 | bi:  2.06652e-08 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='31'
+ar:      4.50992 | ai:  3.59861e-08 | br:  9.13618e-24 | bi:  2.80324e-23 | mag:      4.50992
+ar:  3.36312e-44 | ai:            0 | br:            0 | bi:            0 | mag:  3.36312e-44
+ar:     0.786325 | ai:  1.26944e-08 | br:  1.09358e-28 | bi:  3.90791e-28 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:  3.36312e-44 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  3.40015e-21 | bi:  6.95071e-22 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  2.44853e-09 | bi:  1.21948e-08 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='32'
+ar:      4.50992 | ai:  3.59861e-08 | br:  1.59293e-24 | bi:  4.88757e-24 | mag:      4.50992
+ar:   1.4013e-45 | ai:            0 | br:            0 | bi:            0 | mag:   1.4013e-45
+ar:     0.786325 | ai:  1.26944e-08 | br:   1.4193e-29 | bi:  5.07187e-29 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:   1.4013e-45 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  7.47799e-22 | bi:  1.52868e-22 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  1.44492e-09 | bi:  7.19635e-09 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='33'
+ar:      4.50992 | ai:  3.59861e-08 | br:  2.77735e-25 | bi:  8.52169e-25 | mag:      4.50992
+ar:     0.786325 | ai:  1.26944e-08 | br:  1.84204e-30 | bi:  6.58252e-30 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:            0 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  1.64464e-22 | bi:  3.36204e-23 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  8.52667e-10 | bi:  4.24668e-09 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='34'
+ar:      4.50992 | ai:  3.59861e-08 | br:  4.84243e-26 | bi:  1.48579e-25 | mag:      4.50992
+ar:     0.786325 | ai:  1.26944e-08 | br:  2.39069e-31 | bi:   8.5431e-31 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:            0 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  3.61708e-23 | bi:  7.39417e-24 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  5.03172e-10 | bi:  2.50603e-09 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='35'
+ar:      4.50992 | ai:  3.59861e-08 | br:  8.44299e-27 | bi:  2.59055e-26 | mag:      4.50992
+ar:     0.786325 | ai:  1.26944e-08 | br:  3.10275e-32 | bi:  1.10876e-31 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:            0 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  7.95509e-24 | bi:  1.62621e-24 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  2.96929e-10 | bi:  1.47885e-09 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='36'
+ar:      4.50992 | ai:  3.59861e-08 | br:  1.47207e-27 | bi:  4.51673e-27 | mag:      4.50992
+ar:     0.786325 | ai:  1.26944e-08 | br:  4.02689e-33 | bi:  1.43901e-32 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:            0 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  1.74957e-24 | bi:  3.57654e-25 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  1.75223e-10 | bi:  8.72689e-10 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='37'
+ar:      4.50992 | ai:  3.59861e-08 | br:  2.56662e-28 | bi:  7.87513e-28 | mag:      4.50992
+ar:     0.786325 | ai:  1.26944e-08 | br:  5.22629e-34 | bi:  1.86761e-33 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:            0 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  3.84786e-25 | bi:  7.86593e-26 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  1.03401e-10 | bi:  5.14987e-10 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='38'
+ar:      4.50992 | ai:  3.59861e-08 | br:  4.47502e-29 | bi:  1.37306e-28 | mag:      4.50992
+ar:     0.786325 | ai:  1.26944e-08 | br:  6.78292e-35 | bi:  2.42387e-34 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:            0 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  8.46263e-26 | bi:  1.72996e-26 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  6.10188e-11 | bi:  3.03902e-10 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='39'
+ar:      4.50992 | ai:  3.59861e-08 | br:   7.8024e-30 | bi:    2.394e-29 | mag:      4.50992
+ar:     0.786325 | ai:  1.26944e-08 | br:   8.8032e-36 | bi:  3.14582e-35 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:            0 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:   1.8612e-26 | bi:  3.80473e-27 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  3.60081e-11 | bi:  1.79337e-10 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='40'
+ar:      4.50992 | ai:  3.59861e-08 | br:  1.36038e-30 | bi:  4.17404e-30 | mag:      4.50992
+ar:     0.786325 | ai:  1.26944e-08 | br:  1.14252e-36 | bi:  4.08279e-36 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:            0 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  4.09335e-27 | bi:  8.36778e-28 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  2.12489e-11 | bi:   1.0583e-10 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='41'
+ar:      4.50992 | ai:  3.59861e-08 | br:  2.37189e-31 | bi:  7.27762e-31 | mag:      4.50992
+ar:     0.786325 | ai:  1.26944e-08 | br:  1.48282e-37 | bi:  5.29884e-37 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:            0 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  9.00256e-28 | bi:  1.84034e-28 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  1.25393e-11 | bi:  6.24516e-11 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='42'
+ar:      4.50992 | ai:  3.59861e-08 | br:  4.13549e-32 | bi:  1.26889e-31 | mag:      4.50992
+ar:     0.786325 | ai:  1.26944e-08 | br:  1.92447e-38 | bi:  6.87709e-38 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:            0 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  1.97994e-28 | bi:  4.04747e-29 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  7.39964e-12 | bi:  3.68536e-11 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='43'
+ar:      4.50992 | ai:  3.59861e-08 | br:  7.21042e-33 | bi:  2.21236e-32 | mag:      4.50992
+ar:     0.786325 | ai:  1.26944e-08 | br:  2.49767e-39 | bi:  8.92541e-39 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:            0 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  4.35451e-29 | bi:  8.90166e-30 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  4.36664e-12 | bi:  2.17479e-11 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='44'
+ar:      4.50992 | ai:  3.59861e-08 | br:  1.25717e-33 | bi:  3.85734e-33 | mag:      4.50992
+ar:     0.786325 | ai:  1.26944e-08 | br:   3.2416e-40 | bi:  1.15838e-39 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:            0 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  9.57693e-30 | bi:  1.95775e-30 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  2.57682e-12 | bi:  1.28338e-11 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='45'
+ar:      4.50992 | ai:  3.59861e-08 | br:  2.19193e-34 | bi:  6.72545e-34 | mag:      4.50992
+ar:     0.786325 | ai:  1.26944e-08 | br:  4.20712e-41 | bi:   1.5034e-40 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:            0 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  2.10627e-30 | bi:  4.30571e-31 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  1.52062e-12 | bi:   7.5734e-12 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='46'
+ar:      4.50992 | ai:  3.59861e-08 | br:  3.82172e-35 | bi:  1.17261e-34 | mag:      4.50992
+ar:     0.786325 | ai:  1.26944e-08 | br:  5.45946e-42 | bi:  1.95117e-41 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:            0 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  4.63233e-31 | bi:  9.46959e-32 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  8.97342e-13 | bi:  4.46918e-12 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='47'
+ar:      4.50992 | ai:  3.59861e-08 | br:  6.66335e-36 | bi:   2.0445e-35 | mag:      4.50992
+ar:     0.786325 | ai:  1.26944e-08 | br:  7.09057e-43 | bi:  2.53215e-42 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:            0 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  1.01879e-31 | bi:  2.08266e-32 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  5.29535e-13 | bi:  2.63733e-12 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='48'
+ar:      4.50992 | ai:  3.59861e-08 | br:  1.16178e-36 | bi:  3.56468e-36 | mag:      4.50992
+ar:     0.786325 | ai:  1.26944e-08 | br:  9.24857e-44 | bi:  3.29305e-43 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:            0 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  2.24065e-32 | bi:  4.58041e-33 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  3.12487e-13 | bi:  1.55633e-12 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+
+Debug QR Iteration iter='49'
+ar:      4.50992 | ai:  3.59861e-08 | br:  2.02562e-37 | bi:  6.21517e-37 | mag:      4.50992
+ar:     0.786325 | ai:  1.26944e-08 | br:  1.26117e-44 | bi:  4.34403e-44 | mag:     0.786325
+ar:      4.50992 | ai:            0 | br:            0 | bi:            0 | mag:      4.50992
+ar:     0.786325 | ai:            0 | br:  4.92788e-33 | bi:  1.00738e-33 | mag:     0.786325
+ar:     0.172937 | ai:  1.87314e-08 | br:  1.84403e-13 | bi:  9.18413e-13 | mag:     0.172937
+ar:            0 | ai:            0 | br:     0.102053 | bi:  4.45002e-09 | mag:     0.102053
+ar:     0.240645 | ai:  9.75058e-08 | br:     0.274014 | bi:     0.602877 | mag:     0.704596
+ar:     0.704596 | ai:            0 | br:     0.277926 | bi:     0.601636 | mag:     0.967297
+ar:     0.491133 | ai:  6.33299e-07 | br:     0.497157 | bi:      0.27306 | mag:     0.750292
+ar:            0 | ai:            0 | br:     0.411638 | bi:  1.46031e-06 | mag:     0.411638
+ar:     0.361031 | ai:     0.628548 | br:     0.454253 | bi:     0.524005 | mag:      1.00317
+ar:      1.00317 | ai:            0 | br:     0.133137 | bi:    0.0181074 | mag:      1.01212
+ar:     0.100413 | ai:     0.787133 | br:     0.229874 | bi:     0.136361 | mag:     0.837315
+ar:            0 | ai:            0 | br:      1.37457 | bi:    0.0152703 | mag:      1.37466
+ar:     0.378955 | ai:     0.573354 | br:     0.235657 | bi:     0.491436 | mag:     0.877147
+ar:     0.877147 | ai:            0 | br:     0.180826 | bi:    0.0245933 | mag:     0.895929
+ar:    0.0608068 | ai:     0.707186 | br:      0.34532 | bi:     0.329816 | mag:     0.855473
+ar:            0 | ai:            0 | br:      1.51989 | bi:    0.0168845 | mag:      1.51998
+ar:     0.340499 | ai:     0.407091 | br:     0.246465 | bi:     0.473251 | mag:     0.752578
+ar:     0.752578 | ai:            0 | br:     0.306779 | bi:    0.0417236 | mag:     0.813774
+ar:     0.211679 | ai:      1.11866 | br:     0.407341 | bi:     0.595831 | mag:      1.34802
+ar:            0 | ai:            0 | br:      1.06192 | bi:    0.0117969 | mag:      1.06198
+ar:     0.576707 | ai:     0.399683 | br:     0.276162 | bi:     0.558009 | mag:     0.938071
+ar:     0.938071 | ai:            0 | br:      0.40035 | bi:    0.0544498 | mag:      1.02138
+ar:     0.666179 | ai:     0.547841 | br:     0.308507 | bi:     0.283725 | mag:     0.958958
+ar:            0 | ai:            0 | br:      1.18933 | bi:    0.0132124 | mag:      1.18941
+ar:     0.676504 | ai:     0.431529 | br:    0.0210237 | bi:     0.096166 | mag:     0.808434
+ar:     0.808434 | ai:            0 | br:     0.466211 | bi:    0.0634071 | mag:     0.935381
+ar:      1.07327 | ai:     0.371705 | br:     0.341884 | bi:      0.35641 | mag:      1.23854
+ar:            0 | ai:            0 | br:      1.00552 | bi:    0.0111704 | mag:      1.00559
+ar:     0.512185 | ai:     0.365071 | br:     0.601928 | bi:     0.196456 | mag:     0.892481
+ar:     0.892481 | ai:            0 | br:     0.501202 | bi:    0.0681661 | mag:      1.02585
+ar:     0.781247 | ai:     0.641898 | br:     0.380867 | bi:     0.261288 | mag:      1.11162
+ar:            0 | ai:            0 | br:      1.02152 | bi:    0.0113482 | mag:      1.02159
+ar:     0.520336 | ai:     0.978927 | br:     0.827064 | bi:      0.17616 | mag:      1.39432
+ar:      1.39432 | ai:            0 | br:     0.499118 | bi:    0.0678826 | mag:      1.48251
+ar:     0.184054 | ai:     0.400097 | br:     0.658658 | bi:     0.168689 | mag:     0.810087
+ar:            0 | ai:            0 | br:     0.969978 | bi:    0.0107757 | mag:     0.970038
+ar:     0.239131 | ai:      1.03934 | br:     0.503184 | bi:    0.0260559 | mag:      1.17952
+ar:      1.17952 | ai:            0 | br:     0.326583 | bi:     0.044417 | mag:      1.22471
+ar:     0.506337 | ai:     0.903377 | br:     0.958339 | bi:    0.0304931 | mag:      1.41132
+ar:            0 | ai:            0 | br:     0.673962 | bi:   0.00748713 | mag:     0.674003
+ar:     0.025169 | ai:       1.0238 | br:     0.557144 | bi:    0.0920188 | mag:      1.16948
+ar:      1.16948 | ai:            0 | br:     0.179731 | bi:    0.0244444 | mag:      1.18346
+ar:     0.525825 | ai:     0.770496 | br:       0.4966 | bi:    0.0183189 | mag:      1.05693
+ar:            0 | ai:            0 | br:     0.931301 | bi:     0.010346 | mag:     0.931358
+ar:     0.055402 | ai:      1.15072 | br:     0.406591 | bi:      0.20745 | mag:      1.23919
+ar:      1.23919 | ai:            0 | br:     0.141444 | bi:    0.0192372 | mag:      1.24738
+ar:     0.229409 | ai:     0.494702 | br:     0.458233 | bi:    0.0274841 | mag:     0.712805
+ar:            0 | ai:            0 | br:      1.31015 | bi:    0.0145547 | mag:      1.31023
+ar:     0.072591 | ai:      1.04909 | br:     0.220791 | bi:     0.155718 | mag:      1.08575
+ar:      1.08575 | ai:            0 | br:     0.148571 | bi:    0.0202064 | mag:      1.09605
+ar:    0.0864224 | ai:      0.65137 | br:     0.918877 | bi:     0.164499 | mag:      1.14155
+ar:            0 | ai:            0 | br:     0.931031 | bi:     0.010343 | mag:     0.931089
+ar:     0.203726 | ai:     0.970504 | br:     0.273405 | bi:    0.0962358 | mag:      1.03315
+ar:      1.03315 | ai:            0 | br:      0.12621 | bi:    0.0171652 | mag:      1.04097
+ar:     0.642747 | ai:     0.947621 | br:     0.810168 | bi:     0.149302 | mag:      1.41059
+ar:            0 | ai:            0 | br:     0.793326 | bi:   0.00881317 | mag:     0.793375
+ar:     0.234607 | ai:      1.02147 | br:     0.286165 | bi:     0.131464 | mag:      1.09436
+ar:      1.09436 | ai:            0 | br:     0.096191 | bi:    0.0130825 | mag:      1.09865
+ar:      0.56483 | ai:     0.588475 | br:     0.471065 | bi:    0.0960217 | mag:     0.946815
+ar:            0 | ai:            0 | br:      1.11987 | bi:    0.0124408 | mag:      1.11994
+ar:     0.231542 | ai:     0.947381 | br:     0.179978 | bi:     0.126029 | mag:     0.999709
+ar:     0.999709 | ai:            0 | br:    0.0980543 | bi:    0.0133359 | mag:      1.00459
+ar:     0.378865 | ai:     0.396213 | br:     0.623847 | bi:     0.154105 | mag:     0.844664
+ar:            0 | ai:            0 | br:      1.37283 | bi:     0.015251 | mag:      1.37292
+ar:     0.403957 | ai:     0.882154 | br:      0.16076 | bi:    0.0871054 | mag:     0.987323
+ar:     0.987323 | ai:            0 | br:     0.134005 | bi:    0.0182253 | mag:     0.996542
+ar:     0.466163 | ai:     0.477848 | br:      1.15345 | bi:     0.173424 | mag:      1.34394
+ar:            0 | ai:            0 | br:     0.869796 | bi:   0.00966269 | mag:     0.869849
+ar:     0.494081 | ai:      1.03251 | br:     0.267543 | bi:    0.0583924 | mag:      1.17693
+ar:      1.17693 | ai:            0 | br:     0.116968 | bi:    0.0159083 | mag:      1.18284
+ar:     0.812869 | ai:     0.573073 | br:     0.730923 | bi:    0.0444887 | mag:      1.23507
+ar:            0 | ai:            0 | br:     0.797398 | bi:   0.00885838 | mag:     0.797447
+ar:     0.436312 | ai:      1.06489 | br:     0.245099 | bi:    0.0568373 | mag:      1.17799
+ar:      1.17799 | ai:            0 | br:    0.0788578 | bi:    0.0107251 | mag:      1.18068
+ar:     0.676579 | ai:     0.421846 | br:     0.476688 | bi:    0.0108833 | mag:     0.929012
+ar:            0 | ai:            0 | br:      1.06204 | bi:    0.0117983 | mag:       1.0621
+ar:     0.519578 | ai:      1.10608 | br:     0.172992 | bi:    0.0599224 | mag:      1.23568
+ar:      1.23568 | ai:            0 | br:    0.0709382 | bi:   0.00964797 | mag:      1.23775
+ar:     0.429959 | ai:     0.234929 | br:     0.530931 | bi:    0.0259006 | mag:      0.72292
+ar:            0 | ai:            0 | br:      1.30187 | bi:    0.0144628 | mag:      1.30195
+ar:     0.469067 | ai:      1.23071 | br:     0.102738 | bi:    0.0342297 | mag:      1.32152
+ar:      1.32152 | ai:            0 | br:    0.0746178 | bi:    0.0101484 | mag:      1.32366
+ar:     0.438261 | ai:     0.187756 | br:     0.888825 | bi:     0.041287 | mag:      1.00948
+ar:            0 | ai:            0 | br:     0.871806 | bi:   0.00968514 | mag:      0.87186
+ar:     0.379962 | ai:      1.19444 | br:    0.0999874 | bi:   0.00559401 | mag:      1.25742
+ar:      1.25742 | ai:            0 | br:    0.0491488 | bi:    0.0066845 | mag:      1.25839
+ar:     0.834308 | ai:     0.466494 | br:     0.751771 | bi:   0.00983686 | mag:      1.21612
+ar:            0 | ai:            0 | br:     0.761202 | bi:    0.0084564 | mag:     0.761249
+ar:     0.388033 | ai:      1.16362 | br:    0.0909121 | bi:    0.0164255 | mag:      1.23008
+ar:      1.23008 | ai:            0 | br:    0.0297319 | bi:    0.0040437 | mag:      1.23045
+ar:     0.670233 | ai:     0.382586 | br:     0.466495 | bi:  0.000874774 | mag:     0.901778
+ar:            0 | ai:            0 | br:      1.04985 | bi:    0.0116632 | mag:      1.04992
+ar:     0.371435 | ai:      1.17123 | br:    0.0553428 | bi:    0.0223112 | mag:      1.23017
+ar:      1.23017 | ai:            0 | br:    0.0253697 | bi:   0.00345041 | mag:      1.23043
+ar:     0.440834 | ai:     0.183297 | br:     0.536369 | bi:    0.0120266 | mag:     0.718171
+ar:            0 | ai:            0 | br:      1.31828 | bi:    0.0146451 | mag:      1.31836
+ar:     0.352264 | ai:      1.13684 | br:    0.0305544 | bi:    0.0101699 | mag:      1.19061
+ar:      1.19061 | ai:            0 | br:    0.0271826 | bi:   0.00369698 | mag:      1.19092
+ar:     0.556755 | ai:     0.122145 | br:     0.995001 | bi:    0.0483186 | mag:      1.14772
+ar:            0 | ai:            0 | br:     0.852263 | bi:   0.00946804 | mag:     0.852315
+ar:     0.373721 | ai:      1.11214 | br:    0.0391793 | bi:   0.00222697 | mag:      1.17391
+ar:      1.17391 | ai:            0 | br:     0.019454 | bi:   0.00264584 | mag:      1.17408
+ar:     0.935895 | ai:     0.419493 | br:     0.750224 | bi:    0.0406074 | mag:      1.27136
+ar:            0 | ai:            0 | br:     0.780417 | bi:   0.00866989 | mag:     0.780465
+ar:     0.383743 | ai:      1.11526 | br:    0.0379393 | bi:   0.00779124 | mag:      1.18007
+ar:      1.18007 | ai:            0 | br:     0.012932 | bi:   0.00175882 | mag:      1.18014
+ar:      0.72131 | ai:     0.317068 | br:     0.464255 | bi:    0.0269911 | mag:     0.914921
+ar:            0 | ai:            0 | br:      1.07888 | bi:    0.0119856 | mag:      1.07895
+ar:     0.386683 | ai:      1.10444 | br:    0.0234291 | bi:   0.00891942 | mag:      1.17045
+ar:      1.17045 | ai:            0 | br:    0.0118231 | bi:     0.001608 | mag:      1.17051
+ar:     0.524624 | ai:    0.0985831 | br:     0.555629 | bi:    0.0333595 | mag:     0.771223
+ar:            0 | ai:            0 | br:      1.29044 | bi:    0.0143358 | mag:      1.29052
+ar:     0.407547 | ai:       1.1012 | br:    0.0148504 | bi:   0.00284408 | mag:      1.17429
+ar:      1.17429 | ai:            0 | br:    0.0130354 | bi:   0.00177288 | mag:      1.17437
+ar:     0.711016 | ai:   0.00242961 | br:     0.940157 | bi:      0.04665 | mag:      1.17967
+ar:            0 | ai:            0 | br:      0.84087 | bi:   0.00934138 | mag:     0.840921
+ar:     0.415892 | ai:      1.11594 | br:    0.0198873 | bi:  8.58614e-05 | mag:      1.19109
+ar:      1.19109 | ai:            0 | br:   0.00933415 | bi:   0.00126949 | mag:      1.19112
+ar:     0.983929 | ai:     0.292086 | br:     0.670351 | bi:    0.0273158 | mag:      1.22619
+ar:            0 | ai:            0 | br:     0.797585 | bi:   0.00886055 | mag:     0.797634
+ar:     0.413363 | ai:      1.12066 | br:    0.0188173 | bi:   0.00288746 | mag:      1.19461
+ar:      1.19461 | ai:            0 | br:    0.0062506 | bi:  0.000850115 | mag:      1.19463
+ar:     0.759372 | ai:     0.235043 | br:     0.436181 | bi:    0.0154373 | mag:     0.906853
+ar:            0 | ai:            0 | br:      1.07528 | bi:    0.0119455 | mag:      1.07535
+ar:     0.417524 | ai:      1.12541 | br:    0.0116132 | bi:   0.00344618 | mag:      1.20042
+ar:      1.20042 | ai:            0 | br:   0.00562647 | bi:   0.00076523 | mag:      1.20043
+ar:     0.580005 | ai:    0.0234171 | br:     0.515835 | bi:    0.0146371 | mag:     0.776695
+ar:            0 | ai:            0 | br:      1.24941 | bi:    0.0138799 | mag:      1.24948
+ar:     0.413708 | ai:      1.13515 | br:   0.00709922 | bi:  0.000578399 | mag:      1.20821
+ar:      1.20821 | ai:            0 | br:   0.00585636 | bi:  0.000796496 | mag:      1.20823
+ar:      0.78786 | ai:    0.0919819 | br:     0.824169 | bi:    0.0216748 | mag:      1.14408
+ar:            0 | ai:            0 | br:      0.84273 | bi:   0.00936207 | mag:     0.842782
+ar:     0.405636 | ai:      1.13534 | br:   0.00900686 | bi:  0.000452452 | mag:      1.20566
+ar:      1.20566 | ai:            0 | br:   0.00408502 | bi:  0.000555584 | mag:      1.20567
+ar:      1.01083 | ai:     0.200512 | br:     0.604727 | bi:    0.0170492 | mag:      1.19498
+ar:            0 | ai:            0 | br:     0.808545 | bi:   0.00898233 | mag:     0.808595
+ar:     0.403839 | ai:      1.13339 | br:   0.00841612 | bi:   0.00100191 | mag:      1.20322
+ar:      1.20322 | ai:            0 | br:   0.00273966 | bi:  0.000372609 | mag:      1.20322
+ar:     0.785517 | ai:     0.174669 | br:     0.408189 | bi:     0.012058 | mag:     0.902391
+ar:            0 | ai:            0 | br:      1.07288 | bi:     0.011919 | mag:      1.07295
+ar:     0.400901 | ai:      1.13365 | br:   0.00509331 | bi:   0.00127564 | mag:      1.20246
+ar:      1.20246 | ai:            0 | br:   0.00244304 | bi:  0.000332267 | mag:      1.20246
+ar:     0.631925 | ai:    0.0351946 | br:     0.484225 | bi:    0.0156861 | mag:      0.79705
+ar:            0 | ai:            0 | br:      1.21545 | bi:    0.0135027 | mag:      1.21552
+ar:     0.397933 | ai:      1.13002 | br:   0.00317012 | bi:  1.86034e-05 | mag:      1.19804
+ar:      1.19804 | ai:            0 | br:   0.00246957 | bi:  0.000335875 | mag:      1.19804
+ar:     0.869948 | ai:     0.153863 | br:     0.738749 | bi:    0.0263935 | mag:      1.15192
+ar:            0 | ai:            0 | br:     0.844104 | bi:   0.00937736 | mag:     0.844156
+ar:     0.399313 | ai:      1.12669 | br:   0.00407977 | bi:  0.000325957 | mag:      1.19536
+ar:      1.19536 | ai:            0 | br:   0.00174009 | bi:  0.000236662 | mag:      1.19537
+ar:      1.04024 | ai:      0.13203 | br:     0.542186 | bi:    0.0201392 | mag:      1.18064
+ar:            0 | ai:            0 | br:     0.825421 | bi:   0.00916977 | mag:     0.825472
+ar:      0.40045 | ai:      1.12606 | br:   0.00381317 | bi:  0.000364832 | mag:      1.19515
+ar:      1.19515 | ai:            0 | br:   0.00120164 | bi:  0.000163429 | mag:      1.19515
+ar:     0.816808 | ai:     0.118334 | br:     0.379526 | bi:    0.0144258 | mag:     0.908529
+ar:            0 | ai:            0 | br:      1.07283 | bi:    0.0119183 | mag:      1.07289
+ar:     0.401133 | ai:      1.12468 | br:   0.00233621 | bi:  0.000452716 | mag:      1.19408
+ar:      1.19408 | ai:            0 | br:   0.00107872 | bi:  0.000146711 | mag:      1.19408
+ar:     0.690958 | ai:    0.0879532 | br:     0.448971 | bi:    0.0172225 | mag:     0.828873
+ar:            0 | ai:            0 | br:      1.17698 | bi:    0.0130754 | mag:      1.17706
+ar:     0.403329 | ai:      1.12419 | br:   0.00154656 | bi:  0.000126418 | mag:      1.19435
+ar:      1.19435 | ai:            0 | br:   0.00106334 | bi:  0.000144619 | mag:      1.19435
+ar:     0.933475 | ai:     0.195305 | br:     0.638466 | bi:    0.0239133 | mag:      1.14792
+ar:            0 | ai:            0 | br:     0.849661 | bi:   0.00943909 | mag:     0.849714
+ar:     0.404524 | ai:      1.12542 | br:   0.00194871 | bi:   0.00020336 | mag:      1.19591
+ar:      1.19591 | ai:            0 | br:  0.000756503 | bi:  0.000102888 | mag:      1.19591
+ar:      1.05164 | ai:    0.0701941 | br:      0.47279 | bi:    0.0172364 | mag:      1.15529
+ar:            0 | ai:            0 | br:     0.843143 | bi:   0.00936671 | mag:     0.843195
+ar:     0.404668 | ai:      1.12609 | br:   0.00179679 | bi:  0.000119244 | mag:      1.19659
+ar:      1.19659 | ai:            0 | br:  0.000533383 | bi:  7.25429e-05 | mag:      1.19659
+ar:      0.84098 | ai:    0.0666182 | br:     0.345123 | bi:    0.0123155 | mag:     0.911563
+ar:            0 | ai:            0 | br:      1.06797 | bi:    0.0118644 | mag:      1.06804
+ar:     0.405103 | ai:      1.12676 | br:   0.00111576 | bi:  0.000150722 | mag:      1.19737
+ar:      1.19737 | ai:            0 | br:   0.00047608 | bi:  6.47495e-05 | mag:      1.19737
+ar:      0.73942 | ai:     0.128095 | br:     0.404276 | bi:     0.014079 | mag:     0.852518
+ar:            0 | ai:            0 | br:      1.14119 | bi:    0.0126778 | mag:      1.14126
+ar:     0.404822 | ai:      1.12781 | br:  0.000767277 | bi:  0.000101722 | mag:      1.19826
+ar:      1.19826 | ai:            0 | br:  0.000453772 | bi:  6.17154e-05 | mag:      1.19826
+ar:     0.970996 | ai:     0.219067 | br:      0.54084 | bi:    0.0186126 | mag:        1.133
+ar:            0 | ai:            0 | br:     0.858049 | bi:   0.00953231 | mag:     0.858102
+ar:     0.404055 | ai:      1.12809 | br:  0.000928177 | bi:   0.00011457 | mag:      1.19826
+ar:      1.19826 | ai:            0 | br:  0.000324956 | bi:  4.41957e-05 | mag:      1.19826
+ar:      1.05426 | ai:    0.0213362 | br:     0.409402 | bi:    0.0141045 | mag:      1.13126
+ar:            0 | ai:            0 | br:     0.859367 | bi:   0.00954692 | mag:      0.85942
+ar:     0.403697 | ai:      1.12803 | br:  0.000842616 | bi:  3.41178e-05 | mag:       1.1981
+ar:       1.1981 | ai:            0 | br:  0.000233065 | bi:  3.16981e-05 | mag:       1.1981
+ar:     0.860863 | ai:    0.0232304 | br:     0.310903 | bi:    0.0107476 | mag:     0.915642
+ar:            0 | ai:            0 | br:      1.06188 | bi:    0.0117966 | mag:      1.06194
+ar:     0.403288 | ai:      1.12805 | br:  0.000531271 | bi:  4.50804e-05 | mag:      1.19797
+ar:      1.19797 | ai:            0 | br:  0.000206579 | bi:  2.80959e-05 | mag:      1.19797
+ar:     0.782283 | ai:     0.158233 | br:      0.36046 | bi:    0.0125704 | mag:     0.875839
+ar:            0 | ai:            0 | br:      1.11025 | bi:     0.012334 | mag:      1.11032
+ar:     0.402906 | ai:       1.1277 | br:  0.000380471 | bi:  6.29179e-05 | mag:      1.19752
+ar:      1.19752 | ai:            0 | br:  0.000191464 | bi:  2.60401e-05 | mag:      1.19752
+ar:     0.998327 | ai:     0.231038 | br:     0.456939 | bi:    0.0161119 | mag:      1.12209
+ar:            0 | ai:            0 | br:     0.866928 | bi:   0.00963088 | mag:     0.866981
+ar:     0.402933 | ai:      1.12732 | br:  0.000444231 | bi:  5.99507e-05 | mag:      1.19716
+ar:      1.19716 | ai:            0 | br:  0.000138617 | bi:  1.88526e-05 | mag:      1.19716
+ar:      1.05441 | ai:    0.0167382 | br:     0.353094 | bi:    0.0125331 | mag:      1.11216
+ar:            0 | ai:            0 | br:     0.874928 | bi:   0.00971976 | mag:     0.874982
+ar:     0.403026 | ai:      1.12715 | br:  0.000398129 | bi:  7.15692e-06 | mag:      1.19704
+ar:      1.19704 | ai:            0 | br:  0.000101312 | bi:   1.3779e-05 | mag:      1.19704
+ar:     0.879235 | ai:    0.0139335 | br:     0.277832 | bi:   0.00990435 | mag:     0.922246
+ar:            0 | ai:            0 | br:      1.05521 | bi:    0.0117225 | mag:      1.05527
+ar:      0.40312 | ai:      1.12696 | br:  0.000256917 | bi:  1.02462e-05 | mag:      1.19689
+ar:      1.19689 | ai:            0 | br:  8.93139e-05 | bi:  1.21472e-05 | mag:      1.19689
+ar:     0.820659 | ai:     0.180452 | br:     0.317972 | bi:    0.0113588 | mag:     0.898487
+ar:            0 | ai:            0 | br:      1.08324 | bi:    0.0120339 | mag:      1.08331
+DoAs Vector: 
+    -37.516593933105
+    -27.560401916504
+    3.744922161102
+Number Sources: 3
+...
+...
+ESPRIT Debug End
+ESPRIT Return Value: 0
+Finished All Test Cases!
+INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 2000
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-112] Total CPU user time: 4 seconds. Total CPU system time: 3 seconds. Total elapsed time: 94.15 seconds; peak allocated memory: 231.602 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 1m 40s

@@ -14,7 +14,7 @@ int test_eigvals (float tol) {
         }
     }
 
-    qr_iteration<N>(matrixAStrm, vectorEigvalsStrm);
+    qr_iteration<N, 100>(matrixAStrm, vectorEigvalsStrm);
 
     for(int r = 0; r < N; r++){
         hls::x_complex<float> eigval = vectorEigvalsStrm.read();
@@ -62,7 +62,7 @@ int test_eigvecs (float tol) {
         }
     }
 
-    qr_iteration<N>(matrixAStrm, vectorEigvalsStrm, matrixEigvecsStrm);
+    qr_iteration<N, 100>(matrixAStrm, vectorEigvalsStrm, matrixEigvecsStrm);
 
     // validate eigvals
     for(int r = 0; r < N; r++){

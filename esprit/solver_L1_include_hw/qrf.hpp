@@ -28,6 +28,7 @@
 #include "utils/x_matrix_utils.hpp"
 #include "hls_x_complex.h"
 #include <complex>
+#include <utils/x_hls_utils.h>
 #include "utils/std_complex_utils.h"
 #include "hls_stream.h"
 #ifndef __SYNTHESIS__
@@ -98,15 +99,33 @@ template <class T>
 inline bool is_zero(T a) {
     return a == 0;
 }
+//template <>
+//inline bool is_zero<float>(float a) {
+//    union single_cast v;
+//    union single_cast zero_p;
+//    union single_cast zero_n;
+//    v.f = a;
+//    zero_p.f = +0.0f;
+//    zero_n.f = -0.0f;
+//    return (v.i == zero_p.i || v.i == zero_n.i);
+//}
+
+//NOTE: modified this for usage of tol instead of exactly zero checking
 template <>
 inline bool is_zero<float>(float a) {
     union single_cast v;
     union single_cast zero_p;
     union single_cast zero_n;
+    union single_cast tol_p;
+    union single_cast tol_n;
+
     v.f = a;
     zero_p.f = +0.0f;
     zero_n.f = -0.0f;
-    return (v.i == zero_p.i || v.i == zero_n.i);
+    tol_p.f = +1e-6f;
+    tol_n.f = -1e-6f;
+
+    return (((v.i >= zero_p.i) && (v.i <= tol_p.i)) || ((v.i <= zero_n.i) && (v.i >= tol_n.i)));
 }
 template <>
 inline bool is_zero<double>(double a) {
@@ -177,6 +196,7 @@ Function_qrf_magnitude_real:;
         y = a / b;
         mag = b * x_sqrt(ONE + y * y);
     }
+
     return mag;
 }
 
@@ -232,6 +252,8 @@ Function_qrf_magnitude_complex:;
         T s1 = ONE + x1_sqd;
         T s2 = x2_sqd + x3_sqd;
         T s3 = s1 + s2;
+
+        //std::cout << "ar: " << std::setw(12) << ar << " | ai: " << std::setw(12) << ai << " | br: " << std::setw(12) << br << " | bi: " << std::setw(12) << bi << " | mag: " << std::setw(12) << (largest * x_sqrt(s3)) << std::endl;
 
         return largest * x_sqrt(s3);
     }

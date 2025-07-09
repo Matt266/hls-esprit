@@ -17,9 +17,9 @@ int main () {
     //printf("Covariance Return Value: %d\n", ret);
     //if (ret != 0) return ret+10;
 
-    //ret = test_evd(1e-3);
-    //printf("EVD Return Value: %d\n", ret);
-    //if (ret != 0) return ret+20;
+    ret = test_evd(1e-6);
+    printf("EVD Return Value: %d\n", ret);
+    if (ret != 0) return ret+20;
 
     //ret = test_ls(1e-4);
     //printf("Least Squares Return Value: %d\n", ret);

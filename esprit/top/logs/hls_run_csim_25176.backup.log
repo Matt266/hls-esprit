@@ -1,0 +1,896 @@
+INFO: [vitis-run 60-1548] Creating build summary session with primary output C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top\top.hlsrun_csim_summary, at 07/09/25 18:38:12
+INFO: [vitis-run 82-31] Launching vitis_hls: vitis_hls -nolog -run csim -work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top -config C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg -cmdlineconfig C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/config.cmdline
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2024.1 (64-bit)
+  **** SW Build 5069499 on May 21 2024
+  **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+  **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+  **** Start of session at: Wed Jul  9 18:38:15 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source C:/Xilinx/Vitis_HLS/2024.1/scripts/vitis_hls/hls.tcl -notrace
+INFO: [HLS 200-10] For user 'matt' on host 'laptop-matt' (Windows NT_amd64 version 10.0) on Wed Jul 09 18:38:17 +0200 2025
+INFO: [HLS 200-10] In directory 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit'
+INFO: [HLS 200-2005] Using work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'syn.file=welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=qr_iteration.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=least_squares.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/least_squares.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(22)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/doa_retrieval.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(23)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit_utils.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(24)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(25)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(16)
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(31)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(32)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=main.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(33)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(34)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(35)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(36)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(37)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(38)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(39)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(40)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(41)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(42)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(43)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(44)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(45)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(46)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(47)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(48)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(49)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15)
+INFO: [HLS 200-1465] Applying ini 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7)
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'part=xczu48dr-ffvg1517-2-e' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xczu48dr-ffvg1517-2-e'
+INFO: [HLS 200-1465] Applying ini 'clock=25MHz' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(8)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 40ns.
+INFO: [HLS 200-1465] Applying ini 'cosim.rtl=vhdl' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(14)
+INFO: [HLS 200-1465] Applying ini 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(12)
+INFO: [HLS 200-1465] Applying ini 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13)
+INFO: [HLS 200-1465] Applying ini 'package.ip.description=ESPRIT DoA Estimator for Fixed-size ULAs' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(26)
+INFO: [HLS 200-1465] Applying ini 'package.ip.display_name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(27)
+INFO: [HLS 200-1465] Applying ini 'package.ip.library=othr' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(28)
+INFO: [HLS 200-1465] Applying ini 'package.ip.name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(29)
+INFO: [HLS 200-1465] Applying ini 'package.ip.version=1.0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(30)
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5)
+INFO: [HLS 200-1465] Applying ini 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11)
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_auto_restart_counter=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(9)
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_sw_reset=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(10)
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+   Compiling ../../../../test_esprit.cpp in debug mode
+   Compiling ../../../../test_mdl.cpp in debug mode
+   Compiling ../../../../test_doa_retrieval.cpp in debug mode
+   Compiling ../../../../test_ls.cpp in debug mode
+   Compiling ../../../../test_covariance.cpp in debug mode
+   Compiling ../../../../test_evd.cpp in debug mode
+   Compiling ../../../../main.cpp in debug mode
+   Compiling ../../../../top.cpp in debug mode
+   Generating csim.exe
+In file included from ../../../../test_esprit.cpp:2:
+In file included from ../../../../esprit.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../test_mdl.cpp:2:
+In file included from ../../../../mdl.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../test_doa_retrieval.cpp:2:
+In file included from ../../../../doa_retrieval.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../test_ls.cpp:2:
+In file included from ../../../../least_squares.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../test_covariance.cpp:2:
+In file included from ../../../../welford_covariance.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../test_evd.cpp:2:
+In file included from ../../../../qr_iteration.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../main.cpp:8:
+In file included from ../../../../top.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../top.cpp:1:
+In file included from ../../../../top.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+Running Test Cases...
+ESPRIT Debug Test 3
+
+Debug QR Iteration iter='0'
+ar: 0.654772ai: 5.4593e-10br: 0.395415bi: 0.718495mag: 1.04943
+ar: 0.253315ai: 0.502013br: 0.0622327bi: 0.108703mag: 0.576086
+ar: 0.677752ai: 3.24583e-09br: 0.52455bi: 0.0292046mag: 0.857527
+ar: 1.04943ai: 0br: 0.576086bi: 0mag: 1.19716
+ar: 0.857527ai: 0br: 0.0219994bi: 0.661106mag: 1.083
+ar: 0.105093ai: 0.142709br: 0.139633bi: 0.0685319mag: 0.235805
+ar: 0ai: 0br: 0.204715bi: 1.11759e-08mag: 0.204715
+
+Debug QR Iteration iter='1'
+ar: 3.84042ai: 2.98023e-08br: 0.464676bi: 1.35634mag: 4.09932
+ar: 0.0736109ai: 0.0991402br: 0.0106418bi: 0.0185883mag: 0.125324
+ar: 0.793004ai: 3.37172e-08br: 0.0897762bi: 0.00499834mag: 0.798085
+ar: 4.09932ai: 0br: 0.125324bi: 0mag: 4.10123
+ar: 0.798085ai: 0br: 0.0599333bi: 0.180419mag: 0.820416
+ar: 0.0841363ai: 0.106349br: 0.0249388bi: 0.0052482mag: 0.13798
+ar: 0ai: 0br: 0.134809bi: 1.49012e-08mag: 0.134809
+
+Debug QR Iteration iter='2'
+ar: 4.48682ai: 3.44589e-08br: 0.0908215bi: 0.277993mag: 4.49634
+ar: 0.00286458ai: 0.00345087br: 0.000349801bi: 0.000611004mag: 0.00453982
+ar: 0.785709ai: 1.60098e-08br: 0.0137007bi: 0.000762796mag: 0.785829
+ar: 4.49634ai: 0br: 0.00453982bi: 0mag: 4.49634
+ar: 0.785829ai: 0br: 0.0178262bi: 0.036632mag: 0.786884
+ar: 0.0976771ai: 0.113233br: 0.0187354bi: 0.00364213mag: 0.150754
+ar: 0ai: 0br: 0.11734bi: 1.39698e-09mag: 0.11734
+
+Debug QR Iteration iter='3'
+ar: 4.50922ai: 3.57056e-08br: 0.0158723bi: 0.048695mag: 4.50951
+ar: 0.000105394ai: 0.000118805br: 9.12865e-06bi: 1.59452e-05mag: 0.000159875
+ar: 0.78626ai: 1.32423e-08br: 0.00194512bi: 0.000108296mag: 0.786262
+ar: 4.50951ai: 0br: 0.000159875bi: 0mag: 4.50951
+ar: 0.786262ai: 0br: 0.00440661bi: 0.00782936mag: 0.786313
+ar: 0.108915ai: 0.12046br: 0.0137619bi: 0.00267439mag: 0.163002
+ar: 0ai: 0br: 0.108285bi: 9.0804e-09mag: 0.108285
+
+Debug QR Iteration iter='4'
+ar: 4.5099ai: 3.5935e-08br: 0.00276742bi: 0.00849118mag: 4.50991
+ar: 3.98388e-06ai: 4.35245e-06br: 2.19202e-07bi: 3.82885e-07mag: 5.91691e-06
+ar: 0.786321ai: 1.27894e-08br: 0.000261619bi: 1.45657e-05mag: 0.786321
+ar: 4.50991ai: 0br: 5.91691e-06bi: 0mag: 4.50991
+ar: 0.786321ai: 0br: 0.00101297bi: 0.00170518mag: 0.786323
+ar: 0.114487ai: 0.124125br: 0.00892539bi: 0.00173459mag: 0.169107
+ar: 0ai: 0br: 0.104365bi: 8.14907e-10mag: 0.104365
+
+Debug QR Iteration iter='5'
+ar: 4.50992ai: 3.5977e-08br: 0.00048251bi: 0.00148048mag: 4.50992
+ar: 1.52061e-07ai: 1.64096e-07br: 5.07263e-09bi: 8.86047e-09mag: 2.23951e-07
+ar: 0.786325ai: 1.27117e-08br: 3.43999e-05bi: 1.91523e-06mag: 0.786325
+ar: 4.50992ai: 0br: 2.23951e-07bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 0.000226368bi: 0.000373782mag: 0.786325
+ar: 0.116718ai: 0.125602br: 0.00545693bi: 0.00106053mag: 0.171552
+ar: 0ai: 0br: 0.102877bi: 1.74623e-10mag: 0.102877
+
+Debug QR Iteration iter='6'
+ar: 4.50992ai: 3.59845e-08br: 8.41278e-05bi: 0.000258128mag: 4.50992
+ar: 5.82194e-09ai: 6.25457e-09br: 1.15713e-10bi: 2.02119e-10mag: 8.54803e-09
+ar: 0.786325ai: 1.26977e-08br: 4.48527e-06bi: 2.49719e-07mag: 0.786325
+ar: 4.50992ai: 0br: 8.54803e-09bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 5.00668e-05bi: 8.21127e-05mag: 0.786325
+ar: 0.117537ai: 0.126145br: 0.00326126bi: 0.000633809mag: 0.172448
+ar: 0ai: 0br: 0.102342bi: 2.80852e-09mag: 0.102342
+
+Debug QR Iteration iter='7'
+ar: 4.50992ai: 3.59858e-08br: 1.46681e-05bi: 4.50057e-05mag: 4.50992
+ar: 2.2313e-10ai: 2.3933e-10br: 2.62585e-12bi: 4.58663e-12mag: 3.27252e-10
+ar: 0.786325ai: 1.26951e-08br: 5.83064e-07bi: 3.24622e-08mag: 0.786325
+ar: 4.50992ai: 0br: 3.27252e-10bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 1.1033e-05bi: 1.8052e-05mag: 0.786325
+ar: 0.117827ai: 0.126338br: 0.00193311bi: 0.000375689mag: 0.172766
+ar: 0ai: 0br: 0.102154bi: 6.3701e-09mag: 0.102154
+
+Debug QR Iteration iter='8'
+ar: 4.50992ai: 3.59861e-08br: 2.55744e-06bi: 7.84695e-06mag: 4.50992
+ar: 8.55456e-12ai: 9.17058e-12br: 5.9478e-14bi: 1.03891e-13mag: 1.25417e-11
+ar: 0.786325ai: 1.26945e-08br: 7.57156e-08bi: 4.21547e-09mag: 0.786325
+ar: 4.50992ai: 0br: 1.25417e-11bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 2.42817e-06bi: 3.96966e-06mag: 0.786325
+ar: 0.117928ai: 0.126405br: 0.00114253bi: 0.000222045mag: 0.172878
+ar: 0ai: 0br: 0.102088bi: 4.11819e-09mag: 0.102088
+
+Debug QR Iteration iter='9'
+ar: 4.50992ai: 3.59861e-08br: 4.45901e-07bi: 1.36815e-06mag: 4.50992
+ar: 3.28012e-13ai: 3.51564e-13br: 1.34637e-15bi: 2.35172e-15mag: 4.8083e-13
+ar: 0.786325ai: 1.26944e-08br: 9.82866e-09bi: 5.47212e-10mag: 0.786325
+ar: 4.50992ai: 0br: 4.8083e-13bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 5.34158e-07bi: 8.73011e-07mag: 0.786325
+ar: 0.117964ai: 0.126429br: 0.000674591bi: 0.000131103mag: 0.172917
+ar: 0ai: 0br: 0.102065bi: 6.51698e-09mag: 0.102065
+
+Debug QR Iteration iter='10'
+ar: 4.50992ai: 3.59861e-08br: 7.77449e-08bi: 2.38543e-07mag: 4.50992
+ar: 1.25777e-14ai: 1.34799e-14br: 3.047e-17bi: 5.32225e-17mag: 1.84366e-14
+ar: 0.786325ai: 1.26944e-08br: 1.2757e-09bi: 7.10246e-11mag: 0.786325
+ar: 4.50992ai: 0br: 1.84366e-14bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 1.17488e-07bi: 1.91999e-07mag: 0.786325
+ar: 0.117976ai: 0.126437br: 0.000398162bi: 7.73807e-05mag: 0.17293
+ar: 0ai: 0br: 0.102057bi: 6.52471e-09mag: 0.102057
+
+Debug QR Iteration iter='11'
+ar: 4.50992ai: 3.59861e-08br: 1.35552e-08bi: 4.1591e-08mag: 4.50992
+ar: 4.823e-16ai: 5.16883e-16br: 6.8952e-19bi: 1.2044e-18mag: 7.06953e-16
+ar: 0.786325ai: 1.26944e-08br: 1.6557e-10bi: 9.21815e-12mag: 0.786325
+ar: 4.50992ai: 0br: 7.06953e-16bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 2.584e-08bi: 4.22264e-08mag: 0.786325
+ar: 0.117981ai: 0.12644br: 0.000234977bi: 4.56665e-05mag: 0.172935
+ar: 0ai: 0br: 0.102054bi: 4.09705e-09mag: 0.102054
+
+Debug QR Iteration iter='12'
+ar: 4.50992ai: 3.59861e-08br: 2.3634e-09bi: 7.25158e-09mag: 4.50992
+ar: 1.84942e-17ai: 1.98202e-17br: 1.56031e-20bi: 2.72542e-20mag: 2.71086e-17
+ar: 0.786325ai: 1.26944e-08br: 2.14887e-11bi: 1.19638e-12mag: 0.786325
+ar: 4.50992ai: 0br: 2.71086e-17bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 5.68309e-09bi: 9.28688e-09mag: 0.786325
+ar: 0.117982ai: 0.126441br: 0.000138666bi: 2.69491e-05mag: 0.172937
+ar: 0ai: 0br: 0.102053bi: 3.22021e-09mag: 0.102053
+
+Debug QR Iteration iter='13'
+ar: 4.50992ai: 3.59861e-08br: 4.1207e-10bi: 1.26435e-09mag: 4.50992
+ar: 7.09178e-19ai: 7.60021e-19br: 3.53076e-22bi: 6.16725e-22mag: 1.0395e-18
+ar: 0.786325ai: 1.26944e-08br: 2.78891e-12bi: 1.55273e-13mag: 0.786325
+ar: 4.50992ai: 0br: 1.0395e-18bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 1.24989e-09bi: 2.04247e-09mag: 0.786325
+ar: 0.117983ai: 0.126441br: 8.18298e-05bi: 1.59032e-05mag: 0.172937
+ar: 0ai: 0br: 0.102053bi: 7.32798e-09mag: 0.102053
+
+Debug QR Iteration iter='14'
+ar: 4.50992ai: 3.59861e-08br: 7.18462e-11bi: 2.20444e-10mag: 4.50992
+ar: 2.71941e-20ai: 2.91437e-20br: 7.98962e-24bi: 1.39556e-23mag: 3.98607e-20
+ar: 0.786325ai: 1.26944e-08br: 3.61958e-13bi: 2.0152e-14mag: 0.786325
+ar: 4.50992ai: 0br: 3.98607e-20bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 2.74891e-10bi: 4.49204e-10mag: 0.786325
+ar: 0.117983ai: 0.126441br: 4.82891e-05bi: 9.38475e-06mag: 0.172937
+ar: 0ai: 0br: 0.102053bi: 8.19966e-11mag: 0.102053
+
+Debug QR Iteration iter='15'
+ar: 4.50992ai: 3.59861e-08br: 1.25267e-11bi: 3.84354e-11mag: 4.50992
+ar: 1.04279e-21ai: 1.11754e-21br: 1.80793e-25bi: 3.15796e-25mag: 1.5285e-21
+ar: 0.786325ai: 1.26944e-08br: 4.69766e-14bi: 2.61543e-15mag: 0.786325
+ar: 4.50992ai: 0br: 1.5285e-21bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 6.04571e-11bi: 9.87939e-11mag: 0.786325
+ar: 0.117983ai: 0.126441br: 2.84962e-05bi: 5.53808e-06mag: 0.172937
+ar: 0ai: 0br: 0.102053bi: 7.66669e-10mag: 0.102053
+
+Debug QR Iteration iter='16'
+ar: 4.50992ai: 3.59861e-08br: 2.18409e-12bi: 6.70139e-12mag: 4.50992
+ar: 3.99866e-23ai: 4.28533e-23br: 4.09109e-27bi: 7.14599e-27mag: 5.86118e-23
+ar: 0.786325ai: 1.26944e-08br: 6.09685e-15bi: 3.39443e-16mag: 0.786325
+ar: 4.50992ai: 0br: 5.86118e-23bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 1.32964e-11bi: 2.17279e-11mag: 0.786325
+ar: 0.117983ai: 0.126441br: 1.6816e-05bi: 3.26811e-06mag: 0.172937
+ar: 0ai: 0br: 0.102053bi: 1.12749e-08mag: 0.102053
+
+Debug QR Iteration iter='17'
+ar: 4.50992ai: 3.59861e-08br: 3.80805e-13bi: 1.16842e-12mag: 4.50992
+ar: 1.53333e-24ai: 1.64325e-24br: 9.25755e-29bi: 1.61703e-28mag: 2.24752e-24
+ar: 0.786325ai: 1.26944e-08br: 7.91278e-16bi: 4.40546e-17mag: 0.786325
+ar: 4.50992ai: 0br: 2.24752e-24bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 2.92429e-12bi: 4.77863e-12mag: 0.786325
+ar: 0.117983ai: 0.126441br: 9.92339e-06bi: 1.92856e-06mag: 0.172937
+ar: 0ai: 0br: 0.102053bi: 6.18695e-09mag: 0.102053
+
+Debug QR Iteration iter='18'
+ar: 4.50992ai: 3.59861e-08br: 6.6395e-14bi: 2.03719e-13mag: 4.50992
+ar: 5.87969e-26ai: 6.30121e-26br: 2.09485e-30bi: 3.65911e-30mag: 8.61835e-26
+ar: 0.786325ai: 1.26944e-08br: 1.02696e-16bi: 5.71762e-18mag: 0.786325
+ar: 4.50992ai: 0br: 8.61835e-26bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 6.43143e-13bi: 1.05097e-12mag: 0.786325
+ar: 0.117983ai: 0.126441br: 5.85594e-06bi: 1.13807e-06mag: 0.172937
+ar: 0ai: 0br: 0.102053bi: 1.44606e-08mag: 0.102053
+
+Debug QR Iteration iter='19'
+ar: 4.50992ai: 3.59861e-08br: 1.15763e-14bi: 3.55192e-14mag: 4.50992
+ar: 2.25462e-27ai: 2.41626e-27br: 4.74033e-32bi: 8.28003e-32mag: 3.30479e-27
+ar: 0.786325ai: 1.26944e-08br: 1.33283e-17bi: 7.42059e-19mag: 0.786325
+ar: 4.50992ai: 0br: 3.30479e-27bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 1.41447e-13bi: 2.31141e-13mag: 0.786325
+ar: 0.117983ai: 0.126441br: 3.45568e-06bi: 6.71594e-07mag: 0.172937
+ar: 0ai: 0br: 0.102053bi: 1.84728e-08mag: 0.102053
+
+Debug QR Iteration iter='20'
+ar: 4.50992ai: 3.59861e-08br: 2.01837e-15bi: 6.19294e-15mag: 4.50992
+ar: 8.64557e-29ai: 9.26539e-29br: 1.07267e-33bi: 1.87365e-33mag: 1.26725e-28
+ar: 0.786325ai: 1.26944e-08br: 1.72981e-18bi: 9.63079e-20mag: 0.786325
+ar: 4.50992ai: 0br: 1.26725e-28bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 3.11086e-14bi: 5.08351e-14mag: 0.786325
+ar: 0.117983ai: 0.126441br: 2.03925e-06bi: 3.96318e-07mag: 0.172937
+ar: 0ai: 0br: 0.102053bi: 2.2298e-08mag: 0.102053
+
+Debug QR Iteration iter='21'
+ar: 4.50992ai: 3.59861e-08br: 3.51912e-16bi: 1.07977e-15mag: 4.50992
+ar: 3.31523e-30ai: 3.5529e-30br: 2.42729e-35bi: 4.2398e-35mag: 4.85941e-30
+ar: 0.786325ai: 1.26944e-08br: 2.24503e-19bi: 1.24993e-20mag: 0.786325
+ar: 4.50992ai: 0br: 4.85941e-30bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 6.84176e-15bi: 1.11802e-14mag: 0.786325
+ar: 0.117983ai: 0.126441br: 1.20339e-06bi: 2.33873e-07mag: 0.172937
+ar: 0ai: 0br: 0.102053bi: 1.86077e-08mag: 0.102053
+
+Debug QR Iteration iter='22'
+ar: 4.50992ai: 3.59861e-08br: 6.13575e-17bi: 1.88262e-16mag: 4.50992
+ar: 1.27126e-31ai: 1.3624e-31br: 5.49261e-37bi: 9.59405e-37mag: 1.86339e-31
+ar: 0.786325ai: 1.26944e-08br: 2.91371e-20bi: 1.62222e-21mag: 0.786325
+ar: 4.50992ai: 0br: 1.86339e-31bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 1.50472e-15bi: 2.45888e-15mag: 0.786325
+ar: 0.117983ai: 0.126441br: 7.1014e-07bi: 1.38012e-07mag: 0.172937
+ar: 0ai: 0br: 0.102053bi: 1.48946e-08mag: 0.102053
+
+Debug QR Iteration iter='23'
+ar: 4.50992ai: 3.59861e-08br: 1.06979e-17bi: 3.28243e-17mag: 4.50992
+ar: 4.87476e-33ai: 5.22424e-33br: 1.2429e-38bi: 2.17099e-38mag: 7.14534e-33
+ar: 0.786325ai: 1.26944e-08br: 3.78155e-21bi: 2.10539e-22mag: 0.786325
+ar: 4.50992ai: 0br: 7.14534e-33bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 3.30934e-16bi: 5.40784e-16mag: 0.786325
+ar: 0.117983ai: 0.126441br: 4.19064e-07bi: 8.1443e-08mag: 0.172937
+ar: 0ai: 0br: 0.102053bi: 1.11735e-08mag: 0.102053
+
+Debug QR Iteration iter='24'
+ar: 4.50992ai: 3.59861e-08br: 1.86523e-18bi: 5.72306e-18mag: 4.50992
+ar: 1.86927e-34ai: 2.00328e-34br: 2.81249e-40bi: 4.91264e-40mag: 2.73995e-34
+ar: 0.786325ai: 1.26944e-08br: 4.90788e-22bi: 2.73245e-23mag: 0.786325
+ar: 4.50992ai: 0br: 2.73995e-34bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 7.27827e-17bi: 1.18935e-16mag: 0.786325
+ar: 0.117983ai: 0.126441br: 2.47296e-07bi: 4.80611e-08mag: 0.172937
+ar: 0ai: 0br: 0.102053bi: 1.1175e-08mag: 0.102053
+
+Debug QR Iteration iter='25'
+ar: 4.50992ai: 3.59861e-08br: 3.25212e-19bi: 9.97842e-19mag: 4.50992
+ar: 7.16791e-36ai: 7.68179e-36br: 6.3647e-42bi: 1.11165e-41mag: 1.05066e-35
+ar: 0.786325ai: 1.26944e-08br: 6.36954e-23bi: 3.54631e-24mag: 0.786325
+ar: 4.50992ai: 0br: 1.05066e-35bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 1.60072e-17bi: 2.61576e-17mag: 0.786325
+ar: 0.117983ai: 0.126441br: 1.45926e-07bi: 2.836e-08mag: 0.172937
+ar: 0ai: 0br: 0.102053bi: 1.11756e-08mag: 0.102053
+
+Debug QR Iteration iter='26'
+ar: 4.50992ai: 3.59861e-08br: 5.67021e-20bi: 1.73978e-19mag: 4.50992
+ar: 2.7486e-37ai: 2.94566e-37br: 1.44334e-43bi: 2.52234e-43mag: 4.02886e-37
+ar: 0.786325ai: 1.26944e-08br: 8.2639e-24bi: 4.48004e-25mag: 0.786325
+ar: 4.50992ai: 0br: 4.02886e-37bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 3.52048e-18bi: 5.75287e-18mag: 0.786325
+ar: 0.117983ai: 0.126441br: 8.59801e-08bi: 1.70291e-08mag: 0.172937
+ar: 0ai: 0br: 0.102053bi: 1.11758e-08mag: 0.102053
+
+Debug QR Iteration iter='27'
+ar: 4.50992ai: 3.59861e-08br: 9.88627e-21bi: 3.03339e-20mag: 4.50992
+ar: 1.05398e-38ai: 1.12954e-38br: 2.8026e-45bi: 5.60519e-45mag: 1.54491e-38
+ar: 0.786325ai: 1.26944e-08br: 1.11415e-24bi: 7.66972e-26mag: 0.786325
+ar: 4.50992ai: 0br: 1.54491e-38bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 7.74262e-19bi: 1.26523e-18mag: 0.786325
+ar: 0.117983ai: 0.126441br: 5.59262e-08bi: 8.90192e-09mag: 0.172937
+ar: 0ai: 0br: 0.102053bi: 7.45053e-09mag: 0.102053
+
+Debug QR Iteration iter='28'
+ar: 4.50992ai: 3.59861e-08br: 1.72372e-21bi: 5.28884e-21mag: 4.50992
+ar: 4.04158e-40ai: 4.33133e-40br: 0bi: 0mag: 5.92409e-40
+ar: 0.786325ai: 1.26944e-08br: 1.64827e-25bi: 8.53814e-26mag: 0.786325
+ar: 4.50992ai: 0br: 5.92409e-40bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 1.70284e-19bi: 2.78264e-19mag: 0.786325
+ar: 0.117983ai: 0.126441br: 5.15162e-08bi: 3.17735e-08mag: 0.172937
+ar: 0ai: 0br: 0.102053bi: 7.45055e-09mag: 0.102053
+
+Debug QR Iteration iter='29'
+ar: 4.50992ai: 3.59861e-08br: 3.00537e-22bi: 9.22133e-22mag: 4.50992
+ar: 1.54984e-41ai: 1.66082e-41br: 0bi: 0mag: 2.27164e-41
+ar: 0.786325ai: 1.26944e-08br: 2.13915e-26bi: 1.10819e-26mag: 0.786325
+ar: 4.50992ai: 0br: 2.27164e-41bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 3.74529e-20bi: 6.11972e-20mag: 0.786325
+ar: 0.117987ai: 0.126436br: 3.03996e-08bi: 1.87511e-08mag: 0.172936
+ar: 0ai: 0br: 0.102052bi: 3.72527e-09mag: 0.102052
+
+Debug QR Iteration iter='30'
+ar: 4.50992ai: 3.59861e-08br: 5.24e-23bi: 1.60778e-22mag: 4.50992
+ar: 5.94151e-43ai: 6.3619e-43br: 0bi: 0mag: 8.70206e-43
+ar: 0.786325ai: 1.26944e-08br: 2.77658e-27bi: 1.43982e-27mag: 0.786325
+ar: 4.50992ai: 0br: 8.70206e-43bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 8.24501e-21bi: 1.34601e-20mag: 0.786325
+ar: 0.118075ai: 0.126429br: 1.79406e-08bi: 1.1076e-08mag: 0.172992
+ar: 0ai: 0br: 0.102085bi: 1.11759e-08mag: 0.102085
+
+Debug QR Iteration iter='31'
+ar: 4.50992ai: 3.59861e-08br: 9.13618e-24bi: 2.80324e-23mag: 4.50992
+ar: 2.24208e-44ai: 2.38221e-44br: 0bi: 0mag: 3.22299e-44
+ar: 0.786325ai: 1.26944e-08br: 3.65265e-28bi: 1.91205e-28mag: 0.786325
+ar: 4.50992ai: 0br: 3.22299e-44bi: 0mag: 4.50992
+ar: 0.786325ai: 0br: 1.85333e-21bi: 2.99952e-21mag: 0.786325
+ar: 0.120381ai: 0.127905br: 1.07237e-08bi: 6.67782e-09mag: 0.175645
+ar: 0ai: 0br: 0.103651bi: 1.11759e-08mag: 0.103651
+
+Debug QR Iteration iter='32'
+ar: 4.50992ai: 3.59861e-08br: 1.59293e-24bi: 4.88757e-24mag: 4.50992
+ar: 0.786325ai: 1.26944e-08br: nanbi: nanmag: nan
+ar: 4.50992ai: 0br: 0bi: 0mag: 4.50992
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+
+Debug QR Iteration iter='33'
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+
+Debug QR Iteration iter='34'
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+
+Debug QR Iteration iter='35'
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+
+Debug QR Iteration iter='36'
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+
+Debug QR Iteration iter='37'
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+
+Debug QR Iteration iter='38'
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+
+Debug QR Iteration iter='39'
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+
+Debug QR Iteration iter='40'
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+
+Debug QR Iteration iter='41'
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+
+Debug QR Iteration iter='42'
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+
+Debug QR Iteration iter='43'
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+
+Debug QR Iteration iter='44'
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+
+Debug QR Iteration iter='45'
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+
+Debug QR Iteration iter='46'
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+
+Debug QR Iteration iter='47'
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+
+Debug QR Iteration iter='48'
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+
+Debug QR Iteration iter='49'
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: nanai: 0br: nanbi: nanmag: nan
+ar: nanai: nanbr: nanbi: nanmag: nan
+ar: 0ai: 0br: nanbi: nanmag: nan
+DoAs Vector: 
+    nan
+    nan
+    nan
+Number Sources: 0
+...
+...
+ESPRIT Debug End
+ESPRIT Return Value: 0
+Finished All Test Cases!
+INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 2000
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-112] Total CPU user time: 4 seconds. Total CPU system time: 2 seconds. Total elapsed time: 72.421 seconds; peak allocated memory: 231.375 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 1m 18s

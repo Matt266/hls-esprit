@@ -8,10 +8,10 @@ constexpr float frequency = 3750000000.000000000000;
 constexpr float c0 = 299792458.000000000000;
 
 // ESPRIT Settings
-constexpr int vec_iters = 50;
-constexpr int val_iters = 50;
-constexpr float loading_val = 0.000000001000;
-constexpr float clipping_tol = 0.000000001000;
+constexpr int vec_iters = 300;
+constexpr int val_iters = 300;
+constexpr float loading_val = 0.000001000000;
+constexpr float clipping_tol = 0.000001000000;
 
 // True DoAs 
 constexpr float DoAs[N-1] = {-20.0, -35.0, 5.0};
