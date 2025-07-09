@@ -243,9 +243,9 @@ raw"#ifndef __TEST_DOA_RETRIEVAL_DATA_HPP__
 #define __TEST_DOA_RETRIEVAL_DATA_HPP__
 
 constexpr int N = {:d};
-constexpr float Delta = {:f};
-constexpr float frequency = {:f};
-constexpr float c0 = {:f};
+constexpr float Delta = {:.12f};
+constexpr float frequency = {:.12f};
+constexpr float c0 = {:.12f};
 
 constexpr float phasors_real[N] = {:s};
 constexpr float phasors_imag[N] = {:s};
@@ -458,20 +458,145 @@ end
 
 if  "--esprit" in ARGS || "--all" in ARGS
 
-DoAs = [-20 -35 5];
+DoAs = [-20.0 -35.0 5.0];
 pa = IsotropicArray([0 0 0 0; -6e-2 -2e-2 2e-2 6e-2])
 Δ = norm(mean(pa.r[:,2:4], dims=2)-mean(pa.r[:,1:3], dims=2))
 f = 3.75e9
-N = Int(1024)
+c0 = 299792458.0
+N = Int(500)
 SNR = 10 #dB
+
+vec_iters = 80
+val_iters = 100
+loading_val = 1e-9
+clipping_tol = 1e-9
 
 # 0 Sources #
 n = sqrt(snr2σ²(SNR)/2)*(randn(length(pa), N) + 1im*randn(length(pa), N))
 X = n
 
 X0 = X
-DoAs_est0 = rad2deg.(qr_esprit(X, Δ, f))
+DoAs_est0 = rad2deg.(qr_esprit(X, Δ, f; vec_iters=vec_iters, val_iters=val_iters, loading_val=loading_val, clipping_tol = clipping_tol))
 
 # 1 Source  #
+A = steer(pa, f, deg2rad.(-20))
+P = I(1)
+s = unconditional_signals(P, N)
+n = sqrt(snr2σ²(SNR)/2)*(randn(length(pa), N) + 1im*randn(length(pa), N))
+X = A*s+n
 
+X1 = X
+DoAs_est1 = rad2deg.(qr_esprit(X, Δ, f; vec_iters=vec_iters, val_iters=val_iters, loading_val=loading_val, clipping_tol = clipping_tol))
+
+# 2 Sources #
+A = steer(pa, f, deg2rad.([-20 -35]))
+P = [1.0 0.5; 0.5 1.0]
+s = unconditional_signals(P, N)
+n = sqrt(snr2σ²(SNR)/2)*(randn(length(pa), N) + 1im*randn(length(pa), N))
+X = A*s+n
+
+X2 = X
+DoAs_est2 = rad2deg.(qr_esprit(X, Δ, f; vec_iters=vec_iters, val_iters=val_iters, loading_val=loading_val, clipping_tol = clipping_tol))
+
+# 3 Sources #
+A = steer(pa, f, deg2rad.([-20 -35 5]))
+P = [1.0 0.5 0.8
+     0.5 1.0 0.5
+     0.8 0.5 1.0]
+s = unconditional_signals(P, N)
+n = sqrt(snr2σ²(SNR)/2)*(randn(length(pa), N) + 1im*randn(length(pa), N))
+X = A*s+n
+
+X3 = X
+DoAs_est3 = rad2deg.(qr_esprit(X, Δ, f; vec_iters=vec_iters, val_iters=val_iters, loading_val=loading_val, clipping_tol = clipping_tol))
+
+# 3 Sources Uncorrelated #
+A = steer(pa, f, deg2rad.([-20 -35 5]))
+P = I(3)
+s = unconditional_signals(P, N)
+n = sqrt(snr2σ²(SNR)/2)*(randn(length(pa), N) + 1im*randn(length(pa), N))
+X = A*s+n
+
+X4 = X
+DoAs_est4 = rad2deg.(qr_esprit(X, Δ, f; vec_iters=vec_iters, val_iters=val_iters, loading_val=loading_val, clipping_tol = clipping_tol))
+
+fmt = 
+raw"#ifndef __TEST_ESPRIT_DATA_HPP__
+#define __TEST_ESPRIT_DATA_HPP__
+
+constexpr int N = {:d};
+constexpr int numberSnapshots = {:d};
+constexpr float Delta = {:.12f};
+constexpr float frequency = {:.12f};
+constexpr float c0 = {:.12f};
+
+// ESPRIT Settings
+constexpr int vec_iters = {:d};
+constexpr int val_iters = {:d};
+constexpr float loading_val = {:.12f};
+constexpr float clipping_tol = {:.12f};
+
+// True DoAs 
+constexpr float DoAs[N-1] = {:s};
+
+// Estimations for Test Cases 0-4
+// 0: 0 Sources
+// 1: 1 Source (first value in DoAs)
+// 2: 2 Sources (first two values in DoAs)
+// 3: 3 Sources (partially correlated)
+// 4: 3 Sources (fully uncorrelated)
+constexpr float DoAs_est0[N-1] = {:s};
+constexpr float DoAs_est1[N-1] = {:s};
+constexpr float DoAs_est2[N-1] = {:s};
+constexpr float DoAs_est3[N-1] = {:s};
+constexpr float DoAs_est4[N-1] = {:s};
+
+constexpr float X0_real[N][numberSnapshots] = {:s};
+constexpr float X0_imag[N][numberSnapshots] = {:s};
+
+constexpr float X1_real[N][numberSnapshots] = {:s};
+constexpr float X1_imag[N][numberSnapshots] = {:s};
+
+constexpr float X2_real[N][numberSnapshots] = {:s};
+constexpr float X2_imag[N][numberSnapshots] = {:s};
+
+constexpr float X3_real[N][numberSnapshots] = {:s};
+constexpr float X3_imag[N][numberSnapshots] = {:s};
+
+constexpr float X4_real[N][numberSnapshots] = {:s};
+constexpr float X4_imag[N][numberSnapshots] = {:s};
+
+#endif //__TEST_ESPRIT_DATA_HPP__"
+
+content = format(fmt,
+    length(pa),
+    N,
+    Δ,
+    f,
+    c0,
+    vec_iters,
+    val_iters,
+    loading_val,
+    clipping_tol,
+    wrap_long_line(format_cpp_array(DoAs[:])),
+    wrap_long_line(format_cpp_array(DoAs_est0)),
+    wrap_long_line(format_cpp_array(DoAs_est1)),
+    wrap_long_line(format_cpp_array(DoAs_est2)),
+    wrap_long_line(format_cpp_array(DoAs_est3)),
+    wrap_long_line(format_cpp_array(DoAs_est4)),
+    wrap_long_line(format_cpp_array(real.(X0))),
+    wrap_long_line(format_cpp_array(imag.(X0))),
+    wrap_long_line(format_cpp_array(real.(X1))),
+    wrap_long_line(format_cpp_array(imag.(X1))),
+    wrap_long_line(format_cpp_array(real.(X2))),
+    wrap_long_line(format_cpp_array(imag.(X2))),
+    wrap_long_line(format_cpp_array(real.(X3))),
+    wrap_long_line(format_cpp_array(imag.(X3))),
+    wrap_long_line(format_cpp_array(real.(X4))),
+    wrap_long_line(format_cpp_array(imag.(X4))),
+)
+
+open(joinpath(@__DIR__,"test_esprit_data.hpp"), "w") do file
+    write(file, content)
+end
 end

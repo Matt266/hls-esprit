@@ -22,14 +22,20 @@ int test_eigvals (float tol) {
         #define print_eigval printf("%.9f %cj%.9f", eigval.real(), (eigval.imag() >= 0.0 ? '+' : '-'), fabs(eigval.imag()));
 
         if (abs(eigval.real() - Avals_real[r]) > tol){
+            printf("\nWrong Result for Eigenvalue '%d': \n", r+1);
             print_eigval
+            printf("\n");
             return 1;
         } else if (abs(eigval.imag() - Avals_imag[r]) > tol) {
+            printf("\nWrong Result for Eigenvalue '%d': \n", r+1);
             print_eigval
+            printf("\n");
             return 2;
         }
-        if (std::isnan(eigval.real()) || std::isnan(eigval.real())){
+        if (std::isnan(eigval.real()) || std::isnan(eigval.imag())){
+            printf("\nValue 'NaN' for Eigenvalue '%d': \n", r+1);
             print_eigval
+            printf("\n");
             return 3;
         }
     }
@@ -66,14 +72,20 @@ int test_eigvecs (float tol) {
         #define print_eigval printf("%.9f %cj%.9f", eigval.real(), (eigval.imag() >= 0.0 ? '+' : '-'), fabs(eigval.imag()));
 
         if (abs(eigval.real() - Avals_real[r]) > tol){
+            printf("\nWrong Result for Eigenvalue '%d': \n", r+1);
             print_eigval
+            printf("\n");
             return 1;
         } else if (abs(eigval.imag() - Avals_imag[r]) > tol) {
+            printf("\nWrong Result for Eigenvalue '%d': \n", r+1);
             print_eigval
+            printf("\n");
             return 2;
         }
-        if (std::isnan(eigval.real()) || std::isnan(eigval.real())){
+        if (std::isnan(eigval.real()) || std::isnan(eigval.imag())){
+            printf("\nValue 'NaN' for Eigenvalue '%d': \n", r+1);
             print_eigval
+            printf("\n");
             return 3;
         }
     }

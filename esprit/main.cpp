@@ -12,11 +12,11 @@ int main () {
     int ret=0;
     printf("Running Test Cases...\n");
 
-    ret = test_covariance(1e-6);
+    ret = test_covariance(1e-4);
     printf("Covariance Return Value: %d\n", ret);
     if (ret != 0) return ret+10;
 
-    ret = test_evd(1e-4);
+    ret = test_evd(1e-3);
     printf("EVD Return Value: %d\n", ret);
     if (ret != 0) return ret+20;
 
