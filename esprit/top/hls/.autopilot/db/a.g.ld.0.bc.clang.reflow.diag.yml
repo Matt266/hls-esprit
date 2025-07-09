@@ -3709,7 +3709,7 @@ Args:
 Pass:            reflow-aggr
 Name:            AggrSucc
 DebugLoc:        { File: ./esprit.hpp, Line: 40, Column: 37 }
-Function:        _Z6espritILi4EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERiff
+Function:        _Z6espritILi4ELi10ELi180EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERiff
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -3724,8 +3724,8 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 75, Column: 40 }
-Function:        _Z12qr_iterationILi3E27default_qr_iteration_traitsEvRN3hls6streamINS1_9x_complexIfEELi0EEES6_
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 71, Column: 40 }
+Function:        _Z12qr_iterationILi3ELi180EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -3741,7 +3741,7 @@ Args:
 Pass:            reflow-aggr
 Name:            AggrSucc
 DebugLoc:        { File: ./esprit.hpp, Line: 38, Column: 37 }
-Function:        _Z6espritILi4EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERiff
+Function:        _Z6espritILi4ELi10ELi180EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERiff
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -3756,8 +3756,8 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 77, Column: 37 }
-Function:        _Z12qr_iterationILi3E27default_qr_iteration_traitsEvRN3hls6streamINS1_9x_complexIfEELi0EEES6_
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 73, Column: 37 }
+Function:        _Z12qr_iterationILi3ELi180EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -3772,7 +3772,7 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 50, Column: 37 }
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 46, Column: 37 }
 Function:        _Z19qr_single_iterationILi3EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_
 Args:            
   - String:          'Aggregating '
@@ -3788,7 +3788,7 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 52, Column: 37 }
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 48, Column: 37 }
 Function:        _Z19qr_single_iterationILi3EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_
 Args:            
   - String:          'Aggregating '
@@ -3805,7 +3805,7 @@ Args:
 Pass:            reflow-aggr
 Name:            AggrSucc
 DebugLoc:        { File: ./esprit.hpp, Line: 36, Column: 37 }
-Function:        _Z6espritILi4EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERiff
+Function:        _Z6espritILi4ELi10ELi180EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERiff
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -3888,7 +3888,7 @@ Args:
 Pass:            reflow-aggr
 Name:            AggrSucc
 DebugLoc:        { File: ./esprit.hpp, Line: 34, Column: 37 }
-Function:        _Z6espritILi4EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERiff
+Function:        _Z6espritILi4ELi10ELi180EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERiff
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -3904,7 +3904,7 @@ Args:
 Pass:            reflow-aggr
 Name:            AggrSucc
 DebugLoc:        { File: ./esprit.hpp, Line: 30, Column: 37 }
-Function:        _Z6espritILi4EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERiff
+Function:        _Z6espritILi4ELi10ELi180EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERiff
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -3920,7 +3920,7 @@ Args:
 Pass:            reflow-aggr
 Name:            AggrSucc
 DebugLoc:        { File: ./esprit.hpp, Line: 32, Column: 37 }
-Function:        _Z6espritILi4EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERiff
+Function:        _Z6espritILi4ELi10ELi180EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERiff
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -3935,8 +3935,8 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 167, Column: 40 }
-Function:        _Z12qr_iterationILi4E27default_qr_iteration_traitsEvRN3hls6streamINS1_9x_complexIfEELi0EEES6_S6_
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 163, Column: 40 }
+Function:        _Z12qr_iterationILi4ELi10EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -3952,7 +3952,7 @@ Args:
 Pass:            reflow-aggr
 Name:            AggrSucc
 DebugLoc:        { File: ./esprit.hpp, Line: 26, Column: 37 }
-Function:        _Z6espritILi4EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERiff
+Function:        _Z6espritILi4ELi10ELi180EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERiff
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -3968,7 +3968,7 @@ Args:
 Pass:            reflow-aggr
 Name:            AggrSucc
 DebugLoc:        { File: ./esprit.hpp, Line: 28, Column: 37 }
-Function:        _Z6espritILi4EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERiff
+Function:        _Z6espritILi4ELi10ELi180EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERiff
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -3983,8 +3983,8 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 171, Column: 37 }
-Function:        _Z12qr_iterationILi4E27default_qr_iteration_traitsEvRN3hls6streamINS1_9x_complexIfEELi0EEES6_S6_
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 167, Column: 37 }
+Function:        _Z12qr_iterationILi4ELi10EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -3999,8 +3999,8 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 169, Column: 37 }
-Function:        _Z12qr_iterationILi4E27default_qr_iteration_traitsEvRN3hls6streamINS1_9x_complexIfEELi0EEES6_S6_
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 165, Column: 37 }
+Function:        _Z12qr_iterationILi4ELi10EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -4015,8 +4015,8 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 173, Column: 37 }
-Function:        _Z12qr_iterationILi4E27default_qr_iteration_traitsEvRN3hls6streamINS1_9x_complexIfEELi0EEES6_S6_
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 169, Column: 37 }
+Function:        _Z12qr_iterationILi4ELi10EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -4031,7 +4031,7 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 130, Column: 37 }
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 126, Column: 37 }
 Function:        _Z19qr_single_iterationILi4EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_S5_
 Args:            
   - String:          'Aggregating '
@@ -4047,7 +4047,7 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 132, Column: 37 }
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 128, Column: 37 }
 Function:        _Z19qr_single_iterationILi4EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_S5_
 Args:            
   - String:          'Aggregating '
@@ -4063,7 +4063,7 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 128, Column: 37 }
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 124, Column: 37 }
 Function:        _Z19qr_single_iterationILi4EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_S5_
 Args:            
   - String:          'Aggregating '
@@ -4079,7 +4079,7 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 134, Column: 37 }
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 130, Column: 37 }
 Function:        _Z19qr_single_iterationILi4EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_S5_
 Args:            
   - String:          'Aggregating '
@@ -4096,7 +4096,7 @@ Args:
 Pass:            reflow-aggr
 Name:            AggrSucc
 DebugLoc:        { File: ./esprit.hpp, Line: 24, Column: 37 }
-Function:        _Z6espritILi4EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERiff
+Function:        _Z6espritILi4ELi10ELi180EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERiff
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -4466,25 +4466,25 @@ Args:
 --- !Passed
 Pass:            reflow-occurrence-inference
 Name:            OccurrenceInference
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 178, Column: 27 }
-Function:        _Z12qr_iterationILi4E27default_qr_iteration_traitsEvRN3hls6streamINS1_9x_complexIfEELi0EEES6_S6_
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 174, Column: 27 }
+Function:        _Z12qr_iterationILi4ELi10EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_
 Args:            
   - String:          'Occurrence cycles within '''
-  - LoopName:        VITIS_LOOP_178_2
+  - LoopName:        VITIS_LOOP_174_2
   - String:          '''('
-  - LoopLoc:         './qr_iteration.hpp:178:27'
+  - LoopLoc:         './qr_iteration.hpp:174:27'
   - String:          ') has been inferred.'
 ...
 --- !Passed
 Pass:            reflow-occurrence-inference
 Name:            OccurrenceInference
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 177, Column: 20 }
-Function:        _Z12qr_iterationILi4E27default_qr_iteration_traitsEvRN3hls6streamINS1_9x_complexIfEELi0EEES6_S6_
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 173, Column: 20 }
+Function:        _Z12qr_iterationILi4ELi10EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_
 Args:            
   - String:          'Occurrence cycles within '''
-  - LoopName:        VITIS_LOOP_177_1
+  - LoopName:        VITIS_LOOP_173_1
   - String:          '''('
-  - LoopLoc:         './qr_iteration.hpp:177:20'
+  - LoopLoc:         './qr_iteration.hpp:173:20'
   - String:          ') has been inferred.'
 ...
 --- !HLSReportInfo
@@ -5062,8 +5062,8 @@ Args:
 --- !Passed
 Pass:            reflow-loop-flatten-cost-model
 Name:            FlattenOffInference
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 195, Column: 21 }
-Function:        _Z12qr_iterationILi4E27default_qr_iteration_traitsEvRN3hls6streamINS1_9x_complexIfEELi0EEES6_S6_
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 191, Column: 21 }
+Function:        _Z12qr_iterationILi4ELi10EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_
 Args:            
   - String:          'Automatically disabling loop flattening for loop '''
   - LoopName:        iteration_loop
@@ -5072,8 +5072,8 @@ Args:
 --- !Passed
 Pass:            reflow-loop-flatten-cost-model
 Name:            AutoParallelPerformanceDrivenVerbosePassed
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 195, Column: 21 }
-Function:        _Z12qr_iterationILi4E27default_qr_iteration_traitsEvRN3hls6streamINS1_9x_complexIfEELi0EEES6_S6_
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 191, Column: 21 }
+Function:        _Z12qr_iterationILi4ELi10EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_
 Args:            
   - PragmaType:      loop_flatten
   - String:          ' '
@@ -5081,21 +5081,21 @@ Args:
   - String:          ' '
   - PragmaIsAuto:    '1'
   - String:          ' '
-  - PragmaFunction:  'qr_iteration<4, default_qr_iteration_traits>'
+  - PragmaFunction:  'qr_iteration<4, 10>'
   - String:          ' '
-  - PragmaSrcLoc:    './qr_iteration.hpp:195:21'
-    DebugLoc:        { File: ./qr_iteration.hpp, Line: 195, Column: 21 }
+  - PragmaSrcLoc:    './qr_iteration.hpp:191:21'
+    DebugLoc:        { File: ./qr_iteration.hpp, Line: 191, Column: 21 }
   - LoopName:        iteration_loop
   - String:          ' '
-  - LoopLoc:         './qr_iteration.hpp:195:21'
-    DebugLoc:        { File: ./qr_iteration.hpp, Line: 195, Column: 21 }
+  - LoopLoc:         './qr_iteration.hpp:191:21'
+    DebugLoc:        { File: ./qr_iteration.hpp, Line: 191, Column: 21 }
   - String:          ' '
 ...
 --- !Passed
 Pass:            reflow-loop-flatten-cost-model
 Name:            FlattenOffInference
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 88, Column: 21 }
-Function:        _Z12qr_iterationILi3E27default_qr_iteration_traitsEvRN3hls6streamINS1_9x_complexIfEELi0EEES6_
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 84, Column: 21 }
+Function:        _Z12qr_iterationILi3ELi180EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_
 Args:            
   - String:          'Automatically disabling loop flattening for loop '''
   - LoopName:        iteration_loop
@@ -5104,8 +5104,8 @@ Args:
 --- !Passed
 Pass:            reflow-loop-flatten-cost-model
 Name:            AutoParallelPerformanceDrivenVerbosePassed
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 88, Column: 21 }
-Function:        _Z12qr_iterationILi3E27default_qr_iteration_traitsEvRN3hls6streamINS1_9x_complexIfEELi0EEES6_
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 84, Column: 21 }
+Function:        _Z12qr_iterationILi3ELi180EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_
 Args:            
   - PragmaType:      loop_flatten
   - String:          ' '
@@ -5113,14 +5113,14 @@ Args:
   - String:          ' '
   - PragmaIsAuto:    '1'
   - String:          ' '
-  - PragmaFunction:  'qr_iteration<3, default_qr_iteration_traits>'
+  - PragmaFunction:  'qr_iteration<3, 180>'
   - String:          ' '
-  - PragmaSrcLoc:    './qr_iteration.hpp:88:21'
-    DebugLoc:        { File: ./qr_iteration.hpp, Line: 88, Column: 21 }
+  - PragmaSrcLoc:    './qr_iteration.hpp:84:21'
+    DebugLoc:        { File: ./qr_iteration.hpp, Line: 84, Column: 21 }
   - LoopName:        iteration_loop
   - String:          ' '
-  - LoopLoc:         './qr_iteration.hpp:88:21'
-    DebugLoc:        { File: ./qr_iteration.hpp, Line: 88, Column: 21 }
+  - LoopLoc:         './qr_iteration.hpp:84:21'
+    DebugLoc:        { File: ./qr_iteration.hpp, Line: 84, Column: 21 }
   - String:          ' '
 ...
 --- !Passed

@@ -225,7 +225,7 @@ for.body.split:2 %speclooptripcount_ln47 = speclooptripcount void @_ssdm_op_Spec
 
 <Node id="16" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body.split:3 %specloopname_ln47 = specloopname void @_ssdm_op_SpecLoopName, void @empty_27
+for.body.split:3 %specloopname_ln47 = specloopname void @_ssdm_op_SpecLoopName, void @empty_26
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln47"/></StgValue>
@@ -542,7 +542,7 @@ for.body.split:18 %br_ln47 = br void %for.body
 </dataflow>
 <dataflow id="99" from="_ssdm_op_SpecLoopName" to="specloopname_ln47" fromId="98" toId="17">
 </dataflow>
-<dataflow id="101" from="empty_27" to="specloopname_ln47" fromId="100" toId="17">
+<dataflow id="101" from="empty_26" to="specloopname_ln47" fromId="100" toId="17">
 </dataflow>
 <dataflow id="103" from="_ssdm_op_Read.ap_fifo.volatile.i64P0A" to="vectorCovarianceEigvalsStrm_read" fromId="102" toId="18">
 </dataflow>

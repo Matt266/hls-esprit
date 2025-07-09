@@ -63,8 +63,8 @@ input   ap_continue;
 output   ap_idle;
 output   ap_ready;
 input  [63:0] vectorCovarianceEigvalsStrm_dout;
-input  [4:0] vectorCovarianceEigvalsStrm_num_data_valid;
-input  [4:0] vectorCovarianceEigvalsStrm_fifo_cap;
+input  [2:0] vectorCovarianceEigvalsStrm_num_data_valid;
+input  [2:0] vectorCovarianceEigvalsStrm_fifo_cap;
 input   vectorCovarianceEigvalsStrm_empty_n;
 output   vectorCovarianceEigvalsStrm_read;
 output  [31:0] ap_return;
@@ -450,8 +450,8 @@ top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1 grp_mdl_4_default_mdl_trai
     .ap_idle(grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1_fu_319_ap_idle),
     .ap_ready(grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1_fu_319_ap_ready),
     .vectorCovarianceEigvalsStrm_dout(vectorCovarianceEigvalsStrm_dout),
-    .vectorCovarianceEigvalsStrm_num_data_valid(5'd0),
-    .vectorCovarianceEigvalsStrm_fifo_cap(5'd0),
+    .vectorCovarianceEigvalsStrm_num_data_valid(3'd0),
+    .vectorCovarianceEigvalsStrm_fifo_cap(3'd0),
     .vectorCovarianceEigvalsStrm_empty_n(vectorCovarianceEigvalsStrm_empty_n),
     .vectorCovarianceEigvalsStrm_read(grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1_fu_319_vectorCovarianceEigvalsStrm_read),
     .eigvals_address0(grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1_fu_319_eigvals_address0),

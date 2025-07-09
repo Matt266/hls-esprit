@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'copy_matrxStrm_4_s'" level="0">
-<item name = "Date">Wed Jul  9 10:57:58 2025
+<item name = "Date">Wed Jul  9 12:44:39 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -35,7 +35,7 @@
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- VITIS_LOOP_113_1_VITIS_LOOP_114_2">16, 16, 2, 1, 1, 16, yes</column>
+<column name="- VITIS_LOOP_109_1_VITIS_LOOP_110_2">16, 16, 2, 1, 1, 16, yes</column>
 </table>
 </item>
 </section>

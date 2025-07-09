@@ -38,7 +38,7 @@
 | Function                                  | Location                  | Compile/Link      | Unroll/Inline   | Array/Struct     | Performance     | HW Transforms   |
 +-------------------------------------------+---------------------------+-------------------+-----------------+------------------+-----------------+-----------------+
 | + top                                     | top.cpp:4                 | 113,701 *         | 8,660           | 10,332           | 8,973           | 9,243           |
-|  + esprit<4>                              | esprit.hpp:22             | 113,650           | 8,633           | 10,313           | 8,945           | 9,192           |
+|  + esprit<4, 10, 180>                     | esprit.hpp:22             | 113,650           | 8,633           | 10,313           | 8,945           | 9,192           |
 |   + welford_covariance<4>                 | welford_covariance.hpp:8  |    663            |  225            |   864            |  612            |  542            |
 |      x_complex                            | hls_x_complex.h:50        |     24 (4 calls)  |                 |                  |                 |                 |
 |    + operator-                            | hls_x_complex.h:244       |    111 (3 calls)  |                 |                  |                 |                 |
@@ -59,9 +59,9 @@
 |        real                               | hls_x_complex.h:65        |      4 (2 calls)  |                 |                  |                 |                 |
 |        imag                               | hls_x_complex.h:70        |      4 (2 calls)  |                 |                  |                 |                 |
 |        x_complex                          | hls_x_complex.h:48        |      7            |                 |                  |                 |                 |
-|   + qr_iteration<4, default_qr_i...       | qr_iteration.hpp:165      | 18,249            | 1,219           | 1,722            | 1,425           | 1,507           |
+|   + qr_iteration<4, 10>                   | qr_iteration.hpp:161      | 18,249            | 1,219           | 1,722            | 1,425           | 1,507           |
 |      x_complex                            | hls_x_complex.h:50        |     12 (2 calls)  |                 |                  |                 |                 |
-|    + qr_single_iteration<4>               | qr_iteration.hpp:125      | 17,996            | 1,134           | 1,532            | 1,233           | 1,303           |
+|    + qr_single_iteration<4>               | qr_iteration.hpp:121      | 17,996            | 1,134           | 1,532            | 1,233           | 1,303           |
 |     + qrf<false, 4, 4, hls::x_comp...     | qrf.hpp:867               | 17,116            |  618            |   770            |  631            |  634            |
 |      + qrf_alt<false, 4, 4, my_qr_i...    | qrf.hpp:702               | 17,114            |  616            |   768            |  629            |  632            |
 |         qrf_alt_config                    | qrf.hpp:488               |    263            |                 |                  |                 |                 |
@@ -143,7 +143,7 @@
 |           imag                            | hls_x_complex.h:72        |      4            |                 |                  |                 |                 |
 |         qrf_vm<hls::x_complex<float>...   | qrf.hpp:124               |                   |   34 (2 calls)  |    34 (2 calls)  |                 |                 |
 |         abs                               | absfloat.cpp:6            |                   |                 |                  |   40 (5 calls)  |   40 (5 calls)  |
-|       copy_matrxStrm<4>                   | qr_iteration.hpp:112      |     41            |   17            |    37            |   37            |   42            |
+|       copy_matrxStrm<4>                   | qr_iteration.hpp:108      |     41            |   17            |    37            |   37            |   42            |
 |     + matrixMultiply<xf::solver::N...     | matrix_multiply.hpp:652   |    786 (2 calls)  |  466 (2 calls)  |   708 (2 calls)  |  548 (2 calls)  |  608 (2 calls)  |
 |      + matrixMultiplyTop<xf::solver...    | matrix_multiply.hpp:543   |    584 (2 calls)  |                 |                  |                 |                 |
 |       + matrixMultiplyAddTree<xf::so...   | matrix_multiply.hpp:407   |    580 (2 calls)  |                 |                  |                 |                 |
@@ -332,8 +332,8 @@
 |           imag                            | hls_x_complex.h:70        |      2            |                 |                  |                 |                 |
 |     + matrixMultiplyAddTree<xf::so...     | matrix_multiply.hpp:407   |                   |  127            |   127            |   65            |   72            |
 |        operator*                          | hls_x_complex.h:119       |                   |   39 (3 calls)  |    39 (3 calls)  |                 |                 |
-|   + qr_iteration<3, default_qr_i...       | qr_iteration.hpp:73       | 17,671            |  890            | 1,169            |  968            | 1,024           |
-|    + qr_single_iteration<3>               | qr_iteration.hpp:47       | 17,536            |  834            | 1,071            |  870            |  905            |
+|   + qr_iteration<3, 180>                  | qr_iteration.hpp:69       | 17,671            |  890            | 1,169            |  968            | 1,024           |
+|    + qr_single_iteration<3>               | qr_iteration.hpp:43       | 17,536            |  834            | 1,071            |  870            |  905            |
 |     + qrf<false, 3, 3, hls::x_comp...     | qrf.hpp:867               | 17,116            |  618            |   770            |  631            |  634            |
 |      + qrf_alt<false, 3, 3, my_qr_i...    | qrf.hpp:702               | 17,114            |  616            |   768            |  629            |  632            |
 |         qrf_alt_config                    | qrf.hpp:488               |    263            |                 |                  |                 |                 |

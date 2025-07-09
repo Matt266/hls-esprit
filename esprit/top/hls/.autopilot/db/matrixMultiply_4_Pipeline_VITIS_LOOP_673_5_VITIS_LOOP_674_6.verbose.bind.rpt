@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'matrixMultiply_4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6'
 ================================================================
-* Date:           Wed Jul  9 10:58:40 2025
+* Date:           Wed Jul  9 12:45:13 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+----------+------------+
     |  Clock |  Target  | Estimated| Uncertainty|
     +--------+----------+----------+------------+
-    |ap_clk  |  40.00 ns|  2.721 ns|    10.80 ns|
+    |ap_clk  |  40.00 ns|  2.622 ns|    10.80 ns|
     +--------+----------+----------+------------+
 
 + Latency: 
@@ -119,7 +119,7 @@ ST_1 : Operation 35 [1/1] (0.42ns)   --->   "%store_ln673 = store i2 %select_ln6
 ST_1 : Operation 36 [1/1] (0.42ns)   --->   "%store_ln674 = store i2 %add_ln674, i2 %c" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:674]   --->   Operation 36 'store' 'store_ln674' <Predicate = (!icmp_ln673)> <Delay = 0.42>
 ST_1 : Operation 47 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 47 'ret' 'ret_ln0' <Predicate = (icmp_ln673)> <Delay = 0.42>
 
-State 2 <SV = 1> <Delay = 2.72>
+State 2 <SV = 1> <Delay = 2.62>
 ST_2 : Operation 37 [1/1] (0.00ns)   --->   "%specloopname_ln0 = specloopname void @_ssdm_op_SpecLoopName, void @VITIS_LOOP_673_5_VITIS_LOOP_674_6_str"   --->   Operation 37 'specloopname' 'specloopname_ln0' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 38 [1/1] (0.00ns)   --->   "%speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 9, i64 9, i64 9"   --->   Operation 38 'speclooptripcount' 'speclooptripcount_ln0' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 39 [1/1] (0.00ns)   --->   "%specpipeline_ln675 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:675]   --->   Operation 39 'specpipeline' 'specpipeline_ln675' <Predicate = true> <Delay = 0.00>
@@ -128,7 +128,7 @@ ST_2 : Operation 41 [1/2] (0.67ns)   --->   "%C_im_load = load i4 %C_im_addr" [C
 ST_2 : Operation 42 [1/1] (0.00ns)   --->   "%bitcast_ln676 = bitcast i32 %C_re_load" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:676]   --->   Operation 42 'bitcast' 'bitcast_ln676' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 43 [1/1] (0.00ns)   --->   "%bitcast_ln676_1 = bitcast i32 %C_im_load" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:676]   --->   Operation 43 'bitcast' 'bitcast_ln676_1' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 44 [1/1] (0.00ns)   --->   "%p_0 = bitconcatenate i64 @_ssdm_op_BitConcatenate.i64.i32.i32, i32 %bitcast_ln676_1, i32 %bitcast_ln676" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:676]   --->   Operation 44 'bitconcatenate' 'p_0' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 45 [1/1] (2.04ns)   --->   "%write_ln676 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixPsiStrm, i64 %p_0" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:676]   --->   Operation 45 'write' 'write_ln676' <Predicate = true> <Delay = 2.04> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
+ST_2 : Operation 45 [1/1] (1.94ns)   --->   "%write_ln676 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixPsiStrm, i64 %p_0" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:676]   --->   Operation 45 'write' 'write_ln676' <Predicate = true> <Delay = 1.94> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.94> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 9> <FIFO>
 ST_2 : Operation 46 [1/1] (0.00ns)   --->   "%br_ln674 = br void %for.inc46" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:674]   --->   Operation 46 'br' 'br_ln674' <Predicate = true> <Delay = 0.00>
 
 

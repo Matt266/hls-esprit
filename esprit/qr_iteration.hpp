@@ -39,10 +39,6 @@ struct my_qr_iteration_mmul_traits{
     static const int UNROLL_FACTOR = 16; // Specify the inner loop unrolling factor
 };
 
-struct default_qr_iteration_traits{
-    static const int iters = 180;
-};
-
 template<int N>
 void qr_single_iteration (hls::stream<hls::x_complex<float>> &matrixTinStrm, hls::stream<hls::x_complex<float>> &matrixToutStrm){
     #pragma HLS DATAFLOW
@@ -69,7 +65,7 @@ void qr_single_iteration (hls::stream<hls::x_complex<float>> &matrixTinStrm, hls
  * @param vectorEigvalsStrm     Stream of eigenvalues of A
  */
 
-template<int N, typename QR_ITERATION_TRAITS=default_qr_iteration_traits>
+template<int N, int iters=180>
 void qr_iteration (hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm) {
     // values become 'NaN' after some iterations for float
     hls::stream<hls::x_complex<float>> matrixTinStrm;
@@ -85,7 +81,7 @@ void qr_iteration (hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<
         }
     }
 
-    iteration_loop: for(unsigned int i = 0; i < QR_ITERATION_TRAITS::iters; i++){
+    iteration_loop: for(unsigned int i = 0; i < iters; i++){
         qr_single_iteration<N>(matrixTinStrm, matrixToutStrm);
 
         for(int r = 0; r < N; r++){
@@ -161,7 +157,7 @@ void qr_single_iteration(hls::stream<hls::x_complex<float>> &matrixTinStrm, hls:
  * @param vectorEigvecsStrm     Stream of eigenvectors of A
  */
  
-template<int N, typename QR_ITERATION_TRAITS=default_qr_iteration_traits>
+template<int N, int iters=180>
 void qr_iteration(hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm, hls::stream<hls::x_complex<float>> &matrixEigvecsStrm){
     // values become 'NaN' after some iterations for float
     hls::stream<hls::x_complex<float>> matrixTinStrm;
@@ -192,7 +188,7 @@ void qr_iteration(hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<h
         }
     }
 
-    iteration_loop: for(unsigned int i = 0; i < QR_ITERATION_TRAITS::iters; i++){
+    iteration_loop: for(unsigned int i = 0; i < iters; i++){
         qr_single_iteration<N>(matrixTinStrm, matrixToutStrm, matrixUinStrm, matrixUoutStrm);
 
         for(int r = 0; r < N; r++){

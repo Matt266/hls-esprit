@@ -17,8 +17,8 @@ port (
     ap_idle : OUT STD_LOGIC;
     ap_ready : OUT STD_LOGIC;
     vectorCovarianceEigvalsStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
-    vectorCovarianceEigvalsStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
-    vectorCovarianceEigvalsStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
+    vectorCovarianceEigvalsStrm_num_data_valid : IN STD_LOGIC_VECTOR (2 downto 0);
+    vectorCovarianceEigvalsStrm_fifo_cap : IN STD_LOGIC_VECTOR (2 downto 0);
     vectorCovarianceEigvalsStrm_empty_n : IN STD_LOGIC;
     vectorCovarianceEigvalsStrm_read : OUT STD_LOGIC;
     eigvals_address0 : OUT STD_LOGIC_VECTOR (1 downto 0);

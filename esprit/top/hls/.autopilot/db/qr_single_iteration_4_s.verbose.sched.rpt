@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qr_single_iteration_4_s'
 ================================================================
-* Date:           Wed Jul  9 10:58:05 2025
+* Date:           Wed Jul  9 12:44:45 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -85,23 +85,23 @@ ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%matrixQStrm1 = alloca i64 1"   --->
 ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%matrixQStrm2 = alloca i64 1"   --->   Operation 8 'alloca' 'matrixQStrm2' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
 ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%matrixQStrm3 = alloca i64 1"   --->   Operation 9 'alloca' 'matrixQStrm3' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
 ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%matrixRStrm = alloca i64 1"   --->   Operation 10 'alloca' 'matrixRStrm' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
-ST_1 : Operation 11 [2/2] (0.00ns)   --->   "%call_ln137 = call void @qrf<false,4,4,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<4>>, i64 %matrixTinStrm, i64 %matrixQStrm1, i64 %matrixRStrm, i2 %CONFIG_BATCH_CNTS_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1" [./qr_iteration.hpp:137]   --->   Operation 11 'call' 'call_ln137' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_1 : Operation 11 [2/2] (0.00ns)   --->   "%call_ln133 = call void @qrf<false,4,4,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<4>>, i64 %matrixTinStrm, i64 %matrixQStrm1, i64 %matrixRStrm, i2 %CONFIG_BATCH_CNTS_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1" [./qr_iteration.hpp:133]   --->   Operation 11 'call' 'call_ln133' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 2 <SV = 1> <Delay = 0.00>
-ST_2 : Operation 12 [1/2] (0.00ns)   --->   "%call_ln137 = call void @qrf<false,4,4,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<4>>, i64 %matrixTinStrm, i64 %matrixQStrm1, i64 %matrixRStrm, i2 %CONFIG_BATCH_CNTS_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1" [./qr_iteration.hpp:137]   --->   Operation 12 'call' 'call_ln137' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_2 : Operation 12 [1/2] (0.00ns)   --->   "%call_ln133 = call void @qrf<false,4,4,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<4>>, i64 %matrixTinStrm, i64 %matrixQStrm1, i64 %matrixRStrm, i2 %CONFIG_BATCH_CNTS_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1" [./qr_iteration.hpp:133]   --->   Operation 12 'call' 'call_ln133' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 3 <SV = 2> <Delay = 0.00>
-ST_3 : Operation 13 [2/2] (0.00ns)   --->   "%call_ln142 = call void @copy_matrxStrm<4>, i64 %matrixQStrm1, i64 %matrixQStrm2, i64 %matrixQStrm3" [./qr_iteration.hpp:142]   --->   Operation 13 'call' 'call_ln142' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_3 : Operation 13 [2/2] (0.00ns)   --->   "%call_ln138 = call void @copy_matrxStrm<4>, i64 %matrixQStrm1, i64 %matrixQStrm2, i64 %matrixQStrm3" [./qr_iteration.hpp:138]   --->   Operation 13 'call' 'call_ln138' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 4 <SV = 3> <Delay = 1.64>
-ST_4 : Operation 14 [1/2] (1.64ns)   --->   "%call_ln142 = call void @copy_matrxStrm<4>, i64 %matrixQStrm1, i64 %matrixQStrm2, i64 %matrixQStrm3" [./qr_iteration.hpp:142]   --->   Operation 14 'call' 'call_ln142' <Predicate = true> <Delay = 1.64> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_4 : Operation 14 [1/2] (1.64ns)   --->   "%call_ln138 = call void @copy_matrxStrm<4>, i64 %matrixQStrm1, i64 %matrixQStrm2, i64 %matrixQStrm3" [./qr_iteration.hpp:138]   --->   Operation 14 'call' 'call_ln138' <Predicate = true> <Delay = 1.64> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 5 <SV = 4> <Delay = 0.00>
-ST_5 : Operation 15 [2/2] (0.00ns)   --->   "%call_ln145 = call void @matrixMultiply, i64 %matrixRStrm, i64 %matrixQStrm2, i64 %matrixToutStrm" [./qr_iteration.hpp:145]   --->   Operation 15 'call' 'call_ln145' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_5 : Operation 16 [2/2] (0.00ns)   --->   "%call_ln150 = call void @matrixMultiply.1, i64 %matrixUinStrm, i64 %matrixQStrm3, i64 %matrixUoutStrm" [./qr_iteration.hpp:150]   --->   Operation 16 'call' 'call_ln150' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_5 : Operation 15 [2/2] (0.00ns)   --->   "%call_ln141 = call void @matrixMultiply, i64 %matrixRStrm, i64 %matrixQStrm2, i64 %matrixToutStrm" [./qr_iteration.hpp:141]   --->   Operation 15 'call' 'call_ln141' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_5 : Operation 16 [2/2] (0.00ns)   --->   "%call_ln146 = call void @matrixMultiply.1, i64 %matrixUinStrm, i64 %matrixQStrm3, i64 %matrixUoutStrm" [./qr_iteration.hpp:146]   --->   Operation 16 'call' 'call_ln146' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 6 <SV = 5> <Delay = 0.00>
-ST_6 : Operation 17 [1/1] (0.00ns)   --->   "%specdataflowpipeline_ln126 = specdataflowpipeline void @_ssdm_op_SpecDataflowPipeline, i32 4294967295, i32 0, void @empty_6" [./qr_iteration.hpp:126]   --->   Operation 17 'specdataflowpipeline' 'specdataflowpipeline_ln126' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 17 [1/1] (0.00ns)   --->   "%specdataflowpipeline_ln122 = specdataflowpipeline void @_ssdm_op_SpecDataflowPipeline, i32 4294967295, i32 0, void @empty_6" [./qr_iteration.hpp:122]   --->   Operation 17 'specdataflowpipeline' 'specdataflowpipeline_ln122' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 18 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixUoutStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 18 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 19 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixUinStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 19 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 20 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixToutStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 20 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
@@ -114,9 +114,9 @@ ST_6 : Operation 26 [1/1] (0.00ns)   --->   "%empty_140 = specchannel i32 @_ssdm
 ST_6 : Operation 27 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm3, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 27 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 28 [1/1] (0.00ns)   --->   "%empty_141 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixRStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixRStrm, i64 %matrixRStrm"   --->   Operation 28 'specchannel' 'empty_141' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 29 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 29 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 30 [1/2] (0.00ns)   --->   "%call_ln145 = call void @matrixMultiply, i64 %matrixRStrm, i64 %matrixQStrm2, i64 %matrixToutStrm" [./qr_iteration.hpp:145]   --->   Operation 30 'call' 'call_ln145' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_6 : Operation 31 [1/2] (0.00ns)   --->   "%call_ln150 = call void @matrixMultiply.1, i64 %matrixUinStrm, i64 %matrixQStrm3, i64 %matrixUoutStrm" [./qr_iteration.hpp:150]   --->   Operation 31 'call' 'call_ln150' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_6 : Operation 32 [1/1] (0.00ns)   --->   "%ret_ln153 = ret" [./qr_iteration.hpp:153]   --->   Operation 32 'ret' 'ret_ln153' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 30 [1/2] (0.00ns)   --->   "%call_ln141 = call void @matrixMultiply, i64 %matrixRStrm, i64 %matrixQStrm2, i64 %matrixToutStrm" [./qr_iteration.hpp:141]   --->   Operation 30 'call' 'call_ln141' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_6 : Operation 31 [1/2] (0.00ns)   --->   "%call_ln146 = call void @matrixMultiply.1, i64 %matrixUinStrm, i64 %matrixQStrm3, i64 %matrixUoutStrm" [./qr_iteration.hpp:146]   --->   Operation 31 'call' 'call_ln146' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_6 : Operation 32 [1/1] (0.00ns)   --->   "%ret_ln149 = ret" [./qr_iteration.hpp:149]   --->   Operation 32 'ret' 'ret_ln149' <Predicate = true> <Delay = 0.00>
 
 
 ============================================================
@@ -135,7 +135,7 @@ The critical path consists of the following:
 
  <State 4>: 1.643ns
 The critical path consists of the following:
-	'call' operation 0 bit ('call_ln142', ./qr_iteration.hpp:142) to 'copy_matrxStrm<4>' [27]  (1.643 ns)
+	'call' operation 0 bit ('call_ln138', ./qr_iteration.hpp:138) to 'copy_matrxStrm<4>' [27]  (1.643 ns)
 
  <State 5>: 0.000ns
 The critical path consists of the following:

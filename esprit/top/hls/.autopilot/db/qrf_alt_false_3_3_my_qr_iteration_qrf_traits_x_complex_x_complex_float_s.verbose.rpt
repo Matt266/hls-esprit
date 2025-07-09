@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s'
 ================================================================
-* Date:           Wed Jul  9 11:00:30 2025
+* Date:           Wed Jul  9 12:46:52 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -424,7 +424,7 @@ ST_6 : Operation 80 [1/2] (0.00ns)   --->   "%call_ln762 = call void @qrf_alt<fa
 
 State 7 <SV = 5> <Delay = 1.46>
 ST_7 : Operation 81 [1/1] (0.00ns)   --->   "%speclooptripcount_ln760 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:760]   --->   Operation 81 'speclooptripcount' 'speclooptripcount_ln760' <Predicate = true> <Delay = 0.00>
-ST_7 : Operation 82 [1/1] (0.00ns)   --->   "%specloopname_ln760 = specloopname void @_ssdm_op_SpecLoopName, void @empty_31" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:760]   --->   Operation 82 'specloopname' 'specloopname_ln760' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 82 [1/1] (0.00ns)   --->   "%specloopname_ln760 = specloopname void @_ssdm_op_SpecLoopName, void @empty_30" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:760]   --->   Operation 82 'specloopname' 'specloopname_ln760' <Predicate = true> <Delay = 0.00>
 ST_7 : Operation 83 [1/1] (0.00ns)   --->   "%CONFIG_BATCH_CNTS_2_load_cast16 = zext i1 %CONFIG_BATCH_CNTS_2_load" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:760]   --->   Operation 83 'zext' 'CONFIG_BATCH_CNTS_2_load_cast16' <Predicate = (CONFIG_BATCH_CNTS_2_load)> <Delay = 0.00>
 ST_7 : Operation 84 [1/1] (0.00ns)   --->   "%empty_136 = wait i32 @_ssdm_op_Wait"   --->   Operation 84 'wait' 'empty_136' <Predicate = true> <Delay = 0.00>
 ST_7 : Operation 85 [1/1] (1.01ns)   --->   "%seq_cnt_4 = add i32 %seq_cnt_load, i32 %CONFIG_BATCH_CNTS_2_load_cast16" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:762]   --->   Operation 85 'add' 'seq_cnt_4' <Predicate = (CONFIG_BATCH_CNTS_2_load)> <Delay = 1.01> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.01> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
@@ -476,7 +476,7 @@ ST_8 : Operation 128 [1/1] (0.42ns)   --->   "%store_ln725 = store i32 %select_l
 ST_8 : Operation 129 [1/1] (0.00ns)   --->   "%br_ln760 = br void %calc_rotations" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:760]   --->   Operation 129 'br' 'br_ln760' <Predicate = (!and_ln786)> <Delay = 0.00>
 
 State 9 <SV = 7> <Delay = 0.00>
-ST_9 : Operation 130 [1/1] (0.00ns)   --->   "%specloopname_ln786 = specloopname void @_ssdm_op_SpecLoopName, void @empty_33" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:786]   --->   Operation 130 'specloopname' 'specloopname_ln786' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 130 [1/1] (0.00ns)   --->   "%specloopname_ln786 = specloopname void @_ssdm_op_SpecLoopName, void @empty_32" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:786]   --->   Operation 130 'specloopname' 'specloopname_ln786' <Predicate = true> <Delay = 0.00>
 ST_9 : Operation 131 [1/2] (0.00ns)   --->   "%call_ln819 = call void @qrf_alt<false,3,3,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin, i4 %sub_ln819, i32 %q_i_re, i4 %sub_ln819_2, i32 %q_i_im, i32 %G_delay_re, i32 %G_delay_im, i32 %G_delay_re_7, i32 %G_delay_im_7, i32 %G_delay_re_8, i32 %G_delay_im_8, i32 %G_delay_re_9, i32 %G_delay_im_9, i32 %r_i_re, i32 %r_i_im, i32 %rot_col, i32 %empty_137, i1 %cmp60" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:819]   --->   Operation 131 'call' 'call_ln819' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 ST_9 : Operation 132 [1/1] (0.00ns)   --->   "%br_ln786 = br void %for.body105" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:786]   --->   Operation 132 'br' 'br_ln786' <Predicate = true> <Delay = 0.00>
 
@@ -1038,7 +1038,7 @@ br_ln826                        (br               ) [ 000000000000]
 <pin id="83" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_31"/></StgValue>
+<StgValue><ssdm name="empty_30"/></StgValue>
 </bind>
 </comp>
 
@@ -1119,7 +1119,7 @@ br_ln826                        (br               ) [ 000000000000]
 <pin id="101" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_33"/></StgValue>
+<StgValue><ssdm name="empty_32"/></StgValue>
 </bind>
 </comp>
 

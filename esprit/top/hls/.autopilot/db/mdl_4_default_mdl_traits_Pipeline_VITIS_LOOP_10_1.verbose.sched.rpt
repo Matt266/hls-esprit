@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_1'
 ================================================================
-* Date:           Wed Jul  9 10:58:09 2025
+* Date:           Wed Jul  9 12:44:48 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -111,7 +111,7 @@ ST_2 : Operation 30 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 
 
 State 3 <SV = 2> <Delay = 13.0>
 ST_3 : Operation 23 [1/1] (0.00ns)   --->   "%specpipeline_ln11 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6" [./mdl.hpp:11->./mdl.hpp:60]   --->   Operation 23 'specpipeline' 'specpipeline_ln11' <Predicate = true> <Delay = 0.00>
-ST_3 : Operation 24 [1/1] (0.00ns)   --->   "%specloopname_ln10 = specloopname void @_ssdm_op_SpecLoopName, void @empty_28" [./mdl.hpp:10->./mdl.hpp:60]   --->   Operation 24 'specloopname' 'specloopname_ln10' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 24 [1/1] (0.00ns)   --->   "%specloopname_ln10 = specloopname void @_ssdm_op_SpecLoopName, void @empty_27" [./mdl.hpp:10->./mdl.hpp:60]   --->   Operation 24 'specloopname' 'specloopname_ln10' <Predicate = true> <Delay = 0.00>
 ST_3 : Operation 25 [1/2] (12.6ns)   --->   "%sum_1 = fadd i32 %sum_load, i32 %noise_eigvals_0_load" [./mdl.hpp:12->./mdl.hpp:60]   --->   Operation 25 'fadd' 'sum_1' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
 ST_3 : Operation 26 [1/1] (0.42ns)   --->   "%store_ln9 = store i32 %sum_1, i32 %sum" [./mdl.hpp:9->./mdl.hpp:60]   --->   Operation 26 'store' 'store_ln9' <Predicate = true> <Delay = 0.42>
 ST_3 : Operation 27 [1/1] (0.00ns)   --->   "%br_ln10 = br void %for.inc.i" [./mdl.hpp:10->./mdl.hpp:60]   --->   Operation 27 'br' 'br_ln10' <Predicate = true> <Delay = 0.00>
@@ -126,7 +126,7 @@ Target clock period: 40.000ns, clock uncertainty: 10.800ns.
 The critical path consists of the following:
 	'store' operation 0 bit ('store_ln10', ./mdl.hpp:10->./mdl.hpp:60) of constant 0 on local variable 'i', ./mdl.hpp:10->./mdl.hpp:60 [5]  (0.427 ns)
 	'load' operation 3 bit ('i', ./mdl.hpp:10->./mdl.hpp:60) on local variable 'i', ./mdl.hpp:10->./mdl.hpp:60 [9]  (0.000 ns)
-	'icmp' operation 1 bit ('icmp_ln10', ./mdl.hpp:10->./mdl.hpp:60) [10]  (0.673 ns)
+	'add' operation 3 bit ('add_ln10', ./mdl.hpp:10->./mdl.hpp:60) [12]  (0.673 ns)
 	'store' operation 0 bit ('store_ln10', ./mdl.hpp:10->./mdl.hpp:60) of variable 'add_ln10', ./mdl.hpp:10->./mdl.hpp:60 on local variable 'i', ./mdl.hpp:10->./mdl.hpp:60 [22]  (0.427 ns)
 
  <State 2>: 13.330ns

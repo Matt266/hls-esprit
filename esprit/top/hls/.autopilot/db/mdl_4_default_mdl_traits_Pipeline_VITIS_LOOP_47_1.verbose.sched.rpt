@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1'
 ================================================================
-* Date:           Wed Jul  9 10:58:08 2025
+* Date:           Wed Jul  9 12:44:47 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+-----------+------------+
     |  Clock |  Target  | Estimated | Uncertainty|
     +--------+----------+-----------+------------+
-    |ap_clk  |  40.00 ns|  14.760 ns|    10.80 ns|
+    |ap_clk  |  40.00 ns|  14.554 ns|    10.80 ns|
     +--------+----------+-----------+------------+
 
 + Latency: 
@@ -96,12 +96,12 @@ ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%br_ln47 = br i1 %icmp_ln47, void %
 ST_1 : Operation 13 [1/1] (0.42ns)   --->   "%store_ln47 = store i3 %add_ln47, i3 %i" [./mdl.hpp:47]   --->   Operation 13 'store' 'store_ln47' <Predicate = (!icmp_ln47)> <Delay = 0.42>
 ST_1 : Operation 32 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 32 'ret' 'ret_ln0' <Predicate = (icmp_ln47)> <Delay = 0.42>
 
-State 2 <SV = 1> <Delay = 14.7>
+State 2 <SV = 1> <Delay = 14.5>
 ST_2 : Operation 14 [1/1] (0.00ns)   --->   "%zext_ln47 = zext i3 %i_7" [./mdl.hpp:47]   --->   Operation 14 'zext' 'zext_ln47' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 15 [1/1] (0.00ns)   --->   "%specpipeline_ln48 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6" [./mdl.hpp:48]   --->   Operation 15 'specpipeline' 'specpipeline_ln48' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 16 [1/1] (0.00ns)   --->   "%speclooptripcount_ln47 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4" [./mdl.hpp:47]   --->   Operation 16 'speclooptripcount' 'speclooptripcount_ln47' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 17 [1/1] (0.00ns)   --->   "%specloopname_ln47 = specloopname void @_ssdm_op_SpecLoopName, void @empty_27" [./mdl.hpp:47]   --->   Operation 17 'specloopname' 'specloopname_ln47' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 18 [1/1] (2.04ns)   --->   "%vectorCovarianceEigvalsStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %vectorCovarianceEigvalsStrm" [./mdl.hpp:49]   --->   Operation 18 'read' 'vectorCovarianceEigvalsStrm_read' <Predicate = true> <Delay = 2.04> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
+ST_2 : Operation 17 [1/1] (0.00ns)   --->   "%specloopname_ln47 = specloopname void @_ssdm_op_SpecLoopName, void @empty_26" [./mdl.hpp:47]   --->   Operation 17 'specloopname' 'specloopname_ln47' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 18 [1/1] (1.83ns)   --->   "%vectorCovarianceEigvalsStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %vectorCovarianceEigvalsStrm" [./mdl.hpp:49]   --->   Operation 18 'read' 'vectorCovarianceEigvalsStrm_read' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 4> <FIFO>
 ST_2 : Operation 19 [1/1] (0.00ns)   --->   "%trunc_ln49 = trunc i64 %vectorCovarianceEigvalsStrm_read" [./mdl.hpp:49]   --->   Operation 19 'trunc' 'trunc_ln49' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 20 [1/1] (0.00ns)   --->   "%eigval = bitcast i32 %trunc_ln49" [./mdl.hpp:49]   --->   Operation 20 'bitcast' 'eigval' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 21 [1/1] (0.00ns)   --->   "%tmp_s = partselect i8 @_ssdm_op_PartSelect.i8.i64.i32.i32, i64 %vectorCovarianceEigvalsStrm_read, i32 23, i32 30" [./mdl.hpp:50]   --->   Operation 21 'partselect' 'tmp_s' <Predicate = true> <Delay = 0.00>
@@ -126,12 +126,12 @@ Target clock period: 40.000ns, clock uncertainty: 10.800ns.
 The critical path consists of the following:
 	'store' operation 0 bit ('store_ln47', ./mdl.hpp:47) of constant 0 on local variable 'i', ./mdl.hpp:47 [5]  (0.427 ns)
 	'load' operation 3 bit ('i', ./mdl.hpp:47) on local variable 'i', ./mdl.hpp:47 [8]  (0.000 ns)
-	'icmp' operation 1 bit ('icmp_ln47', ./mdl.hpp:47) [9]  (0.673 ns)
+	'add' operation 3 bit ('add_ln47', ./mdl.hpp:47) [10]  (0.673 ns)
 	'store' operation 0 bit ('store_ln47', ./mdl.hpp:47) of variable 'add_ln47', ./mdl.hpp:47 on local variable 'i', ./mdl.hpp:47 [30]  (0.427 ns)
 
- <State 2>: 14.760ns
+ <State 2>: 14.554ns
 The critical path consists of the following:
-	fifo read operation ('vectorCovarianceEigvalsStrm_read', ./mdl.hpp:49) on port 'vectorCovarianceEigvalsStrm' (./mdl.hpp:49) [17]  (2.044 ns)
+	fifo read operation ('vectorCovarianceEigvalsStrm_read', ./mdl.hpp:49) on port 'vectorCovarianceEigvalsStrm' (./mdl.hpp:49) [17]  (1.838 ns)
 	'fcmp' operation 1 bit ('tmp_78', ./mdl.hpp:50) [25]  (11.590 ns)
 	'and' operation 1 bit ('and_ln50', ./mdl.hpp:50) [26]  (0.000 ns)
 	'select' operation 32 bit ('select_ln50', ./mdl.hpp:50) [27]  (0.449 ns)

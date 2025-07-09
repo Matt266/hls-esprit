@@ -37,7 +37,7 @@ eval "cg_default_interface_gen_dc { \
     sync_rst true \
     corename dc_vectorCovarianceEigvalsStrm \
     op interface \
-    ports { vectorCovarianceEigvalsStrm_dout { I 64 vector } vectorCovarianceEigvalsStrm_num_data_valid { I 5 vector } vectorCovarianceEigvalsStrm_fifo_cap { I 5 vector } vectorCovarianceEigvalsStrm_empty_n { I 1 bit } vectorCovarianceEigvalsStrm_read { O 1 bit } } \
+    ports { vectorCovarianceEigvalsStrm_dout { I 64 vector } vectorCovarianceEigvalsStrm_num_data_valid { I 3 vector } vectorCovarianceEigvalsStrm_fifo_cap { I 3 vector } vectorCovarianceEigvalsStrm_empty_n { I 1 bit } vectorCovarianceEigvalsStrm_read { O 1 bit } } \
 } "
 }
 

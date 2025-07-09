@@ -67,10 +67,10 @@ entry:6 %matrixRStrm = alloca i64 1
 
 <Node id="16" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64" op_4_bw="1" op_5_bw="1" op_6_bw="2" op_7_bw="2">
 <![CDATA[
-entry:9 %call_ln55 = call void @qrf<false,3,3,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<3>>, i64 %matrixTinStrm, i64 %matrixQStrm, i64 %matrixRStrm, i1 %CONFIG_BATCH_CNTS_2, i1 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2
+entry:9 %call_ln51 = call void @qrf<false,3,3,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<3>>, i64 %matrixTinStrm, i64 %matrixQStrm, i64 %matrixRStrm, i1 %CONFIG_BATCH_CNTS_2, i1 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2
 
 ]]></Node>
-<StgValue><ssdm name="call_ln55"/></StgValue>
+<StgValue><ssdm name="call_ln51"/></StgValue>
 </operation>
 </state>
 
@@ -85,10 +85,10 @@ entry:9 %call_ln55 = call void @qrf<false,3,3,x_complex,x_complex<float>,my_qr_i
 
 <Node id="16" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64" op_4_bw="1" op_5_bw="1" op_6_bw="2" op_7_bw="2">
 <![CDATA[
-entry:9 %call_ln55 = call void @qrf<false,3,3,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<3>>, i64 %matrixTinStrm, i64 %matrixQStrm, i64 %matrixRStrm, i1 %CONFIG_BATCH_CNTS_2, i1 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2
+entry:9 %call_ln51 = call void @qrf<false,3,3,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<3>>, i64 %matrixTinStrm, i64 %matrixQStrm, i64 %matrixRStrm, i1 %CONFIG_BATCH_CNTS_2, i1 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2
 
 ]]></Node>
-<StgValue><ssdm name="call_ln55"/></StgValue>
+<StgValue><ssdm name="call_ln51"/></StgValue>
 </operation>
 </state>
 
@@ -103,10 +103,10 @@ entry:9 %call_ln55 = call void @qrf<false,3,3,x_complex,x_complex<float>,my_qr_i
 
 <Node id="17" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64" op_4_bw="0" op_5_bw="0">
 <![CDATA[
-entry:10 %call_ln59 = call void @matrixMultiply.3, i64 %matrixRStrm, i64 %matrixQStrm, i64 %matrixToutStrm
+entry:10 %call_ln55 = call void @matrixMultiply.3, i64 %matrixRStrm, i64 %matrixQStrm, i64 %matrixToutStrm
 
 ]]></Node>
-<StgValue><ssdm name="call_ln59"/></StgValue>
+<StgValue><ssdm name="call_ln55"/></StgValue>
 </operation>
 </state>
 
@@ -121,10 +121,10 @@ entry:10 %call_ln59 = call void @matrixMultiply.3, i64 %matrixRStrm, i64 %matrix
 
 <Node id="7" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="0">
 <![CDATA[
-entry:0 %specdataflowpipeline_ln48 = specdataflowpipeline void @_ssdm_op_SpecDataflowPipeline, i32 4294967295, i32 0, void @empty_6
+entry:0 %specdataflowpipeline_ln44 = specdataflowpipeline void @_ssdm_op_SpecDataflowPipeline, i32 4294967295, i32 0, void @empty_6
 
 ]]></Node>
-<StgValue><ssdm name="specdataflowpipeline_ln48"/></StgValue>
+<StgValue><ssdm name="specdataflowpipeline_ln44"/></StgValue>
 </operation>
 
 <operation id="11" st_id="4" stage="1" lat="1">
@@ -226,10 +226,10 @@ entry:8 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %ma
 
 <Node id="17" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64" op_4_bw="0" op_5_bw="0">
 <![CDATA[
-entry:10 %call_ln59 = call void @matrixMultiply.3, i64 %matrixRStrm, i64 %matrixQStrm, i64 %matrixToutStrm
+entry:10 %call_ln55 = call void @matrixMultiply.3, i64 %matrixRStrm, i64 %matrixQStrm, i64 %matrixToutStrm
 
 ]]></Node>
-<StgValue><ssdm name="call_ln59"/></StgValue>
+<StgValue><ssdm name="call_ln55"/></StgValue>
 </operation>
 
 <operation id="18" st_id="4" stage="1" lat="1">
@@ -241,10 +241,10 @@ entry:10 %call_ln59 = call void @matrixMultiply.3, i64 %matrixRStrm, i64 %matrix
 
 <Node id="18" bw="0">
 <![CDATA[
-entry:11 %ret_ln62 = ret
+entry:11 %ret_ln58 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln62"/></StgValue>
+<StgValue><ssdm name="ret_ln58"/></StgValue>
 </operation>
 </state>
 </state_list>
@@ -281,53 +281,53 @@ entry:11 %ret_ln62 = ret
 </dataflow>
 <dataflow id="31" from="StgValue_29" to="matrixRStrm" fromId="29" toId="6">
 </dataflow>
-<dataflow id="33" from="qrf<false,3,3,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<3>>" to="call_ln55" fromId="32" toId="7">
+<dataflow id="33" from="qrf<false,3,3,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<3>>" to="call_ln51" fromId="32" toId="7">
 </dataflow>
-<dataflow id="34" from="matrixTinStrm" to="call_ln55" fromId="23" toId="7">
+<dataflow id="34" from="matrixTinStrm" to="call_ln51" fromId="23" toId="7">
 </dataflow>
-<dataflow id="35" from="matrixQStrm" to="call_ln55" fromId="5" toId="7">
+<dataflow id="35" from="matrixQStrm" to="call_ln51" fromId="5" toId="7">
 </dataflow>
-<dataflow id="36" from="matrixRStrm" to="call_ln55" fromId="6" toId="7">
+<dataflow id="36" from="matrixRStrm" to="call_ln51" fromId="6" toId="7">
 </dataflow>
-<dataflow id="37" from="CONFIG_BATCH_CNTS_2" to="call_ln55" fromId="25" toId="7">
+<dataflow id="37" from="CONFIG_BATCH_CNTS_2" to="call_ln51" fromId="25" toId="7">
 </dataflow>
-<dataflow id="38" from="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2" to="call_ln55" fromId="26" toId="7">
+<dataflow id="38" from="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2" to="call_ln51" fromId="26" toId="7">
 </dataflow>
-<dataflow id="39" from="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2" to="call_ln55" fromId="27" toId="7">
+<dataflow id="39" from="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2" to="call_ln51" fromId="27" toId="7">
 </dataflow>
-<dataflow id="40" from="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2" to="call_ln55" fromId="28" toId="7">
+<dataflow id="40" from="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2" to="call_ln51" fromId="28" toId="7">
 </dataflow>
-<dataflow id="41" from="qrf<false,3,3,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<3>>" to="call_ln55" fromId="32" toId="8">
+<dataflow id="41" from="qrf<false,3,3,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<3>>" to="call_ln51" fromId="32" toId="8">
 </dataflow>
-<dataflow id="42" from="matrixTinStrm" to="call_ln55" fromId="23" toId="8">
+<dataflow id="42" from="matrixTinStrm" to="call_ln51" fromId="23" toId="8">
 </dataflow>
-<dataflow id="43" from="matrixQStrm" to="call_ln55" fromId="5" toId="8">
+<dataflow id="43" from="matrixQStrm" to="call_ln51" fromId="5" toId="8">
 </dataflow>
-<dataflow id="44" from="matrixRStrm" to="call_ln55" fromId="6" toId="8">
+<dataflow id="44" from="matrixRStrm" to="call_ln51" fromId="6" toId="8">
 </dataflow>
-<dataflow id="45" from="CONFIG_BATCH_CNTS_2" to="call_ln55" fromId="25" toId="8">
+<dataflow id="45" from="CONFIG_BATCH_CNTS_2" to="call_ln51" fromId="25" toId="8">
 </dataflow>
-<dataflow id="46" from="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2" to="call_ln55" fromId="26" toId="8">
+<dataflow id="46" from="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2" to="call_ln51" fromId="26" toId="8">
 </dataflow>
-<dataflow id="47" from="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2" to="call_ln55" fromId="27" toId="8">
+<dataflow id="47" from="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2" to="call_ln51" fromId="27" toId="8">
 </dataflow>
-<dataflow id="48" from="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2" to="call_ln55" fromId="28" toId="8">
+<dataflow id="48" from="void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2" to="call_ln51" fromId="28" toId="8">
 </dataflow>
-<dataflow id="50" from="matrixMultiply.3" to="call_ln59" fromId="49" toId="9">
+<dataflow id="50" from="matrixMultiply.3" to="call_ln55" fromId="49" toId="9">
 </dataflow>
-<dataflow id="51" from="matrixRStrm" to="call_ln59" fromId="6" toId="9">
+<dataflow id="51" from="matrixRStrm" to="call_ln55" fromId="6" toId="9">
 </dataflow>
-<dataflow id="52" from="matrixQStrm" to="call_ln59" fromId="5" toId="9">
+<dataflow id="52" from="matrixQStrm" to="call_ln55" fromId="5" toId="9">
 </dataflow>
-<dataflow id="53" from="matrixToutStrm" to="call_ln59" fromId="24" toId="9">
+<dataflow id="53" from="matrixToutStrm" to="call_ln55" fromId="24" toId="9">
 </dataflow>
-<dataflow id="55" from="_ssdm_op_SpecDataflowPipeline" to="specdataflowpipeline_ln48" fromId="54" toId="10">
+<dataflow id="55" from="_ssdm_op_SpecDataflowPipeline" to="specdataflowpipeline_ln44" fromId="54" toId="10">
 </dataflow>
-<dataflow id="57" from="StgValue_56" to="specdataflowpipeline_ln48" fromId="56" toId="10">
+<dataflow id="57" from="StgValue_56" to="specdataflowpipeline_ln44" fromId="56" toId="10">
 </dataflow>
-<dataflow id="59" from="StgValue_58" to="specdataflowpipeline_ln48" fromId="58" toId="10">
+<dataflow id="59" from="StgValue_58" to="specdataflowpipeline_ln44" fromId="58" toId="10">
 </dataflow>
-<dataflow id="61" from="empty_6" to="specdataflowpipeline_ln48" fromId="60" toId="10">
+<dataflow id="61" from="empty_6" to="specdataflowpipeline_ln44" fromId="60" toId="10">
 </dataflow>
 <dataflow id="63" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="62" toId="11">
 </dataflow>
@@ -525,13 +525,13 @@ entry:11 %ret_ln62 = ret
 </dataflow>
 <dataflow id="167" from="StgValue_58" to="specinterface_ln0" fromId="58" toId="16">
 </dataflow>
-<dataflow id="168" from="matrixMultiply.3" to="call_ln59" fromId="49" toId="17">
+<dataflow id="168" from="matrixMultiply.3" to="call_ln55" fromId="49" toId="17">
 </dataflow>
-<dataflow id="169" from="matrixRStrm" to="call_ln59" fromId="6" toId="17">
+<dataflow id="169" from="matrixRStrm" to="call_ln55" fromId="6" toId="17">
 </dataflow>
-<dataflow id="170" from="matrixQStrm" to="call_ln59" fromId="5" toId="17">
+<dataflow id="170" from="matrixQStrm" to="call_ln55" fromId="5" toId="17">
 </dataflow>
-<dataflow id="171" from="matrixToutStrm" to="call_ln59" fromId="24" toId="17">
+<dataflow id="171" from="matrixToutStrm" to="call_ln55" fromId="24" toId="17">
 </dataflow>
 </dataflows>
 

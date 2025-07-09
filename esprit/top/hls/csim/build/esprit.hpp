@@ -18,7 +18,7 @@ struct esprit_args{
     int num_snapshots;
 };
 
-template <int N>
+template <int N, int vec_iters=180, int val_iters=180>
 void esprit(const esprit_args &args, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<float> &vectorDoAsStrm, int& numberSources, float loading_val=1e-9, float clipping_tol=1e-9){
 #pragma HLS DATAFLOW
     hls::stream<hls::x_complex<float>> matrixCovarianceStrm;
@@ -26,29 +26,29 @@ void esprit(const esprit_args &args, hls::stream<hls::x_complex<float>> &vectorX
     hls::stream<hls::x_complex<float>> matrixCovarianceEigvecsStrm;
     #pragma HLS STREAM variable = matrixCovarianceEigvecsStrm depth = N*N
     hls::stream<hls::x_complex<float>> vectorCovarianceEigvalsStrm;
-    #pragma HLS STREAM variable = vectorCovarianceEigvalsStrm depth = N*N
+    #pragma HLS STREAM variable = vectorCovarianceEigvalsStrm depth = N
     hls::stream<hls::x_complex<float>> matrixTempLeastSquaresAStrm;
-    #pragma HLS STREAM variable = matrixTempLeastSquaresAStrm depth = N*N
+    #pragma HLS STREAM variable = matrixTempLeastSquaresAStrm depth = (N-1)*(N-1)
     hls::stream<hls::x_complex<float>> matrixLeastSquaresBStrm;
-    #pragma HLS STREAM variable = matrixLeastSquaresBStrm depth = N*N
+    #pragma HLS STREAM variable = matrixLeastSquaresBStrm depth = (N-1)*(N-1)
     hls::stream<hls::x_complex<float>> matrixLeastSquaresAStrm;
-    #pragma HLS STREAM variable = matrixLeastSquaresAStrm depth = N*N
+    #pragma HLS STREAM variable = matrixLeastSquaresAStrm depth = (N-1)*(N-1)
     hls::stream<hls::x_complex<float>> matrixPsiStrm;
-    #pragma HLS STREAM variable = matrixPsiStrm depth = N*N
+    #pragma HLS STREAM variable = matrixPsiStrm depth = (N-1)*(N-1)
     hls::stream<hls::x_complex<float>> matrixTempPhiStrm;
-    #pragma HLS STREAM variable = matrixTempPhiStrm depth = N*N
+    #pragma HLS STREAM variable = matrixTempPhiStrm depth = (N-1)*(N-1)
     hls::stream<hls::x_complex<float>> matrixPhiStrm;
-    #pragma HLS STREAM variable = matrixPhiStrm depth = N*N
+    #pragma HLS STREAM variable = matrixPhiStrm depth = (N-1)*(N-1)
 
     int number_sources; 
 
     welford_covariance<N>(args.num_snapshots, vectorXStrm, matrixCovarianceStrm);
-    qr_iteration<N>(matrixCovarianceStrm, vectorCovarianceEigvalsStrm, matrixCovarianceEigvecsStrm);
+    qr_iteration<N, vec_iters>(matrixCovarianceStrm, vectorCovarianceEigvalsStrm, matrixCovarianceEigvecsStrm);
     mdl<N>(args.num_snapshots, vectorCovarianceEigvalsStrm, number_sources);
     partition_least_squares<N>(number_sources, matrixCovarianceEigvecsStrm, matrixTempLeastSquaresAStrm, matrixLeastSquaresBStrm);
     diagonal_loading<N-1>(matrixTempLeastSquaresAStrm, matrixLeastSquaresAStrm, loading_val);
     least_squares<N-1>(matrixLeastSquaresAStrm, matrixLeastSquaresBStrm, matrixPsiStrm);
-    qr_iteration<N-1>(matrixPsiStrm, matrixTempPhiStrm);
+    qr_iteration<N-1, val_iters>(matrixPsiStrm, matrixTempPhiStrm);
     clip_to_zero<N-1>(matrixTempPhiStrm, matrixPhiStrm, clipping_tol);
     retrieve_doas<N-1>(args.Delta, args.frequency, args.c, matrixPhiStrm, vectorDoAsStrm);
     numberSources = number_sources;

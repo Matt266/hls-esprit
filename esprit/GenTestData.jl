@@ -43,7 +43,6 @@ function wrap_long_line(input_str; limit=100)
     return input_str  # Return unchanged if no wrapping occurred
 end
 
-if  "--cov" in ARGS || "--all" in ARGS
 #######################################################
 #  Generate Test Data for Welford welford_covariance  #
 #######################################################
@@ -63,6 +62,7 @@ function welford_covariance(X; assume_zero_mean = false)
     return R/M
 end
 
+if  "--cov" in ARGS || "--all" in ARGS
 P = [1.0 0.5 0.2 0.1
      0.5 1.3 0.5 0.2
      0.2 0.5 1.0 0.5
@@ -101,7 +101,6 @@ open(joinpath(@__DIR__,"test_covariance_data.hpp"), "w") do file
 end
 end
 
-if "--evd" in ARGS || "--all" in ARGS
 #########################################################
 # Generate Test Data for Eigenvalue Decomposition (EVD) #
 #########################################################
@@ -122,6 +121,7 @@ function generate_evd_test_matrix(size, range)
     return A, vals
 end
 
+if "--evd" in ARGS || "--all" in ARGS
 N = 4
 A, Avals = generate_evd_test_matrix(N, [-10 10])
 
@@ -152,7 +152,6 @@ open(joinpath(@__DIR__,"test_evd_data.hpp"), "w") do file
 end
 end
 
-if  "--ls" in ARGS || "--all" in ARGS
 #########################################################
 #   Generate Test Data for Least Squares (LS) Solver    #
 #########################################################
@@ -172,6 +171,8 @@ function generate_ls_test_matrix(N, M, range; noise_strength = 0.1, noise_digits
     
     return A, B, X
 end
+
+if  "--ls" in ARGS || "--all" in ARGS
 
 N = 3
 A, B, X = generate_ls_test_matrix(N, N, [-10 10])
@@ -209,7 +210,6 @@ open(joinpath(@__DIR__,"test_ls_data.hpp"), "w") do file
 end
 end
 
-if  "--doa" in ARGS || "--all" in ARGS
 #########################################################
 #   Generate Test Data for DoA retrieval from phasors   #
 #########################################################
@@ -225,6 +225,7 @@ function generate_doa_test_vector(angles, Δ, f, c, range)
     return Φ
 end
 
+if  "--doa" in ARGS || "--all" in ARGS
 N = 10
 angles = rand(-90:90, N)
 Δ = 0.04
@@ -273,7 +274,6 @@ open(joinpath(@__DIR__,"test_doa_retrieval_data.hpp"), "w") do file
 end
 end
 
-if  "--mdl" in ARGS || "--all" in ARGS
 #########################################################
 #   Generate Test Data for Minimum Description Length   #
 #########################################################
@@ -309,6 +309,8 @@ function qr_eigvals(A; iters = 180)
     end
     return diag(A)
 end
+
+if  "--mdl" in ARGS || "--all" in ARGS
 
 pa = IsotropicArray([0 0 0 0; -6e-2 -2e-2 2e-2 6e-2])
 Δ = mean(pa.r[:,2:4], dims=2)-mean(pa.r[:,1:3], dims=2)
@@ -388,4 +390,88 @@ content = format(fmt,
 open(joinpath(@__DIR__,"test_mdl_data.hpp"), "w") do file
     write(file, content)
 end
+end
+
+
+#########################################################
+#  Generate Test Data for ESPRIT DoA Estimation Length  #
+#########################################################
+function qr_esprit(X, Δ, f; vec_iters=180, val_iters=180, loading_val=1e-9, clipping_tol = 1e-9)
+    c = 299792458.0
+    # number of sensors in the array (p)
+    # and the subarrays (ps)
+    p = size(X, 1)
+    ps = size(X, 1)-1
+
+    Rxx = X*X'/N
+
+    A = Rxx
+    U = I(p)
+    # even for 10 iterations relatively stable
+    for _ in 1:vec_iters
+        Q, R = qr(A)
+        A = R*Q
+        U = U*Q
+    end
+
+    d = internal_mdl(diag(A), size(X, 2))
+    #U = eigvecs(Rxx, sortby= λ -> -abs(λ))
+
+    Es = U[:,1:d]
+
+    # Append zeros so always same size can be used
+    Es = [Es zeros(p, ps-d)]
+
+    # Van Trees - Optimum Array Processing
+    # Eq. (9.117) and (9.118)
+    J1 = [I(ps) zeros(ps,1)]
+    J2 = [zeros(ps,1) I(ps)]
+    Ex = J1*Es
+    Ey = J2*Es
+
+    # LS-ESPRIT
+    # diagonal loading, so R is not singular
+    # 1e-9 seems to give best results
+    #R = R + 1e-9*I
+    Q, R = qr(Ex+loading_val*I)
+    Ψ = inv(R)*Q'*Ey
+
+    A = Ψ
+    for _ in 1:val_iters
+        Q, R = qr(A)
+        A = R*Q
+    end
+    Φ = diag(A)
+    #println(Φ)
+    
+    # clip small values to 0.0
+    Φ = [abs(val) < clipping_tol ? 0.0 + 0.0im : val for val in Φ]
+
+    #Φ = eigvals(Ψ, sortby= λ -> -abs(λ))
+
+    # calculate the directions of arrival (DoAs) from Φ
+    k = (2π*f)/c
+
+    # for displacement along y-axis:
+    asin.(angle.(Φ)/(k*norm(Δ)))
+end
+
+if  "--esprit" in ARGS || "--all" in ARGS
+
+DoAs = [-20 -35 5];
+pa = IsotropicArray([0 0 0 0; -6e-2 -2e-2 2e-2 6e-2])
+Δ = norm(mean(pa.r[:,2:4], dims=2)-mean(pa.r[:,1:3], dims=2))
+f = 3.75e9
+N = Int(1024)
+SNR = 10 #dB
+
+# 0 Sources #
+n = sqrt(snr2σ²(SNR)/2)*(randn(length(pa), N) + 1im*randn(length(pa), N))
+X = n
+
+X0 = X
+DoAs_est0 = rad2deg.(qr_esprit(X, Δ, f))
+
+# 1 Source  #
+
 end

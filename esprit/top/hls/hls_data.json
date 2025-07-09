@@ -109,8 +109,8 @@
     "ClockPeriod": "40",
     "Uncertainty": "10.8",
     "IsCombinational": "0",
-    "II": "40562 ~ 82862",
-    "Latency": "40564"
+    "II": "30447 ~ 44127",
+    "Latency": "30472"
   },
   "Xdc": {"OocClocks": ["create_clock -name ap_clk -period 40.000 [get_ports ap_clk]"]},
   "Ipx": {
@@ -119,7 +119,7 @@
     "Name": "esprit",
     "Version": "1.0",
     "DisplayName": "esprit",
-    "Revision": "2114163361",
+    "Revision": "2114163467",
     "Description": "ESPRIT DoA Estimator for Fixed-size ULAs",
     "Taxonomy": "\/VITIS_HLS_IP",
     "AutoFamilySupport": "",
@@ -179,8 +179,8 @@
       "impl\/vhdl\/top_dadd_64ns_64ns_64_2_full_dsp_1.vhd",
       "impl\/vhdl\/top_diagonal_loading_3_s.vhd",
       "impl\/vhdl\/top_entry_proc.vhd",
-      "impl\/vhdl\/top_esprit_4_Block_entry_split_split_split_split_split_proc.vhd",
-      "impl\/vhdl\/top_esprit_4_s.vhd",
+      "impl\/vhdl\/top_esprit_4_10_180_Block_entry_split_split_split_split_split_proc.vhd",
+      "impl\/vhdl\/top_esprit_4_10_180_s.vhd",
       "impl\/vhdl\/top_esprit_Block_entry_split_split_split_split_split_split_split_split_split_split_s.vhd",
       "impl\/vhdl\/top_fadd_32ns_32ns_32_2_full_dsp_1.vhd",
       "impl\/vhdl\/top_faddfsub_32ns_32ns_32_2_full_dsp_1.vhd",
@@ -195,9 +195,11 @@
       "impl\/vhdl\/top_fifo_w64_d1_S.vhd",
       "impl\/vhdl\/top_fifo_w64_d1_S_x.vhd",
       "impl\/vhdl\/top_fifo_w64_d2_S.vhd",
+      "impl\/vhdl\/top_fifo_w64_d4_S.vhd",
       "impl\/vhdl\/top_fifo_w64_d9_S.vhd",
       "impl\/vhdl\/top_fifo_w64_d9_S_x.vhd",
       "impl\/vhdl\/top_fifo_w64_d9_S_x0.vhd",
+      "impl\/vhdl\/top_fifo_w64_d9_S_x1.vhd",
       "impl\/vhdl\/top_fifo_w64_d16_S.vhd",
       "impl\/vhdl\/top_fifo_w64_d16_S_x.vhd",
       "impl\/vhdl\/top_fifo_w64_d16_S_x0.vhd",
@@ -283,15 +285,15 @@
       "impl\/vhdl\/top_pow_generic_float_s_pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_ncg.vhd",
       "impl\/vhdl\/top_pow_generic_float_s_pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_arrocq.vhd",
       "impl\/vhdl\/top_pow_generic_float_s_pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_arraypcA.vhd",
-      "impl\/vhdl\/top_qr_iteration_3_default_qr_iteration_traits_s.vhd",
-      "impl\/vhdl\/top_qr_iteration_4_default_qr_iteration_traits_s.vhd",
-      "impl\/vhdl\/top_qr_iteration_Pipeline_VITIS_LOOP_81_1_VITIS_LOOP_82_2.vhd",
-      "impl\/vhdl\/top_qr_iteration_Pipeline_VITIS_LOOP_91_3_VITIS_LOOP_92_4.vhd",
-      "impl\/vhdl\/top_qr_iteration_Pipeline_VITIS_LOOP_99_5_VITIS_LOOP_100_6.vhd",
-      "impl\/vhdl\/top_qr_iteration_Pipeline_VITIS_LOOP_177_1_VITIS_LOOP_178_2.vhd",
-      "impl\/vhdl\/top_qr_iteration_Pipeline_VITIS_LOOP_188_3_VITIS_LOOP_189_4.vhd",
-      "impl\/vhdl\/top_qr_iteration_Pipeline_VITIS_LOOP_198_5_VITIS_LOOP_199_6.vhd",
-      "impl\/vhdl\/top_qr_iteration_Pipeline_VITIS_LOOP_207_7_VITIS_LOOP_208_8.vhd",
+      "impl\/vhdl\/top_qr_iteration_3_180_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2.vhd",
+      "impl\/vhdl\/top_qr_iteration_3_180_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4.vhd",
+      "impl\/vhdl\/top_qr_iteration_3_180_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6.vhd",
+      "impl\/vhdl\/top_qr_iteration_3_180_s.vhd",
+      "impl\/vhdl\/top_qr_iteration_4_10_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2.vhd",
+      "impl\/vhdl\/top_qr_iteration_4_10_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4.vhd",
+      "impl\/vhdl\/top_qr_iteration_4_10_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6.vhd",
+      "impl\/vhdl\/top_qr_iteration_4_10_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8.vhd",
+      "impl\/vhdl\/top_qr_iteration_4_10_s.vhd",
       "impl\/vhdl\/top_qr_single_iteration_3_s.vhd",
       "impl\/vhdl\/top_qr_single_iteration_4_s.vhd",
       "impl\/vhdl\/top_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin.vhd",
@@ -346,8 +348,8 @@
       "impl\/vhdl\/top_start_for_matrixMultiply_4_U0.vhd",
       "impl\/vhdl\/top_start_for_matrixMultiply_U0.vhd",
       "impl\/vhdl\/top_start_for_mdl_4_default_mdl_traits_U0.vhd",
-      "impl\/vhdl\/top_start_for_qr_iteration_3_default_qr_iteration_traits_U0.vhd",
-      "impl\/vhdl\/top_start_for_qr_iteration_4_default_qr_iteration_traits_U0.vhd",
+      "impl\/vhdl\/top_start_for_qr_iteration_3_180_U0.vhd",
+      "impl\/vhdl\/top_start_for_qr_iteration_4_10_U0.vhd",
       "impl\/vhdl\/top_start_for_retrieve_doas_3_U0.vhd",
       "impl\/vhdl\/top_welford_covariance_4_Pipeline_calc_mean_next.vhd",
       "impl\/vhdl\/top_welford_covariance_4_Pipeline_output_row_output_col.vhd",
@@ -382,8 +384,8 @@
       "impl\/verilog\/top_dadd_64ns_64ns_64_2_full_dsp_1.v",
       "impl\/verilog\/top_diagonal_loading_3_s.v",
       "impl\/verilog\/top_entry_proc.v",
-      "impl\/verilog\/top_esprit_4_Block_entry_split_split_split_split_split_proc.v",
-      "impl\/verilog\/top_esprit_4_s.v",
+      "impl\/verilog\/top_esprit_4_10_180_Block_entry_split_split_split_split_split_proc.v",
+      "impl\/verilog\/top_esprit_4_10_180_s.v",
       "impl\/verilog\/top_esprit_Block_entry_split_split_split_split_split_split_split_split_split_split_s.v",
       "impl\/verilog\/top_fadd_32ns_32ns_32_2_full_dsp_1.v",
       "impl\/verilog\/top_faddfsub_32ns_32ns_32_2_full_dsp_1.v",
@@ -398,9 +400,11 @@
       "impl\/verilog\/top_fifo_w64_d1_S.v",
       "impl\/verilog\/top_fifo_w64_d1_S_x.v",
       "impl\/verilog\/top_fifo_w64_d2_S.v",
+      "impl\/verilog\/top_fifo_w64_d4_S.v",
       "impl\/verilog\/top_fifo_w64_d9_S.v",
       "impl\/verilog\/top_fifo_w64_d9_S_x.v",
       "impl\/verilog\/top_fifo_w64_d9_S_x0.v",
+      "impl\/verilog\/top_fifo_w64_d9_S_x1.v",
       "impl\/verilog\/top_fifo_w64_d16_S.v",
       "impl\/verilog\/top_fifo_w64_d16_S_x.v",
       "impl\/verilog\/top_fifo_w64_d16_S_x0.v",
@@ -493,15 +497,15 @@
       "impl\/verilog\/top_pow_generic_float_s_pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_arrocq.v",
       "impl\/verilog\/top_pow_generic_float_s_pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_arraypcA.dat",
       "impl\/verilog\/top_pow_generic_float_s_pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_arraypcA.v",
-      "impl\/verilog\/top_qr_iteration_3_default_qr_iteration_traits_s.v",
-      "impl\/verilog\/top_qr_iteration_4_default_qr_iteration_traits_s.v",
-      "impl\/verilog\/top_qr_iteration_Pipeline_VITIS_LOOP_81_1_VITIS_LOOP_82_2.v",
-      "impl\/verilog\/top_qr_iteration_Pipeline_VITIS_LOOP_91_3_VITIS_LOOP_92_4.v",
-      "impl\/verilog\/top_qr_iteration_Pipeline_VITIS_LOOP_99_5_VITIS_LOOP_100_6.v",
-      "impl\/verilog\/top_qr_iteration_Pipeline_VITIS_LOOP_177_1_VITIS_LOOP_178_2.v",
-      "impl\/verilog\/top_qr_iteration_Pipeline_VITIS_LOOP_188_3_VITIS_LOOP_189_4.v",
-      "impl\/verilog\/top_qr_iteration_Pipeline_VITIS_LOOP_198_5_VITIS_LOOP_199_6.v",
-      "impl\/verilog\/top_qr_iteration_Pipeline_VITIS_LOOP_207_7_VITIS_LOOP_208_8.v",
+      "impl\/verilog\/top_qr_iteration_3_180_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2.v",
+      "impl\/verilog\/top_qr_iteration_3_180_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4.v",
+      "impl\/verilog\/top_qr_iteration_3_180_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6.v",
+      "impl\/verilog\/top_qr_iteration_3_180_s.v",
+      "impl\/verilog\/top_qr_iteration_4_10_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2.v",
+      "impl\/verilog\/top_qr_iteration_4_10_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4.v",
+      "impl\/verilog\/top_qr_iteration_4_10_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6.v",
+      "impl\/verilog\/top_qr_iteration_4_10_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8.v",
+      "impl\/verilog\/top_qr_iteration_4_10_s.v",
       "impl\/verilog\/top_qr_single_iteration_3_s.v",
       "impl\/verilog\/top_qr_single_iteration_4_s.v",
       "impl\/verilog\/top_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin.v",
@@ -564,8 +568,8 @@
       "impl\/verilog\/top_start_for_matrixMultiply_4_U0.v",
       "impl\/verilog\/top_start_for_matrixMultiply_U0.v",
       "impl\/verilog\/top_start_for_mdl_4_default_mdl_traits_U0.v",
-      "impl\/verilog\/top_start_for_qr_iteration_3_default_qr_iteration_traits_U0.v",
-      "impl\/verilog\/top_start_for_qr_iteration_4_default_qr_iteration_traits_U0.v",
+      "impl\/verilog\/top_start_for_qr_iteration_3_180_U0.v",
+      "impl\/verilog\/top_start_for_qr_iteration_4_10_U0.v",
       "impl\/verilog\/top_start_for_retrieve_doas_3_U0.v",
       "impl\/verilog\/top_welford_covariance_4_Pipeline_calc_mean_next.v",
       "impl\/verilog\/top_welford_covariance_4_Pipeline_output_row_output_col.v",
@@ -1169,8 +1173,8 @@
           "InstanceName": "Block_entry_split_proc_U0"
         },
         {
-          "ModuleName": "esprit_4_s",
-          "InstanceName": "esprit_4_U0",
+          "ModuleName": "esprit_4_10_180_s",
+          "InstanceName": "esprit_4_10_180_U0",
           "BindInstances": "args_Delta_c_U args_frequency_c_U args_c_c_U matrixCovarianceStrm_U vectorCovarianceEigvalsStrm_U matrixCovarianceEigvecsStrm_U number_sources_U number_sources_load_loc_c_channel_U number_sources_load_loc_c2_channel_U matrixTempLeastSquaresAStrm_U matrixLeastSquaresBStrm_U matrixLeastSquaresAStrm_U matrixPsiStrm_U matrixTempPhiStrm_U matrixPhiStrm_U",
           "Instances": [
             {
@@ -1206,19 +1210,19 @@
               ]
             },
             {
-              "ModuleName": "qr_iteration_4_default_qr_iteration_traits_s",
-              "InstanceName": "qr_iteration_4_default_qr_iteration_traits_U0",
-              "BindInstances": "matrixTinStrm_fifo_U matrixToutStrm_fifo_U matrixUinStrm_fifo_U matrixUoutStrm_fifo_U icmp_ln195_fu_142_p2 i_4_fu_148_p2",
+              "ModuleName": "qr_iteration_4_10_s",
+              "InstanceName": "qr_iteration_4_10_U0",
+              "BindInstances": "matrixTinStrm_fifo_U matrixToutStrm_fifo_U matrixUinStrm_fifo_U matrixUoutStrm_fifo_U icmp_ln191_fu_142_p2 i_4_fu_148_p2",
               "Instances": [
                 {
-                  "ModuleName": "qr_iteration_Pipeline_VITIS_LOOP_177_1_VITIS_LOOP_178_2",
-                  "InstanceName": "grp_qr_iteration_Pipeline_VITIS_LOOP_177_1_VITIS_LOOP_178_2_fu_88",
-                  "BindInstances": "icmp_ln177_fu_91_p2 add_ln177_fu_97_p2 r_10_fu_109_p2 icmp_ln178_fu_115_p2 select_ln177_fu_121_p3 select_ln177_1_fu_129_p3 icmp_ln180_fu_137_p2 c_9_fu_143_p2"
+                  "ModuleName": "qr_iteration_4_10_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2",
+                  "InstanceName": "grp_qr_iteration_4_10_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88",
+                  "BindInstances": "icmp_ln173_fu_91_p2 add_ln173_fu_97_p2 r_8_fu_109_p2 icmp_ln174_fu_115_p2 select_ln173_fu_121_p3 select_ln173_1_fu_129_p3 icmp_ln176_fu_137_p2 c_8_fu_143_p2"
                 },
                 {
-                  "ModuleName": "qr_iteration_Pipeline_VITIS_LOOP_188_3_VITIS_LOOP_189_4",
-                  "InstanceName": "grp_qr_iteration_Pipeline_VITIS_LOOP_188_3_VITIS_LOOP_189_4_fu_93",
-                  "BindInstances": "icmp_ln188_fu_62_p2 add_ln188_fu_68_p2"
+                  "ModuleName": "qr_iteration_4_10_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4",
+                  "InstanceName": "grp_qr_iteration_4_10_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93",
+                  "BindInstances": "icmp_ln184_fu_62_p2 add_ln184_fu_68_p2"
                 },
                 {
                   "ModuleName": "qr_single_iteration_4_s",
@@ -1259,7 +1263,7 @@
                     {
                       "ModuleName": "copy_matrxStrm_4_s",
                       "InstanceName": "copy_matrxStrm_4_U0",
-                      "BindInstances": "icmp_ln113_fu_72_p2 add_ln113_fu_78_p2"
+                      "BindInstances": "icmp_ln109_fu_72_p2 add_ln109_fu_78_p2"
                     },
                     {
                       "ModuleName": "matrixMultiply",
@@ -1318,14 +1322,14 @@
                   ]
                 },
                 {
-                  "ModuleName": "qr_iteration_Pipeline_VITIS_LOOP_207_7_VITIS_LOOP_208_8",
-                  "InstanceName": "grp_qr_iteration_Pipeline_VITIS_LOOP_207_7_VITIS_LOOP_208_8_fu_116",
-                  "BindInstances": "icmp_ln207_fu_104_p2 add_ln207_fu_110_p2 r_fu_122_p2 icmp_ln208_fu_128_p2 select_ln207_fu_134_p3 select_ln207_1_fu_142_p3 icmp_ln215_fu_150_p2 c_8_fu_156_p2"
+                  "ModuleName": "qr_iteration_4_10_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8",
+                  "InstanceName": "grp_qr_iteration_4_10_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116",
+                  "BindInstances": "icmp_ln203_fu_104_p2 add_ln203_fu_110_p2 r_fu_122_p2 icmp_ln204_fu_128_p2 select_ln203_fu_134_p3 select_ln203_1_fu_142_p3 icmp_ln211_fu_150_p2 c_7_fu_156_p2"
                 },
                 {
-                  "ModuleName": "qr_iteration_Pipeline_VITIS_LOOP_198_5_VITIS_LOOP_199_6",
-                  "InstanceName": "grp_qr_iteration_Pipeline_VITIS_LOOP_198_5_VITIS_LOOP_199_6_fu_126",
-                  "BindInstances": "icmp_ln198_fu_80_p2 add_ln198_fu_86_p2"
+                  "ModuleName": "qr_iteration_4_10_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6",
+                  "InstanceName": "grp_qr_iteration_4_10_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126",
+                  "BindInstances": "icmp_ln194_fu_80_p2 add_ln194_fu_86_p2"
                 }
               ]
             },
@@ -1392,8 +1396,8 @@
               ]
             },
             {
-              "ModuleName": "esprit_4_Block_entry_split_split_split_split_split_proc",
-              "InstanceName": "esprit_4_Block_entry_split_split_split_split_split_proc_U0"
+              "ModuleName": "esprit_4_10_180_Block_entry_split_split_split_split_split_proc",
+              "InstanceName": "esprit_4_10_180_Block_entry_split_split_split_split_split_proc_U0"
             },
             {
               "ModuleName": "partition_least_squares_4_s",
@@ -1560,14 +1564,14 @@
               ]
             },
             {
-              "ModuleName": "qr_iteration_3_default_qr_iteration_traits_s",
-              "InstanceName": "qr_iteration_3_default_qr_iteration_traits_U0",
-              "BindInstances": "matrixTinStrm_fifo_U matrixToutStrm_fifo_U icmp_ln88_fu_114_p2 i_6_fu_120_p2",
+              "ModuleName": "qr_iteration_3_180_s",
+              "InstanceName": "qr_iteration_3_180_U0",
+              "BindInstances": "matrixTinStrm_fifo_U matrixToutStrm_fifo_U icmp_ln84_fu_114_p2 i_6_fu_120_p2",
               "Instances": [
                 {
-                  "ModuleName": "qr_iteration_Pipeline_VITIS_LOOP_81_1_VITIS_LOOP_82_2",
-                  "InstanceName": "grp_qr_iteration_Pipeline_VITIS_LOOP_81_1_VITIS_LOOP_82_2_fu_72",
-                  "BindInstances": "icmp_ln81_fu_62_p2 add_ln81_fu_68_p2"
+                  "ModuleName": "qr_iteration_3_180_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2",
+                  "InstanceName": "grp_qr_iteration_3_180_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72",
+                  "BindInstances": "icmp_ln77_fu_62_p2 add_ln77_fu_68_p2"
                 },
                 {
                   "ModuleName": "qr_single_iteration_3_s",
@@ -1635,14 +1639,14 @@
                   ]
                 },
                 {
-                  "ModuleName": "qr_iteration_Pipeline_VITIS_LOOP_99_5_VITIS_LOOP_100_6",
-                  "InstanceName": "grp_qr_iteration_Pipeline_VITIS_LOOP_99_5_VITIS_LOOP_100_6_fu_93",
-                  "BindInstances": "icmp_ln99_fu_86_p2 add_ln99_fu_92_p2 r_9_fu_104_p2 icmp_ln100_fu_110_p2 select_ln99_fu_116_p3 select_ln99_1_fu_124_p3 icmp_ln103_fu_132_p2 c_7_fu_138_p2"
+                  "ModuleName": "qr_iteration_3_180_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6",
+                  "InstanceName": "grp_qr_iteration_3_180_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93",
+                  "BindInstances": "icmp_ln95_fu_86_p2 add_ln95_fu_92_p2 r_10_fu_104_p2 icmp_ln96_fu_110_p2 select_ln95_fu_116_p3 select_ln95_1_fu_124_p3 icmp_ln99_fu_132_p2 c_9_fu_138_p2"
                 },
                 {
-                  "ModuleName": "qr_iteration_Pipeline_VITIS_LOOP_91_3_VITIS_LOOP_92_4",
-                  "InstanceName": "grp_qr_iteration_Pipeline_VITIS_LOOP_91_3_VITIS_LOOP_92_4_fu_100",
-                  "BindInstances": "icmp_ln91_fu_62_p2 add_ln91_fu_68_p2"
+                  "ModuleName": "qr_iteration_3_180_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4",
+                  "InstanceName": "grp_qr_iteration_3_180_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100",
+                  "BindInstances": "icmp_ln87_fu_62_p2 add_ln87_fu_68_p2"
                 }
               ]
             },
@@ -1787,14 +1791,14 @@
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "qr_iteration_Pipeline_VITIS_LOOP_177_1_VITIS_LOOP_178_2": {
+      "qr_iteration_4_10_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "qr_iteration_Pipeline_VITIS_LOOP_188_3_VITIS_LOOP_189_4": {
+      "qr_iteration_4_10_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
@@ -1920,21 +1924,21 @@
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "qr_iteration_Pipeline_VITIS_LOOP_198_5_VITIS_LOOP_199_6": {
+      "qr_iteration_4_10_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "qr_iteration_Pipeline_VITIS_LOOP_207_7_VITIS_LOOP_208_8": {
+      "qr_iteration_4_10_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "qr_iteration_4_default_qr_iteration_traits_s": {
+      "qr_iteration_4_10_s": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "0",
@@ -2011,7 +2015,7 @@
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "esprit_4_Block_entry_split_split_split_split_split_proc": {
+      "esprit_4_10_180_Block_entry_split_split_split_split_split_proc": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "0",
@@ -2221,7 +2225,7 @@
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "qr_iteration_Pipeline_VITIS_LOOP_81_1_VITIS_LOOP_82_2": {
+      "qr_iteration_3_180_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
@@ -2312,21 +2316,21 @@
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "qr_iteration_Pipeline_VITIS_LOOP_91_3_VITIS_LOOP_92_4": {
+      "qr_iteration_3_180_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "qr_iteration_Pipeline_VITIS_LOOP_99_5_VITIS_LOOP_100_6": {
+      "qr_iteration_3_180_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "qr_iteration_3_default_qr_iteration_traits_s": {
+      "qr_iteration_3_180_s": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "0",
@@ -2403,7 +2407,7 @@
         "isCombinational": "0",
         "isOneStateSeq": "1"
       },
-      "esprit_4_s": {
+      "esprit_4_10_180_s": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
@@ -2724,7 +2728,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "qr_iteration_Pipeline_VITIS_LOOP_177_1_VITIS_LOOP_178_2": {
+      "qr_iteration_4_10_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2": {
         "Latency": {
           "LatencyBest": "18",
           "LatencyAvg": "18",
@@ -2739,7 +2743,7 @@
           "Estimate": "2.407"
         },
         "Loops": [{
-            "Name": "VITIS_LOOP_177_1_VITIS_LOOP_178_2",
+            "Name": "VITIS_LOOP_173_1_VITIS_LOOP_174_2",
             "TripCount": "16",
             "Latency": "16",
             "PipelineII": "1",
@@ -2763,7 +2767,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "qr_iteration_Pipeline_VITIS_LOOP_188_3_VITIS_LOOP_189_4": {
+      "qr_iteration_4_10_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4": {
         "Latency": {
           "LatencyBest": "18",
           "LatencyAvg": "18",
@@ -2778,7 +2782,7 @@
           "Estimate": "4.088"
         },
         "Loops": [{
-            "Name": "VITIS_LOOP_188_3_VITIS_LOOP_189_4",
+            "Name": "VITIS_LOOP_184_3_VITIS_LOOP_185_4",
             "TripCount": "16",
             "Latency": "16",
             "PipelineII": "1",
@@ -3081,7 +3085,7 @@
           "Estimate": "4.088"
         },
         "Loops": [{
-            "Name": "VITIS_LOOP_113_1_VITIS_LOOP_114_2",
+            "Name": "VITIS_LOOP_109_1_VITIS_LOOP_110_2",
             "TripCount": "16",
             "Latency": "16",
             "PipelineII": "1",
@@ -3476,7 +3480,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "qr_iteration_Pipeline_VITIS_LOOP_198_5_VITIS_LOOP_199_6": {
+      "qr_iteration_4_10_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6": {
         "Latency": {
           "LatencyBest": "18",
           "LatencyAvg": "18",
@@ -3491,7 +3495,7 @@
           "Estimate": "4.088"
         },
         "Loops": [{
-            "Name": "VITIS_LOOP_198_5_VITIS_LOOP_199_6",
+            "Name": "VITIS_LOOP_194_5_VITIS_LOOP_195_6",
             "TripCount": "16",
             "Latency": "16",
             "PipelineII": "1",
@@ -3515,7 +3519,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "qr_iteration_Pipeline_VITIS_LOOP_207_7_VITIS_LOOP_208_8": {
+      "qr_iteration_4_10_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8": {
         "Latency": {
           "LatencyBest": "18",
           "LatencyAvg": "18",
@@ -3530,7 +3534,7 @@
           "Estimate": "4.088"
         },
         "Loops": [{
-            "Name": "VITIS_LOOP_207_7_VITIS_LOOP_208_8",
+            "Name": "VITIS_LOOP_203_7_VITIS_LOOP_204_8",
             "TripCount": "16",
             "Latency": "16",
             "PipelineII": "1",
@@ -3554,14 +3558,14 @@
           "UTIL_URAM": "0"
         }
       },
-      "qr_iteration_4_default_qr_iteration_traits_s": {
+      "qr_iteration_4_10_s": {
         "Latency": {
-          "LatencyBest": "40561",
+          "LatencyBest": "2311",
           "LatencyAvg": "",
-          "LatencyWorst": "82861",
-          "PipelineIIMin": "40561",
-          "PipelineIIMax": "82861",
-          "PipelineII": "40561 ~ 82861",
+          "LatencyWorst": "4661",
+          "PipelineIIMin": "2311",
+          "PipelineIIMax": "4661",
+          "PipelineII": "2311 ~ 4661",
           "PipelineDepth": "",
           "PipelineType": "no"
         },
@@ -3572,10 +3576,10 @@
         },
         "Loops": [{
             "Name": "iteration_loop",
-            "TripCount": "180",
-            "LatencyMin": "40500",
-            "LatencyMax": "82800",
-            "Latency": "40500 ~ 82800",
+            "TripCount": "10",
+            "LatencyMin": "2250",
+            "LatencyMax": "4600",
+            "Latency": "2250 ~ 4600",
             "PipelineII": "",
             "PipelineDepthMin": "225",
             "PipelineDepthMax": "460",
@@ -3588,10 +3592,10 @@
           "DSP": "188",
           "AVAIL_DSP": "4272",
           "UTIL_DSP": "4",
-          "FF": "22085",
+          "FF": "22081",
           "AVAIL_FF": "850560",
           "UTIL_FF": "2",
-          "LUT": "21050",
+          "LUT": "21044",
           "AVAIL_LUT": "425280",
           "UTIL_LUT": "4",
           "URAM": "0",
@@ -3611,7 +3615,7 @@
         "Timing": {
           "Target": "40.00",
           "Uncertainty": "10.80",
-          "Estimate": "14.760"
+          "Estimate": "14.554"
         },
         "Loops": [{
             "Name": "VITIS_LOOP_47_1",
@@ -3975,7 +3979,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "esprit_4_Block_entry_split_split_split_split_split_proc": {
+      "esprit_4_10_180_Block_entry_split_split_split_split_split_proc": {
         "Latency": {
           "LatencyBest": "0",
           "LatencyAvg": "0",
@@ -4097,7 +4101,7 @@
         "Timing": {
           "Target": "40.00",
           "Uncertainty": "10.80",
-          "Estimate": "2.721"
+          "Estimate": "2.622"
         },
         "Loops": [{
             "Name": "VITIS_LOOP_61_5_VITIS_LOOP_62_6",
@@ -4168,7 +4172,7 @@
         "Timing": {
           "Target": "40.00",
           "Uncertainty": "10.80",
-          "Estimate": "15.146"
+          "Estimate": "15.047"
         },
         "Loops": [{
             "Name": "VITIS_LOOP_10_1_VITIS_LOOP_11_2",
@@ -4207,7 +4211,7 @@
         "Timing": {
           "Target": "40.00",
           "Uncertainty": "10.80",
-          "Estimate": "2.721"
+          "Estimate": "2.622"
         },
         "Loops": [{
             "Name": "col_copy_q_i",
@@ -4974,7 +4978,7 @@
         "Timing": {
           "Target": "40.00",
           "Uncertainty": "10.80",
-          "Estimate": "2.721"
+          "Estimate": "2.622"
         },
         "Loops": [{
             "Name": "VITIS_LOOP_665_3_VITIS_LOOP_666_4",
@@ -5052,7 +5056,7 @@
         "Timing": {
           "Target": "40.00",
           "Uncertainty": "10.80",
-          "Estimate": "2.721"
+          "Estimate": "2.622"
         },
         "Loops": [{
             "Name": "VITIS_LOOP_673_5_VITIS_LOOP_674_6",
@@ -5145,7 +5149,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "qr_iteration_Pipeline_VITIS_LOOP_81_1_VITIS_LOOP_82_2": {
+      "qr_iteration_3_180_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2": {
         "Latency": {
           "LatencyBest": "11",
           "LatencyAvg": "11",
@@ -5157,10 +5161,10 @@
         "Timing": {
           "Target": "40.00",
           "Uncertainty": "10.80",
-          "Estimate": "3.989"
+          "Estimate": "3.890"
         },
         "Loops": [{
-            "Name": "VITIS_LOOP_81_1_VITIS_LOOP_82_2",
+            "Name": "VITIS_LOOP_77_1_VITIS_LOOP_78_2",
             "TripCount": "9",
             "Latency": "9",
             "PipelineII": "1",
@@ -5666,7 +5670,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "qr_iteration_Pipeline_VITIS_LOOP_91_3_VITIS_LOOP_92_4": {
+      "qr_iteration_3_180_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4": {
         "Latency": {
           "LatencyBest": "11",
           "LatencyAvg": "11",
@@ -5681,7 +5685,7 @@
           "Estimate": "3.890"
         },
         "Loops": [{
-            "Name": "VITIS_LOOP_91_3_VITIS_LOOP_92_4",
+            "Name": "VITIS_LOOP_87_3_VITIS_LOOP_88_4",
             "TripCount": "9",
             "Latency": "9",
             "PipelineII": "1",
@@ -5705,7 +5709,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "qr_iteration_Pipeline_VITIS_LOOP_99_5_VITIS_LOOP_100_6": {
+      "qr_iteration_3_180_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6": {
         "Latency": {
           "LatencyBest": "11",
           "LatencyAvg": "11",
@@ -5717,10 +5721,10 @@
         "Timing": {
           "Target": "40.00",
           "Uncertainty": "10.80",
-          "Estimate": "3.989"
+          "Estimate": "3.890"
         },
         "Loops": [{
-            "Name": "VITIS_LOOP_99_5_VITIS_LOOP_100_6",
+            "Name": "VITIS_LOOP_95_5_VITIS_LOOP_96_6",
             "TripCount": "9",
             "Latency": "9",
             "PipelineII": "1",
@@ -5744,7 +5748,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "qr_iteration_3_default_qr_iteration_traits_s": {
+      "qr_iteration_3_180_s": {
         "Latency": {
           "LatencyBest": "30446",
           "LatencyAvg": "",
@@ -5801,7 +5805,7 @@
         "Timing": {
           "Target": "40.00",
           "Uncertainty": "10.80",
-          "Estimate": "16.127"
+          "Estimate": "15.929"
         },
         "Loops": [{
             "Name": "VITIS_LOOP_72_1",
@@ -5840,7 +5844,7 @@
         "Timing": {
           "Target": "40.00",
           "Uncertainty": "10.80",
-          "Estimate": "2.721"
+          "Estimate": "2.622"
         },
         "Loops": [{
             "Name": "VITIS_LOOP_18_1",
@@ -6152,14 +6156,14 @@
           "UTIL_URAM": "0"
         }
       },
-      "esprit_4_s": {
+      "esprit_4_10_180_s": {
         "Latency": {
-          "LatencyBest": "40563",
+          "LatencyBest": "30471",
           "LatencyAvg": "",
-          "LatencyWorst": "82863",
-          "PipelineIIMin": "40562",
-          "PipelineIIMax": "82862",
-          "PipelineII": "40562 ~ 82862",
+          "LatencyWorst": "44151",
+          "PipelineIIMin": "30447",
+          "PipelineIIMax": "44127",
+          "PipelineII": "30447 ~ 44127",
           "PipelineDepth": "",
           "PipelineType": "dataflow"
         },
@@ -6175,10 +6179,10 @@
           "DSP": "560",
           "AVAIL_DSP": "4272",
           "UTIL_DSP": "13",
-          "FF": "73237",
+          "FF": "73233",
           "AVAIL_FF": "850560",
           "UTIL_FF": "8",
-          "LUT": "91403",
+          "LUT": "91391",
           "AVAIL_LUT": "425280",
           "UTIL_LUT": "21",
           "URAM": "0",
@@ -6220,12 +6224,12 @@
       },
       "top": {
         "Latency": {
-          "LatencyBest": "40564",
+          "LatencyBest": "30472",
           "LatencyAvg": "",
-          "LatencyWorst": "82864",
-          "PipelineIIMin": "40562",
-          "PipelineIIMax": "82862",
-          "PipelineII": "40562 ~ 82862",
+          "LatencyWorst": "44152",
+          "PipelineIIMin": "30447",
+          "PipelineIIMax": "44127",
+          "PipelineII": "30447 ~ 44127",
           "PipelineDepth": "",
           "PipelineType": "dataflow"
         },
@@ -6241,10 +6245,10 @@
           "DSP": "560",
           "AVAIL_DSP": "4272",
           "UTIL_DSP": "13",
-          "FF": "73886",
+          "FF": "73882",
           "AVAIL_FF": "850560",
           "UTIL_FF": "8",
-          "LUT": "92008",
+          "LUT": "91996",
           "AVAIL_LUT": "425280",
           "UTIL_LUT": "21",
           "URAM": "0",
@@ -6257,7 +6261,7 @@
   "GenerateBdFiles": "0",
   "GenData": {
     "DataVersion": "0.2",
-    "Time": "2025-07-09 11:01:25 +0200",
+    "Time": "2025-07-09 12:47:39 +0200",
     "ToolName": "vitis_hls",
     "ToolVersion": "2024.1"
   }

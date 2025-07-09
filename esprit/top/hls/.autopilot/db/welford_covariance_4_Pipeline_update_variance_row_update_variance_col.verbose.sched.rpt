@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_4_Pipeline_update_variance_row_update_variance_col'
 ================================================================
-* Date:           Wed Jul  9 10:57:49 2025
+* Date:           Wed Jul  9 12:44:32 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -320,7 +320,7 @@ The critical path consists of the following:
  <State 5>: 12.653ns
 The critical path consists of the following:
 	'fadd' operation 32 bit ('tmp2.re', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:32) [171]  (12.653 ns)
-	wire write operation ('write_ln32', ./welford_covariance.hpp:32) on port 'R_re_3' (./welford_covariance.hpp:32) [229]  (0.000 ns)
+	wire write operation ('write_ln32', ./welford_covariance.hpp:32) on port 'R_re_9' (./welford_covariance.hpp:32) [181]  (0.000 ns)
 
 
 ============================================================

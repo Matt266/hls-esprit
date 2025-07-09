@@ -109,10 +109,10 @@ entry:14 %matrixRStrm = alloca i64 1
 
 <Node id="26" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64" op_4_bw="2" op_5_bw="2" op_6_bw="2" op_7_bw="2">
 <![CDATA[
-entry:17 %call_ln137 = call void @qrf<false,4,4,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<4>>, i64 %matrixTinStrm, i64 %matrixQStrm1, i64 %matrixRStrm, i2 %CONFIG_BATCH_CNTS_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1
+entry:17 %call_ln133 = call void @qrf<false,4,4,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<4>>, i64 %matrixTinStrm, i64 %matrixQStrm1, i64 %matrixRStrm, i2 %CONFIG_BATCH_CNTS_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1
 
 ]]></Node>
-<StgValue><ssdm name="call_ln137"/></StgValue>
+<StgValue><ssdm name="call_ln133"/></StgValue>
 </operation>
 </state>
 
@@ -127,10 +127,10 @@ entry:17 %call_ln137 = call void @qrf<false,4,4,x_complex,x_complex<float>,my_qr
 
 <Node id="26" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64" op_4_bw="2" op_5_bw="2" op_6_bw="2" op_7_bw="2">
 <![CDATA[
-entry:17 %call_ln137 = call void @qrf<false,4,4,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<4>>, i64 %matrixTinStrm, i64 %matrixQStrm1, i64 %matrixRStrm, i2 %CONFIG_BATCH_CNTS_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1
+entry:17 %call_ln133 = call void @qrf<false,4,4,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<4>>, i64 %matrixTinStrm, i64 %matrixQStrm1, i64 %matrixRStrm, i2 %CONFIG_BATCH_CNTS_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1
 
 ]]></Node>
-<StgValue><ssdm name="call_ln137"/></StgValue>
+<StgValue><ssdm name="call_ln133"/></StgValue>
 </operation>
 </state>
 
@@ -145,10 +145,10 @@ entry:17 %call_ln137 = call void @qrf<false,4,4,x_complex,x_complex<float>,my_qr
 
 <Node id="27" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64" op_4_bw="0" op_5_bw="0">
 <![CDATA[
-entry:18 %call_ln142 = call void @copy_matrxStrm<4>, i64 %matrixQStrm1, i64 %matrixQStrm2, i64 %matrixQStrm3
+entry:18 %call_ln138 = call void @copy_matrxStrm<4>, i64 %matrixQStrm1, i64 %matrixQStrm2, i64 %matrixQStrm3
 
 ]]></Node>
-<StgValue><ssdm name="call_ln142"/></StgValue>
+<StgValue><ssdm name="call_ln138"/></StgValue>
 </operation>
 </state>
 
@@ -163,10 +163,10 @@ entry:18 %call_ln142 = call void @copy_matrxStrm<4>, i64 %matrixQStrm1, i64 %mat
 
 <Node id="27" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64" op_4_bw="0" op_5_bw="0">
 <![CDATA[
-entry:18 %call_ln142 = call void @copy_matrxStrm<4>, i64 %matrixQStrm1, i64 %matrixQStrm2, i64 %matrixQStrm3
+entry:18 %call_ln138 = call void @copy_matrxStrm<4>, i64 %matrixQStrm1, i64 %matrixQStrm2, i64 %matrixQStrm3
 
 ]]></Node>
-<StgValue><ssdm name="call_ln142"/></StgValue>
+<StgValue><ssdm name="call_ln138"/></StgValue>
 </operation>
 </state>
 
@@ -181,10 +181,10 @@ entry:18 %call_ln142 = call void @copy_matrxStrm<4>, i64 %matrixQStrm1, i64 %mat
 
 <Node id="28" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64" op_4_bw="0" op_5_bw="0">
 <![CDATA[
-entry:19 %call_ln145 = call void @matrixMultiply, i64 %matrixRStrm, i64 %matrixQStrm2, i64 %matrixToutStrm
+entry:19 %call_ln141 = call void @matrixMultiply, i64 %matrixRStrm, i64 %matrixQStrm2, i64 %matrixToutStrm
 
 ]]></Node>
-<StgValue><ssdm name="call_ln145"/></StgValue>
+<StgValue><ssdm name="call_ln141"/></StgValue>
 </operation>
 
 <operation id="16" st_id="5" stage="2" lat="2">
@@ -196,10 +196,10 @@ entry:19 %call_ln145 = call void @matrixMultiply, i64 %matrixRStrm, i64 %matrixQ
 
 <Node id="29" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64" op_4_bw="0">
 <![CDATA[
-entry:20 %call_ln150 = call void @matrixMultiply.1, i64 %matrixUinStrm, i64 %matrixQStrm3, i64 %matrixUoutStrm
+entry:20 %call_ln146 = call void @matrixMultiply.1, i64 %matrixUinStrm, i64 %matrixQStrm3, i64 %matrixUoutStrm
 
 ]]></Node>
-<StgValue><ssdm name="call_ln150"/></StgValue>
+<StgValue><ssdm name="call_ln146"/></StgValue>
 </operation>
 </state>
 
@@ -214,10 +214,10 @@ entry:20 %call_ln150 = call void @matrixMultiply.1, i64 %matrixUinStrm, i64 %mat
 
 <Node id="9" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="0">
 <![CDATA[
-entry:0 %specdataflowpipeline_ln126 = specdataflowpipeline void @_ssdm_op_SpecDataflowPipeline, i32 4294967295, i32 0, void @empty_6
+entry:0 %specdataflowpipeline_ln122 = specdataflowpipeline void @_ssdm_op_SpecDataflowPipeline, i32 4294967295, i32 0, void @empty_6
 
 ]]></Node>
-<StgValue><ssdm name="specdataflowpipeline_ln126"/></StgValue>
+<StgValue><ssdm name="specdataflowpipeline_ln122"/></StgValue>
 </operation>
 
 <operation id="18" st_id="6" stage="1" lat="1">
@@ -409,10 +409,10 @@ entry:16 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %m
 
 <Node id="28" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64" op_4_bw="0" op_5_bw="0">
 <![CDATA[
-entry:19 %call_ln145 = call void @matrixMultiply, i64 %matrixRStrm, i64 %matrixQStrm2, i64 %matrixToutStrm
+entry:19 %call_ln141 = call void @matrixMultiply, i64 %matrixRStrm, i64 %matrixQStrm2, i64 %matrixToutStrm
 
 ]]></Node>
-<StgValue><ssdm name="call_ln145"/></StgValue>
+<StgValue><ssdm name="call_ln141"/></StgValue>
 </operation>
 
 <operation id="31" st_id="6" stage="1" lat="2">
@@ -424,10 +424,10 @@ entry:19 %call_ln145 = call void @matrixMultiply, i64 %matrixRStrm, i64 %matrixQ
 
 <Node id="29" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64" op_4_bw="0">
 <![CDATA[
-entry:20 %call_ln150 = call void @matrixMultiply.1, i64 %matrixUinStrm, i64 %matrixQStrm3, i64 %matrixUoutStrm
+entry:20 %call_ln146 = call void @matrixMultiply.1, i64 %matrixUinStrm, i64 %matrixQStrm3, i64 %matrixUoutStrm
 
 ]]></Node>
-<StgValue><ssdm name="call_ln150"/></StgValue>
+<StgValue><ssdm name="call_ln146"/></StgValue>
 </operation>
 
 <operation id="32" st_id="6" stage="1" lat="1">
@@ -439,10 +439,10 @@ entry:20 %call_ln150 = call void @matrixMultiply.1, i64 %matrixUinStrm, i64 %mat
 
 <Node id="30" bw="0">
 <![CDATA[
-entry:21 %ret_ln153 = ret
+entry:21 %ret_ln149 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln153"/></StgValue>
+<StgValue><ssdm name="ret_ln149"/></StgValue>
 </operation>
 </state>
 </state_list>

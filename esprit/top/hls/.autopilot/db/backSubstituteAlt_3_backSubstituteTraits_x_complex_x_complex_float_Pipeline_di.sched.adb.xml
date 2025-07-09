@@ -418,7 +418,7 @@ for.body.split:5 %speclooptripcount_ln286 = speclooptripcount void @_ssdm_op_Spe
 
 <Node id="19" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body.split:6 %specloopname_ln286 = specloopname void @_ssdm_op_SpecLoopName, void @empty_35
+for.body.split:6 %specloopname_ln286 = specloopname void @_ssdm_op_SpecLoopName, void @empty_34
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln286"/></StgValue>

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_17'
 ================================================================
-* Date:           Wed Jul  9 10:58:13 2025
+* Date:           Wed Jul  9 12:44:51 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -126,7 +126,7 @@ Target clock period: 40.000ns, clock uncertainty: 10.800ns.
 The critical path consists of the following:
 	'store' operation 0 bit ('store_ln19', ./mdl.hpp:19->./mdl.hpp:61) of constant 0 on local variable 'i', ./mdl.hpp:19->./mdl.hpp:61 [5]  (0.427 ns)
 	'load' operation 2 bit ('i', ./mdl.hpp:19->./mdl.hpp:61) on local variable 'i', ./mdl.hpp:19->./mdl.hpp:61 [9]  (0.000 ns)
-	'icmp' operation 1 bit ('icmp_ln19', ./mdl.hpp:19->./mdl.hpp:61) [10]  (0.548 ns)
+	'add' operation 2 bit ('add_ln19', ./mdl.hpp:19->./mdl.hpp:61) [12]  (0.548 ns)
 	'store' operation 0 bit ('store_ln19', ./mdl.hpp:19->./mdl.hpp:61) of variable 'add_ln19', ./mdl.hpp:19->./mdl.hpp:61 on local variable 'i', ./mdl.hpp:19->./mdl.hpp:61 [22]  (0.427 ns)
 
  <State 2>: 9.096ns

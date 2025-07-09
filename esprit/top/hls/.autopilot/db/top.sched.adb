@@ -712,7 +712,7 @@
 					<Obj>
 						<type>2</type>
 						<id>66</id>
-						<name>esprit_4_s</name>
+						<name>esprit_4_10_180_s</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -736,7 +736,7 @@
 					<bitwidth>0</bitwidth>
 				</Value>
 				<const_type>6</const_type>
-				<content>&lt;constant:esprit&lt;4&gt;&gt;</content>
+				<content>&lt;constant:esprit&lt;4, 10, 180&gt;&gt;</content>
 			</item>
 			<item class_id_reference="16" object_id="_18">
 				<Value>
@@ -1118,8 +1118,8 @@
 			<mDepth>-1</mDepth>
 			<mMinTripCount>-1</mMinTripCount>
 			<mMaxTripCount>-1</mMaxTripCount>
-			<mMinLatency>40564</mMinLatency>
-			<mMaxLatency>82864</mMaxLatency>
+			<mMinLatency>30472</mMinLatency>
+			<mMaxLatency>44152</mMaxLatency>
 			<mIsDfPipe>1</mIsDfPipe>
 			<mDfPipe class_id="23" tracking_level="1" version="0" object_id="_61">
 				<port_list class_id="24" tracking_level="0" version="0">
@@ -1228,7 +1228,7 @@
 					</item>
 					<item class_id_reference="28" object_id="_76">
 						<type>0</type>
-						<name>esprit_4_U0</name>
+						<name>esprit_4_10_180_U0</name>
 						<ssdmobj_id>52</ssdmobj_id>
 						<pins>
 							<count>2</count>
@@ -1244,7 +1244,7 @@
 								</port>
 								<inst class_id_reference="31" object_id="_79">
 									<type>0</type>
-									<name>esprit_4_U0</name>
+									<name>esprit_4_10_180_U0</name>
 									<ssdmobj_id>52</ssdmobj_id>
 								</inst>
 							</item>

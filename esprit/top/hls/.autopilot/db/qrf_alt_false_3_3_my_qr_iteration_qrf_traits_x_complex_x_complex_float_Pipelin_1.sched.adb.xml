@@ -319,7 +319,7 @@ for.body13:7 %specpipeline_ln744 = specpipeline void @_ssdm_op_SpecPipeline, i32
 
 <Node id="30" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body13:8 %specloopname_ln743 = specloopname void @_ssdm_op_SpecLoopName, void @empty_30
+for.body13:8 %specloopname_ln743 = specloopname void @_ssdm_op_SpecLoopName, void @empty_28
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln743"/></StgValue>
@@ -579,7 +579,7 @@ for.inc:3 %speclooptripcount_ln752 = speclooptripcount void @_ssdm_op_SpecLoopTr
 
 <Node id="46" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.inc:4 %specloopname_ln752 = specloopname void @_ssdm_op_SpecLoopName, void @empty_24
+for.inc:4 %specloopname_ln752 = specloopname void @_ssdm_op_SpecLoopName, void @empty_23
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln752"/></StgValue>

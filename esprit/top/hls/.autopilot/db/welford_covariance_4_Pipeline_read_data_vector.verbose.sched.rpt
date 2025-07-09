@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_4_Pipeline_read_data_vector'
 ================================================================
-* Date:           Wed Jul  9 10:57:47 2025
+* Date:           Wed Jul  9 12:44:31 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -177,7 +177,7 @@ The critical path consists of the following:
  <State 2>: 2.063ns
 The critical path consists of the following:
 	fifo read operation ('vectorXStrm_read', ./welford_covariance.hpp:21) on port 'vectorXStrm' (./welford_covariance.hpp:21) [56]  (1.636 ns)
-	'store' operation 0 bit ('store_ln21', ./welford_covariance.hpp:21) of variable 'X.im', ./welford_covariance.hpp:21 on local variable 'mux_case_1173378' [67]  (0.427 ns)
+	'store' operation 0 bit ('store_ln21', ./welford_covariance.hpp:21) of variable 'X.im', ./welford_covariance.hpp:21 on local variable 'mux_case_2174384' [63]  (0.427 ns)
 
 
 ============================================================

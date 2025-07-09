@@ -40,7 +40,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>./qr_iteration.hpp:126</SourceLocation>
+<SourceLocation>./qr_iteration.hpp:122</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 

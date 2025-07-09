@@ -783,70 +783,70 @@
     <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:831:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qrf_alt" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:48:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:44:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_single_iteration" ARG_PragmaIsValid="1" ARG_PragmaType="dataflow" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:51:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:47:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_single_iteration" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixQStrm depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:53:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:49:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_single_iteration" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixRStrm depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:76:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:72:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_iteration" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixTinStrm depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:78:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:74:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_iteration" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixToutStrm depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:83:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:79:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_iteration" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:93:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:89:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_iteration" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:101:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:97:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_iteration" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:115:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:111:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="copy_matrxStrm" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:126:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:122:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_single_iteration" ARG_PragmaIsValid="1" ARG_PragmaType="dataflow" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:129:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:125:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_single_iteration" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixQStrm1 depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:131:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:127:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_single_iteration" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixQStrm2 depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:133:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:129:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_single_iteration" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixQStrm3 depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:135:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:131:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_single_iteration" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixRStrm depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:168:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:164:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_iteration" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixTinStrm depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:170:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:166:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_iteration" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixToutStrm depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:172:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:168:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_iteration" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixUinStrm depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:174:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:170:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_iteration" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixUoutStrm depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:179:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:175:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_iteration" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:190:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:186:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_iteration" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:200:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:196:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_iteration" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:209:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./qr_iteration.hpp:205:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="qr_iteration" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
     <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:234:9" msg_body="HLS pragma dump">
@@ -934,25 +934,25 @@
         <args ARG_PragmaFunction="esprit" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixCovarianceEigvecsStrm depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
     <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./esprit.hpp:29:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="esprit" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = vectorCovarianceEigvalsStrm depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+        <args ARG_PragmaFunction="esprit" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = vectorCovarianceEigvalsStrm depth = N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
     <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./esprit.hpp:31:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="esprit" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixTempLeastSquaresAStrm depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+        <args ARG_PragmaFunction="esprit" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixTempLeastSquaresAStrm depth = (N-1)*(N-1)" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
     <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./esprit.hpp:33:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="esprit" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixLeastSquaresBStrm depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+        <args ARG_PragmaFunction="esprit" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixLeastSquaresBStrm depth = (N-1)*(N-1)" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
     <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./esprit.hpp:35:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="esprit" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixLeastSquaresAStrm depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+        <args ARG_PragmaFunction="esprit" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixLeastSquaresAStrm depth = (N-1)*(N-1)" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
     <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./esprit.hpp:37:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="esprit" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixPsiStrm depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+        <args ARG_PragmaFunction="esprit" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixPsiStrm depth = (N-1)*(N-1)" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
     <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./esprit.hpp:39:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="esprit" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixTempPhiStrm depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+        <args ARG_PragmaFunction="esprit" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixTempPhiStrm depth = (N-1)*(N-1)" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
     <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./esprit.hpp:41:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="esprit" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixPhiStrm depth = N*N" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+        <args ARG_PragmaFunction="esprit" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = matrixPhiStrm depth = (N-1)*(N-1)" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
     <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="directive:1:9" msg_body="HLS pragma dump">
         <args ARG_PragmaContext="directive" ARG_PragmaFunction="top" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=top" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
@@ -1599,19 +1599,19 @@
     <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./esprit.hpp:40:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixPhiStrm' with compact=bit mode in 64-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="64" HwTyName="fifo (hls::stream)" Name="matrixPhiStrm"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:75:40" msg_body="Aggregating fifo (hls::stream) variable 'matrixTinStrm' with compact=bit mode in 64-bits">
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:71:40" msg_body="Aggregating fifo (hls::stream) variable 'matrixTinStrm' with compact=bit mode in 64-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="64" HwTyName="fifo (hls::stream)" Name="matrixTinStrm"/>
     </msg>
     <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./esprit.hpp:38:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixTempPhiStrm' with compact=bit mode in 64-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="64" HwTyName="fifo (hls::stream)" Name="matrixTempPhiStrm"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:77:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixToutStrm' with compact=bit mode in 64-bits">
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:73:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixToutStrm' with compact=bit mode in 64-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="64" HwTyName="fifo (hls::stream)" Name="matrixToutStrm"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:50:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixQStrm' with compact=bit mode in 64-bits">
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:46:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixQStrm' with compact=bit mode in 64-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="64" HwTyName="fifo (hls::stream)" Name="matrixQStrm"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:52:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixRStrm' with compact=bit mode in 64-bits">
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:48:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixRStrm' with compact=bit mode in 64-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="64" HwTyName="fifo (hls::stream)" Name="matrixRStrm"/>
     </msg>
     <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./esprit.hpp:36:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixPsiStrm' with compact=bit mode in 64-bits">
@@ -1638,7 +1638,7 @@
     <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./esprit.hpp:32:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixLeastSquaresBStrm' with compact=bit mode in 64-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="64" HwTyName="fifo (hls::stream)" Name="matrixLeastSquaresBStrm"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:167:40" msg_body="Aggregating fifo (hls::stream) variable 'matrixTinStrm' with compact=bit mode in 64-bits">
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:163:40" msg_body="Aggregating fifo (hls::stream) variable 'matrixTinStrm' with compact=bit mode in 64-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="64" HwTyName="fifo (hls::stream)" Name="matrixTinStrm"/>
     </msg>
     <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./esprit.hpp:26:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixCovarianceEigvecsStrm' with compact=bit mode in 64-bits">
@@ -1647,25 +1647,25 @@
     <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./esprit.hpp:28:37" msg_body="Aggregating fifo (hls::stream) variable 'vectorCovarianceEigvalsStrm' with compact=bit mode in 64-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="64" HwTyName="fifo (hls::stream)" Name="vectorCovarianceEigvalsStrm"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:171:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixUinStrm' with compact=bit mode in 64-bits">
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:167:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixUinStrm' with compact=bit mode in 64-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="64" HwTyName="fifo (hls::stream)" Name="matrixUinStrm"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:169:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixToutStrm' with compact=bit mode in 64-bits">
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:165:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixToutStrm' with compact=bit mode in 64-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="64" HwTyName="fifo (hls::stream)" Name="matrixToutStrm"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:173:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixUoutStrm' with compact=bit mode in 64-bits">
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:169:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixUoutStrm' with compact=bit mode in 64-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="64" HwTyName="fifo (hls::stream)" Name="matrixUoutStrm"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:130:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixQStrm2' with compact=bit mode in 64-bits">
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:126:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixQStrm2' with compact=bit mode in 64-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="64" HwTyName="fifo (hls::stream)" Name="matrixQStrm2"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:132:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixQStrm3' with compact=bit mode in 64-bits">
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:128:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixQStrm3' with compact=bit mode in 64-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="64" HwTyName="fifo (hls::stream)" Name="matrixQStrm3"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:128:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixQStrm1' with compact=bit mode in 64-bits">
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:124:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixQStrm1' with compact=bit mode in 64-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="64" HwTyName="fifo (hls::stream)" Name="matrixQStrm1"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:134:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixRStrm' with compact=bit mode in 64-bits">
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./qr_iteration.hpp:130:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixRStrm' with compact=bit mode in 64-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="64" HwTyName="fifo (hls::stream)" Name="matrixRStrm"/>
     </msg>
     <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="./esprit.hpp:24:37" msg_body="Aggregating fifo (hls::stream) variable 'matrixCovarianceStrm' with compact=bit mode in 64-bits">
@@ -1758,17 +1758,17 @@
     <msg msg_groups="AUTOMATION" msg_id="214-364" msg_severity="INFO" msg_loc="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:441:34" msg_body="Automatically inlining function 'hls::x_complex&lt;float&gt;::operator*(hls::x_complex&lt;float&gt; const&amp;) (.420)' to improve effectiveness of pipeline pragma in function 'void xf::solver::matrixMultiplyAddTree&lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, 3, 3, my_qr_iteration_mmul_traits&lt;3&gt;, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;(hls::x_complex&lt;float&gt; const (*) [3], hls::x_complex&lt;float&gt; const (*) [3], hls::x_complex&lt;float&gt; (*) [3])'">
         <args Callee="hls::x_complex&lt;float&gt;::operator*(hls::x_complex&lt;float&gt; const&amp;) (.420)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h} Line 119 Column 0" Caller="void xf::solver::matrixMultiplyAddTree&lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, 3, 3, my_qr_iteration_mmul_traits&lt;3&gt;, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;(hls::x_complex&lt;float&gt; const (*) [3], hls::x_complex&lt;float&gt; const (*) [3], hls::x_complex&lt;float&gt; (*) [3])" Caller-DebugLoc="File {C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp} Line 409 Column 0"/>
     </msg>
-    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-437" msg_severity="INFO" msg_loc="./qr_iteration.hpp:195:21" msg_body="Automatically disabling loop flattening for loop 'iteration_loop'.">
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-437" msg_severity="INFO" msg_loc="./qr_iteration.hpp:191:21" msg_body="Automatically disabling loop flattening for loop 'iteration_loop'.">
         <args LoopName="iteration_loop"/>
     </msg>
-    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="./qr_iteration.hpp:195:21" msg_body="loop_flatten 0 1 qr_iteration&lt;4, default_qr_iteration_traits&gt; ./qr_iteration.hpp:195:21iteration_loop ./qr_iteration.hpp:195:21">
-        <args LoopLoc="./qr_iteration.hpp:195:21" LoopLoc-DebugLoc="File ./qr_iteration.hpp Line 195 Column 21" LoopName="iteration_loop" PragmaFunction="qr_iteration&lt;4, default_qr_iteration_traits&gt;" PragmaIsAuto="1" PragmaOptions="0" PragmaSrcLoc="./qr_iteration.hpp:195:21" PragmaSrcLoc-DebugLoc="File ./qr_iteration.hpp Line 195 Column 21" PragmaType="loop_flatten"/>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="./qr_iteration.hpp:191:21" msg_body="loop_flatten 0 1 qr_iteration&lt;4, 10&gt; ./qr_iteration.hpp:191:21iteration_loop ./qr_iteration.hpp:191:21">
+        <args LoopLoc="./qr_iteration.hpp:191:21" LoopLoc-DebugLoc="File ./qr_iteration.hpp Line 191 Column 21" LoopName="iteration_loop" PragmaFunction="qr_iteration&lt;4, 10&gt;" PragmaIsAuto="1" PragmaOptions="0" PragmaSrcLoc="./qr_iteration.hpp:191:21" PragmaSrcLoc-DebugLoc="File ./qr_iteration.hpp Line 191 Column 21" PragmaType="loop_flatten"/>
     </msg>
-    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-437" msg_severity="INFO" msg_loc="./qr_iteration.hpp:88:21" msg_body="Automatically disabling loop flattening for loop 'iteration_loop'.">
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-437" msg_severity="INFO" msg_loc="./qr_iteration.hpp:84:21" msg_body="Automatically disabling loop flattening for loop 'iteration_loop'.">
         <args LoopName="iteration_loop"/>
     </msg>
-    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="./qr_iteration.hpp:88:21" msg_body="loop_flatten 0 1 qr_iteration&lt;3, default_qr_iteration_traits&gt; ./qr_iteration.hpp:88:21iteration_loop ./qr_iteration.hpp:88:21">
-        <args LoopLoc="./qr_iteration.hpp:88:21" LoopLoc-DebugLoc="File ./qr_iteration.hpp Line 88 Column 21" LoopName="iteration_loop" PragmaFunction="qr_iteration&lt;3, default_qr_iteration_traits&gt;" PragmaIsAuto="1" PragmaOptions="0" PragmaSrcLoc="./qr_iteration.hpp:88:21" PragmaSrcLoc-DebugLoc="File ./qr_iteration.hpp Line 88 Column 21" PragmaType="loop_flatten"/>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="./qr_iteration.hpp:84:21" msg_body="loop_flatten 0 1 qr_iteration&lt;3, 180&gt; ./qr_iteration.hpp:84:21iteration_loop ./qr_iteration.hpp:84:21">
+        <args LoopLoc="./qr_iteration.hpp:84:21" LoopLoc-DebugLoc="File ./qr_iteration.hpp Line 84 Column 21" LoopName="iteration_loop" PragmaFunction="qr_iteration&lt;3, 180&gt;" PragmaIsAuto="1" PragmaOptions="0" PragmaSrcLoc="./qr_iteration.hpp:84:21" PragmaSrcLoc-DebugLoc="File ./qr_iteration.hpp Line 84 Column 21" PragmaType="loop_flatten"/>
     </msg>
     <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:711:0" msg_body="array_partition dim=2 type=complete  variable=_ZZN2xf6solver7qrf_altILb0ELi3ELi3E26my_qr_iteration_qrf_traitsILi3EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_E6CONFIG.SEQUENCE 1 top C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:711:0 C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:764:9void xf::solver::qrf_alt&lt;false, 3, 3, my_qr_iteration_qrf_traits&lt;3&gt;, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;(hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;)::CONFIG (.SEQUENCE)">
         <args PragmaFunction="top" PragmaIsAuto="1" PragmaOptions="dim=2 type=complete  variable=_ZZN2xf6solver7qrf_altILb0ELi3ELi3E26my_qr_iteration_qrf_traitsILi3EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_E6CONFIG.SEQUENCE" PragmaSrcLoc="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:764:9" PragmaSrcLoc-DebugLoc="File {C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp} Line 764 Column 9" PragmaType="array_partition" VarName="void xf::solver::qrf_alt&lt;false, 3, 3, my_qr_iteration_qrf_traits&lt;3&gt;, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;(hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;, hls::stream&lt;hls::x_complex&lt;float&gt;, 0&gt;&amp;)::CONFIG (.SEQUENCE)" varLoc="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:711:0"/>

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6'
 ================================================================
-* Date:           Wed Jul  9 10:58:19 2025
+* Date:           Wed Jul  9 12:44:55 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+----------+------------+
     |  Clock |  Target  | Estimated| Uncertainty|
     +--------+----------+----------+------------+
-    |ap_clk  |  40.00 ns|  2.721 ns|    10.80 ns|
+    |ap_clk  |  40.00 ns|  2.622 ns|    10.80 ns|
     +--------+----------+----------+------------+
 
 + Latency: 
@@ -124,7 +124,7 @@ ST_1 : Operation 40 [1/1] (0.42ns)   --->   "%store_ln61 = store i2 %select_ln61
 ST_1 : Operation 41 [1/1] (0.42ns)   --->   "%store_ln62 = store i2 %add_ln62, i2 %c" [./esprit_utils.hpp:62->./esprit.hpp:48]   --->   Operation 41 'store' 'store_ln62' <Predicate = (!icmp_ln61)> <Delay = 0.42>
 ST_1 : Operation 58 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 58 'ret' 'ret_ln0' <Predicate = (icmp_ln61)> <Delay = 0.42>
 
-State 2 <SV = 1> <Delay = 2.72>
+State 2 <SV = 1> <Delay = 2.62>
 ST_2 : Operation 42 [1/1] (0.00ns)   --->   "%specloopname_ln0 = specloopname void @_ssdm_op_SpecLoopName, void @VITIS_LOOP_61_5_VITIS_LOOP_62_6_str"   --->   Operation 42 'specloopname' 'specloopname_ln0' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 43 [1/1] (0.00ns)   --->   "%speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 9, i64 9, i64 9"   --->   Operation 43 'speclooptripcount' 'speclooptripcount_ln0' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 44 [1/1] (0.00ns)   --->   "%specpipeline_ln63 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6" [./esprit_utils.hpp:63->./esprit.hpp:48]   --->   Operation 44 'specpipeline' 'specpipeline_ln63' <Predicate = true> <Delay = 0.00>
@@ -133,13 +133,13 @@ ST_2 : Operation 46 [1/2] (0.67ns)   --->   "%matrixA_im_load = load i4 %matrixA
 ST_2 : Operation 47 [1/1] (0.00ns)   --->   "%bitcast_ln64 = bitcast i32 %matrixA_re_load" [./esprit_utils.hpp:64->./esprit.hpp:48]   --->   Operation 47 'bitcast' 'bitcast_ln64' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 48 [1/1] (0.00ns)   --->   "%bitcast_ln64_1 = bitcast i32 %matrixA_im_load" [./esprit_utils.hpp:64->./esprit.hpp:48]   --->   Operation 48 'bitcast' 'bitcast_ln64_1' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 49 [1/1] (0.00ns)   --->   "%p_05 = bitconcatenate i64 @_ssdm_op_BitConcatenate.i64.i32.i32, i32 %bitcast_ln64_1, i32 %bitcast_ln64" [./esprit_utils.hpp:64->./esprit.hpp:48]   --->   Operation 49 'bitconcatenate' 'p_05' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 50 [1/1] (2.04ns)   --->   "%write_ln64 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixTempLeastSquaresAStrm, i64 %p_05" [./esprit_utils.hpp:64->./esprit.hpp:48]   --->   Operation 50 'write' 'write_ln64' <Predicate = true> <Delay = 2.04> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
+ST_2 : Operation 50 [1/1] (1.94ns)   --->   "%write_ln64 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixTempLeastSquaresAStrm, i64 %p_05" [./esprit_utils.hpp:64->./esprit.hpp:48]   --->   Operation 50 'write' 'write_ln64' <Predicate = true> <Delay = 1.94> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.94> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 9> <FIFO>
 ST_2 : Operation 51 [1/2] (0.67ns)   --->   "%matrixB_re_load = load i4 %matrixB_re_addr" [./esprit_utils.hpp:65->./esprit.hpp:48]   --->   Operation 51 'load' 'matrixB_re_load' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 9> <RAM>
 ST_2 : Operation 52 [1/2] (0.67ns)   --->   "%matrixB_im_load = load i4 %matrixB_im_addr" [./esprit_utils.hpp:65->./esprit.hpp:48]   --->   Operation 52 'load' 'matrixB_im_load' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 9> <RAM>
 ST_2 : Operation 53 [1/1] (0.00ns)   --->   "%bitcast_ln65 = bitcast i32 %matrixB_re_load" [./esprit_utils.hpp:65->./esprit.hpp:48]   --->   Operation 53 'bitcast' 'bitcast_ln65' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 54 [1/1] (0.00ns)   --->   "%bitcast_ln65_1 = bitcast i32 %matrixB_im_load" [./esprit_utils.hpp:65->./esprit.hpp:48]   --->   Operation 54 'bitcast' 'bitcast_ln65_1' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 55 [1/1] (0.00ns)   --->   "%p_0 = bitconcatenate i64 @_ssdm_op_BitConcatenate.i64.i32.i32, i32 %bitcast_ln65_1, i32 %bitcast_ln65" [./esprit_utils.hpp:65->./esprit.hpp:48]   --->   Operation 55 'bitconcatenate' 'p_0' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 56 [1/1] (2.04ns)   --->   "%write_ln65 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixLeastSquaresBStrm, i64 %p_0" [./esprit_utils.hpp:65->./esprit.hpp:48]   --->   Operation 56 'write' 'write_ln65' <Predicate = true> <Delay = 2.04> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
+ST_2 : Operation 56 [1/1] (1.94ns)   --->   "%write_ln65 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixLeastSquaresBStrm, i64 %p_0" [./esprit_utils.hpp:65->./esprit.hpp:48]   --->   Operation 56 'write' 'write_ln65' <Predicate = true> <Delay = 1.94> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.94> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 9> <FIFO>
 ST_2 : Operation 57 [1/1] (0.00ns)   --->   "%br_ln62 = br void %for.inc64.i" [./esprit_utils.hpp:62->./esprit.hpp:48]   --->   Operation 57 'br' 'br_ln62' <Predicate = true> <Delay = 0.00>
 
 
@@ -159,10 +159,10 @@ The critical path consists of the following:
 	'getelementptr' operation 4 bit ('matrixA_re_addr', ./esprit_utils.hpp:64->./esprit.hpp:48) [36]  (0.000 ns)
 	'load' operation 32 bit ('matrixA_re_load', ./esprit_utils.hpp:64->./esprit.hpp:48) on array 'matrixA_re' [41]  (0.677 ns)
 
- <State 2>: 2.721ns
+ <State 2>: 2.622ns
 The critical path consists of the following:
 	'load' operation 32 bit ('matrixA_re_load', ./esprit_utils.hpp:64->./esprit.hpp:48) on array 'matrixA_re' [41]  (0.677 ns)
-	fifo write operation ('write_ln64', ./esprit_utils.hpp:64->./esprit.hpp:48) on port 'matrixTempLeastSquaresAStrm' (./esprit_utils.hpp:64->./esprit.hpp:48) [46]  (2.044 ns)
+	fifo write operation ('write_ln64', ./esprit_utils.hpp:64->./esprit.hpp:48) on port 'matrixTempLeastSquaresAStrm' (./esprit_utils.hpp:64->./esprit.hpp:48) [46]  (1.945 ns)
 
 
 ============================================================

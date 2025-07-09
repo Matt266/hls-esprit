@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1'" level="0">
-<item name = "Date">Wed Jul  9 10:59:36 2025
+<item name = "Date">Wed Jul  9 12:46:05 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">40.00 ns, 14.760 ns, 10.80 ns</column>
+<column name="ap_clk">40.00 ns, 14.554 ns, 10.80 ns</column>
 </table>
 </item>
 </section>
@@ -122,8 +122,8 @@
 <column name="ap_idle">out, 1, ap_ctrl_hs, mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_47_1, return value</column>
 <column name="ap_ready">out, 1, ap_ctrl_hs, mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_47_1, return value</column>
 <column name="vectorCovarianceEigvalsStrm_dout">in, 64, ap_fifo, vectorCovarianceEigvalsStrm, pointer</column>
-<column name="vectorCovarianceEigvalsStrm_num_data_valid">in, 5, ap_fifo, vectorCovarianceEigvalsStrm, pointer</column>
-<column name="vectorCovarianceEigvalsStrm_fifo_cap">in, 5, ap_fifo, vectorCovarianceEigvalsStrm, pointer</column>
+<column name="vectorCovarianceEigvalsStrm_num_data_valid">in, 3, ap_fifo, vectorCovarianceEigvalsStrm, pointer</column>
+<column name="vectorCovarianceEigvalsStrm_fifo_cap">in, 3, ap_fifo, vectorCovarianceEigvalsStrm, pointer</column>
 <column name="vectorCovarianceEigvalsStrm_empty_n">in, 1, ap_fifo, vectorCovarianceEigvalsStrm, pointer</column>
 <column name="vectorCovarianceEigvalsStrm_read">out, 1, ap_fifo, vectorCovarianceEigvalsStrm, pointer</column>
 <column name="eigvals_address0">out, 2, ap_memory, eigvals, array</column>

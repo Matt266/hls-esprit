@@ -1,0 +1,57 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'esprit_4_10_180_s'" level="0">
+<item name = "Date">Wed Jul  9 12:45:36 2025
+</item>
+<item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
+<item name = "Project">top</item>
+<item name = "Solution">hls (Vivado IP Flow Target)</item>
+<item name = "Product family">zynquplusRFSOC</item>
+<item name = "Target device">xczu48dr-ffvg1517-2-e</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">40.00 ns, 28.391 ns, 10.80 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">30471, 44151, 1.219 ms, 1.766 ms, 30447, 44127, dataflow</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+<column name="grp_welford_covariance_4_s_fu_202">welford_covariance_4_s, 23023, 23023, 0.921 ms, 0.921 ms, 23023, 23023, no</column>
+<column name="grp_qr_iteration_4_10_s_fu_209">qr_iteration_4_10_s, 2311, 4661, 92.440 us, 0.186 ms, 2311, 4661, no</column>
+<column name="grp_mdl_4_default_mdl_traits_s_fu_224">mdl_4_default_mdl_traits_s, 56, 56, 2.240 us, 2.240 us, 56, 56, no</column>
+<column name="call_ret_esprit_4_10_180_Block_entry_split_split_split_split_split_proc_fu_243">esprit_4_10_180_Block_entry_split_split_split_split_split_proc, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
+<column name="grp_partition_least_squares_4_s_fu_249">partition_least_squares_4_s, 46, 46, 1.840 us, 1.840 us, 46, 46, no</column>
+<column name="call_ln47_esprit_Block_entry_split_split_split_split_split_split_split_split_split_split_s_fu_257">esprit_Block_entry_split_split_split_split_split_split_split_split_split_split_s, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
+<column name="grp_diagonal_loading_3_s_fu_264">diagonal_loading_3_s, 11, 11, 0.440 us, 0.440 us, 9, 9, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_least_squares_3_s_fu_270">least_squares_3_s, 154, 230, 6.160 us, 9.200 us, 155, 231, dataflow</column>
+<column name="grp_qr_iteration_3_180_s_fu_285">qr_iteration_3_180_s, 30446, 44126, 1.218 ms, 1.765 ms, 30446, 44126, no</column>
+<column name="grp_clip_to_zero_3_s_fu_299">clip_to_zero_3_s, 4, 4, 0.160 us, 0.160 us, 3, 3, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="call_ln0_entry_proc_fu_305">entry_proc, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
+<column name="grp_retrieve_doas_3_s_fu_318">retrieve_doas_3_s, 34, 250, 1.360 us, 10.000 us, 34, 250, no</column>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+</profile>

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_4_Pipeline_calc_mean_next'
 ================================================================
-* Date:           Wed Jul  9 10:57:48 2025
+* Date:           Wed Jul  9 12:44:32 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -225,7 +225,7 @@ Target clock period: 40.000ns, clock uncertainty: 10.800ns.
 The critical path consists of the following:
 	'store' operation 0 bit ('store_ln24', ./welford_covariance.hpp:24) of constant 0 on local variable 'n', ./welford_covariance.hpp:24 [76]  (0.427 ns)
 	'load' operation 3 bit ('n', ./welford_covariance.hpp:24) on local variable 'n', ./welford_covariance.hpp:24 [79]  (0.000 ns)
-	'sparsemux' operation 32 bit ('tmp.re', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:246->./welford_covariance.hpp:26) [88]  (0.525 ns)
+	'sparsemux' operation 32 bit ('tmp.re', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:221->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:247->./welford_covariance.hpp:26) [90]  (0.525 ns)
 	'fsub' operation 32 bit ('tmp2.re', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:223->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:247->./welford_covariance.hpp:26) [92]  (12.653 ns)
 
  <State 2>: 12.653ns
@@ -259,7 +259,7 @@ The critical path consists of the following:
  <State 9>: 13.080ns
 The critical path consists of the following:
 	'fadd' operation 32 bit ('mean_next.im', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26) [97]  (12.653 ns)
-	'store' operation 0 bit ('store_ln181', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26) of variable 'mean_next.im', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26 on local variable 'mux_case_0212491' [108]  (0.427 ns)
+	'store' operation 0 bit ('store_ln181', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26) of variable 'mean_next.im', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26 on local variable 'mux_case_2214503' [100]  (0.427 ns)
 
 
 ============================================================

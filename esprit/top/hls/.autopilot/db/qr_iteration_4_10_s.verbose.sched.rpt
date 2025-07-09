@@ -1,0 +1,230 @@
+
+
+================================================================
+== Vitis HLS Report for 'qr_iteration_4_10_s'
+================================================================
+* Date:           Wed Jul  9 12:44:47 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        top
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu48dr-ffvg1517-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  40.00 ns|  27.701 ns|    10.80 ns|
+    +--------+----------+-----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+----------+------+------+---------+
+    |  Latency (cycles) |  Latency (absolute)  |   Interval  | Pipeline|
+    |   min   |   max   |    min    |    max   |  min |  max |   Type  |
+    +---------+---------+-----------+----------+------+------+---------+
+    |     2311|     4661|  92.440 us|  0.186 ms|  2311|  4661|       no|
+    +---------+---------+-----------+----------+------+------+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +------------------+---------+---------+-----------+-----------+-----------+------+----------+
+        |                  |  Latency (cycles) | Iteration |  Initiation Interval  | Trip |          |
+        |     Loop Name    |   min   |   max   |  Latency  |  achieved |   target  | Count| Pipelined|
+        +------------------+---------+---------+-----------+-----------+-----------+------+----------+
+        |- iteration_loop  |     2250|     4600|  225 ~ 460|          -|          -|    10|        no|
+        +------------------+---------+---------+-----------+-----------+-----------+------+----------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 2
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 11
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 6 
+6 --> 7 
+7 --> 8 11 
+8 --> 9 
+9 --> 10 
+10 --> 7 
+11 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 0.42>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%i = alloca i32 1" [./qr_iteration.hpp:191]   --->   Operation 12 'alloca' 'i' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%matrixTinStrm = alloca i64 1"   --->   Operation 13 'alloca' 'matrixTinStrm' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%matrixToutStrm = alloca i64 1"   --->   Operation 14 'alloca' 'matrixToutStrm' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%matrixUinStrm = alloca i64 1"   --->   Operation 15 'alloca' 'matrixUinStrm' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%matrixUoutStrm = alloca i64 1"   --->   Operation 16 'alloca' 'matrixUoutStrm' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%empty_146 = wait i32 @_ssdm_op_Wait"   --->   Operation 17 'wait' 'empty_146' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [2/2] (0.00ns)   --->   "%call_ln0 = call void @qr_iteration<4, 10>_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2, i64 %matrixUinStrm"   --->   Operation 18 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_1 : Operation 19 [1/1] (0.42ns)   --->   "%store_ln191 = store i4 0, i4 %i" [./qr_iteration.hpp:191]   --->   Operation 19 'store' 'store_ln191' <Predicate = true> <Delay = 0.42>
+
+State 2 <SV = 1> <Delay = 1.64>
+ST_2 : Operation 20 [1/2] (1.64ns)   --->   "%call_ln0 = call void @qr_iteration<4, 10>_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2, i64 %matrixUinStrm"   --->   Operation 20 'call' 'call_ln0' <Predicate = true> <Delay = 1.64> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 3 <SV = 2> <Delay = 0.00>
+ST_3 : Operation 21 [1/1] (0.00ns)   --->   "%empty_147 = wait i32 @_ssdm_op_Wait"   --->   Operation 21 'wait' 'empty_147' <Predicate = true> <Delay = 0.00>
+
+State 4 <SV = 3> <Delay = 0.00>
+ST_4 : Operation 22 [1/1] (0.00ns)   --->   "%empty_148 = wait i32 @_ssdm_op_Wait"   --->   Operation 22 'wait' 'empty_148' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 23 [2/2] (0.00ns)   --->   "%call_ln0 = call void @qr_iteration<4, 10>_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4, i64 %matrixCovarianceStrm, i64 %matrixTinStrm"   --->   Operation 23 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 5 <SV = 4> <Delay = 1.64>
+ST_5 : Operation 24 [1/2] (1.64ns)   --->   "%call_ln0 = call void @qr_iteration<4, 10>_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4, i64 %matrixCovarianceStrm, i64 %matrixTinStrm"   --->   Operation 24 'call' 'call_ln0' <Predicate = true> <Delay = 1.64> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 6 <SV = 5> <Delay = 0.00>
+ST_6 : Operation 25 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorCovarianceEigvalsStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 25 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 26 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceEigvecsStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 26 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 27 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 27 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 28 [1/1] (0.00ns)   --->   "%empty = specchannel i32 @_ssdm_op_SpecChannel, void @matrixTinStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixTinStrm, i64 %matrixTinStrm"   --->   Operation 28 'specchannel' 'empty' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 29 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 29 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 30 [1/1] (0.00ns)   --->   "%empty_143 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixToutStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixToutStrm, i64 %matrixToutStrm"   --->   Operation 30 'specchannel' 'empty_143' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 31 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixToutStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 31 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 32 [1/1] (0.00ns)   --->   "%empty_144 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixUinStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixUinStrm, i64 %matrixUinStrm"   --->   Operation 32 'specchannel' 'empty_144' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 33 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixUinStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 33 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 34 [1/1] (0.00ns)   --->   "%empty_145 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixUoutStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixUoutStrm, i64 %matrixUoutStrm"   --->   Operation 34 'specchannel' 'empty_145' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 35 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixUoutStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 35 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 36 [1/1] (0.00ns)   --->   "%empty_149 = wait i32 @_ssdm_op_Wait"   --->   Operation 36 'wait' 'empty_149' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 37 [1/1] (0.00ns)   --->   "%br_ln191 = br void %VITIS_LOOP_194_5" [./qr_iteration.hpp:191]   --->   Operation 37 'br' 'br_ln191' <Predicate = true> <Delay = 0.00>
+
+State 7 <SV = 6> <Delay = 1.22>
+ST_7 : Operation 38 [1/1] (0.00ns)   --->   "%i_3 = load i4 %i" [./qr_iteration.hpp:191]   --->   Operation 38 'load' 'i_3' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 39 [1/1] (0.79ns)   --->   "%icmp_ln191 = icmp_eq  i4 %i_3, i4 10" [./qr_iteration.hpp:191]   --->   Operation 39 'icmp' 'icmp_ln191' <Predicate = true> <Delay = 0.79> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.79> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 40 [1/1] (0.79ns)   --->   "%i_4 = add i4 %i_3, i4 1" [./qr_iteration.hpp:191]   --->   Operation 40 'add' 'i_4' <Predicate = true> <Delay = 0.79> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.79> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 41 [1/1] (0.00ns)   --->   "%br_ln191 = br i1 %icmp_ln191, void %VITIS_LOOP_194_5.split, void %for.body63.preheader" [./qr_iteration.hpp:191]   --->   Operation 41 'br' 'br_ln191' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 42 [2/2] (0.00ns)   --->   "%call_ln192 = call void @qr_single_iteration<4>, i64 %matrixTinStrm, i64 %matrixToutStrm, i64 %matrixUinStrm, i64 %matrixUoutStrm, i2 %CONFIG_BATCH_CNTS_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1" [./qr_iteration.hpp:192]   --->   Operation 42 'call' 'call_ln192' <Predicate = (!icmp_ln191)> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_7 : Operation 43 [1/1] (0.42ns)   --->   "%store_ln191 = store i4 %i_4, i4 %i" [./qr_iteration.hpp:191]   --->   Operation 43 'store' 'store_ln191' <Predicate = (!icmp_ln191)> <Delay = 0.42>
+ST_7 : Operation 44 [1/1] (0.00ns)   --->   "%empty_150 = wait i32 @_ssdm_op_Wait"   --->   Operation 44 'wait' 'empty_150' <Predicate = (icmp_ln191)> <Delay = 0.00>
+ST_7 : Operation 45 [2/2] (0.00ns)   --->   "%call_ln0 = call void @qr_iteration<4, 10>_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8, i64 %matrixTinStrm, i64 %matrixUinStrm, i64 %matrixCovarianceEigvecsStrm, i64 %vectorCovarianceEigvalsStrm"   --->   Operation 45 'call' 'call_ln0' <Predicate = (icmp_ln191)> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 8 <SV = 7> <Delay = 0.00>
+ST_8 : Operation 46 [1/2] (0.00ns)   --->   "%call_ln192 = call void @qr_single_iteration<4>, i64 %matrixTinStrm, i64 %matrixToutStrm, i64 %matrixUinStrm, i64 %matrixUoutStrm, i2 %CONFIG_BATCH_CNTS_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1" [./qr_iteration.hpp:192]   --->   Operation 46 'call' 'call_ln192' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 9 <SV = 8> <Delay = 0.00>
+ST_9 : Operation 47 [1/1] (0.00ns)   --->   "%empty_151 = wait i32 @_ssdm_op_Wait"   --->   Operation 47 'wait' 'empty_151' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 48 [2/2] (0.00ns)   --->   "%call_ln0 = call void @qr_iteration<4, 10>_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6, i64 %matrixToutStrm, i64 %matrixTinStrm, i64 %matrixUoutStrm, i64 %matrixUinStrm"   --->   Operation 48 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 10 <SV = 9> <Delay = 1.64>
+ST_10 : Operation 49 [1/1] (0.00ns)   --->   "%speclooptripcount_ln191 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 10, i64 10, i64 10" [./qr_iteration.hpp:191]   --->   Operation 49 'speclooptripcount' 'speclooptripcount_ln191' <Predicate = true> <Delay = 0.00>
+ST_10 : Operation 50 [1/1] (0.00ns)   --->   "%specloopname_ln191 = specloopname void @_ssdm_op_SpecLoopName, void @empty_22" [./qr_iteration.hpp:191]   --->   Operation 50 'specloopname' 'specloopname_ln191' <Predicate = true> <Delay = 0.00>
+ST_10 : Operation 51 [1/2] (1.64ns)   --->   "%call_ln0 = call void @qr_iteration<4, 10>_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6, i64 %matrixToutStrm, i64 %matrixTinStrm, i64 %matrixUoutStrm, i64 %matrixUinStrm"   --->   Operation 51 'call' 'call_ln0' <Predicate = true> <Delay = 1.64> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_10 : Operation 52 [1/1] (0.00ns)   --->   "%br_ln191 = br void %VITIS_LOOP_194_5" [./qr_iteration.hpp:191]   --->   Operation 52 'br' 'br_ln191' <Predicate = true> <Delay = 0.00>
+
+State 11 <SV = 7> <Delay = 1.64>
+ST_11 : Operation 53 [1/2] (1.64ns)   --->   "%call_ln0 = call void @qr_iteration<4, 10>_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8, i64 %matrixTinStrm, i64 %matrixUinStrm, i64 %matrixCovarianceEigvecsStrm, i64 %vectorCovarianceEigvalsStrm"   --->   Operation 53 'call' 'call_ln0' <Predicate = true> <Delay = 1.64> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_11 : Operation 54 [1/1] (0.00ns)   --->   "%ret_ln216 = ret" [./qr_iteration.hpp:216]   --->   Operation 54 'ret' 'ret_ln216' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 40.000ns, clock uncertainty: 10.800ns.
+
+ <State 1>: 0.427ns
+The critical path consists of the following:
+	'alloca' operation 4 bit ('i', ./qr_iteration.hpp:191) [8]  (0.000 ns)
+	'store' operation 0 bit ('store_ln191', ./qr_iteration.hpp:191) of constant 0 on local variable 'i', ./qr_iteration.hpp:191 [30]  (0.427 ns)
+
+ <State 2>: 1.643ns
+The critical path consists of the following:
+	'call' operation 0 bit ('call_ln0') to 'qr_iteration<4, 10>_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2' [25]  (1.643 ns)
+
+ <State 3>: 0.000ns
+The critical path consists of the following:
+
+ <State 4>: 0.000ns
+The critical path consists of the following:
+
+ <State 5>: 1.643ns
+The critical path consists of the following:
+	'call' operation 0 bit ('call_ln0') to 'qr_iteration<4, 10>_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4' [28]  (1.643 ns)
+
+ <State 6>: 0.000ns
+The critical path consists of the following:
+
+ <State 7>: 1.224ns
+The critical path consists of the following:
+	'load' operation 4 bit ('i', ./qr_iteration.hpp:191) on local variable 'i', ./qr_iteration.hpp:191 [33]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln191', ./qr_iteration.hpp:191) [34]  (0.797 ns)
+	'store' operation 0 bit ('store_ln191', ./qr_iteration.hpp:191) of variable 'i', ./qr_iteration.hpp:191 on local variable 'i', ./qr_iteration.hpp:191 [43]  (0.427 ns)
+
+ <State 8>: 0.000ns
+The critical path consists of the following:
+
+ <State 9>: 0.000ns
+The critical path consists of the following:
+
+ <State 10>: 1.643ns
+The critical path consists of the following:
+	'call' operation 0 bit ('call_ln0') to 'qr_iteration<4, 10>_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6' [42]  (1.643 ns)
+
+ <State 11>: 1.643ns
+The critical path consists of the following:
+	'call' operation 0 bit ('call_ln0') to 'qr_iteration<4, 10>_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8' [47]  (1.643 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+	State 5
+	State 6
+	State 7
+	State 8
+	State 9
+	State 10
+	State 11
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

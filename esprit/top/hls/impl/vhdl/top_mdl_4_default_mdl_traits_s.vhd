@@ -18,8 +18,8 @@ port (
     ap_idle : OUT STD_LOGIC;
     ap_ready : OUT STD_LOGIC;
     vectorCovarianceEigvalsStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
-    vectorCovarianceEigvalsStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
-    vectorCovarianceEigvalsStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
+    vectorCovarianceEigvalsStrm_num_data_valid : IN STD_LOGIC_VECTOR (2 downto 0);
+    vectorCovarianceEigvalsStrm_fifo_cap : IN STD_LOGIC_VECTOR (2 downto 0);
     vectorCovarianceEigvalsStrm_empty_n : IN STD_LOGIC;
     vectorCovarianceEigvalsStrm_read : OUT STD_LOGIC;
     ap_return : OUT STD_LOGIC_VECTOR (31 downto 0) );
@@ -110,7 +110,7 @@ architecture behav of top_mdl_4_default_mdl_traits_s is
     constant ap_const_lv32_447A0000 : STD_LOGIC_VECTOR (31 downto 0) := "01000100011110100000000000000000";
     constant ap_const_lv32_40400000 : STD_LOGIC_VECTOR (31 downto 0) := "01000000010000000000000000000000";
     constant ap_const_lv64_4044328DD4000000 : STD_LOGIC_VECTOR (63 downto 0) := "0100000001000100001100101000110111010100000000000000000000000000";
-    constant ap_const_lv5_0 : STD_LOGIC_VECTOR (4 downto 0) := "00000";
+    constant ap_const_lv3_0 : STD_LOGIC_VECTOR (2 downto 0) := "000";
 
 attribute shreg_extract : string;
     signal ap_done_reg : STD_LOGIC := '0';
@@ -417,8 +417,8 @@ attribute shreg_extract : string;
         ap_idle : OUT STD_LOGIC;
         ap_ready : OUT STD_LOGIC;
         vectorCovarianceEigvalsStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
-        vectorCovarianceEigvalsStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
-        vectorCovarianceEigvalsStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
+        vectorCovarianceEigvalsStrm_num_data_valid : IN STD_LOGIC_VECTOR (2 downto 0);
+        vectorCovarianceEigvalsStrm_fifo_cap : IN STD_LOGIC_VECTOR (2 downto 0);
         vectorCovarianceEigvalsStrm_empty_n : IN STD_LOGIC;
         vectorCovarianceEigvalsStrm_read : OUT STD_LOGIC;
         eigvals_address0 : OUT STD_LOGIC_VECTOR (1 downto 0);
@@ -846,8 +846,8 @@ begin
         ap_idle => grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1_fu_319_ap_idle,
         ap_ready => grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1_fu_319_ap_ready,
         vectorCovarianceEigvalsStrm_dout => vectorCovarianceEigvalsStrm_dout,
-        vectorCovarianceEigvalsStrm_num_data_valid => ap_const_lv5_0,
-        vectorCovarianceEigvalsStrm_fifo_cap => ap_const_lv5_0,
+        vectorCovarianceEigvalsStrm_num_data_valid => ap_const_lv3_0,
+        vectorCovarianceEigvalsStrm_fifo_cap => ap_const_lv3_0,
         vectorCovarianceEigvalsStrm_empty_n => vectorCovarianceEigvalsStrm_empty_n,
         vectorCovarianceEigvalsStrm_read => grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1_fu_319_vectorCovarianceEigvalsStrm_read,
         eigvals_address0 => grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1_fu_319_eigvals_address0,

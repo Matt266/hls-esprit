@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'top'" level="0">
-<item name = "Date">Wed Jul  9 11:01:03 2025
+<item name = "Date">Wed Jul  9 12:47:18 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">40564, 82864, 1.623 ms, 3.315 ms, 40562, 82862, dataflow</column>
+<column name="">30472, 44152, 1.219 ms, 1.766 ms, 30447, 44127, dataflow</column>
 </table>
 </item>
 <item name = "Detail">
@@ -32,7 +32,7 @@
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
 <column name="Block_entry_split_proc_U0">Block_entry_split_proc, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
-<column name="esprit_4_U0">esprit_4_s, 40563, 82863, 1.623 ms, 3.315 ms, 40562, 82862, dataflow</column>
+<column name="esprit_4_10_180_U0">esprit_4_10_180_s, 30471, 44151, 1.219 ms, 1.766 ms, 30447, 44127, dataflow</column>
 <column name="Block_entry_split_split_split_proc10_U0">Block_entry_split_split_split_proc10, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
 </table>
 </item>
@@ -52,7 +52,7 @@
 <column name="DSP">-, -, -, -, -</column>
 <column name="Expression">-, -, 0, 20, -</column>
 <column name="FIFO">-, -, 396, 268, -</column>
-<column name="Instance">37, 560, 73487, 91693, 0</column>
+<column name="Instance">37, 560, 73483, 91681, 0</column>
 <column name="Memory">-, -, -, -, -</column>
 <column name="Multiplexer">-, -, 0, 27, -</column>
 <column name="Register">-, -, 3, -, -</column>
@@ -67,7 +67,7 @@
 <column name="Block_entry_split_proc_U0">Block_entry_split_proc, 0, 0, 98, 38, 0</column>
 <column name="Block_entry_split_split_split_proc10_U0">Block_entry_split_split_split_proc10, 0, 0, 2, 20, 0</column>
 <column name="control_s_axi_U">control_s_axi, 0, 0, 150, 232, 0</column>
-<column name="esprit_4_U0">esprit_4_s, 37, 560, 73237, 91403, 0</column>
+<column name="esprit_4_10_180_U0">esprit_4_10_180_s, 37, 560, 73233, 91391, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -93,7 +93,7 @@
 <column name="ap_channel_done_internal_args_c_channel">and, 0, 0, 2, 1, 1</column>
 <column name="ap_channel_done_internal_args_frequency_channel">and, 0, 0, 2, 1, 1</column>
 <column name="ap_idle">and, 0, 0, 2, 1, 1</column>
-<column name="esprit_4_U0_ap_start">and, 0, 0, 2, 1, 1</column>
+<column name="esprit_4_10_180_U0_ap_start">and, 0, 0, 2, 1, 1</column>
 <column name="ap_rst_int">or, 0, 0, 2, 1, 1</column>
 <column name="ap_sync_channel_write_internal_args_Delta_channel">or, 0, 0, 2, 1, 1</column>
 <column name="ap_sync_channel_write_internal_args_c_channel">or, 0, 0, 2, 1, 1</column>

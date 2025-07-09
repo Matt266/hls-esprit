@@ -27,8 +27,8 @@ set SynModuleInfo {
       {MODELNAME top_fdiv_32ns_32ns_32_5_no_dsp_1 RTLNAME top_fdiv_32ns_32ns_32_5_no_dsp_1 BINDTYPE op TYPE fdiv IMPL fabric LATENCY 4 ALLOW_PRAGMA 1}
     }
   }
-  {SRCNAME qr_iteration_Pipeline_VITIS_LOOP_177_1_VITIS_LOOP_178_2 MODELNAME qr_iteration_Pipeline_VITIS_LOOP_177_1_VITIS_LOOP_178_2 RTLNAME top_qr_iteration_Pipeline_VITIS_LOOP_177_1_VITIS_LOOP_178_2}
-  {SRCNAME qr_iteration_Pipeline_VITIS_LOOP_188_3_VITIS_LOOP_189_4 MODELNAME qr_iteration_Pipeline_VITIS_LOOP_188_3_VITIS_LOOP_189_4 RTLNAME top_qr_iteration_Pipeline_VITIS_LOOP_188_3_VITIS_LOOP_189_4}
+  {SRCNAME {qr_iteration<4, 10>_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2} MODELNAME qr_iteration_4_10_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2 RTLNAME top_qr_iteration_4_10_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2}
+  {SRCNAME {qr_iteration<4, 10>_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4} MODELNAME qr_iteration_4_10_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4 RTLNAME top_qr_iteration_4_10_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4}
   {SRCNAME qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.1 MODELNAME qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1 RTLNAME top_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1}
   {SRCNAME qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.3 MODELNAME qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3 RTLNAME top_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3
     SUBMODULES {
@@ -94,9 +94,9 @@ set SynModuleInfo {
       {MODELNAME top_start_for_matrixMultiply_1_U0 RTLNAME top_start_for_matrixMultiply_1_U0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME start_for_matrixMultiply_1_U0_U}
     }
   }
-  {SRCNAME qr_iteration_Pipeline_VITIS_LOOP_198_5_VITIS_LOOP_199_6 MODELNAME qr_iteration_Pipeline_VITIS_LOOP_198_5_VITIS_LOOP_199_6 RTLNAME top_qr_iteration_Pipeline_VITIS_LOOP_198_5_VITIS_LOOP_199_6}
-  {SRCNAME qr_iteration_Pipeline_VITIS_LOOP_207_7_VITIS_LOOP_208_8 MODELNAME qr_iteration_Pipeline_VITIS_LOOP_207_7_VITIS_LOOP_208_8 RTLNAME top_qr_iteration_Pipeline_VITIS_LOOP_207_7_VITIS_LOOP_208_8}
-  {SRCNAME {qr_iteration<4, default_qr_iteration_traits>} MODELNAME qr_iteration_4_default_qr_iteration_traits_s RTLNAME top_qr_iteration_4_default_qr_iteration_traits_s
+  {SRCNAME {qr_iteration<4, 10>_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6} MODELNAME qr_iteration_4_10_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6 RTLNAME top_qr_iteration_4_10_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6}
+  {SRCNAME {qr_iteration<4, 10>_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8} MODELNAME qr_iteration_4_10_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8 RTLNAME top_qr_iteration_4_10_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8}
+  {SRCNAME {qr_iteration<4, 10>} MODELNAME qr_iteration_4_10_s RTLNAME top_qr_iteration_4_10_s
     SUBMODULES {
       {MODELNAME top_fifo_w64_d16_S_x RTLNAME top_fifo_w64_d16_S_x BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME matrixTinStrm_U}
       {MODELNAME top_fifo_w64_d16_S_x RTLNAME top_fifo_w64_d16_S_x BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME matrixToutStrm_U}
@@ -146,7 +146,7 @@ set SynModuleInfo {
       {MODELNAME top_mdl_4_default_mdl_traits_s_mdl_costs_RAM_AUTO_1R1W RTLNAME top_mdl_4_default_mdl_traits_s_mdl_costs_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
     }
   }
-  {SRCNAME esprit<4>_Block_entry.split.split.split.split.split_proc MODELNAME esprit_4_Block_entry_split_split_split_split_split_proc RTLNAME top_esprit_4_Block_entry_split_split_split_split_split_proc}
+  {SRCNAME {esprit<4, 10, 180>_Block_entry.split.split.split.split.split_proc} MODELNAME esprit_4_10_180_Block_entry_split_split_split_split_split_proc RTLNAME top_esprit_4_10_180_Block_entry_split_split_split_split_split_proc}
   {SRCNAME partition_least_squares<4>_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2 MODELNAME partition_least_squares_4_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2 RTLNAME top_partition_least_squares_4_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2}
   {SRCNAME partition_least_squares<4>_Pipeline_VITIS_LOOP_41_3_VITIS_LOOP_42_4 MODELNAME partition_least_squares_4_Pipeline_VITIS_LOOP_41_3_VITIS_LOOP_42_4 RTLNAME top_partition_least_squares_4_Pipeline_VITIS_LOOP_41_3_VITIS_LOOP_42_4}
   {SRCNAME partition_least_squares<4>_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6 MODELNAME partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6 RTLNAME top_partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6}
@@ -239,7 +239,7 @@ set SynModuleInfo {
       {MODELNAME top_start_for_matrixMultiply_4_U0 RTLNAME top_start_for_matrixMultiply_4_U0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME start_for_matrixMultiply_4_U0_U}
     }
   }
-  {SRCNAME qr_iteration_Pipeline_VITIS_LOOP_81_1_VITIS_LOOP_82_2 MODELNAME qr_iteration_Pipeline_VITIS_LOOP_81_1_VITIS_LOOP_82_2 RTLNAME top_qr_iteration_Pipeline_VITIS_LOOP_81_1_VITIS_LOOP_82_2}
+  {SRCNAME {qr_iteration<3, 180>_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2} MODELNAME qr_iteration_3_180_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2 RTLNAME top_qr_iteration_3_180_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2}
   {SRCNAME qrf_alt<false,3,3,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.1 MODELNAME qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1 RTLNAME top_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1}
   {SRCNAME qrf_alt<false,3,3,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.3 MODELNAME qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3 RTLNAME top_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3}
   {SRCNAME qrf_alt<false,3,3,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin MODELNAME qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin RTLNAME top_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin}
@@ -274,9 +274,9 @@ set SynModuleInfo {
       {MODELNAME top_start_for_matrixMultiply_3_U0 RTLNAME top_start_for_matrixMultiply_3_U0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME start_for_matrixMultiply_3_U0_U}
     }
   }
-  {SRCNAME qr_iteration_Pipeline_VITIS_LOOP_91_3_VITIS_LOOP_92_4 MODELNAME qr_iteration_Pipeline_VITIS_LOOP_91_3_VITIS_LOOP_92_4 RTLNAME top_qr_iteration_Pipeline_VITIS_LOOP_91_3_VITIS_LOOP_92_4}
-  {SRCNAME qr_iteration_Pipeline_VITIS_LOOP_99_5_VITIS_LOOP_100_6 MODELNAME qr_iteration_Pipeline_VITIS_LOOP_99_5_VITIS_LOOP_100_6 RTLNAME top_qr_iteration_Pipeline_VITIS_LOOP_99_5_VITIS_LOOP_100_6}
-  {SRCNAME {qr_iteration<3, default_qr_iteration_traits>} MODELNAME qr_iteration_3_default_qr_iteration_traits_s RTLNAME top_qr_iteration_3_default_qr_iteration_traits_s
+  {SRCNAME {qr_iteration<3, 180>_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4} MODELNAME qr_iteration_3_180_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4 RTLNAME top_qr_iteration_3_180_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4}
+  {SRCNAME {qr_iteration<3, 180>_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6} MODELNAME qr_iteration_3_180_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6 RTLNAME top_qr_iteration_3_180_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6}
+  {SRCNAME {qr_iteration<3, 180>} MODELNAME qr_iteration_3_180_s RTLNAME top_qr_iteration_3_180_s
     SUBMODULES {
       {MODELNAME top_fifo_w64_d9_S_x0 RTLNAME top_fifo_w64_d9_S_x0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME matrixTinStrm_U}
       {MODELNAME top_fifo_w64_d9_S_x0 RTLNAME top_fifo_w64_d9_S_x0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME matrixToutStrm_U}
@@ -305,29 +305,29 @@ set SynModuleInfo {
     }
   }
   {SRCNAME esprit_Block_entry.split.split.split.split.split.split.split.split.split.split.s MODELNAME esprit_Block_entry_split_split_split_split_split_split_split_split_split_split_s RTLNAME top_esprit_Block_entry_split_split_split_split_split_split_split_split_split_split_s}
-  {SRCNAME esprit<4> MODELNAME esprit_4_s RTLNAME top_esprit_4_s
+  {SRCNAME {esprit<4, 10, 180>} MODELNAME esprit_4_10_180_s RTLNAME top_esprit_4_10_180_s
     SUBMODULES {
       {MODELNAME top_fifo_w32_d11_S RTLNAME top_fifo_w32_d11_S BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME args_Delta_c_U}
       {MODELNAME top_fifo_w32_d11_S RTLNAME top_fifo_w32_d11_S BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME args_frequency_c_U}
       {MODELNAME top_fifo_w32_d11_S RTLNAME top_fifo_w32_d11_S BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME args_c_c_U}
       {MODELNAME top_fifo_w64_d16_S_x1 RTLNAME top_fifo_w64_d16_S_x1 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME matrixCovarianceStrm_U}
-      {MODELNAME top_fifo_w64_d16_S_x1 RTLNAME top_fifo_w64_d16_S_x1 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME vectorCovarianceEigvalsStrm_U}
+      {MODELNAME top_fifo_w64_d4_S RTLNAME top_fifo_w64_d4_S BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME vectorCovarianceEigvalsStrm_U}
       {MODELNAME top_fifo_w64_d16_S_x1 RTLNAME top_fifo_w64_d16_S_x1 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME matrixCovarianceEigvecsStrm_U}
       {MODELNAME top_fifo_w32_d2_S_x RTLNAME top_fifo_w32_d2_S_x BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME number_sources_U}
       {MODELNAME top_fifo_w32_d2_S_x RTLNAME top_fifo_w32_d2_S_x BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME number_sources_load_loc_c_channel_U}
       {MODELNAME top_fifo_w32_d2_S_x RTLNAME top_fifo_w32_d2_S_x BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME number_sources_load_loc_c2_channel_U}
-      {MODELNAME top_fifo_w64_d16_S_x1 RTLNAME top_fifo_w64_d16_S_x1 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME matrixTempLeastSquaresAStrm_U}
-      {MODELNAME top_fifo_w64_d16_S_x1 RTLNAME top_fifo_w64_d16_S_x1 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME matrixLeastSquaresBStrm_U}
-      {MODELNAME top_fifo_w64_d16_S_x1 RTLNAME top_fifo_w64_d16_S_x1 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME matrixLeastSquaresAStrm_U}
-      {MODELNAME top_fifo_w64_d16_S_x1 RTLNAME top_fifo_w64_d16_S_x1 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME matrixPsiStrm_U}
-      {MODELNAME top_fifo_w64_d16_S_x1 RTLNAME top_fifo_w64_d16_S_x1 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME matrixTempPhiStrm_U}
-      {MODELNAME top_fifo_w64_d16_S_x1 RTLNAME top_fifo_w64_d16_S_x1 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME matrixPhiStrm_U}
+      {MODELNAME top_fifo_w64_d9_S_x1 RTLNAME top_fifo_w64_d9_S_x1 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME matrixTempLeastSquaresAStrm_U}
+      {MODELNAME top_fifo_w64_d9_S_x1 RTLNAME top_fifo_w64_d9_S_x1 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME matrixLeastSquaresBStrm_U}
+      {MODELNAME top_fifo_w64_d9_S_x1 RTLNAME top_fifo_w64_d9_S_x1 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME matrixLeastSquaresAStrm_U}
+      {MODELNAME top_fifo_w64_d9_S_x1 RTLNAME top_fifo_w64_d9_S_x1 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME matrixPsiStrm_U}
+      {MODELNAME top_fifo_w64_d9_S_x1 RTLNAME top_fifo_w64_d9_S_x1 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME matrixTempPhiStrm_U}
+      {MODELNAME top_fifo_w64_d9_S_x1 RTLNAME top_fifo_w64_d9_S_x1 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME matrixPhiStrm_U}
       {MODELNAME top_start_for_retrieve_doas_3_U0 RTLNAME top_start_for_retrieve_doas_3_U0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME start_for_retrieve_doas_3_U0_U}
-      {MODELNAME top_start_for_qr_iteration_4_default_qr_iteration_traits_U0 RTLNAME top_start_for_qr_iteration_4_default_qr_iteration_traits_U0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME start_for_qr_iteration_4_default_qr_iteration_traits_U0_U}
+      {MODELNAME top_start_for_qr_iteration_4_10_U0 RTLNAME top_start_for_qr_iteration_4_10_U0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME start_for_qr_iteration_4_10_U0_U}
       {MODELNAME top_start_for_mdl_4_default_mdl_traits_U0 RTLNAME top_start_for_mdl_4_default_mdl_traits_U0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME start_for_mdl_4_default_mdl_traits_U0_U}
       {MODELNAME top_start_for_diagonal_loading_3_U0 RTLNAME top_start_for_diagonal_loading_3_U0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME start_for_diagonal_loading_3_U0_U}
       {MODELNAME top_start_for_least_squares_3_U0 RTLNAME top_start_for_least_squares_3_U0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME start_for_least_squares_3_U0_U}
-      {MODELNAME top_start_for_qr_iteration_3_default_qr_iteration_traits_U0 RTLNAME top_start_for_qr_iteration_3_default_qr_iteration_traits_U0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME start_for_qr_iteration_3_default_qr_iteration_traits_U0_U}
+      {MODELNAME top_start_for_qr_iteration_3_180_U0 RTLNAME top_start_for_qr_iteration_3_180_U0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME start_for_qr_iteration_3_180_U0_U}
       {MODELNAME top_start_for_clip_to_zero_3_U0 RTLNAME top_start_for_clip_to_zero_3_U0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME start_for_clip_to_zero_3_U0_U}
     }
   }

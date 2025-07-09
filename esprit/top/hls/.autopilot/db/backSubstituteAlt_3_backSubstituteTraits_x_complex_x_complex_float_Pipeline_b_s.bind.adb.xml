@@ -649,7 +649,7 @@ for.body24.split:15 %speclooptripcount_ln302 = speclooptripcount void @_ssdm_op_
 
 <Node id="54" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body24.split:16 %specloopname_ln302 = specloopname void @_ssdm_op_SpecLoopName, void @empty_25
+for.body24.split:16 %specloopname_ln302 = specloopname void @_ssdm_op_SpecLoopName, void @empty_24
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln302"/></StgValue>
@@ -2523,7 +2523,7 @@ if.else42_ifconv:27 %br_ln0 = br void %if.end63
 </dataflow>
 <dataflow id="266" from="_ssdm_op_SpecLoopName" to="specloopname_ln302" fromId="265" toId="47">
 </dataflow>
-<dataflow id="268" from="empty_25" to="specloopname_ln302" fromId="267" toId="47">
+<dataflow id="268" from="empty_24" to="specloopname_ln302" fromId="267" toId="47">
 </dataflow>
 <dataflow id="269" from="k_4" to="icmp_ln307" fromId="27" toId="48">
 </dataflow>

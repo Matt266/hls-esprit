@@ -4169,7 +4169,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>48</integer>
+      <integer>44</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4185,7 +4185,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>51</integer>
+      <integer>47</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4201,7 +4201,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>53</integer>
+      <integer>49</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4217,7 +4217,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>76</integer>
+      <integer>72</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4233,7 +4233,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>78</integer>
+      <integer>74</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4249,7 +4249,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>83</integer>
+      <integer>79</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4265,7 +4265,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>93</integer>
+      <integer>89</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4281,7 +4281,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>101</integer>
+      <integer>97</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4297,7 +4297,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>115</integer>
+      <integer>111</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4313,7 +4313,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>126</integer>
+      <integer>122</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4329,7 +4329,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>129</integer>
+      <integer>125</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4345,7 +4345,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>131</integer>
+      <integer>127</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4361,7 +4361,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>133</integer>
+      <integer>129</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4377,7 +4377,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>135</integer>
+      <integer>131</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4393,7 +4393,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>168</integer>
+      <integer>164</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4409,7 +4409,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>170</integer>
+      <integer>166</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4425,7 +4425,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>172</integer>
+      <integer>168</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4441,7 +4441,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>174</integer>
+      <integer>170</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4457,7 +4457,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>179</integer>
+      <integer>175</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4473,7 +4473,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>190</integer>
+      <integer>186</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4489,7 +4489,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>200</integer>
+      <integer>196</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4505,7 +4505,7 @@
       <key>filename</key>
       <string>./qr_iteration.hpp</string>
       <key>line</key>
-      <integer>209</integer>
+      <integer>205</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4973,7 +4973,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = vectorCovarianceEigvalsStrm depth = N*N_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = vectorCovarianceEigvalsStrm depth = N_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4989,7 +4989,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixTempLeastSquaresAStrm depth = N*N_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixTempLeastSquaresAStrm depth = (N-1)*(N-1)_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -5005,7 +5005,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixLeastSquaresBStrm depth = N*N_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixLeastSquaresBStrm depth = (N-1)*(N-1)_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -5021,7 +5021,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixLeastSquaresAStrm depth = N*N_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixLeastSquaresAStrm depth = (N-1)*(N-1)_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -5037,7 +5037,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixPsiStrm depth = N*N_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixPsiStrm depth = (N-1)*(N-1)_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -5053,7 +5053,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixTempPhiStrm depth = N*N_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixTempPhiStrm depth = (N-1)*(N-1)_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -5069,7 +5069,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixPhiStrm depth = N*N_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixPhiStrm depth = (N-1)*(N-1)_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
