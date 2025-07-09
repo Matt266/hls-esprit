@@ -1,0 +1,957 @@
+
+
+================================================================
+== Vitis HLS Report for 'matrixMultiply_1'
+================================================================
+* Date:           Wed Jul  9 10:59:32 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        top
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu48dr-ffvg1517-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  40.00 ns|  25.306 ns|    10.80 ns|
+    +--------+----------+-----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |       84|       84|  3.360 us|  3.360 us|   84|   84|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        +------------------------------------------------------------------------+-------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+        |                                                                        |                                                             |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
+        |                                Instance                                |                            Module                           |   min   |   max   |    min   |    max   | min | max |                      Type                     |
+        +------------------------------------------------------------------------+-------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+        |grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100  |matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2  |       18|       18|  0.720 us|  0.720 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122  |matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4  |       18|       18|  0.720 us|  0.720 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_matrixMultiplyAddTree_fu_136                                        |matrixMultiplyAddTree                                        |       22|       22|  0.880 us|  0.880 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158  |matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6  |       18|       18|  0.720 us|  0.720 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        +------------------------------------------------------------------------+-------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+------+--------+--------+-----+
+|       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
++-----------------+---------+------+--------+--------+-----+
+|DSP              |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       0|       2|    -|
+|FIFO             |        -|     -|       -|       -|    -|
+|Instance         |        -|    76|    4658|    5477|    -|
+|Memory           |        0|     -|     576|      48|    0|
+|Multiplexer      |        -|     -|       0|     756|    -|
+|Register         |        -|     -|      14|       -|    -|
++-----------------+---------+------+--------+--------+-----+
+|Total            |        0|    76|    5248|    6283|    0|
++-----------------+---------+------+--------+--------+-----+
+|Available        |     2160|  4272|  850560|  425280|   80|
++-----------------+---------+------+--------+--------+-----+
+|Utilization (%)  |        0|     1|      ~0|       1|    0|
++-----------------+---------+------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    +------------------------------------------------------------------------+-------------------------------------------------------------+---------+----+------+------+-----+
+    |                                Instance                                |                            Module                           | BRAM_18K| DSP|  FF  |  LUT | URAM|
+    +------------------------------------------------------------------------+-------------------------------------------------------------+---------+----+------+------+-----+
+    |grp_matrixMultiplyAddTree_fu_136                                        |matrixMultiplyAddTree                                        |        0|  76|  4616|  5057|    0|
+    |grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100  |matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2  |        0|   0|    14|   130|    0|
+    |grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122  |matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4  |        0|   0|    14|   130|    0|
+    |grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158  |matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6  |        0|   0|    14|   160|    0|
+    +------------------------------------------------------------------------+-------------------------------------------------------------+---------+----+------+------+-----+
+    |Total                                                                   |                                                             |        0|  76|  4658|  5477|    0|
+    +------------------------------------------------------------------------+-------------------------------------------------------------+---------+----+------+------+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    +----------+-------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+    |  Memory  |                Module               | BRAM_18K| FF | LUT| URAM| Words| Bits| Banks| W*Bits*Banks|
+    +----------+-------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+    |A_re_U    |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |A_re_1_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |A_re_2_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |A_re_3_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |A_im_U    |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |A_im_1_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |A_im_2_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |A_im_3_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |B_re_U    |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |B_re_1_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |B_re_2_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |B_re_3_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |B_im_U    |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |B_im_1_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |B_im_2_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |B_im_3_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |C_re_U    |matrixMultiply_1_C_re_RAM_AUTO_1R1W  |        0|  32|   8|    0|    16|   32|     1|          512|
+    |C_im_U    |matrixMultiply_1_C_re_RAM_AUTO_1R1W  |        0|  32|   8|    0|    16|   32|     1|          512|
+    +----------+-------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+    |Total     |                                     |        0| 576|  48|    0|    96|  576|    18|         3072|
+    +----------+-------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +-----------------+----------+----+---+----+------------+------------+
+    |  Variable Name  | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +-----------------+----------+----+---+----+------------+------------+
+    |ap_block_state1  |        or|   0|  0|   2|           1|           1|
+    +-----------------+----------+----+---+----+------------+------------+
+    |Total            |          |   0|  0|   2|           1|           1|
+    +-----------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +----------------------+----+-----------+-----+-----------+
+    |         Name         | LUT| Input Size| Bits| Total Bits|
+    +----------------------+----+-----------+-----+-----------+
+    |A_im_1_address0       |  14|          3|    2|          6|
+    |A_im_1_ce0            |  14|          3|    1|          3|
+    |A_im_1_we0            |   9|          2|    1|          2|
+    |A_im_2_address0       |  14|          3|    2|          6|
+    |A_im_2_ce0            |  14|          3|    1|          3|
+    |A_im_2_we0            |   9|          2|    1|          2|
+    |A_im_3_address0       |  14|          3|    2|          6|
+    |A_im_3_ce0            |  14|          3|    1|          3|
+    |A_im_3_we0            |   9|          2|    1|          2|
+    |A_im_address0         |  14|          3|    2|          6|
+    |A_im_ce0              |  14|          3|    1|          3|
+    |A_im_we0              |   9|          2|    1|          2|
+    |A_re_1_address0       |  14|          3|    2|          6|
+    |A_re_1_ce0            |  14|          3|    1|          3|
+    |A_re_1_we0            |   9|          2|    1|          2|
+    |A_re_2_address0       |  14|          3|    2|          6|
+    |A_re_2_ce0            |  14|          3|    1|          3|
+    |A_re_2_we0            |   9|          2|    1|          2|
+    |A_re_3_address0       |  14|          3|    2|          6|
+    |A_re_3_ce0            |  14|          3|    1|          3|
+    |A_re_3_we0            |   9|          2|    1|          2|
+    |A_re_address0         |  14|          3|    2|          6|
+    |A_re_ce0              |  14|          3|    1|          3|
+    |A_re_we0              |   9|          2|    1|          2|
+    |B_im_1_address0       |  14|          3|    2|          6|
+    |B_im_1_ce0            |  14|          3|    1|          3|
+    |B_im_1_we0            |   9|          2|    1|          2|
+    |B_im_2_address0       |  14|          3|    2|          6|
+    |B_im_2_ce0            |  14|          3|    1|          3|
+    |B_im_2_we0            |   9|          2|    1|          2|
+    |B_im_3_address0       |  14|          3|    2|          6|
+    |B_im_3_ce0            |  14|          3|    1|          3|
+    |B_im_3_we0            |   9|          2|    1|          2|
+    |B_im_address0         |  14|          3|    2|          6|
+    |B_im_ce0              |  14|          3|    1|          3|
+    |B_im_we0              |   9|          2|    1|          2|
+    |B_re_1_address0       |  14|          3|    2|          6|
+    |B_re_1_ce0            |  14|          3|    1|          3|
+    |B_re_1_we0            |   9|          2|    1|          2|
+    |B_re_2_address0       |  14|          3|    2|          6|
+    |B_re_2_ce0            |  14|          3|    1|          3|
+    |B_re_2_we0            |   9|          2|    1|          2|
+    |B_re_3_address0       |  14|          3|    2|          6|
+    |B_re_3_ce0            |  14|          3|    1|          3|
+    |B_re_3_we0            |   9|          2|    1|          2|
+    |B_re_address0         |  14|          3|    2|          6|
+    |B_re_ce0              |  14|          3|    1|          3|
+    |B_re_we0              |   9|          2|    1|          2|
+    |C_im_address0         |  14|          3|    4|         12|
+    |C_im_ce0              |  14|          3|    1|          3|
+    |C_im_we0              |   9|          2|    1|          2|
+    |C_re_address0         |  14|          3|    4|         12|
+    |C_re_ce0              |  14|          3|    1|          3|
+    |C_re_we0              |   9|          2|    1|          2|
+    |ap_NS_fsm             |  54|         10|    1|         10|
+    |ap_done               |   9|          2|    1|          2|
+    |matrixQStrm3_read     |   9|          2|    1|          2|
+    |matrixUinStrm_read    |   9|          2|    1|          2|
+    |matrixUoutStrm_write  |   9|          2|    1|          2|
+    +----------------------+----+-----------+-----+-----------+
+    |Total                 | 756|        162|   81|        228|
+    +----------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-------------------------------------------------------------------------------------+---+----+-----+-----------+
+    |                                         Name                                        | FF| LUT| Bits| Const Bits|
+    +-------------------------------------------------------------------------------------+---+----+-----+-----------+
+    |ap_CS_fsm                                                                            |  9|   0|    9|          0|
+    |ap_done_reg                                                                          |  1|   0|    1|          0|
+    |grp_matrixMultiplyAddTree_fu_136_ap_start_reg                                        |  1|   0|    1|          0|
+    |grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_ap_start_reg  |  1|   0|    1|          0|
+    |grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_ap_start_reg  |  1|   0|    1|          0|
+    |grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_start_reg  |  1|   0|    1|          0|
+    +-------------------------------------------------------------------------------------+---+----+-----+-----------+
+    |Total                                                                                | 14|   0|   14|          0|
+    +-------------------------------------------------------------------------------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-----------------------------+-----+-----+------------+------------------+--------------+
+|          RTL Ports          | Dir | Bits|  Protocol  |   Source Object  |    C Type    |
++-----------------------------+-----+-----+------------+------------------+--------------+
+|ap_clk                       |   in|    1|  ap_ctrl_hs|  matrixMultiply.1|  return value|
+|ap_rst                       |   in|    1|  ap_ctrl_hs|  matrixMultiply.1|  return value|
+|ap_start                     |   in|    1|  ap_ctrl_hs|  matrixMultiply.1|  return value|
+|ap_done                      |  out|    1|  ap_ctrl_hs|  matrixMultiply.1|  return value|
+|ap_continue                  |   in|    1|  ap_ctrl_hs|  matrixMultiply.1|  return value|
+|ap_idle                      |  out|    1|  ap_ctrl_hs|  matrixMultiply.1|  return value|
+|ap_ready                     |  out|    1|  ap_ctrl_hs|  matrixMultiply.1|  return value|
+|matrixUinStrm_dout           |   in|   64|     ap_fifo|     matrixUinStrm|       pointer|
+|matrixUinStrm_empty_n        |   in|    1|     ap_fifo|     matrixUinStrm|       pointer|
+|matrixUinStrm_read           |  out|    1|     ap_fifo|     matrixUinStrm|       pointer|
+|matrixQStrm3_dout            |   in|   64|     ap_fifo|      matrixQStrm3|       pointer|
+|matrixQStrm3_num_data_valid  |   in|    5|     ap_fifo|      matrixQStrm3|       pointer|
+|matrixQStrm3_fifo_cap        |   in|    5|     ap_fifo|      matrixQStrm3|       pointer|
+|matrixQStrm3_empty_n         |   in|    1|     ap_fifo|      matrixQStrm3|       pointer|
+|matrixQStrm3_read            |  out|    1|     ap_fifo|      matrixQStrm3|       pointer|
+|matrixUoutStrm_din           |  out|   64|     ap_fifo|    matrixUoutStrm|       pointer|
+|matrixUoutStrm_full_n        |   in|    1|     ap_fifo|    matrixUoutStrm|       pointer|
+|matrixUoutStrm_write         |  out|    1|     ap_fifo|    matrixUoutStrm|       pointer|
++-----------------------------+-----+-----+------------+------------------+--------------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 2
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 9
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 6 
+6 --> 7 
+7 --> 8 
+8 --> 9 
+9 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 0.67>
+ST_1 : Operation 10 [1/1] (0.67ns)   --->   "%A_re = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:655]   --->   Operation 10 'alloca' 'A_re' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 11 [1/1] (0.67ns)   --->   "%A_re_1 = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:655]   --->   Operation 11 'alloca' 'A_re_1' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 12 [1/1] (0.67ns)   --->   "%A_re_2 = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:655]   --->   Operation 12 'alloca' 'A_re_2' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 13 [1/1] (0.67ns)   --->   "%A_re_3 = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:655]   --->   Operation 13 'alloca' 'A_re_3' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 14 [1/1] (0.67ns)   --->   "%A_im = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:655]   --->   Operation 14 'alloca' 'A_im' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 15 [1/1] (0.67ns)   --->   "%A_im_1 = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:655]   --->   Operation 15 'alloca' 'A_im_1' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 16 [1/1] (0.67ns)   --->   "%A_im_2 = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:655]   --->   Operation 16 'alloca' 'A_im_2' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 17 [1/1] (0.67ns)   --->   "%A_im_3 = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:655]   --->   Operation 17 'alloca' 'A_im_3' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 18 [1/1] (0.67ns)   --->   "%B_re = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:656]   --->   Operation 18 'alloca' 'B_re' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 19 [1/1] (0.67ns)   --->   "%B_re_1 = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:656]   --->   Operation 19 'alloca' 'B_re_1' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 20 [1/1] (0.67ns)   --->   "%B_re_2 = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:656]   --->   Operation 20 'alloca' 'B_re_2' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 21 [1/1] (0.67ns)   --->   "%B_re_3 = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:656]   --->   Operation 21 'alloca' 'B_re_3' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 22 [1/1] (0.67ns)   --->   "%B_im = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:656]   --->   Operation 22 'alloca' 'B_im' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 23 [1/1] (0.67ns)   --->   "%B_im_1 = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:656]   --->   Operation 23 'alloca' 'B_im_1' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 24 [1/1] (0.67ns)   --->   "%B_im_2 = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:656]   --->   Operation 24 'alloca' 'B_im_2' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 25 [1/1] (0.67ns)   --->   "%B_im_3 = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:656]   --->   Operation 25 'alloca' 'B_im_3' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 26 [1/1] (0.67ns)   --->   "%C_re = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:657]   --->   Operation 26 'alloca' 'C_re' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 27 [1/1] (0.67ns)   --->   "%C_im = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:657]   --->   Operation 27 'alloca' 'C_im' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%empty = wait i32 @_ssdm_op_Wait"   --->   Operation 28 'wait' 'empty' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 29 [2/2] (0.00ns)   --->   "%call_ln0 = call void @matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2, i32 %A_re, i32 %A_re_1, i32 %A_re_2, i32 %A_re_3, i32 %A_im, i32 %A_im_1, i32 %A_im_2, i32 %A_im_3, i64 %matrixUinStrm"   --->   Operation 29 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 2 <SV = 1> <Delay = 1.64>
+ST_2 : Operation 30 [1/2] (1.64ns)   --->   "%call_ln0 = call void @matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2, i32 %A_re, i32 %A_re_1, i32 %A_re_2, i32 %A_re_3, i32 %A_im, i32 %A_im_1, i32 %A_im_2, i32 %A_im_3, i64 %matrixUinStrm"   --->   Operation 30 'call' 'call_ln0' <Predicate = true> <Delay = 1.64> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 3 <SV = 2> <Delay = 0.00>
+ST_3 : Operation 31 [1/1] (0.00ns)   --->   "%empty_190 = wait i32 @_ssdm_op_Wait"   --->   Operation 31 'wait' 'empty_190' <Predicate = true> <Delay = 0.00>
+
+State 4 <SV = 3> <Delay = 0.00>
+ST_4 : Operation 32 [1/1] (0.00ns)   --->   "%empty_191 = wait i32 @_ssdm_op_Wait"   --->   Operation 32 'wait' 'empty_191' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 33 [2/2] (0.00ns)   --->   "%call_ln0 = call void @matrixMultiply.1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4, i32 %B_im_3, i32 %B_im_2, i32 %B_im_1, i32 %B_im, i32 %B_re_3, i32 %B_re_2, i32 %B_re_1, i32 %B_re, i64 %matrixQStrm3"   --->   Operation 33 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 5 <SV = 4> <Delay = 1.64>
+ST_5 : Operation 34 [1/2] (1.64ns)   --->   "%call_ln0 = call void @matrixMultiply.1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4, i32 %B_im_3, i32 %B_im_2, i32 %B_im_1, i32 %B_im, i32 %B_re_3, i32 %B_re_2, i32 %B_re_1, i32 %B_re, i64 %matrixQStrm3"   --->   Operation 34 'call' 'call_ln0' <Predicate = true> <Delay = 1.64> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 6 <SV = 5> <Delay = 0.00>
+ST_6 : Operation 35 [1/1] (0.00ns)   --->   "%empty_192 = wait i32 @_ssdm_op_Wait"   --->   Operation 35 'wait' 'empty_192' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 36 [2/2] (0.00ns)   --->   "%call_ln558 = call void @matrixMultiplyAddTree, i32 %A_re, i32 %A_re_1, i32 %A_re_2, i32 %A_re_3, i32 %A_im, i32 %A_im_1, i32 %A_im_2, i32 %A_im_3, i32 %B_re, i32 %B_re_1, i32 %B_re_2, i32 %B_re_3, i32 %B_im, i32 %B_im_1, i32 %B_im_2, i32 %B_im_3, i32 %C_re, i32 %C_im" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:558->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:671]   --->   Operation 36 'call' 'call_ln558' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 7 <SV = 6> <Delay = 0.00>
+ST_7 : Operation 37 [1/2] (0.00ns)   --->   "%call_ln558 = call void @matrixMultiplyAddTree, i32 %A_re, i32 %A_re_1, i32 %A_re_2, i32 %A_re_3, i32 %A_im, i32 %A_im_1, i32 %A_im_2, i32 %A_im_3, i32 %B_re, i32 %B_re_1, i32 %B_re_2, i32 %B_re_3, i32 %B_im, i32 %B_im_1, i32 %B_im_2, i32 %B_im_3, i32 %C_re, i32 %C_im" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:558->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:671]   --->   Operation 37 'call' 'call_ln558' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 8 <SV = 7> <Delay = 0.00>
+ST_8 : Operation 38 [1/1] (0.00ns)   --->   "%empty_193 = wait i32 @_ssdm_op_Wait"   --->   Operation 38 'wait' 'empty_193' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 39 [2/2] (0.00ns)   --->   "%call_ln0 = call void @matrixMultiply.1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6, i32 %C_re, i32 %C_im, i64 %matrixUoutStrm"   --->   Operation 39 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 9 <SV = 8> <Delay = 1.64>
+ST_9 : Operation 40 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm3, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 40 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 41 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixUinStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 41 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 42 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixUoutStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 42 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 43 [1/2] (1.64ns)   --->   "%call_ln0 = call void @matrixMultiply.1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6, i32 %C_re, i32 %C_im, i64 %matrixUoutStrm"   --->   Operation 43 'call' 'call_ln0' <Predicate = true> <Delay = 1.64> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_9 : Operation 44 [1/1] (0.00ns)   --->   "%ret_ln679 = ret" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:679]   --->   Operation 44 'ret' 'ret_ln679' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+STG Binding: 
+---------------- STG Properties BEGIN ----------------
+- Is combinational: 0
+- Is one-state seq: 0
+- Is datapath-only: 0
+- Is pipelined: 0
+- Is top level: 0
+Port [ Return ] is wired: 1; IO mode=ap_ctrl_hs:ce=0
+Port [ matrixUinStrm]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+Port [ matrixQStrm3]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+Port [ matrixUoutStrm]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+---------------- STG Properties END ------------------
+
+---------------- Datapath Model BEGIN ----------------
+
+<LifeTime>
+<method=bitvector/>
+A_re              (alloca       ) [ 0011111100]
+A_re_1            (alloca       ) [ 0011111100]
+A_re_2            (alloca       ) [ 0011111100]
+A_re_3            (alloca       ) [ 0011111100]
+A_im              (alloca       ) [ 0011111100]
+A_im_1            (alloca       ) [ 0011111100]
+A_im_2            (alloca       ) [ 0011111100]
+A_im_3            (alloca       ) [ 0011111100]
+B_re              (alloca       ) [ 0011111100]
+B_re_1            (alloca       ) [ 0011111100]
+B_re_2            (alloca       ) [ 0011111100]
+B_re_3            (alloca       ) [ 0011111100]
+B_im              (alloca       ) [ 0011111100]
+B_im_1            (alloca       ) [ 0011111100]
+B_im_2            (alloca       ) [ 0011111100]
+B_im_3            (alloca       ) [ 0011111100]
+C_re              (alloca       ) [ 0011111111]
+C_im              (alloca       ) [ 0011111111]
+empty             (wait         ) [ 0000000000]
+call_ln0          (call         ) [ 0000000000]
+empty_190         (wait         ) [ 0000000000]
+empty_191         (wait         ) [ 0000000000]
+call_ln0          (call         ) [ 0000000000]
+empty_192         (wait         ) [ 0000000000]
+call_ln558        (call         ) [ 0000000000]
+empty_193         (wait         ) [ 0000000000]
+specinterface_ln0 (specinterface) [ 0000000000]
+specinterface_ln0 (specinterface) [ 0000000000]
+specinterface_ln0 (specinterface) [ 0000000000]
+call_ln0          (call         ) [ 0000000000]
+ret_ln679         (ret          ) [ 0000000000]
+</LifeTime>
+
+<model>
+
+<comp_list>
+<comp id="0" class="1000" name="matrixUinStrm">
+<pin_list>
+<pin id="1" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="matrixUinStrm"/></StgValue>
+</bind>
+</comp>
+
+<comp id="2" class="1000" name="matrixQStrm3">
+<pin_list>
+<pin id="3" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="matrixQStrm3"/></StgValue>
+</bind>
+</comp>
+
+<comp id="4" class="1000" name="matrixUoutStrm">
+<pin_list>
+<pin id="5" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="matrixUoutStrm"/></StgValue>
+</bind>
+</comp>
+
+<comp id="6" class="1001" name="const_6">
+<pin_list>
+<pin id="7" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="8" class="1001" name="const_8">
+<pin_list>
+<pin id="9" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_Wait"/></StgValue>
+</bind>
+</comp>
+
+<comp id="10" class="1001" name="const_10">
+<pin_list>
+<pin id="11" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2"/></StgValue>
+</bind>
+</comp>
+
+<comp id="12" class="1001" name="const_12">
+<pin_list>
+<pin id="13" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="matrixMultiply.1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4"/></StgValue>
+</bind>
+</comp>
+
+<comp id="14" class="1001" name="const_14">
+<pin_list>
+<pin id="15" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="matrixMultiplyAddTree"/></StgValue>
+</bind>
+</comp>
+
+<comp id="16" class="1001" name="const_16">
+<pin_list>
+<pin id="17" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="matrixMultiply.1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6"/></StgValue>
+</bind>
+</comp>
+
+<comp id="18" class="1001" name="const_18">
+<pin_list>
+<pin id="19" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecInterface"/></StgValue>
+</bind>
+</comp>
+
+<comp id="20" class="1001" name="const_20">
+<pin_list>
+<pin id="21" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_13"/></StgValue>
+</bind>
+</comp>
+
+<comp id="22" class="1001" name="const_22">
+<pin_list>
+<pin id="23" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="24" class="1001" name="const_24">
+<pin_list>
+<pin id="25" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_6"/></StgValue>
+</bind>
+</comp>
+
+<comp id="26" class="1001" name="const_26">
+<pin_list>
+<pin id="27" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="28" class="1004" name="A_re_alloca_fu_28">
+<pin_list>
+<pin id="29" dir="0" index="0" bw="1" slack="0"/>
+<pin id="30" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="A_re/1 "/>
+</bind>
+</comp>
+
+<comp id="32" class="1004" name="A_re_1_alloca_fu_32">
+<pin_list>
+<pin id="33" dir="0" index="0" bw="1" slack="0"/>
+<pin id="34" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="A_re_1/1 "/>
+</bind>
+</comp>
+
+<comp id="36" class="1004" name="A_re_2_alloca_fu_36">
+<pin_list>
+<pin id="37" dir="0" index="0" bw="1" slack="0"/>
+<pin id="38" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="A_re_2/1 "/>
+</bind>
+</comp>
+
+<comp id="40" class="1004" name="A_re_3_alloca_fu_40">
+<pin_list>
+<pin id="41" dir="0" index="0" bw="1" slack="0"/>
+<pin id="42" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="A_re_3/1 "/>
+</bind>
+</comp>
+
+<comp id="44" class="1004" name="A_im_alloca_fu_44">
+<pin_list>
+<pin id="45" dir="0" index="0" bw="1" slack="0"/>
+<pin id="46" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="A_im/1 "/>
+</bind>
+</comp>
+
+<comp id="48" class="1004" name="A_im_1_alloca_fu_48">
+<pin_list>
+<pin id="49" dir="0" index="0" bw="1" slack="0"/>
+<pin id="50" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="A_im_1/1 "/>
+</bind>
+</comp>
+
+<comp id="52" class="1004" name="A_im_2_alloca_fu_52">
+<pin_list>
+<pin id="53" dir="0" index="0" bw="1" slack="0"/>
+<pin id="54" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="A_im_2/1 "/>
+</bind>
+</comp>
+
+<comp id="56" class="1004" name="A_im_3_alloca_fu_56">
+<pin_list>
+<pin id="57" dir="0" index="0" bw="1" slack="0"/>
+<pin id="58" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="A_im_3/1 "/>
+</bind>
+</comp>
+
+<comp id="60" class="1004" name="B_re_alloca_fu_60">
+<pin_list>
+<pin id="61" dir="0" index="0" bw="1" slack="0"/>
+<pin id="62" dir="1" index="1" bw="32" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="B_re/1 "/>
+</bind>
+</comp>
+
+<comp id="64" class="1004" name="B_re_1_alloca_fu_64">
+<pin_list>
+<pin id="65" dir="0" index="0" bw="1" slack="0"/>
+<pin id="66" dir="1" index="1" bw="32" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="B_re_1/1 "/>
+</bind>
+</comp>
+
+<comp id="68" class="1004" name="B_re_2_alloca_fu_68">
+<pin_list>
+<pin id="69" dir="0" index="0" bw="1" slack="0"/>
+<pin id="70" dir="1" index="1" bw="32" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="B_re_2/1 "/>
+</bind>
+</comp>
+
+<comp id="72" class="1004" name="B_re_3_alloca_fu_72">
+<pin_list>
+<pin id="73" dir="0" index="0" bw="1" slack="0"/>
+<pin id="74" dir="1" index="1" bw="32" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="B_re_3/1 "/>
+</bind>
+</comp>
+
+<comp id="76" class="1004" name="B_im_alloca_fu_76">
+<pin_list>
+<pin id="77" dir="0" index="0" bw="1" slack="0"/>
+<pin id="78" dir="1" index="1" bw="32" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="B_im/1 "/>
+</bind>
+</comp>
+
+<comp id="80" class="1004" name="B_im_1_alloca_fu_80">
+<pin_list>
+<pin id="81" dir="0" index="0" bw="1" slack="0"/>
+<pin id="82" dir="1" index="1" bw="32" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="B_im_1/1 "/>
+</bind>
+</comp>
+
+<comp id="84" class="1004" name="B_im_2_alloca_fu_84">
+<pin_list>
+<pin id="85" dir="0" index="0" bw="1" slack="0"/>
+<pin id="86" dir="1" index="1" bw="32" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="B_im_2/1 "/>
+</bind>
+</comp>
+
+<comp id="88" class="1004" name="B_im_3_alloca_fu_88">
+<pin_list>
+<pin id="89" dir="0" index="0" bw="1" slack="0"/>
+<pin id="90" dir="1" index="1" bw="32" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="B_im_3/1 "/>
+</bind>
+</comp>
+
+<comp id="92" class="1004" name="C_re_alloca_fu_92">
+<pin_list>
+<pin id="93" dir="0" index="0" bw="1" slack="0"/>
+<pin id="94" dir="1" index="1" bw="32" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="C_re/1 "/>
+</bind>
+</comp>
+
+<comp id="96" class="1004" name="C_im_alloca_fu_96">
+<pin_list>
+<pin id="97" dir="0" index="0" bw="1" slack="0"/>
+<pin id="98" dir="1" index="1" bw="32" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="C_im/1 "/>
+</bind>
+</comp>
+
+<comp id="100" class="1004" name="grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100">
+<pin_list>
+<pin id="101" dir="0" index="0" bw="0" slack="0"/>
+<pin id="102" dir="0" index="1" bw="32" slack="0"/>
+<pin id="103" dir="0" index="2" bw="32" slack="0"/>
+<pin id="104" dir="0" index="3" bw="32" slack="0"/>
+<pin id="105" dir="0" index="4" bw="32" slack="0"/>
+<pin id="106" dir="0" index="5" bw="32" slack="0"/>
+<pin id="107" dir="0" index="6" bw="32" slack="0"/>
+<pin id="108" dir="0" index="7" bw="32" slack="0"/>
+<pin id="109" dir="0" index="8" bw="32" slack="0"/>
+<pin id="110" dir="0" index="9" bw="64" slack="0"/>
+<pin id="111" dir="1" index="10" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln0/1 "/>
+</bind>
+</comp>
+
+<comp id="122" class="1004" name="grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122">
+<pin_list>
+<pin id="123" dir="0" index="0" bw="0" slack="0"/>
+<pin id="124" dir="0" index="1" bw="32" slack="2147483647"/>
+<pin id="125" dir="0" index="2" bw="32" slack="2147483647"/>
+<pin id="126" dir="0" index="3" bw="32" slack="2147483647"/>
+<pin id="127" dir="0" index="4" bw="32" slack="2147483647"/>
+<pin id="128" dir="0" index="5" bw="32" slack="2147483647"/>
+<pin id="129" dir="0" index="6" bw="32" slack="2147483647"/>
+<pin id="130" dir="0" index="7" bw="32" slack="2147483647"/>
+<pin id="131" dir="0" index="8" bw="32" slack="2147483647"/>
+<pin id="132" dir="0" index="9" bw="64" slack="0"/>
+<pin id="133" dir="1" index="10" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln0/4 "/>
+</bind>
+</comp>
+
+<comp id="136" class="1004" name="grp_matrixMultiplyAddTree_fu_136">
+<pin_list>
+<pin id="137" dir="0" index="0" bw="0" slack="0"/>
+<pin id="138" dir="0" index="1" bw="32" slack="2147483647"/>
+<pin id="139" dir="0" index="2" bw="32" slack="2147483647"/>
+<pin id="140" dir="0" index="3" bw="32" slack="2147483647"/>
+<pin id="141" dir="0" index="4" bw="32" slack="2147483647"/>
+<pin id="142" dir="0" index="5" bw="32" slack="2147483647"/>
+<pin id="143" dir="0" index="6" bw="32" slack="2147483647"/>
+<pin id="144" dir="0" index="7" bw="32" slack="2147483647"/>
+<pin id="145" dir="0" index="8" bw="32" slack="2147483647"/>
+<pin id="146" dir="0" index="9" bw="32" slack="2147483647"/>
+<pin id="147" dir="0" index="10" bw="32" slack="2147483647"/>
+<pin id="148" dir="0" index="11" bw="32" slack="2147483647"/>
+<pin id="149" dir="0" index="12" bw="32" slack="2147483647"/>
+<pin id="150" dir="0" index="13" bw="32" slack="2147483647"/>
+<pin id="151" dir="0" index="14" bw="32" slack="2147483647"/>
+<pin id="152" dir="0" index="15" bw="32" slack="2147483647"/>
+<pin id="153" dir="0" index="16" bw="32" slack="2147483647"/>
+<pin id="154" dir="0" index="17" bw="32" slack="2147483647"/>
+<pin id="155" dir="0" index="18" bw="32" slack="2147483647"/>
+<pin id="156" dir="1" index="19" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln558/6 "/>
+</bind>
+</comp>
+
+<comp id="158" class="1004" name="grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158">
+<pin_list>
+<pin id="159" dir="0" index="0" bw="0" slack="0"/>
+<pin id="160" dir="0" index="1" bw="32" slack="2147483647"/>
+<pin id="161" dir="0" index="2" bw="32" slack="2147483647"/>
+<pin id="162" dir="0" index="3" bw="64" slack="0"/>
+<pin id="163" dir="1" index="4" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln0/8 "/>
+</bind>
+</comp>
+
+</comp_list>
+
+<net_list>
+<net id="31"><net_src comp="6" pin="0"/><net_sink comp="28" pin=0"/></net>
+
+<net id="35"><net_src comp="6" pin="0"/><net_sink comp="32" pin=0"/></net>
+
+<net id="39"><net_src comp="6" pin="0"/><net_sink comp="36" pin=0"/></net>
+
+<net id="43"><net_src comp="6" pin="0"/><net_sink comp="40" pin=0"/></net>
+
+<net id="47"><net_src comp="6" pin="0"/><net_sink comp="44" pin=0"/></net>
+
+<net id="51"><net_src comp="6" pin="0"/><net_sink comp="48" pin=0"/></net>
+
+<net id="55"><net_src comp="6" pin="0"/><net_sink comp="52" pin=0"/></net>
+
+<net id="59"><net_src comp="6" pin="0"/><net_sink comp="56" pin=0"/></net>
+
+<net id="63"><net_src comp="6" pin="0"/><net_sink comp="60" pin=0"/></net>
+
+<net id="67"><net_src comp="6" pin="0"/><net_sink comp="64" pin=0"/></net>
+
+<net id="71"><net_src comp="6" pin="0"/><net_sink comp="68" pin=0"/></net>
+
+<net id="75"><net_src comp="6" pin="0"/><net_sink comp="72" pin=0"/></net>
+
+<net id="79"><net_src comp="6" pin="0"/><net_sink comp="76" pin=0"/></net>
+
+<net id="83"><net_src comp="6" pin="0"/><net_sink comp="80" pin=0"/></net>
+
+<net id="87"><net_src comp="6" pin="0"/><net_sink comp="84" pin=0"/></net>
+
+<net id="91"><net_src comp="6" pin="0"/><net_sink comp="88" pin=0"/></net>
+
+<net id="95"><net_src comp="6" pin="0"/><net_sink comp="92" pin=0"/></net>
+
+<net id="99"><net_src comp="6" pin="0"/><net_sink comp="96" pin=0"/></net>
+
+<net id="112"><net_src comp="10" pin="0"/><net_sink comp="100" pin=0"/></net>
+
+<net id="113"><net_src comp="28" pin="1"/><net_sink comp="100" pin=1"/></net>
+
+<net id="114"><net_src comp="32" pin="1"/><net_sink comp="100" pin=2"/></net>
+
+<net id="115"><net_src comp="36" pin="1"/><net_sink comp="100" pin=3"/></net>
+
+<net id="116"><net_src comp="40" pin="1"/><net_sink comp="100" pin=4"/></net>
+
+<net id="117"><net_src comp="44" pin="1"/><net_sink comp="100" pin=5"/></net>
+
+<net id="118"><net_src comp="48" pin="1"/><net_sink comp="100" pin=6"/></net>
+
+<net id="119"><net_src comp="52" pin="1"/><net_sink comp="100" pin=7"/></net>
+
+<net id="120"><net_src comp="56" pin="1"/><net_sink comp="100" pin=8"/></net>
+
+<net id="121"><net_src comp="0" pin="0"/><net_sink comp="100" pin=9"/></net>
+
+<net id="134"><net_src comp="12" pin="0"/><net_sink comp="122" pin=0"/></net>
+
+<net id="135"><net_src comp="2" pin="0"/><net_sink comp="122" pin=9"/></net>
+
+<net id="157"><net_src comp="14" pin="0"/><net_sink comp="136" pin=0"/></net>
+
+<net id="164"><net_src comp="16" pin="0"/><net_sink comp="158" pin=0"/></net>
+
+<net id="165"><net_src comp="4" pin="0"/><net_sink comp="158" pin=3"/></net>
+
+</net_list>
+
+</model> 
+---------------- Datapath Model END ------------------
+
+* FSMD analyzer results:
+  - Output states:
+	Port: matrixUinStrm | {}
+	Port: matrixUoutStrm | {8 9 }
+ - Input state : 
+	Port: matrixMultiply.1 : matrixUinStrm | {1 2 }
+	Port: matrixMultiply.1 : matrixQStrm3 | {4 5 }
+	Port: matrixMultiply.1 : matrixUoutStrm | {}
+  - Chain level:
+	State 1
+		call_ln0 : 1
+	State 2
+	State 3
+	State 4
+	State 5
+	State 6
+	State 7
+	State 8
+	State 9
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+
+* Functional unit list:
+|----------|------------------------------------------------------------------------|---------|---------|---------|---------|
+| Operation|                             Functional Unit                            |   DSP   |  Delay  |    FF   |   LUT   |
+|----------|------------------------------------------------------------------------|---------|---------|---------|---------|
+|          | grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100 |    0    |    0    |    11   |    60   |
+|   call   | grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122 |    0    |    0    |    11   |    60   |
+|          |                    grp_matrixMultiplyAddTree_fu_136                    |    76   |  32.452 |   5982  |   5632  |
+|          | grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158 |    0    |  0.854  |    19   |    90   |
+|----------|------------------------------------------------------------------------|---------|---------|---------|---------|
+|   Total  |                                                                        |    76   |  33.306 |   6023  |   5842  |
+|----------|------------------------------------------------------------------------|---------|---------|---------|---------|
+
+Memories:
++------+--------+--------+--------+--------+
+|      |  BRAM  |   FF   |   LUT  |  URAM  |
++------+--------+--------+--------+--------+
+| A_im |    0   |   32   |    2   |    0   |
+|A_im_1|    0   |   32   |    2   |    0   |
+|A_im_2|    0   |   32   |    2   |    0   |
+|A_im_3|    0   |   32   |    2   |    0   |
+| A_re |    0   |   32   |    2   |    0   |
+|A_re_1|    0   |   32   |    2   |    0   |
+|A_re_2|    0   |   32   |    2   |    0   |
+|A_re_3|    0   |   32   |    2   |    0   |
+| B_im |    0   |   32   |    2   |    0   |
+|B_im_1|    0   |   32   |    2   |    0   |
+|B_im_2|    0   |   32   |    2   |    0   |
+|B_im_3|    0   |   32   |    2   |    0   |
+| B_re |    0   |   32   |    2   |    0   |
+|B_re_1|    0   |   32   |    2   |    0   |
+|B_re_2|    0   |   32   |    2   |    0   |
+|B_re_3|    0   |   32   |    2   |    0   |
+| C_im |    0   |   32   |    8   |    0   |
+| C_re |    0   |   32   |    8   |    0   |
++------+--------+--------+--------+--------+
+| Total|    0   |   576  |   48   |    0   |
++------+--------+--------+--------+--------+
+
+* Register list:
+N/A
+
+* Multiplexer (MUX) list: 
+|--------|------|------|------|--------|
+|  Comp  |  Pin | Size |  BW  | S x BW |
+|--------|------|------|------|--------|
+|  Total |      |      |      |    0   |
+|--------|------|------|------|--------|
+
+
+
+* Summary:
++-----------+--------+--------+--------+--------+--------+--------+
+|           |  BRAM  |   DSP  |  Delay |   FF   |   LUT  |  URAM  |
++-----------+--------+--------+--------+--------+--------+--------+
+|  Function |    -   |   76   |   33   |  6023  |  5842  |    -   |
+|   Memory  |    0   |    -   |    -   |   576  |   48   |    0   |
+|Multiplexer|    -   |    -   |    -   |    -   |    -   |    -   |
+|  Register |    -   |    -   |    -   |    -   |    -   |    -   |
++-----------+--------+--------+--------+--------+--------+--------+
+|   Total   |    0   |   76   |   33   |  6599  |  5890  |    0   |
++-----------+--------+--------+--------+--------+--------+--------+

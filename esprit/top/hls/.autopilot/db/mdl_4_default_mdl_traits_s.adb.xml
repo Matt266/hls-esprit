@@ -405,7 +405,7 @@ entry:13 %empty = wait i32 @_ssdm_op_Wait
 
 <Node id="23" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="32" op_3_bw="0">
 <![CDATA[
-entry:14 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_48_1, i64 %vectorEigvalsStrm, i32 %eigvals
+entry:14 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_47_1, i64 %vectorCovarianceEigvalsStrm, i32 %eigvals
 
 ]]></Node>
 <StgValue><ssdm name="call_ln0"/></StgValue>
@@ -423,7 +423,7 @@ entry:14 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_4
 
 <Node id="23" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="32" op_3_bw="0">
 <![CDATA[
-entry:14 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_48_1, i64 %vectorEigvalsStrm, i32 %eigvals
+entry:14 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_47_1, i64 %vectorCovarianceEigvalsStrm, i32 %eigvals
 
 ]]></Node>
 <StgValue><ssdm name="call_ln0"/></StgValue>
@@ -534,10 +534,10 @@ entry:17 %noise_eigvals_0_addr_3 = getelementptr i32 %noise_eigvals_0, i64 0, i6
 
 <Node id="27" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-entry:18 %store_ln58 = store i32 %eigvals_load, i2 %noise_eigvals_0_addr_3
+entry:18 %store_ln57 = store i32 %eigvals_load, i2 %noise_eigvals_0_addr_3
 
 ]]></Node>
-<StgValue><ssdm name="store_ln58"/></StgValue>
+<StgValue><ssdm name="store_ln57"/></StgValue>
 </operation>
 
 <operation id="55" st_id="4" stage="1" lat="2">
@@ -579,10 +579,10 @@ entry:21 %noise_eigvals_0_addr = getelementptr i32 %noise_eigvals_0, i64 0, i64 
 
 <Node id="31" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-entry:22 %store_ln58 = store i32 %eigvals_load_1, i2 %noise_eigvals_0_addr
+entry:22 %store_ln57 = store i32 %eigvals_load_1, i2 %noise_eigvals_0_addr
 
 ]]></Node>
-<StgValue><ssdm name="store_ln58"/></StgValue>
+<StgValue><ssdm name="store_ln57"/></StgValue>
 </operation>
 
 <operation id="58" st_id="4" stage="1" lat="1">
@@ -669,10 +669,10 @@ entry:43 %noise_eigvals_1_addr_2 = getelementptr i32 %noise_eigvals_1, i64 0, i6
 
 <Node id="53" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-entry:44 %store_ln58 = store i32 %eigvals_load_1, i2 %noise_eigvals_1_addr_2
+entry:44 %store_ln57 = store i32 %eigvals_load_1, i2 %noise_eigvals_1_addr_2
 
 ]]></Node>
-<StgValue><ssdm name="store_ln58"/></StgValue>
+<StgValue><ssdm name="store_ln57"/></StgValue>
 </operation>
 </state>
 
@@ -717,10 +717,10 @@ entry:25 %noise_eigvals_0_addr_1 = getelementptr i32 %noise_eigvals_0, i64 0, i6
 
 <Node id="35" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-entry:26 %store_ln58 = store i32 %eigvals_load_2, i2 %noise_eigvals_0_addr_1
+entry:26 %store_ln57 = store i32 %eigvals_load_2, i2 %noise_eigvals_0_addr_1
 
 ]]></Node>
-<StgValue><ssdm name="store_ln58"/></StgValue>
+<StgValue><ssdm name="store_ln57"/></StgValue>
 </operation>
 
 <operation id="67" st_id="5" stage="1" lat="2">
@@ -762,10 +762,10 @@ entry:29 %noise_eigvals_0_addr_2 = getelementptr i32 %noise_eigvals_0, i64 0, i6
 
 <Node id="39" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-entry:30 %store_ln58 = store i32 %product, i2 %noise_eigvals_0_addr_2
+entry:30 %store_ln57 = store i32 %product, i2 %noise_eigvals_0_addr_2
 
 ]]></Node>
-<StgValue><ssdm name="store_ln58"/></StgValue>
+<StgValue><ssdm name="store_ln57"/></StgValue>
 </operation>
 
 <operation id="70" st_id="5" stage="1" lat="1">
@@ -792,10 +792,10 @@ entry:45 %noise_eigvals_1_addr = getelementptr i32 %noise_eigvals_1, i64 0, i64 
 
 <Node id="55" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-entry:46 %store_ln58 = store i32 %eigvals_load_2, i2 %noise_eigvals_1_addr
+entry:46 %store_ln57 = store i32 %eigvals_load_2, i2 %noise_eigvals_1_addr
 
 ]]></Node>
-<StgValue><ssdm name="store_ln58"/></StgValue>
+<StgValue><ssdm name="store_ln57"/></StgValue>
 </operation>
 
 <operation id="72" st_id="5" stage="1" lat="1">
@@ -822,10 +822,10 @@ entry:47 %noise_eigvals_1_addr_1 = getelementptr i32 %noise_eigvals_1, i64 0, i6
 
 <Node id="57" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-entry:48 %store_ln58 = store i32 %product, i2 %noise_eigvals_1_addr_1
+entry:48 %store_ln57 = store i32 %product, i2 %noise_eigvals_1_addr_1
 
 ]]></Node>
-<StgValue><ssdm name="store_ln58"/></StgValue>
+<StgValue><ssdm name="store_ln57"/></StgValue>
 </operation>
 
 <operation id="74" st_id="5" stage="1" lat="1">
@@ -852,10 +852,10 @@ entry:61 %noise_eigvals_2_addr_1 = getelementptr i32 %noise_eigvals_2, i64 0, i6
 
 <Node id="71" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-entry:62 %store_ln58 = store i32 %eigvals_load_2, i2 %noise_eigvals_2_addr_1
+entry:62 %store_ln57 = store i32 %eigvals_load_2, i2 %noise_eigvals_2_addr_1
 
 ]]></Node>
-<StgValue><ssdm name="store_ln58"/></StgValue>
+<StgValue><ssdm name="store_ln57"/></StgValue>
 </operation>
 
 <operation id="76" st_id="5" stage="1" lat="1">
@@ -882,10 +882,10 @@ entry:63 %noise_eigvals_2_addr = getelementptr i32 %noise_eigvals_2, i64 0, i64 
 
 <Node id="73" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-entry:64 %store_ln58 = store i32 %product, i2 %noise_eigvals_2_addr
+entry:64 %store_ln57 = store i32 %product, i2 %noise_eigvals_2_addr
 
 ]]></Node>
-<StgValue><ssdm name="store_ln58"/></StgValue>
+<StgValue><ssdm name="store_ln57"/></StgValue>
 </operation>
 
 <operation id="78" st_id="5" stage="8" lat="8">
@@ -915,7 +915,7 @@ entry:80 %gmean_3 = call i32 @pow_generic<float>, i32 %product, i32 1, i6 %pow_r
 
 <Node id="40" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="0" op_6_bw="0" op_7_bw="0">
 <![CDATA[
-entry:31 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_1, i32 %noise_eigvals_0, i32 %sum_loc
+entry:31 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_10_1, i32 %noise_eigvals_0, i32 %sum_loc
 
 ]]></Node>
 <StgValue><ssdm name="call_ln0"/></StgValue>
@@ -930,7 +930,7 @@ entry:31 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_1
 
 <Node id="58" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="0" op_6_bw="0">
 <![CDATA[
-entry:49 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_11, i32 %noise_eigvals_1, i32 %sum_2_loc
+entry:49 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_10_16, i32 %noise_eigvals_1, i32 %sum_2_loc
 
 ]]></Node>
 <StgValue><ssdm name="call_ln0"/></StgValue>
@@ -945,7 +945,7 @@ entry:49 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_1
 
 <Node id="74" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="0">
 <![CDATA[
-entry:65 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_13, i32 %noise_eigvals_2, i32 %sum_4_loc
+entry:65 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_10_18, i32 %noise_eigvals_2, i32 %sum_4_loc
 
 ]]></Node>
 <StgValue><ssdm name="call_ln0"/></StgValue>
@@ -978,7 +978,7 @@ entry:80 %gmean_3 = call i32 @pow_generic<float>, i32 %product, i32 1, i6 %pow_r
 
 <Node id="40" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="0" op_6_bw="0" op_7_bw="0">
 <![CDATA[
-entry:31 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_1, i32 %noise_eigvals_0, i32 %sum_loc
+entry:31 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_10_1, i32 %noise_eigvals_0, i32 %sum_loc
 
 ]]></Node>
 <StgValue><ssdm name="call_ln0"/></StgValue>
@@ -993,7 +993,7 @@ entry:31 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_1
 
 <Node id="58" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="0" op_6_bw="0">
 <![CDATA[
-entry:49 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_11, i32 %noise_eigvals_1, i32 %sum_2_loc
+entry:49 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_10_16, i32 %noise_eigvals_1, i32 %sum_2_loc
 
 ]]></Node>
 <StgValue><ssdm name="call_ln0"/></StgValue>
@@ -1008,7 +1008,7 @@ entry:49 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_1
 
 <Node id="74" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="0">
 <![CDATA[
-entry:65 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_13, i32 %noise_eigvals_2, i32 %sum_4_loc
+entry:65 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_10_18, i32 %noise_eigvals_2, i32 %sum_4_loc
 
 ]]></Node>
 <StgValue><ssdm name="call_ln0"/></StgValue>
@@ -1041,7 +1041,7 @@ entry:80 %gmean_3 = call i32 @pow_generic<float>, i32 %product, i32 1, i6 %pow_r
 
 <Node id="42" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="0" op_4_bw="0">
 <![CDATA[
-entry:33 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_1, i32 %noise_eigvals_0, i32 %product_loc
+entry:33 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_19_1, i32 %noise_eigvals_0, i32 %product_loc
 
 ]]></Node>
 <StgValue><ssdm name="call_ln0"/></StgValue>
@@ -1056,7 +1056,7 @@ entry:33 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_2
 
 <Node id="60" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="0" op_4_bw="0">
 <![CDATA[
-entry:51 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_12, i32 %noise_eigvals_1, i32 %product_2_loc
+entry:51 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_19_17, i32 %noise_eigvals_1, i32 %product_2_loc
 
 ]]></Node>
 <StgValue><ssdm name="call_ln0"/></StgValue>
@@ -1071,7 +1071,7 @@ entry:51 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_2
 
 <Node id="76" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="0" op_4_bw="0">
 <![CDATA[
-entry:67 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_14, i32 %noise_eigvals_2, i32 %product_5_loc
+entry:67 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_19_19, i32 %noise_eigvals_2, i32 %product_5_loc
 
 ]]></Node>
 <StgValue><ssdm name="call_ln0"/></StgValue>
@@ -1104,7 +1104,7 @@ entry:80 %gmean_3 = call i32 @pow_generic<float>, i32 %product, i32 1, i6 %pow_r
 
 <Node id="42" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="0" op_4_bw="0">
 <![CDATA[
-entry:33 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_1, i32 %noise_eigvals_0, i32 %product_loc
+entry:33 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_19_1, i32 %noise_eigvals_0, i32 %product_loc
 
 ]]></Node>
 <StgValue><ssdm name="call_ln0"/></StgValue>
@@ -1119,7 +1119,7 @@ entry:33 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_2
 
 <Node id="60" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="0" op_4_bw="0">
 <![CDATA[
-entry:51 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_12, i32 %noise_eigvals_1, i32 %product_2_loc
+entry:51 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_19_17, i32 %noise_eigvals_1, i32 %product_2_loc
 
 ]]></Node>
 <StgValue><ssdm name="call_ln0"/></StgValue>
@@ -1134,7 +1134,7 @@ entry:51 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_2
 
 <Node id="76" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="0" op_4_bw="0">
 <![CDATA[
-entry:67 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_14, i32 %noise_eigvals_2, i32 %product_5_loc
+entry:67 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_19_19, i32 %noise_eigvals_2, i32 %product_5_loc
 
 ]]></Node>
 <StgValue><ssdm name="call_ln0"/></StgValue>
@@ -1458,10 +1458,10 @@ entry:80 %gmean_3 = call i32 @pow_generic<float>, i32 %product, i32 1, i6 %pow_r
 
 <Node id="90" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:81 %x_assign_5 = fdiv i32 %sum, i32 %gmean_3
+entry:81 %x_assign_4 = fdiv i32 %sum, i32 %gmean_3
 
 ]]></Node>
-<StgValue><ssdm name="x_assign_5"/></StgValue>
+<StgValue><ssdm name="x_assign_4"/></StgValue>
 </operation>
 </state>
 
@@ -1536,10 +1536,10 @@ entry:70 %gmean_2 = call i32 @pow_generic<float>, i32 %product_5_loc_load, i32 0
 
 <Node id="90" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:81 %x_assign_5 = fdiv i32 %sum, i32 %gmean_3
+entry:81 %x_assign_4 = fdiv i32 %sum, i32 %gmean_3
 
 ]]></Node>
-<StgValue><ssdm name="x_assign_5"/></StgValue>
+<StgValue><ssdm name="x_assign_4"/></StgValue>
 </operation>
 </state>
 
@@ -1614,10 +1614,10 @@ entry:70 %gmean_2 = call i32 @pow_generic<float>, i32 %product_5_loc_load, i32 0
 
 <Node id="90" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:81 %x_assign_5 = fdiv i32 %sum, i32 %gmean_3
+entry:81 %x_assign_4 = fdiv i32 %sum, i32 %gmean_3
 
 ]]></Node>
-<StgValue><ssdm name="x_assign_5"/></StgValue>
+<StgValue><ssdm name="x_assign_4"/></StgValue>
 </operation>
 </state>
 
@@ -1692,10 +1692,10 @@ entry:70 %gmean_2 = call i32 @pow_generic<float>, i32 %product_5_loc_load, i32 0
 
 <Node id="90" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:81 %x_assign_5 = fdiv i32 %sum, i32 %gmean_3
+entry:81 %x_assign_4 = fdiv i32 %sum, i32 %gmean_3
 
 ]]></Node>
-<StgValue><ssdm name="x_assign_5"/></StgValue>
+<StgValue><ssdm name="x_assign_4"/></StgValue>
 </operation>
 </state>
 
@@ -1830,10 +1830,10 @@ entry:70 %gmean_2 = call i32 @pow_generic<float>, i32 %product_5_loc_load, i32 0
 
 <Node id="90" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:81 %x_assign_5 = fdiv i32 %sum, i32 %gmean_3
+entry:81 %x_assign_4 = fdiv i32 %sum, i32 %gmean_3
 
 ]]></Node>
-<StgValue><ssdm name="x_assign_5"/></StgValue>
+<StgValue><ssdm name="x_assign_4"/></StgValue>
 </operation>
 </state>
 
@@ -1878,10 +1878,10 @@ entry:36 %gmean = call i32 @pow_generic<float>, i32 %product_loc_load, i32 0.25,
 
 <Node id="46" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:37 %x_assign_1 = fdiv i32 %amean, i32 %gmean
+entry:37 %x_assign_9 = fdiv i32 %amean, i32 %gmean
 
 ]]></Node>
-<StgValue><ssdm name="x_assign_1"/></StgValue>
+<StgValue><ssdm name="x_assign_9"/></StgValue>
 </operation>
 
 <operation id="142" st_id="17" stage="1" lat="8">
@@ -1908,10 +1908,10 @@ entry:54 %gmean_1 = call i32 @pow_generic<float>, i32 %product_2_loc_load, i32 0
 
 <Node id="64" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:55 %x_assign_2 = fdiv i32 %amean_1, i32 %gmean_1
+entry:55 %x_assign_s = fdiv i32 %amean_1, i32 %gmean_1
 
 ]]></Node>
-<StgValue><ssdm name="x_assign_2"/></StgValue>
+<StgValue><ssdm name="x_assign_s"/></StgValue>
 </operation>
 
 <operation id="144" st_id="17" stage="1" lat="2">
@@ -1968,10 +1968,10 @@ entry:71 %x_assign_3 = fdiv i32 %amean_2, i32 %gmean_2
 
 <Node id="91" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:82 %tmp_12 = flog i32 @llvm.log.f32, i32 %x_assign_5
+entry:82 %tmp_48 = flog i32 @llvm.log.f32, i32 %x_assign_4
 
 ]]></Node>
-<StgValue><ssdm name="tmp_12"/></StgValue>
+<StgValue><ssdm name="tmp_48"/></StgValue>
 </operation>
 </state>
 
@@ -1986,10 +1986,10 @@ entry:82 %tmp_12 = flog i32 @llvm.log.f32, i32 %x_assign_5
 
 <Node id="46" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:37 %x_assign_1 = fdiv i32 %amean, i32 %gmean
+entry:37 %x_assign_9 = fdiv i32 %amean, i32 %gmean
 
 ]]></Node>
-<StgValue><ssdm name="x_assign_1"/></StgValue>
+<StgValue><ssdm name="x_assign_9"/></StgValue>
 </operation>
 
 <operation id="149" st_id="18" stage="4" lat="5">
@@ -2001,10 +2001,10 @@ entry:37 %x_assign_1 = fdiv i32 %amean, i32 %gmean
 
 <Node id="64" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:55 %x_assign_2 = fdiv i32 %amean_1, i32 %gmean_1
+entry:55 %x_assign_s = fdiv i32 %amean_1, i32 %gmean_1
 
 ]]></Node>
-<StgValue><ssdm name="x_assign_2"/></StgValue>
+<StgValue><ssdm name="x_assign_s"/></StgValue>
 </operation>
 
 <operation id="150" st_id="18" stage="4" lat="5">
@@ -2031,10 +2031,10 @@ entry:71 %x_assign_3 = fdiv i32 %amean_2, i32 %gmean_2
 
 <Node id="91" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:82 %tmp_12 = flog i32 @llvm.log.f32, i32 %x_assign_5
+entry:82 %tmp_48 = flog i32 @llvm.log.f32, i32 %x_assign_4
 
 ]]></Node>
-<StgValue><ssdm name="tmp_12"/></StgValue>
+<StgValue><ssdm name="tmp_48"/></StgValue>
 </operation>
 </state>
 
@@ -2049,10 +2049,10 @@ entry:82 %tmp_12 = flog i32 @llvm.log.f32, i32 %x_assign_5
 
 <Node id="46" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:37 %x_assign_1 = fdiv i32 %amean, i32 %gmean
+entry:37 %x_assign_9 = fdiv i32 %amean, i32 %gmean
 
 ]]></Node>
-<StgValue><ssdm name="x_assign_1"/></StgValue>
+<StgValue><ssdm name="x_assign_9"/></StgValue>
 </operation>
 
 <operation id="153" st_id="19" stage="3" lat="5">
@@ -2064,10 +2064,10 @@ entry:37 %x_assign_1 = fdiv i32 %amean, i32 %gmean
 
 <Node id="64" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:55 %x_assign_2 = fdiv i32 %amean_1, i32 %gmean_1
+entry:55 %x_assign_s = fdiv i32 %amean_1, i32 %gmean_1
 
 ]]></Node>
-<StgValue><ssdm name="x_assign_2"/></StgValue>
+<StgValue><ssdm name="x_assign_s"/></StgValue>
 </operation>
 
 <operation id="154" st_id="19" stage="3" lat="5">
@@ -2094,10 +2094,10 @@ entry:71 %x_assign_3 = fdiv i32 %amean_2, i32 %gmean_2
 
 <Node id="91" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:82 %tmp_12 = flog i32 @llvm.log.f32, i32 %x_assign_5
+entry:82 %tmp_48 = flog i32 @llvm.log.f32, i32 %x_assign_4
 
 ]]></Node>
-<StgValue><ssdm name="tmp_12"/></StgValue>
+<StgValue><ssdm name="tmp_48"/></StgValue>
 </operation>
 </state>
 
@@ -2112,10 +2112,10 @@ entry:82 %tmp_12 = flog i32 @llvm.log.f32, i32 %x_assign_5
 
 <Node id="46" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:37 %x_assign_1 = fdiv i32 %amean, i32 %gmean
+entry:37 %x_assign_9 = fdiv i32 %amean, i32 %gmean
 
 ]]></Node>
-<StgValue><ssdm name="x_assign_1"/></StgValue>
+<StgValue><ssdm name="x_assign_9"/></StgValue>
 </operation>
 
 <operation id="157" st_id="20" stage="2" lat="5">
@@ -2127,10 +2127,10 @@ entry:37 %x_assign_1 = fdiv i32 %amean, i32 %gmean
 
 <Node id="64" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:55 %x_assign_2 = fdiv i32 %amean_1, i32 %gmean_1
+entry:55 %x_assign_s = fdiv i32 %amean_1, i32 %gmean_1
 
 ]]></Node>
-<StgValue><ssdm name="x_assign_2"/></StgValue>
+<StgValue><ssdm name="x_assign_s"/></StgValue>
 </operation>
 
 <operation id="158" st_id="20" stage="2" lat="5">
@@ -2157,7 +2157,7 @@ entry:71 %x_assign_3 = fdiv i32 %amean_2, i32 %gmean_2
 
 <Node id="92" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:83 %L_3 = fmul i32 %tmp_12, i32 500
+entry:83 %L_3 = fmul i32 %tmp_48, i32 500
 
 ]]></Node>
 <StgValue><ssdm name="L_3"/></StgValue>
@@ -2175,10 +2175,10 @@ entry:83 %L_3 = fmul i32 %tmp_12, i32 500
 
 <Node id="46" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:37 %x_assign_1 = fdiv i32 %amean, i32 %gmean
+entry:37 %x_assign_9 = fdiv i32 %amean, i32 %gmean
 
 ]]></Node>
-<StgValue><ssdm name="x_assign_1"/></StgValue>
+<StgValue><ssdm name="x_assign_9"/></StgValue>
 </operation>
 
 <operation id="161" st_id="21" stage="1" lat="5">
@@ -2190,10 +2190,10 @@ entry:37 %x_assign_1 = fdiv i32 %amean, i32 %gmean
 
 <Node id="64" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:55 %x_assign_2 = fdiv i32 %amean_1, i32 %gmean_1
+entry:55 %x_assign_s = fdiv i32 %amean_1, i32 %gmean_1
 
 ]]></Node>
-<StgValue><ssdm name="x_assign_2"/></StgValue>
+<StgValue><ssdm name="x_assign_s"/></StgValue>
 </operation>
 
 <operation id="162" st_id="21" stage="1" lat="5">
@@ -2220,7 +2220,7 @@ entry:71 %x_assign_3 = fdiv i32 %amean_2, i32 %gmean_2
 
 <Node id="92" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:83 %L_3 = fmul i32 %tmp_12, i32 500
+entry:83 %L_3 = fmul i32 %tmp_48, i32 500
 
 ]]></Node>
 <StgValue><ssdm name="L_3"/></StgValue>
@@ -2253,7 +2253,7 @@ entry:84 %conv43_3 = fadd i32 %L_3, i32 49.7169
 
 <Node id="47" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:38 %tmp = flog i32 @llvm.log.f32, i32 %x_assign_1
+entry:38 %tmp = flog i32 @llvm.log.f32, i32 %x_assign_9
 
 ]]></Node>
 <StgValue><ssdm name="tmp"/></StgValue>
@@ -2268,7 +2268,7 @@ entry:38 %tmp = flog i32 @llvm.log.f32, i32 %x_assign_1
 
 <Node id="65" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:56 %tmp_s = flog i32 @llvm.log.f32, i32 %x_assign_2
+entry:56 %tmp_s = flog i32 @llvm.log.f32, i32 %x_assign_s
 
 ]]></Node>
 <StgValue><ssdm name="tmp_s"/></StgValue>
@@ -2283,10 +2283,10 @@ entry:56 %tmp_s = flog i32 @llvm.log.f32, i32 %x_assign_2
 
 <Node id="81" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:72 %tmp_11 = flog i32 @llvm.log.f32, i32 %x_assign_3
+entry:72 %tmp_47 = flog i32 @llvm.log.f32, i32 %x_assign_3
 
 ]]></Node>
-<StgValue><ssdm name="tmp_11"/></StgValue>
+<StgValue><ssdm name="tmp_47"/></StgValue>
 </operation>
 
 <operation id="168" st_id="22" stage="1" lat="2">
@@ -2328,10 +2328,10 @@ entry:85 %mdl_costs_addr_3 = getelementptr i32 %mdl_costs, i64 0, i64 3
 
 <Node id="95" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-entry:86 %store_ln65 = store i32 %conv43_3, i2 %mdl_costs_addr_3
+entry:86 %store_ln64 = store i32 %conv43_3, i2 %mdl_costs_addr_3
 
 ]]></Node>
-<StgValue><ssdm name="store_ln65"/></StgValue>
+<StgValue><ssdm name="store_ln64"/></StgValue>
 </operation>
 </state>
 
@@ -2346,7 +2346,7 @@ entry:86 %store_ln65 = store i32 %conv43_3, i2 %mdl_costs_addr_3
 
 <Node id="47" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:38 %tmp = flog i32 @llvm.log.f32, i32 %x_assign_1
+entry:38 %tmp = flog i32 @llvm.log.f32, i32 %x_assign_9
 
 ]]></Node>
 <StgValue><ssdm name="tmp"/></StgValue>
@@ -2361,7 +2361,7 @@ entry:38 %tmp = flog i32 @llvm.log.f32, i32 %x_assign_1
 
 <Node id="65" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:56 %tmp_s = flog i32 @llvm.log.f32, i32 %x_assign_2
+entry:56 %tmp_s = flog i32 @llvm.log.f32, i32 %x_assign_s
 
 ]]></Node>
 <StgValue><ssdm name="tmp_s"/></StgValue>
@@ -2376,10 +2376,10 @@ entry:56 %tmp_s = flog i32 @llvm.log.f32, i32 %x_assign_2
 
 <Node id="81" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:72 %tmp_11 = flog i32 @llvm.log.f32, i32 %x_assign_3
+entry:72 %tmp_47 = flog i32 @llvm.log.f32, i32 %x_assign_3
 
 ]]></Node>
-<StgValue><ssdm name="tmp_11"/></StgValue>
+<StgValue><ssdm name="tmp_47"/></StgValue>
 </operation>
 </state>
 
@@ -2394,7 +2394,7 @@ entry:72 %tmp_11 = flog i32 @llvm.log.f32, i32 %x_assign_3
 
 <Node id="47" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:38 %tmp = flog i32 @llvm.log.f32, i32 %x_assign_1
+entry:38 %tmp = flog i32 @llvm.log.f32, i32 %x_assign_9
 
 ]]></Node>
 <StgValue><ssdm name="tmp"/></StgValue>
@@ -2409,7 +2409,7 @@ entry:38 %tmp = flog i32 @llvm.log.f32, i32 %x_assign_1
 
 <Node id="65" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:56 %tmp_s = flog i32 @llvm.log.f32, i32 %x_assign_2
+entry:56 %tmp_s = flog i32 @llvm.log.f32, i32 %x_assign_s
 
 ]]></Node>
 <StgValue><ssdm name="tmp_s"/></StgValue>
@@ -2424,10 +2424,10 @@ entry:56 %tmp_s = flog i32 @llvm.log.f32, i32 %x_assign_2
 
 <Node id="81" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:72 %tmp_11 = flog i32 @llvm.log.f32, i32 %x_assign_3
+entry:72 %tmp_47 = flog i32 @llvm.log.f32, i32 %x_assign_3
 
 ]]></Node>
-<StgValue><ssdm name="tmp_11"/></StgValue>
+<StgValue><ssdm name="tmp_47"/></StgValue>
 </operation>
 </state>
 
@@ -2472,7 +2472,7 @@ entry:57 %L_1 = fmul i32 %tmp_s, i32 1500
 
 <Node id="82" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:73 %L_2 = fmul i32 %tmp_11, i32 1000
+entry:73 %L_2 = fmul i32 %tmp_47, i32 1000
 
 ]]></Node>
 <StgValue><ssdm name="L_2"/></StgValue>
@@ -2550,7 +2550,7 @@ entry:58 %conv43_1 = fadd i32 %L_1, i32 24.8584
 
 <Node id="82" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:73 %L_2 = fmul i32 %tmp_11, i32 1000
+entry:73 %L_2 = fmul i32 %tmp_47, i32 1000
 
 ]]></Node>
 <StgValue><ssdm name="L_2"/></StgValue>
@@ -2598,10 +2598,10 @@ entry:41 %mdl_costs_addr = getelementptr i32 %mdl_costs, i64 0, i64 0
 
 <Node id="51" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-entry:42 %store_ln65 = store i32 %conv, i2 %mdl_costs_addr
+entry:42 %store_ln64 = store i32 %conv, i2 %mdl_costs_addr
 
 ]]></Node>
-<StgValue><ssdm name="store_ln65"/></StgValue>
+<StgValue><ssdm name="store_ln64"/></StgValue>
 </operation>
 
 <operation id="188" st_id="27" stage="1" lat="2">
@@ -2643,10 +2643,10 @@ entry:59 %mdl_costs_addr_1 = getelementptr i32 %mdl_costs, i64 0, i64 1
 
 <Node id="69" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-entry:60 %store_ln65 = store i32 %conv43_1, i2 %mdl_costs_addr_1
+entry:60 %store_ln64 = store i32 %conv43_1, i2 %mdl_costs_addr_1
 
 ]]></Node>
-<StgValue><ssdm name="store_ln65"/></StgValue>
+<StgValue><ssdm name="store_ln64"/></StgValue>
 </operation>
 
 <operation id="191" st_id="27" stage="1" lat="1">
@@ -2739,10 +2739,10 @@ entry:77 %mdl_costs_addr_2 = getelementptr i32 %mdl_costs, i64 0, i64 2
 
 <Node id="87" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-entry:78 %store_ln65 = store i32 %conv43_2, i2 %mdl_costs_addr_2
+entry:78 %store_ln64 = store i32 %conv43_2, i2 %mdl_costs_addr_2
 
 ]]></Node>
-<StgValue><ssdm name="store_ln65"/></StgValue>
+<StgValue><ssdm name="store_ln64"/></StgValue>
 </operation>
 </state>
 
@@ -2757,7 +2757,7 @@ entry:78 %store_ln65 = store i32 %conv43_2, i2 %mdl_costs_addr_2
 
 <Node id="96" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="0" op_6_bw="0" op_7_bw="0">
 <![CDATA[
-entry:87 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_29_1, i32 %mdl_costs, i32 %min_idx_loc
+entry:87 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_28_1, i32 %mdl_costs, i32 %min_idx_loc
 
 ]]></Node>
 <StgValue><ssdm name="call_ln0"/></StgValue>
@@ -2775,7 +2775,7 @@ entry:87 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_2
 
 <Node id="96" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="0" op_6_bw="0" op_7_bw="0">
 <![CDATA[
-entry:87 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_29_1, i32 %mdl_costs, i32 %min_idx_loc
+entry:87 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_28_1, i32 %mdl_costs, i32 %min_idx_loc
 
 ]]></Node>
 <StgValue><ssdm name="call_ln0"/></StgValue>
@@ -2793,7 +2793,7 @@ entry:87 %call_ln0 = call void @mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_2
 
 <Node id="16" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:7 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorEigvalsStrm, void @empty_7, i32 0, i32 0, void @empty_3, i32 0, i32 0, void @empty_3, void @empty_3, void @empty_3, i32 0, i32 0, i32 0, i32 0, void @empty_3, void @empty_3, i32 4294967295, i32 0, i32 0
+entry:7 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorCovarianceEigvalsStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -2823,18 +2823,18 @@ entry:88 %min_idx_loc_load = load i32 %min_idx_loc
 
 <Node id="98" bw="0" op_0_bw="32">
 <![CDATA[
-entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
+entry:89 %ret_ln67 = ret i32 %min_idx_loc_load
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln68"/></StgValue>
+<StgValue><ssdm name="ret_ln67"/></StgValue>
 </operation>
 </state>
 </state_list>
 
 
 <ports>
-<port id="233" name="vectorEigvalsStrm" dir="0" iftype="3">
-<core>NULL</core><StgValue><ssdm name="vectorEigvalsStrm"/></StgValue>
+<port id="233" name="vectorCovarianceEigvalsStrm" dir="0" iftype="3">
+<core>NULL</core><StgValue><ssdm name="vectorCovarianceEigvalsStrm"/></StgValue>
 </port>
 <port id="234" name="pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array" dir="0" iftype="1">
 <core>ROM</core><StgValue><ssdm name="pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array"/><MemPortTyVec>1 </MemPortTyVec>
@@ -2894,15 +2894,15 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="255" from="_ssdm_op_Wait" to="empty" fromId="254" toId="45">
 </dataflow>
-<dataflow id="257" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_48_1" to="call_ln0" fromId="256" toId="46">
+<dataflow id="257" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_47_1" to="call_ln0" fromId="256" toId="46">
 </dataflow>
-<dataflow id="258" from="vectorEigvalsStrm" to="call_ln0" fromId="233" toId="46">
+<dataflow id="258" from="vectorCovarianceEigvalsStrm" to="call_ln0" fromId="233" toId="46">
 </dataflow>
 <dataflow id="259" from="eigvals" to="call_ln0" fromId="40" toId="46">
 </dataflow>
-<dataflow id="260" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_48_1" to="call_ln0" fromId="256" toId="47">
+<dataflow id="260" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_47_1" to="call_ln0" fromId="256" toId="47">
 </dataflow>
-<dataflow id="261" from="vectorEigvalsStrm" to="call_ln0" fromId="233" toId="47">
+<dataflow id="261" from="vectorCovarianceEigvalsStrm" to="call_ln0" fromId="233" toId="47">
 </dataflow>
 <dataflow id="262" from="eigvals" to="call_ln0" fromId="40" toId="47">
 </dataflow>
@@ -2930,9 +2930,9 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="275" from="StgValue_264" to="noise_eigvals_0_addr_3" fromId="264" toId="53">
 </dataflow>
-<dataflow id="276" from="eigvals_load" to="store_ln58" fromId="52" toId="54">
+<dataflow id="276" from="eigvals_load" to="store_ln57" fromId="52" toId="54">
 </dataflow>
-<dataflow id="277" from="noise_eigvals_0_addr_3" to="store_ln58" fromId="53" toId="54">
+<dataflow id="277" from="noise_eigvals_0_addr_3" to="store_ln57" fromId="53" toId="54">
 </dataflow>
 <dataflow id="278" from="eigvals_addr_1" to="eigvals_load_1" fromId="50" toId="55">
 </dataflow>
@@ -2942,9 +2942,9 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="281" from="StgValue_241" to="noise_eigvals_0_addr" fromId="241" toId="56">
 </dataflow>
-<dataflow id="282" from="eigvals_load_1" to="store_ln58" fromId="55" toId="57">
+<dataflow id="282" from="eigvals_load_1" to="store_ln57" fromId="55" toId="57">
 </dataflow>
-<dataflow id="283" from="noise_eigvals_0_addr" to="store_ln58" fromId="56" toId="57">
+<dataflow id="283" from="noise_eigvals_0_addr" to="store_ln57" fromId="56" toId="57">
 </dataflow>
 <dataflow id="284" from="eigvals" to="eigvals_addr_2" fromId="40" toId="58">
 </dataflow>
@@ -2968,9 +2968,9 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="296" from="StgValue_264" to="noise_eigvals_1_addr_2" fromId="264" toId="62">
 </dataflow>
-<dataflow id="297" from="eigvals_load_1" to="store_ln58" fromId="55" toId="63">
+<dataflow id="297" from="eigvals_load_1" to="store_ln57" fromId="55" toId="63">
 </dataflow>
-<dataflow id="298" from="noise_eigvals_1_addr_2" to="store_ln58" fromId="62" toId="63">
+<dataflow id="298" from="noise_eigvals_1_addr_2" to="store_ln57" fromId="62" toId="63">
 </dataflow>
 <dataflow id="299" from="eigvals_addr_2" to="eigvals_load_2" fromId="58" toId="64">
 </dataflow>
@@ -2980,9 +2980,9 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="302" from="StgValue_286" to="noise_eigvals_0_addr_1" fromId="286" toId="65">
 </dataflow>
-<dataflow id="303" from="eigvals_load_2" to="store_ln58" fromId="64" toId="66">
+<dataflow id="303" from="eigvals_load_2" to="store_ln57" fromId="64" toId="66">
 </dataflow>
-<dataflow id="304" from="noise_eigvals_0_addr_1" to="store_ln58" fromId="65" toId="66">
+<dataflow id="304" from="noise_eigvals_0_addr_1" to="store_ln57" fromId="65" toId="66">
 </dataflow>
 <dataflow id="305" from="eigvals_addr_3" to="product" fromId="60" toId="67">
 </dataflow>
@@ -2992,9 +2992,9 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="308" from="StgValue_291" to="noise_eigvals_0_addr_2" fromId="291" toId="68">
 </dataflow>
-<dataflow id="309" from="product" to="store_ln58" fromId="67" toId="69">
+<dataflow id="309" from="product" to="store_ln57" fromId="67" toId="69">
 </dataflow>
-<dataflow id="310" from="noise_eigvals_0_addr_2" to="store_ln58" fromId="68" toId="69">
+<dataflow id="310" from="noise_eigvals_0_addr_2" to="store_ln57" fromId="68" toId="69">
 </dataflow>
 <dataflow id="311" from="noise_eigvals_1" to="noise_eigvals_1_addr" fromId="42" toId="70">
 </dataflow>
@@ -3002,9 +3002,9 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="313" from="StgValue_241" to="noise_eigvals_1_addr" fromId="241" toId="70">
 </dataflow>
-<dataflow id="314" from="eigvals_load_2" to="store_ln58" fromId="64" toId="71">
+<dataflow id="314" from="eigvals_load_2" to="store_ln57" fromId="64" toId="71">
 </dataflow>
-<dataflow id="315" from="noise_eigvals_1_addr" to="store_ln58" fromId="70" toId="71">
+<dataflow id="315" from="noise_eigvals_1_addr" to="store_ln57" fromId="70" toId="71">
 </dataflow>
 <dataflow id="316" from="noise_eigvals_1" to="noise_eigvals_1_addr_1" fromId="42" toId="72">
 </dataflow>
@@ -3012,9 +3012,9 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="318" from="StgValue_286" to="noise_eigvals_1_addr_1" fromId="286" toId="72">
 </dataflow>
-<dataflow id="319" from="product" to="store_ln58" fromId="67" toId="73">
+<dataflow id="319" from="product" to="store_ln57" fromId="67" toId="73">
 </dataflow>
-<dataflow id="320" from="noise_eigvals_1_addr_1" to="store_ln58" fromId="72" toId="73">
+<dataflow id="320" from="noise_eigvals_1_addr_1" to="store_ln57" fromId="72" toId="73">
 </dataflow>
 <dataflow id="321" from="noise_eigvals_2" to="noise_eigvals_2_addr_1" fromId="43" toId="74">
 </dataflow>
@@ -3022,9 +3022,9 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="323" from="StgValue_264" to="noise_eigvals_2_addr_1" fromId="264" toId="74">
 </dataflow>
-<dataflow id="324" from="eigvals_load_2" to="store_ln58" fromId="64" toId="75">
+<dataflow id="324" from="eigvals_load_2" to="store_ln57" fromId="64" toId="75">
 </dataflow>
-<dataflow id="325" from="noise_eigvals_2_addr_1" to="store_ln58" fromId="74" toId="75">
+<dataflow id="325" from="noise_eigvals_2_addr_1" to="store_ln57" fromId="74" toId="75">
 </dataflow>
 <dataflow id="326" from="noise_eigvals_2" to="noise_eigvals_2_addr" fromId="43" toId="76">
 </dataflow>
@@ -3032,9 +3032,9 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="328" from="StgValue_241" to="noise_eigvals_2_addr" fromId="241" toId="76">
 </dataflow>
-<dataflow id="329" from="product" to="store_ln58" fromId="67" toId="77">
+<dataflow id="329" from="product" to="store_ln57" fromId="67" toId="77">
 </dataflow>
-<dataflow id="330" from="noise_eigvals_2_addr" to="store_ln58" fromId="76" toId="77">
+<dataflow id="330" from="noise_eigvals_2_addr" to="store_ln57" fromId="76" toId="77">
 </dataflow>
 <dataflow id="332" from="pow_generic<float>" to="gmean_3" fromId="331" toId="78">
 </dataflow>
@@ -3056,19 +3056,19 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="342" from="pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" to="gmean_3" fromId="240" toId="78">
 </dataflow>
-<dataflow id="344" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_1" to="call_ln0" fromId="343" toId="79">
+<dataflow id="344" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_10_1" to="call_ln0" fromId="343" toId="79">
 </dataflow>
 <dataflow id="345" from="noise_eigvals_0" to="call_ln0" fromId="41" toId="79">
 </dataflow>
 <dataflow id="346" from="sum_loc" to="call_ln0" fromId="39" toId="79">
 </dataflow>
-<dataflow id="348" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_11" to="call_ln0" fromId="347" toId="80">
+<dataflow id="348" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_10_16" to="call_ln0" fromId="347" toId="80">
 </dataflow>
 <dataflow id="349" from="noise_eigvals_1" to="call_ln0" fromId="42" toId="80">
 </dataflow>
 <dataflow id="350" from="sum_2_loc" to="call_ln0" fromId="37" toId="80">
 </dataflow>
-<dataflow id="352" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_13" to="call_ln0" fromId="351" toId="81">
+<dataflow id="352" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_10_18" to="call_ln0" fromId="351" toId="81">
 </dataflow>
 <dataflow id="353" from="noise_eigvals_2" to="call_ln0" fromId="43" toId="81">
 </dataflow>
@@ -3094,19 +3094,19 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="364" from="pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" to="gmean_3" fromId="240" toId="82">
 </dataflow>
-<dataflow id="365" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_1" to="call_ln0" fromId="343" toId="83">
+<dataflow id="365" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_10_1" to="call_ln0" fromId="343" toId="83">
 </dataflow>
 <dataflow id="366" from="noise_eigvals_0" to="call_ln0" fromId="41" toId="83">
 </dataflow>
 <dataflow id="367" from="sum_loc" to="call_ln0" fromId="39" toId="83">
 </dataflow>
-<dataflow id="368" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_11" to="call_ln0" fromId="347" toId="84">
+<dataflow id="368" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_10_16" to="call_ln0" fromId="347" toId="84">
 </dataflow>
 <dataflow id="369" from="noise_eigvals_1" to="call_ln0" fromId="42" toId="84">
 </dataflow>
 <dataflow id="370" from="sum_2_loc" to="call_ln0" fromId="37" toId="84">
 </dataflow>
-<dataflow id="371" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_11_13" to="call_ln0" fromId="351" toId="85">
+<dataflow id="371" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_10_18" to="call_ln0" fromId="351" toId="85">
 </dataflow>
 <dataflow id="372" from="noise_eigvals_2" to="call_ln0" fromId="43" toId="85">
 </dataflow>
@@ -3132,19 +3132,19 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="383" from="pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" to="gmean_3" fromId="240" toId="86">
 </dataflow>
-<dataflow id="385" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_1" to="call_ln0" fromId="384" toId="87">
+<dataflow id="385" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_19_1" to="call_ln0" fromId="384" toId="87">
 </dataflow>
 <dataflow id="386" from="noise_eigvals_0" to="call_ln0" fromId="41" toId="87">
 </dataflow>
 <dataflow id="387" from="product_loc" to="call_ln0" fromId="38" toId="87">
 </dataflow>
-<dataflow id="389" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_12" to="call_ln0" fromId="388" toId="88">
+<dataflow id="389" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_19_17" to="call_ln0" fromId="388" toId="88">
 </dataflow>
 <dataflow id="390" from="noise_eigvals_1" to="call_ln0" fromId="42" toId="88">
 </dataflow>
 <dataflow id="391" from="product_2_loc" to="call_ln0" fromId="36" toId="88">
 </dataflow>
-<dataflow id="393" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_14" to="call_ln0" fromId="392" toId="89">
+<dataflow id="393" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_19_19" to="call_ln0" fromId="392" toId="89">
 </dataflow>
 <dataflow id="394" from="noise_eigvals_2" to="call_ln0" fromId="43" toId="89">
 </dataflow>
@@ -3170,19 +3170,19 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="405" from="pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" to="gmean_3" fromId="240" toId="90">
 </dataflow>
-<dataflow id="406" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_1" to="call_ln0" fromId="384" toId="91">
+<dataflow id="406" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_19_1" to="call_ln0" fromId="384" toId="91">
 </dataflow>
 <dataflow id="407" from="noise_eigvals_0" to="call_ln0" fromId="41" toId="91">
 </dataflow>
 <dataflow id="408" from="product_loc" to="call_ln0" fromId="38" toId="91">
 </dataflow>
-<dataflow id="409" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_12" to="call_ln0" fromId="388" toId="92">
+<dataflow id="409" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_19_17" to="call_ln0" fromId="388" toId="92">
 </dataflow>
 <dataflow id="410" from="noise_eigvals_1" to="call_ln0" fromId="42" toId="92">
 </dataflow>
 <dataflow id="411" from="product_2_loc" to="call_ln0" fromId="36" toId="92">
 </dataflow>
-<dataflow id="412" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_20_14" to="call_ln0" fromId="392" toId="93">
+<dataflow id="412" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_19_19" to="call_ln0" fromId="392" toId="93">
 </dataflow>
 <dataflow id="413" from="noise_eigvals_2" to="call_ln0" fromId="43" toId="93">
 </dataflow>
@@ -3468,9 +3468,9 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="559" from="pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" to="gmean_3" fromId="240" toId="113">
 </dataflow>
-<dataflow id="560" from="sum" to="x_assign_5" fromId="106" toId="114">
+<dataflow id="560" from="sum" to="x_assign_4" fromId="106" toId="114">
 </dataflow>
-<dataflow id="561" from="gmean_3" to="x_assign_5" fromId="113" toId="114">
+<dataflow id="561" from="gmean_3" to="x_assign_4" fromId="113" toId="114">
 </dataflow>
 <dataflow id="562" from="pow_generic<float>" to="gmean" fromId="331" toId="115">
 </dataflow>
@@ -3536,9 +3536,9 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="593" from="pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" to="gmean_2" fromId="240" toId="118">
 </dataflow>
-<dataflow id="594" from="sum" to="x_assign_5" fromId="106" toId="119">
+<dataflow id="594" from="sum" to="x_assign_4" fromId="106" toId="119">
 </dataflow>
-<dataflow id="595" from="gmean_3" to="x_assign_5" fromId="113" toId="119">
+<dataflow id="595" from="gmean_3" to="x_assign_4" fromId="113" toId="119">
 </dataflow>
 <dataflow id="596" from="pow_generic<float>" to="gmean" fromId="331" toId="120">
 </dataflow>
@@ -3604,9 +3604,9 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="627" from="pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" to="gmean_2" fromId="240" toId="123">
 </dataflow>
-<dataflow id="628" from="sum" to="x_assign_5" fromId="106" toId="124">
+<dataflow id="628" from="sum" to="x_assign_4" fromId="106" toId="124">
 </dataflow>
-<dataflow id="629" from="gmean_3" to="x_assign_5" fromId="113" toId="124">
+<dataflow id="629" from="gmean_3" to="x_assign_4" fromId="113" toId="124">
 </dataflow>
 <dataflow id="630" from="pow_generic<float>" to="gmean" fromId="331" toId="125">
 </dataflow>
@@ -3672,9 +3672,9 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="661" from="pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" to="gmean_2" fromId="240" toId="128">
 </dataflow>
-<dataflow id="662" from="sum" to="x_assign_5" fromId="106" toId="129">
+<dataflow id="662" from="sum" to="x_assign_4" fromId="106" toId="129">
 </dataflow>
-<dataflow id="663" from="gmean_3" to="x_assign_5" fromId="113" toId="129">
+<dataflow id="663" from="gmean_3" to="x_assign_4" fromId="113" toId="129">
 </dataflow>
 <dataflow id="664" from="sum_loc" to="sum_loc_load" fromId="39" toId="130">
 </dataflow>
@@ -3752,9 +3752,9 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="701" from="pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" to="gmean_2" fromId="240" toId="137">
 </dataflow>
-<dataflow id="702" from="sum" to="x_assign_5" fromId="106" toId="138">
+<dataflow id="702" from="sum" to="x_assign_4" fromId="106" toId="138">
 </dataflow>
-<dataflow id="703" from="gmean_3" to="x_assign_5" fromId="113" toId="138">
+<dataflow id="703" from="gmean_3" to="x_assign_4" fromId="113" toId="138">
 </dataflow>
 <dataflow id="704" from="sum_loc_load" to="amean" fromId="130" toId="139">
 </dataflow>
@@ -3780,9 +3780,9 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="715" from="pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" to="gmean" fromId="240" toId="140">
 </dataflow>
-<dataflow id="716" from="amean" to="x_assign_1" fromId="139" toId="141">
+<dataflow id="716" from="amean" to="x_assign_9" fromId="139" toId="141">
 </dataflow>
-<dataflow id="717" from="gmean" to="x_assign_1" fromId="140" toId="141">
+<dataflow id="717" from="gmean" to="x_assign_9" fromId="140" toId="141">
 </dataflow>
 <dataflow id="718" from="pow_generic<float>" to="gmean_1" fromId="331" toId="142">
 </dataflow>
@@ -3804,9 +3804,9 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="727" from="pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" to="gmean_1" fromId="240" toId="142">
 </dataflow>
-<dataflow id="728" from="amean_1" to="x_assign_2" fromId="133" toId="143">
+<dataflow id="728" from="amean_1" to="x_assign_s" fromId="133" toId="143">
 </dataflow>
-<dataflow id="729" from="gmean_1" to="x_assign_2" fromId="142" toId="143">
+<dataflow id="729" from="gmean_1" to="x_assign_s" fromId="142" toId="143">
 </dataflow>
 <dataflow id="730" from="sum_4_loc_load" to="amean_2" fromId="135" toId="144">
 </dataflow>
@@ -3836,71 +3836,71 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="743" from="gmean_2" to="x_assign_3" fromId="145" toId="146">
 </dataflow>
-<dataflow id="745" from="llvm.log.f32" to="tmp_12" fromId="744" toId="147">
+<dataflow id="745" from="llvm.log.f32" to="tmp_48" fromId="744" toId="147">
 </dataflow>
-<dataflow id="746" from="x_assign_5" to="tmp_12" fromId="138" toId="147">
+<dataflow id="746" from="x_assign_4" to="tmp_48" fromId="138" toId="147">
 </dataflow>
-<dataflow id="747" from="amean" to="x_assign_1" fromId="139" toId="148">
+<dataflow id="747" from="amean" to="x_assign_9" fromId="139" toId="148">
 </dataflow>
-<dataflow id="748" from="gmean" to="x_assign_1" fromId="140" toId="148">
+<dataflow id="748" from="gmean" to="x_assign_9" fromId="140" toId="148">
 </dataflow>
-<dataflow id="749" from="amean_1" to="x_assign_2" fromId="133" toId="149">
+<dataflow id="749" from="amean_1" to="x_assign_s" fromId="133" toId="149">
 </dataflow>
-<dataflow id="750" from="gmean_1" to="x_assign_2" fromId="142" toId="149">
+<dataflow id="750" from="gmean_1" to="x_assign_s" fromId="142" toId="149">
 </dataflow>
 <dataflow id="751" from="amean_2" to="x_assign_3" fromId="144" toId="150">
 </dataflow>
 <dataflow id="752" from="gmean_2" to="x_assign_3" fromId="145" toId="150">
 </dataflow>
-<dataflow id="753" from="llvm.log.f32" to="tmp_12" fromId="744" toId="151">
+<dataflow id="753" from="llvm.log.f32" to="tmp_48" fromId="744" toId="151">
 </dataflow>
-<dataflow id="754" from="x_assign_5" to="tmp_12" fromId="138" toId="151">
+<dataflow id="754" from="x_assign_4" to="tmp_48" fromId="138" toId="151">
 </dataflow>
-<dataflow id="755" from="amean" to="x_assign_1" fromId="139" toId="152">
+<dataflow id="755" from="amean" to="x_assign_9" fromId="139" toId="152">
 </dataflow>
-<dataflow id="756" from="gmean" to="x_assign_1" fromId="140" toId="152">
+<dataflow id="756" from="gmean" to="x_assign_9" fromId="140" toId="152">
 </dataflow>
-<dataflow id="757" from="amean_1" to="x_assign_2" fromId="133" toId="153">
+<dataflow id="757" from="amean_1" to="x_assign_s" fromId="133" toId="153">
 </dataflow>
-<dataflow id="758" from="gmean_1" to="x_assign_2" fromId="142" toId="153">
+<dataflow id="758" from="gmean_1" to="x_assign_s" fromId="142" toId="153">
 </dataflow>
 <dataflow id="759" from="amean_2" to="x_assign_3" fromId="144" toId="154">
 </dataflow>
 <dataflow id="760" from="gmean_2" to="x_assign_3" fromId="145" toId="154">
 </dataflow>
-<dataflow id="761" from="llvm.log.f32" to="tmp_12" fromId="744" toId="155">
+<dataflow id="761" from="llvm.log.f32" to="tmp_48" fromId="744" toId="155">
 </dataflow>
-<dataflow id="762" from="x_assign_5" to="tmp_12" fromId="138" toId="155">
+<dataflow id="762" from="x_assign_4" to="tmp_48" fromId="138" toId="155">
 </dataflow>
-<dataflow id="763" from="amean" to="x_assign_1" fromId="139" toId="156">
+<dataflow id="763" from="amean" to="x_assign_9" fromId="139" toId="156">
 </dataflow>
-<dataflow id="764" from="gmean" to="x_assign_1" fromId="140" toId="156">
+<dataflow id="764" from="gmean" to="x_assign_9" fromId="140" toId="156">
 </dataflow>
-<dataflow id="765" from="amean_1" to="x_assign_2" fromId="133" toId="157">
+<dataflow id="765" from="amean_1" to="x_assign_s" fromId="133" toId="157">
 </dataflow>
-<dataflow id="766" from="gmean_1" to="x_assign_2" fromId="142" toId="157">
+<dataflow id="766" from="gmean_1" to="x_assign_s" fromId="142" toId="157">
 </dataflow>
 <dataflow id="767" from="amean_2" to="x_assign_3" fromId="144" toId="158">
 </dataflow>
 <dataflow id="768" from="gmean_2" to="x_assign_3" fromId="145" toId="158">
 </dataflow>
-<dataflow id="769" from="tmp_12" to="L_3" fromId="155" toId="159">
+<dataflow id="769" from="tmp_48" to="L_3" fromId="155" toId="159">
 </dataflow>
 <dataflow id="771" from="StgValue_770" to="L_3" fromId="770" toId="159">
 </dataflow>
-<dataflow id="772" from="amean" to="x_assign_1" fromId="139" toId="160">
+<dataflow id="772" from="amean" to="x_assign_9" fromId="139" toId="160">
 </dataflow>
-<dataflow id="773" from="gmean" to="x_assign_1" fromId="140" toId="160">
+<dataflow id="773" from="gmean" to="x_assign_9" fromId="140" toId="160">
 </dataflow>
-<dataflow id="774" from="amean_1" to="x_assign_2" fromId="133" toId="161">
+<dataflow id="774" from="amean_1" to="x_assign_s" fromId="133" toId="161">
 </dataflow>
-<dataflow id="775" from="gmean_1" to="x_assign_2" fromId="142" toId="161">
+<dataflow id="775" from="gmean_1" to="x_assign_s" fromId="142" toId="161">
 </dataflow>
 <dataflow id="776" from="amean_2" to="x_assign_3" fromId="144" toId="162">
 </dataflow>
 <dataflow id="777" from="gmean_2" to="x_assign_3" fromId="145" toId="162">
 </dataflow>
-<dataflow id="778" from="tmp_12" to="L_3" fromId="155" toId="163">
+<dataflow id="778" from="tmp_48" to="L_3" fromId="155" toId="163">
 </dataflow>
 <dataflow id="779" from="StgValue_770" to="L_3" fromId="770" toId="163">
 </dataflow>
@@ -3910,15 +3910,15 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="783" from="llvm.log.f32" to="tmp" fromId="744" toId="165">
 </dataflow>
-<dataflow id="784" from="x_assign_1" to="tmp" fromId="160" toId="165">
+<dataflow id="784" from="x_assign_9" to="tmp" fromId="160" toId="165">
 </dataflow>
 <dataflow id="785" from="llvm.log.f32" to="tmp_s" fromId="744" toId="166">
 </dataflow>
-<dataflow id="786" from="x_assign_2" to="tmp_s" fromId="161" toId="166">
+<dataflow id="786" from="x_assign_s" to="tmp_s" fromId="161" toId="166">
 </dataflow>
-<dataflow id="787" from="llvm.log.f32" to="tmp_11" fromId="744" toId="167">
+<dataflow id="787" from="llvm.log.f32" to="tmp_47" fromId="744" toId="167">
 </dataflow>
-<dataflow id="788" from="x_assign_3" to="tmp_11" fromId="162" toId="167">
+<dataflow id="788" from="x_assign_3" to="tmp_47" fromId="162" toId="167">
 </dataflow>
 <dataflow id="789" from="L_3" to="conv43_3" fromId="163" toId="168">
 </dataflow>
@@ -3930,33 +3930,33 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="793" from="StgValue_291" to="mdl_costs_addr_3" fromId="291" toId="169">
 </dataflow>
-<dataflow id="794" from="conv43_3" to="store_ln65" fromId="168" toId="170">
+<dataflow id="794" from="conv43_3" to="store_ln64" fromId="168" toId="170">
 </dataflow>
-<dataflow id="795" from="mdl_costs_addr_3" to="store_ln65" fromId="169" toId="170">
+<dataflow id="795" from="mdl_costs_addr_3" to="store_ln64" fromId="169" toId="170">
 </dataflow>
 <dataflow id="796" from="llvm.log.f32" to="tmp" fromId="744" toId="171">
 </dataflow>
-<dataflow id="797" from="x_assign_1" to="tmp" fromId="160" toId="171">
+<dataflow id="797" from="x_assign_9" to="tmp" fromId="160" toId="171">
 </dataflow>
 <dataflow id="798" from="llvm.log.f32" to="tmp_s" fromId="744" toId="172">
 </dataflow>
-<dataflow id="799" from="x_assign_2" to="tmp_s" fromId="161" toId="172">
+<dataflow id="799" from="x_assign_s" to="tmp_s" fromId="161" toId="172">
 </dataflow>
-<dataflow id="800" from="llvm.log.f32" to="tmp_11" fromId="744" toId="173">
+<dataflow id="800" from="llvm.log.f32" to="tmp_47" fromId="744" toId="173">
 </dataflow>
-<dataflow id="801" from="x_assign_3" to="tmp_11" fromId="162" toId="173">
+<dataflow id="801" from="x_assign_3" to="tmp_47" fromId="162" toId="173">
 </dataflow>
 <dataflow id="802" from="llvm.log.f32" to="tmp" fromId="744" toId="174">
 </dataflow>
-<dataflow id="803" from="x_assign_1" to="tmp" fromId="160" toId="174">
+<dataflow id="803" from="x_assign_9" to="tmp" fromId="160" toId="174">
 </dataflow>
 <dataflow id="804" from="llvm.log.f32" to="tmp_s" fromId="744" toId="175">
 </dataflow>
-<dataflow id="805" from="x_assign_2" to="tmp_s" fromId="161" toId="175">
+<dataflow id="805" from="x_assign_s" to="tmp_s" fromId="161" toId="175">
 </dataflow>
-<dataflow id="806" from="llvm.log.f32" to="tmp_11" fromId="744" toId="176">
+<dataflow id="806" from="llvm.log.f32" to="tmp_47" fromId="744" toId="176">
 </dataflow>
-<dataflow id="807" from="x_assign_3" to="tmp_11" fromId="162" toId="176">
+<dataflow id="807" from="x_assign_3" to="tmp_47" fromId="162" toId="176">
 </dataflow>
 <dataflow id="808" from="tmp" to="L" fromId="174" toId="177">
 </dataflow>
@@ -3966,7 +3966,7 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="813" from="StgValue_812" to="L_1" fromId="812" toId="178">
 </dataflow>
-<dataflow id="814" from="tmp_11" to="L_2" fromId="176" toId="179">
+<dataflow id="814" from="tmp_47" to="L_2" fromId="176" toId="179">
 </dataflow>
 <dataflow id="816" from="StgValue_815" to="L_2" fromId="815" toId="179">
 </dataflow>
@@ -3986,7 +3986,7 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="826" from="StgValue_825" to="conv43_1" fromId="825" toId="183">
 </dataflow>
-<dataflow id="827" from="tmp_11" to="L_2" fromId="176" toId="184">
+<dataflow id="827" from="tmp_47" to="L_2" fromId="176" toId="184">
 </dataflow>
 <dataflow id="828" from="StgValue_815" to="L_2" fromId="815" toId="184">
 </dataflow>
@@ -4000,9 +4000,9 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="833" from="StgValue_264" to="mdl_costs_addr" fromId="264" toId="186">
 </dataflow>
-<dataflow id="834" from="conv" to="store_ln65" fromId="185" toId="187">
+<dataflow id="834" from="conv" to="store_ln64" fromId="185" toId="187">
 </dataflow>
-<dataflow id="835" from="mdl_costs_addr" to="store_ln65" fromId="186" toId="187">
+<dataflow id="835" from="mdl_costs_addr" to="store_ln64" fromId="186" toId="187">
 </dataflow>
 <dataflow id="836" from="L_1" to="conv43_1" fromId="182" toId="188">
 </dataflow>
@@ -4014,9 +4014,9 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="840" from="StgValue_241" to="mdl_costs_addr_1" fromId="241" toId="189">
 </dataflow>
-<dataflow id="841" from="conv43_1" to="store_ln65" fromId="188" toId="190">
+<dataflow id="841" from="conv43_1" to="store_ln64" fromId="188" toId="190">
 </dataflow>
-<dataflow id="842" from="mdl_costs_addr_1" to="store_ln65" fromId="189" toId="190">
+<dataflow id="842" from="mdl_costs_addr_1" to="store_ln64" fromId="189" toId="190">
 </dataflow>
 <dataflow id="843" from="L_2" to="conv32_2" fromId="184" toId="191">
 </dataflow>
@@ -4036,17 +4036,17 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="852" from="StgValue_286" to="mdl_costs_addr_2" fromId="286" toId="195">
 </dataflow>
-<dataflow id="853" from="conv43_2" to="store_ln65" fromId="194" toId="196">
+<dataflow id="853" from="conv43_2" to="store_ln64" fromId="194" toId="196">
 </dataflow>
-<dataflow id="854" from="mdl_costs_addr_2" to="store_ln65" fromId="195" toId="196">
+<dataflow id="854" from="mdl_costs_addr_2" to="store_ln64" fromId="195" toId="196">
 </dataflow>
-<dataflow id="856" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_29_1" to="call_ln0" fromId="855" toId="197">
+<dataflow id="856" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_28_1" to="call_ln0" fromId="855" toId="197">
 </dataflow>
 <dataflow id="857" from="mdl_costs" to="call_ln0" fromId="44" toId="197">
 </dataflow>
 <dataflow id="858" from="min_idx_loc" to="call_ln0" fromId="33" toId="197">
 </dataflow>
-<dataflow id="859" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_29_1" to="call_ln0" fromId="855" toId="198">
+<dataflow id="859" from="mdl<4, default_mdl_traits>_Pipeline_VITIS_LOOP_28_1" to="call_ln0" fromId="855" toId="198">
 </dataflow>
 <dataflow id="860" from="mdl_costs" to="call_ln0" fromId="44" toId="198">
 </dataflow>
@@ -4054,25 +4054,25 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="863" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="862" toId="199">
 </dataflow>
-<dataflow id="864" from="vectorEigvalsStrm" to="specinterface_ln0" fromId="233" toId="199">
+<dataflow id="864" from="vectorCovarianceEigvalsStrm" to="specinterface_ln0" fromId="233" toId="199">
 </dataflow>
-<dataflow id="866" from="empty_7" to="specinterface_ln0" fromId="865" toId="199">
+<dataflow id="866" from="empty_13" to="specinterface_ln0" fromId="865" toId="199">
 </dataflow>
 <dataflow id="868" from="StgValue_867" to="specinterface_ln0" fromId="867" toId="199">
 </dataflow>
 <dataflow id="869" from="StgValue_867" to="specinterface_ln0" fromId="867" toId="199">
 </dataflow>
-<dataflow id="871" from="empty_3" to="specinterface_ln0" fromId="870" toId="199">
+<dataflow id="871" from="empty_6" to="specinterface_ln0" fromId="870" toId="199">
 </dataflow>
 <dataflow id="872" from="StgValue_867" to="specinterface_ln0" fromId="867" toId="199">
 </dataflow>
 <dataflow id="873" from="StgValue_867" to="specinterface_ln0" fromId="867" toId="199">
 </dataflow>
-<dataflow id="874" from="empty_3" to="specinterface_ln0" fromId="870" toId="199">
+<dataflow id="874" from="empty_6" to="specinterface_ln0" fromId="870" toId="199">
 </dataflow>
-<dataflow id="875" from="empty_3" to="specinterface_ln0" fromId="870" toId="199">
+<dataflow id="875" from="empty_6" to="specinterface_ln0" fromId="870" toId="199">
 </dataflow>
-<dataflow id="876" from="empty_3" to="specinterface_ln0" fromId="870" toId="199">
+<dataflow id="876" from="empty_6" to="specinterface_ln0" fromId="870" toId="199">
 </dataflow>
 <dataflow id="877" from="StgValue_867" to="specinterface_ln0" fromId="867" toId="199">
 </dataflow>
@@ -4082,9 +4082,9 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="880" from="StgValue_867" to="specinterface_ln0" fromId="867" toId="199">
 </dataflow>
-<dataflow id="881" from="empty_3" to="specinterface_ln0" fromId="870" toId="199">
+<dataflow id="881" from="empty_6" to="specinterface_ln0" fromId="870" toId="199">
 </dataflow>
-<dataflow id="882" from="empty_3" to="specinterface_ln0" fromId="870" toId="199">
+<dataflow id="882" from="empty_6" to="specinterface_ln0" fromId="870" toId="199">
 </dataflow>
 <dataflow id="884" from="StgValue_883" to="specinterface_ln0" fromId="883" toId="199">
 </dataflow>
@@ -4094,7 +4094,7 @@ entry:89 %ret_ln68 = ret i32 %min_idx_loc_load
 </dataflow>
 <dataflow id="887" from="min_idx_loc" to="min_idx_loc_load" fromId="33" toId="200">
 </dataflow>
-<dataflow id="888" from="min_idx_loc_load" to="ret_ln68" fromId="200" toId="201">
+<dataflow id="888" from="min_idx_loc_load" to="ret_ln67" fromId="200" toId="201">
 </dataflow>
 </dataflows>
 

@@ -14,3 +14,22 @@
 12:05:49 INFO  : scheduling shutdown timer for 2 seconds ...
 12:05:51 INFO  : Terminating Vitis C++ Server
 12:05:51 INFO  : Vitis C++ Server terminated
+09:56:44 INFO  : updated workspace path: C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit
+09:56:55 INFO  : [INFO]: Initializing repositories
+09:56:55 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details.
+09:56:55 INFO  : Successfully created repository data at C:\Users\matt\AppData\Local\Temp\rigel_lopper_matt6383475885888781342
+09:56:55 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\Users\matt\AppData\Local\Temp\rigel_lopper_matt9727897797272212807 -r C:\Users\matt\AppData\Local\Temp\rigel_lopper_matt6383475885888781342\.repo.yaml
+09:56:56 INFO  : Embedded Template List generated successfully
+09:56:56 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\Users\matt\AppData\Local\Temp\rigel_lopper_matt11936863999674487772 -r C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\_ide\.wsdata\.repo.yaml
+09:56:57 INFO  : Embedded Template List generated successfully
+09:56:57 INFO  : cmd.exe, /C, empyro.bat repo -st  C:\Xilinx\2025.1\Vitis\data\embeddedsw
+09:57:05 INFO  : [INFO]: Initializing repositories
+09:57:05 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details.
+09:57:05 INFO  : Successfully created repository data at C:\Users\matt\AppData\Local\Temp\rigel_lopper_matt7327296664595004326
+09:57:05 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\Users\matt\AppData\Local\Temp\rigel_lopper_matt15493708060000498580 -r C:\Users\matt\AppData\Local\Temp\rigel_lopper_matt7327296664595004326\.repo.yaml
+09:57:08 INFO  : Embedded Template List generated successfully
+10:02:07 INFO  : connection terminated
+10:02:07 INFO  : connection terminated
+10:02:07 INFO  : scheduling shutdown timer for 2 seconds ...
+10:02:09 INFO  : Terminating Vitis C++ Server
+10:02:09 INFO  : Vitis C++ Server terminated

@@ -1,0 +1,158 @@
+
+
+================================================================
+== Vitis HLS Report for 'qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_s'
+================================================================
+* Date:           Wed Jul  9 10:59:24 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        top
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu48dr-ffvg1517-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  40.00 ns|  27.701 ns|    10.80 ns|
+    +--------+----------+-----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+-----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute)  |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max    | min | max |   Type  |
+    +---------+---------+----------+-----------+-----+-----+---------+
+    |      203|      438|  8.120 us|  17.520 us|  203|  438|       no|
+    +---------+---------+----------+-----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        +------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+---------+----------+-----------+-----+-----+---------+
+        |                                                                                    |                                                                          |  Latency (cycles) |  Latency (absolute)  |  Interval | Pipeline|
+        |                                      Instance                                      |                                  Module                                  |   min   |   max   |    min   |    max    | min | max |   Type  |
+        +------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+---------+----------+-----------+-----+-----+---------+
+        |grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26  |qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s  |      202|      437|  8.080 us|  17.480 us|  202|  437|       no|
+        +------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+---------+----------+-----------+-----+-----+---------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+------+--------+--------+-----+
+|       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
++-----------------+---------+------+--------+--------+-----+
+|DSP              |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       0|       2|    -|
+|FIFO             |        -|     -|       -|       -|    -|
+|Instance         |        0|    36|   10709|    6960|    0|
+|Memory           |        -|     -|       -|       -|    -|
+|Multiplexer      |        -|     -|       0|      59|    -|
+|Register         |        -|     -|       5|       -|    -|
++-----------------+---------+------+--------+--------+-----+
+|Total            |        0|    36|   10714|    7021|    0|
++-----------------+---------+------+--------+--------+-----+
+|Available        |     2160|  4272|  850560|  425280|   80|
++-----------------+---------+------+--------+--------+-----+
+|Utilization (%)  |        0|    ~0|       1|       1|    0|
++-----------------+---------+------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    +------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+----+-------+------+-----+
+    |                                      Instance                                      |                                  Module                                  | BRAM_18K| DSP|   FF  |  LUT | URAM|
+    +------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+----+-------+------+-----+
+    |grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26  |qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s  |        0|  36|  10709|  6960|    0|
+    +------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+----+-------+------+-----+
+    |Total                                                                               |                                                                          |        0|  36|  10709|  6960|    0|
+    +------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+----+-------+------+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +-----------------+----------+----+---+----+------------+------------+
+    |  Variable Name  | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +-----------------+----------+----+---+----+------------+------------+
+    |ap_block_state1  |        or|   0|  0|   2|           1|           1|
+    +-----------------+----------+----+---+----+------------+------------+
+    |Total            |          |   0|  0|   2|           1|           1|
+    +-----------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +--------------------+----+-----------+-----+-----------+
+    |        Name        | LUT| Input Size| Bits| Total Bits|
+    +--------------------+----+-----------+-----+-----------+
+    |ap_NS_fsm           |  14|          3|    1|          3|
+    |ap_done             |   9|          2|    1|          2|
+    |matrixQStrm1_write  |   9|          2|    1|          2|
+    |matrixRStrm_write   |   9|          2|    1|          2|
+    |matrixTinStrm_read  |   9|          2|    1|          2|
+    |real_start          |   9|          2|    1|          2|
+    +--------------------+----+-----------+-----+-----------+
+    |Total               |  59|         13|    6|         13|
+    +--------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-------------------------------------------------------------------------------------------------+---+----+-----+-----------+
+    |                                               Name                                              | FF| LUT| Bits| Const Bits|
+    +-------------------------------------------------------------------------------------------------+---+----+-----+-----------+
+    |ap_CS_fsm                                                                                        |  2|   0|    2|          0|
+    |ap_done_reg                                                                                      |  1|   0|    1|          0|
+    |grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26_ap_start_reg  |  1|   0|    1|          0|
+    |start_once_reg                                                                                   |  1|   0|    1|          0|
+    +-------------------------------------------------------------------------------------------------+---+----+-----+-----------+
+    |Total                                                                                            |  5|   0|    5|          0|
+    +-------------------------------------------------------------------------------------------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-----------------------------+-----+-----+------------+-------------------------------------------------------------------------+--------------+
+|          RTL Ports          | Dir | Bits|  Protocol  |                              Source Object                              |    C Type    |
++-----------------------------+-----+-----+------------+-------------------------------------------------------------------------+--------------+
+|ap_clk                       |   in|    1|  ap_ctrl_hs|  qrf<false,4,4,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<4>>|  return value|
+|ap_rst                       |   in|    1|  ap_ctrl_hs|  qrf<false,4,4,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<4>>|  return value|
+|ap_start                     |   in|    1|  ap_ctrl_hs|  qrf<false,4,4,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<4>>|  return value|
+|start_full_n                 |   in|    1|  ap_ctrl_hs|  qrf<false,4,4,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<4>>|  return value|
+|ap_done                      |  out|    1|  ap_ctrl_hs|  qrf<false,4,4,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<4>>|  return value|
+|ap_continue                  |   in|    1|  ap_ctrl_hs|  qrf<false,4,4,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<4>>|  return value|
+|ap_idle                      |  out|    1|  ap_ctrl_hs|  qrf<false,4,4,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<4>>|  return value|
+|ap_ready                     |  out|    1|  ap_ctrl_hs|  qrf<false,4,4,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<4>>|  return value|
+|start_out                    |  out|    1|  ap_ctrl_hs|  qrf<false,4,4,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<4>>|  return value|
+|start_write                  |  out|    1|  ap_ctrl_hs|  qrf<false,4,4,x_complex,x_complex<float>,my_qr_iteration_qrf_traits<4>>|  return value|
+|matrixTinStrm_dout           |   in|   64|     ap_fifo|                                                            matrixTinStrm|       pointer|
+|matrixTinStrm_empty_n        |   in|    1|     ap_fifo|                                                            matrixTinStrm|       pointer|
+|matrixTinStrm_read           |  out|    1|     ap_fifo|                                                            matrixTinStrm|       pointer|
+|matrixQStrm1_din             |  out|   64|     ap_fifo|                                                             matrixQStrm1|       pointer|
+|matrixQStrm1_num_data_valid  |   in|    5|     ap_fifo|                                                             matrixQStrm1|       pointer|
+|matrixQStrm1_fifo_cap        |   in|    5|     ap_fifo|                                                             matrixQStrm1|       pointer|
+|matrixQStrm1_full_n          |   in|    1|     ap_fifo|                                                             matrixQStrm1|       pointer|
+|matrixQStrm1_write           |  out|    1|     ap_fifo|                                                             matrixQStrm1|       pointer|
+|matrixRStrm_din              |  out|   64|     ap_fifo|                                                              matrixRStrm|       pointer|
+|matrixRStrm_num_data_valid   |   in|    5|     ap_fifo|                                                              matrixRStrm|       pointer|
+|matrixRStrm_fifo_cap         |   in|    5|     ap_fifo|                                                              matrixRStrm|       pointer|
+|matrixRStrm_full_n           |   in|    1|     ap_fifo|                                                              matrixRStrm|       pointer|
+|matrixRStrm_write            |  out|    1|     ap_fifo|                                                              matrixRStrm|       pointer|
++-----------------------------+-----+-----+------------+-------------------------------------------------------------------------+--------------+
+

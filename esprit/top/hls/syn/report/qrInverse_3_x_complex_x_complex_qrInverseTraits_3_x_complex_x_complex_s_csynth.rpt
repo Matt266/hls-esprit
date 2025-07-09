@@ -1,0 +1,156 @@
+
+
+================================================================
+== Vitis HLS Report for 'qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_s'
+================================================================
+* Date:           Wed Jul  9 11:00:13 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        top
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu48dr-ffvg1517-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  40.00 ns|  27.701 ns|    10.80 ns|
+    +--------+----------+-----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+----------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline |
+    |   min   |   max   |    min   |    max   | min | max |   Type   |
+    +---------+---------+----------+----------+-----+-----+----------+
+    |      154|      230|  6.160 us|  9.200 us|  155|  231|  dataflow|
+    +---------+---------+----------+----------+-----+-----+----------+
+
+    + Detail: 
+        * Instance: 
+        +--------------------------------------------------------------+-------------------------------------------------------------+---------+---------+----------+----------+-----+-----+---------+
+        |                                                              |                                                             |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+        |                           Instance                           |                            Module                           |   min   |   max   |    min   |    max   | min | max |   Type  |
+        +--------------------------------------------------------------+-------------------------------------------------------------+---------+---------+----------+----------+-----+-----+---------+
+        |qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0     |qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_s     |      154|      230|  6.160 us|  9.200 us|  154|  230|       no|
+        |backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0  |backSubstitute_3_x_complex_x_complex_backSubstituteTraits_s  |       65|      146|  2.600 us|  5.840 us|   65|  146|       no|
+        |matrixMultiply_2_U0                                           |matrixMultiply_2                                             |       74|       74|  2.960 us|  2.960 us|   74|   74|       no|
+        +--------------------------------------------------------------+-------------------------------------------------------------+---------+---------+----------+----------+-----+-----+---------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+------+--------+--------+-----+
+|       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
++-----------------+---------+------+--------+--------+-----+
+|DSP              |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       0|       4|    -|
+|FIFO             |        -|     -|     297|     201|    -|
+|Instance         |        0|    76|   15343|   12300|    0|
+|Memory           |        -|     -|       -|       -|    -|
+|Multiplexer      |        -|     -|       0|       9|    -|
+|Register         |        -|     -|       1|       -|    -|
++-----------------+---------+------+--------+--------+-----+
+|Total            |        0|    76|   15641|   12514|    0|
++-----------------+---------+------+--------+--------+-----+
+|Available        |     2160|  4272|  850560|  425280|   80|
++-----------------+---------+------+--------+--------+-----+
+|Utilization (%)  |        0|     1|       1|       2|    0|
++-----------------+---------+------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    +--------------------------------------------------------------+-------------------------------------------------------------+---------+----+-------+------+-----+
+    |                           Instance                           |                            Module                           | BRAM_18K| DSP|   FF  |  LUT | URAM|
+    +--------------------------------------------------------------+-------------------------------------------------------------+---------+----+-------+------+-----+
+    |backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0  |backSubstitute_3_x_complex_x_complex_backSubstituteTraits_s  |        0|  20|   2795|  2869|    0|
+    |matrixMultiply_2_U0                                           |matrixMultiply_2                                             |        0|  20|   1843|  2422|    0|
+    |qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0     |qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_s     |        0|  36|  10705|  7009|    0|
+    +--------------------------------------------------------------+-------------------------------------------------------------+---------+----+-------+------+-----+
+    |Total                                                         |                                                             |        0|  76|  15343| 12300|    0|
+    +--------------------------------------------------------------+-------------------------------------------------------------+---------+----+-------+------+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    +----------------------+---------+----+----+-----+------+-----+---------+
+    |         Name         | BRAM_18K| FF | LUT| URAM| Depth| Bits| Size:D*B|
+    +----------------------+---------+----+----+-----+------+-----+---------+
+    |matrixInverseRStrm_U  |        0|  99|   0|    -|    16|   64|     1024|
+    |matrixQStrm_U         |        0|  99|   0|    -|    16|   64|     1024|
+    |matrixRStrm_U         |        0|  99|   0|    -|    16|   64|     1024|
+    +----------------------+---------+----+----+-----+------+-----+---------+
+    |Total                 |        0| 297|   0|    0|    48|  192|     3072|
+    +----------------------+---------+----+----+-----+------+-----+---------+
+
+    * Expression: 
+    +------------------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |                              Variable Name                             | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +------------------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |ap_idle                                                                 |       and|   0|  0|   2|           1|           1|
+    |qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0_start_full_n  |       and|   0|  0|   2|           1|           1|
+    +------------------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |Total                                                                   |          |   0|  0|   4|           2|           2|
+    +------------------------------------------------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +------------+----+-----------+-----+-----------+
+    |    Name    | LUT| Input Size| Bits| Total Bits|
+    +------------+----+-----------+-----+-----------+
+    |real_start  |   9|          2|    1|          2|
+    +------------+----+-----------+-----+-----------+
+    |Total       |   9|          2|    1|          2|
+    +------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +----------------+---+----+-----+-----------+
+    |      Name      | FF| LUT| Bits| Const Bits|
+    +----------------+---+----+-----+-----------+
+    |start_once_reg  |  1|   0|    1|          0|
+    +----------------+---+----+-----+-----------+
+    |Total           |  1|   0|    1|          0|
+    +----------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++---------------------------------+-----+-----+------------+--------------------------------------------------------------------------+--------------+
+|            RTL Ports            | Dir | Bits|  Protocol  |                               Source Object                              |    C Type    |
++---------------------------------+-----+-----+------------+--------------------------------------------------------------------------+--------------+
+|ap_start                         |   in|    1|  ap_ctrl_hs|  qrInverse<3,x_complex,x_complex,qrInverseTraits<3,x_complex,x_complex >>|  return value|
+|start_full_n                     |   in|    1|  ap_ctrl_hs|  qrInverse<3,x_complex,x_complex,qrInverseTraits<3,x_complex,x_complex >>|  return value|
+|start_out                        |  out|    1|  ap_ctrl_hs|  qrInverse<3,x_complex,x_complex,qrInverseTraits<3,x_complex,x_complex >>|  return value|
+|start_write                      |  out|    1|  ap_ctrl_hs|  qrInverse<3,x_complex,x_complex,qrInverseTraits<3,x_complex,x_complex >>|  return value|
+|ap_clk                           |   in|    1|  ap_ctrl_hs|  qrInverse<3,x_complex,x_complex,qrInverseTraits<3,x_complex,x_complex >>|  return value|
+|ap_rst                           |   in|    1|  ap_ctrl_hs|  qrInverse<3,x_complex,x_complex,qrInverseTraits<3,x_complex,x_complex >>|  return value|
+|ap_done                          |  out|    1|  ap_ctrl_hs|  qrInverse<3,x_complex,x_complex,qrInverseTraits<3,x_complex,x_complex >>|  return value|
+|ap_ready                         |  out|    1|  ap_ctrl_hs|  qrInverse<3,x_complex,x_complex,qrInverseTraits<3,x_complex,x_complex >>|  return value|
+|ap_idle                          |  out|    1|  ap_ctrl_hs|  qrInverse<3,x_complex,x_complex,qrInverseTraits<3,x_complex,x_complex >>|  return value|
+|ap_continue                      |   in|    1|  ap_ctrl_hs|  qrInverse<3,x_complex,x_complex,qrInverseTraits<3,x_complex,x_complex >>|  return value|
+|matrixLeastSquaresAStrm_dout     |   in|   64|     ap_fifo|                                                   matrixLeastSquaresAStrm|       pointer|
+|matrixLeastSquaresAStrm_empty_n  |   in|    1|     ap_fifo|                                                   matrixLeastSquaresAStrm|       pointer|
+|matrixLeastSquaresAStrm_read     |  out|    1|     ap_fifo|                                                   matrixLeastSquaresAStrm|       pointer|
+|matrixInverseAStrm_din           |  out|   64|     ap_fifo|                                                        matrixInverseAStrm|       pointer|
+|matrixInverseAStrm_full_n        |   in|    1|     ap_fifo|                                                        matrixInverseAStrm|       pointer|
+|matrixInverseAStrm_write         |  out|    1|     ap_fifo|                                                        matrixInverseAStrm|       pointer|
++---------------------------------+-----+-----+------------+--------------------------------------------------------------------------+--------------+
+

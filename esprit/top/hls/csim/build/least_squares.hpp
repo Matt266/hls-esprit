@@ -57,7 +57,7 @@ void least_squares(hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<
     #pragma HLS DATAFLOW
 
     hls::stream<hls::x_complex<float>> matrixInverseAStrm;
-    #pragma HLS STREAM variable = matrixInverseAStrm depth = 16
+    #pragma HLS STREAM variable = matrixInverseAStrm depth = N*N
 
     int A_singular_unused;
 

@@ -48,9 +48,9 @@ void qr_single_iteration (hls::stream<hls::x_complex<float>> &matrixTinStrm, hls
     #pragma HLS DATAFLOW
 
     hls::stream<hls::x_complex<float>> matrixQStrm;
-    #pragma HLS STREAM variable = matrixQStrm depth = 16
+    #pragma HLS STREAM variable = matrixQStrm depth = N*N
     hls::stream<hls::x_complex<float>> matrixRStrm;
-    #pragma HLS STREAM variable = matrixRStrm depth = 16
+    #pragma HLS STREAM variable = matrixRStrm depth = N*N
 
     xf::solver::qrf
         <false, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_qrf_traits<N>>
@@ -73,9 +73,9 @@ template<int N, typename QR_ITERATION_TRAITS=default_qr_iteration_traits>
 void qr_iteration (hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm) {
     // values become 'NaN' after some iterations for float
     hls::stream<hls::x_complex<float>> matrixTinStrm;
-    #pragma HLS STREAM variable = matrixTinStrm depth = 16
+    #pragma HLS STREAM variable = matrixTinStrm depth = N*N
     hls::stream<hls::x_complex<float>> matrixToutStrm;
-    #pragma HLS STREAM variable = matrixToutStrm depth = 16
+    #pragma HLS STREAM variable = matrixToutStrm depth = N*N
 
 
     for(int r = 0; r < N; r++){
@@ -126,13 +126,13 @@ void qr_single_iteration(hls::stream<hls::x_complex<float>> &matrixTinStrm, hls:
     #pragma HLS DATAFLOW
 
     hls::stream<hls::x_complex<float>> matrixQStrm1;
-    #pragma HLS STREAM variable = matrixQStrm1 depth = 16
+    #pragma HLS STREAM variable = matrixQStrm1 depth = N*N
     hls::stream<hls::x_complex<float>> matrixQStrm2;
-    #pragma HLS STREAM variable = matrixQStrm2 depth = 16
+    #pragma HLS STREAM variable = matrixQStrm2 depth = N*N
     hls::stream<hls::x_complex<float>> matrixQStrm3;
-    #pragma HLS STREAM variable = matrixQStrm3 depth = 16
+    #pragma HLS STREAM variable = matrixQStrm3 depth = N*N
     hls::stream<hls::x_complex<float>> matrixRStrm;
-    #pragma HLS STREAM variable = matrixRStrm depth = 16
+    #pragma HLS STREAM variable = matrixRStrm depth = N*N
 
     xf::solver::qrf
         <false, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_qrf_traits<N>>
@@ -158,20 +158,20 @@ void qr_single_iteration(hls::stream<hls::x_complex<float>> &matrixTinStrm, hls:
  *
  * @param iters                 Number of QR Iterations
  * @param vectorEigvalsStrm     Stream of eigenvalues of A
- * @param vectorEigvecsStrm     Stream of eigenvectorss of A
+ * @param vectorEigvecsStrm     Stream of eigenvectors of A
  */
  
 template<int N, typename QR_ITERATION_TRAITS=default_qr_iteration_traits>
 void qr_iteration(hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm, hls::stream<hls::x_complex<float>> &matrixEigvecsStrm){
     // values become 'NaN' after some iterations for float
     hls::stream<hls::x_complex<float>> matrixTinStrm;
-    #pragma HLS STREAM variable = matrixTinStrm depth = 16
+    #pragma HLS STREAM variable = matrixTinStrm depth = N*N
     hls::stream<hls::x_complex<float>> matrixToutStrm;
-    #pragma HLS STREAM variable = matrixToutStrm depth = 16
+    #pragma HLS STREAM variable = matrixToutStrm depth = N*N
     hls::stream<hls::x_complex<float>> matrixUinStrm;
-    #pragma HLS STREAM variable = matrixUinStrm depth = 16
+    #pragma HLS STREAM variable = matrixUinStrm depth = N*N
     hls::stream<hls::x_complex<float>> matrixUoutStrm;
-    #pragma HLS STREAM variable = matrixUoutStrm depth = 16
+    #pragma HLS STREAM variable = matrixUoutStrm depth = N*N
 
     // Initialize Uin with identity matrix
     for(int r = 0; r < N; r++){

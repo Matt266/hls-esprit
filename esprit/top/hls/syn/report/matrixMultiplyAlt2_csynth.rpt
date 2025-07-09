@@ -1,0 +1,228 @@
+
+
+================================================================
+== Vitis HLS Report for 'matrixMultiplyAlt2'
+================================================================
+* Date:           Wed Jul  9 11:00:10 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        top
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu48dr-ffvg1517-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  40.00 ns|  21.072 ns|    10.80 ns|
+    +--------+----------+-----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
+    |   min   |   max   |    min   |    max   | min | max |                      Type                     |
+    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+    |       33|       33|  1.320 us|  1.320 us|   28|   28|  loop auto-rewind stp(delay=0 clock cycles(s))|
+    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +------------------------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                                    |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |              Loop Name             |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +------------------------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- a_col_loop_a_row_loop_b_col_loop  |       31|       31|         6|          1|          1|    27|       yes|
+        +------------------------------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+------+--------+--------+-----+
+|       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
++-----------------+---------+------+--------+--------+-----+
+|DSP              |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       0|     154|    -|
+|FIFO             |        -|     -|       -|       -|    -|
+|Instance         |        -|    20|    1220|    1316|    -|
+|Memory           |        0|     -|     128|      10|    0|
+|Multiplexer      |        -|     -|       0|     108|    -|
+|Register         |        -|     -|     256|      64|    -|
++-----------------+---------+------+--------+--------+-----+
+|Total            |        0|    20|    1604|    1652|    0|
++-----------------+---------+------+--------+--------+-----+
+|Available        |     2160|  4272|  850560|  425280|   80|
++-----------------+---------+------+--------+--------+-----+
+|Utilization (%)  |        0|    ~0|      ~0|      ~0|    0|
++-----------------+---------+------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+    |               Instance              |             Module             | BRAM_18K| DSP|  FF | LUT | URAM|
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+    |fadd_32ns_32ns_32_2_full_dsp_1_U753  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fadd_32ns_32ns_32_2_full_dsp_1_U754  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fadd_32ns_32ns_32_2_full_dsp_1_U755  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U756   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U757   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U758   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U759   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fsub_32ns_32ns_32_2_full_dsp_1_U752  |fsub_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+    |Total                                |                                |        0|  20| 1220| 1316|    0|
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    +---------------+----------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+    |     Memory    |                    Module                    | BRAM_18K| FF | LUT| URAM| Words| Bits| Banks| W*Bits*Banks|
+    +---------------+----------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+    |sum_mult_re_U  |matrixMultiplyAlt2_sum_mult_re_RAM_AUTO_1R1W  |        0|  64|   5|    0|     9|   32|     1|          288|
+    |sum_mult_im_U  |matrixMultiplyAlt2_sum_mult_re_RAM_AUTO_1R1W  |        0|  64|   5|    0|     9|   32|     1|          288|
+    +---------------+----------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+    |Total          |                                              |        0| 128|  10|    0|    18|   64|     2|          576|
+    +---------------+----------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +--------------------------+----------+----+---+----+------------+------------+
+    |       Variable Name      | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +--------------------------+----------+----+---+----+------------+------------+
+    |add_ln364_1_fu_281_p2     |         +|   0|  0|  12|           5|           1|
+    |add_ln364_fu_296_p2       |         +|   0|  0|   9|           2|           1|
+    |add_ln366_1_fu_446_p2     |         +|   0|  0|  12|           4|           1|
+    |add_ln366_fu_342_p2       |         +|   0|  0|   9|           2|           1|
+    |add_ln368_fu_440_p2       |         +|   0|  0|   9|           2|           1|
+    |add_ln383_fu_434_p2       |         +|   0|  0|  12|           4|           4|
+    |add_ln44_fu_422_p2        |         +|   0|  0|   7|           4|           4|
+    |empty_166_fu_406_p2       |         +|   0|  0|  12|           4|           4|
+    |empty_165_fu_400_p2       |         -|   0|  0|  12|           4|           4|
+    |sub_ln44_fu_382_p2        |         -|   0|  0|   7|           4|           4|
+    |and_ln364_fu_328_p2       |       and|   0|  0|   2|           1|           1|
+    |icmp_ln364_fu_275_p2      |      icmp|   0|  0|  12|           5|           4|
+    |icmp_ln366_fu_302_p2      |      icmp|   0|  0|  12|           4|           4|
+    |icmp_ln368_fu_322_p2      |      icmp|   0|  0|   9|           2|           2|
+    |empty_fu_348_p2           |        or|   0|  0|   2|           1|           1|
+    |c_mid2_fu_354_p3          |    select|   0|  0|   2|           1|           1|
+    |select_ln364_1_fu_334_p3  |    select|   0|  0|   2|           1|           2|
+    |select_ln364_fu_308_p3    |    select|   0|  0|   2|           1|           1|
+    |select_ln366_1_fu_452_p3  |    select|   0|  0|   4|           1|           1|
+    |select_ln366_fu_362_p3    |    select|   0|  0|   2|           1|           2|
+    |ap_enable_pp0             |       xor|   0|  0|   2|           1|           2|
+    |xor_ln364_fu_316_p2       |       xor|   0|  0|   2|           1|           2|
+    +--------------------------+----------+----+---+----+------------+------------+
+    |Total                     |          |   0|  0| 154|          55|          48|
+    +--------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +----------------------------------------+----+-----------+-----+-----------+
+    |                  Name                  | LUT| Input Size| Bits| Total Bits|
+    +----------------------------------------+----+-----------+-----+-----------+
+    |Col_fu_56                               |   9|          2|    2|          4|
+    |ap_done_int                             |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1                 |   9|          2|    1|          2|
+    |ap_sig_allocacmp_Col_load               |   9|          2|    2|          4|
+    |ap_sig_allocacmp_indvar_flatten12_load  |   9|          2|    5|         10|
+    |ap_sig_allocacmp_indvar_flatten_load    |   9|          2|    4|          8|
+    |ap_sig_allocacmp_k_load                 |   9|          2|    2|          4|
+    |ap_sig_allocacmp_r_load                 |   9|          2|    2|          4|
+    |indvar_flatten12_fu_72                  |   9|          2|    5|         10|
+    |indvar_flatten_fu_64                    |   9|          2|    4|          8|
+    |k_fu_68                                 |   9|          2|    2|          4|
+    |r_fu_60                                 |   9|          2|    2|          4|
+    +----------------------------------------+----+-----------+-----+-----------+
+    |Total                                   | 108|         24|   32|         64|
+    +----------------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +----------------------------------+----+----+-----+-----------+
+    |               Name               | FF | LUT| Bits| Const Bits|
+    +----------------------------------+----+----+-----+-----------+
+    |C_im_addr_reg_609                 |   4|   0|    4|          0|
+    |C_im_addr_reg_609_pp0_iter4_reg   |   4|   0|    4|          0|
+    |C_re_addr_reg_604                 |   4|   0|    4|          0|
+    |C_re_addr_reg_604_pp0_iter4_reg   |   4|   0|    4|          0|
+    |Col_fu_56                         |   2|   0|    2|          0|
+    |add_ln383_reg_555                 |   4|   0|    4|          0|
+    |ap_CS_fsm                         |   1|   0|    1|          0|
+    |ap_done_reg                       |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter2           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter3           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter4           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter5           |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter1_reg  |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter2_reg  |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter3_reg  |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter4_reg  |   1|   0|    1|          0|
+    |indvar_flatten12_fu_72            |   5|   0|    5|          0|
+    |indvar_flatten_fu_64              |   4|   0|    4|          0|
+    |k_fu_68                           |   2|   0|    2|          0|
+    |r_fu_60                           |   2|   0|    2|          0|
+    |select_ln364_1_reg_531            |   2|   0|    2|          0|
+    |this_im_reg_620                   |   4|   0|    4|          0|
+    |this_im_reg_620_pp0_iter4_reg     |   4|   0|    4|          0|
+    |this_re_reg_614                   |   4|   0|    4|          0|
+    |this_re_reg_614_pp0_iter4_reg     |   4|   0|    4|          0|
+    |tmp5_im_reg_631                   |  32|   0|   32|          0|
+    |tmp5_re_reg_626                   |  32|   0|   32|          0|
+    |add_ln383_reg_555                 |  64|  32|    4|          0|
+    |select_ln364_1_reg_531            |  64|  32|    2|          0|
+    +----------------------------------+----+----+-----+-----------+
+    |Total                             | 256|  64|  134|          0|
+    +----------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++---------------+-----+-----+------------+--------------------+--------------+
+|   RTL Ports   | Dir | Bits|  Protocol  |    Source Object   |    C Type    |
++---------------+-----+-----+------------+--------------------+--------------+
+|ap_clk         |   in|    1|  ap_ctrl_hs|  matrixMultiplyAlt2|  return value|
+|ap_rst         |   in|    1|  ap_ctrl_hs|  matrixMultiplyAlt2|  return value|
+|ap_start       |   in|    1|  ap_ctrl_hs|  matrixMultiplyAlt2|  return value|
+|ap_done        |  out|    1|  ap_ctrl_hs|  matrixMultiplyAlt2|  return value|
+|ap_idle        |  out|    1|  ap_ctrl_hs|  matrixMultiplyAlt2|  return value|
+|ap_ready       |  out|    1|  ap_ctrl_hs|  matrixMultiplyAlt2|  return value|
+|A_re_address0  |  out|    4|   ap_memory|                A_re|         array|
+|A_re_ce0       |  out|    1|   ap_memory|                A_re|         array|
+|A_re_q0        |   in|   32|   ap_memory|                A_re|         array|
+|A_im_address0  |  out|    4|   ap_memory|                A_im|         array|
+|A_im_ce0       |  out|    1|   ap_memory|                A_im|         array|
+|A_im_q0        |   in|   32|   ap_memory|                A_im|         array|
+|B_re_address0  |  out|    4|   ap_memory|                B_re|         array|
+|B_re_ce0       |  out|    1|   ap_memory|                B_re|         array|
+|B_re_q0        |   in|   32|   ap_memory|                B_re|         array|
+|B_im_address0  |  out|    4|   ap_memory|                B_im|         array|
+|B_im_ce0       |  out|    1|   ap_memory|                B_im|         array|
+|B_im_q0        |   in|   32|   ap_memory|                B_im|         array|
+|C_re_address0  |  out|    4|   ap_memory|                C_re|         array|
+|C_re_ce0       |  out|    1|   ap_memory|                C_re|         array|
+|C_re_we0       |  out|    1|   ap_memory|                C_re|         array|
+|C_re_d0        |  out|   32|   ap_memory|                C_re|         array|
+|C_im_address0  |  out|    4|   ap_memory|                C_im|         array|
+|C_im_ce0       |  out|    1|   ap_memory|                C_im|         array|
+|C_im_we0       |  out|    1|   ap_memory|                C_im|         array|
+|C_im_d0        |  out|   32|   ap_memory|                C_im|         array|
++---------------+-----+-----+------------+--------------------+--------------+
+

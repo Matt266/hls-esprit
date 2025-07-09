@@ -5,6 +5,8 @@
 #include "hls_x_complex.h"
 #include <hls_math.h>
 
+
+// ULA along y-axis assumed! -> +-90° DoAs
 template<int N>
 void retrieve_doas(float Delta, float f, float c, hls::stream<hls::x_complex<float>> &vectorPhasorsStrm, hls::stream<float> &vectorDoAsStrm){
     const float PI =  3.14159265359;

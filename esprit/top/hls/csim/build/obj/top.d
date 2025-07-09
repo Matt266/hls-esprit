@@ -19,7 +19,8 @@ obj/top.o: ../../../../top.cpp ../../../../top.hpp \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_special.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_ref.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_special.h \
-  ../../../../welford_covariance.hpp ../../../../qr_iteration.hpp \
+  ../../../../esprit.hpp ../../../../welford_covariance.hpp \
+  ../../../../qr_iteration.hpp \
   C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/matrix_multiply.hpp \
   C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp \
   C:/Xilinx/Vitis_HLS/2024.1/include/utils/x_hls_utils.h \
@@ -55,4 +56,5 @@ obj/top.o: ../../../../top.cpp ../../../../top.hpp \
   ../../../../least_squares.hpp \
   C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/qr_inverse.hpp \
   C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp \
-  ../../../../doa_retrieval.hpp ../../../../mdl.hpp
+  ../../../../doa_retrieval.hpp ../../../../mdl.hpp \
+  ../../../../esprit_utils.hpp

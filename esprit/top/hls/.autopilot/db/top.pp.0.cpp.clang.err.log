@@ -1,4 +1,5 @@
-In file included from top.cpp:3:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:7:
 ./welford_covariance.hpp:10:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=welford_covariance_XLX_SEP_ PragmaOptions=variable=X dim=0 type=complete_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS ARRAY_PARTITION variable=X dim=0 type=complete
         ^
@@ -26,7 +27,8 @@ In file included from top.cpp:3:
 ./welford_covariance.hpp:44:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=welford_covariance_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:6:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:38:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp:21:
@@ -39,7 +41,8 @@ C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\utils/x_hls_utils.h:225:9
 C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\utils/x_hls_utils.h:226:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=inline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=reg_XLX_SEP_ PragmaOptions=off_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS INLINE off
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:6:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:38:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp:24:
@@ -152,7 +155,8 @@ C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_hotbm_apfixed.h:4
 C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_hotbm_apfixed.h:428:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=sinf_or_cosf_XLX_SEP_ PragmaOptions=variable=neg_cos_table complete_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS array_partition variable=neg_cos_table complete
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:6:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:38:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp:24:
@@ -190,7 +194,8 @@ C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_cordic_apfixed.h:
 C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_cordic_apfixed.h:860:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=sinh_cosh_range_redux_cordic_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS UNROLL
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:6:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:38:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp:24:
@@ -453,7 +458,8 @@ C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_exp_apfixed.h:341
 C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_exp_apfixed.h:3416:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=exp10_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS unroll
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:6:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:38:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp:24:
@@ -476,7 +482,8 @@ C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_log_apfixed.h:106
 C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_log_apfixed.h:1346:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=log2_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS unroll
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:6:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:38:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp:24:
@@ -496,7 +503,8 @@ C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_sqrt_apfixed.h:36
 C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_sqrt_apfixed.h:414:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=recip_fixed_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS pipeline
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:6:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:38:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp:24:
@@ -516,7 +524,8 @@ C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_round_copysign_ap
 C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_round_copysign_apfixed.h:213:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=rint_fixed_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS pipeline
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:6:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:38:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp:24:
@@ -548,7 +557,8 @@ C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_pow_apfixed.h:434
 C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_pow_apfixed.h:448:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=rootn_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS unroll
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:6:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:38:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp:24:
@@ -571,7 +581,8 @@ C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_diff_apfixed.h:22
 C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_diff_apfixed.h:249:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=minmag_fixed_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS UNROLL
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:6:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:38:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp:24:
@@ -579,7 +590,8 @@ In file included from C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls
 C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_frexp_apfixed.h:46:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=frexp_XLX_SEP_ PragmaOptions=II=1_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS pipeline II=1
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:6:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:38:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp:24:
@@ -632,7 +644,8 @@ C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_isequal_isnotequa
 C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_isequal_isnotequal_apfixed.h:138:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=generic_isnotequal_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS pipeline
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:6:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:38:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp:24:
@@ -661,7 +674,8 @@ C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_all_any_apfixed.h
 C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_all_any_apfixed.h:92:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=generic_any_XLX_SEP_ PragmaOptions=II=1_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS pipeline II=1
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:6:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:38:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp:24:
@@ -678,7 +692,8 @@ C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_select_bitselect_
 C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_select_bitselect_apfixed.h:62:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=generic_bitselect_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS pipeline
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:6:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:38:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp:24:
@@ -686,7 +701,8 @@ In file included from C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls
 C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_erf_apfixed.h:490:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=erfc_XLX_SEP_ PragmaOptions=II=1_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE II=1
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:6:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:38:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp:24:
@@ -694,7 +710,8 @@ In file included from C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls
 C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_lgamma_apfixed.h:17:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=lgamma_generic_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS pipeline
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:6:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:38:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp:24:
@@ -702,7 +719,8 @@ In file included from C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls
 C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_tgamma_apfixed.h:18:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=tgamma_generic_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS pipeline
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:6:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:38:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp:24:
@@ -710,7 +728,8 @@ In file included from C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls
 C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_mad_apfixed.h:27:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=generic_mad_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS unroll
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:6:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:38:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/utils/x_matrix_utils.hpp:24:
@@ -718,7 +737,8 @@ In file included from C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls
 C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot/etc/hls_hypot_apfixed.h:170:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=hypot_fixed_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS unroll
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:6:
 C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:244:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=matrixMultiplyDefault_XLX_SEP_ PragmaOptions=II = MULTIPLIER_TRAITS::INNER_II_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE II = MULTIPLIER_TRAITS::INNER_II
@@ -786,7 +806,8 @@ C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_
 C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:675:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=matrixMultiply_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE
         ^
-In file included from top.cpp:4:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
 In file included from ./qr_iteration.hpp:7:
 C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:70:38: warning: unused parameter 'rows' [-Wunused-parameter]
 int qrf_require_extra_pass(const int rows, const int cols, T x) {
@@ -872,74 +893,76 @@ C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_
 C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:831:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qrf_alt_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE
         ^
-In file included from top.cpp:4:
-./qr_iteration.hpp:44:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dataflow_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_single_iteration_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
+./qr_iteration.hpp:48:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dataflow_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_single_iteration_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS DATAFLOW
         ^
-./qr_iteration.hpp:47:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_single_iteration_XLX_SEP_ PragmaOptions=variable = matrixQStrm depth = 16_XLX_SEP_ [-Wdump-hls-pragmas]
-#pragma HLS STREAM variable = matrixQStrm depth = 16
+./qr_iteration.hpp:51:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_single_iteration_XLX_SEP_ PragmaOptions=variable = matrixQStrm depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixQStrm depth = N*N
         ^
-./qr_iteration.hpp:49:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_single_iteration_XLX_SEP_ PragmaOptions=variable = matrixRStrm depth = 16_XLX_SEP_ [-Wdump-hls-pragmas]
-#pragma HLS STREAM variable = matrixRStrm depth = 16
+./qr_iteration.hpp:53:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_single_iteration_XLX_SEP_ PragmaOptions=variable = matrixRStrm depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixRStrm depth = N*N
         ^
-./qr_iteration.hpp:72:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=variable = matrixTinStrm depth = 16_XLX_SEP_ [-Wdump-hls-pragmas]
-#pragma HLS STREAM variable = matrixTinStrm depth = 16
+./qr_iteration.hpp:76:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=variable = matrixTinStrm depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixTinStrm depth = N*N
         ^
-./qr_iteration.hpp:74:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=variable = matrixToutStrm depth = 16_XLX_SEP_ [-Wdump-hls-pragmas]
-#pragma HLS STREAM variable = matrixToutStrm depth = 16
+./qr_iteration.hpp:78:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=variable = matrixToutStrm depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixToutStrm depth = N*N
         ^
-./qr_iteration.hpp:79:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+./qr_iteration.hpp:83:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE
         ^
-./qr_iteration.hpp:89:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+./qr_iteration.hpp:93:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE
         ^
-./qr_iteration.hpp:97:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+./qr_iteration.hpp:101:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE
         ^
-./qr_iteration.hpp:111:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=copy_matrxStrm_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+./qr_iteration.hpp:115:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=copy_matrxStrm_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE
         ^
-./qr_iteration.hpp:122:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dataflow_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_single_iteration_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+./qr_iteration.hpp:126:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dataflow_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_single_iteration_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS DATAFLOW
         ^
-./qr_iteration.hpp:125:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_single_iteration_XLX_SEP_ PragmaOptions=variable = matrixQStrm1 depth = 16_XLX_SEP_ [-Wdump-hls-pragmas]
-#pragma HLS STREAM variable = matrixQStrm1 depth = 16
+./qr_iteration.hpp:129:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_single_iteration_XLX_SEP_ PragmaOptions=variable = matrixQStrm1 depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixQStrm1 depth = N*N
         ^
-./qr_iteration.hpp:127:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_single_iteration_XLX_SEP_ PragmaOptions=variable = matrixQStrm2 depth = 16_XLX_SEP_ [-Wdump-hls-pragmas]
-#pragma HLS STREAM variable = matrixQStrm2 depth = 16
+./qr_iteration.hpp:131:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_single_iteration_XLX_SEP_ PragmaOptions=variable = matrixQStrm2 depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixQStrm2 depth = N*N
         ^
-./qr_iteration.hpp:129:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_single_iteration_XLX_SEP_ PragmaOptions=variable = matrixQStrm3 depth = 16_XLX_SEP_ [-Wdump-hls-pragmas]
-#pragma HLS STREAM variable = matrixQStrm3 depth = 16
+./qr_iteration.hpp:133:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_single_iteration_XLX_SEP_ PragmaOptions=variable = matrixQStrm3 depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixQStrm3 depth = N*N
         ^
-./qr_iteration.hpp:131:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_single_iteration_XLX_SEP_ PragmaOptions=variable = matrixRStrm depth = 16_XLX_SEP_ [-Wdump-hls-pragmas]
-#pragma HLS STREAM variable = matrixRStrm depth = 16
+./qr_iteration.hpp:135:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_single_iteration_XLX_SEP_ PragmaOptions=variable = matrixRStrm depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixRStrm depth = N*N
         ^
-./qr_iteration.hpp:164:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=variable = matrixTinStrm depth = 16_XLX_SEP_ [-Wdump-hls-pragmas]
-#pragma HLS STREAM variable = matrixTinStrm depth = 16
+./qr_iteration.hpp:168:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=variable = matrixTinStrm depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixTinStrm depth = N*N
         ^
-./qr_iteration.hpp:166:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=variable = matrixToutStrm depth = 16_XLX_SEP_ [-Wdump-hls-pragmas]
-#pragma HLS STREAM variable = matrixToutStrm depth = 16
+./qr_iteration.hpp:170:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=variable = matrixToutStrm depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixToutStrm depth = N*N
         ^
-./qr_iteration.hpp:168:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=variable = matrixUinStrm depth = 16_XLX_SEP_ [-Wdump-hls-pragmas]
-#pragma HLS STREAM variable = matrixUinStrm depth = 16
+./qr_iteration.hpp:172:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=variable = matrixUinStrm depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixUinStrm depth = N*N
         ^
-./qr_iteration.hpp:170:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=variable = matrixUoutStrm depth = 16_XLX_SEP_ [-Wdump-hls-pragmas]
-#pragma HLS STREAM variable = matrixUoutStrm depth = 16
+./qr_iteration.hpp:174:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=variable = matrixUoutStrm depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixUoutStrm depth = N*N
         ^
-./qr_iteration.hpp:175:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+./qr_iteration.hpp:179:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE
         ^
-./qr_iteration.hpp:186:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+./qr_iteration.hpp:190:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE
         ^
-./qr_iteration.hpp:196:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+./qr_iteration.hpp:200:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE
         ^
-./qr_iteration.hpp:205:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+./qr_iteration.hpp:209:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qr_iteration_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE
         ^
-In file included from top.cpp:5:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:9:
 In file included from ./least_squares.hpp:7:
 In file included from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qr_inverse.hpp:30:
 C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:234:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=backSubstituteBasic_XLX_SEP_ PragmaOptions=II = BackSubstituteTraits::INNER_II_XLX_SEP_ [-Wdump-hls-pragmas]
@@ -957,7 +980,8 @@ C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_
 C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:392:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=backSubstitute_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE
         ^
-In file included from top.cpp:5:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:9:
 In file included from ./least_squares.hpp:7:
 C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qr_inverse.hpp:105:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dataflow_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qrInverse_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS DATAFLOW
@@ -971,64 +995,123 @@ C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_
 C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qr_inverse.hpp:112:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=qrInverse_XLX_SEP_ PragmaOptions=variable = matrixInverseRStrm depth = 16_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS STREAM variable = matrixInverseRStrm depth = 16
         ^
-In file included from top.cpp:5:
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:9:
 ./least_squares.hpp:57:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dataflow_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=least_squares_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS DATAFLOW
         ^
-./least_squares.hpp:60:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=least_squares_XLX_SEP_ PragmaOptions=variable = matrixInverseAStrm depth = 16_XLX_SEP_ [-Wdump-hls-pragmas]
-#pragma HLS STREAM variable = matrixInverseAStrm depth = 16
+./least_squares.hpp:60:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=least_squares_XLX_SEP_ PragmaOptions=variable = matrixInverseAStrm depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixInverseAStrm depth = N*N
         ^
-In file included from top.cpp:6:
-./doa_retrieval.hpp:17:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=retrieve_doas_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:10:
+./doa_retrieval.hpp:19:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=retrieve_doas_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE
         ^
-./doa_retrieval.hpp:24:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=retrieve_doas_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+./doa_retrieval.hpp:26:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=retrieve_doas_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS UNROLL
         ^
-./doa_retrieval.hpp:30:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=retrieve_doas_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+./doa_retrieval.hpp:32:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=retrieve_doas_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE
         ^
-In file included from top.cpp:7:
-./mdl.hpp:12:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=arithmetic_mean_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:11:
+./mdl.hpp:11:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=arithmetic_mean_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE
         ^
-./mdl.hpp:21:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=geometric_mean_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+./mdl.hpp:20:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=geometric_mean_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE
         ^
-./mdl.hpp:30:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=minimum_index_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+./mdl.hpp:29:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=minimum_index_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE
         ^
-./mdl.hpp:49:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mdl_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+./mdl.hpp:48:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mdl_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE
         ^
-./mdl.hpp:55:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mdl_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+./mdl.hpp:54:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mdl_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS UNROLL
         ^
-./mdl.hpp:57:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mdl_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+./mdl.hpp:56:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=mdl_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS UNROLL
+        ^
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:12:
+./esprit_utils.hpp:12:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=diagonal_loading_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE
+        ^
+./esprit_utils.hpp:36:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=partition_least_squares_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE
+        ^
+./esprit_utils.hpp:43:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=partition_least_squares_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE
+        ^
+./esprit_utils.hpp:63:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=partition_least_squares_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE
+        ^
+./esprit_utils.hpp:73:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=clip_to_zero_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS PIPELINE
+        ^
+In file included from top.cpp:2:
+./esprit.hpp:23:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dataflow_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS DATAFLOW
+        ^
+./esprit.hpp:25:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixCovarianceStrm depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixCovarianceStrm depth = N*N
+        ^
+./esprit.hpp:27:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixCovarianceEigvecsStrm depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixCovarianceEigvecsStrm depth = N*N
+        ^
+./esprit.hpp:29:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = vectorCovarianceEigvalsStrm depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = vectorCovarianceEigvalsStrm depth = N*N
+        ^
+./esprit.hpp:31:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixTempLeastSquaresAStrm depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixTempLeastSquaresAStrm depth = N*N
+        ^
+./esprit.hpp:33:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixLeastSquaresBStrm depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixLeastSquaresBStrm depth = N*N
+        ^
+./esprit.hpp:35:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixLeastSquaresAStrm depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixLeastSquaresAStrm depth = N*N
+        ^
+./esprit.hpp:37:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixPsiStrm depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixPsiStrm depth = N*N
+        ^
+./esprit.hpp:39:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixTempPhiStrm depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixTempPhiStrm depth = N*N
+        ^
+./esprit.hpp:41:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=stream_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=esprit_XLX_SEP_ PragmaOptions=variable = matrixPhiStrm depth = N*N_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS STREAM variable = matrixPhiStrm depth = N*N
         ^
 directive:1:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=top_XLX_SEP_ PragmaContext=directive_XLX_SEP_ PragmaFunction=top_XLX_SEP_ PragmaOptions=name=top_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLSDIRECTIVE TOP name=top
         ^
-top.cpp:12:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=top_XLX_SEP_ PragmaOptions=mode=s_axilite port=return_XLX_SEP_ [-Wdump-hls-pragmas]
+top.cpp:8:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=top_XLX_SEP_ PragmaOptions=mode=s_axilite port=return_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS INTERFACE mode=s_axilite port=return
         ^
-top.cpp:13:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=top_XLX_SEP_ PragmaOptions=port=return mode=ap_ctrl_hs_XLX_SEP_ [-Wdump-hls-pragmas]
+top.cpp:9:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=top_XLX_SEP_ PragmaOptions=port=return mode=ap_ctrl_hs_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS INTERFACE port=return mode=ap_ctrl_hs
         ^
-top.cpp:16:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=disaggregate_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=top_XLX_SEP_ PragmaOptions=variable = args_XLX_SEP_ [-Wdump-hls-pragmas]
+top.cpp:12:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=disaggregate_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=top_XLX_SEP_ PragmaOptions=variable = args_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS disaggregate variable = args
         ^
-top.cpp:17:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=top_XLX_SEP_ PragmaOptions=s_axilite port = args->Delta_XLX_SEP_ [-Wdump-hls-pragmas]
+top.cpp:13:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=top_XLX_SEP_ PragmaOptions=s_axilite port = args->Delta_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS interface s_axilite port = args->Delta
         ^
-top.cpp:18:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=top_XLX_SEP_ PragmaOptions=s_axilite port = args->frequency_XLX_SEP_ [-Wdump-hls-pragmas]
+top.cpp:14:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=top_XLX_SEP_ PragmaOptions=s_axilite port = args->frequency_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS interface s_axilite port = args->frequency
         ^
-top.cpp:19:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=top_XLX_SEP_ PragmaOptions=s_axilite port = args->c_XLX_SEP_ [-Wdump-hls-pragmas]
+top.cpp:15:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=top_XLX_SEP_ PragmaOptions=s_axilite port = args->c_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS interface s_axilite port = args->c
         ^
-top.cpp:21:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dataflow_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=top_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+top.cpp:17:9: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=dataflow_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=top_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS DATAFLOW
         ^
-310 warnings generated.
+In file included from top.cpp:2:
+In file included from ./esprit.hpp:8:
+In file included from ./qr_iteration.hpp:7:
+C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:787:9: warning: '#pragma HLS loop_tripcount' can only be applied inside loop body [-Winvalid-hls-pragmas]
+#pragma HLS LOOP_TRIPCOUNT min = 1 max = RowsA / 2
+        ^
+C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:787:9: warning: '#pragma HLS loop_tripcount' can only be applied inside loop body [-Winvalid-hls-pragmas]
+C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:787:9: warning: '#pragma HLS loop_tripcount' can only be applied inside loop body [-Winvalid-hls-pragmas]
+328 warnings generated.

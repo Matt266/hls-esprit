@@ -1,0 +1,166 @@
+
+
+================================================================
+== Vitis HLS Report for 'qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1'
+================================================================
+* Date:           Wed Jul  9 10:59:17 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        top
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu48dr-ffvg1517-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  40.00 ns|  2.721 ns|    10.80 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
+    |   min   |   max   |    min   |    max   | min | max |                      Type                     |
+    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+    |        6|        6|  0.240 us|  0.240 us|    5|    5|  loop auto-rewind stp(delay=0 clock cycles(s))|
+    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +----------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |    Loop Name   |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +----------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- col_copy_q_i  |        4|        4|         2|          1|          1|     4|       yes|
+        +----------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+------+--------+--------+-----+
+|       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
++-----------------+---------+------+--------+--------+-----+
+|DSP              |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       0|      50|    -|
+|FIFO             |        -|     -|       -|       -|    -|
+|Instance         |        -|     -|       -|       -|    -|
+|Memory           |        -|     -|       -|       -|    -|
+|Multiplexer      |        -|     -|       0|      87|    -|
+|Register         |        -|     -|      10|       -|    -|
++-----------------+---------+------+--------+--------+-----+
+|Total            |        0|     0|      10|     137|    0|
++-----------------+---------+------+--------+--------+-----+
+|Available        |     2160|  4272|  850560|  425280|   80|
++-----------------+---------+------+--------+--------+-----+
+|Utilization (%)  |        0|     0|      ~0|      ~0|    0|
++-----------------+---------+------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    N/A
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +---------------------------+----------+----+---+----+------------+------------+
+    |       Variable Name       | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +---------------------------+----------+----+---+----+------------+------------+
+    |add_ln739_fu_209_p2        |         +|   0|  0|  10|           3|           1|
+    |add_ln748_fu_191_p2        |         +|   0|  0|  12|           4|           4|
+    |ap_block_pp0_stage0_11001  |       and|   0|  0|   2|           1|           1|
+    |ap_condition_102           |       and|   0|  0|   2|           1|           1|
+    |icmp_ln739_fu_181_p2       |      icmp|   0|  0|  12|           3|           4|
+    |icmp_ln745_fu_203_p2       |      icmp|   0|  0|  10|           3|           3|
+    |ap_enable_pp0              |       xor|   0|  0|   2|           1|           2|
+    +---------------------------+----------+----+---+----+------------+------------+
+    |Total                      |          |   0|  0|  50|          16|          16|
+    +---------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------------------+----+-----------+-----+-----------+
+    |           Name          | LUT| Input Size| Bits| Total Bits|
+    +-------------------------+----+-----------+-----+-----------+
+    |ap_done_int              |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1  |   9|          2|    1|          2|
+    |ap_sig_allocacmp_c_4     |   9|          2|    3|          6|
+    |c_fu_64                  |   9|          2|    3|          6|
+    |matrixTinStrm_blk_n      |   9|          2|    1|          2|
+    |q_i_im_address0_local    |  14|          3|    4|         12|
+    |q_i_re_address0_local    |  14|          3|    4|         12|
+    |q_i_re_d0_local          |  14|          3|   32|         96|
+    +-------------------------+----+-----------+-----+-----------+
+    |Total                    |  87|         19|   49|        138|
+    +-------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-------------------------+---+----+-----+-----------+
+    |           Name          | FF| LUT| Bits| Const Bits|
+    +-------------------------+---+----+-----+-----------+
+    |ap_CS_fsm                |  1|   0|    1|          0|
+    |ap_done_reg              |  1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1  |  1|   0|    1|          0|
+    |c_fu_64                  |  3|   0|    3|          0|
+    |zext_ln748_2_reg_254     |  4|   0|   64|         60|
+    +-------------------------+---+----+-----+-----------+
+    |Total                    | 10|   0|   70|         60|
+    +-------------------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-----------------------+-----+-----+------------+------------------------------------------------------------------------------------+--------------+
+|       RTL Ports       | Dir | Bits|  Protocol  |                                    Source Object                                   |    C Type    |
++-----------------------+-----+-----+------------+------------------------------------------------------------------------------------+--------------+
+|ap_clk                 |   in|    1|  ap_ctrl_hs|  qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.1|  return value|
+|ap_rst                 |   in|    1|  ap_ctrl_hs|  qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.1|  return value|
+|ap_start               |   in|    1|  ap_ctrl_hs|  qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.1|  return value|
+|ap_done                |  out|    1|  ap_ctrl_hs|  qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.1|  return value|
+|ap_idle                |  out|    1|  ap_ctrl_hs|  qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.1|  return value|
+|ap_ready               |  out|    1|  ap_ctrl_hs|  qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.1|  return value|
+|matrixTinStrm_dout     |   in|   64|     ap_fifo|                                                                       matrixTinStrm|       pointer|
+|matrixTinStrm_empty_n  |   in|    1|     ap_fifo|                                                                       matrixTinStrm|       pointer|
+|matrixTinStrm_read     |  out|    1|     ap_fifo|                                                                       matrixTinStrm|       pointer|
+|empty_38               |   in|    4|     ap_none|                                                                            empty_38|        scalar|
+|r_i_re_address0        |  out|    4|   ap_memory|                                                                              r_i_re|         array|
+|r_i_re_ce0             |  out|    1|   ap_memory|                                                                              r_i_re|         array|
+|r_i_re_we0             |  out|    1|   ap_memory|                                                                              r_i_re|         array|
+|r_i_re_d0              |  out|   32|   ap_memory|                                                                              r_i_re|         array|
+|r_i_im_address0        |  out|    4|   ap_memory|                                                                              r_i_im|         array|
+|r_i_im_ce0             |  out|    1|   ap_memory|                                                                              r_i_im|         array|
+|r_i_im_we0             |  out|    1|   ap_memory|                                                                              r_i_im|         array|
+|r_i_im_d0              |  out|   32|   ap_memory|                                                                              r_i_im|         array|
+|q_i_re_address0        |  out|    4|   ap_memory|                                                                              q_i_re|         array|
+|q_i_re_ce0             |  out|    1|   ap_memory|                                                                              q_i_re|         array|
+|q_i_re_we0             |  out|    1|   ap_memory|                                                                              q_i_re|         array|
+|q_i_re_d0              |  out|   32|   ap_memory|                                                                              q_i_re|         array|
+|q_i_im_address0        |  out|    4|   ap_memory|                                                                              q_i_im|         array|
+|q_i_im_ce0             |  out|    1|   ap_memory|                                                                              q_i_im|         array|
+|q_i_im_we0             |  out|    1|   ap_memory|                                                                              q_i_im|         array|
+|q_i_im_d0              |  out|   32|   ap_memory|                                                                              q_i_im|         array|
+|r                      |   in|    2|     ap_none|                                                                                   r|        scalar|
+|empty                  |   in|    4|     ap_none|                                                                               empty|        scalar|
++-----------------------+-----+-----+------------+------------------------------------------------------------------------------------+--------------+
+

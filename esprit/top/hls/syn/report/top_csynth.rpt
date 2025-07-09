@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'top'
 ================================================================
-* Date:           Tue Jul  8 14:29:01 2025
+* Date:           Wed Jul  9 11:01:03 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -25,22 +25,23 @@
 
 + Latency: 
     * Summary: 
-    +---------+---------+----------+----------+-----+-----+----------+
-    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline |
-    |   min   |   max   |    min   |    max   | min | max |   Type   |
-    +---------+---------+----------+----------+-----+-----+----------+
-    |       56|       56|  2.240 us|  2.240 us|   57|   57|  dataflow|
-    +---------+---------+----------+----------+-----+-----+----------+
+    +---------+---------+----------+----------+-------+-------+----------+
+    |  Latency (cycles) |  Latency (absolute) |    Interval   | Pipeline |
+    |   min   |   max   |    min   |    max   |  min  |  max  |   Type   |
+    +---------+---------+----------+----------+-------+-------+----------+
+    |    40564|    82864|  1.623 ms|  3.315 ms|  40562|  82862|  dataflow|
+    +---------+---------+----------+----------+-------+-------+----------+
 
     + Detail: 
         * Instance: 
-        +----------------------------------------+-------------------------------------+---------+---------+----------+----------+-----+-----+---------+
-        |                                        |                                     |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
-        |                Instance                |                Module               |   min   |   max   |    min   |    max   | min | max |   Type  |
-        +----------------------------------------+-------------------------------------+---------+---------+----------+----------+-----+-----+---------+
-        |mdl_4_default_mdl_traits_U0             |mdl_4_default_mdl_traits_s           |       56|       56|  2.240 us|  2.240 us|   56|   56|       no|
-        |Block_entry_split_split_split_proc1_U0  |Block_entry_split_split_split_proc1  |        0|        0|      0 ns|      0 ns|    0|    0|       no|
-        +----------------------------------------+-------------------------------------+---------+---------+----------+----------+-----+-----+---------+
+        +-----------------------------------------+--------------------------------------+---------+---------+----------+----------+-------+-------+----------+
+        |                                         |                                      |  Latency (cycles) |  Latency (absolute) |    Interval   | Pipeline |
+        |                 Instance                |                Module                |   min   |   max   |    min   |    max   |  min  |  max  |   Type   |
+        +-----------------------------------------+--------------------------------------+---------+---------+----------+----------+-------+-------+----------+
+        |Block_entry_split_proc_U0                |Block_entry_split_proc                |        0|        0|      0 ns|      0 ns|      0|      0|        no|
+        |esprit_4_U0                              |esprit_4_s                            |    40563|    82863|  1.623 ms|  3.315 ms|  40562|  82862|  dataflow|
+        |Block_entry_split_split_split_proc10_U0  |Block_entry_split_split_split_proc10  |        0|        0|      0 ns|      0 ns|      0|      0|        no|
+        +-----------------------------------------+--------------------------------------+---------+---------+----------+----------+-------+-------+----------+
 
         * Loop: 
         N/A
@@ -55,31 +56,32 @@
 |       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
 +-----------------+---------+------+--------+--------+-----+
 |DSP              |        -|     -|       -|       -|    -|
-|Expression       |        -|     -|       0|       4|    -|
-|FIFO             |        -|     -|      99|      67|    -|
-|Instance         |       21|   108|    5954|   17076|    0|
+|Expression       |        -|     -|       0|      20|    -|
+|FIFO             |        -|     -|     396|     268|    -|
+|Instance         |       37|   560|   73487|   91693|    0|
 |Memory           |        -|     -|       -|       -|    -|
-|Multiplexer      |        -|     -|       -|       -|    -|
-|Register         |        -|     -|       -|       -|    -|
+|Multiplexer      |        -|     -|       0|      27|    -|
+|Register         |        -|     -|       3|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |       21|   108|    6053|   17147|    0|
+|Total            |       37|   560|   73886|   92008|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
-|Utilization (%)  |       ~0|     2|      ~0|       4|    0|
+|Utilization (%)  |        1|    13|       8|      21|    0|
 +-----------------+---------+------+--------+--------+-----+
 
 + Detail: 
     * Instance: 
-    +----------------------------------------+-------------------------------------+---------+-----+------+-------+-----+
-    |                Instance                |                Module               | BRAM_18K| DSP |  FF  |  LUT  | URAM|
-    +----------------------------------------+-------------------------------------+---------+-----+------+-------+-----+
-    |Block_entry_split_split_split_proc1_U0  |Block_entry_split_split_split_proc1  |        0|    0|     2|     20|    0|
-    |control_s_axi_U                         |control_s_axi                        |        0|    0|   150|    232|    0|
-    |mdl_4_default_mdl_traits_U0             |mdl_4_default_mdl_traits_s           |       21|  108|  5802|  16824|    0|
-    +----------------------------------------+-------------------------------------+---------+-----+------+-------+-----+
-    |Total                                   |                                     |       21|  108|  5954|  17076|    0|
-    +----------------------------------------+-------------------------------------+---------+-----+------+-------+-----+
+    +-----------------------------------------+--------------------------------------+---------+-----+-------+-------+-----+
+    |                 Instance                |                Module                | BRAM_18K| DSP |   FF  |  LUT  | URAM|
+    +-----------------------------------------+--------------------------------------+---------+-----+-------+-------+-----+
+    |Block_entry_split_proc_U0                |Block_entry_split_proc                |        0|    0|     98|     38|    0|
+    |Block_entry_split_split_split_proc10_U0  |Block_entry_split_split_split_proc10  |        0|    0|      2|     20|    0|
+    |control_s_axi_U                          |control_s_axi                         |        0|    0|    150|    232|    0|
+    |esprit_4_U0                              |esprit_4_s                            |       37|  560|  73237|  91403|    0|
+    +-----------------------------------------+--------------------------------------+---------+-----+-------+-------+-----+
+    |Total                                    |                                      |       37|  560|  73487|  91693|    0|
+    +-----------------------------------------+--------------------------------------+---------+-----+-------+-------+-----+
 
     * DSP: 
     N/A
@@ -88,29 +90,56 @@
     N/A
 
     * FIFO: 
-    +-----------------+---------+----+----+-----+------+-----+---------+
-    |       Name      | BRAM_18K| FF | LUT| URAM| Depth| Bits| Size:D*B|
-    +-----------------+---------+----+----+-----+------+-----+---------+
-    |numberSources_U  |        0|  99|   0|    -|     2|   32|       64|
-    +-----------------+---------+----+----+-----+------+-----+---------+
-    |Total            |        0|  99|   0|    0|     2|   32|       64|
-    +-----------------+---------+----+----+-----+------+-----+---------+
+    +-----------------------------------+---------+----+----+-----+------+-----+---------+
+    |                Name               | BRAM_18K| FF | LUT| URAM| Depth| Bits| Size:D*B|
+    +-----------------------------------+---------+----+----+-----+------+-----+---------+
+    |internal_args_Delta_channel_U      |        0|  99|   0|    -|     2|   32|       64|
+    |internal_args_c_channel_U          |        0|  99|   0|    -|     2|   32|       64|
+    |internal_args_frequency_channel_U  |        0|  99|   0|    -|     2|   32|       64|
+    |numberSources_U                    |        0|  99|   0|    -|     2|   32|       64|
+    +-----------------------------------+---------+----+----+-----+------+-----+---------+
+    |Total                              |        0| 396|   0|    0|     8|  128|      256|
+    +-----------------------------------+---------+----+----+-----+------+-----+---------+
 
     * Expression: 
-    +--------------+----------+----+---+----+------------+------------+
-    | Variable Name| Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
-    +--------------+----------+----+---+----+------------+------------+
-    |ap_idle       |       and|   0|  0|   2|           1|           1|
-    |ap_rst_int    |        or|   0|  0|   2|           1|           1|
-    +--------------+----------+----+---+----+------------+------------+
-    |Total         |          |   0|  0|   4|           2|           2|
-    +--------------+----------+----+---+----+------------+------------+
+    +-------------------------------------------------------+----------+----+---+----+------------+------------+
+    |                     Variable Name                     | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +-------------------------------------------------------+----------+----+---+----+------------+------------+
+    |Block_entry_split_proc_U0_ap_continue                  |       and|   0|  0|   2|           1|           1|
+    |ap_channel_done_internal_args_Delta_channel            |       and|   0|  0|   2|           1|           1|
+    |ap_channel_done_internal_args_c_channel                |       and|   0|  0|   2|           1|           1|
+    |ap_channel_done_internal_args_frequency_channel        |       and|   0|  0|   2|           1|           1|
+    |ap_idle                                                |       and|   0|  0|   2|           1|           1|
+    |esprit_4_U0_ap_start                                   |       and|   0|  0|   2|           1|           1|
+    |ap_rst_int                                             |        or|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_internal_args_Delta_channel      |        or|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_internal_args_c_channel          |        or|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_internal_args_frequency_channel  |        or|   0|  0|   2|           1|           1|
+    +-------------------------------------------------------+----------+----+---+----+------------+------------+
+    |Total                                                  |          |   0|  0|  20|          10|          10|
+    +-------------------------------------------------------+----------+----+---+----+------------+------------+
 
     * Multiplexer: 
-    N/A
+    +-----------------------------------------------------------+----+-----------+-----+-----------+
+    |                            Name                           | LUT| Input Size| Bits| Total Bits|
+    +-----------------------------------------------------------+----+-----------+-----+-----------+
+    |ap_sync_reg_channel_write_internal_args_Delta_channel      |   9|          2|    1|          2|
+    |ap_sync_reg_channel_write_internal_args_c_channel          |   9|          2|    1|          2|
+    |ap_sync_reg_channel_write_internal_args_frequency_channel  |   9|          2|    1|          2|
+    +-----------------------------------------------------------+----+-----------+-----+-----------+
+    |Total                                                      |  27|          6|    3|          6|
+    +-----------------------------------------------------------+----+-----------+-----+-----------+
 
     * Register: 
-    N/A
+    +-----------------------------------------------------------+---+----+-----+-----------+
+    |                            Name                           | FF| LUT| Bits| Const Bits|
+    +-----------------------------------------------------------+---+----+-----+-----------+
+    |ap_sync_reg_channel_write_internal_args_Delta_channel      |  1|   0|    1|          0|
+    |ap_sync_reg_channel_write_internal_args_c_channel          |  1|   0|    1|          0|
+    |ap_sync_reg_channel_write_internal_args_frequency_channel  |  1|   0|    1|          0|
+    +-----------------------------------------------------------+---+----+-----+-----------+
+    |Total                                                      |  3|   0|    3|          0|
+    +-----------------------------------------------------------+---+----+-----+-----------+
 
 
 
@@ -118,34 +147,37 @@
 == Interface
 ================================================================
 * Summary: 
-+---------------------------+-----+-----+------------+-------------------+--------------+
-|         RTL Ports         | Dir | Bits|  Protocol  |   Source Object   |    C Type    |
-+---------------------------+-----+-----+------------+-------------------+--------------+
-|s_axi_control_AWVALID      |   in|    1|       s_axi|            control|       pointer|
-|s_axi_control_AWREADY      |  out|    1|       s_axi|            control|       pointer|
-|s_axi_control_AWADDR       |   in|    6|       s_axi|            control|       pointer|
-|s_axi_control_WVALID       |   in|    1|       s_axi|            control|       pointer|
-|s_axi_control_WREADY       |  out|    1|       s_axi|            control|       pointer|
-|s_axi_control_WDATA        |   in|   32|       s_axi|            control|       pointer|
-|s_axi_control_WSTRB        |   in|    4|       s_axi|            control|       pointer|
-|s_axi_control_ARVALID      |   in|    1|       s_axi|            control|       pointer|
-|s_axi_control_ARREADY      |  out|    1|       s_axi|            control|       pointer|
-|s_axi_control_ARADDR       |   in|    6|       s_axi|            control|       pointer|
-|s_axi_control_RVALID       |  out|    1|       s_axi|            control|       pointer|
-|s_axi_control_RREADY       |   in|    1|       s_axi|            control|       pointer|
-|s_axi_control_RDATA        |  out|   32|       s_axi|            control|       pointer|
-|s_axi_control_RRESP        |  out|    2|       s_axi|            control|       pointer|
-|s_axi_control_BVALID       |  out|    1|       s_axi|            control|       pointer|
-|s_axi_control_BREADY       |   in|    1|       s_axi|            control|       pointer|
-|s_axi_control_BRESP        |  out|    2|       s_axi|            control|       pointer|
-|ap_clk                     |   in|    1|  ap_ctrl_hs|                top|  return value|
-|ap_rst_n                   |   in|    1|  ap_ctrl_hs|                top|  return value|
-|interrupt                  |  out|    1|  ap_ctrl_hs|                top|  return value|
-|vectorEigvalsStrm_dout     |   in|   64|     ap_fifo|  vectorEigvalsStrm|       pointer|
-|vectorEigvalsStrm_empty_n  |   in|    1|     ap_fifo|  vectorEigvalsStrm|       pointer|
-|vectorEigvalsStrm_read     |  out|    1|     ap_fifo|  vectorEigvalsStrm|       pointer|
-|NumberSourcesStrm_din      |  out|   32|     ap_fifo|  NumberSourcesStrm|       pointer|
-|NumberSourcesStrm_full_n   |   in|    1|     ap_fifo|  NumberSourcesStrm|       pointer|
-|NumberSourcesStrm_write    |  out|    1|     ap_fifo|  NumberSourcesStrm|       pointer|
-+---------------------------+-----+-----+------------+-------------------+--------------+
++--------------------------+-----+-----+------------+-------------------+--------------+
+|         RTL Ports        | Dir | Bits|  Protocol  |   Source Object   |    C Type    |
++--------------------------+-----+-----+------------+-------------------+--------------+
+|s_axi_control_AWVALID     |   in|    1|       s_axi|            control|       pointer|
+|s_axi_control_AWREADY     |  out|    1|       s_axi|            control|       pointer|
+|s_axi_control_AWADDR      |   in|    6|       s_axi|            control|       pointer|
+|s_axi_control_WVALID      |   in|    1|       s_axi|            control|       pointer|
+|s_axi_control_WREADY      |  out|    1|       s_axi|            control|       pointer|
+|s_axi_control_WDATA       |   in|   32|       s_axi|            control|       pointer|
+|s_axi_control_WSTRB       |   in|    4|       s_axi|            control|       pointer|
+|s_axi_control_ARVALID     |   in|    1|       s_axi|            control|       pointer|
+|s_axi_control_ARREADY     |  out|    1|       s_axi|            control|       pointer|
+|s_axi_control_ARADDR      |   in|    6|       s_axi|            control|       pointer|
+|s_axi_control_RVALID      |  out|    1|       s_axi|            control|       pointer|
+|s_axi_control_RREADY      |   in|    1|       s_axi|            control|       pointer|
+|s_axi_control_RDATA       |  out|   32|       s_axi|            control|       pointer|
+|s_axi_control_RRESP       |  out|    2|       s_axi|            control|       pointer|
+|s_axi_control_BVALID      |  out|    1|       s_axi|            control|       pointer|
+|s_axi_control_BREADY      |   in|    1|       s_axi|            control|       pointer|
+|s_axi_control_BRESP       |  out|    2|       s_axi|            control|       pointer|
+|ap_clk                    |   in|    1|  ap_ctrl_hs|                top|  return value|
+|ap_rst_n                  |   in|    1|  ap_ctrl_hs|                top|  return value|
+|interrupt                 |  out|    1|  ap_ctrl_hs|                top|  return value|
+|vectorXStrm_dout          |   in|   64|     ap_fifo|        vectorXStrm|       pointer|
+|vectorXStrm_empty_n       |   in|    1|     ap_fifo|        vectorXStrm|       pointer|
+|vectorXStrm_read          |  out|    1|     ap_fifo|        vectorXStrm|       pointer|
+|vectorDoAsStrm_din        |  out|   32|     ap_fifo|     vectorDoAsStrm|       pointer|
+|vectorDoAsStrm_full_n     |   in|    1|     ap_fifo|     vectorDoAsStrm|       pointer|
+|vectorDoAsStrm_write      |  out|    1|     ap_fifo|     vectorDoAsStrm|       pointer|
+|NumberSourcesStrm_din     |  out|   32|     ap_fifo|  NumberSourcesStrm|       pointer|
+|NumberSourcesStrm_full_n  |   in|    1|     ap_fifo|  NumberSourcesStrm|       pointer|
+|NumberSourcesStrm_write   |  out|    1|     ap_fifo|  NumberSourcesStrm|       pointer|
++--------------------------+-----+-----+------------+-------------------+--------------+
 

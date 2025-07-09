@@ -1,0 +1,57 @@
+#ifndef __ESPRIT_HPP__
+#define __ESPRIT_HPP__
+
+#include "hls_stream.h"
+#include "hls_x_complex.h"
+
+#include "welford_covariance.hpp"
+#include "qr_iteration.hpp"
+#include "least_squares.hpp"
+#include "doa_retrieval.hpp"
+#include "mdl.hpp"
+#include "esprit_utils.hpp"
+
+struct esprit_args{
+    float Delta; 
+    float frequency;
+    float c;
+    int num_snapshots;
+};
+
+template <int N>
+void esprit(const esprit_args &args, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<float> &vectorDoAsStrm, int& numberSources, float loading_val=1e-9, float clipping_tol=1e-9){
+#pragma HLS DATAFLOW
+    hls::stream<hls::x_complex<float>> matrixCovarianceStrm;
+    #pragma HLS STREAM variable = matrixCovarianceStrm depth = N*N
+    hls::stream<hls::x_complex<float>> matrixCovarianceEigvecsStrm;
+    #pragma HLS STREAM variable = matrixCovarianceEigvecsStrm depth = N*N
+    hls::stream<hls::x_complex<float>> vectorCovarianceEigvalsStrm;
+    #pragma HLS STREAM variable = vectorCovarianceEigvalsStrm depth = N*N
+    hls::stream<hls::x_complex<float>> matrixTempLeastSquaresAStrm;
+    #pragma HLS STREAM variable = matrixTempLeastSquaresAStrm depth = N*N
+    hls::stream<hls::x_complex<float>> matrixLeastSquaresBStrm;
+    #pragma HLS STREAM variable = matrixLeastSquaresBStrm depth = N*N
+    hls::stream<hls::x_complex<float>> matrixLeastSquaresAStrm;
+    #pragma HLS STREAM variable = matrixLeastSquaresAStrm depth = N*N
+    hls::stream<hls::x_complex<float>> matrixPsiStrm;
+    #pragma HLS STREAM variable = matrixPsiStrm depth = N*N
+    hls::stream<hls::x_complex<float>> matrixTempPhiStrm;
+    #pragma HLS STREAM variable = matrixTempPhiStrm depth = N*N
+    hls::stream<hls::x_complex<float>> matrixPhiStrm;
+    #pragma HLS STREAM variable = matrixPhiStrm depth = N*N
+
+    int number_sources; 
+
+    welford_covariance<N>(args.num_snapshots, vectorXStrm, matrixCovarianceStrm);
+    qr_iteration<N>(matrixCovarianceStrm, vectorCovarianceEigvalsStrm, matrixCovarianceEigvecsStrm);
+    mdl<N>(args.num_snapshots, vectorCovarianceEigvalsStrm, number_sources);
+    partition_least_squares<N>(number_sources, matrixCovarianceEigvecsStrm, matrixTempLeastSquaresAStrm, matrixLeastSquaresBStrm);
+    diagonal_loading<N-1>(matrixTempLeastSquaresAStrm, matrixLeastSquaresAStrm, loading_val);
+    least_squares<N-1>(matrixLeastSquaresAStrm, matrixLeastSquaresBStrm, matrixPsiStrm);
+    qr_iteration<N-1>(matrixPsiStrm, matrixTempPhiStrm);
+    clip_to_zero<N-1>(matrixTempPhiStrm, matrixPhiStrm, clipping_tol);
+    retrieve_doas<N-1>(args.Delta, args.frequency, args.c, matrixPhiStrm, vectorDoAsStrm);
+    numberSources = number_sources;
+}
+
+#endif // __ESPRIT_HPP__

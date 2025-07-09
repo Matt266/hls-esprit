@@ -1,0 +1,161 @@
+
+
+================================================================
+== Vitis HLS Report for 'matrixMultiply_4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6'
+================================================================
+* Date:           Wed Jul  9 11:00:16 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        top
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu48dr-ffvg1517-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  40.00 ns|  2.721 ns|    10.80 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
+    |   min   |   max   |    min   |    max   | min | max |                      Type                     |
+    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+    |       11|       11|  0.440 us|  0.440 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
+    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +-------------------------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                                     |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |              Loop Name              |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +-------------------------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- VITIS_LOOP_673_5_VITIS_LOOP_674_6  |        9|        9|         2|          1|          1|     9|       yes|
+        +-------------------------------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+------+--------+--------+-----+
+|       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
++-----------------+---------+------+--------+--------+-----+
+|DSP              |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       0|      73|    -|
+|FIFO             |        -|     -|       -|       -|    -|
+|Instance         |        -|     -|       -|       -|    -|
+|Memory           |        -|     -|       -|       -|    -|
+|Multiplexer      |        -|     -|       0|      81|    -|
+|Register         |        -|     -|      11|       -|    -|
++-----------------+---------+------+--------+--------+-----+
+|Total            |        0|     0|      11|     154|    0|
++-----------------+---------+------+--------+--------+-----+
+|Available        |     2160|  4272|  850560|  425280|   80|
++-----------------+---------+------+--------+--------+-----+
+|Utilization (%)  |        0|     0|      ~0|      ~0|    0|
++-----------------+---------+------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    N/A
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +---------------------------+----------+----+---+----+------------+------------+
+    |       Variable Name       | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +---------------------------+----------+----+---+----+------------+------------+
+    |add_ln673_1_fu_117_p2      |         +|   0|  0|  12|           4|           1|
+    |add_ln673_fu_129_p2        |         +|   0|  0|   9|           2|           1|
+    |add_ln674_fu_191_p2        |         +|   0|  0|   9|           2|           1|
+    |add_ln676_fu_179_p2        |         +|   0|  0|   7|           4|           4|
+    |sub_ln676_fu_169_p2        |         -|   0|  0|   7|           4|           4|
+    |ap_block_pp0_stage0_01001  |       and|   0|  0|   2|           1|           1|
+    |icmp_ln673_fu_111_p2       |      icmp|   0|  0|  12|           4|           4|
+    |icmp_ln674_fu_135_p2       |      icmp|   0|  0|   9|           2|           2|
+    |select_ln673_1_fu_149_p3   |    select|   0|  0|   2|           1|           2|
+    |select_ln673_fu_141_p3     |    select|   0|  0|   2|           1|           1|
+    |ap_enable_pp0              |       xor|   0|  0|   2|           1|           2|
+    +---------------------------+----------+----+---+----+------------+------------+
+    |Total                      |          |   0|  0|  73|          26|          23|
+    +---------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +----------------------------------------+----+-----------+-----+-----------+
+    |                  Name                  | LUT| Input Size| Bits| Total Bits|
+    +----------------------------------------+----+-----------+-----+-----------+
+    |ap_done_int                             |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1                 |   9|          2|    1|          2|
+    |ap_sig_allocacmp_c_load                 |   9|          2|    2|          4|
+    |ap_sig_allocacmp_indvar_flatten13_load  |   9|          2|    4|          8|
+    |ap_sig_allocacmp_r_load                 |   9|          2|    2|          4|
+    |c_fu_48                                 |   9|          2|    2|          4|
+    |indvar_flatten13_fu_56                  |   9|          2|    4|          8|
+    |matrixPsiStrm_blk_n                     |   9|          2|    1|          2|
+    |r_fu_52                                 |   9|          2|    2|          4|
+    +----------------------------------------+----+-----------+-----+-----------+
+    |Total                                   |  81|         18|   19|         38|
+    +----------------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-------------------------+---+----+-----+-----------+
+    |           Name          | FF| LUT| Bits| Const Bits|
+    +-------------------------+---+----+-----+-----------+
+    |ap_CS_fsm                |  1|   0|    1|          0|
+    |ap_done_reg              |  1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1  |  1|   0|    1|          0|
+    |c_fu_48                  |  2|   0|    2|          0|
+    |indvar_flatten13_fu_56   |  4|   0|    4|          0|
+    |r_fu_52                  |  2|   0|    2|          0|
+    +-------------------------+---+----+-----+-----------+
+    |Total                    | 11|   0|   11|          0|
+    +-------------------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++------------------------------+-----+-----+------------+-------------------------------------------------------------+--------------+
+|           RTL Ports          | Dir | Bits|  Protocol  |                        Source Object                        |    C Type    |
++------------------------------+-----+-----+------------+-------------------------------------------------------------+--------------+
+|ap_clk                        |   in|    1|  ap_ctrl_hs|  matrixMultiply.4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6|  return value|
+|ap_rst                        |   in|    1|  ap_ctrl_hs|  matrixMultiply.4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6|  return value|
+|ap_start                      |   in|    1|  ap_ctrl_hs|  matrixMultiply.4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6|  return value|
+|ap_done                       |  out|    1|  ap_ctrl_hs|  matrixMultiply.4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6|  return value|
+|ap_idle                       |  out|    1|  ap_ctrl_hs|  matrixMultiply.4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6|  return value|
+|ap_ready                      |  out|    1|  ap_ctrl_hs|  matrixMultiply.4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6|  return value|
+|matrixPsiStrm_din             |  out|   64|     ap_fifo|                                                matrixPsiStrm|       pointer|
+|matrixPsiStrm_num_data_valid  |   in|    5|     ap_fifo|                                                matrixPsiStrm|       pointer|
+|matrixPsiStrm_fifo_cap        |   in|    5|     ap_fifo|                                                matrixPsiStrm|       pointer|
+|matrixPsiStrm_full_n          |   in|    1|     ap_fifo|                                                matrixPsiStrm|       pointer|
+|matrixPsiStrm_write           |  out|    1|     ap_fifo|                                                matrixPsiStrm|       pointer|
+|C_re_address0                 |  out|    4|   ap_memory|                                                         C_re|         array|
+|C_re_ce0                      |  out|    1|   ap_memory|                                                         C_re|         array|
+|C_re_q0                       |   in|   32|   ap_memory|                                                         C_re|         array|
+|C_im_address0                 |  out|    4|   ap_memory|                                                         C_im|         array|
+|C_im_ce0                      |  out|    1|   ap_memory|                                                         C_im|         array|
+|C_im_q0                       |   in|   32|   ap_memory|                                                         C_im|         array|
++------------------------------+-----+-----+------------+-------------------------------------------------------------+--------------+
+

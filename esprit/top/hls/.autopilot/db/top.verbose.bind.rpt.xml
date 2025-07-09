@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'top'" level="0">
-<item name = "Date">Tue Jul  8 14:28:53 2025
+<item name = "Date">Wed Jul  9 10:59:08 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -24,15 +24,16 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">56, 56, 2.240 us, 2.240 us, 57, 57, dataflow</column>
+<column name="">40564, 82864, 1.623 ms, 3.315 ms, 40562, 82862, dataflow</column>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="grp_mdl_4_default_mdl_traits_s_fu_62">mdl_4_default_mdl_traits_s, 56, 56, 2.240 us, 2.240 us, 56, 56, no</column>
-<column name="call_ln32_Block_entry_split_split_split_proc1_fu_82">Block_entry_split_split_split_proc1, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
+<column name="call_ret_Block_entry_split_proc_fu_100">Block_entry_split_proc, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
+<column name="grp_esprit_4_s_fu_110">esprit_4_s, 40563, 82863, 1.623 ms, 3.315 ms, 40562, 82862, dataflow</column>
+<column name="call_ln0_Block_entry_split_split_split_proc10_fu_164">Block_entry_split_split_split_proc10, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">

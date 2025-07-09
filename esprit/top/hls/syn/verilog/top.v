@@ -6,7 +6,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=40.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=28.391000,HLS_SYN_LAT=56,HLS_SYN_TPT=57,HLS_SYN_MEM=21,HLS_SYN_DSP=0,HLS_SYN_FF=6053,HLS_SYN_LUT=17147,HLS_VERSION=2024_1}" *)
+(* CORE_GENERATION_INFO="top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=40.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=28.391000,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=37,HLS_SYN_DSP=0,HLS_SYN_FF=73886,HLS_SYN_LUT=92008,HLS_VERSION=2024_1}" *)
 
 module top (
         s_axi_control_AWVALID,
@@ -29,9 +29,12 @@ module top (
         ap_clk,
         ap_rst_n,
         interrupt,
-        vectorEigvalsStrm_dout,
-        vectorEigvalsStrm_empty_n,
-        vectorEigvalsStrm_read,
+        vectorXStrm_dout,
+        vectorXStrm_empty_n,
+        vectorXStrm_read,
+        vectorDoAsStrm_din,
+        vectorDoAsStrm_full_n,
+        vectorDoAsStrm_write,
         NumberSourcesStrm_din,
         NumberSourcesStrm_full_n,
         NumberSourcesStrm_write
@@ -64,9 +67,12 @@ output  [1:0] s_axi_control_BRESP;
 input   ap_clk;
 input   ap_rst_n;
 output   interrupt;
-input  [63:0] vectorEigvalsStrm_dout;
-input   vectorEigvalsStrm_empty_n;
-output   vectorEigvalsStrm_read;
+input  [63:0] vectorXStrm_dout;
+input   vectorXStrm_empty_n;
+output   vectorXStrm_read;
+output  [31:0] vectorDoAsStrm_din;
+input   vectorDoAsStrm_full_n;
+output   vectorDoAsStrm_write;
 output  [31:0] NumberSourcesStrm_din;
 input   NumberSourcesStrm_full_n;
 output   NumberSourcesStrm_write;
@@ -81,25 +87,68 @@ wire    ap_start;
 wire    ap_ready;
 wire    ap_done;
 wire    ap_idle;
-wire    mdl_4_default_mdl_traits_U0_ap_start;
-wire    mdl_4_default_mdl_traits_U0_ap_done;
-wire    mdl_4_default_mdl_traits_U0_ap_continue;
-wire    mdl_4_default_mdl_traits_U0_ap_idle;
-wire    mdl_4_default_mdl_traits_U0_ap_ready;
-wire    mdl_4_default_mdl_traits_U0_vectorEigvalsStrm_read;
-wire   [31:0] mdl_4_default_mdl_traits_U0_ap_return;
+wire    Block_entry_split_proc_U0_ap_start;
+wire    Block_entry_split_proc_U0_ap_done;
+wire    Block_entry_split_proc_U0_ap_continue;
+wire    Block_entry_split_proc_U0_ap_idle;
+wire    Block_entry_split_proc_U0_ap_ready;
+wire   [31:0] Block_entry_split_proc_U0_ap_return_0;
+wire   [31:0] Block_entry_split_proc_U0_ap_return_1;
+wire   [31:0] Block_entry_split_proc_U0_ap_return_2;
+wire    ap_channel_done_internal_args_c_channel;
+wire    internal_args_c_channel_full_n;
+reg    ap_sync_reg_channel_write_internal_args_c_channel;
+wire    ap_sync_channel_write_internal_args_c_channel;
+wire    ap_channel_done_internal_args_frequency_channel;
+wire    internal_args_frequency_channel_full_n;
+reg    ap_sync_reg_channel_write_internal_args_frequency_channel;
+wire    ap_sync_channel_write_internal_args_frequency_channel;
+wire    ap_channel_done_internal_args_Delta_channel;
+wire    internal_args_Delta_channel_full_n;
+reg    ap_sync_reg_channel_write_internal_args_Delta_channel;
+wire    ap_sync_channel_write_internal_args_Delta_channel;
+wire    esprit_4_U0_vectorXStrm_read;
+wire   [31:0] esprit_4_U0_vectorDoAsStrm_din;
+wire    esprit_4_U0_vectorDoAsStrm_write;
+wire   [31:0] esprit_4_U0_numberSources;
+wire    esprit_4_U0_ap_start;
+wire    esprit_4_U0_ap_done;
+wire    esprit_4_U0_numberSources_ap_vld;
+wire    esprit_4_U0_ap_ready;
+wire    esprit_4_U0_ap_idle;
+wire    esprit_4_U0_ap_continue;
 wire    numberSources_full_n;
-wire    Block_entry_split_split_split_proc1_U0_ap_start;
-wire    Block_entry_split_split_split_proc1_U0_ap_done;
-wire    Block_entry_split_split_split_proc1_U0_ap_continue;
-wire    Block_entry_split_split_split_proc1_U0_ap_idle;
-wire    Block_entry_split_split_split_proc1_U0_ap_ready;
-wire   [31:0] Block_entry_split_split_split_proc1_U0_NumberSourcesStrm_din;
-wire    Block_entry_split_split_split_proc1_U0_NumberSourcesStrm_write;
+wire    Block_entry_split_split_split_proc10_U0_ap_start;
+wire    Block_entry_split_split_split_proc10_U0_ap_done;
+wire    Block_entry_split_split_split_proc10_U0_ap_continue;
+wire    Block_entry_split_split_split_proc10_U0_ap_idle;
+wire    Block_entry_split_split_split_proc10_U0_ap_ready;
+wire   [31:0] Block_entry_split_split_split_proc10_U0_NumberSourcesStrm_din;
+wire    Block_entry_split_split_split_proc10_U0_NumberSourcesStrm_write;
+wire   [31:0] internal_args_Delta_channel_dout;
+wire   [2:0] internal_args_Delta_channel_num_data_valid;
+wire   [2:0] internal_args_Delta_channel_fifo_cap;
+wire    internal_args_Delta_channel_empty_n;
+wire   [31:0] internal_args_frequency_channel_dout;
+wire   [2:0] internal_args_frequency_channel_num_data_valid;
+wire   [2:0] internal_args_frequency_channel_fifo_cap;
+wire    internal_args_frequency_channel_empty_n;
+wire   [31:0] internal_args_c_channel_dout;
+wire   [2:0] internal_args_c_channel_num_data_valid;
+wire   [2:0] internal_args_c_channel_fifo_cap;
+wire    internal_args_c_channel_empty_n;
 wire   [31:0] numberSources_dout;
 wire   [2:0] numberSources_num_data_valid;
 wire   [2:0] numberSources_fifo_cap;
 wire    numberSources_empty_n;
+wire    ap_ce_reg;
+
+// power-on initialization
+initial begin
+#0 ap_sync_reg_channel_write_internal_args_c_channel = 1'b0;
+#0 ap_sync_reg_channel_write_internal_args_frequency_channel = 1'b0;
+#0 ap_sync_reg_channel_write_internal_args_Delta_channel = 1'b0;
+end
 
 top_control_s_axi #(
     .C_S_AXI_ADDR_WIDTH( C_S_AXI_CONTROL_ADDR_WIDTH ),
@@ -136,62 +185,179 @@ control_s_axi_U(
     .ap_idle(ap_idle)
 );
 
-top_mdl_4_default_mdl_traits_s mdl_4_default_mdl_traits_U0(
+top_Block_entry_split_proc Block_entry_split_proc_U0(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst_int),
-    .ap_start(mdl_4_default_mdl_traits_U0_ap_start),
-    .ap_done(mdl_4_default_mdl_traits_U0_ap_done),
-    .ap_continue(mdl_4_default_mdl_traits_U0_ap_continue),
-    .ap_idle(mdl_4_default_mdl_traits_U0_ap_idle),
-    .ap_ready(mdl_4_default_mdl_traits_U0_ap_ready),
-    .vectorEigvalsStrm_dout(vectorEigvalsStrm_dout),
-    .vectorEigvalsStrm_empty_n(vectorEigvalsStrm_empty_n),
-    .vectorEigvalsStrm_read(mdl_4_default_mdl_traits_U0_vectorEigvalsStrm_read),
-    .ap_return(mdl_4_default_mdl_traits_U0_ap_return)
+    .ap_start(Block_entry_split_proc_U0_ap_start),
+    .ap_done(Block_entry_split_proc_U0_ap_done),
+    .ap_continue(Block_entry_split_proc_U0_ap_continue),
+    .ap_idle(Block_entry_split_proc_U0_ap_idle),
+    .ap_ready(Block_entry_split_proc_U0_ap_ready),
+    .args_Delta(args_Delta),
+    .args_frequency(args_frequency),
+    .args_c(args_c),
+    .ap_return_0(Block_entry_split_proc_U0_ap_return_0),
+    .ap_return_1(Block_entry_split_proc_U0_ap_return_1),
+    .ap_return_2(Block_entry_split_proc_U0_ap_return_2)
 );
 
-top_Block_entry_split_split_split_proc1 Block_entry_split_split_split_proc1_U0(
+top_esprit_4_s esprit_4_U0(
+    .p_read(internal_args_Delta_channel_dout),
+    .p_read1(internal_args_frequency_channel_dout),
+    .p_read2(internal_args_c_channel_dout),
+    .vectorXStrm_dout(vectorXStrm_dout),
+    .vectorXStrm_empty_n(vectorXStrm_empty_n),
+    .vectorXStrm_read(esprit_4_U0_vectorXStrm_read),
+    .vectorDoAsStrm_din(esprit_4_U0_vectorDoAsStrm_din),
+    .vectorDoAsStrm_full_n(vectorDoAsStrm_full_n),
+    .vectorDoAsStrm_write(esprit_4_U0_vectorDoAsStrm_write),
+    .numberSources(esprit_4_U0_numberSources),
     .ap_clk(ap_clk),
     .ap_rst(ap_rst_int),
-    .ap_start(Block_entry_split_split_split_proc1_U0_ap_start),
-    .ap_done(Block_entry_split_split_split_proc1_U0_ap_done),
-    .ap_continue(Block_entry_split_split_split_proc1_U0_ap_continue),
-    .ap_idle(Block_entry_split_split_split_proc1_U0_ap_idle),
-    .ap_ready(Block_entry_split_split_split_proc1_U0_ap_ready),
-    .p_read(numberSources_dout),
-    .NumberSourcesStrm_din(Block_entry_split_split_split_proc1_U0_NumberSourcesStrm_din),
+    .p_read_ap_vld(1'b0),
+    .p_read1_ap_vld(1'b0),
+    .p_read2_ap_vld(1'b0),
+    .ap_start(esprit_4_U0_ap_start),
+    .ap_done(esprit_4_U0_ap_done),
+    .numberSources_ap_vld(esprit_4_U0_numberSources_ap_vld),
+    .ap_ready(esprit_4_U0_ap_ready),
+    .ap_idle(esprit_4_U0_ap_idle),
+    .ap_continue(esprit_4_U0_ap_continue)
+);
+
+top_Block_entry_split_split_split_proc10 Block_entry_split_split_split_proc10_U0(
+    .ap_clk(ap_clk),
+    .ap_rst(ap_rst_int),
+    .ap_start(Block_entry_split_split_split_proc10_U0_ap_start),
+    .ap_done(Block_entry_split_split_split_proc10_U0_ap_done),
+    .ap_continue(Block_entry_split_split_split_proc10_U0_ap_continue),
+    .ap_idle(Block_entry_split_split_split_proc10_U0_ap_idle),
+    .ap_ready(Block_entry_split_split_split_proc10_U0_ap_ready),
+    .numberSources(numberSources_dout),
+    .NumberSourcesStrm_din(Block_entry_split_split_split_proc10_U0_NumberSourcesStrm_din),
     .NumberSourcesStrm_full_n(NumberSourcesStrm_full_n),
-    .NumberSourcesStrm_write(Block_entry_split_split_split_proc1_U0_NumberSourcesStrm_write)
+    .NumberSourcesStrm_write(Block_entry_split_split_split_proc10_U0_NumberSourcesStrm_write)
 );
 
-top_fifo_w32_d2_S numberSources_U(
+top_fifo_w32_d2_S_x0 internal_args_Delta_channel_U(
     .clk(ap_clk),
     .reset(ap_rst_int),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(mdl_4_default_mdl_traits_U0_ap_return),
+    .if_din(Block_entry_split_proc_U0_ap_return_0),
+    .if_full_n(internal_args_Delta_channel_full_n),
+    .if_write(ap_channel_done_internal_args_Delta_channel),
+    .if_dout(internal_args_Delta_channel_dout),
+    .if_num_data_valid(internal_args_Delta_channel_num_data_valid),
+    .if_fifo_cap(internal_args_Delta_channel_fifo_cap),
+    .if_empty_n(internal_args_Delta_channel_empty_n),
+    .if_read(esprit_4_U0_ap_ready)
+);
+
+top_fifo_w32_d2_S_x0 internal_args_frequency_channel_U(
+    .clk(ap_clk),
+    .reset(ap_rst_int),
+    .if_read_ce(1'b1),
+    .if_write_ce(1'b1),
+    .if_din(Block_entry_split_proc_U0_ap_return_1),
+    .if_full_n(internal_args_frequency_channel_full_n),
+    .if_write(ap_channel_done_internal_args_frequency_channel),
+    .if_dout(internal_args_frequency_channel_dout),
+    .if_num_data_valid(internal_args_frequency_channel_num_data_valid),
+    .if_fifo_cap(internal_args_frequency_channel_fifo_cap),
+    .if_empty_n(internal_args_frequency_channel_empty_n),
+    .if_read(esprit_4_U0_ap_ready)
+);
+
+top_fifo_w32_d2_S_x0 internal_args_c_channel_U(
+    .clk(ap_clk),
+    .reset(ap_rst_int),
+    .if_read_ce(1'b1),
+    .if_write_ce(1'b1),
+    .if_din(Block_entry_split_proc_U0_ap_return_2),
+    .if_full_n(internal_args_c_channel_full_n),
+    .if_write(ap_channel_done_internal_args_c_channel),
+    .if_dout(internal_args_c_channel_dout),
+    .if_num_data_valid(internal_args_c_channel_num_data_valid),
+    .if_fifo_cap(internal_args_c_channel_fifo_cap),
+    .if_empty_n(internal_args_c_channel_empty_n),
+    .if_read(esprit_4_U0_ap_ready)
+);
+
+top_fifo_w32_d2_S_x0 numberSources_U(
+    .clk(ap_clk),
+    .reset(ap_rst_int),
+    .if_read_ce(1'b1),
+    .if_write_ce(1'b1),
+    .if_din(esprit_4_U0_numberSources),
     .if_full_n(numberSources_full_n),
-    .if_write(mdl_4_default_mdl_traits_U0_ap_done),
+    .if_write(esprit_4_U0_ap_done),
     .if_dout(numberSources_dout),
     .if_num_data_valid(numberSources_num_data_valid),
     .if_fifo_cap(numberSources_fifo_cap),
     .if_empty_n(numberSources_empty_n),
-    .if_read(Block_entry_split_split_split_proc1_U0_ap_ready)
+    .if_read(Block_entry_split_split_split_proc10_U0_ap_ready)
 );
 
-assign Block_entry_split_split_split_proc1_U0_ap_continue = 1'b1;
+always @ (posedge ap_clk) begin
+    if (ap_rst_n_inv == 1'b1) begin
+        ap_sync_reg_channel_write_internal_args_Delta_channel <= 1'b0;
+    end else begin
+        if (((Block_entry_split_proc_U0_ap_done & Block_entry_split_proc_U0_ap_continue) == 1'b1)) begin
+            ap_sync_reg_channel_write_internal_args_Delta_channel <= 1'b0;
+        end else begin
+            ap_sync_reg_channel_write_internal_args_Delta_channel <= ap_sync_channel_write_internal_args_Delta_channel;
+        end
+    end
+end
 
-assign Block_entry_split_split_split_proc1_U0_ap_start = numberSources_empty_n;
+always @ (posedge ap_clk) begin
+    if (ap_rst_n_inv == 1'b1) begin
+        ap_sync_reg_channel_write_internal_args_c_channel <= 1'b0;
+    end else begin
+        if (((Block_entry_split_proc_U0_ap_done & Block_entry_split_proc_U0_ap_continue) == 1'b1)) begin
+            ap_sync_reg_channel_write_internal_args_c_channel <= 1'b0;
+        end else begin
+            ap_sync_reg_channel_write_internal_args_c_channel <= ap_sync_channel_write_internal_args_c_channel;
+        end
+    end
+end
 
-assign NumberSourcesStrm_din = Block_entry_split_split_split_proc1_U0_NumberSourcesStrm_din;
+always @ (posedge ap_clk) begin
+    if (ap_rst_n_inv == 1'b1) begin
+        ap_sync_reg_channel_write_internal_args_frequency_channel <= 1'b0;
+    end else begin
+        if (((Block_entry_split_proc_U0_ap_done & Block_entry_split_proc_U0_ap_continue) == 1'b1)) begin
+            ap_sync_reg_channel_write_internal_args_frequency_channel <= 1'b0;
+        end else begin
+            ap_sync_reg_channel_write_internal_args_frequency_channel <= ap_sync_channel_write_internal_args_frequency_channel;
+        end
+    end
+end
 
-assign NumberSourcesStrm_write = Block_entry_split_split_split_proc1_U0_NumberSourcesStrm_write;
+assign Block_entry_split_proc_U0_ap_continue = (ap_sync_channel_write_internal_args_frequency_channel & ap_sync_channel_write_internal_args_c_channel & ap_sync_channel_write_internal_args_Delta_channel);
 
-assign ap_done = Block_entry_split_split_split_proc1_U0_ap_done;
+assign Block_entry_split_proc_U0_ap_start = ap_start;
 
-assign ap_idle = (mdl_4_default_mdl_traits_U0_ap_idle & (numberSources_empty_n ^ 1'b1) & Block_entry_split_split_split_proc1_U0_ap_idle);
+assign Block_entry_split_split_split_proc10_U0_ap_continue = 1'b1;
 
-assign ap_ready = mdl_4_default_mdl_traits_U0_ap_ready;
+assign Block_entry_split_split_split_proc10_U0_ap_start = numberSources_empty_n;
+
+assign NumberSourcesStrm_din = Block_entry_split_split_split_proc10_U0_NumberSourcesStrm_din;
+
+assign NumberSourcesStrm_write = Block_entry_split_split_split_proc10_U0_NumberSourcesStrm_write;
+
+assign ap_channel_done_internal_args_Delta_channel = ((ap_sync_reg_channel_write_internal_args_Delta_channel ^ 1'b1) & Block_entry_split_proc_U0_ap_done);
+
+assign ap_channel_done_internal_args_c_channel = ((ap_sync_reg_channel_write_internal_args_c_channel ^ 1'b1) & Block_entry_split_proc_U0_ap_done);
+
+assign ap_channel_done_internal_args_frequency_channel = ((ap_sync_reg_channel_write_internal_args_frequency_channel ^ 1'b1) & Block_entry_split_proc_U0_ap_done);
+
+assign ap_done = Block_entry_split_split_split_proc10_U0_ap_done;
+
+assign ap_idle = ((numberSources_empty_n ^ 1'b1) & (internal_args_c_channel_empty_n ^ 1'b1) & (internal_args_frequency_channel_empty_n ^ 1'b1) & (internal_args_Delta_channel_empty_n ^ 1'b1) & esprit_4_U0_ap_idle & Block_entry_split_split_split_proc10_U0_ap_idle & Block_entry_split_proc_U0_ap_idle);
+
+assign ap_ready = Block_entry_split_proc_U0_ap_ready;
 
 always @ (*) begin
     ap_rst_int = (~ap_rst_n | ap_rst_sw);
@@ -199,10 +365,20 @@ end
 
 assign ap_rst_n_inv = ap_rst_int;
 
-assign mdl_4_default_mdl_traits_U0_ap_continue = numberSources_full_n;
+assign ap_sync_channel_write_internal_args_Delta_channel = ((internal_args_Delta_channel_full_n & ap_channel_done_internal_args_Delta_channel) | ap_sync_reg_channel_write_internal_args_Delta_channel);
 
-assign mdl_4_default_mdl_traits_U0_ap_start = ap_start;
+assign ap_sync_channel_write_internal_args_c_channel = ((internal_args_c_channel_full_n & ap_channel_done_internal_args_c_channel) | ap_sync_reg_channel_write_internal_args_c_channel);
 
-assign vectorEigvalsStrm_read = mdl_4_default_mdl_traits_U0_vectorEigvalsStrm_read;
+assign ap_sync_channel_write_internal_args_frequency_channel = ((internal_args_frequency_channel_full_n & ap_channel_done_internal_args_frequency_channel) | ap_sync_reg_channel_write_internal_args_frequency_channel);
+
+assign esprit_4_U0_ap_continue = numberSources_full_n;
+
+assign esprit_4_U0_ap_start = (internal_args_frequency_channel_empty_n & internal_args_c_channel_empty_n & internal_args_Delta_channel_empty_n);
+
+assign vectorDoAsStrm_din = esprit_4_U0_vectorDoAsStrm_din;
+
+assign vectorDoAsStrm_write = esprit_4_U0_vectorDoAsStrm_write;
+
+assign vectorXStrm_read = esprit_4_U0_vectorXStrm_read;
 
 endmodule //top

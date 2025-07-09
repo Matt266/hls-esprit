@@ -1,0 +1,203 @@
+
+
+================================================================
+== Vitis HLS Report for 'qr_iteration_4_default_qr_iteration_traits_s'
+================================================================
+* Date:           Wed Jul  9 10:59:35 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        top
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu48dr-ffvg1517-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  40.00 ns|  27.701 ns|    10.80 ns|
+    +--------+----------+-----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-------+-------+---------+
+    |  Latency (cycles) |  Latency (absolute) |    Interval   | Pipeline|
+    |   min   |   max   |    min   |    max   |  min  |  max  |   Type  |
+    +---------+---------+----------+----------+-------+-------+---------+
+    |    40561|    82861|  1.622 ms|  3.314 ms|  40561|  82861|       no|
+    +---------+---------+----------+----------+-------+-------+---------+
+
+    + Detail: 
+        * Instance: 
+        +--------------------------------------------------------------------+---------------------------------------------------------+---------+---------+----------+-----------+-----+-----+-----------------------------------------------+
+        |                                                                    |                                                         |  Latency (cycles) |  Latency (absolute)  |  Interval |                    Pipeline                   |
+        |                              Instance                              |                          Module                         |   min   |   max   |    min   |    max    | min | max |                      Type                     |
+        +--------------------------------------------------------------------+---------------------------------------------------------+---------+---------+----------+-----------+-----+-----+-----------------------------------------------+
+        |grp_qr_iteration_Pipeline_VITIS_LOOP_177_1_VITIS_LOOP_178_2_fu_88   |qr_iteration_Pipeline_VITIS_LOOP_177_1_VITIS_LOOP_178_2  |       18|       18|  0.720 us|   0.720 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_qr_iteration_Pipeline_VITIS_LOOP_188_3_VITIS_LOOP_189_4_fu_93   |qr_iteration_Pipeline_VITIS_LOOP_188_3_VITIS_LOOP_189_4  |       18|       18|  0.720 us|   0.720 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_qr_single_iteration_4_s_fu_100                                  |qr_single_iteration_4_s                                  |      203|      438|  8.120 us|  17.520 us|  204|  439|                                       dataflow|
+        |grp_qr_iteration_Pipeline_VITIS_LOOP_207_7_VITIS_LOOP_208_8_fu_116  |qr_iteration_Pipeline_VITIS_LOOP_207_7_VITIS_LOOP_208_8  |       18|       18|  0.720 us|   0.720 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_qr_iteration_Pipeline_VITIS_LOOP_198_5_VITIS_LOOP_199_6_fu_126  |qr_iteration_Pipeline_VITIS_LOOP_198_5_VITIS_LOOP_199_6  |       18|       18|  0.720 us|   0.720 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        +--------------------------------------------------------------------+---------------------------------------------------------+---------+---------+----------+-----------+-----+-----+-----------------------------------------------+
+
+        * Loop: 
+        +------------------+---------+---------+-----------+-----------+-----------+------+----------+
+        |                  |  Latency (cycles) | Iteration |  Initiation Interval  | Trip |          |
+        |     Loop Name    |   min   |   max   |  Latency  |  achieved |   target  | Count| Pipelined|
+        +------------------+---------+---------+-----------+-----------+-----------+------+----------+
+        |- iteration_loop  |    40500|    82800|  225 ~ 460|          -|          -|   180|        no|
+        +------------------+---------+---------+-----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+------+--------+--------+-----+
+|       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
++-----------------+---------+------+--------+--------+-----+
+|DSP              |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       0|      34|    -|
+|FIFO             |        -|     -|     396|     268|    -|
+|Instance         |        0|   188|   21661|   20519|    0|
+|Memory           |        -|     -|       -|       -|    -|
+|Multiplexer      |        -|     -|       0|     229|    -|
+|Register         |        -|     -|      28|       -|    -|
++-----------------+---------+------+--------+--------+-----+
+|Total            |        0|   188|   22085|   21050|    0|
++-----------------+---------+------+--------+--------+-----+
+|Available        |     2160|  4272|  850560|  425280|   80|
++-----------------+---------+------+--------+--------+-----+
+|Utilization (%)  |        0|     4|       2|       4|    0|
++-----------------+---------+------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    +--------------------------------------------------------------------+---------------------------------------------------------+---------+-----+-------+-------+-----+
+    |                              Instance                              |                          Module                         | BRAM_18K| DSP |   FF  |  LUT  | URAM|
+    +--------------------------------------------------------------------+---------------------------------------------------------+---------+-----+-------+-------+-----+
+    |grp_qr_iteration_Pipeline_VITIS_LOOP_177_1_VITIS_LOOP_178_2_fu_88   |qr_iteration_Pipeline_VITIS_LOOP_177_1_VITIS_LOOP_178_2  |        0|    0|     15|    176|    0|
+    |grp_qr_iteration_Pipeline_VITIS_LOOP_188_3_VITIS_LOOP_189_4_fu_93   |qr_iteration_Pipeline_VITIS_LOOP_188_3_VITIS_LOOP_189_4  |        0|    0|      8|     85|    0|
+    |grp_qr_iteration_Pipeline_VITIS_LOOP_198_5_VITIS_LOOP_199_6_fu_126  |qr_iteration_Pipeline_VITIS_LOOP_198_5_VITIS_LOOP_199_6  |        0|    0|      8|    103|    0|
+    |grp_qr_iteration_Pipeline_VITIS_LOOP_207_7_VITIS_LOOP_208_8_fu_116  |qr_iteration_Pipeline_VITIS_LOOP_207_7_VITIS_LOOP_208_8  |        0|    0|     15|    187|    0|
+    |grp_qr_single_iteration_4_s_fu_100                                  |qr_single_iteration_4_s                                  |        0|  188|  21615|  19968|    0|
+    +--------------------------------------------------------------------+---------------------------------------------------------+---------+-----+-------+-------+-----+
+    |Total                                                               |                                                         |        0|  188|  21661|  20519|    0|
+    +--------------------------------------------------------------------+---------------------------------------------------------+---------+-----+-------+-------+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    +-----------------------+---------+----+----+-----+------+-----+---------+
+    |          Name         | BRAM_18K| FF | LUT| URAM| Depth| Bits| Size:D*B|
+    +-----------------------+---------+----+----+-----+------+-----+---------+
+    |matrixTinStrm_fifo_U   |        0|  99|   0|    -|    16|   64|     1024|
+    |matrixToutStrm_fifo_U  |        0|  99|   0|    -|    16|   64|     1024|
+    |matrixUinStrm_fifo_U   |        0|  99|   0|    -|    16|   64|     1024|
+    |matrixUoutStrm_fifo_U  |        0|  99|   0|    -|    16|   64|     1024|
+    +-----------------------+---------+----+----+-----+------+-----+---------+
+    |Total                  |        0| 396|   0|    0|    64|  256|     4096|
+    +-----------------------+---------+----+----+-----+------+-----+---------+
+
+    * Expression: 
+    +-----------------------------------------------------+----------+----+---+----+------------+------------+
+    |                    Variable Name                    | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +-----------------------------------------------------+----------+----+---+----+------------+------------+
+    |i_4_fu_148_p2                                        |         +|   0|  0|  15|           8|           1|
+    |icmp_ln195_fu_142_p2                                 |      icmp|   0|  0|  15|           8|           8|
+    |ap_block_state1                                      |        or|   0|  0|   2|           1|           1|
+    |ap_sync_grp_qr_single_iteration_4_s_fu_100_ap_ready  |        or|   0|  0|   2|           1|           1|
+    +-----------------------------------------------------+----------+----+---+----+------------+------------+
+    |Total                                                |          |   0|  0|  34|          18|          11|
+    +-----------------------------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-----------------------------------+----+-----------+-----+-----------+
+    |                Name               | LUT| Input Size| Bits| Total Bits|
+    +-----------------------------------+----+-----------+-----+-----------+
+    |ap_NS_fsm                          |  65|         12|    1|         12|
+    |ap_done                            |   9|          2|    1|          2|
+    |i_fu_68                            |   9|          2|    8|         16|
+    |matrixCovarianceEigvecsStrm_write  |   9|          2|    1|          2|
+    |matrixCovarianceStrm_read          |   9|          2|    1|          2|
+    |matrixTinStrm_din                  |   9|          2|   64|        128|
+    |matrixTinStrm_read                 |  14|          3|    1|          3|
+    |matrixTinStrm_write                |  14|          3|    1|          3|
+    |matrixToutStrm_read                |   9|          2|    1|          2|
+    |matrixToutStrm_write               |   9|          2|    1|          2|
+    |matrixUinStrm_din                  |   9|          2|   64|        128|
+    |matrixUinStrm_read                 |  14|          3|    1|          3|
+    |matrixUinStrm_write                |  14|          3|    1|          3|
+    |matrixUoutStrm_read                |   9|          2|    1|          2|
+    |matrixUoutStrm_write               |   9|          2|    1|          2|
+    |real_start                         |   9|          2|    1|          2|
+    |vectorCovarianceEigvalsStrm_write  |   9|          2|    1|          2|
+    +-----------------------------------+----+-----------+-----+-----------+
+    |Total                              | 229|         48|  150|        314|
+    +-----------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +---------------------------------------------------------------------------------+----+----+-----+-----------+
+    |                                       Name                                      | FF | LUT| Bits| Const Bits|
+    +---------------------------------------------------------------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                                                                        |  11|   0|   11|          0|
+    |ap_done_reg                                                                      |   1|   0|    1|          0|
+    |ap_sync_reg_grp_qr_single_iteration_4_s_fu_100_ap_done                           |   1|   0|    1|          0|
+    |ap_sync_reg_grp_qr_single_iteration_4_s_fu_100_ap_ready                          |   1|   0|    1|          0|
+    |grp_qr_iteration_Pipeline_VITIS_LOOP_177_1_VITIS_LOOP_178_2_fu_88_ap_start_reg   |   1|   0|    1|          0|
+    |grp_qr_iteration_Pipeline_VITIS_LOOP_188_3_VITIS_LOOP_189_4_fu_93_ap_start_reg   |   1|   0|    1|          0|
+    |grp_qr_iteration_Pipeline_VITIS_LOOP_198_5_VITIS_LOOP_199_6_fu_126_ap_start_reg  |   1|   0|    1|          0|
+    |grp_qr_iteration_Pipeline_VITIS_LOOP_207_7_VITIS_LOOP_208_8_fu_116_ap_start_reg  |   1|   0|    1|          0|
+    |grp_qr_single_iteration_4_s_fu_100_ap_start_reg                                  |   1|   0|    1|          0|
+    |i_fu_68                                                                          |   8|   0|    8|          0|
+    |start_once_reg                                                                   |   1|   0|    1|          0|
+    +---------------------------------------------------------------------------------+----+----+-----+-----------+
+    |Total                                                                            |  28|   0|   28|          0|
+    +---------------------------------------------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++--------------------------------------------+-----+-----+------------+----------------------------------------------+--------------+
+|                  RTL Ports                 | Dir | Bits|  Protocol  |                 Source Object                |    C Type    |
++--------------------------------------------+-----+-----+------------+----------------------------------------------+--------------+
+|ap_clk                                      |   in|    1|  ap_ctrl_hs|  qr_iteration<4, default_qr_iteration_traits>|  return value|
+|ap_rst                                      |   in|    1|  ap_ctrl_hs|  qr_iteration<4, default_qr_iteration_traits>|  return value|
+|ap_start                                    |   in|    1|  ap_ctrl_hs|  qr_iteration<4, default_qr_iteration_traits>|  return value|
+|start_full_n                                |   in|    1|  ap_ctrl_hs|  qr_iteration<4, default_qr_iteration_traits>|  return value|
+|ap_done                                     |  out|    1|  ap_ctrl_hs|  qr_iteration<4, default_qr_iteration_traits>|  return value|
+|ap_continue                                 |   in|    1|  ap_ctrl_hs|  qr_iteration<4, default_qr_iteration_traits>|  return value|
+|ap_idle                                     |  out|    1|  ap_ctrl_hs|  qr_iteration<4, default_qr_iteration_traits>|  return value|
+|ap_ready                                    |  out|    1|  ap_ctrl_hs|  qr_iteration<4, default_qr_iteration_traits>|  return value|
+|start_out                                   |  out|    1|  ap_ctrl_hs|  qr_iteration<4, default_qr_iteration_traits>|  return value|
+|start_write                                 |  out|    1|  ap_ctrl_hs|  qr_iteration<4, default_qr_iteration_traits>|  return value|
+|matrixCovarianceStrm_dout                   |   in|   64|     ap_fifo|                          matrixCovarianceStrm|       pointer|
+|matrixCovarianceStrm_num_data_valid         |   in|    5|     ap_fifo|                          matrixCovarianceStrm|       pointer|
+|matrixCovarianceStrm_fifo_cap               |   in|    5|     ap_fifo|                          matrixCovarianceStrm|       pointer|
+|matrixCovarianceStrm_empty_n                |   in|    1|     ap_fifo|                          matrixCovarianceStrm|       pointer|
+|matrixCovarianceStrm_read                   |  out|    1|     ap_fifo|                          matrixCovarianceStrm|       pointer|
+|vectorCovarianceEigvalsStrm_din             |  out|   64|     ap_fifo|                   vectorCovarianceEigvalsStrm|       pointer|
+|vectorCovarianceEigvalsStrm_num_data_valid  |   in|    5|     ap_fifo|                   vectorCovarianceEigvalsStrm|       pointer|
+|vectorCovarianceEigvalsStrm_fifo_cap        |   in|    5|     ap_fifo|                   vectorCovarianceEigvalsStrm|       pointer|
+|vectorCovarianceEigvalsStrm_full_n          |   in|    1|     ap_fifo|                   vectorCovarianceEigvalsStrm|       pointer|
+|vectorCovarianceEigvalsStrm_write           |  out|    1|     ap_fifo|                   vectorCovarianceEigvalsStrm|       pointer|
+|matrixCovarianceEigvecsStrm_din             |  out|   64|     ap_fifo|                   matrixCovarianceEigvecsStrm|       pointer|
+|matrixCovarianceEigvecsStrm_num_data_valid  |   in|    5|     ap_fifo|                   matrixCovarianceEigvecsStrm|       pointer|
+|matrixCovarianceEigvecsStrm_fifo_cap        |   in|    5|     ap_fifo|                   matrixCovarianceEigvecsStrm|       pointer|
+|matrixCovarianceEigvecsStrm_full_n          |   in|    1|     ap_fifo|                   matrixCovarianceEigvecsStrm|       pointer|
+|matrixCovarianceEigvecsStrm_write           |  out|    1|     ap_fifo|                   matrixCovarianceEigvecsStrm|       pointer|
++--------------------------------------------+-----+-----+------------+----------------------------------------------+--------------+
+

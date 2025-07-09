@@ -1,17 +1,5 @@
 # This script segment is generated automatically by AutoPilot
 
-set name top_fmul_32ns_32ns_32_2_max_dsp_1
-if {${::AESL::PGuard_rtl_comp_handler}} {
-	::AP::rtl_comp_handler $name BINDTYPE {op} TYPE {fmul} IMPL {maxdsp} LATENCY 1 ALLOW_PRAGMA 1
-}
-
-
-set name top_fdiv_32ns_32ns_32_5_no_dsp_1
-if {${::AESL::PGuard_rtl_comp_handler}} {
-	::AP::rtl_comp_handler $name BINDTYPE {op} TYPE {fdiv} IMPL {fabric} LATENCY 4 ALLOW_PRAGMA 1
-}
-
-
 set name top_fptrunc_64ns_32_1_no_dsp_1
 if {${::AESL::PGuard_rtl_comp_handler}} {
 	::AP::rtl_comp_handler $name BINDTYPE {op} TYPE {fptrunc} IMPL {auto} LATENCY 0 ALLOW_PRAGMA 1
@@ -61,15 +49,15 @@ if {${::AESL::PGuard_autoexp_gen}} {
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 85 \
-    name vectorEigvalsStrm \
+    id 566 \
+    name vectorCovarianceEigvalsStrm \
     type fifo \
     dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_vectorEigvalsStrm \
+    corename dc_vectorCovarianceEigvalsStrm \
     op interface \
-    ports { vectorEigvalsStrm_dout { I 64 vector } vectorEigvalsStrm_empty_n { I 1 bit } vectorEigvalsStrm_read { O 1 bit } } \
+    ports { vectorCovarianceEigvalsStrm_dout { I 64 vector } vectorCovarianceEigvalsStrm_num_data_valid { I 5 vector } vectorCovarianceEigvalsStrm_fifo_cap { I 5 vector } vectorCovarianceEigvalsStrm_empty_n { I 1 bit } vectorCovarianceEigvalsStrm_read { O 1 bit } } \
 } "
 }
 

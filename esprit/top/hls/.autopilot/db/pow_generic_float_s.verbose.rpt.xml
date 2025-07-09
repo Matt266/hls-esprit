@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'pow_generic_float_s'" level="0">
-<item name = "Date">Tue Jul  8 14:28:57 2025
+<item name = "Date">Wed Jul  9 10:59:41 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -61,34 +61,34 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="mul_10s_36s_36_1_0_U15">mul_10s_36s_36_1_0, 0, 2, 0, 24, 0</column>
-<column name="mul_18ns_18ns_36_1_0_U22">mul_18ns_18ns_36_1_0, 0, 1, 0, 5, 0</column>
-<column name="mul_23ns_23ns_46_1_0_U16">mul_23ns_23ns_46_1_0, 0, 2, 0, 31, 0</column>
-<column name="mul_25ns_6ns_31_1_0_U18">mul_25ns_6ns_31_1_0, 0, 1, 0, 50, 0</column>
-<column name="mul_39ns_4ns_43_1_0_U19">mul_39ns_4ns_43_1_0, 0, 0, 0, 27, 0</column>
-<column name="mul_42s_25s_66_1_0_U17">mul_42s_25s_66_1_0, 0, 3, 0, 22, 0</column>
-<column name="mul_6ns_41ns_47_1_0_U12">mul_6ns_41ns_47_1_0, 0, 2, 0, 25, 0</column>
-<column name="mul_6ns_44ns_50_1_0_U13">mul_6ns_44ns_50_1_0, 0, 2, 0, 16, 0</column>
-<column name="mul_9s_45ns_52_1_0_U14">mul_9s_45ns_52_1_0, 0, 3, 0, 16, 0</column>
-<column name="sparsemux_19_8_32_1_0_U23">sparsemux_19_8_32_1_0, 0, 0, 0, 43, 0</column>
-<column name="sparsemux_7_2_1_1_0_U20">sparsemux_7_2_1_1_0, 0, 0, 0, 9, 0</column>
-<column name="sparsemux_7_2_1_1_0_U21">sparsemux_7_2_1_1_0, 0, 0, 0, 9, 0</column>
+<column name="mul_10s_36s_36_1_0_U498">mul_10s_36s_36_1_0, 0, 2, 0, 24, 0</column>
+<column name="mul_18ns_18ns_36_1_0_U505">mul_18ns_18ns_36_1_0, 0, 1, 0, 5, 0</column>
+<column name="mul_23ns_23ns_46_1_0_U499">mul_23ns_23ns_46_1_0, 0, 2, 0, 31, 0</column>
+<column name="mul_25ns_6ns_31_1_0_U501">mul_25ns_6ns_31_1_0, 0, 1, 0, 50, 0</column>
+<column name="mul_39ns_4ns_43_1_0_U502">mul_39ns_4ns_43_1_0, 0, 0, 0, 27, 0</column>
+<column name="mul_42s_25s_66_1_0_U500">mul_42s_25s_66_1_0, 0, 3, 0, 22, 0</column>
+<column name="mul_6ns_41ns_47_1_0_U495">mul_6ns_41ns_47_1_0, 0, 2, 0, 25, 0</column>
+<column name="mul_6ns_44ns_50_1_0_U496">mul_6ns_44ns_50_1_0, 0, 2, 0, 16, 0</column>
+<column name="mul_9s_45ns_52_1_0_U497">mul_9s_45ns_52_1_0, 0, 3, 0, 16, 0</column>
+<column name="sparsemux_19_8_32_1_0_U506">sparsemux_19_8_32_1_0, 0, 0, 0, 43, 0</column>
+<column name="sparsemux_7_2_1_1_0_U503">sparsemux_7_2_1_1_0, 0, 0, 0, 9, 0</column>
+<column name="sparsemux_7_2_1_1_0_U504">sparsemux_7_2_1_1_0, 0, 0, 0, 9, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
 <keys size="3">Instance, Module, Expression</keys>
-<column name="mac_muladd_13s_12ns_16s_25_4_0_U24">mac_muladd_13s_12ns_16s_25_4_0, i0 * i1 + i2</column>
+<column name="mac_muladd_13s_12ns_16s_25_4_0_U507">mac_muladd_13s_12ns_16s_25_4_0, i0 * i1 + i2</column>
 </table>
 </item>
 <item name = "Memory"><table name="" hasTotal="1">
 <keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
-<column name="pow_reduce_anonymous_namespace_log0_lut_table_array_U">pow_generic_float_s_pow_reduce_anonymous_namespace_log0_lut_table_array_ROM_Acud, 2, 0, 0, 0, 64, 56, 1, 3584</column>
-<column name="pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array_U">pow_generic_float_s_pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_bkb, 0, 6, 6, 0, 64, 6, 1, 384</column>
-<column name="pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array_U">pow_generic_float_s_pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_fYi, 2, 0, 0, 0, 64, 44, 1, 2816</column>
-<column name="pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array_U">pow_generic_float_s_pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4dEe, 0, 52, 13, 0, 16, 52, 1, 832</column>
-<column name="pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array_U">pow_generic_float_s_pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6eOg, 2, 0, 0, 0, 64, 49, 1, 3136</column>
-<column name="pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array_U">pow_generic_float_s_pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_arrg8j, 1, 0, 0, 0, 512, 27, 1, 13824</column>
-<column name="pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array_U">pow_generic_float_s_pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_arrayhbi, 0, 8, 4, 0, 32, 8, 1, 256</column>
+<column name="pow_reduce_anonymous_namespace_log0_lut_table_array_U">pow_generic_float_s_pow_reduce_anonymous_namespace_log0_lut_table_array_ROM_AkbM, 2, 0, 0, 0, 64, 56, 1, 3584</column>
+<column name="pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array_U">pow_generic_float_s_pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_jbC, 0, 6, 6, 0, 64, 6, 1, 384</column>
+<column name="pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array_U">pow_generic_float_s_pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_ncg, 2, 0, 0, 0, 64, 44, 1, 2816</column>
+<column name="pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array_U">pow_generic_float_s_pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4lbW, 0, 52, 13, 0, 16, 52, 1, 832</column>
+<column name="pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array_U">pow_generic_float_s_pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6mb6, 2, 0, 0, 0, 64, 49, 1, 3136</column>
+<column name="pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array_U">pow_generic_float_s_pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_arrocq, 1, 0, 0, 0, 512, 27, 1, 13824</column>
+<column name="pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array_U">pow_generic_float_s_pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_arraypcA, 0, 8, 4, 0, 32, 8, 1, 256</column>
 </table>
 </item>
 <item name = "FIFO"><table name="" hasTotal="1">
@@ -262,11 +262,11 @@
 <column name="or_ln378_1_reg_2361">1, 0, 1, 0</column>
 <column name="r_exp_reg_2430">10, 0, 10, 0</column>
 <column name="r_sign_reg_2379">1, 0, 1, 0</column>
-<column name="tmp_13_reg_2404">1, 0, 1, 0</column>
-<column name="tmp_13_reg_2404_pp0_iter3_reg">1, 0, 1, 0</column>
-<column name="tmp_17_reg_2419">1, 0, 1, 0</column>
-<column name="tmp_4_reg_2307">1, 0, 1, 0</column>
-<column name="tmp_4_reg_2307_pp0_iter1_reg">1, 0, 1, 0</column>
+<column name="tmp_10_reg_2404">1, 0, 1, 0</column>
+<column name="tmp_10_reg_2404_pp0_iter3_reg">1, 0, 1, 0</column>
+<column name="tmp_14_reg_2419">1, 0, 1, 0</column>
+<column name="tmp_7_reg_2307">1, 0, 1, 0</column>
+<column name="tmp_7_reg_2307_pp0_iter1_reg">1, 0, 1, 0</column>
 <column name="tmp_reg_2300">1, 0, 1, 0</column>
 <column name="tmp_reg_2300_pp0_iter1_reg">1, 0, 1, 0</column>
 <column name="trunc_ln522_1_reg_2350">40, 0, 40, 0</column>
@@ -279,7 +279,7 @@
 <column name="m_fix_reg_2399">64, 32, 27, 0</column>
 <column name="or_ln378_1_reg_2361">64, 32, 1, 0</column>
 <column name="r_sign_reg_2379">64, 32, 1, 0</column>
-<column name="tmp_17_reg_2419">64, 32, 1, 0</column>
+<column name="tmp_14_reg_2419">64, 32, 1, 0</column>
 <column name="x_is_n1_reg_2355">64, 32, 1, 0</column>
 </table>
 </item>

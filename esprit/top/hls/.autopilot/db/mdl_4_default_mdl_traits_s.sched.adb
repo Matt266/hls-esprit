@@ -16,7 +16,7 @@
 					<Obj class_id="5" tracking_level="0" version="0">
 						<type>1</type>
 						<id>1</id>
-						<name>vectorEigvalsStrm</name>
+						<name>vectorCovarianceEigvalsStrm</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -353,7 +353,7 @@
 						<name>eigvals</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>44</lineNumber>
+						<lineNumber>43</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -369,7 +369,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>44</second>
+										<second>43</second>
 									</item>
 								</second>
 							</item>
@@ -409,7 +409,7 @@
 						<name>noise_eigvals_0</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>45</lineNumber>
+						<lineNumber>44</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -425,7 +425,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>45</second>
+										<second>44</second>
 									</item>
 								</second>
 							</item>
@@ -465,7 +465,7 @@
 						<name>noise_eigvals_1</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>45</lineNumber>
+						<lineNumber>44</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -481,7 +481,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>45</second>
+										<second>44</second>
 									</item>
 								</second>
 							</item>
@@ -521,7 +521,7 @@
 						<name>noise_eigvals_2</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>45</lineNumber>
+						<lineNumber>44</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -537,7 +537,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>45</second>
+										<second>44</second>
 									</item>
 								</second>
 							</item>
@@ -577,7 +577,7 @@
 						<name>mdl_costs</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>46</lineNumber>
+						<lineNumber>45</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -593,7 +593,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>46</second>
+										<second>45</second>
 									</item>
 								</second>
 							</item>
@@ -720,7 +720,7 @@
 						<name>eigvals_addr</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -736,7 +736,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -778,7 +778,7 @@
 						<name>eigvals_load</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -794,7 +794,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -835,7 +835,7 @@
 						<name>noise_eigvals_0_addr_3</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -851,7 +851,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -890,10 +890,10 @@
 					<Obj>
 						<type>0</type>
 						<id>27</id>
-						<name>noise_eigvals_0_addr_3_write_ln58</name>
+						<name>noise_eigvals_0_addr_3_write_ln57</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -909,7 +909,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -950,7 +950,7 @@
 						<name>eigvals_addr_1</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -966,7 +966,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -1008,7 +1008,7 @@
 						<name>eigvals_load_1</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -1024,7 +1024,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -1065,7 +1065,7 @@
 						<name>noise_eigvals_0_addr</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -1081,7 +1081,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -1120,10 +1120,10 @@
 					<Obj>
 						<type>0</type>
 						<id>31</id>
-						<name>noise_eigvals_0_addr_write_ln58</name>
+						<name>noise_eigvals_0_addr_write_ln57</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -1139,7 +1139,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -1180,7 +1180,7 @@
 						<name>eigvals_addr_2</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -1196,7 +1196,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -1238,7 +1238,7 @@
 						<name>eigvals_load_2</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -1254,7 +1254,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -1295,7 +1295,7 @@
 						<name>noise_eigvals_0_addr_1</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -1311,7 +1311,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -1350,10 +1350,10 @@
 					<Obj>
 						<type>0</type>
 						<id>35</id>
-						<name>noise_eigvals_0_addr_1_write_ln58</name>
+						<name>noise_eigvals_0_addr_1_write_ln57</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -1369,7 +1369,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -1410,7 +1410,7 @@
 						<name>eigvals_addr_3</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -1426,7 +1426,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -1468,7 +1468,7 @@
 						<name>product</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -1484,7 +1484,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -1525,7 +1525,7 @@
 						<name>noise_eigvals_0_addr_2</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -1541,7 +1541,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -1580,10 +1580,10 @@
 					<Obj>
 						<type>0</type>
 						<id>39</id>
-						<name>noise_eigvals_0_addr_2_write_ln58</name>
+						<name>noise_eigvals_0_addr_2_write_ln57</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -1599,7 +1599,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -1821,7 +1821,7 @@
 						<name>amean</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>15</lineNumber>
+						<lineNumber>14</lineNumber>
 						<contextFuncName>arithmetic_mean</contextFuncName>
 						<contextNormFuncName>arithmetic_mean</contextNormFuncName>
 						<inlineStackInfo>
@@ -1837,14 +1837,14 @@
 											<first>./mdl.hpp</first>
 											<second>arithmetic_mean</second>
 										</first>
-										<second>15</second>
+										<second>14</second>
 									</item>
 									<item>
 										<first>
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>61</second>
+										<second>60</second>
 									</item>
 								</second>
 							</item>
@@ -1901,14 +1901,14 @@
 											<first>./mdl.hpp</first>
 											<second>geometric_mean</second>
 										</first>
-										<second>24</second>
+										<second>23</second>
 									</item>
 									<item>
 										<first>
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>62</second>
+										<second>61</second>
 									</item>
 								</second>
 							</item>
@@ -1976,10 +1976,10 @@
 					<Obj>
 						<type>0</type>
 						<id>46</id>
-						<name>x_assign_1</name>
+						<name>x_assign_9</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>64</lineNumber>
+						<lineNumber>63</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -1995,7 +1995,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>64</second>
+										<second>63</second>
 									</item>
 								</second>
 							</item>
@@ -2052,7 +2052,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>64</second>
+										<second>63</second>
 									</item>
 								</second>
 							</item>
@@ -2114,7 +2114,7 @@
 						<name>L</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>65</lineNumber>
+						<lineNumber>64</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -2130,7 +2130,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>65</second>
+										<second>64</second>
 									</item>
 								</second>
 							</item>
@@ -2171,7 +2171,7 @@
 						<name>conv</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>65</lineNumber>
+						<lineNumber>64</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -2187,7 +2187,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>65</second>
+										<second>64</second>
 									</item>
 								</second>
 							</item>
@@ -2228,7 +2228,7 @@
 						<name>mdl_costs_addr</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>65</lineNumber>
+						<lineNumber>64</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -2244,7 +2244,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>65</second>
+										<second>64</second>
 									</item>
 								</second>
 							</item>
@@ -2283,10 +2283,10 @@
 					<Obj>
 						<type>0</type>
 						<id>51</id>
-						<name>mdl_costs_addr_write_ln65</name>
+						<name>mdl_costs_addr_write_ln64</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>65</lineNumber>
+						<lineNumber>64</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -2302,7 +2302,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>65</second>
+										<second>64</second>
 									</item>
 								</second>
 							</item>
@@ -2343,7 +2343,7 @@
 						<name>noise_eigvals_1_addr_2</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -2359,7 +2359,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -2398,10 +2398,10 @@
 					<Obj>
 						<type>0</type>
 						<id>53</id>
-						<name>noise_eigvals_1_addr_2_write_ln58</name>
+						<name>noise_eigvals_1_addr_2_write_ln57</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -2417,7 +2417,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -2458,7 +2458,7 @@
 						<name>noise_eigvals_1_addr</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -2474,7 +2474,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -2513,10 +2513,10 @@
 					<Obj>
 						<type>0</type>
 						<id>55</id>
-						<name>noise_eigvals_1_addr_write_ln58</name>
+						<name>noise_eigvals_1_addr_write_ln57</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -2532,7 +2532,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -2573,7 +2573,7 @@
 						<name>noise_eigvals_1_addr_1</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -2589,7 +2589,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -2628,10 +2628,10 @@
 					<Obj>
 						<type>0</type>
 						<id>57</id>
-						<name>noise_eigvals_1_addr_1_write_ln58</name>
+						<name>noise_eigvals_1_addr_1_write_ln57</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -2647,7 +2647,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -2868,7 +2868,7 @@
 						<name>amean_1</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>15</lineNumber>
+						<lineNumber>14</lineNumber>
 						<contextFuncName>arithmetic_mean</contextFuncName>
 						<contextNormFuncName>arithmetic_mean</contextNormFuncName>
 						<inlineStackInfo>
@@ -2884,14 +2884,14 @@
 											<first>./mdl.hpp</first>
 											<second>arithmetic_mean</second>
 										</first>
-										<second>15</second>
+										<second>14</second>
 									</item>
 									<item>
 										<first>
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>61</second>
+										<second>60</second>
 									</item>
 								</second>
 							</item>
@@ -2948,14 +2948,14 @@
 											<first>./mdl.hpp</first>
 											<second>geometric_mean</second>
 										</first>
-										<second>24</second>
+										<second>23</second>
 									</item>
 									<item>
 										<first>
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>62</second>
+										<second>61</second>
 									</item>
 								</second>
 							</item>
@@ -3023,10 +3023,10 @@
 					<Obj>
 						<type>0</type>
 						<id>64</id>
-						<name>x_assign_2</name>
+						<name>x_assign_s</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>64</lineNumber>
+						<lineNumber>63</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -3042,7 +3042,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>64</second>
+										<second>63</second>
 									</item>
 								</second>
 							</item>
@@ -3099,7 +3099,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>64</second>
+										<second>63</second>
 									</item>
 								</second>
 							</item>
@@ -3161,7 +3161,7 @@
 						<name>L_1</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>65</lineNumber>
+						<lineNumber>64</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -3177,7 +3177,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>65</second>
+										<second>64</second>
 									</item>
 								</second>
 							</item>
@@ -3218,7 +3218,7 @@
 						<name>conv43_1</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>65</lineNumber>
+						<lineNumber>64</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -3234,7 +3234,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>65</second>
+										<second>64</second>
 									</item>
 								</second>
 							</item>
@@ -3275,7 +3275,7 @@
 						<name>mdl_costs_addr_1</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>65</lineNumber>
+						<lineNumber>64</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -3291,7 +3291,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>65</second>
+										<second>64</second>
 									</item>
 								</second>
 							</item>
@@ -3330,10 +3330,10 @@
 					<Obj>
 						<type>0</type>
 						<id>69</id>
-						<name>mdl_costs_addr_1_write_ln65</name>
+						<name>mdl_costs_addr_1_write_ln64</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>65</lineNumber>
+						<lineNumber>64</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -3349,7 +3349,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>65</second>
+										<second>64</second>
 									</item>
 								</second>
 							</item>
@@ -3390,7 +3390,7 @@
 						<name>noise_eigvals_2_addr_1</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -3406,7 +3406,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -3445,10 +3445,10 @@
 					<Obj>
 						<type>0</type>
 						<id>71</id>
-						<name>noise_eigvals_2_addr_1_write_ln58</name>
+						<name>noise_eigvals_2_addr_1_write_ln57</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -3464,7 +3464,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -3505,7 +3505,7 @@
 						<name>noise_eigvals_2_addr</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -3521,7 +3521,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -3560,10 +3560,10 @@
 					<Obj>
 						<type>0</type>
 						<id>73</id>
-						<name>noise_eigvals_2_addr_write_ln58</name>
+						<name>noise_eigvals_2_addr_write_ln57</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
+						<lineNumber>57</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -3579,7 +3579,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>57</second>
 									</item>
 								</second>
 							</item>
@@ -3799,7 +3799,7 @@
 						<name>amean_2</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>15</lineNumber>
+						<lineNumber>14</lineNumber>
 						<contextFuncName>arithmetic_mean</contextFuncName>
 						<contextNormFuncName>arithmetic_mean</contextNormFuncName>
 						<inlineStackInfo>
@@ -3815,14 +3815,14 @@
 											<first>./mdl.hpp</first>
 											<second>arithmetic_mean</second>
 										</first>
-										<second>15</second>
+										<second>14</second>
 									</item>
 									<item>
 										<first>
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>61</second>
+										<second>60</second>
 									</item>
 								</second>
 							</item>
@@ -3879,14 +3879,14 @@
 											<first>./mdl.hpp</first>
 											<second>geometric_mean</second>
 										</first>
-										<second>24</second>
+										<second>23</second>
 									</item>
 									<item>
 										<first>
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>62</second>
+										<second>61</second>
 									</item>
 								</second>
 							</item>
@@ -3957,7 +3957,7 @@
 						<name>x_assign_3</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>64</lineNumber>
+						<lineNumber>63</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -3973,7 +3973,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>64</second>
+										<second>63</second>
 									</item>
 								</second>
 							</item>
@@ -4011,7 +4011,7 @@
 					<Obj>
 						<type>0</type>
 						<id>81</id>
-						<name>tmp_11</name>
+						<name>tmp_47</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>9</lineNumber>
@@ -4030,7 +4030,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>64</second>
+										<second>63</second>
 									</item>
 								</second>
 							</item>
@@ -4092,7 +4092,7 @@
 						<name>L_2</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>64</lineNumber>
+						<lineNumber>63</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -4108,7 +4108,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>64</second>
+										<second>63</second>
 									</item>
 								</second>
 							</item>
@@ -4149,7 +4149,7 @@
 						<name>conv32_2</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>65</lineNumber>
+						<lineNumber>64</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -4165,7 +4165,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>65</second>
+										<second>64</second>
 									</item>
 								</second>
 							</item>
@@ -4205,7 +4205,7 @@
 						<name>add42_2</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>65</lineNumber>
+						<lineNumber>64</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -4221,7 +4221,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>65</second>
+										<second>64</second>
 									</item>
 								</second>
 							</item>
@@ -4262,7 +4262,7 @@
 						<name>conv43_2</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>65</lineNumber>
+						<lineNumber>64</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -4278,7 +4278,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>65</second>
+										<second>64</second>
 									</item>
 								</second>
 							</item>
@@ -4318,7 +4318,7 @@
 						<name>mdl_costs_addr_2</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>65</lineNumber>
+						<lineNumber>64</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -4334,7 +4334,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>65</second>
+										<second>64</second>
 									</item>
 								</second>
 							</item>
@@ -4373,10 +4373,10 @@
 					<Obj>
 						<type>0</type>
 						<id>87</id>
-						<name>mdl_costs_addr_2_write_ln65</name>
+						<name>mdl_costs_addr_2_write_ln64</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>65</lineNumber>
+						<lineNumber>64</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -4392,7 +4392,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>65</second>
+										<second>64</second>
 									</item>
 								</second>
 							</item>
@@ -4433,7 +4433,7 @@
 						<name>sum</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>13</lineNumber>
+						<lineNumber>12</lineNumber>
 						<contextFuncName>arithmetic_mean</contextFuncName>
 						<contextNormFuncName>arithmetic_mean</contextNormFuncName>
 						<inlineStackInfo>
@@ -4449,14 +4449,14 @@
 											<first>./mdl.hpp</first>
 											<second>arithmetic_mean</second>
 										</first>
-										<second>13</second>
+										<second>12</second>
 									</item>
 									<item>
 										<first>
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>61</second>
+										<second>60</second>
 									</item>
 								</second>
 							</item>
@@ -4513,14 +4513,14 @@
 											<first>./mdl.hpp</first>
 											<second>geometric_mean</second>
 										</first>
-										<second>24</second>
+										<second>23</second>
 									</item>
 									<item>
 										<first>
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>62</second>
+										<second>61</second>
 									</item>
 								</second>
 							</item>
@@ -4588,10 +4588,10 @@
 					<Obj>
 						<type>0</type>
 						<id>90</id>
-						<name>x_assign_5</name>
+						<name>x_assign_4</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>64</lineNumber>
+						<lineNumber>63</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -4607,7 +4607,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>64</second>
+										<second>63</second>
 									</item>
 								</second>
 							</item>
@@ -4645,7 +4645,7 @@
 					<Obj>
 						<type>0</type>
 						<id>91</id>
-						<name>tmp_12</name>
+						<name>tmp_48</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>9</lineNumber>
@@ -4664,7 +4664,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>64</second>
+										<second>63</second>
 									</item>
 								</second>
 							</item>
@@ -4726,7 +4726,7 @@
 						<name>L_3</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>65</lineNumber>
+						<lineNumber>64</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -4742,7 +4742,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>65</second>
+										<second>64</second>
 									</item>
 								</second>
 							</item>
@@ -4783,7 +4783,7 @@
 						<name>conv43_3</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>65</lineNumber>
+						<lineNumber>64</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -4799,7 +4799,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>65</second>
+										<second>64</second>
 									</item>
 								</second>
 							</item>
@@ -4840,7 +4840,7 @@
 						<name>mdl_costs_addr_3</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>65</lineNumber>
+						<lineNumber>64</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -4856,7 +4856,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>65</second>
+										<second>64</second>
 									</item>
 								</second>
 							</item>
@@ -4895,10 +4895,10 @@
 					<Obj>
 						<type>0</type>
 						<id>95</id>
-						<name>mdl_costs_addr_3_write_ln65</name>
+						<name>mdl_costs_addr_3_write_ln64</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>65</lineNumber>
+						<lineNumber>64</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -4914,7 +4914,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>65</second>
+										<second>64</second>
 									</item>
 								</second>
 							</item>
@@ -5044,10 +5044,10 @@
 					<Obj>
 						<type>0</type>
 						<id>98</id>
-						<name>_ln68</name>
+						<name>_ln67</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>68</lineNumber>
+						<lineNumber>67</lineNumber>
 						<contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
 						<contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
 						<inlineStackInfo>
@@ -5063,7 +5063,7 @@
 											<first>./mdl.hpp</first>
 											<second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
 										</first>
-										<second>68</second>
+										<second>67</second>
 									</item>
 								</second>
 							</item>
@@ -5135,7 +5135,7 @@
 					<Obj>
 						<type>2</type>
 						<id>115</id>
-						<name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_48_1</name>
+						<name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -5159,7 +5159,7 @@
 					<bitwidth>0</bitwidth>
 				</Value>
 				<const_type>6</const_type>
-				<content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_48_1&gt;</content>
+				<content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_47_1&gt;</content>
 			</item>
 			<item class_id_reference="16" object_id="_93">
 				<Value>
@@ -5259,7 +5259,7 @@
 					<Obj>
 						<type>2</type>
 						<id>158</id>
-						<name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_1</name>
+						<name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_1</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -5283,14 +5283,14 @@
 					<bitwidth>0</bitwidth>
 				</Value>
 				<const_type>6</const_type>
-				<content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_11_1&gt;</content>
+				<content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_10_1&gt;</content>
 			</item>
 			<item class_id_reference="16" object_id="_97">
 				<Value>
 					<Obj>
 						<type>2</type>
 						<id>163</id>
-						<name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_1</name>
+						<name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_1</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -5314,7 +5314,7 @@
 					<bitwidth>0</bitwidth>
 				</Value>
 				<const_type>6</const_type>
-				<content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_20_1&gt;</content>
+				<content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_19_1&gt;</content>
 			</item>
 			<item class_id_reference="16" object_id="_98">
 				<Value>
@@ -5445,7 +5445,7 @@
 					<Obj>
 						<type>2</type>
 						<id>206</id>
-						<name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_11</name>
+						<name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_16</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -5469,14 +5469,14 @@
 					<bitwidth>0</bitwidth>
 				</Value>
 				<const_type>6</const_type>
-				<content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_11_11&gt;</content>
+				<content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_10_16&gt;</content>
 			</item>
 			<item class_id_reference="16" object_id="_103">
 				<Value>
 					<Obj>
 						<type>2</type>
 						<id>211</id>
-						<name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_12</name>
+						<name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_17</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -5500,7 +5500,7 @@
 					<bitwidth>0</bitwidth>
 				</Value>
 				<const_type>6</const_type>
-				<content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_20_12&gt;</content>
+				<content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_19_17&gt;</content>
 			</item>
 			<item class_id_reference="16" object_id="_104">
 				<Value>
@@ -5631,7 +5631,7 @@
 					<Obj>
 						<type>2</type>
 						<id>248</id>
-						<name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_13</name>
+						<name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_18</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -5655,14 +5655,14 @@
 					<bitwidth>0</bitwidth>
 				</Value>
 				<const_type>6</const_type>
-				<content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_11_13&gt;</content>
+				<content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_10_18&gt;</content>
 			</item>
 			<item class_id_reference="16" object_id="_109">
 				<Value>
 					<Obj>
 						<type>2</type>
 						<id>253</id>
-						<name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_14</name>
+						<name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_19</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -5686,7 +5686,7 @@
 					<bitwidth>0</bitwidth>
 				</Value>
 				<const_type>6</const_type>
-				<content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_20_14&gt;</content>
+				<content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_19_19&gt;</content>
 			</item>
 			<item class_id_reference="16" object_id="_110">
 				<Value>
@@ -5910,7 +5910,7 @@
 					<Obj>
 						<type>2</type>
 						<id>303</id>
-						<name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_29_1</name>
+						<name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_28_1</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -5934,7 +5934,7 @@
 					<bitwidth>0</bitwidth>
 				</Value>
 				<const_type>6</const_type>
-				<content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_29_1&gt;</content>
+				<content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_28_1&gt;</content>
 			</item>
 		</consts>
 		<blocks class_id="17" tracking_level="0" version="0">

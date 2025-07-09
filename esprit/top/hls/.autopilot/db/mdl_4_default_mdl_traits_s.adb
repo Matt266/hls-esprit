@@ -16,7 +16,7 @@
             <Obj class_id="5" tracking_level="0" version="0">
               <type>1</type>
               <id>1</id>
-              <name>vectorEigvalsStrm</name>
+              <name>vectorCovarianceEigvalsStrm</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -353,7 +353,7 @@
               <name>eigvals</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>44</lineNumber>
+              <lineNumber>43</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -369,7 +369,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>44</second>
+                      <second>43</second>
                     </item>
                   </second>
                 </item>
@@ -409,7 +409,7 @@
               <name>noise_eigvals_0</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>45</lineNumber>
+              <lineNumber>44</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -425,7 +425,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>45</second>
+                      <second>44</second>
                     </item>
                   </second>
                 </item>
@@ -465,7 +465,7 @@
               <name>noise_eigvals_1</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>45</lineNumber>
+              <lineNumber>44</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -481,7 +481,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>45</second>
+                      <second>44</second>
                     </item>
                   </second>
                 </item>
@@ -521,7 +521,7 @@
               <name>noise_eigvals_2</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>45</lineNumber>
+              <lineNumber>44</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -537,7 +537,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>45</second>
+                      <second>44</second>
                     </item>
                   </second>
                 </item>
@@ -577,7 +577,7 @@
               <name>mdl_costs</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>46</lineNumber>
+              <lineNumber>45</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -593,13 +593,13 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>46</second>
+                      <second>45</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName>mdl_costs</originalName>
-              <rtlName>fmul_32ns_32ns_32_2_max_dsp_1_U66</rtlName>
+              <rtlName>fmul_32ns_32ns_32_2_max_dsp_1_U549</rtlName>
               <control>auto</control>
               <opType>ram_t2p</opType>
               <implIndex>auto</implIndex>
@@ -683,7 +683,7 @@
                 <item_version>0</item_version>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_48_1_fu_319</rtlName>
+              <rtlName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1_fu_319</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -720,7 +720,7 @@
               <name>eigvals_addr</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -736,7 +736,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -778,7 +778,7 @@
               <name>eigvals_load</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -794,7 +794,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -835,7 +835,7 @@
               <name>noise_eigvals_0_addr_3</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -851,7 +851,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -890,10 +890,10 @@
             <Obj>
               <type>0</type>
               <id>27</id>
-              <name>noise_eigvals_0_addr_3_write_ln58</name>
+              <name>noise_eigvals_0_addr_3_write_ln57</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -909,7 +909,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -950,7 +950,7 @@
               <name>eigvals_addr_1</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -966,7 +966,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -1008,7 +1008,7 @@
               <name>eigvals_load_1</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -1024,7 +1024,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -1065,7 +1065,7 @@
               <name>noise_eigvals_0_addr</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -1081,7 +1081,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -1120,10 +1120,10 @@
             <Obj>
               <type>0</type>
               <id>31</id>
-              <name>noise_eigvals_0_addr_write_ln58</name>
+              <name>noise_eigvals_0_addr_write_ln57</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -1139,7 +1139,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -1180,7 +1180,7 @@
               <name>eigvals_addr_2</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -1196,7 +1196,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -1238,7 +1238,7 @@
               <name>eigvals_load_2</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -1254,7 +1254,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -1295,7 +1295,7 @@
               <name>noise_eigvals_0_addr_1</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -1311,7 +1311,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -1350,10 +1350,10 @@
             <Obj>
               <type>0</type>
               <id>35</id>
-              <name>noise_eigvals_0_addr_1_write_ln58</name>
+              <name>noise_eigvals_0_addr_1_write_ln57</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -1369,7 +1369,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -1410,7 +1410,7 @@
               <name>eigvals_addr_3</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -1426,7 +1426,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -1468,7 +1468,7 @@
               <name>product</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -1484,7 +1484,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -1525,7 +1525,7 @@
               <name>noise_eigvals_0_addr_2</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -1541,7 +1541,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -1580,10 +1580,10 @@
             <Obj>
               <type>0</type>
               <id>39</id>
-              <name>noise_eigvals_0_addr_2_write_ln58</name>
+              <name>noise_eigvals_0_addr_2_write_ln57</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -1599,7 +1599,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -1648,7 +1648,7 @@
                 <item_version>0</item_version>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_1_fu_392</rtlName>
+              <rtlName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_1_fu_392</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1740,7 +1740,7 @@
                 <item_version>0</item_version>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_1_fu_410</rtlName>
+              <rtlName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_1_fu_410</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1821,7 +1821,7 @@
               <name>amean</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>15</lineNumber>
+              <lineNumber>14</lineNumber>
               <contextFuncName>arithmetic_mean</contextFuncName>
               <contextNormFuncName>arithmetic_mean</contextNormFuncName>
               <inlineStackInfo>
@@ -1837,20 +1837,20 @@
                         <first>./mdl.hpp</first>
                         <second>arithmetic_mean</second>
                       </first>
-                      <second>15</second>
+                      <second>14</second>
                     </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>61</second>
+                      <second>60</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName>amean</originalName>
-              <rtlName>fmul_32ns_32ns_32_2_max_dsp_1_U64</rtlName>
+              <rtlName>fmul_32ns_32ns_32_2_max_dsp_1_U547</rtlName>
               <control>auto</control>
               <opType>fmul</opType>
               <implIndex>maxdsp</implIndex>
@@ -1901,14 +1901,14 @@
                         <first>./mdl.hpp</first>
                         <second>geometric_mean</second>
                       </first>
-                      <second>24</second>
+                      <second>23</second>
                     </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>62</second>
+                      <second>61</second>
                     </item>
                   </second>
                 </item>
@@ -1976,10 +1976,10 @@
             <Obj>
               <type>0</type>
               <id>46</id>
-              <name>x_assign_1</name>
+              <name>x_assign_9</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>64</lineNumber>
+              <lineNumber>63</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -1995,13 +1995,13 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>64</second>
+                      <second>63</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName>x</originalName>
-              <rtlName>fdiv_32ns_32ns_32_5_no_dsp_1_U67</rtlName>
+              <rtlName>fdiv_32ns_32ns_32_5_no_dsp_1_U550</rtlName>
               <control>auto</control>
               <opType>fdiv</opType>
               <implIndex>fabric</implIndex>
@@ -2052,7 +2052,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>64</second>
+                      <second>63</second>
                     </item>
                   </second>
                 </item>
@@ -2079,7 +2079,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>flog_32ns_32ns_32_3_full_dsp_1_U72</rtlName>
+              <rtlName>flog_32ns_32ns_32_3_full_dsp_1_U555</rtlName>
               <control>auto</control>
               <opType>flog</opType>
               <implIndex>fulldsp</implIndex>
@@ -2114,7 +2114,7 @@
               <name>L</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>65</lineNumber>
+              <lineNumber>64</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -2130,13 +2130,13 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>65</second>
+                      <second>64</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName>L</originalName>
-              <rtlName>fmul_32ns_32ns_32_2_max_dsp_1_U64</rtlName>
+              <rtlName>fmul_32ns_32ns_32_2_max_dsp_1_U547</rtlName>
               <control>auto</control>
               <opType>fmul</opType>
               <implIndex>maxdsp</implIndex>
@@ -2171,7 +2171,7 @@
               <name>conv</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>65</lineNumber>
+              <lineNumber>64</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -2187,13 +2187,13 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>65</second>
+                      <second>64</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fadd_32ns_32ns_32_2_full_dsp_1_U62</rtlName>
+              <rtlName>fadd_32ns_32ns_32_2_full_dsp_1_U545</rtlName>
               <control>auto</control>
               <opType>fadd</opType>
               <implIndex>fulldsp</implIndex>
@@ -2228,7 +2228,7 @@
               <name>mdl_costs_addr</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>65</lineNumber>
+              <lineNumber>64</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -2244,7 +2244,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>65</second>
+                      <second>64</second>
                     </item>
                   </second>
                 </item>
@@ -2283,10 +2283,10 @@
             <Obj>
               <type>0</type>
               <id>51</id>
-              <name>mdl_costs_addr_write_ln65</name>
+              <name>mdl_costs_addr_write_ln64</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>65</lineNumber>
+              <lineNumber>64</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -2302,7 +2302,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>65</second>
+                      <second>64</second>
                     </item>
                   </second>
                 </item>
@@ -2343,7 +2343,7 @@
               <name>noise_eigvals_1_addr_2</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -2359,7 +2359,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -2398,10 +2398,10 @@
             <Obj>
               <type>0</type>
               <id>53</id>
-              <name>noise_eigvals_1_addr_2_write_ln58</name>
+              <name>noise_eigvals_1_addr_2_write_ln57</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -2417,7 +2417,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -2458,7 +2458,7 @@
               <name>noise_eigvals_1_addr</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -2474,7 +2474,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -2513,10 +2513,10 @@
             <Obj>
               <type>0</type>
               <id>55</id>
-              <name>noise_eigvals_1_addr_write_ln58</name>
+              <name>noise_eigvals_1_addr_write_ln57</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -2532,7 +2532,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -2573,7 +2573,7 @@
               <name>noise_eigvals_1_addr_1</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -2589,7 +2589,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -2628,10 +2628,10 @@
             <Obj>
               <type>0</type>
               <id>57</id>
-              <name>noise_eigvals_1_addr_1_write_ln58</name>
+              <name>noise_eigvals_1_addr_1_write_ln57</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -2647,7 +2647,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -2696,7 +2696,7 @@
                 <item_version>0</item_version>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_11_fu_398</rtlName>
+              <rtlName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_16_fu_398</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -2787,7 +2787,7 @@
                 <item_version>0</item_version>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_12_fu_416</rtlName>
+              <rtlName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_17_fu_416</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -2868,7 +2868,7 @@
               <name>amean_1</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>15</lineNumber>
+              <lineNumber>14</lineNumber>
               <contextFuncName>arithmetic_mean</contextFuncName>
               <contextNormFuncName>arithmetic_mean</contextNormFuncName>
               <inlineStackInfo>
@@ -2884,20 +2884,20 @@
                         <first>./mdl.hpp</first>
                         <second>arithmetic_mean</second>
                       </first>
-                      <second>15</second>
+                      <second>14</second>
                     </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>61</second>
+                      <second>60</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName>amean</originalName>
-              <rtlName>fdiv_32ns_32ns_32_5_no_dsp_1_U67</rtlName>
+              <rtlName>fdiv_32ns_32ns_32_5_no_dsp_1_U550</rtlName>
               <control>auto</control>
               <opType>fdiv</opType>
               <implIndex>fabric</implIndex>
@@ -2948,14 +2948,14 @@
                         <first>./mdl.hpp</first>
                         <second>geometric_mean</second>
                       </first>
-                      <second>24</second>
+                      <second>23</second>
                     </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>62</second>
+                      <second>61</second>
                     </item>
                   </second>
                 </item>
@@ -3023,10 +3023,10 @@
             <Obj>
               <type>0</type>
               <id>64</id>
-              <name>x_assign_2</name>
+              <name>x_assign_s</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>64</lineNumber>
+              <lineNumber>63</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -3042,13 +3042,13 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>64</second>
+                      <second>63</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName>x</originalName>
-              <rtlName>fdiv_32ns_32ns_32_5_no_dsp_1_U68</rtlName>
+              <rtlName>fdiv_32ns_32ns_32_5_no_dsp_1_U551</rtlName>
               <control>auto</control>
               <opType>fdiv</opType>
               <implIndex>fabric</implIndex>
@@ -3099,7 +3099,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>64</second>
+                      <second>63</second>
                     </item>
                   </second>
                 </item>
@@ -3126,7 +3126,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>flog_32ns_32ns_32_3_full_dsp_1_U73</rtlName>
+              <rtlName>flog_32ns_32ns_32_3_full_dsp_1_U556</rtlName>
               <control>auto</control>
               <opType>flog</opType>
               <implIndex>fulldsp</implIndex>
@@ -3161,7 +3161,7 @@
               <name>L_1</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>65</lineNumber>
+              <lineNumber>64</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -3177,13 +3177,13 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>65</second>
+                      <second>64</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName>L</originalName>
-              <rtlName>fmul_32ns_32ns_32_2_max_dsp_1_U65</rtlName>
+              <rtlName>fmul_32ns_32ns_32_2_max_dsp_1_U548</rtlName>
               <control>auto</control>
               <opType>fmul</opType>
               <implIndex>maxdsp</implIndex>
@@ -3218,7 +3218,7 @@
               <name>conv43_1</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>65</lineNumber>
+              <lineNumber>64</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -3234,13 +3234,13 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>65</second>
+                      <second>64</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fadd_32ns_32ns_32_2_full_dsp_1_U63</rtlName>
+              <rtlName>fadd_32ns_32ns_32_2_full_dsp_1_U546</rtlName>
               <control>auto</control>
               <opType>fadd</opType>
               <implIndex>fulldsp</implIndex>
@@ -3275,7 +3275,7 @@
               <name>mdl_costs_addr_1</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>65</lineNumber>
+              <lineNumber>64</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -3291,7 +3291,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>65</second>
+                      <second>64</second>
                     </item>
                   </second>
                 </item>
@@ -3330,10 +3330,10 @@
             <Obj>
               <type>0</type>
               <id>69</id>
-              <name>mdl_costs_addr_1_write_ln65</name>
+              <name>mdl_costs_addr_1_write_ln64</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>65</lineNumber>
+              <lineNumber>64</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -3349,7 +3349,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>65</second>
+                      <second>64</second>
                     </item>
                   </second>
                 </item>
@@ -3390,7 +3390,7 @@
               <name>noise_eigvals_2_addr_1</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -3406,7 +3406,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -3445,10 +3445,10 @@
             <Obj>
               <type>0</type>
               <id>71</id>
-              <name>noise_eigvals_2_addr_1_write_ln58</name>
+              <name>noise_eigvals_2_addr_1_write_ln57</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -3464,7 +3464,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -3505,7 +3505,7 @@
               <name>noise_eigvals_2_addr</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -3521,7 +3521,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -3560,10 +3560,10 @@
             <Obj>
               <type>0</type>
               <id>73</id>
-              <name>noise_eigvals_2_addr_write_ln58</name>
+              <name>noise_eigvals_2_addr_write_ln57</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>58</lineNumber>
+              <lineNumber>57</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -3579,7 +3579,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>58</second>
+                      <second>57</second>
                     </item>
                   </second>
                 </item>
@@ -3628,7 +3628,7 @@
                 <item_version>0</item_version>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_13_fu_404</rtlName>
+              <rtlName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_18_fu_404</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -3718,7 +3718,7 @@
                 <item_version>0</item_version>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_14_fu_422</rtlName>
+              <rtlName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_19_fu_422</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -3799,7 +3799,7 @@
               <name>amean_2</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>15</lineNumber>
+              <lineNumber>14</lineNumber>
               <contextFuncName>arithmetic_mean</contextFuncName>
               <contextNormFuncName>arithmetic_mean</contextNormFuncName>
               <inlineStackInfo>
@@ -3815,20 +3815,20 @@
                         <first>./mdl.hpp</first>
                         <second>arithmetic_mean</second>
                       </first>
-                      <second>15</second>
+                      <second>14</second>
                     </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>61</second>
+                      <second>60</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName>amean</originalName>
-              <rtlName>fmul_32ns_32ns_32_2_max_dsp_1_U65</rtlName>
+              <rtlName>fmul_32ns_32ns_32_2_max_dsp_1_U548</rtlName>
               <control>auto</control>
               <opType>fmul</opType>
               <implIndex>maxdsp</implIndex>
@@ -3879,14 +3879,14 @@
                         <first>./mdl.hpp</first>
                         <second>geometric_mean</second>
                       </first>
-                      <second>24</second>
+                      <second>23</second>
                     </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>62</second>
+                      <second>61</second>
                     </item>
                   </second>
                 </item>
@@ -3957,7 +3957,7 @@
               <name>x_assign_3</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>64</lineNumber>
+              <lineNumber>63</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -3973,13 +3973,13 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>64</second>
+                      <second>63</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName>x</originalName>
-              <rtlName>fdiv_32ns_32ns_32_5_no_dsp_1_U69</rtlName>
+              <rtlName>fdiv_32ns_32ns_32_5_no_dsp_1_U552</rtlName>
               <control>auto</control>
               <opType>fdiv</opType>
               <implIndex>fabric</implIndex>
@@ -4011,7 +4011,7 @@
             <Obj>
               <type>0</type>
               <id>81</id>
-              <name>tmp_11</name>
+              <name>tmp_47</name>
               <fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp</fileName>
               <fileDirectory>../../../../../../../../../scratch/2024.1/hls_product/545/2024.1/src/shared/hls/clib/hlsmath</fileDirectory>
               <lineNumber>9</lineNumber>
@@ -4030,7 +4030,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>64</second>
+                      <second>63</second>
                     </item>
                   </second>
                 </item>
@@ -4057,7 +4057,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>flog_32ns_32ns_32_3_full_dsp_1_U74</rtlName>
+              <rtlName>flog_32ns_32ns_32_3_full_dsp_1_U557</rtlName>
               <control>auto</control>
               <opType>flog</opType>
               <implIndex>fulldsp</implIndex>
@@ -4092,7 +4092,7 @@
               <name>L_2</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>64</lineNumber>
+              <lineNumber>63</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -4108,13 +4108,13 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>64</second>
+                      <second>63</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName>L</originalName>
-              <rtlName>fmul_32ns_32ns_32_2_max_dsp_1_U66</rtlName>
+              <rtlName>fmul_32ns_32ns_32_2_max_dsp_1_U549</rtlName>
               <control>auto</control>
               <opType>fmul</opType>
               <implIndex>maxdsp</implIndex>
@@ -4149,7 +4149,7 @@
               <name>conv32_2</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>65</lineNumber>
+              <lineNumber>64</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -4165,13 +4165,13 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>65</second>
+                      <second>64</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fpext_32ns_64_1_no_dsp_1_U71</rtlName>
+              <rtlName>fpext_32ns_64_1_no_dsp_1_U554</rtlName>
               <control>auto</control>
               <opType>fpext</opType>
               <implIndex>auto</implIndex>
@@ -4205,7 +4205,7 @@
               <name>add42_2</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>65</lineNumber>
+              <lineNumber>64</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -4221,13 +4221,13 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>65</second>
+                      <second>64</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>dadd_64ns_64ns_64_2_full_dsp_1_U75</rtlName>
+              <rtlName>dadd_64ns_64ns_64_2_full_dsp_1_U558</rtlName>
               <control>auto</control>
               <opType>dadd</opType>
               <implIndex>fulldsp</implIndex>
@@ -4262,7 +4262,7 @@
               <name>conv43_2</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>65</lineNumber>
+              <lineNumber>64</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -4278,13 +4278,13 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>65</second>
+                      <second>64</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fptrunc_64ns_32_1_no_dsp_1_U70</rtlName>
+              <rtlName>fptrunc_64ns_32_1_no_dsp_1_U553</rtlName>
               <control>auto</control>
               <opType>fptrunc</opType>
               <implIndex>auto</implIndex>
@@ -4318,7 +4318,7 @@
               <name>mdl_costs_addr_2</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>65</lineNumber>
+              <lineNumber>64</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -4334,7 +4334,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>65</second>
+                      <second>64</second>
                     </item>
                   </second>
                 </item>
@@ -4373,10 +4373,10 @@
             <Obj>
               <type>0</type>
               <id>87</id>
-              <name>mdl_costs_addr_2_write_ln65</name>
+              <name>mdl_costs_addr_2_write_ln64</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>65</lineNumber>
+              <lineNumber>64</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -4392,7 +4392,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>65</second>
+                      <second>64</second>
                     </item>
                   </second>
                 </item>
@@ -4433,7 +4433,7 @@
               <name>sum</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>13</lineNumber>
+              <lineNumber>12</lineNumber>
               <contextFuncName>arithmetic_mean</contextFuncName>
               <contextNormFuncName>arithmetic_mean</contextNormFuncName>
               <inlineStackInfo>
@@ -4449,20 +4449,20 @@
                         <first>./mdl.hpp</first>
                         <second>arithmetic_mean</second>
                       </first>
-                      <second>13</second>
+                      <second>12</second>
                     </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>61</second>
+                      <second>60</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName>sum</originalName>
-              <rtlName>fadd_32ns_32ns_32_2_full_dsp_1_U62</rtlName>
+              <rtlName>fadd_32ns_32ns_32_2_full_dsp_1_U545</rtlName>
               <control>auto</control>
               <opType>fadd</opType>
               <implIndex>fulldsp</implIndex>
@@ -4513,14 +4513,14 @@
                         <first>./mdl.hpp</first>
                         <second>geometric_mean</second>
                       </first>
-                      <second>24</second>
+                      <second>23</second>
                     </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>62</second>
+                      <second>61</second>
                     </item>
                   </second>
                 </item>
@@ -4588,10 +4588,10 @@
             <Obj>
               <type>0</type>
               <id>90</id>
-              <name>x_assign_5</name>
+              <name>x_assign_4</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>64</lineNumber>
+              <lineNumber>63</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -4607,13 +4607,13 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>64</second>
+                      <second>63</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName>x</originalName>
-              <rtlName>fdiv_32ns_32ns_32_5_no_dsp_1_U68</rtlName>
+              <rtlName>fdiv_32ns_32ns_32_5_no_dsp_1_U551</rtlName>
               <control>auto</control>
               <opType>fdiv</opType>
               <implIndex>fabric</implIndex>
@@ -4645,7 +4645,7 @@
             <Obj>
               <type>0</type>
               <id>91</id>
-              <name>tmp_12</name>
+              <name>tmp_48</name>
               <fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_log_float.cpp</fileName>
               <fileDirectory>../../../../../../../../../scratch/2024.1/hls_product/545/2024.1/src/shared/hls/clib/hlsmath</fileDirectory>
               <lineNumber>9</lineNumber>
@@ -4664,7 +4664,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>64</second>
+                      <second>63</second>
                     </item>
                   </second>
                 </item>
@@ -4691,7 +4691,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>flog_32ns_32ns_32_3_full_dsp_1_U72</rtlName>
+              <rtlName>flog_32ns_32ns_32_3_full_dsp_1_U555</rtlName>
               <control>auto</control>
               <opType>flog</opType>
               <implIndex>fulldsp</implIndex>
@@ -4726,7 +4726,7 @@
               <name>L_3</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>65</lineNumber>
+              <lineNumber>64</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -4742,13 +4742,13 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>65</second>
+                      <second>64</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName>L</originalName>
-              <rtlName>fmul_32ns_32ns_32_2_max_dsp_1_U64</rtlName>
+              <rtlName>fmul_32ns_32ns_32_2_max_dsp_1_U547</rtlName>
               <control>auto</control>
               <opType>fmul</opType>
               <implIndex>maxdsp</implIndex>
@@ -4783,7 +4783,7 @@
               <name>conv43_3</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>65</lineNumber>
+              <lineNumber>64</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -4799,13 +4799,13 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>65</second>
+                      <second>64</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fadd_32ns_32ns_32_2_full_dsp_1_U62</rtlName>
+              <rtlName>fadd_32ns_32ns_32_2_full_dsp_1_U545</rtlName>
               <control>auto</control>
               <opType>fadd</opType>
               <implIndex>fulldsp</implIndex>
@@ -4840,7 +4840,7 @@
               <name>mdl_costs_addr_3</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>65</lineNumber>
+              <lineNumber>64</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -4856,7 +4856,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>65</second>
+                      <second>64</second>
                     </item>
                   </second>
                 </item>
@@ -4895,10 +4895,10 @@
             <Obj>
               <type>0</type>
               <id>95</id>
-              <name>mdl_costs_addr_3_write_ln65</name>
+              <name>mdl_costs_addr_3_write_ln64</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>65</lineNumber>
+              <lineNumber>64</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -4914,7 +4914,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>65</second>
+                      <second>64</second>
                     </item>
                   </second>
                 </item>
@@ -4963,7 +4963,7 @@
                 <item_version>0</item_version>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_29_1_fu_428</rtlName>
+              <rtlName>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_28_1_fu_428</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -5044,10 +5044,10 @@
             <Obj>
               <type>0</type>
               <id>98</id>
-              <name>_ln68</name>
+              <name>_ln67</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>68</lineNumber>
+              <lineNumber>67</lineNumber>
               <contextFuncName>mdl&amp;lt;4, default_mdl_traits&amp;gt;</contextFuncName>
               <contextNormFuncName>mdl_4_default_mdl_traits_s</contextNormFuncName>
               <inlineStackInfo>
@@ -5063,7 +5063,7 @@
                         <first>./mdl.hpp</first>
                         <second>mdl&amp;lt;4, default_mdl_traits&amp;gt;</second>
                       </first>
-                      <second>68</second>
+                      <second>67</second>
                     </item>
                   </second>
                 </item>
@@ -5135,7 +5135,7 @@
             <Obj>
               <type>2</type>
               <id>115</id>
-              <name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_48_1</name>
+              <name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -5159,7 +5159,7 @@
             <bitwidth>0</bitwidth>
           </Value>
           <const_type>6</const_type>
-          <content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_48_1&gt;</content>
+          <content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_47_1&gt;</content>
         </item>
         <item class_id_reference="16" object_id="_93">
           <Value>
@@ -5259,7 +5259,7 @@
             <Obj>
               <type>2</type>
               <id>158</id>
-              <name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_1</name>
+              <name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_1</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -5283,14 +5283,14 @@
             <bitwidth>0</bitwidth>
           </Value>
           <const_type>6</const_type>
-          <content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_11_1&gt;</content>
+          <content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_10_1&gt;</content>
         </item>
         <item class_id_reference="16" object_id="_97">
           <Value>
             <Obj>
               <type>2</type>
               <id>163</id>
-              <name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_1</name>
+              <name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_1</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -5314,7 +5314,7 @@
             <bitwidth>0</bitwidth>
           </Value>
           <const_type>6</const_type>
-          <content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_20_1&gt;</content>
+          <content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_19_1&gt;</content>
         </item>
         <item class_id_reference="16" object_id="_98">
           <Value>
@@ -5445,7 +5445,7 @@
             <Obj>
               <type>2</type>
               <id>206</id>
-              <name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_11</name>
+              <name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_16</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -5469,14 +5469,14 @@
             <bitwidth>0</bitwidth>
           </Value>
           <const_type>6</const_type>
-          <content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_11_11&gt;</content>
+          <content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_10_16&gt;</content>
         </item>
         <item class_id_reference="16" object_id="_103">
           <Value>
             <Obj>
               <type>2</type>
               <id>211</id>
-              <name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_12</name>
+              <name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_17</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -5500,7 +5500,7 @@
             <bitwidth>0</bitwidth>
           </Value>
           <const_type>6</const_type>
-          <content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_20_12&gt;</content>
+          <content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_19_17&gt;</content>
         </item>
         <item class_id_reference="16" object_id="_104">
           <Value>
@@ -5631,7 +5631,7 @@
             <Obj>
               <type>2</type>
               <id>248</id>
-              <name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_13</name>
+              <name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_18</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -5655,14 +5655,14 @@
             <bitwidth>0</bitwidth>
           </Value>
           <const_type>6</const_type>
-          <content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_11_13&gt;</content>
+          <content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_10_18&gt;</content>
         </item>
         <item class_id_reference="16" object_id="_109">
           <Value>
             <Obj>
               <type>2</type>
               <id>253</id>
-              <name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_14</name>
+              <name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_19</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -5686,7 +5686,7 @@
             <bitwidth>0</bitwidth>
           </Value>
           <const_type>6</const_type>
-          <content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_20_14&gt;</content>
+          <content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_19_19&gt;</content>
         </item>
         <item class_id_reference="16" object_id="_110">
           <Value>
@@ -5910,7 +5910,7 @@
             <Obj>
               <type>2</type>
               <id>303</id>
-              <name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_29_1</name>
+              <name>mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_28_1</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -5934,7 +5934,7 @@
             <bitwidth>0</bitwidth>
           </Value>
           <const_type>6</const_type>
-          <content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_29_1&gt;</content>
+          <content>&lt;constant:mdl&lt;4, default_mdl_traits&gt;_Pipeline_VITIS_LOOP_28_1&gt;</content>
         </item>
       </consts>
       <blocks class_id="17" tracking_level="0" version="0">
@@ -9335,7 +9335,7 @@
         <count>25</count>
         <item_version>0</item_version>
         <item class_id="36" tracking_level="0" version="0">
-          <first>dadd_64ns_64ns_64_2_full_dsp_1_U75 (dadd_64ns_64ns_64_2_full_dsp_1)</first>
+          <first>dadd_64ns_64ns_64_2_full_dsp_1_U558 (dadd_64ns_64ns_64_2_full_dsp_1)</first>
           <second class_id="37" tracking_level="0" version="0">
             <count>3</count>
             <item_version>0</item_version>
@@ -9354,7 +9354,7 @@
           </second>
         </item>
         <item>
-          <first>fadd_32ns_32ns_32_2_full_dsp_1_U62 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U545 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -9373,7 +9373,7 @@
           </second>
         </item>
         <item>
-          <first>fadd_32ns_32ns_32_2_full_dsp_1_U63 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U546 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -9392,28 +9392,28 @@
           </second>
         </item>
         <item>
-          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U67 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
+          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U550 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U68 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
+          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U551 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U69 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
+          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U552 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>flog_32ns_32ns_32_3_full_dsp_1_U72 (flog_32ns_32ns_32_3_full_dsp_1)</first>
+          <first>flog_32ns_32ns_32_3_full_dsp_1_U555 (flog_32ns_32ns_32_3_full_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -9432,7 +9432,7 @@
           </second>
         </item>
         <item>
-          <first>flog_32ns_32ns_32_3_full_dsp_1_U73 (flog_32ns_32ns_32_3_full_dsp_1)</first>
+          <first>flog_32ns_32ns_32_3_full_dsp_1_U556 (flog_32ns_32ns_32_3_full_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -9451,7 +9451,7 @@
           </second>
         </item>
         <item>
-          <first>flog_32ns_32ns_32_3_full_dsp_1_U74 (flog_32ns_32ns_32_3_full_dsp_1)</first>
+          <first>flog_32ns_32ns_32_3_full_dsp_1_U557 (flog_32ns_32ns_32_3_full_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -9470,7 +9470,7 @@
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_2_max_dsp_1_U64 (fmul_32ns_32ns_32_2_max_dsp_1)</first>
+          <first>fmul_32ns_32ns_32_2_max_dsp_1_U547 (fmul_32ns_32ns_32_2_max_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -9489,7 +9489,7 @@
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_2_max_dsp_1_U65 (fmul_32ns_32ns_32_2_max_dsp_1)</first>
+          <first>fmul_32ns_32ns_32_2_max_dsp_1_U548 (fmul_32ns_32ns_32_2_max_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -9508,7 +9508,7 @@
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_2_max_dsp_1_U66 (fmul_32ns_32ns_32_2_max_dsp_1)</first>
+          <first>fmul_32ns_32ns_32_2_max_dsp_1_U549 (fmul_32ns_32ns_32_2_max_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -9527,21 +9527,21 @@
           </second>
         </item>
         <item>
-          <first>fpext_32ns_64_1_no_dsp_1_U71 (fpext_32ns_64_1_no_dsp_1)</first>
+          <first>fpext_32ns_64_1_no_dsp_1_U554 (fpext_32ns_64_1_no_dsp_1)</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fptrunc_64ns_32_1_no_dsp_1_U70 (fptrunc_64ns_32_1_no_dsp_1)</first>
+          <first>fptrunc_64ns_32_1_no_dsp_1_U553 (fptrunc_64ns_32_1_no_dsp_1)</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_11_fu_398 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_11)</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_16_fu_398 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_16)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -9556,7 +9556,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_13_fu_404 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_13)</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_18_fu_404 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_18)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -9571,7 +9571,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_1_fu_392 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_1)</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_1_fu_392 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -9590,7 +9590,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_12_fu_416 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_12)</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_17_fu_416 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_17)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -9605,7 +9605,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_14_fu_422 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_14)</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_19_fu_422 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_19)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -9620,7 +9620,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_1_fu_410 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_1)</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_1_fu_410 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_1)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -9635,7 +9635,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_29_1_fu_428 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_29_1)</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_28_1_fu_428 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_28_1)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -9650,7 +9650,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_48_1_fu_319 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_48_1)</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1_fu_319 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -11256,7 +11256,7 @@
           </second>
         </item>
         <item>
-          <first>vectorEigvalsStrm_read</first>
+          <first>vectorCovarianceEigvalsStrm_read</first>
           <second>
             <count>5</count>
             <item_version>0</item_version>
@@ -11363,7 +11363,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_11_fu_398_ap_start_reg</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_16_fu_398_ap_start_reg</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -11382,7 +11382,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_13_fu_404_ap_start_reg</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_18_fu_404_ap_start_reg</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -11401,7 +11401,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_1_fu_392_ap_start_reg</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_1_fu_392_ap_start_reg</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -11420,7 +11420,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_12_fu_416_ap_start_reg</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_17_fu_416_ap_start_reg</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -11439,7 +11439,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_14_fu_422_ap_start_reg</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_19_fu_422_ap_start_reg</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -11458,7 +11458,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_1_fu_410_ap_start_reg</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_1_fu_410_ap_start_reg</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -11477,7 +11477,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_29_1_fu_428_ap_start_reg</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_28_1_fu_428_ap_start_reg</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -11496,7 +11496,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_48_1_fu_319_ap_start_reg</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1_fu_319_ap_start_reg</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -11610,7 +11610,7 @@
           </second>
         </item>
         <item>
-          <first>tmp_11_reg_689</first>
+          <first>tmp_47_reg_689</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -11671,154 +11671,154 @@
         <count>25</count>
         <item_version>0</item_version>
         <item>
-          <first>dadd_64ns_64ns_64_2_full_dsp_1_U75</first>
+          <first>dadd_64ns_64ns_64_2_full_dsp_1_U558</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fadd_32ns_32ns_32_2_full_dsp_1_U62</first>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U545</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fadd_32ns_32ns_32_2_full_dsp_1_U63</first>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U546</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U67</first>
+          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U550</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U68</first>
+          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U551</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U69</first>
+          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U552</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>flog_32ns_32ns_32_3_full_dsp_1_U72</first>
+          <first>flog_32ns_32ns_32_3_full_dsp_1_U555</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>flog_32ns_32ns_32_3_full_dsp_1_U73</first>
+          <first>flog_32ns_32ns_32_3_full_dsp_1_U556</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>flog_32ns_32ns_32_3_full_dsp_1_U74</first>
+          <first>flog_32ns_32ns_32_3_full_dsp_1_U557</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_2_max_dsp_1_U64</first>
+          <first>fmul_32ns_32ns_32_2_max_dsp_1_U547</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_2_max_dsp_1_U65</first>
+          <first>fmul_32ns_32ns_32_2_max_dsp_1_U548</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_2_max_dsp_1_U66</first>
+          <first>fmul_32ns_32ns_32_2_max_dsp_1_U549</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fpext_32ns_64_1_no_dsp_1_U71</first>
+          <first>fpext_32ns_64_1_no_dsp_1_U554</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fptrunc_64ns_32_1_no_dsp_1_U70</first>
+          <first>fptrunc_64ns_32_1_no_dsp_1_U553</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_11_fu_398</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_16_fu_398</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_13_fu_404</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_18_fu_404</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_1_fu_392</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_1_fu_392</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_12_fu_416</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_17_fu_416</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_14_fu_422</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_19_fu_422</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_1_fu_410</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_1_fu_410</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_29_1_fu_428</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_28_1_fu_428</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_48_1_fu_319</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1_fu_319</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -11850,7 +11850,7 @@
         <count>25</count>
         <item_version>0</item_version>
         <item class_id="40" tracking_level="0" version="0">
-          <first>dadd_64ns_64ns_64_2_full_dsp_1_U75 (dadd_64ns_64ns_64_2_full_dsp_1)</first>
+          <first>dadd_64ns_64ns_64_2_full_dsp_1_U558 (dadd_64ns_64ns_64_2_full_dsp_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -11858,7 +11858,7 @@
           </second>
         </item>
         <item>
-          <first>fadd_32ns_32ns_32_2_full_dsp_1_U62 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U545 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -11869,7 +11869,7 @@
           </second>
         </item>
         <item>
-          <first>fadd_32ns_32ns_32_2_full_dsp_1_U63 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U546 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -11878,7 +11878,7 @@
           </second>
         </item>
         <item>
-          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U67 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
+          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U550 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -11887,7 +11887,7 @@
           </second>
         </item>
         <item>
-          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U68 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
+          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U551 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -11896,7 +11896,7 @@
           </second>
         </item>
         <item>
-          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U69 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
+          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U552 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -11904,7 +11904,7 @@
           </second>
         </item>
         <item>
-          <first>flog_32ns_32ns_32_3_full_dsp_1_U72 (flog_32ns_32ns_32_3_full_dsp_1)</first>
+          <first>flog_32ns_32ns_32_3_full_dsp_1_U555 (flog_32ns_32ns_32_3_full_dsp_1)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -11913,7 +11913,7 @@
           </second>
         </item>
         <item>
-          <first>flog_32ns_32ns_32_3_full_dsp_1_U73 (flog_32ns_32ns_32_3_full_dsp_1)</first>
+          <first>flog_32ns_32ns_32_3_full_dsp_1_U556 (flog_32ns_32ns_32_3_full_dsp_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -11921,7 +11921,7 @@
           </second>
         </item>
         <item>
-          <first>flog_32ns_32ns_32_3_full_dsp_1_U74 (flog_32ns_32ns_32_3_full_dsp_1)</first>
+          <first>flog_32ns_32ns_32_3_full_dsp_1_U557 (flog_32ns_32ns_32_3_full_dsp_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -11929,7 +11929,7 @@
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_2_max_dsp_1_U64 (fmul_32ns_32ns_32_2_max_dsp_1)</first>
+          <first>fmul_32ns_32ns_32_2_max_dsp_1_U547 (fmul_32ns_32ns_32_2_max_dsp_1)</first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -11940,7 +11940,7 @@
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_2_max_dsp_1_U65 (fmul_32ns_32ns_32_2_max_dsp_1)</first>
+          <first>fmul_32ns_32ns_32_2_max_dsp_1_U548 (fmul_32ns_32ns_32_2_max_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -11950,7 +11950,7 @@
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_2_max_dsp_1_U66 (fmul_32ns_32ns_32_2_max_dsp_1)</first>
+          <first>fmul_32ns_32ns_32_2_max_dsp_1_U549 (fmul_32ns_32ns_32_2_max_dsp_1)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -11959,7 +11959,7 @@
           </second>
         </item>
         <item>
-          <first>fpext_32ns_64_1_no_dsp_1_U71 (fpext_32ns_64_1_no_dsp_1)</first>
+          <first>fpext_32ns_64_1_no_dsp_1_U554 (fpext_32ns_64_1_no_dsp_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -11967,7 +11967,7 @@
           </second>
         </item>
         <item>
-          <first>fptrunc_64ns_32_1_no_dsp_1_U70 (fptrunc_64ns_32_1_no_dsp_1)</first>
+          <first>fptrunc_64ns_32_1_no_dsp_1_U553 (fptrunc_64ns_32_1_no_dsp_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -11975,7 +11975,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_11_fu_398 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_11)</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_16_fu_398 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_16)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -11983,7 +11983,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_13_fu_404 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_13)</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_18_fu_404 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_18)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -11991,7 +11991,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_1_fu_392 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_1)</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_1_fu_392 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -11999,7 +11999,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_12_fu_416 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_12)</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_17_fu_416 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_17)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -12007,7 +12007,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_14_fu_422 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_14)</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_19_fu_422 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_19)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -12015,7 +12015,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_1_fu_410 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_1)</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_1_fu_410 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -12023,7 +12023,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_29_1_fu_428 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_29_1)</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_28_1_fu_428 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_28_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -12031,7 +12031,7 @@
           </second>
         </item>
         <item>
-          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_48_1_fu_319 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_48_1)</first>
+          <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1_fu_319 (mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -12080,7 +12080,7 @@
           <second>
             <count>1</count>
             <item_version>0</item_version>
-            <item>171</item>
+            <item>173</item>
           </second>
         </item>
         <item>
@@ -12088,7 +12088,7 @@
           <second>
             <count>1</count>
             <item_version>0</item_version>
-            <item>224</item>
+            <item>226</item>
           </second>
         </item>
         <item>
@@ -12096,7 +12096,7 @@
           <second>
             <count>1</count>
             <item_version>0</item_version>
-            <item>184</item>
+            <item>186</item>
           </second>
         </item>
         <item>
@@ -12104,7 +12104,7 @@
           <second>
             <count>1</count>
             <item_version>0</item_version>
-            <item>197</item>
+            <item>199</item>
           </second>
         </item>
         <item>
@@ -12112,7 +12112,7 @@
           <second>
             <count>1</count>
             <item_version>0</item_version>
-            <item>210</item>
+            <item>212</item>
           </second>
         </item>
       </dp_memory_map>
@@ -13790,7 +13790,7 @@
         </second>
       </item>
       <item>
-        <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_11_fu_398</first>
+        <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_16_fu_398</first>
         <second>
           <count>2</count>
           <item_version>0</item_version>
@@ -13799,7 +13799,7 @@
         </second>
       </item>
       <item>
-        <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_13_fu_404</first>
+        <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_18_fu_404</first>
         <second>
           <count>2</count>
           <item_version>0</item_version>
@@ -13808,7 +13808,7 @@
         </second>
       </item>
       <item>
-        <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_11_1_fu_392</first>
+        <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_1_fu_392</first>
         <second>
           <count>2</count>
           <item_version>0</item_version>
@@ -13817,7 +13817,7 @@
         </second>
       </item>
       <item>
-        <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_12_fu_416</first>
+        <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_17_fu_416</first>
         <second>
           <count>2</count>
           <item_version>0</item_version>
@@ -13826,7 +13826,7 @@
         </second>
       </item>
       <item>
-        <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_14_fu_422</first>
+        <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_19_fu_422</first>
         <second>
           <count>2</count>
           <item_version>0</item_version>
@@ -13835,7 +13835,7 @@
         </second>
       </item>
       <item>
-        <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_20_1_fu_410</first>
+        <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_1_fu_410</first>
         <second>
           <count>2</count>
           <item_version>0</item_version>
@@ -13844,7 +13844,7 @@
         </second>
       </item>
       <item>
-        <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_29_1_fu_428</first>
+        <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_28_1_fu_428</first>
         <second>
           <count>2</count>
           <item_version>0</item_version>
@@ -13853,7 +13853,7 @@
         </second>
       </item>
       <item>
-        <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_48_1_fu_319</first>
+        <first>grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1_fu_319</first>
         <second>
           <count>2</count>
           <item_version>0</item_version>
@@ -14698,7 +14698,7 @@
         </second>
       </item>
       <item>
-        <first>tmp_11_reg_689</first>
+        <first>tmp_47_reg_689</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -14734,7 +14734,7 @@
       <count>1</count>
       <item_version>0</item_version>
       <item class_id="57" tracking_level="0" version="0">
-        <first>vectorEigvalsStrm</first>
+        <first>vectorCovarianceEigvalsStrm</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>

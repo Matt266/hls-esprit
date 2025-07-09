@@ -3058,3 +3058,646 @@
     at C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:15380
     at s.invoke (C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\19.js:1:15470) 
 2025-07-08 12:05:49 [debug] : [hosted-plugin: 14768] DEACTIVATE CONFIG LSP EXTENSION 
+2025-07-09 09:56:44 [debug] : --------------------------------------------------------------------------------- 
+2025-07-09 09:56:44 [debug] : C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit 
+2025-07-09 09:56:44 [debug] : --------------------------------------------------------------------------------- 
+2025-07-09 09:56:44 [debug] : [Logger] Previous user logs are stored in the file - C:\Users\matt\.Xilinx\Vitis\2025.1\logs\ide.log 
+2025-07-09 09:56:44 [debug] : [Logger] Previous debug logs are stored in the file - C:\Users\matt\.Xilinx\Vitis\2025.1\.wsdata\ide_verbose.log 
+2025-07-09 09:56:44 [debug] : RIGEL SERVER 09:56:44 INFO  : created .gitignore file for the project C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit 
+2025-07-09 09:56:44 [debug] : Application UI init preferences 
+2025-07-09 09:56:44 [debug] : Frontend keybindings.onStart: 71.6 ms [Finished 1.811 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend menus.onStart: 13.6 ms [Finished 1.825 s after frontend start] 
+2025-07-09 09:56:44 [debug] : RIGEL SERVER 09:56:44 INFO  : updated workspace path: C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit 
+2025-07-09 09:56:44 [debug] : Frontend l.onStart: 12.2 ms [Finished 1.837 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend l.onStart: 0.4 ms [Finished 1.838 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend d.onStart: 31.2 ms [Finished 1.869 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend u.onStart: 8.2 ms [Finished 1.878 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend Q.onStart: 0.4 ms [Finished 1.879 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend a.onStart: 0.6 ms [Finished 1.879 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend a.onStart: 5.7 ms [Finished 1.885 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend n.onStart: 0.1 ms [Finished 1.886 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend l.onStart: 0.2 ms [Finished 1.886 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend u.onStart: 1.2 ms [Finished 1.888 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend a.onStart: 0.1 ms [Finished 1.888 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend $.onStart: 0.2 ms [Finished 1.888 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend f.onStart: 0.1 ms [Finished 1.889 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend u.onStart: 0.4 ms [Finished 1.889 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend l.onStart: 0.4 ms [Finished 1.890 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend u.onStart: 0.0 ms [Finished 1.890 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend n.onStart: 0.2 ms [Finished 1.890 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend g.onStart: 0.2 ms [Finished 1.890 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend _.onStart: 0.4 ms [Finished 1.893 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend c.onStart: 0.2 ms [Finished 1.894 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend v.onStart: 0.1 ms [Finished 1.894 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend _.onStart: 0.1 ms [Finished 1.894 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend $.onStart: 0.3 ms [Finished 1.895 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend E.onStart: 0.4 ms [Finished 1.895 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend v.onStart: 0.3 ms [Finished 1.896 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend $.onStart: 0.3 ms [Finished 1.896 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend g.onStart: 0.7 ms [Finished 1.897 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend d.onStart: 0.2 ms [Finished 1.898 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend h.onStart: 0.2 ms [Finished 1.898 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend a.onStart: 0.3 ms [Finished 1.899 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend C.onStart: 0.1 ms [Finished 1.899 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend Object.onStart: 0.3 ms [Finished 1.900 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend a.onStart: 0.2 ms [Finished 1.900 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend x.onStart: 2.9 ms [Finished 1.903 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend d.onStart: 0.1 ms [Finished 1.903 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend l.onStart: 0.4 ms [Finished 1.904 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend U.onStart: 0.1 ms [Finished 1.904 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend g.onStart: 0.1 ms [Finished 1.905 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend n.onStart: 0.0 ms [Finished 1.905 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend a.onStart: 0.1 ms [Finished 1.905 s after frontend start] 
+2025-07-09 09:56:44 [debug] : Frontend g.onStart: 0.0 ms [Finished 1.905 s after frontend start] 
+2025-07-09 09:56:44 [debug] : [Feature Registry] Reading early access data from C:\Xilinx\2025.1\Vitis\vitis-server\scripts\early-access\early-access.json 
+2025-07-09 09:56:44 [debug] : [Feature Registry] Reading early access data from C:\Xilinx\2025.1\Vitis\vitis-server\scripts\early-access\early-access.json 
+2025-07-09 09:56:44 [debug] : [Feature Registry] Reading early access data from C:\Xilinx\2025.1\Vitis\vitis-server\scripts\early-access\early-access.json 
+2025-07-09 09:56:44 [debug] : Received event from notification service: ON_START_ANALYSIS_PROGRESS. 
+2025-07-09 09:56:44 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["e65b6ab1-87f5-4207-a408-c91c65088dc7",null,54,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-09 09:56:45 [debug] : Linked preference "workbench.colorCustomizations" not found. 
+2025-07-09 09:56:45 [debug] : Frontend d.onStart took longer than the expected maximum 100 milliseconds: 213.4 ms [Finished 2.119 s after frontend start] 
+2025-07-09 09:56:45 [debug] : Frontend c.onStart: 0.0 ms [Finished 2.120 s after frontend start] 
+2025-07-09 09:56:45 [debug] : Frontend y.onStart: 0.2 ms [Finished 2.120 s after frontend start] 
+2025-07-09 09:56:45 [debug] : Frontend w.onStart: 0.0 ms [Finished 2.120 s after frontend start] 
+2025-07-09 09:56:45 [debug] : Frontend B.onStart: 0.1 ms [Finished 2.121 s after frontend start] 
+2025-07-09 09:56:45 [debug] : Start frontend contributions: 662.2 ms [Finished 2.121 s after frontend start] 
+2025-07-09 09:56:45 [debug] : Changed application state from 'init' to 'started_contributions'. 
+2025-07-09 09:56:45 [debug] : Changed application state from 'started_contributions' to 'attached_shell'. 
+2025-07-09 09:56:45 [debug] : >>> Restoring the layout state... 
+2025-07-09 09:56:45 [debug] : [Application Examples Provider]  updating the embedded templates on workspace event. 
+2025-07-09 09:56:45 [debug] : [Application Examples Provider] refresh requested. 
+2025-07-09 09:56:45 [debug] : Received event from notification service: ON_DID_UPDATE_WORKSPACE. 
+2025-07-09 09:56:45 [debug] : [Logger Client] log levelchanged to  {"0":"Info"}
+2025-07-09 09:56:45 [debug] : [Logger UI]  Update Log Level  called 
+2025-07-09 09:56:45 [debug] : [Repository Server] Executing method:getEmbeddedExampleTemplateTree with connection:(object). {"0":"request:","1":{"wrappers_":null,"arrayIndexOffset_":-1,"array":[],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-09 09:56:45 [debug] : [Application Examples Provider] common calling method requested. 
+2025-07-09 09:56:45 [debug] : [Application Examples Provider] Repositories model update requested. 
+2025-07-09 09:56:45 [debug] : [Application Examples Provider] Repositories model update completed. 
+2025-07-09 09:56:45 [debug] : [Application Examples Provider] Templates model update requested. 
+2025-07-09 09:56:45 [debug] : [Repository Service] Executing method:getEmbeddedExampleTemplateTree from frontend. {"0":"request:"}
+2025-07-09 09:56:45 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6] Waiting for backend deployment: 286.2 ms [Finished 2.186 s after frontend start] 
+2025-07-09 09:56:45 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-09 09:56:45 [debug] : [Logger UI]  Update Log Level success {"0":{"success":true,"error":""}}
+2025-07-09 09:56:45 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584) starting instance 
+2025-07-09 09:56:45 [debug] : [hosted-plugin: 12584] [Object: null prototype] {} 
+2025-07-09 09:56:45 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6] Sync of 18 plugins: 265.2 ms [Finished 2.451 s after frontend start] 
+2025-07-09 09:56:45 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 2,
+        "startColumn": 47,
+        "endLineNumber": 2,
+        "endColumn": 52
+      },
+      "rangeLength": 5,
+      "text": "false",
+      "rangeOffset": 49,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 2,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:45 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:45 [debug] : MonacoEditorModel.cancelSync {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:45 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:45 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:45 [debug] : MonacoEditorModel.cancelSave {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:45 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 3,
+        "startColumn": 29,
+        "endLineNumber": 3,
+        "endColumn": 37
+      },
+      "rangeLength": 8,
+      "text": "\"custom\"",
+      "rangeOffset": 85,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 3,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:45 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:45 [debug] : MonacoEditorModel.cancelSync {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:45 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:45 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:45 [debug] : MonacoEditorModel.cancelSave {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:45 [debug] : MonacoEditorModel.cancelSave {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:45 [debug] : Received event from notification service: ON_DID_OPEN_COMPONENT. 
+2025-07-09 09:56:45 [debug] : Received event from notification service: ON_DID_UPDATE_SUMMARY. 
+2025-07-09 09:56:45 [debug] : Received event from notification service: ON_DID_UPDATE_SUMMARY. 
+2025-07-09 09:56:45 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["76b35333-df41-4451-ab82-13d6ce4ed052",null,54,null,null,null,null,"refresh-summaries"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-09 09:56:45 [debug] : Received event from notification service: ON_DID_REFRESH_WORKSPACE_SUMMARIES. 
+2025-07-09 09:56:45 [debug] : [ProjectCache] fetching projects for project-cache 
+2025-07-09 09:56:45 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["a1d87889-8bcc-4333-90ea-21d17ad0ba59",null,53,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-09 09:56:45 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["2e514751-dc8b-4eb5-974d-14c8c240e6ce",null,53,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-09 09:56:45 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-09 09:56:45 [debug] : [ProjectDecorator] tree decoration updated 
+2025-07-09 09:56:45 [debug] : [ProjectCache] Project location updated to C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit 
+2025-07-09 09:56:45 [debug] : [ProjectDecorator] tree decoration updated 
+2025-07-09 09:56:45 [debug] : Received event from notification service: ON_START_ANALYSIS_PROGRESS. 
+2025-07-09 09:56:45 [debug] : Received event from notification service: ON_START_ANALYSIS_PROGRESS. 
+2025-07-09 09:56:46 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["2ea23b12-03ab-4265-adb6-19db7222cc54",null,54,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-09 09:56:46 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["2ef00003-d5e3-44d0-ae02-af94052c48f5",null,54,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-09 09:56:46 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-09 09:56:46 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-09 09:56:46 [debug] : MonacoEditorModel.cancelSync {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:46 [debug] : MonacoEditorModel.cancelSave {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:47 [debug] : <<< The layout has been successfully restored. 
+2025-07-09 09:56:47 [debug] : Initialize the workbench layout: 1844.8 ms [Finished 3.985 s after frontend start] 
+2025-07-09 09:56:47 [debug] : Changed application state from 'attached_shell' to 'initialized_layout'. 
+2025-07-09 09:56:47 [debug] : Frontend f.onDidInitializeLayout: 0.9 ms [Finished 3.989 s after frontend start] 
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6] Loading plugin contributions 
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][eclipse-cdt.serial-monitor]: Loaded contributions. 
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][vscode.json-language-features]: Loaded contributions. 
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][pkief.material-icon-theme]: Loaded contributions. 
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][vscode.git-base]: Loaded contributions. 
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin eamodio.gitlens contributed to editor/context/copy {"0":{"command":"gitlens.copyRemoteFileUrlToClipboard","group":"1_gitlens@1","when":"editorTextFocus && gitlens:activeFileStatus =~ /blameable/ && config.gitlens.menus.editor.clipboard"},"1":"Error: Could not find submenu with id editor/context/copy\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin eamodio.gitlens contributed to editor/context/copy {"0":{"command":"gitlens.copyRemoteFileUrlFrom","group":"1_gitlens@2","when":"editorTextFocus && gitlens:activeFileStatus =~ /blameable/ && config.gitlens.menus.editor.clipboard"},"1":"Error: Could not find submenu with id editor/context/copy\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin eamodio.gitlens contributed to editor/context/copy {"0":{"command":"gitlens.copyRemoteCommitUrl","group":"1_gitlens@3","when":"editorTextFocus && gitlens:activeFileStatus =~ /blameable/ && config.gitlens.menus.editor.clipboard"},"1":"Error: Could not find submenu with id editor/context/copy\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin eamodio.gitlens contributed to editor/context/copy {"0":{"command":"gitlens.copyShaToClipboard","group":"2_gitlens@1","when":"editorTextFocus && gitlens:activeFileStatus =~ /blameable/ && config.gitlens.menus.editor.clipboard"},"1":"Error: Could not find submenu with id editor/context/copy\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin eamodio.gitlens contributed to editor/context/copy {"0":{"command":"gitlens.copyMessageToClipboard","group":"2_gitlens@2","when":"editorTextFocus && gitlens:activeFileStatus =~ /blameable/ && config.gitlens.menus.editor.clipboard"},"1":"Error: Could not find submenu with id editor/context/copy\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin eamodio.gitlens contributed to git.commit {"0":{"command":"gitlens.addAuthors","group":"4_gitlens@1","when":"gitlens:enabled && !gitlens:readonly && config.gitlens.menus.scm.authors"},"1":"Error: Could not find submenu with id git.commit\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin eamodio.gitlens contributed to menuBar/edit/copy {"0":{"command":"gitlens.copyRemoteFileUrlToClipboard","group":"1_gitlens@1","when":"gitlens:activeFileStatus =~ /blameable/ && config.gitlens.menus.editor.clipboard"},"1":"Error: Could not find submenu with id menuBar/edit/copy\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin eamodio.gitlens contributed to menuBar/edit/copy {"0":{"command":"gitlens.copyRemoteFileUrlFrom","group":"1_gitlens@2","when":"gitlens:activeFileStatus =~ /blameable/ && config.gitlens.menus.editor.clipboard"},"1":"Error: Could not find submenu with id menuBar/edit/copy\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][eamodio.gitlens]: Loaded contributions. 
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][amd.tcf-debug]: Loaded contributions. 
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][twxs.cmake]: Loaded contributions. 
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][amd.vitis-config]: Loaded contributions. 
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][amd.vitis-hls-l1-library]: Loaded contributions. 
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][amd.vitis-hls-pragma]: Loaded contributions. 
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][amd.vitis-hls-verilog-vhdl-support]: Loaded contributions. 
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][amd.vitis-output]: Loaded contributions. 
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][vscode.cpp]: Loaded contributions. 
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][vscode.json]: Loaded contributions. 
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][llvm-vs-code-extensions.vscode-clangd]: Loaded contributions. 
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][webfreak.debug]: Loaded contributions. 
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin vscode.git contributed to scm/sourceControl/title {"0":{"command":"git.reopenClosedRepositories","group":"navigation@1","when":"git.closedRepositoryCount > 0"},"1":"Error: Could not find submenu with id scm/sourceControl/title\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin vscode.git contributed to scm/sourceControl {"0":{"command":"git.close","group":"navigation@1","when":"scmProvider == git"},"1":"Error: Could not find submenu with id scm/sourceControl\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin vscode.git contributed to scm/sourceControl {"0":{"command":"git.closeOtherRepositories","group":"navigation@2","when":"scmProvider == git && gitOpenRepositoryCount > 1"},"1":"Error: Could not find submenu with id scm/sourceControl\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin vscode.git contributed to scm/history/title {"0":{"command":"git.fetchAll","group":"navigation@999","when":"scmProvider == git"},"1":"Error: Could not find submenu with id scm/history/title\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin vscode.git contributed to scm/historyItem/context {"0":{"command":"git.createTag","group":"1_create@1","when":"scmProvider == git"},"1":"Error: Could not find submenu with id scm/historyItem/context\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin vscode.git contributed to scm/historyItem/context {"0":{"command":"git.branch","group":"1_create@2","when":"scmProvider == git"},"1":"Error: Could not find submenu with id scm/historyItem/context\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin vscode.git contributed to scm/historyItem/context {"0":{"command":"git.cherryPickRef","group":"2_modify@1","when":"scmProvider == git"},"1":"Error: Could not find submenu with id scm/historyItem/context\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin vscode.git contributed to scm/historyItem/context {"0":{"command":"git.checkoutRefDetached","group":"2_modify@2","when":"scmProvider == git"},"1":"Error: Could not find submenu with id scm/historyItem/context\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin vscode.git contributed to scm/historyItem/context {"0":{"command":"git.copyCommitId","group":"9_copy@1","when":"scmProvider == git && !listMultiSelection"},"1":"Error: Could not find submenu with id scm/historyItem/context\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin vscode.git contributed to scm/historyItem/context {"0":{"command":"git.copyCommitMessage","group":"9_copy@2","when":"scmProvider == git && !listMultiSelection"},"1":"Error: Could not find submenu with id scm/historyItem/context\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin vscode.git contributed to editor/content {"0":{"command":"git.acceptMerge","when":"isMergeResultEditor && mergeEditorBaseUri =~ /^(git|file):/ && mergeEditorResultUri in git.mergeChanges"},"1":"Error: Could not find submenu with id editor/content\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin vscode.git contributed to editor/content {"0":{"command":"git.openMergeEditor","group":"navigation@-10","when":"config.git.enabled && !git.missing && !isInDiffEditor && !isMergeEditor && resource in git.mergeChanges"},"1":"Error: Could not find submenu with id editor/content\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin vscode.git contributed to multiDiffEditor/resource/title {"0":{"command":"git.stageFile","group":"navigation","when":"scmProvider == git && scmResourceGroup == workingTree"},"1":"Error: Could not find submenu with id multiDiffEditor/resource/title\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin vscode.git contributed to multiDiffEditor/resource/title {"0":{"command":"git.stageFile","group":"navigation","when":"scmProvider == git && scmResourceGroup == untracked"},"1":"Error: Could not find submenu with id multiDiffEditor/resource/title\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin vscode.git contributed to multiDiffEditor/resource/title {"0":{"command":"git.unstageFile","group":"navigation","when":"scmProvider == git && scmResourceGroup == index"},"1":"Error: Could not find submenu with id multiDiffEditor/resource/title\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin vscode.git contributed to diffEditor/gutter/hunk {"0":{"command":"git.diff.stageHunk","group":"primary@10","when":"diffEditorOriginalUri =~ /^git\\:.*%22ref%22%3A%22~%22%7D$/"},"1":"Error: Could not find submenu with id diffEditor/gutter/hunk\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : Failed to register a menu item for plugin vscode.git contributed to diffEditor/gutter/selection {"0":{"command":"git.diff.stageSelection","group":"primary@10","when":"diffEditorOriginalUri =~ /^git\\:.*%22ref%22%3A%22~%22%7D$/"},"1":"Error: Could not find submenu with id diffEditor/gutter/selection\n    at d.getMenuNode (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:2858055)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391210\n    at Array.forEach (<anonymous>)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8391099)\n    at c.handle (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:21801587)\n    at file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456416\n    at o (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8453884)\n    at P.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8456371)\n    at n.handleContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8226131)\n    at n.loadContributions (file:///C:/Xilinx/2025.1/Vitis/ide/electron-app/win64/resources/app/lib/frontend/bundle.js:2:8242540)"}
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][vscode.git]: Loaded contributions. 
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][vscode.make]: Loaded contributions. 
+2025-07-09 09:56:47 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6] Load contributions of 18 plugins: 699.4 ms [Finished 4.726 s after frontend start] 
+2025-07-09 09:56:47 [debug] : Frontend c.onDidInitializeLayout: 0.9 ms [Finished 4.727 s after frontend start] 
+2025-07-09 09:56:47 [debug] : Frontend n.onDidInitializeLayout: 1.3 ms [Finished 4.730 s after frontend start] 
+2025-07-09 09:56:47 [debug] : Frontend x.onDidInitializeLayout: 7.9 ms [Finished 4.741 s after frontend start] 
+2025-07-09 09:56:47 [debug] : Frontend h.onDidInitializeLayout: 0.5 ms [Finished 4.743 s after frontend start] 
+2025-07-09 09:56:47 [debug] : 'cpp' language is remapped from 'source.cpp.embedded.macro' to 'source.cpp' scope 
+2025-07-09 09:56:47 [debug] : a registered grammar configuration for 'cpp' language is overridden 
+2025-07-09 09:56:48 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 4,
+        "startColumn": 29,
+        "endLineNumber": 14,
+        "endColumn": 6
+      },
+      "rangeLength": 310,
+      "text": "{\r\n        \"**/.git/objects/**\": true,\r\n        \"**/.git/subtree-cache/**\": true,\r\n        \"**/_build/**\": true,\r\n        \"**/build/**\": true,\r\n        \"**/export/**\": true,\r\n        \"**/hls/impl/**\": true,\r\n        \"**/hls/syth/**\": true,\r\n        \"**/hls/syn/**\": true,\r\n        \"**/hls/csim/**\": true\r\n    }",
+      "rangeOffset": 124,
+      "forceMoveMarkers": false
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 2,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:48 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:48 [debug] : MonacoEditorModel.cancelSync {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:48 [debug] : MonacoEditorModel.markAsDirty - exit {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:48 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:48 [debug] : MonacoEditorModel.cancelSave {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:48 [debug] : MonacoEditorModel.cancelSave {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:48 [debug] : getTasks(): about to return task information for 0 tasks 
+2025-07-09 09:56:48 [debug] : Frontend U.onDidInitializeLayout took longer than the expected maximum 100 milliseconds: 876.7 ms [Finished 5.620 s after frontend start] 
+2025-07-09 09:56:48 [debug] : Frontend D.onDidInitializeLayout: 0.0 ms [Finished 5.620 s after frontend start] 
+2025-07-09 09:56:48 [debug] : Frontend D.onDidInitializeLayout: 0.5 ms [Finished 5.620 s after frontend start] 
+2025-07-09 09:56:48 [debug] : Frontend C.onDidInitializeLayout: 0.1 ms [Finished 5.621 s after frontend start] 
+2025-07-09 09:56:48 [debug] : Frontend v.onDidInitializeLayout: 0.0 ms [Finished 5.621 s after frontend start] 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): PluginManagerExtImpl/init() 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): initializing(serial-monitor@1.0.2 with C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\plugin-vscode-init) 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): initializing(json-language-features@1.88.1 with C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\plugin-vscode-init) 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): initializing(material-icon-theme@5.15.0 with C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\plugin-vscode-init) 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): initializing(git-base@1.95.3 with C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\plugin-vscode-init) 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): initializing(gitlens@11.7.0 with C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\plugin-vscode-init) 
+2025-07-09 09:56:48 [debug] : MonacoEditorModel.cancelSync {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:48 [debug] : MonacoEditorModel.cancelSave {"0":"user-storage:/user/settings.json"}
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): initializing(tcf-debug@0.0.1 with C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\plugin-vscode-init) 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] Debugger contribution has been registered: tcf-debug 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): initializing(cmake@0.0.17 with C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\plugin-vscode-init)
+PLUGIN_HOST(12584): initializing(vitis-config@0.0.1 with C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\plugin-vscode-init) 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): initializing(vitis-hls-l1-library@0.0.1 with C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\plugin-vscode-init) 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): initializing(vitis-hls-pragma@0.6.0 with C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\plugin-vscode-init) 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): initializing(vitis-hls-verilog-vhdl-support@0.0.1 with C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\plugin-vscode-init)
+PLUGIN_HOST(12584): initializing(vitis-output@0.0.1 with C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\plugin-vscode-init) 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): initializing(cpp@1.88.1 with C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\plugin-vscode-init) 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): initializing(json@1.88.1 with C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\plugin-vscode-init) 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): initializing(vscode-clangd@0.1.33 with C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\plugin-vscode-init) 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): initializing(debug@0.27.0 with C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\plugin-vscode-init) 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] Debugger contribution has been registered: gdb 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] Debugger contribution has been registered: lldb-mi
+Debugger contribution has been registered: mago-mi 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): initializing(git@1.95.3 with C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\plugin-vscode-init) 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): initializing(make@1.88.1 with C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\lib\backend\plugin-vscode-init) 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] Unsupported activation events: oncommand:gitlens.copyCurrentBranch, please open an issue: https://github.com/eclipse-theia/theia/issues/new 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] Unsupported activation events: onEditSession:file, please open an issue: https://github.com/eclipse-theia/theia/issues/new 
+2025-07-09 09:56:48 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): PluginManagerExtImpl/loadPlugin(C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\vscode-builtin-json-language-features\extension\client\dist\node\jsonClientMain) 
+2025-07-09 09:56:49 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): PluginManagerExtImpl/loadPlugin(C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\vscode-clangd\extension\out\bundle) 
+2025-07-09 09:56:49 [debug] : Frontend application start: 4965.3 ms [Finished 29.666 s after backend start] 
+2025-07-09 09:56:49 [debug] : Replace loading indicator with ready workbench UI (animation): 883.0 ms [Finished 6.504 s after frontend start] 
+2025-07-09 09:56:49 [debug] : Changed application state from 'initialized_layout' to 'ready'. 
+2025-07-09 09:56:49 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): PluginManagerExtImpl/loadPlugin(C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\vitis-hls-verilog-vhdl-support-0.0.1\extension\lib\extension.js) 
+2025-07-09 09:56:49 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): PluginManagerExtImpl/loadPlugin(C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\vitis-hls-pragma-0.6.0\extension\out\extension.js) 
+2025-07-09 09:56:51 [debug] : [ProjectDecorator] tree decoration updated 
+2025-07-09 09:56:51 [debug] : [ProjectCache] Project location updated to C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit 
+2025-07-09 09:56:51 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.cpp"}
+2025-07-09 09:56:51 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.cpp"}
+2025-07-09 09:56:54 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): PluginManagerExtImpl/loadPlugin(C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\vitis-hls-l1-library-0.0.1\extension\lib\extension.js) 
+2025-07-09 09:56:54 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): PluginManagerExtImpl/loadPlugin(C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\vitis-output-0.0.1\extension\lib\extension.js) 
+2025-07-09 09:56:54 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): PluginManagerExtImpl/loadPlugin(C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\vscode.git-base\extension\dist\extension.js) 
+2025-07-09 09:56:54 [debug] : [hosted-plugin: 12584] Starting extension "vitis-hls-pragma"! 
+2025-07-09 09:56:54 [debug] : [hosted-plugin: 12584] calling activation function on amd.vitis-hls-verilog-vhdl-support 
+2025-07-09 09:56:54 [debug] : [hosted-plugin: 12584] calling activation function on amd.vitis-hls-l1-library
+calling activation function on amd.vitis-output
+calling activation function on Git Base (built-in)
+PLUGIN_HOST(12584): PluginManagerExtImpl/loadPlugin(C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\vscode.git\extension\dist\main) 
+2025-07-09 09:56:55 [debug] : [hosted-plugin: 12584] calling activation function on Git (built-in) 
+2025-07-09 09:56:55 [debug] : [hosted-plugin: 12584] Clang Language Server is now active! 
+2025-07-09 09:56:55 [debug] : [hosted-plugin: 12584] calling activation function on clangd 
+2025-07-09 09:56:55 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6] Starting plugins. 
+2025-07-09 09:56:55 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][eclipse-cdt.serial-monitor]: Started plugin. 
+2025-07-09 09:56:55 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][vscode.json-language-features]: Started plugin. 
+2025-07-09 09:56:55 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][pkief.material-icon-theme]: Started plugin. 
+2025-07-09 09:56:55 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][vscode.git-base]: Started plugin. 
+2025-07-09 09:56:55 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][eamodio.gitlens]: Started plugin. 
+2025-07-09 09:56:55 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][amd.tcf-debug]: Started plugin. 
+2025-07-09 09:56:55 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][twxs.cmake]: Started plugin. 
+2025-07-09 09:56:55 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][amd.vitis-config]: Started plugin. 
+2025-07-09 09:56:55 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][amd.vitis-hls-l1-library]: Started plugin. 
+2025-07-09 09:56:55 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][amd.vitis-hls-pragma]: Started plugin. 
+2025-07-09 09:56:55 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][amd.vitis-hls-verilog-vhdl-support]: Started plugin. 
+2025-07-09 09:56:55 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][amd.vitis-output]: Started plugin. 
+2025-07-09 09:56:55 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][vscode.cpp]: Started plugin. 
+2025-07-09 09:56:55 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][vscode.json]: Started plugin. 
+2025-07-09 09:56:55 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][llvm-vs-code-extensions.vscode-clangd]: Started plugin. 
+2025-07-09 09:56:55 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][webfreak.debug]: Started plugin. 
+2025-07-09 09:56:55 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][vscode.git]: Started plugin. 
+2025-07-09 09:56:55 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6][vscode.make]: Started plugin. 
+2025-07-09 09:56:55 [debug] : RIGEL SERVER 09:56:55 INFO  : [INFO]: Initializing repositories
+09:56:55 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details.
+09:56:55 INFO  : Successfully created repository data at C:\Users\matt\AppData\Local\Temp\rigel_lopper_matt6383475885888781342
+09:56:55 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\Users\matt\AppData\Local\Temp\rigel_lopper_matt9727897797272212807 -r C:\Users\matt\AppData\Local\Temp\rigel_lopper_matt6383475885888781342\.repo.yaml 
+2025-07-09 09:56:56 [debug] : RIGEL SERVER 09:56:56 INFO  : Embedded Template List generated successfully 
+2025-07-09 09:56:56 [debug] : RIGEL SERVER 09:56:56 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\Users\matt\AppData\Local\Temp\rigel_lopper_matt11936863999674487772 -r C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\_ide\.wsdata\.repo.yaml 
+2025-07-09 09:56:57 [debug] : RIGEL SERVER 09:56:57 INFO  : Embedded Template List generated successfully 
+2025-07-09 09:56:57 [debug] : RIGEL SERVER 09:56:57 INFO  : cmd.exe, /C, empyro.bat repo -st  C:\Xilinx\2025.1\Vitis\data\embeddedsw 
+2025-07-09 09:56:57 [debug] : [hosted-plugin: 12584] There is no document for debugconsole:/ 
+2025-07-09 09:56:57 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A4 
+2025-07-09 09:56:57 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A6 
+2025-07-09 09:56:57 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A10 
+2025-07-09 09:56:57 [debug] : [hosted-plugin: 12584] calling activation function on amd.vitis-hls-pragma 
+2025-07-09 09:56:57 [debug] : [hosted-plugin: 12584] calling activation function on JSON Language Features (built-in) 
+2025-07-09 09:56:58 [debug] : [Application Examples Provider] Templates model update completed. 
+2025-07-09 09:56:58 [debug] : [Application Examples Provider] common calling method completed. 
+2025-07-09 09:56:58 [debug] : [Application Examples Provider] refresh completed. 
+2025-07-09 09:56:58 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): PluginManagerExtImpl/loadPlugin(C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\eamodio-gitlens\extension\dist\gitlens) 
+2025-07-09 09:56:58 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): PluginManagerExtImpl/loadPlugin(C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\vscode-material-icon-theme\extension\dist\extension\desktop\extension.cjs) 
+2025-07-09 09:56:58 [debug] : [ProjectCache] fetching projects for project-cache 
+2025-07-09 09:56:58 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): PluginManagerExtImpl/loadPlugin(C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\eclipse-cdt.serial-monitor\extension\dist\desktop\extension.js) 
+2025-07-09 09:56:58 [debug] : [hosted-plugin: 12584] PLUGIN_HOST(12584): PluginManagerExtImpl/loadPlugin(C:\Xilinx\2025.1\Vitis\ide\electron-app\win64\resources\app\plugins\vitis-config-0.0.1\extension\out\cfg-lsp-extension.js) 
+2025-07-09 09:56:58 [debug] : [ProjectDecorator] tree decoration updated 
+2025-07-09 09:56:58 [debug] : [hosted-plugin: 12584] ACTIVATE CONFIG LSP EXTENSION 
+2025-07-09 09:56:58 [debug] : [hosted-plugin: 12584] calling activation function on amd.vitis-config 
+2025-07-09 09:56:58 [debug] : [hosted-plugin: 12584] calling activation function on Web and Desktop Serial Monitor 
+2025-07-09 09:56:58 [debug] : [hosted-plugin: 12584] [INFO] 2025-07-09T07:56:58.473Z - Translations initialized. 
+2025-07-09 09:56:58 [debug] : [hosted-plugin: 12584] [INFO] 2025-07-09T07:56:58.477Z - Extension activated! 
+2025-07-09 09:56:58 [debug] : [hosted-plugin: 12584] calling activation function on Material Icon Theme 
+2025-07-09 09:56:58 [debug] : [hosted-plugin: 12584] There is no document for debugconsole:/ 
+2025-07-09 09:56:58 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A4 
+2025-07-09 09:56:58 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A6 
+2025-07-09 09:56:58 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A10 
+2025-07-09 09:56:58 [debug] : [hosted-plugin: 12584] calling activation function on GitLens — Git supercharged 
+2025-07-09 09:56:59 [debug] : [ProjectCache] fetching projects for project-cache 
+2025-07-09 09:56:59 [debug] : [7ec04076-2217-4ef9-a457-59a03aad42b6] Start of 18 plugins: 11877.8 ms [Finished 16.649 s after frontend start] 
+2025-07-09 09:56:59 [debug] : [ProjectDecorator] tree decoration updated 
+2025-07-09 09:57:00 [debug] : [ProjectCache] fetching projects for project-cache 
+2025-07-09 09:57:01 [debug] : [ProjectDecorator] tree decoration updated 
+2025-07-09 09:57:01 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:01 [debug] : MonacoEditorModel.doSync - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:01 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:01 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:02 [debug] : MonacoEditorModel.doSync - exit - cancelled while looking for a resource {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:02 [debug] : MonacoEditorModel.doSync - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:02 [debug] : MonacoEditorModel.doSync - exit - cancelled {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:02 [debug] : MonacoEditorModel.doSync - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:02 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 18,
+        "startColumn": 1,
+        "endLineNumber": 18,
+        "endColumn": 1
+      },
+      "rangeLength": 0,
+      "text": "09:56:55 INFO  : [INFO]: Initializing repositories\r\n09:56:55 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details.\r\n09:56:55 INFO  : Successfully created repository data at C:\\Users\\matt\\AppData\\Local\\Temp\\rigel_lopper_matt6383475885888781342\r\n09:56:55 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\\Users\\matt\\AppData\\Local\\Temp\\rigel_lopper_matt9727897797272212807 -r C:\\Users\\matt\\AppData\\Local\\Temp\\rigel_lopper_matt6383475885888781342\\.repo.yaml\r\n09:56:56 INFO  : Embedded Template List generated successfully\r\n09:56:56 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\\Users\\matt\\AppData\\Local\\Temp\\rigel_lopper_matt11936863999674487772 -r C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\_ide\\.wsdata\\.repo.yaml\r\n09:56:57 INFO  : Embedded Template List generated successfully\r\n09:56:57 INFO  : cmd.exe, /C, empyro.bat repo -st  C:\\Xilinx\\2025.1\\Vitis\\data\\embeddedsw\r\n",
+      "rangeOffset": 1383,
+      "forceMoveMarkers": true
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 2,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:02 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:02 [debug] : MonacoEditorModel.markAsDirty - exit - ignoring dirty changes enabled {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:02 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:02 [debug] : MonacoEditorModel.doSync - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:04 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp"}
+2025-07-09 09:57:04 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp"}
+2025-07-09 09:57:04 [debug] : [hosted-plugin: 12584] There is no document for debugconsole:/ 
+2025-07-09 09:57:04 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A4 
+2025-07-09 09:57:04 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A6 
+2025-07-09 09:57:04 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A10 
+2025-07-09 09:57:05 [debug] : RIGEL SERVER 09:57:05 INFO  : [INFO]: Initializing repositories 
+2025-07-09 09:57:05 [debug] : RIGEL SERVER 09:57:05 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details. 
+2025-07-09 09:57:05 [debug] : RIGEL SERVER 09:57:05 INFO  : Successfully created repository data at C:\Users\matt\AppData\Local\Temp\rigel_lopper_matt7327296664595004326 
+2025-07-09 09:57:05 [debug] : RIGEL SERVER 09:57:05 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\Users\matt\AppData\Local\Temp\rigel_lopper_matt15493708060000498580 -r C:\Users\matt\AppData\Local\Temp\rigel_lopper_matt7327296664595004326\.repo.yaml 
+2025-07-09 09:57:08 [debug] : RIGEL SERVER 09:57:08 INFO  : Embedded Template List generated successfully 
+2025-07-09 09:57:08 [debug] : [Application Examples Provider] Templates model update completed. 
+2025-07-09 09:57:08 [debug] : [Application Examples Provider] common calling method completed. 
+2025-07-09 09:57:08 [debug] : [Application Examples Provider] refresh completed. 
+2025-07-09 09:57:09 [debug] : [hosted-plugin: 12584] There is no document for debugconsole:/ 
+2025-07-09 09:57:09 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A4 
+2025-07-09 09:57:09 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A6 
+2025-07-09 09:57:12 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A12 
+2025-07-09 09:57:15 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp"}
+2025-07-09 09:57:15 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp"}
+2025-07-09 09:57:15 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 09:57:16 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 09:57:17 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A14 
+2025-07-09 09:57:19 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:19 [debug] : MonacoEditorModel.doSync - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:19 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:19 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:19 [debug] : MonacoEditorModel.doSync - exit - cancelled while looking for a resource {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:19 [debug] : MonacoEditorModel.doSync - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:19 [debug] : MonacoEditorModel.doSync - exit - cancelled {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:19 [debug] : MonacoEditorModel.doSync - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:19 [debug] : MonacoEditorModel.fireDidChangeContent - enter - {
+  "changes": [
+    {
+      "range": {
+        "startLineNumber": 26,
+        "startColumn": 1,
+        "endLineNumber": 26,
+        "endColumn": 1
+      },
+      "rangeLength": 0,
+      "text": "09:57:05 INFO  : [INFO]: Initializing repositories\r\n09:57:05 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details.\r\n09:57:05 INFO  : Successfully created repository data at C:\\Users\\matt\\AppData\\Local\\Temp\\rigel_lopper_matt7327296664595004326\r\n09:57:05 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\\Users\\matt\\AppData\\Local\\Temp\\rigel_lopper_matt15493708060000498580 -r C:\\Users\\matt\\AppData\\Local\\Temp\\rigel_lopper_matt7327296664595004326\\.repo.yaml\r\n09:57:08 INFO  : Embedded Template List generated successfully\r\n",
+      "rangeOffset": 2322,
+      "forceMoveMarkers": true
+    }
+  ],
+  "eol": "\r\n",
+  "isEolChange": false,
+  "versionId": 3,
+  "isUndoing": false,
+  "isRedoing": false,
+  "isFlush": false
+} {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:19 [debug] : MonacoEditorModel.markAsDirty - enter {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:19 [debug] : MonacoEditorModel.markAsDirty - exit - ignoring dirty changes enabled {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:19 [debug] : MonacoEditorModel.fireDidChangeContent - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:19 [debug] : MonacoEditorModel.doSync - exit {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/_ide/logs/vitis.log"}
+2025-07-09 09:57:38 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 09:57:38 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 09:57:39 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 09:57:39 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 09:57:39 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 09:57:39 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 09:57:39 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 09:57:40 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 09:57:40 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 09:57:40 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 09:57:40 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 09:57:41 [debug] : [Hls Flow Server] Executing method:runOperation with connection:(object). {"0":"request:","1":{"componentLocation":"C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit","operationType":0}}
+2025-07-09 09:57:42 [debug] : Received event from notification service: ON_DID_LAUNCH_START. 
+2025-07-09 09:58:13 [debug] : Received event from notification service: ON_DID_UPDATE_SUMMARY. 
+2025-07-09 09:58:13 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["ad4e4d9e-bec9-4ab5-bf4d-936dafd106cf",null,53,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-09 09:58:13 [debug] : Received event from notification service: ON_START_ANALYSIS_PROGRESS. 
+2025-07-09 09:58:13 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["9d43df40-b8f4-40eb-8694-bebb8a749854",null,54,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-09 09:58:14 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-09 09:58:27 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 09:58:27 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 09:59:35 [debug] : Received event from notification service: ON_DID_UPDATE_SUMMARY. 
+2025-07-09 09:59:35 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["eb8a7a0f-183e-4f9b-91e7-35880e9fddd9",null,53,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-09 09:59:35 [debug] : [Hls Flow Server] Executing method:cancelOperation with connection:(object). {"0":"request:","1":{"componentLocation":"C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit","operationType":0}}
+2025-07-09 09:59:35 [debug] : Received event from notification service: ON_START_ANALYSIS_PROGRESS. 
+2025-07-09 09:59:35 [debug] : Received event from notification service: ON_DID_LAUNCH_STOP. 
+2025-07-09 09:59:35 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["e48e995d-018e-4954-8922-6a2777413a01",null,54,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-09 09:59:35 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-09 09:59:54 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 09:59:54 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 09:59:54 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 09:59:54 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A17 
+2025-07-09 09:59:54 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 09:59:54 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp"}
+2025-07-09 09:59:54 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp"}
+2025-07-09 09:59:54 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 09:59:55 [debug] : [hosted-plugin: 12584] There is no document for debugconsole:/ 
+2025-07-09 09:59:55 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A4 
+2025-07-09 09:59:55 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A6 
+2025-07-09 09:59:55 [debug] : [hosted-plugin: 12584] There is no document for debugconsole:/ 
+2025-07-09 09:59:55 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A4
+There is no document for breakpointinput:vs.editor.ICodeEditor%3A6 
+2025-07-09 09:59:55 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A19 
+2025-07-09 09:59:55 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 09:59:57 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 09:59:57 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A21 
+2025-07-09 09:59:58 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 09:59:59 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 09:59:59 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A23 
+2025-07-09 09:59:59 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 10:00:00 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp"}
+2025-07-09 10:00:00 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp"}
+2025-07-09 10:00:00 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 10:00:00 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp"}
+2025-07-09 10:00:00 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp"}
+2025-07-09 10:00:00 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/least_squares.hpp"}
+2025-07-09 10:00:00 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/least_squares.hpp"}
+2025-07-09 10:00:00 [debug] : [hosted-plugin: 12584] There is no document for debugconsole:/ 
+2025-07-09 10:00:00 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A4 
+2025-07-09 10:00:00 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A6 
+2025-07-09 10:00:00 [debug] : [hosted-plugin: 12584] There is no document for debugconsole:/
+There is no document for breakpointinput:vs.editor.ICodeEditor%3A4
+There is no document for breakpointinput:vs.editor.ICodeEditor%3A6 
+2025-07-09 10:00:00 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A25 
+2025-07-09 10:00:01 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 10:00:37 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp"}
+2025-07-09 10:00:37 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp"}
+2025-07-09 10:00:38 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp"}
+2025-07-09 10:00:38 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp"}
+2025-07-09 10:00:38 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp"}
+2025-07-09 10:00:38 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp"}
+2025-07-09 10:00:38 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp"}
+2025-07-09 10:00:39 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp"}
+2025-07-09 10:00:39 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp"}
+2025-07-09 10:00:39 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp"}
+2025-07-09 10:00:41 [debug] : [Hls Flow Server] Executing method:runOperation with connection:(object). {"0":"request:","1":{"componentLocation":"C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit","operationType":0}}
+2025-07-09 10:00:41 [debug] : Received event from notification service: ON_DID_LAUNCH_START. 
+2025-07-09 10:00:59 [debug] : Received event from notification service: ON_DID_UPDATE_SUMMARY. 
+2025-07-09 10:01:00 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["16c24982-0d44-4458-82b1-bfba4bb94fa9",null,53,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-09 10:01:01 [debug] : Received event from notification service: ON_START_ANALYSIS_PROGRESS. 
+2025-07-09 10:01:01 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["232ef657-b062-4d61-bb3c-ec4ca24d6a9d",null,54,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-09 10:01:01 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-09 10:01:09 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp"}
+2025-07-09 10:01:09 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp"}
+2025-07-09 10:01:09 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 10:01:09 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 10:01:09 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A27 
+2025-07-09 10:01:12 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp"}
+2025-07-09 10:01:12 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp"}
+2025-07-09 10:01:12 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 10:01:12 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A29 
+2025-07-09 10:01:12 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 10:01:26 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp"}
+2025-07-09 10:01:26 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp"}
+2025-07-09 10:01:26 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 10:01:26 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A31 
+2025-07-09 10:01:26 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 10:01:29 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 10:01:29 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 10:01:29 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 10:01:29 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A33 
+2025-07-09 10:01:29 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 10:01:32 [debug] : MonacoEditorModel.cancelSync {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp"}
+2025-07-09 10:01:32 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp"}
+2025-07-09 10:01:32 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 10:01:32 [debug] : [hosted-plugin: 12584] There is no document for breakpointinput:vs.editor.ICodeEditor%3A35 
+2025-07-09 10:01:32 [debug] : [hosted-plugin: 12584] TextEditor is disposed! 
+2025-07-09 10:01:59 [debug] : Received event from notification service: ON_DID_UPDATE_SUMMARY. 
+2025-07-09 10:01:59 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["9f7f42c6-65ee-468d-8639-cab9b0363495",null,53,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-09 10:01:59 [debug] : Received event from notification service: ON_START_ANALYSIS_PROGRESS. 
+2025-07-09 10:01:59 [debug] : Event posted using notification server in backend. {"0":{"wrappers_":{},"arrayIndexOffset_":-1,"array":["46e09e47-2242-47cd-96b9-b824d9901d7d",null,54,null,null,null,null,"list-reports"],"pivot_":1.7976931348623157e+308,"convertedPrimitiveFields_":{}}}
+2025-07-09 10:01:59 [debug] : Received event from notification service: ON_STOP_ANALYSIS_PROGRESS. 
+2025-07-09 10:01:59 [debug] : [Hls Flow Server] Executing method:cancelOperation with connection:(object). {"0":"request:","1":{"componentLocation":"C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit","operationType":0}}
+2025-07-09 10:01:59 [debug] : Received event from notification service: ON_DID_LAUNCH_STOP. 
+2025-07-09 10:02:04 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 10:02:04 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 10:02:04 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 10:02:04 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 10:02:05 [debug] : MonacoEditorModel.cancelSave {"0":"file:///c:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp"}
+2025-07-09 10:02:06 [debug] : socked closed 
+2025-07-09 10:02:06 [debug] : closing connection for 1 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/localization-server'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/os'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/commands'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/keyboard'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/logger'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/messageService'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/ChannelCloseService'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/startup-workspace'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/rigel-workspace'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/remote-filesystem'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/envs'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/workspace'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/stopwatch'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/rigel-utils'. 
+2025-07-09 10:02:06 [debug] : [Rigel Utils Server] Disposing objects in backend. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/application'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/i18n'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/quickInput'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/project'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/component'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/feature-registry'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/debugger'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/debug'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/shell-terminal'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/quickPick'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/task'. 
+2025-07-09 10:02:06 [debug] : a client has disconnected - removed from list: 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/search'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/hostedPlugin'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/plugin-ext'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/plugin-paths'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/vsx-environment'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/request-service'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/cli-preferences'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/server'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/repository'. 
+2025-07-09 10:02:06 [debug] : [Repository Server] Disposing objects in backend. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/program_flash'. 
+2025-07-09 10:02:06 [debug] : [Program Flash Server] Disposing objects in backend. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/build'. 
+2025-07-09 10:02:06 [debug] : [Build Server] Disposing objects in backend. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path 'services/rigel-backend-helper'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/aie'. 
+2025-07-09 10:02:06 [debug] : [AIE Server] Disposing objects in backend. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/analysis'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/notification'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/recent-summaries'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/platform'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/hls/l1library/service'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/elf-reader'. 
+2025-07-09 10:02:06 [debug] : [Elf Reader Server] Disposing objects in backend. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/rigel_explorer'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/linker-script'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/rigel-logger'. 
+2025-07-09 10:02:06 [debug] : [Logger Server] Disposing objects in backend. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/vitis-hls'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/device'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/vcxx'. 
+2025-07-09 10:02:06 [debug] : [Rigel Vcxx Server] Disposing objects in backend. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/mini-browser-service'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/hls/report'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/hls/common/data/info'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/flow_navigator'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/hls/common/file/service'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/hls/dataflow/info'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/hls/directive'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/hls_flow'. 
+2025-07-09 10:02:06 [debug] : [Hls Flow Server] Disposing objects in backend. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/project-utils'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/bootgen'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/cdo-utils'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/report-model'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/hls/wave/open'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/search-in-workspace'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/keyStore'. 
+2025-07-09 10:02:06 [debug] : Closing channel on service path '/services/languagePackService'. 
+2025-07-09 10:02:06 [debug] : [hosted-plugin: 12584] DEACTIVATE CONFIG LSP EXTENSION 

@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'top'" level="0">
-<item name = "Date">Tue Jul  8 14:29:01 2025
+<item name = "Date">Wed Jul  9 11:01:03 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -24,15 +24,16 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">56, 56, 2.240 us, 2.240 us, 57, 57, dataflow</column>
+<column name="">40564, 82864, 1.623 ms, 3.315 ms, 40562, 82862, dataflow</column>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="mdl_4_default_mdl_traits_U0">mdl_4_default_mdl_traits_s, 56, 56, 2.240 us, 2.240 us, 56, 56, no</column>
-<column name="Block_entry_split_split_split_proc1_U0">Block_entry_split_split_split_proc1, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
+<column name="Block_entry_split_proc_U0">Block_entry_split_proc, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
+<column name="esprit_4_U0">esprit_4_s, 40563, 82863, 1.623 ms, 3.315 ms, 40562, 82862, dataflow</column>
+<column name="Block_entry_split_split_split_proc10_U0">Block_entry_split_split_split_proc10, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
@@ -49,23 +50,24 @@
 <item name = "Summary"><table name="" hasTotal="1">
 <keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
 <column name="DSP">-, -, -, -, -</column>
-<column name="Expression">-, -, 0, 4, -</column>
-<column name="FIFO">-, -, 99, 67, -</column>
-<column name="Instance">21, 108, 5954, 17076, 0</column>
+<column name="Expression">-, -, 0, 20, -</column>
+<column name="FIFO">-, -, 396, 268, -</column>
+<column name="Instance">37, 560, 73487, 91693, 0</column>
 <column name="Memory">-, -, -, -, -</column>
-<column name="Multiplexer">-, -, -, -, -</column>
-<column name="Register">-, -, -, -, -</column>
+<column name="Multiplexer">-, -, 0, 27, -</column>
+<column name="Register">-, -, 3, -, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
-<specialColumn name="Utilization (%)">~0, 2, ~0, 4, 0</specialColumn>
+<specialColumn name="Utilization (%)">1, 13, 8, 21, 0</specialColumn>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="Block_entry_split_split_split_proc1_U0">Block_entry_split_split_split_proc1, 0, 0, 2, 20, 0</column>
+<column name="Block_entry_split_proc_U0">Block_entry_split_proc, 0, 0, 98, 38, 0</column>
+<column name="Block_entry_split_split_split_proc10_U0">Block_entry_split_split_split_proc10, 0, 0, 2, 20, 0</column>
 <column name="control_s_axi_U">control_s_axi, 0, 0, 150, 232, 0</column>
-<column name="mdl_4_default_mdl_traits_U0">mdl_4_default_mdl_traits_s, 21, 108, 5802, 16824, 0</column>
+<column name="esprit_4_U0">esprit_4_s, 37, 560, 73237, 91403, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -78,21 +80,38 @@
 </item>
 <item name = "FIFO"><table name="" hasTotal="1">
 <keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
+<column name="internal_args_Delta_channel_U">0, 99, 0, -, 2, 32, 64</column>
+<column name="internal_args_c_channel_U">0, 99, 0, -, 2, 32, 64</column>
+<column name="internal_args_frequency_channel_U">0, 99, 0, -, 2, 32, 64</column>
 <column name="numberSources_U">0, 99, 0, -, 2, 32, 64</column>
 </table>
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
+<column name="Block_entry_split_proc_U0_ap_continue">and, 0, 0, 2, 1, 1</column>
+<column name="ap_channel_done_internal_args_Delta_channel">and, 0, 0, 2, 1, 1</column>
+<column name="ap_channel_done_internal_args_c_channel">and, 0, 0, 2, 1, 1</column>
+<column name="ap_channel_done_internal_args_frequency_channel">and, 0, 0, 2, 1, 1</column>
 <column name="ap_idle">and, 0, 0, 2, 1, 1</column>
+<column name="esprit_4_U0_ap_start">and, 0, 0, 2, 1, 1</column>
 <column name="ap_rst_int">or, 0, 0, 2, 1, 1</column>
+<column name="ap_sync_channel_write_internal_args_Delta_channel">or, 0, 0, 2, 1, 1</column>
+<column name="ap_sync_channel_write_internal_args_c_channel">or, 0, 0, 2, 1, 1</column>
+<column name="ap_sync_channel_write_internal_args_frequency_channel">or, 0, 0, 2, 1, 1</column>
 </table>
 </item>
 <item name = "Multiplexer"><table name="" hasTotal="1">
 <keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+<column name="ap_sync_reg_channel_write_internal_args_Delta_channel">9, 2, 1, 2</column>
+<column name="ap_sync_reg_channel_write_internal_args_c_channel">9, 2, 1, 2</column>
+<column name="ap_sync_reg_channel_write_internal_args_frequency_channel">9, 2, 1, 2</column>
 </table>
 </item>
 <item name = "Register"><table name="" hasTotal="1">
 <keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+<column name="ap_sync_reg_channel_write_internal_args_Delta_channel">1, 0, 1, 0</column>
+<column name="ap_sync_reg_channel_write_internal_args_c_channel">1, 0, 1, 0</column>
+<column name="ap_sync_reg_channel_write_internal_args_frequency_channel">1, 0, 1, 0</column>
 </table>
 </item>
 </section>
@@ -122,9 +141,12 @@
 <column name="ap_clk">in, 1, ap_ctrl_hs, top, return value</column>
 <column name="ap_rst_n">in, 1, ap_ctrl_hs, top, return value</column>
 <column name="interrupt">out, 1, ap_ctrl_hs, top, return value</column>
-<column name="vectorEigvalsStrm_dout">in, 64, ap_fifo, vectorEigvalsStrm, pointer</column>
-<column name="vectorEigvalsStrm_empty_n">in, 1, ap_fifo, vectorEigvalsStrm, pointer</column>
-<column name="vectorEigvalsStrm_read">out, 1, ap_fifo, vectorEigvalsStrm, pointer</column>
+<column name="vectorXStrm_dout">in, 64, ap_fifo, vectorXStrm, pointer</column>
+<column name="vectorXStrm_empty_n">in, 1, ap_fifo, vectorXStrm, pointer</column>
+<column name="vectorXStrm_read">out, 1, ap_fifo, vectorXStrm, pointer</column>
+<column name="vectorDoAsStrm_din">out, 32, ap_fifo, vectorDoAsStrm, pointer</column>
+<column name="vectorDoAsStrm_full_n">in, 1, ap_fifo, vectorDoAsStrm, pointer</column>
+<column name="vectorDoAsStrm_write">out, 1, ap_fifo, vectorDoAsStrm, pointer</column>
 <column name="NumberSourcesStrm_din">out, 32, ap_fifo, NumberSourcesStrm, pointer</column>
 <column name="NumberSourcesStrm_full_n">in, 1, ap_fifo, NumberSourcesStrm, pointer</column>
 <column name="NumberSourcesStrm_write">out, 1, ap_fifo, NumberSourcesStrm, pointer</column>
