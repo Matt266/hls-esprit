@@ -17678,3 +17678,1365 @@ Execute   close_project
 Execute     close_solution 
 Execute       cleanup_all 
 Execute       cleanup_all 
+INFO-FLOW: Workspace C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls opened at Wed Jul 09 16:20:05 +0200 2025
+Execute     send_msg_by_id INFO @200-1505@%s%s default  vivado 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Execute   apply_ini C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=qr_iteration.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=qr_iteration.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=top.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=least_squares.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=least_squares.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/least_squares.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/least_squares.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(22) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(22)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/doa_retrieval.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/doa_retrieval.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(23) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(23)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=esprit_utils.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(24) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit_utils.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(24)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(25) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(25)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(16) 
+INFO: [HLS 200-1465] Applying ini 'syn.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(16)
+Execute     add_files * -appendflags -cflags -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw 
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(31) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(31)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_evd_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(32) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(32)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=main.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(33) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=main.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(33)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_evd.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(34) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(34)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_evd.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(35) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(35)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(36) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(36)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(37) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(37)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_ls_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(38) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(38)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_ls.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(39) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(39)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_ls.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(40) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(40)
+Command     send_msg_by_id done; 1.877 sec.
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_doa_retrieval_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(41) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(41)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(42) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(42)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_doa_retrieval.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(43) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(43)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_mdl_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(44) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(44)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(45) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(45)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_mdl.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(46) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(46)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(47) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(47)
+Execute     add_files -tb C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(48) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(48)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_esprit.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(49) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(49)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15) 
+INFO: [HLS 200-1465] Applying ini 'tb.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15)
+Execute     add_files -tb * -appendflags -cflags -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7) 
+INFO: [HLS 200-1465] Applying ini 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7)
+Execute     set_top top 
+Execute     send_msg_by_id INFO @200-1465@%s 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4) 
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4)
+Execute     send_msg_by_id INFO @200-1505@%s%s  vivado 
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Execute     send_msg_by_id INFO @200-1465@%s 'part=xczu48dr-ffvg1517-2-e' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(1) 
+INFO: [HLS 200-1465] Applying ini 'part=xczu48dr-ffvg1517-2-e' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(1)
+Execute     set_part xczu48dr-ffvg1517-2-e 
+Execute       create_platform xczu48dr-ffvg1517-2-e -board  
+DBG:HLSDevice: Trying to load device library: C:/Xilinx\Vitis_HLS\2024.1\lib\win64.o\xv_hlsvwrap.dll
+DBG:HLSDevice: first parts/arch.xml in RDI_DATADIR: C:/Xilinx/Vivado/2024.1/data/parts/arch.xml
+DBG:HLSDevice: init success
+INFO: [HLS 200-1611] Setting target device to 'xczu48dr-ffvg1517-2-e'
+Command       create_platform done; 1.91 sec.
+Execute       source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/common/xilinx.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/plb46.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/axi4.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/nativeAXI4.gen 
+Execute           source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/saxilite.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/scripts/xilinxcoregen.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/XilEDKCoreGen.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/dds_compiler.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/util.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/xfft.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/xfir.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/DSP48/dsp48.gen 
+Execute       ap_part_info -name xczu48dr-ffvg1517-2-e -data info 
+Execute       config_compile -quiet -complex-mul-dsp=0 
+Command     set_part done; 2.048 sec.
+Execute     send_msg_by_id INFO @200-1465@%s 'clock=25MHz' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(8) 
+INFO: [HLS 200-1465] Applying ini 'clock=25MHz' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(8)
+Execute     create_clock -period 25MHz 
+Execute       ap_set_clock -name default -period 40 -unit ns -default=false 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 40ns.
+Execute     send_msg_by_id INFO @200-1465@%s 'cosim.rtl=vhdl' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(14) 
+INFO: [HLS 200-1465] Applying ini 'cosim.rtl=vhdl' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(14)
+Execute     config_cosim -rtl=vhdl 
+Execute     send_msg_by_id INFO @200-1465@%s 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(12) 
+INFO: [HLS 200-1465] Applying ini 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(12)
+Execute     config_csim -clean=1 
+Execute     send_msg_by_id INFO @200-1465@%s 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13) 
+INFO: [HLS 200-1465] Applying ini 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13)
+Execute     config_csim -code_analyzer=0 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.description=ESPRIT DoA Estimator for Fixed-size ULAs' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(26) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.description=ESPRIT DoA Estimator for Fixed-size ULAs' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(26)
+Execute     config_export -description ESPRIT DoA Estimator for Fixed-size ULAs 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.display_name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(27) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.display_name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(27)
+Execute     config_export -display_name=esprit 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.library=othr' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(28) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.library=othr' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(28)
+Execute     config_export -library=othr 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(29) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(29)
+Execute     config_export -ipname=esprit 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.version=1.0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(30) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.version=1.0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(30)
+Execute     config_export -version=1.0 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5) 
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5)
+Execute     config_export -format=ip_catalog 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11) 
+INFO: [HLS 200-1465] Applying ini 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11)
+Execute     config_debug -enable=0 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.interface.s_axilite_auto_restart_counter=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(9) 
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_auto_restart_counter=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(9)
+Execute     config_interface -s_axilite_auto_restart_counter=1 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.interface.s_axilite_sw_reset=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(10) 
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_sw_reset=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(10)
+Execute     config_interface -s_axilite_sw_reset=1 
+Command   apply_ini done; 4.345 sec.
+Execute   apply_ini C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls-debug.cfg 
+Execute     send_msg_by_id INFO @200-1465@%s 'csim.O=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls-debug.cfg(3) 
+INFO: [HLS 200-1465] Applying ini 'csim.O=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls-debug.cfg(3)
+Execute     config_csim -O=0 
+INFO: [HLS 200-1907] Replacing 'config_csim -O=0' with 'config_sim -O=0' in current solution file
+Execute     send_msg_by_id INFO @200-1465@%s 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls-debug.cfg(4) 
+INFO: [HLS 200-1465] Applying ini 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls-debug.cfg(4)
+Execute     config_csim -clean=1 
+INFO: [HLS 200-1907] Replacing 'config_csim -O=0' with 'config_sim -O=0' in current solution file
+Execute     send_msg_by_id INFO @200-1465@%s 'csim.setup=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls-debug.cfg(2) 
+INFO: [HLS 200-1465] Applying ini 'csim.setup=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls-debug.cfg(2)
+Execute     config_csim -setup=1 
+INFO: [HLS 200-1907] Replacing 'config_csim -O=0' with 'config_sim -O=0' in current solution file
+Execute   apply_ini C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/config.cmdline 
+Execute   csim_design 
+Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
+Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
+Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
+INFO-FLOW: Running SLX 'csim' proc: ::SLX::run_csim
+Execute     source C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/.autopilot/db/global.setting.tcl 
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+Execute     source csim/.lst_opt.tcl 
+Execute     send_msg_by_id INFO @200-2036@%s debug 
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+Execute     source C:/Xilinx/Vitis_HLS/2024.1/tps/tcl/tcllib1.11.1/yaml/huddle.tcl 
+Execute     source C:/Xilinx/Vitis_HLS/2024.1/tps/tcl/tcllib1.11.1/yaml/json2huddle.tcl 
+Execute     ap_part_info -name xczu48dr-ffvg1517-2-e -data info 
+Execute     send_msg_by_id INFO @200-2035@ 
+INFO: [HLS 200-2035] Skipping execution of C Simulation due to 'setup' option
+INFO: [SIM 211-1] CSim file generation done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+Command   csim_design done; 49.939 sec.
+Execute   close_project 
+Execute     close_solution 
+Execute       cleanup_all 
+Execute       cleanup_all 
+INFO-FLOW: Workspace C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls opened at Wed Jul 09 16:24:22 +0200 2025
+Execute     send_msg_by_id INFO @200-1505@%s%s default  vivado 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Execute   apply_ini C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=qr_iteration.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=qr_iteration.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=top.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=least_squares.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=least_squares.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/least_squares.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/least_squares.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(22) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(22)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/doa_retrieval.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/doa_retrieval.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(23) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(23)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=esprit_utils.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(24) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit_utils.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(24)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(25) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(25)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(16) 
+INFO: [HLS 200-1465] Applying ini 'syn.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(16)
+Execute     add_files * -appendflags -cflags -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw 
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(31) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(31)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_evd_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(32) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(32)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=main.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(33) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=main.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(33)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_evd.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(34) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(34)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_evd.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(35) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(35)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(36) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(36)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(37) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(37)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_ls_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(38) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(38)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_ls.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(39) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(39)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_ls.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(40) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(40)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_doa_retrieval_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(41) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(41)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(42) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(42)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_doa_retrieval.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(43) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(43)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_mdl_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(44) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(44)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(45) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(45)
+Command     send_msg_by_id done; 1.802 sec.
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_mdl.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(46) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(46)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(47) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(47)
+Execute     add_files -tb C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(48) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(48)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_esprit.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(49) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(49)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15) 
+INFO: [HLS 200-1465] Applying ini 'tb.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15)
+Execute     add_files -tb * -appendflags -cflags -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7) 
+INFO: [HLS 200-1465] Applying ini 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7)
+Execute     set_top top 
+Execute     send_msg_by_id INFO @200-1465@%s 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4) 
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4)
+Execute     send_msg_by_id INFO @200-1505@%s%s  vivado 
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Execute     send_msg_by_id INFO @200-1465@%s 'part=xczu48dr-ffvg1517-2-e' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(1) 
+INFO: [HLS 200-1465] Applying ini 'part=xczu48dr-ffvg1517-2-e' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(1)
+Execute     set_part xczu48dr-ffvg1517-2-e 
+Execute       create_platform xczu48dr-ffvg1517-2-e -board  
+DBG:HLSDevice: Trying to load device library: C:/Xilinx\Vitis_HLS\2024.1\lib\win64.o\xv_hlsvwrap.dll
+DBG:HLSDevice: first parts/arch.xml in RDI_DATADIR: C:/Xilinx/Vivado/2024.1/data/parts/arch.xml
+DBG:HLSDevice: init success
+INFO: [HLS 200-1611] Setting target device to 'xczu48dr-ffvg1517-2-e'
+Command       create_platform done; 1.904 sec.
+Execute       source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/common/xilinx.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/plb46.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/axi4.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/nativeAXI4.gen 
+Execute           source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/saxilite.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/scripts/xilinxcoregen.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/XilEDKCoreGen.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/dds_compiler.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/util.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/xfft.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/xfir.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/DSP48/dsp48.gen 
+Execute       ap_part_info -name xczu48dr-ffvg1517-2-e -data info 
+Execute       config_compile -quiet -complex-mul-dsp=0 
+Command     set_part done; 2.054 sec.
+Execute     send_msg_by_id INFO @200-1465@%s 'clock=25MHz' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(8) 
+INFO: [HLS 200-1465] Applying ini 'clock=25MHz' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(8)
+Execute     create_clock -period 25MHz 
+Execute       ap_set_clock -name default -period 40 -unit ns -default=false 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 40ns.
+Execute     send_msg_by_id INFO @200-1465@%s 'cosim.rtl=vhdl' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(14) 
+INFO: [HLS 200-1465] Applying ini 'cosim.rtl=vhdl' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(14)
+Execute     config_cosim -rtl=vhdl 
+Execute     send_msg_by_id INFO @200-1465@%s 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(12) 
+INFO: [HLS 200-1465] Applying ini 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(12)
+Execute     config_csim -clean=1 
+Execute     send_msg_by_id INFO @200-1465@%s 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13) 
+INFO: [HLS 200-1465] Applying ini 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13)
+Execute     config_csim -code_analyzer=0 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.description=ESPRIT DoA Estimator for Fixed-size ULAs' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(26) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.description=ESPRIT DoA Estimator for Fixed-size ULAs' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(26)
+Execute     config_export -description ESPRIT DoA Estimator for Fixed-size ULAs 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.display_name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(27) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.display_name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(27)
+Execute     config_export -display_name=esprit 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.library=othr' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(28) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.library=othr' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(28)
+Execute     config_export -library=othr 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(29) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(29)
+Execute     config_export -ipname=esprit 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.version=1.0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(30) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.version=1.0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(30)
+Execute     config_export -version=1.0 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5) 
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5)
+Execute     config_export -format=ip_catalog 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11) 
+INFO: [HLS 200-1465] Applying ini 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11)
+Execute     config_debug -enable=0 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.interface.s_axilite_auto_restart_counter=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(9) 
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_auto_restart_counter=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(9)
+Execute     config_interface -s_axilite_auto_restart_counter=1 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.interface.s_axilite_sw_reset=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(10) 
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_sw_reset=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(10)
+Execute     config_interface -s_axilite_sw_reset=1 
+Command   apply_ini done; 4.336 sec.
+Execute   apply_ini C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls-debug.cfg 
+Execute     send_msg_by_id INFO @200-1465@%s 'csim.O=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls-debug.cfg(3) 
+INFO: [HLS 200-1465] Applying ini 'csim.O=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls-debug.cfg(3)
+Execute     config_csim -O=0 
+INFO: [HLS 200-1907] Replacing 'config_csim -O=0' with 'config_sim -O=0' in current solution file
+Execute     send_msg_by_id INFO @200-1465@%s 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls-debug.cfg(4) 
+INFO: [HLS 200-1465] Applying ini 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls-debug.cfg(4)
+Execute     config_csim -clean=1 
+INFO: [HLS 200-1907] Replacing 'config_csim -O=0' with 'config_sim -O=0' in current solution file
+Execute     send_msg_by_id INFO @200-1465@%s 'csim.setup=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls-debug.cfg(2) 
+INFO: [HLS 200-1465] Applying ini 'csim.setup=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls-debug.cfg(2)
+Execute     config_csim -setup=1 
+INFO: [HLS 200-1907] Replacing 'config_csim -O=0' with 'config_sim -O=0' in current solution file
+Execute   apply_ini C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/config.cmdline 
+Execute   csim_design 
+Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
+Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
+Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
+INFO-FLOW: Running SLX 'csim' proc: ::SLX::run_csim
+Execute     source C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/.autopilot/db/global.setting.tcl 
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+Execute     source csim/.lst_opt.tcl 
+Execute     send_msg_by_id INFO @200-2036@%s debug 
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+Execute     source C:/Xilinx/Vitis_HLS/2024.1/tps/tcl/tcllib1.11.1/yaml/huddle.tcl 
+Execute     source C:/Xilinx/Vitis_HLS/2024.1/tps/tcl/tcllib1.11.1/yaml/json2huddle.tcl 
+Execute     ap_part_info -name xczu48dr-ffvg1517-2-e -data info 
+Execute     send_msg_by_id INFO @200-2035@ 
+INFO: [HLS 200-2035] Skipping execution of C Simulation due to 'setup' option
+INFO: [SIM 211-1] CSim file generation done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+Command   csim_design done; 49.971 sec.
+Execute   close_project 
+Execute     close_solution 
+Execute       cleanup_all 
+Execute       cleanup_all 
+INFO-FLOW: Workspace C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls opened at Wed Jul 09 16:39:59 +0200 2025
+Execute     send_msg_by_id INFO @200-1505@%s%s default  vivado 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Execute   apply_ini C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=qr_iteration.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=qr_iteration.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=top.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=least_squares.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=least_squares.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/least_squares.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/least_squares.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(22) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(22)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/doa_retrieval.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/doa_retrieval.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(23) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(23)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=esprit_utils.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(24) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit_utils.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(24)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(25) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(25)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(16) 
+INFO: [HLS 200-1465] Applying ini 'syn.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(16)
+Execute     add_files * -appendflags -cflags -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw 
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(31) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(31)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance_data.hpp' to the project
+Command     add_files done; 0.144 sec.
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_evd_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(32) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(32)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=main.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(33) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=main.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(33)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_evd.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(34) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(34)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_evd.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(35) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(35)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(36) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(36)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(37) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(37)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_ls_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(38) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(38)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_ls.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(39) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(39)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_ls.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(40) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(40)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_doa_retrieval_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(41) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(41)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(42) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(42)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_doa_retrieval.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(43) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(43)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_mdl_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(44) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(44)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(45) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(45)
+Command     send_msg_by_id done; 1.848 sec.
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_mdl.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(46) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(46)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(47) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(47)
+Execute     add_files -tb C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(48) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(48)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_esprit.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(49) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(49)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15) 
+INFO: [HLS 200-1465] Applying ini 'tb.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15)
+Execute     add_files -tb * -appendflags -cflags -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7) 
+INFO: [HLS 200-1465] Applying ini 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7)
+Execute     set_top top 
+Execute     send_msg_by_id INFO @200-1465@%s 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4) 
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4)
+Execute     send_msg_by_id INFO @200-1505@%s%s  vivado 
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Execute     send_msg_by_id INFO @200-1465@%s 'part=xczu48dr-ffvg1517-2-e' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(1) 
+INFO: [HLS 200-1465] Applying ini 'part=xczu48dr-ffvg1517-2-e' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(1)
+Execute     set_part xczu48dr-ffvg1517-2-e 
+Execute       create_platform xczu48dr-ffvg1517-2-e -board  
+DBG:HLSDevice: Trying to load device library: C:/Xilinx\Vitis_HLS\2024.1\lib\win64.o\xv_hlsvwrap.dll
+DBG:HLSDevice: first parts/arch.xml in RDI_DATADIR: C:/Xilinx/Vivado/2024.1/data/parts/arch.xml
+DBG:HLSDevice: init success
+INFO: [HLS 200-1611] Setting target device to 'xczu48dr-ffvg1517-2-e'
+Command       create_platform done; 1.783 sec.
+Execute       source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/common/xilinx.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/plb46.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/axi4.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/nativeAXI4.gen 
+Execute           source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/saxilite.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/scripts/xilinxcoregen.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/XilEDKCoreGen.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/dds_compiler.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/util.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/xfft.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/xfir.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/DSP48/dsp48.gen 
+Execute       ap_part_info -name xczu48dr-ffvg1517-2-e -data info 
+Execute       config_compile -quiet -complex-mul-dsp=0 
+Command     set_part done; 1.916 sec.
+Execute     send_msg_by_id INFO @200-1465@%s 'clock=25MHz' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(8) 
+INFO: [HLS 200-1465] Applying ini 'clock=25MHz' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(8)
+Execute     create_clock -period 25MHz 
+Execute       ap_set_clock -name default -period 40 -unit ns -default=false 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 40ns.
+Execute     send_msg_by_id INFO @200-1465@%s 'cosim.rtl=vhdl' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(14) 
+INFO: [HLS 200-1465] Applying ini 'cosim.rtl=vhdl' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(14)
+Execute     config_cosim -rtl=vhdl 
+Execute     send_msg_by_id INFO @200-1465@%s 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(12) 
+INFO: [HLS 200-1465] Applying ini 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(12)
+Execute     config_csim -clean=1 
+Execute     send_msg_by_id INFO @200-1465@%s 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13) 
+INFO: [HLS 200-1465] Applying ini 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13)
+Execute     config_csim -code_analyzer=0 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.description=ESPRIT DoA Estimator for Fixed-size ULAs' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(26) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.description=ESPRIT DoA Estimator for Fixed-size ULAs' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(26)
+Execute     config_export -description ESPRIT DoA Estimator for Fixed-size ULAs 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.display_name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(27) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.display_name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(27)
+Execute     config_export -display_name=esprit 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.library=othr' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(28) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.library=othr' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(28)
+Execute     config_export -library=othr 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(29) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(29)
+Execute     config_export -ipname=esprit 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.version=1.0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(30) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.version=1.0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(30)
+Execute     config_export -version=1.0 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5) 
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5)
+Execute     config_export -format=ip_catalog 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11) 
+INFO: [HLS 200-1465] Applying ini 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11)
+Execute     config_debug -enable=0 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.interface.s_axilite_auto_restart_counter=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(9) 
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_auto_restart_counter=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(9)
+Execute     config_interface -s_axilite_auto_restart_counter=1 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.interface.s_axilite_sw_reset=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(10) 
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_sw_reset=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(10)
+Execute     config_interface -s_axilite_sw_reset=1 
+Command   apply_ini done; 4.308 sec.
+Execute   apply_ini C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/config.cmdline 
+Execute   csim_design 
+Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
+Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
+Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
+INFO-FLOW: Running SLX 'csim' proc: ::SLX::run_csim
+Execute     source C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/.autopilot/db/global.setting.tcl 
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+Execute     source csim/.lst_opt.tcl 
+Execute     send_msg_by_id INFO @200-2036@%s debug 
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+ERROR: [SIM 211-107] error deleting "csim/build": permission denied
+INFO-FLOW: AESL_CSIM::c_sim errorInfo:
+error deleting
+    while executing
+"refresh_dir $DirCSim"
+    (procedure "::AESL_CSIM::c_sim" line 114)
+    invoked from within
+"::AESL_CSIM::c_sim "$argn" "
+ERROR: [SIM 211-100] CSim failed with errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO-FLOW: AESL_CSIM::csim_cmd_wrap errorInfo:
+4
+    while executing
+"::AESL_CSIM::csim_cmd_wrap $args"
+INFO-FLOW: Caught error in csim_design: 4
+    while executing
+"ap_internal_csim_design "
+Command   csim_design done; error code: 2; 0.479 sec.
+Execute   close_project 
+Execute     close_solution 
+Execute       cleanup_all 
+Execute       cleanup_all 
+INFO-FLOW: Workspace C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls opened at Wed Jul 09 16:40:22 +0200 2025
+Execute     send_msg_by_id INFO @200-1505@%s%s default  vivado 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Execute   apply_ini C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=qr_iteration.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=qr_iteration.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=top.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=least_squares.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=least_squares.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/least_squares.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/least_squares.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(22) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(22)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/doa_retrieval.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/doa_retrieval.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(23) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(23)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=esprit_utils.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(24) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit_utils.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(24)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(25) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(25)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(16) 
+INFO: [HLS 200-1465] Applying ini 'syn.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(16)
+Execute     add_files * -appendflags -cflags -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw 
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(31) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(31)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance_data.hpp' to the project
+Command     add_files done; 0.131 sec.
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_evd_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(32) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(32)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=main.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(33) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=main.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(33)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_evd.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(34) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(34)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_evd.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(35) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(35)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(36) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(36)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(37) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(37)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_ls_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(38) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(38)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_ls.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(39) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(39)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_ls.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(40) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(40)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_doa_retrieval_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(41) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(41)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(42) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(42)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_doa_retrieval.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(43) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(43)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_mdl_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(44) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(44)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(45) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(45)
+Command     send_msg_by_id done; 1.846 sec.
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_mdl.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(46) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(46)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(47) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(47)
+Execute     add_files -tb C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(48) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(48)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_esprit.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(49) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(49)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15) 
+INFO: [HLS 200-1465] Applying ini 'tb.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15)
+Execute     add_files -tb * -appendflags -cflags -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7) 
+INFO: [HLS 200-1465] Applying ini 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7)
+Execute     set_top top 
+Execute     send_msg_by_id INFO @200-1465@%s 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4) 
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4)
+Execute     send_msg_by_id INFO @200-1505@%s%s  vivado 
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Execute     send_msg_by_id INFO @200-1465@%s 'part=xczu48dr-ffvg1517-2-e' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(1) 
+INFO: [HLS 200-1465] Applying ini 'part=xczu48dr-ffvg1517-2-e' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(1)
+Execute     set_part xczu48dr-ffvg1517-2-e 
+Execute       create_platform xczu48dr-ffvg1517-2-e -board  
+DBG:HLSDevice: Trying to load device library: C:/Xilinx\Vitis_HLS\2024.1\lib\win64.o\xv_hlsvwrap.dll
+DBG:HLSDevice: first parts/arch.xml in RDI_DATADIR: C:/Xilinx/Vivado/2024.1/data/parts/arch.xml
+DBG:HLSDevice: init success
+INFO: [HLS 200-1611] Setting target device to 'xczu48dr-ffvg1517-2-e'
+Command       create_platform done; 1.73 sec.
+Execute       source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/common/xilinx.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/plb46.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/axi4.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/nativeAXI4.gen 
+Execute           source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/saxilite.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/scripts/xilinxcoregen.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/XilEDKCoreGen.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/dds_compiler.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/util.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/xfft.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/xfir.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/DSP48/dsp48.gen 
+Execute       ap_part_info -name xczu48dr-ffvg1517-2-e -data info 
+Execute       config_compile -quiet -complex-mul-dsp=0 
+Command     set_part done; 1.861 sec.
+Execute     send_msg_by_id INFO @200-1465@%s 'clock=25MHz' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(8) 
+INFO: [HLS 200-1465] Applying ini 'clock=25MHz' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(8)
+Execute     create_clock -period 25MHz 
+Execute       ap_set_clock -name default -period 40 -unit ns -default=false 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 40ns.
+Execute     send_msg_by_id INFO @200-1465@%s 'cosim.rtl=vhdl' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(14) 
+INFO: [HLS 200-1465] Applying ini 'cosim.rtl=vhdl' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(14)
+Execute     config_cosim -rtl=vhdl 
+Execute     send_msg_by_id INFO @200-1465@%s 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(12) 
+INFO: [HLS 200-1465] Applying ini 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(12)
+Execute     config_csim -clean=1 
+Execute     send_msg_by_id INFO @200-1465@%s 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13) 
+INFO: [HLS 200-1465] Applying ini 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13)
+Execute     config_csim -code_analyzer=0 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.description=ESPRIT DoA Estimator for Fixed-size ULAs' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(26) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.description=ESPRIT DoA Estimator for Fixed-size ULAs' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(26)
+Execute     config_export -description ESPRIT DoA Estimator for Fixed-size ULAs 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.display_name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(27) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.display_name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(27)
+Execute     config_export -display_name=esprit 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.library=othr' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(28) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.library=othr' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(28)
+Execute     config_export -library=othr 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(29) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(29)
+Execute     config_export -ipname=esprit 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.version=1.0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(30) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.version=1.0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(30)
+Execute     config_export -version=1.0 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5) 
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5)
+Execute     config_export -format=ip_catalog 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11) 
+INFO: [HLS 200-1465] Applying ini 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11)
+Execute     config_debug -enable=0 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.interface.s_axilite_auto_restart_counter=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(9) 
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_auto_restart_counter=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(9)
+Execute     config_interface -s_axilite_auto_restart_counter=1 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.interface.s_axilite_sw_reset=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(10) 
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_sw_reset=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(10)
+Execute     config_interface -s_axilite_sw_reset=1 
+Command   apply_ini done; 4.262 sec.
+Execute   apply_ini C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/config.cmdline 
+Execute   csim_design 
+Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
+Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
+Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
+INFO-FLOW: Running SLX 'csim' proc: ::SLX::run_csim
+Execute     source C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/.autopilot/db/global.setting.tcl 
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+Execute     source csim/.lst_opt.tcl 
+Execute     send_msg_by_id INFO @200-2036@%s debug 
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+Execute     source C:/Xilinx/Vitis_HLS/2024.1/tps/tcl/tcllib1.11.1/yaml/huddle.tcl 
+Execute     source C:/Xilinx/Vitis_HLS/2024.1/tps/tcl/tcllib1.11.1/yaml/json2huddle.tcl 
+Execute     ap_part_info -name xczu48dr-ffvg1517-2-e -data info 
+Execute     source run_sim.tcl 
+Command     ap_source done; 0.36 sec.
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+Command   csim_design done; 48.524 sec.
+Execute   close_project 
+Execute     close_solution 
+Execute       cleanup_all 
+Execute       cleanup_all 
+INFO-FLOW: Workspace C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls opened at Wed Jul 09 16:49:45 +0200 2025
+Execute     send_msg_by_id INFO @200-1505@%s%s default  vivado 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Execute   apply_ini C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=qr_iteration.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=qr_iteration.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=top.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=least_squares.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=least_squares.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/least_squares.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/least_squares.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(22) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(22)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/doa_retrieval.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/doa_retrieval.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(23) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(23)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=esprit_utils.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(24) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit_utils.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(24)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(25) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(25)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(16) 
+INFO: [HLS 200-1465] Applying ini 'syn.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(16)
+Execute     add_files * -appendflags -cflags -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw 
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(31) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(31)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_evd_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(32) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(32)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=main.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(33) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=main.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(33)
+Command     send_msg_by_id done; 0.802 sec.
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_evd.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(34) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(34)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_evd.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(35) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(35)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(36) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(36)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(37) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(37)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_ls_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(38) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(38)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_ls.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(39) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(39)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_ls.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(40) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(40)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_doa_retrieval_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(41) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(41)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(42) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(42)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_doa_retrieval.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(43) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(43)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_mdl_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(44) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(44)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(45) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(45)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_mdl.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(46) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(46)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(47) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(47)
+Command     send_msg_by_id done; 1.769 sec.
+Execute     add_files -tb C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(48) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(48)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_esprit.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(49) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(49)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15) 
+INFO: [HLS 200-1465] Applying ini 'tb.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15)
+Execute     add_files -tb * -appendflags -cflags -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7) 
+INFO: [HLS 200-1465] Applying ini 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7)
+Execute     set_top top 
+Execute     send_msg_by_id INFO @200-1465@%s 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4) 
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4)
+Execute     send_msg_by_id INFO @200-1505@%s%s  vivado 
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Execute     send_msg_by_id INFO @200-1465@%s 'part=xczu48dr-ffvg1517-2-e' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(1) 
+INFO: [HLS 200-1465] Applying ini 'part=xczu48dr-ffvg1517-2-e' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(1)
+Execute     set_part xczu48dr-ffvg1517-2-e 
+Execute       create_platform xczu48dr-ffvg1517-2-e -board  
+DBG:HLSDevice: Trying to load device library: C:/Xilinx\Vitis_HLS\2024.1\lib\win64.o\xv_hlsvwrap.dll
+DBG:HLSDevice: first parts/arch.xml in RDI_DATADIR: C:/Xilinx/Vivado/2024.1/data/parts/arch.xml
+DBG:HLSDevice: init success
+INFO: [HLS 200-1611] Setting target device to 'xczu48dr-ffvg1517-2-e'
+Command       create_platform done; 2.452 sec.
+Execute       source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/common/xilinx.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/plb46.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/axi4.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/nativeAXI4.gen 
+Execute           source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/saxilite.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/scripts/xilinxcoregen.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/XilEDKCoreGen.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/dds_compiler.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/util.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/xfft.gen 
+Command         ap_source done; 0.101 sec.
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/xfir.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/DSP48/dsp48.gen 
+Command       ap_source done; 0.132 sec.
+Execute       ap_part_info -name xczu48dr-ffvg1517-2-e -data info 
+Execute       config_compile -quiet -complex-mul-dsp=0 
+Command     set_part done; 2.669 sec.
+Execute     send_msg_by_id INFO @200-1465@%s 'clock=25MHz' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(8) 
+INFO: [HLS 200-1465] Applying ini 'clock=25MHz' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(8)
+Execute     create_clock -period 25MHz 
+Execute       ap_set_clock -name default -period 40 -unit ns -default=false 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 40ns.
+Execute     send_msg_by_id INFO @200-1465@%s 'cosim.rtl=vhdl' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(14) 
+INFO: [HLS 200-1465] Applying ini 'cosim.rtl=vhdl' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(14)
+Execute     config_cosim -rtl=vhdl 
+Execute     send_msg_by_id INFO @200-1465@%s 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(12) 
+INFO: [HLS 200-1465] Applying ini 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(12)
+Execute     config_csim -clean=1 
+Execute     send_msg_by_id INFO @200-1465@%s 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13) 
+INFO: [HLS 200-1465] Applying ini 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13)
+Execute     config_csim -code_analyzer=0 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.description=ESPRIT DoA Estimator for Fixed-size ULAs' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(26) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.description=ESPRIT DoA Estimator for Fixed-size ULAs' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(26)
+Execute     config_export -description ESPRIT DoA Estimator for Fixed-size ULAs 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.display_name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(27) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.display_name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(27)
+Execute     config_export -display_name=esprit 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.library=othr' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(28) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.library=othr' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(28)
+Execute     config_export -library=othr 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(29) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(29)
+Execute     config_export -ipname=esprit 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.version=1.0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(30) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.version=1.0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(30)
+Execute     config_export -version=1.0 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5) 
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5)
+Execute     config_export -format=ip_catalog 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11) 
+INFO: [HLS 200-1465] Applying ini 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11)
+Execute     config_debug -enable=0 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.interface.s_axilite_auto_restart_counter=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(9) 
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_auto_restart_counter=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(9)
+Execute     config_interface -s_axilite_auto_restart_counter=1 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.interface.s_axilite_sw_reset=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(10) 
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_sw_reset=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(10)
+Execute     config_interface -s_axilite_sw_reset=1 
+Command   apply_ini done; 5.815 sec.
+Execute   apply_ini C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/config.cmdline 
+Execute   csim_design 
+Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
+Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
+Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
+INFO-FLOW: Running SLX 'csim' proc: ::SLX::run_csim
+Execute     source C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/.autopilot/db/global.setting.tcl 
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+Execute     source csim/.lst_opt.tcl 
+Execute     send_msg_by_id INFO @200-2036@%s debug 
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+Execute     source C:/Xilinx/Vitis_HLS/2024.1/tps/tcl/tcllib1.11.1/yaml/huddle.tcl 
+Execute     source C:/Xilinx/Vitis_HLS/2024.1/tps/tcl/tcllib1.11.1/yaml/json2huddle.tcl 
+Execute     ap_part_info -name xczu48dr-ffvg1517-2-e -data info 
+Execute     source run_sim.tcl 
+Command     ap_source done; 16.063 sec.
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+Command   csim_design done; 75.393 sec.
+Execute   close_project 
+Execute     close_solution 
+Execute       cleanup_all 
+Execute       cleanup_all 
+INFO-FLOW: Workspace C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls opened at Wed Jul 09 16:53:57 +0200 2025
+Execute     send_msg_by_id INFO @200-1505@%s%s default  vivado 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Execute   apply_ini C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=qr_iteration.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=qr_iteration.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=top.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=least_squares.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=least_squares.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/least_squares.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/least_squares.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(22) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(22)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/doa_retrieval.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/doa_retrieval.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(23) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(23)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=esprit_utils.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(24) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit_utils.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(24)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(25) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(25)
+Execute     add_files C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp 
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(16) 
+INFO: [HLS 200-1465] Applying ini 'syn.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(16)
+Execute     add_files * -appendflags -cflags -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw 
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(31) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(31)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance_data.hpp' to the project
+Command     add_files done; 0.132 sec.
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_evd_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(32) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(32)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=main.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(33) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=main.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(33)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_evd.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(34) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(34)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_evd.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(35) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(35)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(36) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(36)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(37) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(37)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_covariance.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_ls_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(38) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(38)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_ls.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(39) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(39)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_ls.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(40) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(40)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_doa_retrieval_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(41) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(41)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(42) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(42)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_doa_retrieval.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(43) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(43)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_mdl_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(44) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(44)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(45) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(45)
+Command     send_msg_by_id done; 1.85 sec.
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_mdl.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(46) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(46)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(47) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(47)
+Execute     add_files -tb C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit_data.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(48) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(48)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.hpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.hpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=test_esprit.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(49) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(49)
+Execute     add_files -tb C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.cpp 
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15) 
+INFO: [HLS 200-1465] Applying ini 'tb.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15)
+Execute     add_files -tb * -appendflags -cflags -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7) 
+INFO: [HLS 200-1465] Applying ini 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7)
+Execute     set_top top 
+Execute     send_msg_by_id INFO @200-1465@%s 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4) 
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4)
+Execute     send_msg_by_id INFO @200-1505@%s%s  vivado 
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Execute     send_msg_by_id INFO @200-1465@%s 'part=xczu48dr-ffvg1517-2-e' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(1) 
+INFO: [HLS 200-1465] Applying ini 'part=xczu48dr-ffvg1517-2-e' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(1)
+Execute     set_part xczu48dr-ffvg1517-2-e 
+Execute       create_platform xczu48dr-ffvg1517-2-e -board  
+DBG:HLSDevice: Trying to load device library: C:/Xilinx\Vitis_HLS\2024.1\lib\win64.o\xv_hlsvwrap.dll
+DBG:HLSDevice: first parts/arch.xml in RDI_DATADIR: C:/Xilinx/Vivado/2024.1/data/parts/arch.xml
+DBG:HLSDevice: init success
+INFO: [HLS 200-1611] Setting target device to 'xczu48dr-ffvg1517-2-e'
+Command       create_platform done; 1.886 sec.
+Execute       source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/common/xilinx.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/plb46.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/axi4.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/nativeAXI4.gen 
+Execute           source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/saxilite.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/scripts/xilinxcoregen.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/interface/XilEDKCoreGen.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/dds_compiler.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/util.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/xfft.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/ip/xfir.gen 
+Execute         source C:/Xilinx/Vitis_HLS/2024.1/common/technology/xilinx/DSP48/dsp48.gen 
+Execute       ap_part_info -name xczu48dr-ffvg1517-2-e -data info 
+Execute       config_compile -quiet -complex-mul-dsp=0 
+Command     set_part done; 2.026 sec.
+Execute     send_msg_by_id INFO @200-1465@%s 'clock=25MHz' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(8) 
+INFO: [HLS 200-1465] Applying ini 'clock=25MHz' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(8)
+Execute     create_clock -period 25MHz 
+Execute       ap_set_clock -name default -period 40 -unit ns -default=false 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 40ns.
+Execute     send_msg_by_id INFO @200-1465@%s 'cosim.rtl=vhdl' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(14) 
+INFO: [HLS 200-1465] Applying ini 'cosim.rtl=vhdl' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(14)
+Execute     config_cosim -rtl=vhdl 
+Execute     send_msg_by_id INFO @200-1465@%s 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(12) 
+INFO: [HLS 200-1465] Applying ini 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(12)
+Execute     config_csim -clean=1 
+Execute     send_msg_by_id INFO @200-1465@%s 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13) 
+INFO: [HLS 200-1465] Applying ini 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13)
+Execute     config_csim -code_analyzer=0 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.description=ESPRIT DoA Estimator for Fixed-size ULAs' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(26) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.description=ESPRIT DoA Estimator for Fixed-size ULAs' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(26)
+Execute     config_export -description ESPRIT DoA Estimator for Fixed-size ULAs 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.display_name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(27) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.display_name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(27)
+Execute     config_export -display_name=esprit 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.library=othr' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(28) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.library=othr' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(28)
+Execute     config_export -library=othr 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(29) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(29)
+Execute     config_export -ipname=esprit 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.ip.version=1.0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(30) 
+INFO: [HLS 200-1465] Applying ini 'package.ip.version=1.0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(30)
+Execute     config_export -version=1.0 
+Execute     send_msg_by_id INFO @200-1465@%s 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5) 
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5)
+Execute     config_export -format=ip_catalog 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11) 
+INFO: [HLS 200-1465] Applying ini 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11)
+Execute     config_debug -enable=0 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.interface.s_axilite_auto_restart_counter=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(9) 
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_auto_restart_counter=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(9)
+Execute     config_interface -s_axilite_auto_restart_counter=1 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.interface.s_axilite_sw_reset=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(10) 
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_sw_reset=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(10)
+Execute     config_interface -s_axilite_sw_reset=1 
+Command   apply_ini done; 4.424 sec.
+Execute   apply_ini C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/config.cmdline 
+Execute   csim_design 
+Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
+Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
+Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
+INFO-FLOW: Running SLX 'csim' proc: ::SLX::run_csim
+Execute     source C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/.autopilot/db/global.setting.tcl 
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+Execute     source csim/.lst_opt.tcl 
+Execute     send_msg_by_id INFO @200-2036@%s debug 
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+Execute     source C:/Xilinx/Vitis_HLS/2024.1/tps/tcl/tcllib1.11.1/yaml/huddle.tcl 
+Execute     source C:/Xilinx/Vitis_HLS/2024.1/tps/tcl/tcllib1.11.1/yaml/json2huddle.tcl 
+Execute     ap_part_info -name xczu48dr-ffvg1517-2-e -data info 
+Execute     source run_sim.tcl 
+Command     ap_source done; 20.115 sec.
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+Command   csim_design done; 68.102 sec.
+Execute   close_project 
+Execute     close_solution 
+Execute       cleanup_all 
+Execute       cleanup_all 

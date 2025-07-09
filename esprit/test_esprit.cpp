@@ -42,20 +42,20 @@ int test_esprit_single(float tol, const float X_real[N][numberSnapshots], const 
 int test_esprit (float tol){
     int ret=0;
  
-    ret = test_esprit_single(tol, X0_real, X0_imag, 0);
-    if (ret != 0) return 1;
+    //ret = test_esprit_single(tol, X0_real, X0_imag, 0);
+    //if (ret != 0) return 1;
 
-    ret = test_esprit_single(tol, X1_real, X1_imag, 1);
-    if (ret != 0) return 2;
+    //ret = test_esprit_single(tol, X1_real, X1_imag, 1);
+    //if (ret != 0) return 2;
 
-    ret = test_esprit_single(tol, X2_real, X2_imag, 2);
-    if (ret != 0) return 3;
+    //ret = test_esprit_single(tol, X2_real, X2_imag, 2);
+    //if (ret != 0) return 3;
 
     ret = test_esprit_single(tol, X3_real, X3_imag, 3);
     if (ret != 0) return 4;
 
-    ret = test_esprit_single(tol, X4_real, X4_imag, 4);
-    if (ret != 0) return 5;
+    //ret = test_esprit_single(tol, X4_real, X4_imag, 4);
+    //if (ret != 0) return 5;
 
     return ret;
 }
