@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'partition_least_squares_4_s'
 ================================================================
-* Date:           Wed Jul  9 12:44:56 2025
+* Date:           Thu Jul 10 09:52:25 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -89,12 +89,12 @@ IsGatedGlobalClock: 0
 
 State 1 <SV = 0> <Delay = 1.83>
 ST_1 : Operation 8 [1/1] (1.83ns)   --->   "%p_read_2 = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %p_read"   --->   Operation 8 'read' 'p_read_2' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
-ST_1 : Operation 9 [1/1] (0.67ns)   --->   "%matrixEigvecs_re = alloca i64 1" [./esprit_utils.hpp:30->./esprit.hpp:48]   --->   Operation 9 'alloca' 'matrixEigvecs_re' <Predicate = true> <Delay = 0.67>
-ST_1 : Operation 10 [1/1] (0.67ns)   --->   "%matrixEigvecs_im = alloca i64 1" [./esprit_utils.hpp:30->./esprit.hpp:48]   --->   Operation 10 'alloca' 'matrixEigvecs_im' <Predicate = true> <Delay = 0.67>
-ST_1 : Operation 11 [1/1] (0.67ns)   --->   "%matrixA_re = alloca i64 1" [./esprit_utils.hpp:31->./esprit.hpp:48]   --->   Operation 11 'alloca' 'matrixA_re' <Predicate = true> <Delay = 0.67>
-ST_1 : Operation 12 [1/1] (0.67ns)   --->   "%matrixA_im = alloca i64 1" [./esprit_utils.hpp:31->./esprit.hpp:48]   --->   Operation 12 'alloca' 'matrixA_im' <Predicate = true> <Delay = 0.67>
-ST_1 : Operation 13 [1/1] (0.67ns)   --->   "%matrixB_re = alloca i64 1" [./esprit_utils.hpp:32->./esprit.hpp:48]   --->   Operation 13 'alloca' 'matrixB_re' <Predicate = true> <Delay = 0.67>
-ST_1 : Operation 14 [1/1] (0.67ns)   --->   "%matrixB_im = alloca i64 1" [./esprit_utils.hpp:32->./esprit.hpp:48]   --->   Operation 14 'alloca' 'matrixB_im' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 9 [1/1] (0.67ns)   --->   "%matrixEigvecs_re = alloca i64 1" [./esprit_utils.hpp:30->./esprit.hpp:52]   --->   Operation 9 'alloca' 'matrixEigvecs_re' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 10 [1/1] (0.67ns)   --->   "%matrixEigvecs_im = alloca i64 1" [./esprit_utils.hpp:30->./esprit.hpp:52]   --->   Operation 10 'alloca' 'matrixEigvecs_im' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 11 [1/1] (0.67ns)   --->   "%matrixA_re = alloca i64 1" [./esprit_utils.hpp:31->./esprit.hpp:52]   --->   Operation 11 'alloca' 'matrixA_re' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 12 [1/1] (0.67ns)   --->   "%matrixA_im = alloca i64 1" [./esprit_utils.hpp:31->./esprit.hpp:52]   --->   Operation 12 'alloca' 'matrixA_im' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 13 [1/1] (0.67ns)   --->   "%matrixB_re = alloca i64 1" [./esprit_utils.hpp:32->./esprit.hpp:52]   --->   Operation 13 'alloca' 'matrixB_re' <Predicate = true> <Delay = 0.67>
+ST_1 : Operation 14 [1/1] (0.67ns)   --->   "%matrixB_im = alloca i64 1" [./esprit_utils.hpp:32->./esprit.hpp:52]   --->   Operation 14 'alloca' 'matrixB_im' <Predicate = true> <Delay = 0.67>
 
 State 2 <SV = 1> <Delay = 0.00>
 ST_2 : Operation 15 [1/1] (0.00ns)   --->   "%empty = wait i32 @_ssdm_op_Wait"   --->   Operation 15 'wait' 'empty' <Predicate = true> <Delay = 0.00>
@@ -119,7 +119,7 @@ ST_7 : Operation 23 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface 
 ST_7 : Operation 24 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTempLeastSquaresAStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 24 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_7 : Operation 25 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceEigvecsStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 25 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_7 : Operation 26 [1/2] (1.65ns)   --->   "%call_ln0 = call void @partition_least_squares<4>_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6, i32 %matrixA_re, i32 %matrixA_im, i32 %matrixB_re, i32 %matrixB_im, i64 %matrixTempLeastSquaresAStrm, i64 %matrixLeastSquaresBStrm"   --->   Operation 26 'call' 'call_ln0' <Predicate = true> <Delay = 1.65> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_7 : Operation 27 [1/1] (0.00ns)   --->   "%ret_ln48 = ret" [./esprit.hpp:48]   --->   Operation 27 'ret' 'ret_ln48' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 27 [1/1] (0.00ns)   --->   "%ret_ln52 = ret" [./esprit.hpp:52]   --->   Operation 27 'ret' 'ret_ln52' <Predicate = true> <Delay = 0.00>
 
 
 ============================================================
@@ -159,7 +159,7 @@ specinterface_ln0 (specinterface) [ 00000000]
 specinterface_ln0 (specinterface) [ 00000000]
 specinterface_ln0 (specinterface) [ 00000000]
 call_ln0          (call         ) [ 00000000]
-ret_ln48          (ret          ) [ 00000000]
+ret_ln52          (ret          ) [ 00000000]
 </LifeTime>
 
 <model>

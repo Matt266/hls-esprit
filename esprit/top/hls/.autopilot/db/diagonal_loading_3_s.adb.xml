@@ -340,7 +340,7 @@ for.inc6:14 %icmp_ln14 = icmp_eq  i2 %r_12, i2 %select_ln10
 
 <Node id="28" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.inc6:15 %add_i_i = fadd i32 %val_re, i32 1e-09
+for.inc6:15 %add_i_i = fadd i32 %val_re, i32 1e-06
 
 ]]></Node>
 <StgValue><ssdm name="add_i_i"/></StgValue>
@@ -523,7 +523,7 @@ for.inc6:9 %specpipeline_ln12 = specpipeline void @_ssdm_op_SpecPipeline, i32 42
 
 <Node id="28" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.inc6:15 %add_i_i = fadd i32 %val_re, i32 1e-09
+for.inc6:15 %add_i_i = fadd i32 %val_re, i32 1e-06
 
 ]]></Node>
 <StgValue><ssdm name="add_i_i"/></StgValue>

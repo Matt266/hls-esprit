@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'generic_asin_float_Pipeline_1'
 ================================================================
-* Date:           Wed Jul  9 12:45:31 2025
+* Date:           Thu Jul 10 09:53:11 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -185,14 +185,14 @@ The critical path consists of the following:
 	'select' operation 55 bit ('x_s', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include\etc/hls_cordic_apfixed.h:147->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:101) [41]  (0.386 ns)
 	'ashr' operation 55 bit ('x_s2', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include\etc/hls_cordic_apfixed.h:149->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:101) [46]  (1.509 ns)
 	'sub' operation 55 bit ('sub_ln152', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include\etc/hls_cordic_apfixed.h:152->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:101) [48]  (1.097 ns)
-	'add' operation 55 bit ('add_ln155', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include\etc/hls_cordic_apfixed.h:155->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:101) [52]  (1.097 ns)
+	'sub' operation 55 bit ('sub_ln159', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include\etc/hls_cordic_apfixed.h:159->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:101) [50]  (1.097 ns)
 	'select' operation 55 bit ('select_ln154', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include\etc/hls_cordic_apfixed.h:154->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:101) [54]  (0.386 ns)
 	'store' operation 0 bit ('store_ln154', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include\etc/hls_cordic_apfixed.h:154->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:101) of variable 'select_ln154', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include\etc/hls_cordic_apfixed.h:154->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:101 on local variable 'conv_i_i_i5225_i' [73]  (0.427 ns)
 
  <State 3>: 3.147ns
 The critical path consists of the following:
 	'load' operation 126 bit ('cordic_apfixed_circ_table_arctan_128_load', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include\etc/hls_cordic_apfixed.h:172->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:101) on array 'cordic_apfixed_circ_table_arctan_128' [63]  (1.237 ns)
-	'add' operation 55 bit ('add_ln179', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include\etc/hls_cordic_apfixed.h:179->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:101) [68]  (1.097 ns)
+	'sub' operation 55 bit ('sub_ln176', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include\etc/hls_cordic_apfixed.h:176->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:101) [67]  (1.097 ns)
 	'select' operation 55 bit ('tz', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include\etc/hls_cordic_apfixed.h:175->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:101) [69]  (0.386 ns)
 	'store' operation 0 bit ('store_ln175', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include\etc/hls_cordic_apfixed.h:175->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:101) of variable 'tz', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include\etc/hls_cordic_apfixed.h:175->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:101 on local variable 'tz_0_0_0_08_i' [72]  (0.427 ns)
 

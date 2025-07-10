@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'top'" level="0">
-<item name = "Date">Wed Jul  9 12:45:37 2025
+<item name = "Date">Thu Jul 10 09:53:17 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">30472, 44152, 1.219 ms, 1.766 ms, 30447, 44127, dataflow</column>
+<column name="">23024, 24552, 0.921 ms, 0.982 ms, 23024, 24527, dataflow</column>
 </table>
 </item>
 <item name = "Detail">

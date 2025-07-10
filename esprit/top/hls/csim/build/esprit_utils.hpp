@@ -6,7 +6,7 @@
 #include <hls_math.h>
 
 template<int N>
-void diagonal_loading(hls::stream<hls::x_complex<float>> &matrixInStrm, hls::stream<hls::x_complex<float>> &matrixOutStrm, float loading_val=1e-9){
+void diagonal_loading(hls::stream<hls::x_complex<float>> &matrixInStrm, hls::stream<hls::x_complex<float>> &matrixOutStrm, float loading_val=1e-6){
     for(int r = 0; r < N; r++){
         for(int c = 0; c < N; c++){
         #pragma HLS PIPELINE
@@ -44,7 +44,7 @@ void partition_least_squares(int numberSources, hls::stream<hls::x_complex<float
             hls::x_complex<float> valA;
             hls::x_complex<float> valB;
 
-            if(c <= numberSources){
+            if(c < numberSources){
                 valA = matrixEigvecs[r][c];
                 valB = matrixEigvecs[r+1][c];
             } else {
@@ -68,7 +68,7 @@ void partition_least_squares(int numberSources, hls::stream<hls::x_complex<float
 }
 
 template<int N>
-void clip_to_zero(hls::stream<hls::x_complex<float>> &vectorInStrm, hls::stream<hls::x_complex<float>> &vectorOutStrm, float tol=1e-9){
+void clip_to_zero(hls::stream<hls::x_complex<float>> &vectorInStrm, hls::stream<hls::x_complex<float>> &vectorOutStrm, float tol=1e-6){
     for(int r = 0; r < N; r++){
     #pragma HLS PIPELINE
         hls::x_complex<float> val = vectorInStrm.read();

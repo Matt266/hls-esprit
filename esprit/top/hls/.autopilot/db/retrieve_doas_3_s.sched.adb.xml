@@ -1423,10 +1423,10 @@ entry:48 %call_ln0 = call void @retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3, i32 %
 
 <Node id="57" bw="0">
 <![CDATA[
-entry:49 %ret_ln53 = ret
+entry:49 %ret_ln57 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln53"/></StgValue>
+<StgValue><ssdm name="ret_ln57"/></StgValue>
 </operation>
 </state>
 </state_list>

@@ -20,7 +20,7 @@ dict set ap_memory_interface_dict q_i_im { MEM_WIDTH 32 MEM_SIZE 36 MASTER_TYPE 
 dict set ap_memory_interface_dict r_i_re { MEM_WIDTH 32 MEM_SIZE 36 MASTER_TYPE BRAM_CTRL MEM_ADDRESS_MODE WORD_ADDRESS PACKAGE_IO port READ_LATENCY 1 }
 dict set ap_memory_interface_dict r_i_im { MEM_WIDTH 32 MEM_SIZE 36 MASTER_TYPE BRAM_CTRL MEM_ADDRESS_MODE WORD_ADDRESS PACKAGE_IO port READ_LATENCY 1 }
 set C_modelArgList {
-	{ mul_ln833 int 4 regular  }
+	{ mul_ln856 int 4 regular  }
 	{ q_i_re float 32 regular {array 9 { 1 3 } 1 1 }  }
 	{ q_i_im float 32 regular {array 9 { 1 3 } 1 1 }  }
 	{ r_i_re float 32 regular {array 9 { 1 3 } 1 1 }  }
@@ -32,7 +32,7 @@ set hasAXIMCache 0
 set hasAXIML2Cache 0
 set AXIMCacheInstDict [dict create]
 set C_modelArgMapList {[ 
-	{ "Name" : "mul_ln833", "interface" : "wire", "bitwidth" : 4, "direction" : "READONLY"} , 
+	{ "Name" : "mul_ln856", "interface" : "wire", "bitwidth" : 4, "direction" : "READONLY"} , 
  	{ "Name" : "q_i_re", "interface" : "memory", "bitwidth" : 32, "direction" : "READONLY"} , 
  	{ "Name" : "q_i_im", "interface" : "memory", "bitwidth" : 32, "direction" : "READONLY"} , 
  	{ "Name" : "r_i_re", "interface" : "memory", "bitwidth" : 32, "direction" : "READONLY"} , 
@@ -58,7 +58,7 @@ set portList {
 	{ matrixRStrm_fifo_cap sc_in sc_lv 5 signal 6 } 
 	{ matrixRStrm_full_n sc_in sc_logic 1 signal 6 } 
 	{ matrixRStrm_write sc_out sc_logic 1 signal 6 } 
-	{ mul_ln833 sc_in sc_lv 4 signal 0 } 
+	{ mul_ln856 sc_in sc_lv 4 signal 0 } 
 	{ q_i_re_address0 sc_out sc_lv 4 signal 1 } 
 	{ q_i_re_ce0 sc_out sc_logic 1 signal 1 } 
 	{ q_i_re_q0 sc_in sc_lv 32 signal 1 } 
@@ -89,7 +89,7 @@ set NewPortList {[
  	{ "name": "matrixRStrm_fifo_cap", "direction": "in", "datatype": "sc_lv", "bitwidth":5, "type": "signal", "bundle":{"name": "matrixRStrm", "role": "fifo_cap" }} , 
  	{ "name": "matrixRStrm_full_n", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "matrixRStrm", "role": "full_n" }} , 
  	{ "name": "matrixRStrm_write", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "matrixRStrm", "role": "write" }} , 
- 	{ "name": "mul_ln833", "direction": "in", "datatype": "sc_lv", "bitwidth":4, "type": "signal", "bundle":{"name": "mul_ln833", "role": "default" }} , 
+ 	{ "name": "mul_ln856", "direction": "in", "datatype": "sc_lv", "bitwidth":4, "type": "signal", "bundle":{"name": "mul_ln856", "role": "default" }} , 
  	{ "name": "q_i_re_address0", "direction": "out", "datatype": "sc_lv", "bitwidth":4, "type": "signal", "bundle":{"name": "q_i_re", "role": "address0" }} , 
  	{ "name": "q_i_re_ce0", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "q_i_re", "role": "ce0" }} , 
  	{ "name": "q_i_re_q0", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "q_i_re", "role": "q0" }} , 
@@ -119,7 +119,7 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "mul_ln833", "Type" : "None", "Direction" : "I"},
+			{"Name" : "mul_ln856", "Type" : "None", "Direction" : "I"},
 			{"Name" : "q_i_re", "Type" : "Memory", "Direction" : "I"},
 			{"Name" : "q_i_im", "Type" : "Memory", "Direction" : "I"},
 			{"Name" : "r_i_re", "Type" : "Memory", "Direction" : "I"},
@@ -138,7 +138,7 @@ set RtlHierarchyInfo {[
 
 set ArgLastReadFirstWriteLatency {
 	qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop {
-		mul_ln833 {Type I LastRead 0 FirstWrite -1}
+		mul_ln856 {Type I LastRead 0 FirstWrite -1}
 		q_i_re {Type I LastRead 0 FirstWrite -1}
 		q_i_im {Type I LastRead 0 FirstWrite -1}
 		r_i_re {Type I LastRead 0 FirstWrite -1}
@@ -158,7 +158,7 @@ set PipelineEnableSignalInfo {[
 ]}
 
 set Spec2ImplPortList { 
-	mul_ln833 { ap_none {  { mul_ln833 in_data 0 4 } } }
+	mul_ln856 { ap_none {  { mul_ln856 in_data 0 4 } } }
 	q_i_re { ap_memory {  { q_i_re_address0 mem_address 1 4 }  { q_i_re_ce0 mem_ce 1 1 }  { q_i_re_q0 mem_dout 0 32 } } }
 	q_i_im { ap_memory {  { q_i_im_address0 mem_address 1 4 }  { q_i_im_ce0 mem_ce 1 1 }  { q_i_im_q0 mem_dout 0 32 } } }
 	r_i_re { ap_memory {  { r_i_re_address0 mem_address 1 4 }  { r_i_re_ce0 mem_ce 1 1 }  { r_i_re_q0 mem_dout 0 32 } } }

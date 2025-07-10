@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin'" level="0">
-<item name = "Date">Wed Jul  9 12:46:48 2025
+<item name = "Date">Thu Jul 10 09:54:31 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -62,13 +62,13 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="fadd_32ns_32ns_32_2_full_dsp_1_U896">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
-<column name="fadd_32ns_32ns_32_2_full_dsp_1_U898">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
-<column name="faddfsub_32ns_32ns_32_2_full_dsp_1_U897">faddfsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="fadd_32ns_32ns_32_2_full_dsp_1_U895">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="fadd_32ns_32ns_32_2_full_dsp_1_U897">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="faddfsub_32ns_32ns_32_2_full_dsp_1_U896">faddfsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="fmul_32ns_32ns_32_2_max_dsp_1_U902">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
 <column name="fmul_32ns_32ns_32_2_max_dsp_1_U903">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
 <column name="fmul_32ns_32ns_32_2_max_dsp_1_U904">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
 <column name="fmul_32ns_32ns_32_2_max_dsp_1_U905">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U906">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -85,13 +85,13 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="add_ln786_fu_502_p2">+, 0, 0, 9, 2, 1</column>
-<column name="add_ln813_3_fu_478_p2">+, 0, 0, 12, 4, 4</column>
-<column name="add_ln813_fu_464_p2">+, 0, 0, 12, 4, 4</column>
+<column name="add_ln809_fu_502_p2">+, 0, 0, 9, 2, 1</column>
+<column name="add_ln836_3_fu_478_p2">+, 0, 0, 12, 4, 4</column>
+<column name="add_ln836_fu_464_p2">+, 0, 0, 12, 4, 4</column>
 <column name="ap_condition_593">and, 0, 0, 2, 1, 1</column>
 <column name="ap_condition_600">and, 0, 0, 2, 1, 1</column>
-<column name="icmp_ln786_fu_454_p2">icmp, 0, 0, 9, 2, 2</column>
-<column name="icmp_ln810_fu_496_p2">icmp, 0, 0, 39, 32, 32</column>
+<column name="icmp_ln809_fu_454_p2">icmp, 0, 0, 9, 2, 2</column>
+<column name="icmp_ln833_fu_496_p2">icmp, 0, 0, 39, 32, 32</column>
 <column name="ap_enable_pp0">xor, 0, 0, 2, 1, 2</column>
 </table>
 </item>
@@ -165,10 +165,10 @@
 <column name="b_re_load_reg_663">32, 0, 32, 0</column>
 <column name="b_re_reg_609">4, 0, 4, 0</column>
 <column name="b_re_reg_609_pp0_iter1_reg">4, 0, 4, 0</column>
-<column name="icmp_ln786_reg_572">1, 0, 1, 0</column>
-<column name="icmp_ln786_reg_572_pp0_iter1_reg">1, 0, 1, 0</column>
-<column name="icmp_ln810_reg_599">1, 0, 1, 0</column>
-<column name="icmp_ln810_reg_599_pp0_iter1_reg">1, 0, 1, 0</column>
+<column name="icmp_ln809_reg_572">1, 0, 1, 0</column>
+<column name="icmp_ln809_reg_572_pp0_iter1_reg">1, 0, 1, 0</column>
+<column name="icmp_ln833_reg_599">1, 0, 1, 0</column>
+<column name="icmp_ln833_reg_599_pp0_iter1_reg">1, 0, 1, 0</column>
 <column name="k_fu_72">2, 0, 2, 0</column>
 <column name="r_i_im_addr_5_reg_593">4, 0, 4, 0</column>
 <column name="r_i_im_addr_5_reg_593_pp0_iter1_reg">4, 0, 4, 0</column>
@@ -230,7 +230,7 @@
 <column name="grp_fu_847_p_din1">out, 32, ap_ctrl_hs, qrf_alt&lt;false,3,3,my_qr_iteration_qrf_traits,x_complex,x_complex&lt;float&gt;&gt;_Pipelin, return value</column>
 <column name="grp_fu_847_p_dout0">in, 32, ap_ctrl_hs, qrf_alt&lt;false,3,3,my_qr_iteration_qrf_traits,x_complex,x_complex&lt;float&gt;&gt;_Pipelin, return value</column>
 <column name="grp_fu_847_p_ce">out, 1, ap_ctrl_hs, qrf_alt&lt;false,3,3,my_qr_iteration_qrf_traits,x_complex,x_complex&lt;float&gt;&gt;_Pipelin, return value</column>
-<column name="mul_ln819">in, 4, ap_none, mul_ln819, scalar</column>
+<column name="mul_ln842">in, 4, ap_none, mul_ln842, scalar</column>
 <column name="q_i_re_address0">out, 4, ap_memory, q_i_re, array</column>
 <column name="q_i_re_ce0">out, 1, ap_memory, q_i_re, array</column>
 <column name="q_i_re_we0">out, 1, ap_memory, q_i_re, array</column>
@@ -241,7 +241,7 @@
 <column name="q_i_re_we1">out, 1, ap_memory, q_i_re, array</column>
 <column name="q_i_re_d1">out, 32, ap_memory, q_i_re, array</column>
 <column name="q_i_re_q1">in, 32, ap_memory, q_i_re, array</column>
-<column name="mul_ln819_2">in, 4, ap_none, mul_ln819_2, scalar</column>
+<column name="mul_ln842_2">in, 4, ap_none, mul_ln842_2, scalar</column>
 <column name="q_i_im_address0">out, 4, ap_memory, q_i_im, array</column>
 <column name="q_i_im_ce0">out, 1, ap_memory, q_i_im, array</column>
 <column name="q_i_im_we0">out, 1, ap_memory, q_i_im, array</column>

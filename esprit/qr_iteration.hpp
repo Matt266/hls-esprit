@@ -134,28 +134,6 @@ void qr_single_iteration(hls::stream<hls::x_complex<float>> &matrixTinStrm, hls:
         <false, N, N, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_qrf_traits<N>>
         (matrixTinStrm, matrixQStrm1, matrixRStrm);
 
-    //printf("Q Matrix:\n");
-    //for(int r = 0; r < N; r++){
-    //    printf("    ");
-    //    for(int c = 0; c < N; c++){
-    //        hls::x_complex<float> val = matrixQStrm1.read();
-    //        matrixQStrm1.write(val);
-    //        printf("  %.24f", val);
-    //    }
-    //    printf("\n");
-    //}
-
-    //printf("R Matrix:\n");
-    //for(int r = 0; r < N; r++){
-    //    printf("    ");
-    //    for(int c = 0; c < N; c++){
-    //        hls::x_complex<float> val = matrixRStrm.read();
-    //        matrixRStrm.write(val);
-    //        printf("  %.24f", val);
-    //    }
-    //    printf("\n");
-    //}
-
     // split the one output FIFOs into two identical
     copy_matrxStrm<N>(matrixQStrm1, matrixQStrm2, matrixQStrm3);
             

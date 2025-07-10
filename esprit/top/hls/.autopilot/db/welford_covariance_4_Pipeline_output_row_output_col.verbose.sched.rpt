@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_4_Pipeline_output_row_output_col'
 ================================================================
-* Date:           Wed Jul  9 12:44:34 2025
+* Date:           Thu Jul 10 09:51:53 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -194,7 +194,7 @@ The critical path consists of the following:
 	'load' operation 3 bit ('c_load', ./welford_covariance.hpp:43) on local variable 'c', ./welford_covariance.hpp:43 [80]  (0.000 ns)
 	'icmp' operation 1 bit ('icmp_ln43', ./welford_covariance.hpp:43) [85]  (0.673 ns)
 	'select' operation 3 bit ('select_ln42', ./welford_covariance.hpp:42) [86]  (0.208 ns)
-	'sparsemux' operation 32 bit ('tmp_2', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:156->./welford_covariance.hpp:45) [93]  (0.525 ns)
+	'sparsemux' operation 32 bit ('tmp_s', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:156->./welford_covariance.hpp:45) [91]  (0.525 ns)
 	'sparsemux' operation 32 bit ('tmp.re', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:156->./welford_covariance.hpp:45) [95]  (0.525 ns)
 	'fdiv' operation 32 bit ('tmp.re', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:45) [101]  (17.621 ns)
 

@@ -319,7 +319,7 @@ for.body.split:14 %or_ln75 = or i1 %icmp_ln75_1, i1 %icmp_ln75
 
 <Node id="24" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.body.split:15 %tmp_82 = fcmp_ole  i32 %bitcast_ln327, i32 1e-09
+for.body.split:15 %tmp_82 = fcmp_ole  i32 %bitcast_ln327, i32 1e-06
 
 ]]></Node>
 <StgValue><ssdm name="tmp_82"/></StgValue>
@@ -469,7 +469,7 @@ for.body.split:24 %or_ln78 = or i1 %icmp_ln78_1, i1 %icmp_ln78
 
 <Node id="34" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.body.split:25 %tmp_85 = fcmp_ole  i32 %bitcast_ln327_1, i32 1e-09
+for.body.split:25 %tmp_85 = fcmp_ole  i32 %bitcast_ln327_1, i32 1e-06
 
 ]]></Node>
 <StgValue><ssdm name="tmp_85"/></StgValue>

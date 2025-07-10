@@ -20,9 +20,9 @@ dict set ap_memory_interface_dict q_i_im { MEM_WIDTH 32 MEM_SIZE 36 MASTER_TYPE 
 dict set ap_memory_interface_dict r_i_re { MEM_WIDTH 32 MEM_SIZE 36 MASTER_TYPE BRAM_CTRL MEM_ADDRESS_MODE WORD_ADDRESS PACKAGE_IO port READ_LATENCY 0 }
 dict set ap_memory_interface_dict r_i_im { MEM_WIDTH 32 MEM_SIZE 36 MASTER_TYPE BRAM_CTRL MEM_ADDRESS_MODE WORD_ADDRESS PACKAGE_IO port READ_LATENCY 0 }
 set C_modelArgList {
-	{ mul_ln819 int 4 regular  }
+	{ mul_ln842 int 4 regular  }
 	{ q_i_re float 32 regular {array 9 { 2 2 } 1 1 }  }
-	{ mul_ln819_1 int 4 regular  }
+	{ mul_ln842_1 int 4 regular  }
 	{ q_i_im float 32 regular {array 9 { 2 2 } 1 1 }  }
 	{ G_delay_re float 32 regular  }
 	{ G_delay_im float 32 regular  }
@@ -42,9 +42,9 @@ set hasAXIMCache 0
 set hasAXIML2Cache 0
 set AXIMCacheInstDict [dict create]
 set C_modelArgMapList {[ 
-	{ "Name" : "mul_ln819", "interface" : "wire", "bitwidth" : 4, "direction" : "READONLY"} , 
+	{ "Name" : "mul_ln842", "interface" : "wire", "bitwidth" : 4, "direction" : "READONLY"} , 
  	{ "Name" : "q_i_re", "interface" : "memory", "bitwidth" : 32, "direction" : "READWRITE"} , 
- 	{ "Name" : "mul_ln819_1", "interface" : "wire", "bitwidth" : 4, "direction" : "READONLY"} , 
+ 	{ "Name" : "mul_ln842_1", "interface" : "wire", "bitwidth" : 4, "direction" : "READONLY"} , 
  	{ "Name" : "q_i_im", "interface" : "memory", "bitwidth" : 32, "direction" : "READWRITE"} , 
  	{ "Name" : "G_delay_re", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
  	{ "Name" : "G_delay_im", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
@@ -68,7 +68,7 @@ set portList {
 	{ ap_done sc_out sc_logic 1 predone -1 } 
 	{ ap_idle sc_out sc_logic 1 done -1 } 
 	{ ap_ready sc_out sc_logic 1 ready -1 } 
-	{ mul_ln819 sc_in sc_lv 4 signal 0 } 
+	{ mul_ln842 sc_in sc_lv 4 signal 0 } 
 	{ q_i_re_address0 sc_out sc_lv 4 signal 1 } 
 	{ q_i_re_ce0 sc_out sc_logic 1 signal 1 } 
 	{ q_i_re_we0 sc_out sc_logic 1 signal 1 } 
@@ -79,7 +79,7 @@ set portList {
 	{ q_i_re_we1 sc_out sc_logic 1 signal 1 } 
 	{ q_i_re_d1 sc_out sc_lv 32 signal 1 } 
 	{ q_i_re_q1 sc_in sc_lv 32 signal 1 } 
-	{ mul_ln819_1 sc_in sc_lv 4 signal 2 } 
+	{ mul_ln842_1 sc_in sc_lv 4 signal 2 } 
 	{ q_i_im_address0 sc_out sc_lv 4 signal 3 } 
 	{ q_i_im_ce0 sc_out sc_logic 1 signal 3 } 
 	{ q_i_im_we0 sc_out sc_logic 1 signal 3 } 
@@ -160,7 +160,7 @@ set NewPortList {[
  	{ "name": "ap_done", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "predone", "bundle":{"name": "ap_done", "role": "default" }} , 
  	{ "name": "ap_idle", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "done", "bundle":{"name": "ap_idle", "role": "default" }} , 
  	{ "name": "ap_ready", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "ready", "bundle":{"name": "ap_ready", "role": "default" }} , 
- 	{ "name": "mul_ln819", "direction": "in", "datatype": "sc_lv", "bitwidth":4, "type": "signal", "bundle":{"name": "mul_ln819", "role": "default" }} , 
+ 	{ "name": "mul_ln842", "direction": "in", "datatype": "sc_lv", "bitwidth":4, "type": "signal", "bundle":{"name": "mul_ln842", "role": "default" }} , 
  	{ "name": "q_i_re_address0", "direction": "out", "datatype": "sc_lv", "bitwidth":4, "type": "signal", "bundle":{"name": "q_i_re", "role": "address0" }} , 
  	{ "name": "q_i_re_ce0", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "q_i_re", "role": "ce0" }} , 
  	{ "name": "q_i_re_we0", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "q_i_re", "role": "we0" }} , 
@@ -171,7 +171,7 @@ set NewPortList {[
  	{ "name": "q_i_re_we1", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "q_i_re", "role": "we1" }} , 
  	{ "name": "q_i_re_d1", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "q_i_re", "role": "d1" }} , 
  	{ "name": "q_i_re_q1", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "q_i_re", "role": "q1" }} , 
- 	{ "name": "mul_ln819_1", "direction": "in", "datatype": "sc_lv", "bitwidth":4, "type": "signal", "bundle":{"name": "mul_ln819_1", "role": "default" }} , 
+ 	{ "name": "mul_ln842_1", "direction": "in", "datatype": "sc_lv", "bitwidth":4, "type": "signal", "bundle":{"name": "mul_ln842_1", "role": "default" }} , 
  	{ "name": "q_i_im_address0", "direction": "out", "datatype": "sc_lv", "bitwidth":4, "type": "signal", "bundle":{"name": "q_i_im", "role": "address0" }} , 
  	{ "name": "q_i_im_ce0", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "q_i_im", "role": "ce0" }} , 
  	{ "name": "q_i_im_we0", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "q_i_im", "role": "we0" }} , 
@@ -261,9 +261,9 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "mul_ln819", "Type" : "None", "Direction" : "I"},
+			{"Name" : "mul_ln842", "Type" : "None", "Direction" : "I"},
 			{"Name" : "q_i_re", "Type" : "Memory", "Direction" : "IO"},
-			{"Name" : "mul_ln819_1", "Type" : "None", "Direction" : "I"},
+			{"Name" : "mul_ln842_1", "Type" : "None", "Direction" : "I"},
 			{"Name" : "q_i_im", "Type" : "Memory", "Direction" : "IO"},
 			{"Name" : "G_delay_re", "Type" : "None", "Direction" : "I"},
 			{"Name" : "G_delay_im", "Type" : "None", "Direction" : "I"},
@@ -281,21 +281,21 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "update_r", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "4", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage3", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage3_subdone", "QuitState" : "ap_ST_fsm_pp0_stage3", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage3_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "1", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fadd_32ns_32ns_32_2_full_dsp_1_U647", "Parent" : "0"},
-	{"ID" : "2", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.faddfsub_32ns_32ns_32_2_full_dsp_1_U648", "Parent" : "0"},
-	{"ID" : "3", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fadd_32ns_32ns_32_2_full_dsp_1_U649", "Parent" : "0"},
-	{"ID" : "4", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fmul_32ns_32ns_32_2_max_dsp_1_U654", "Parent" : "0"},
-	{"ID" : "5", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fmul_32ns_32ns_32_2_max_dsp_1_U655", "Parent" : "0"},
-	{"ID" : "6", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fmul_32ns_32ns_32_2_max_dsp_1_U656", "Parent" : "0"},
-	{"ID" : "7", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fmul_32ns_32ns_32_2_max_dsp_1_U657", "Parent" : "0"},
+	{"ID" : "1", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fadd_32ns_32ns_32_2_full_dsp_1_U646", "Parent" : "0"},
+	{"ID" : "2", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.faddfsub_32ns_32ns_32_2_full_dsp_1_U647", "Parent" : "0"},
+	{"ID" : "3", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fadd_32ns_32ns_32_2_full_dsp_1_U648", "Parent" : "0"},
+	{"ID" : "4", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fmul_32ns_32ns_32_2_max_dsp_1_U653", "Parent" : "0"},
+	{"ID" : "5", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fmul_32ns_32ns_32_2_max_dsp_1_U654", "Parent" : "0"},
+	{"ID" : "6", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fmul_32ns_32ns_32_2_max_dsp_1_U655", "Parent" : "0"},
+	{"ID" : "7", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fmul_32ns_32ns_32_2_max_dsp_1_U656", "Parent" : "0"},
 	{"ID" : "8", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.flow_control_loop_pipe_sequential_init_U", "Parent" : "0"}]}
 
 
 set ArgLastReadFirstWriteLatency {
 	qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q {
-		mul_ln819 {Type I LastRead 0 FirstWrite -1}
+		mul_ln842 {Type I LastRead 0 FirstWrite -1}
 		q_i_re {Type IO LastRead 1 FirstWrite 5}
-		mul_ln819_1 {Type I LastRead 0 FirstWrite -1}
+		mul_ln842_1 {Type I LastRead 0 FirstWrite -1}
 		q_i_im {Type IO LastRead 1 FirstWrite 5}
 		G_delay_re {Type I LastRead 0 FirstWrite -1}
 		G_delay_im {Type I LastRead 0 FirstWrite -1}
@@ -323,9 +323,9 @@ set PipelineEnableSignalInfo {[
 ]}
 
 set Spec2ImplPortList { 
-	mul_ln819 { ap_none {  { mul_ln819 in_data 0 4 } } }
+	mul_ln842 { ap_none {  { mul_ln842 in_data 0 4 } } }
 	q_i_re { ap_memory {  { q_i_re_address0 mem_address 1 4 }  { q_i_re_ce0 mem_ce 1 1 }  { q_i_re_we0 mem_we 1 1 }  { q_i_re_d0 mem_din 1 32 }  { q_i_re_q0 mem_dout 0 32 }  { q_i_re_address1 MemPortADDR2 1 4 }  { q_i_re_ce1 MemPortCE2 1 1 }  { q_i_re_we1 MemPortWE2 1 1 }  { q_i_re_d1 MemPortDIN2 1 32 }  { q_i_re_q1 MemPortDOUT2 0 32 } } }
-	mul_ln819_1 { ap_none {  { mul_ln819_1 in_data 0 4 } } }
+	mul_ln842_1 { ap_none {  { mul_ln842_1 in_data 0 4 } } }
 	q_i_im { ap_memory {  { q_i_im_address0 mem_address 1 4 }  { q_i_im_ce0 mem_ce 1 1 }  { q_i_im_we0 mem_we 1 1 }  { q_i_im_d0 mem_din 1 32 }  { q_i_im_q0 mem_dout 0 32 }  { q_i_im_address1 MemPortADDR2 1 4 }  { q_i_im_ce1 MemPortCE2 1 1 }  { q_i_im_we1 MemPortWE2 1 1 }  { q_i_im_d1 MemPortDIN2 1 32 }  { q_i_im_q1 MemPortDOUT2 0 32 } } }
 	G_delay_re { ap_none {  { G_delay_re in_data 0 32 } } }
 	G_delay_im { ap_none {  { G_delay_im in_data 0 32 } } }

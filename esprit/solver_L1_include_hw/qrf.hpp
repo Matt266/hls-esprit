@@ -99,34 +99,35 @@ template <class T>
 inline bool is_zero(T a) {
     return a == 0;
 }
-//template <>
-//inline bool is_zero<float>(float a) {
-//    union single_cast v;
-//    union single_cast zero_p;
-//    union single_cast zero_n;
-//    v.f = a;
-//    zero_p.f = +0.0f;
-//    zero_n.f = -0.0f;
-//    return (v.i == zero_p.i || v.i == zero_n.i);
-//}
-
-//NOTE: modified this for usage of tol instead of exactly zero checking
 template <>
 inline bool is_zero<float>(float a) {
     union single_cast v;
     union single_cast zero_p;
     union single_cast zero_n;
-    union single_cast tol_p;
-    union single_cast tol_n;
-
     v.f = a;
     zero_p.f = +0.0f;
     zero_n.f = -0.0f;
-    tol_p.f = +1e-6f;
-    tol_n.f = -1e-6f;
-
-    return (((v.i >= zero_p.i) && (v.i <= tol_p.i)) || ((v.i <= zero_n.i) && (v.i >= tol_n.i)));
+    return (v.i == zero_p.i || v.i == zero_n.i);
 }
+
+//NOTE: modified this for usage of tol instead of exactly zero checking
+// May be unproblematic on synthesized hardware as subnormal value will be 0
+//template <>
+//inline bool is_zero<float>(float a) {
+//    union single_cast v;
+//    union single_cast zero_p;
+//    union single_cast zero_n;
+//    union single_cast tol_p;
+//    union single_cast tol_n;
+//
+//    v.f = a;
+//    zero_p.f = +0.0f;
+//    zero_n.f = -0.0f;
+//    tol_p.f = +10*std::numeric_limits<float>::epsilon();
+//    tol_n.f = -10*std::numeric_limits<float>::epsilon();
+//
+//    return (((v.i >= zero_p.i) && (v.i <= tol_p.i)) || ((v.i <= zero_n.i) && (v.i >= tol_n.i)));
+//}
 template <>
 inline bool is_zero<double>(double a) {
     union double_cast v;

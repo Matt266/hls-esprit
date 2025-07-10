@@ -453,7 +453,7 @@ assign icmp_ln41_fu_196_p2 = ((ap_sig_allocacmp_indvar_flatten6_load == 4'd9) ? 
 
 assign icmp_ln42_fu_214_p2 = ((ap_sig_allocacmp_c_load == 2'd3) ? 1'b1 : 1'b0);
 
-assign icmp_ln47_fu_308_p2 = (($signed(zext_ln42_2_fu_304_p1) > $signed(p_read)) ? 1'b1 : 1'b0);
+assign icmp_ln47_fu_308_p2 = (($signed(zext_ln42_2_fu_304_p1) < $signed(p_read)) ? 1'b1 : 1'b0);
 
 assign indvars_iv_next48_i99_fu_254_p2 = (ap_sig_allocacmp_r_load + 2'd1);
 
@@ -521,13 +521,13 @@ assign tmp_27_fu_276_p3 = {{select_ln41_1_fu_260_p3}, {select_ln41_fu_220_p3}};
 
 assign tmp_28_fu_290_p3 = {{select_ln41_2_fu_268_p3}, {select_ln41_fu_220_p3}};
 
-assign valA_im_1_fu_376_p3 = ((icmp_ln47_reg_455[0:0] == 1'b1) ? 32'd0 : matrixEigvecs_im_q1);
+assign valA_im_1_fu_376_p3 = ((icmp_ln47_reg_455[0:0] == 1'b1) ? matrixEigvecs_im_q1 : 32'd0);
 
-assign valA_re_1_fu_368_p3 = ((icmp_ln47_reg_455[0:0] == 1'b1) ? 32'd0 : matrixEigvecs_re_q1);
+assign valA_re_1_fu_368_p3 = ((icmp_ln47_reg_455[0:0] == 1'b1) ? matrixEigvecs_re_q1 : 32'd0);
 
-assign valB_im_1_fu_392_p3 = ((icmp_ln47_reg_455[0:0] == 1'b1) ? 32'd0 : matrixEigvecs_im_q0);
+assign valB_im_1_fu_392_p3 = ((icmp_ln47_reg_455[0:0] == 1'b1) ? matrixEigvecs_im_q0 : 32'd0);
 
-assign valB_re_1_fu_384_p3 = ((icmp_ln47_reg_455[0:0] == 1'b1) ? 32'd0 : matrixEigvecs_re_q0);
+assign valB_re_1_fu_384_p3 = ((icmp_ln47_reg_455[0:0] == 1'b1) ? matrixEigvecs_re_q0 : 32'd0);
 
 assign xor_val_fu_236_p2 = (bit_sel_fu_228_p3 ^ 1'd1);
 

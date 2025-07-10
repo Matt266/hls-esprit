@@ -41,7 +41,7 @@ architecture behav of top_diagonal_loading_3_s is
     constant ap_const_lv1_0 : STD_LOGIC_VECTOR (0 downto 0) := "0";
     constant ap_const_lv4_0 : STD_LOGIC_VECTOR (3 downto 0) := "0000";
     constant ap_const_lv2_0 : STD_LOGIC_VECTOR (1 downto 0) := "00";
-    constant ap_const_lv32_3089705F : STD_LOGIC_VECTOR (31 downto 0) := "00110000100010010111000001011111";
+    constant ap_const_lv32_358637BD : STD_LOGIC_VECTOR (31 downto 0) := "00110101100001100011011110111101";
     constant ap_const_lv2_1 : STD_LOGIC_VECTOR (1 downto 0) := "01";
     constant ap_const_lv32_20 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000100000";
     constant ap_const_lv32_3F : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000111111";
@@ -150,7 +150,7 @@ attribute shreg_extract : string;
 
 
 begin
-    fadd_32ns_32ns_32_2_full_dsp_1_U590 : component top_fadd_32ns_32ns_32_2_full_dsp_1
+    fadd_32ns_32ns_32_2_full_dsp_1_U589 : component top_fadd_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -161,7 +161,7 @@ begin
         clk => ap_clk,
         reset => ap_rst,
         din0 => grp_fu_89_p0,
-        din1 => ap_const_lv32_3089705F,
+        din1 => ap_const_lv32_358637BD,
         ce => grp_fu_89_ce,
         dout => grp_fu_89_p2);
 

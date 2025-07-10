@@ -111,14 +111,14 @@ puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored ge
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
     id 282 \
-    name sext_ln762 \
+    name sext_ln785 \
     type other \
     dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_sext_ln762 \
+    corename dc_sext_ln785 \
     op interface \
-    ports { sext_ln762 { I 32 vector } } \
+    ports { sext_ln785 { I 32 vector } } \
 } "
 }
 
@@ -126,14 +126,14 @@ eval "cg_default_interface_gen_dc { \
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
     id 283 \
-    name add_ln762 \
+    name add_ln785 \
     type other \
     dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_add_ln762 \
+    corename dc_add_ln785 \
     op interface \
-    ports { add_ln762 { I 2 vector } } \
+    ports { add_ln785 { I 2 vector } } \
 } "
 }
 

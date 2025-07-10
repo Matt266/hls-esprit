@@ -239,7 +239,7 @@ top_fsub_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fsub_32ns_32ns_32_2_full_dsp_1_U752(
+fsub_32ns_32ns_32_2_full_dsp_1_U751(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_216_p2),
@@ -254,7 +254,7 @@ top_fadd_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fadd_32ns_32ns_32_2_full_dsp_1_U753(
+fadd_32ns_32ns_32_2_full_dsp_1_U752(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_230_p2),
@@ -269,7 +269,7 @@ top_fadd_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fadd_32ns_32ns_32_2_full_dsp_1_U754(
+fadd_32ns_32ns_32_2_full_dsp_1_U753(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(sum_mult_re_q1),
@@ -284,7 +284,7 @@ top_fadd_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fadd_32ns_32ns_32_2_full_dsp_1_U755(
+fadd_32ns_32ns_32_2_full_dsp_1_U754(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(sum_mult_im_q1),
@@ -299,7 +299,7 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U756(
+fmul_32ns_32ns_32_2_max_dsp_1_U755(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(A_re_q0),
@@ -314,7 +314,7 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U757(
+fmul_32ns_32ns_32_2_max_dsp_1_U756(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(A_im_q0),
@@ -329,7 +329,7 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U758(
+fmul_32ns_32ns_32_2_max_dsp_1_U757(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(A_re_q0),
@@ -344,7 +344,7 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U759(
+fmul_32ns_32ns_32_2_max_dsp_1_U758(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(A_im_q0),

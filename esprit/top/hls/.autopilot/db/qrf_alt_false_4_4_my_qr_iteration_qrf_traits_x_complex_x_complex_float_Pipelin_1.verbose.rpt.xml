@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1'" level="0">
-<item name = "Date">Wed Jul  9 12:45:46 2025
+<item name = "Date">Thu Jul 10 09:53:27 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -78,12 +78,12 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="add_ln739_fu_209_p2">+, 0, 0, 10, 3, 1</column>
-<column name="add_ln748_fu_191_p2">+, 0, 0, 12, 4, 4</column>
+<column name="add_ln762_fu_209_p2">+, 0, 0, 10, 3, 1</column>
+<column name="add_ln771_fu_191_p2">+, 0, 0, 12, 4, 4</column>
 <column name="ap_block_pp0_stage0_11001">and, 0, 0, 2, 1, 1</column>
 <column name="ap_condition_102">and, 0, 0, 2, 1, 1</column>
-<column name="icmp_ln739_fu_181_p2">icmp, 0, 0, 12, 3, 4</column>
-<column name="icmp_ln745_fu_203_p2">icmp, 0, 0, 10, 3, 3</column>
+<column name="icmp_ln762_fu_181_p2">icmp, 0, 0, 12, 3, 4</column>
+<column name="icmp_ln768_fu_203_p2">icmp, 0, 0, 10, 3, 3</column>
 <column name="ap_enable_pp0">xor, 0, 0, 2, 1, 2</column>
 </table>
 </item>
@@ -105,7 +105,7 @@
 <column name="ap_done_reg">1, 0, 1, 0</column>
 <column name="ap_enable_reg_pp0_iter1">1, 0, 1, 0</column>
 <column name="c_fu_64">3, 0, 3, 0</column>
-<column name="zext_ln748_2_reg_254">4, 0, 64, 60</column>
+<column name="zext_ln771_2_reg_254">4, 0, 64, 60</column>
 </table>
 </item>
 </section>

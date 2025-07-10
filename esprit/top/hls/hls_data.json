@@ -109,8 +109,8 @@
     "ClockPeriod": "40",
     "Uncertainty": "10.8",
     "IsCombinational": "0",
-    "II": "30447 ~ 44127",
-    "Latency": "30472"
+    "II": "23024 ~ 24527",
+    "Latency": "23024"
   },
   "Xdc": {"OocClocks": ["create_clock -name ap_clk -period 40.000 [get_ports ap_clk]"]},
   "Ipx": {
@@ -119,7 +119,7 @@
     "Name": "esprit",
     "Version": "1.0",
     "DisplayName": "esprit",
-    "Revision": "2114163467",
+    "Revision": "2114164735",
     "Description": "ESPRIT DoA Estimator for Fixed-size ULAs",
     "Taxonomy": "\/VITIS_HLS_IP",
     "AutoFamilySupport": "",
@@ -153,7 +153,10 @@
       "..\/..\/test_doa_retrieval.cpp",
       "..\/..\/test_mdl_data.hpp",
       "..\/..\/test_mdl.hpp",
-      "..\/..\/test_mdl.cpp"
+      "..\/..\/test_mdl.cpp",
+      "..\/..\/test_esprit_data.hpp",
+      "..\/..\/test_esprit.hpp",
+      "..\/..\/test_esprit.cpp"
     ],
     "Vhdl": [
       "impl\/vhdl\/top_atan2_cordic_float_s.vhd",
@@ -172,16 +175,14 @@
       "impl\/vhdl\/top_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_byd2.vhd",
       "impl\/vhdl\/top_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_di.vhd",
       "impl\/vhdl\/top_Block_entry_split_proc.vhd",
-      "impl\/vhdl\/top_Block_entry_split_split_split_proc10.vhd",
+      "impl\/vhdl\/top_Block_entry_split_split_split_proc9.vhd",
       "impl\/vhdl\/top_clip_to_zero_3_s.vhd",
       "impl\/vhdl\/top_control_s_axi.vhd",
       "impl\/vhdl\/top_copy_matrxStrm_4_s.vhd",
       "impl\/vhdl\/top_dadd_64ns_64ns_64_2_full_dsp_1.vhd",
       "impl\/vhdl\/top_diagonal_loading_3_s.vhd",
       "impl\/vhdl\/top_entry_proc.vhd",
-      "impl\/vhdl\/top_esprit_4_10_180_Block_entry_split_split_split_split_split_proc.vhd",
-      "impl\/vhdl\/top_esprit_4_10_180_s.vhd",
-      "impl\/vhdl\/top_esprit_Block_entry_split_split_split_split_split_split_split_split_split_split_s.vhd",
+      "impl\/vhdl\/top_esprit_4_50_100_s.vhd",
       "impl\/vhdl\/top_fadd_32ns_32ns_32_2_full_dsp_1.vhd",
       "impl\/vhdl\/top_faddfsub_32ns_32ns_32_2_full_dsp_1.vhd",
       "impl\/vhdl\/top_fcmp_32ns_32ns_1_1_no_dsp_1.vhd",
@@ -191,7 +192,7 @@
       "impl\/vhdl\/top_fifo_w32_d2_S.vhd",
       "impl\/vhdl\/top_fifo_w32_d2_S_x.vhd",
       "impl\/vhdl\/top_fifo_w32_d2_S_x0.vhd",
-      "impl\/vhdl\/top_fifo_w32_d11_S.vhd",
+      "impl\/vhdl\/top_fifo_w32_d10_S.vhd",
       "impl\/vhdl\/top_fifo_w64_d1_S.vhd",
       "impl\/vhdl\/top_fifo_w64_d1_S_x.vhd",
       "impl\/vhdl\/top_fifo_w64_d2_S.vhd",
@@ -250,18 +251,18 @@
       "impl\/vhdl\/top_matrixMultiplyAddTree_2.vhd",
       "impl\/vhdl\/top_matrixMultiplyAlt2.vhd",
       "impl\/vhdl\/top_matrixMultiplyAlt2_sum_mult_re_RAM_AUTO_1R1W.vhd",
-      "impl\/vhdl\/top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_1.vhd",
-      "impl\/vhdl\/top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_16.vhd",
-      "impl\/vhdl\/top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_18.vhd",
-      "impl\/vhdl\/top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_1.vhd",
-      "impl\/vhdl\/top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_17.vhd",
-      "impl\/vhdl\/top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_19.vhd",
-      "impl\/vhdl\/top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_28_1.vhd",
-      "impl\/vhdl\/top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1.vhd",
-      "impl\/vhdl\/top_mdl_4_default_mdl_traits_s.vhd",
-      "impl\/vhdl\/top_mdl_4_default_mdl_traits_s_eigvals_RAM_AUTO_1R1W.vhd",
-      "impl\/vhdl\/top_mdl_4_default_mdl_traits_s_mdl_costs_RAM_AUTO_1R1W.vhd",
-      "impl\/vhdl\/top_mdl_4_default_mdl_traits_s_noise_eigvals_0_RAM_AUTO_1R1W.vhd",
+      "impl\/vhdl\/top_mdl_4_Pipeline_VITIS_LOOP_10_1.vhd",
+      "impl\/vhdl\/top_mdl_4_Pipeline_VITIS_LOOP_10_16.vhd",
+      "impl\/vhdl\/top_mdl_4_Pipeline_VITIS_LOOP_10_18.vhd",
+      "impl\/vhdl\/top_mdl_4_Pipeline_VITIS_LOOP_19_1.vhd",
+      "impl\/vhdl\/top_mdl_4_Pipeline_VITIS_LOOP_19_17.vhd",
+      "impl\/vhdl\/top_mdl_4_Pipeline_VITIS_LOOP_19_19.vhd",
+      "impl\/vhdl\/top_mdl_4_Pipeline_VITIS_LOOP_28_1.vhd",
+      "impl\/vhdl\/top_mdl_4_Pipeline_VITIS_LOOP_43_1.vhd",
+      "impl\/vhdl\/top_mdl_4_s.vhd",
+      "impl\/vhdl\/top_mdl_4_s_eigvals_RAM_AUTO_1R1W.vhd",
+      "impl\/vhdl\/top_mdl_4_s_mdl_costs_RAM_AUTO_1R1W.vhd",
+      "impl\/vhdl\/top_mdl_4_s_noise_eigvals_0_RAM_AUTO_1R1W.vhd",
       "impl\/vhdl\/top_mul_6ns_41ns_47_1_0.vhd",
       "impl\/vhdl\/top_mul_6ns_44ns_50_1_0.vhd",
       "impl\/vhdl\/top_mul_9s_45ns_52_1_0.vhd",
@@ -271,6 +272,7 @@
       "impl\/vhdl\/top_mul_25ns_6ns_31_1_0.vhd",
       "impl\/vhdl\/top_mul_39ns_4ns_43_1_0.vhd",
       "impl\/vhdl\/top_mul_42s_25s_66_1_0.vhd",
+      "impl\/vhdl\/top_output_number_sources.vhd",
       "impl\/vhdl\/top_partition_least_squares_4_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2.vhd",
       "impl\/vhdl\/top_partition_least_squares_4_Pipeline_VITIS_LOOP_41_3_VITIS_LOOP_42_4.vhd",
       "impl\/vhdl\/top_partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6.vhd",
@@ -285,15 +287,15 @@
       "impl\/vhdl\/top_pow_generic_float_s_pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_ncg.vhd",
       "impl\/vhdl\/top_pow_generic_float_s_pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_arrocq.vhd",
       "impl\/vhdl\/top_pow_generic_float_s_pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_arraypcA.vhd",
-      "impl\/vhdl\/top_qr_iteration_3_180_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2.vhd",
-      "impl\/vhdl\/top_qr_iteration_3_180_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4.vhd",
-      "impl\/vhdl\/top_qr_iteration_3_180_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6.vhd",
-      "impl\/vhdl\/top_qr_iteration_3_180_s.vhd",
-      "impl\/vhdl\/top_qr_iteration_4_10_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2.vhd",
-      "impl\/vhdl\/top_qr_iteration_4_10_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4.vhd",
-      "impl\/vhdl\/top_qr_iteration_4_10_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6.vhd",
-      "impl\/vhdl\/top_qr_iteration_4_10_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8.vhd",
-      "impl\/vhdl\/top_qr_iteration_4_10_s.vhd",
+      "impl\/vhdl\/top_qr_iteration_3_100_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2.vhd",
+      "impl\/vhdl\/top_qr_iteration_3_100_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4.vhd",
+      "impl\/vhdl\/top_qr_iteration_3_100_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6.vhd",
+      "impl\/vhdl\/top_qr_iteration_3_100_s.vhd",
+      "impl\/vhdl\/top_qr_iteration_4_50_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2.vhd",
+      "impl\/vhdl\/top_qr_iteration_4_50_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4.vhd",
+      "impl\/vhdl\/top_qr_iteration_4_50_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6.vhd",
+      "impl\/vhdl\/top_qr_iteration_4_50_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8.vhd",
+      "impl\/vhdl\/top_qr_iteration_4_50_s.vhd",
       "impl\/vhdl\/top_qr_single_iteration_3_s.vhd",
       "impl\/vhdl\/top_qr_single_iteration_4_s.vhd",
       "impl\/vhdl\/top_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin.vhd",
@@ -347,9 +349,9 @@
       "impl\/vhdl\/top_start_for_matrixMultiply_3_U0.vhd",
       "impl\/vhdl\/top_start_for_matrixMultiply_4_U0.vhd",
       "impl\/vhdl\/top_start_for_matrixMultiply_U0.vhd",
-      "impl\/vhdl\/top_start_for_mdl_4_default_mdl_traits_U0.vhd",
-      "impl\/vhdl\/top_start_for_qr_iteration_3_180_U0.vhd",
-      "impl\/vhdl\/top_start_for_qr_iteration_4_10_U0.vhd",
+      "impl\/vhdl\/top_start_for_mdl_4_U0.vhd",
+      "impl\/vhdl\/top_start_for_qr_iteration_3_100_U0.vhd",
+      "impl\/vhdl\/top_start_for_qr_iteration_4_50_U0.vhd",
       "impl\/vhdl\/top_start_for_retrieve_doas_3_U0.vhd",
       "impl\/vhdl\/top_welford_covariance_4_Pipeline_calc_mean_next.vhd",
       "impl\/vhdl\/top_welford_covariance_4_Pipeline_output_row_output_col.vhd",
@@ -377,16 +379,14 @@
       "impl\/verilog\/top_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_byd2.v",
       "impl\/verilog\/top_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_di.v",
       "impl\/verilog\/top_Block_entry_split_proc.v",
-      "impl\/verilog\/top_Block_entry_split_split_split_proc10.v",
+      "impl\/verilog\/top_Block_entry_split_split_split_proc9.v",
       "impl\/verilog\/top_clip_to_zero_3_s.v",
       "impl\/verilog\/top_control_s_axi.v",
       "impl\/verilog\/top_copy_matrxStrm_4_s.v",
       "impl\/verilog\/top_dadd_64ns_64ns_64_2_full_dsp_1.v",
       "impl\/verilog\/top_diagonal_loading_3_s.v",
       "impl\/verilog\/top_entry_proc.v",
-      "impl\/verilog\/top_esprit_4_10_180_Block_entry_split_split_split_split_split_proc.v",
-      "impl\/verilog\/top_esprit_4_10_180_s.v",
-      "impl\/verilog\/top_esprit_Block_entry_split_split_split_split_split_split_split_split_split_split_s.v",
+      "impl\/verilog\/top_esprit_4_50_100_s.v",
       "impl\/verilog\/top_fadd_32ns_32ns_32_2_full_dsp_1.v",
       "impl\/verilog\/top_faddfsub_32ns_32ns_32_2_full_dsp_1.v",
       "impl\/verilog\/top_fcmp_32ns_32ns_1_1_no_dsp_1.v",
@@ -396,7 +396,7 @@
       "impl\/verilog\/top_fifo_w32_d2_S.v",
       "impl\/verilog\/top_fifo_w32_d2_S_x.v",
       "impl\/verilog\/top_fifo_w32_d2_S_x0.v",
-      "impl\/verilog\/top_fifo_w32_d11_S.v",
+      "impl\/verilog\/top_fifo_w32_d10_S.v",
       "impl\/verilog\/top_fifo_w64_d1_S.v",
       "impl\/verilog\/top_fifo_w64_d1_S_x.v",
       "impl\/verilog\/top_fifo_w64_d2_S.v",
@@ -455,18 +455,18 @@
       "impl\/verilog\/top_matrixMultiplyAddTree_2.v",
       "impl\/verilog\/top_matrixMultiplyAlt2.v",
       "impl\/verilog\/top_matrixMultiplyAlt2_sum_mult_re_RAM_AUTO_1R1W.v",
-      "impl\/verilog\/top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_1.v",
-      "impl\/verilog\/top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_16.v",
-      "impl\/verilog\/top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_18.v",
-      "impl\/verilog\/top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_1.v",
-      "impl\/verilog\/top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_17.v",
-      "impl\/verilog\/top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_19.v",
-      "impl\/verilog\/top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_28_1.v",
-      "impl\/verilog\/top_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1.v",
-      "impl\/verilog\/top_mdl_4_default_mdl_traits_s.v",
-      "impl\/verilog\/top_mdl_4_default_mdl_traits_s_eigvals_RAM_AUTO_1R1W.v",
-      "impl\/verilog\/top_mdl_4_default_mdl_traits_s_mdl_costs_RAM_AUTO_1R1W.v",
-      "impl\/verilog\/top_mdl_4_default_mdl_traits_s_noise_eigvals_0_RAM_AUTO_1R1W.v",
+      "impl\/verilog\/top_mdl_4_Pipeline_VITIS_LOOP_10_1.v",
+      "impl\/verilog\/top_mdl_4_Pipeline_VITIS_LOOP_10_16.v",
+      "impl\/verilog\/top_mdl_4_Pipeline_VITIS_LOOP_10_18.v",
+      "impl\/verilog\/top_mdl_4_Pipeline_VITIS_LOOP_19_1.v",
+      "impl\/verilog\/top_mdl_4_Pipeline_VITIS_LOOP_19_17.v",
+      "impl\/verilog\/top_mdl_4_Pipeline_VITIS_LOOP_19_19.v",
+      "impl\/verilog\/top_mdl_4_Pipeline_VITIS_LOOP_28_1.v",
+      "impl\/verilog\/top_mdl_4_Pipeline_VITIS_LOOP_43_1.v",
+      "impl\/verilog\/top_mdl_4_s.v",
+      "impl\/verilog\/top_mdl_4_s_eigvals_RAM_AUTO_1R1W.v",
+      "impl\/verilog\/top_mdl_4_s_mdl_costs_RAM_AUTO_1R1W.v",
+      "impl\/verilog\/top_mdl_4_s_noise_eigvals_0_RAM_AUTO_1R1W.v",
       "impl\/verilog\/top_mul_6ns_41ns_47_1_0.v",
       "impl\/verilog\/top_mul_6ns_44ns_50_1_0.v",
       "impl\/verilog\/top_mul_9s_45ns_52_1_0.v",
@@ -476,6 +476,7 @@
       "impl\/verilog\/top_mul_25ns_6ns_31_1_0.v",
       "impl\/verilog\/top_mul_39ns_4ns_43_1_0.v",
       "impl\/verilog\/top_mul_42s_25s_66_1_0.v",
+      "impl\/verilog\/top_output_number_sources.v",
       "impl\/verilog\/top_partition_least_squares_4_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2.v",
       "impl\/verilog\/top_partition_least_squares_4_Pipeline_VITIS_LOOP_41_3_VITIS_LOOP_42_4.v",
       "impl\/verilog\/top_partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6.v",
@@ -497,15 +498,15 @@
       "impl\/verilog\/top_pow_generic_float_s_pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_arrocq.v",
       "impl\/verilog\/top_pow_generic_float_s_pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_arraypcA.dat",
       "impl\/verilog\/top_pow_generic_float_s_pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_arraypcA.v",
-      "impl\/verilog\/top_qr_iteration_3_180_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2.v",
-      "impl\/verilog\/top_qr_iteration_3_180_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4.v",
-      "impl\/verilog\/top_qr_iteration_3_180_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6.v",
-      "impl\/verilog\/top_qr_iteration_3_180_s.v",
-      "impl\/verilog\/top_qr_iteration_4_10_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2.v",
-      "impl\/verilog\/top_qr_iteration_4_10_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4.v",
-      "impl\/verilog\/top_qr_iteration_4_10_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6.v",
-      "impl\/verilog\/top_qr_iteration_4_10_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8.v",
-      "impl\/verilog\/top_qr_iteration_4_10_s.v",
+      "impl\/verilog\/top_qr_iteration_3_100_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2.v",
+      "impl\/verilog\/top_qr_iteration_3_100_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4.v",
+      "impl\/verilog\/top_qr_iteration_3_100_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6.v",
+      "impl\/verilog\/top_qr_iteration_3_100_s.v",
+      "impl\/verilog\/top_qr_iteration_4_50_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2.v",
+      "impl\/verilog\/top_qr_iteration_4_50_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4.v",
+      "impl\/verilog\/top_qr_iteration_4_50_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6.v",
+      "impl\/verilog\/top_qr_iteration_4_50_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8.v",
+      "impl\/verilog\/top_qr_iteration_4_50_s.v",
       "impl\/verilog\/top_qr_single_iteration_3_s.v",
       "impl\/verilog\/top_qr_single_iteration_4_s.v",
       "impl\/verilog\/top_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin.v",
@@ -567,9 +568,9 @@
       "impl\/verilog\/top_start_for_matrixMultiply_3_U0.v",
       "impl\/verilog\/top_start_for_matrixMultiply_4_U0.v",
       "impl\/verilog\/top_start_for_matrixMultiply_U0.v",
-      "impl\/verilog\/top_start_for_mdl_4_default_mdl_traits_U0.v",
-      "impl\/verilog\/top_start_for_qr_iteration_3_180_U0.v",
-      "impl\/verilog\/top_start_for_qr_iteration_4_10_U0.v",
+      "impl\/verilog\/top_start_for_mdl_4_U0.v",
+      "impl\/verilog\/top_start_for_qr_iteration_3_100_U0.v",
+      "impl\/verilog\/top_start_for_qr_iteration_4_50_U0.v",
       "impl\/verilog\/top_start_for_retrieve_doas_3_U0.v",
       "impl\/verilog\/top_welford_covariance_4_Pipeline_calc_mean_next.v",
       "impl\/verilog\/top_welford_covariance_4_Pipeline_output_row_output_col.v",
@@ -1173,9 +1174,9 @@
           "InstanceName": "Block_entry_split_proc_U0"
         },
         {
-          "ModuleName": "esprit_4_10_180_s",
-          "InstanceName": "esprit_4_10_180_U0",
-          "BindInstances": "args_Delta_c_U args_frequency_c_U args_c_c_U matrixCovarianceStrm_U vectorCovarianceEigvalsStrm_U matrixCovarianceEigvecsStrm_U number_sources_U number_sources_load_loc_c_channel_U number_sources_load_loc_c2_channel_U matrixTempLeastSquaresAStrm_U matrixLeastSquaresBStrm_U matrixLeastSquaresAStrm_U matrixPsiStrm_U matrixTempPhiStrm_U matrixPhiStrm_U",
+          "ModuleName": "esprit_4_50_100_s",
+          "InstanceName": "esprit_4_50_100_U0",
+          "BindInstances": "args_Delta_c_U args_frequency_c_U args_c_c_U matrixCovarianceStrm_U vectorCovarianceEigvalsStrm_U matrixCovarianceEigvecsStrm_U number_sources_c_channel_U number_sources_c1_channel_U matrixTempLeastSquaresAStrm_U matrixLeastSquaresBStrm_U matrixLeastSquaresAStrm_U matrixPsiStrm_U matrixTempPhiStrm_U matrixPhiStrm_U",
           "Instances": [
             {
               "ModuleName": "welford_covariance_4_s",
@@ -1210,18 +1211,18 @@
               ]
             },
             {
-              "ModuleName": "qr_iteration_4_10_s",
-              "InstanceName": "qr_iteration_4_10_U0",
+              "ModuleName": "qr_iteration_4_50_s",
+              "InstanceName": "qr_iteration_4_50_U0",
               "BindInstances": "matrixTinStrm_fifo_U matrixToutStrm_fifo_U matrixUinStrm_fifo_U matrixUoutStrm_fifo_U icmp_ln191_fu_142_p2 i_4_fu_148_p2",
               "Instances": [
                 {
-                  "ModuleName": "qr_iteration_4_10_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2",
-                  "InstanceName": "grp_qr_iteration_4_10_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88",
+                  "ModuleName": "qr_iteration_4_50_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2",
+                  "InstanceName": "grp_qr_iteration_4_50_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_88",
                   "BindInstances": "icmp_ln173_fu_91_p2 add_ln173_fu_97_p2 r_8_fu_109_p2 icmp_ln174_fu_115_p2 select_ln173_fu_121_p3 select_ln173_1_fu_129_p3 icmp_ln176_fu_137_p2 c_8_fu_143_p2"
                 },
                 {
-                  "ModuleName": "qr_iteration_4_10_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4",
-                  "InstanceName": "grp_qr_iteration_4_10_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93",
+                  "ModuleName": "qr_iteration_4_50_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4",
+                  "InstanceName": "grp_qr_iteration_4_50_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_93",
                   "BindInstances": "icmp_ln184_fu_62_p2 add_ln184_fu_68_p2"
                 },
                 {
@@ -1235,27 +1236,27 @@
                       "Instances": [{
                           "ModuleName": "qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s",
                           "InstanceName": "grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26",
-                          "BindInstances": "to_rot_fifo_U to_rot_1_fifo_U to_rot_2_fifo_U rotations_0_fifo_U rotations_1_fifo_U rotations_2_fifo_U rotations_3_fifo_U rotations_4_fifo_U q_i_re_U q_i_im_U r_i_re_U r_i_im_U icmp_ln739_fu_312_p2 add_ln739_fu_318_p2 empty_117_fu_342_p2 faddfsub_32ns_32ns_32_2_full_dsp_1_U336 add_ln760_fu_373_p2 fadd_32ns_32ns_32_2_full_dsp_1_U335 cmp60_fu_384_p2 icmp_ln762_fu_413_p2 faddfsub_32ns_32ns_32_2_full_dsp_1_U336 seq_cnt_3_fu_418_p2 select_ln786_fu_423_p3 icmp_ln786_fu_430_p2 px_cnt_1_fu_435_p2 fmul_32ns_32ns_32_2_max_dsp_1_U339 faddfsub_32ns_32ns_32_2_full_dsp_1_U336 icmp_ln826_fu_583_p2 add_ln826_fu_589_p2 CONFIG_BATCH_CNTS_1_U",
+                          "BindInstances": "to_rot_fifo_U to_rot_1_fifo_U to_rot_2_fifo_U rotations_0_fifo_U rotations_1_fifo_U rotations_2_fifo_U rotations_3_fifo_U rotations_4_fifo_U q_i_re_U q_i_im_U r_i_re_U r_i_im_U icmp_ln762_fu_312_p2 add_ln762_fu_318_p2 empty_117_fu_342_p2 faddfsub_32ns_32ns_32_2_full_dsp_1_U336 add_ln783_fu_373_p2 fadd_32ns_32ns_32_2_full_dsp_1_U335 cmp60_fu_384_p2 icmp_ln785_fu_413_p2 faddfsub_32ns_32ns_32_2_full_dsp_1_U336 seq_cnt_3_fu_418_p2 select_ln809_fu_423_p3 icmp_ln809_fu_430_p2 px_cnt_1_fu_435_p2 fmul_32ns_32ns_32_2_max_dsp_1_U339 faddfsub_32ns_32ns_32_2_full_dsp_1_U336 icmp_ln849_fu_583_p2 add_ln849_fu_589_p2 CONFIG_BATCH_CNTS_1_U",
                           "Instances": [
                             {
                               "ModuleName": "qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1",
                               "InstanceName": "grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_232",
-                              "BindInstances": "icmp_ln739_fu_181_p2 add_ln748_fu_191_p2 icmp_ln745_fu_203_p2 add_ln739_fu_209_p2"
+                              "BindInstances": "icmp_ln762_fu_181_p2 add_ln771_fu_191_p2 icmp_ln768_fu_203_p2 add_ln762_fu_209_p2"
                             },
                             {
                               "ModuleName": "qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3",
                               "InstanceName": "grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245",
-                              "BindInstances": "icmp_ln762_fu_702_p2 add_ln768_fu_714_p2 icmp_ln200_fu_896_p2 icmp_ln200_8_fu_902_p2 or_ln200_fu_908_p2 icmp_ln200_9_fu_914_p2 icmp_ln200_10_fu_920_p2 or_ln200_4_fu_926_p2 and_ln200_fu_932_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U263 and_ln200_8_fu_938_p2 grp_fu_599_p2 grp_fu_605_p2 grp_fu_610_p2 and_ln200_9_fu_944_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U264 and_ln200_10_fu_950_p2 grp_fu_625_p2 grp_fu_631_p2 grp_fu_636_p2 and_ln200_11_fu_956_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U265 and_ln200_12_fu_962_p2 and_ln200_13_fu_968_p2 and_ln200_2_fu_974_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U266 and_ln205_fu_980_p2 and_ln205_8_fu_986_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U267 and_ln205_9_fu_992_p2 and_ln205_10_fu_998_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U268 and_ln205_11_fu_1004_p2 and_ln205_12_fu_1010_p2 and_ln205_2_fu_1016_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U269 and_ln210_11_fu_1022_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U270 and_ln210_12_fu_1028_p2 and_ln210_13_fu_1034_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U271 and_ln210_14_fu_1040_p2 and_ln210_15_fu_1046_p2 and_ln210_4_fu_1052_p2 d3_5_fu_1058_p3 largest_6_fu_1124_p6 v_11_fu_1074_p3 or_ln205_fu_1082_p2 v_12_fu_1088_p3 d3_6_fu_1096_p3 xor_ln200_fu_1104_p2 and_ln205_13_fu_1110_p2 sparsemux_7_2_32_1_1_U274 icmp_ln222_5_fu_1163_p2 icmp_ln222_6_fu_1169_p2 or_ln222_2_fu_1175_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U272 and_ln222_2_fu_1181_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U256 fdiv_32ns_32ns_32_5_no_dsp_1_U257 fdiv_32ns_32ns_32_5_no_dsp_1_U258 fsqrt_32ns_32ns_32_4_no_dsp_1_U273 or_ln371_fu_1187_p2 or_ln371_3_fu_1193_p2 or_ln371_4_fu_1199_p2 icmp_ln371_fu_1205_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U259 fdiv_32ns_32ns_32_5_no_dsp_1_U260 fdiv_32ns_32ns_32_5_no_dsp_1_U261 fdiv_32ns_32ns_32_5_no_dsp_1_U262 xor_ln345_6_fu_1349_p2 xor_ln345_7_fu_1384_p2 xor_ln260_fu_1419_p2 grp_fu_599_p2 grp_fu_605_p2 grp_fu_610_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U263 grp_fu_625_p2 grp_fu_631_p2 grp_fu_636_p2 and_ln210_9_fu_1219_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U264 and_ln210_10_fu_1225_p2 and_ln210_fu_1231_p2 d3_4_fu_1237_p3 largest_4_fu_1245_p3 icmp_ln222_fu_1272_p2 icmp_ln222_4_fu_1278_p2 or_ln222_fu_1284_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U265 and_ln222_fu_1290_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U256 fdiv_32ns_32ns_32_5_no_dsp_1_U257 fsqrt_32ns_32ns_32_4_no_dsp_1_U273 fcmp_32ns_32ns_1_1_no_dsp_1_U266 and_ln391_2_fu_1296_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U267 and_ln392_fu_1302_p2 and_ln391_fu_1308_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U259 fdiv_32ns_32ns_32_5_no_dsp_1_U260 xor_ln345_fu_1454_p2 void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_1_U void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1_U void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1_U"
+                              "BindInstances": "icmp_ln785_fu_702_p2 add_ln791_fu_714_p2 icmp_ln221_fu_896_p2 icmp_ln221_8_fu_902_p2 or_ln221_fu_908_p2 icmp_ln221_9_fu_914_p2 icmp_ln221_10_fu_920_p2 or_ln221_4_fu_926_p2 and_ln221_fu_932_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U263 and_ln221_8_fu_938_p2 grp_fu_599_p2 grp_fu_605_p2 grp_fu_610_p2 and_ln221_9_fu_944_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U264 and_ln221_10_fu_950_p2 grp_fu_625_p2 grp_fu_631_p2 grp_fu_636_p2 and_ln221_11_fu_956_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U265 and_ln221_12_fu_962_p2 and_ln221_13_fu_968_p2 and_ln221_2_fu_974_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U266 and_ln226_fu_980_p2 and_ln226_8_fu_986_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U267 and_ln226_9_fu_992_p2 and_ln226_10_fu_998_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U268 and_ln226_11_fu_1004_p2 and_ln226_12_fu_1010_p2 and_ln226_2_fu_1016_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U269 and_ln231_11_fu_1022_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U270 and_ln231_12_fu_1028_p2 and_ln231_13_fu_1034_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U271 and_ln231_14_fu_1040_p2 and_ln231_15_fu_1046_p2 and_ln231_4_fu_1052_p2 d3_5_fu_1058_p3 largest_6_fu_1124_p6 v_11_fu_1074_p3 or_ln226_fu_1082_p2 v_12_fu_1088_p3 d3_6_fu_1096_p3 xor_ln221_fu_1104_p2 and_ln226_13_fu_1110_p2 sparsemux_7_2_32_1_1_U274 icmp_ln243_5_fu_1163_p2 icmp_ln243_6_fu_1169_p2 or_ln243_2_fu_1175_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U272 and_ln243_2_fu_1181_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U256 fdiv_32ns_32ns_32_5_no_dsp_1_U257 fdiv_32ns_32ns_32_5_no_dsp_1_U258 fsqrt_32ns_32ns_32_4_no_dsp_1_U273 or_ln394_fu_1187_p2 or_ln394_3_fu_1193_p2 or_ln394_4_fu_1199_p2 icmp_ln394_fu_1205_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U259 fdiv_32ns_32ns_32_5_no_dsp_1_U260 fdiv_32ns_32ns_32_5_no_dsp_1_U261 fdiv_32ns_32ns_32_5_no_dsp_1_U262 xor_ln345_6_fu_1349_p2 xor_ln345_7_fu_1384_p2 xor_ln260_fu_1419_p2 grp_fu_599_p2 grp_fu_605_p2 grp_fu_610_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U263 grp_fu_625_p2 grp_fu_631_p2 grp_fu_636_p2 and_ln231_9_fu_1219_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U264 and_ln231_10_fu_1225_p2 and_ln231_fu_1231_p2 d3_4_fu_1237_p3 largest_4_fu_1245_p3 icmp_ln243_fu_1272_p2 icmp_ln243_4_fu_1278_p2 or_ln243_fu_1284_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U265 and_ln243_fu_1290_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U256 fdiv_32ns_32ns_32_5_no_dsp_1_U257 fsqrt_32ns_32ns_32_4_no_dsp_1_U273 fcmp_32ns_32ns_1_1_no_dsp_1_U266 and_ln414_2_fu_1296_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U267 and_ln415_fu_1302_p2 and_ln414_fu_1308_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U259 fdiv_32ns_32ns_32_5_no_dsp_1_U260 xor_ln345_fu_1454_p2 void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_1_U void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1_U void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1_U"
                             },
                             {
                               "ModuleName": "qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin",
                               "InstanceName": "grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268",
-                              "BindInstances": "icmp_ln786_fu_454_p2 add_ln813_fu_464_p2 add_ln813_2_fu_478_p2 icmp_ln810_fu_496_p2 fmul_32ns_32ns_32_2_max_dsp_1_U305 fmul_32ns_32ns_32_2_max_dsp_1_U306 fmul_32ns_32ns_32_2_max_dsp_1_U307 fmul_32ns_32ns_32_2_max_dsp_1_U308 fadd_32ns_32ns_32_2_full_dsp_1_U298 fmul_32ns_32ns_32_2_max_dsp_1_U305 fmul_32ns_32ns_32_2_max_dsp_1_U306 fmul_32ns_32ns_32_2_max_dsp_1_U307 fmul_32ns_32ns_32_2_max_dsp_1_U308 fadd_32ns_32ns_32_2_full_dsp_1_U298 fadd_32ns_32ns_32_2_full_dsp_1_U298 fmul_32ns_32ns_32_2_max_dsp_1_U305 fmul_32ns_32ns_32_2_max_dsp_1_U306 fmul_32ns_32ns_32_2_max_dsp_1_U307 fmul_32ns_32ns_32_2_max_dsp_1_U308 faddfsub_32ns_32ns_32_2_full_dsp_1_U299 fadd_32ns_32ns_32_2_full_dsp_1_U300 faddfsub_32ns_32ns_32_2_full_dsp_1_U299 fadd_32ns_32ns_32_2_full_dsp_1_U300 fadd_32ns_32ns_32_2_full_dsp_1_U298 fmul_32ns_32ns_32_2_max_dsp_1_U305 fmul_32ns_32ns_32_2_max_dsp_1_U306 fmul_32ns_32ns_32_2_max_dsp_1_U307 fmul_32ns_32ns_32_2_max_dsp_1_U308 faddfsub_32ns_32ns_32_2_full_dsp_1_U299 fadd_32ns_32ns_32_2_full_dsp_1_U300 faddfsub_32ns_32ns_32_2_full_dsp_1_U299 fadd_32ns_32ns_32_2_full_dsp_1_U300 add_ln786_fu_502_p2"
+                              "BindInstances": "icmp_ln809_fu_454_p2 add_ln836_fu_464_p2 add_ln836_2_fu_478_p2 icmp_ln833_fu_496_p2 fmul_32ns_32ns_32_2_max_dsp_1_U305 fmul_32ns_32ns_32_2_max_dsp_1_U306 fmul_32ns_32ns_32_2_max_dsp_1_U307 fmul_32ns_32ns_32_2_max_dsp_1_U308 fadd_32ns_32ns_32_2_full_dsp_1_U298 fmul_32ns_32ns_32_2_max_dsp_1_U305 fmul_32ns_32ns_32_2_max_dsp_1_U306 fmul_32ns_32ns_32_2_max_dsp_1_U307 fmul_32ns_32ns_32_2_max_dsp_1_U308 fadd_32ns_32ns_32_2_full_dsp_1_U298 fadd_32ns_32ns_32_2_full_dsp_1_U298 fmul_32ns_32ns_32_2_max_dsp_1_U305 fmul_32ns_32ns_32_2_max_dsp_1_U306 fmul_32ns_32ns_32_2_max_dsp_1_U307 fmul_32ns_32ns_32_2_max_dsp_1_U308 faddfsub_32ns_32ns_32_2_full_dsp_1_U299 fadd_32ns_32ns_32_2_full_dsp_1_U300 faddfsub_32ns_32ns_32_2_full_dsp_1_U299 fadd_32ns_32ns_32_2_full_dsp_1_U300 fadd_32ns_32ns_32_2_full_dsp_1_U298 fmul_32ns_32ns_32_2_max_dsp_1_U305 fmul_32ns_32ns_32_2_max_dsp_1_U306 fmul_32ns_32ns_32_2_max_dsp_1_U307 fmul_32ns_32ns_32_2_max_dsp_1_U308 faddfsub_32ns_32ns_32_2_full_dsp_1_U299 fadd_32ns_32ns_32_2_full_dsp_1_U300 faddfsub_32ns_32ns_32_2_full_dsp_1_U299 fadd_32ns_32ns_32_2_full_dsp_1_U300 add_ln809_fu_502_p2"
                             },
                             {
                               "ModuleName": "qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2",
                               "InstanceName": "grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_290",
-                              "BindInstances": "icmp_ln830_fu_154_p2 add_ln830_fu_160_p2 add_ln839_fu_188_p2 xor_ln345_fu_217_p2"
+                              "BindInstances": "icmp_ln853_fu_154_p2 add_ln853_fu_160_p2 add_ln862_fu_188_p2 xor_ln345_fu_217_p2"
                             }
                           ]
                         }]
@@ -1322,82 +1323,78 @@
                   ]
                 },
                 {
-                  "ModuleName": "qr_iteration_4_10_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8",
-                  "InstanceName": "grp_qr_iteration_4_10_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8_fu_116",
-                  "BindInstances": "icmp_ln203_fu_104_p2 add_ln203_fu_110_p2 r_fu_122_p2 icmp_ln204_fu_128_p2 select_ln203_fu_134_p3 select_ln203_1_fu_142_p3 icmp_ln211_fu_150_p2 c_7_fu_156_p2"
+                  "ModuleName": "qr_iteration_4_50_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8",
+                  "InstanceName": "grp_qr_iteration_4_50_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8_fu_116",
+                  "BindInstances": "icmp_ln204_fu_104_p2 add_ln204_fu_110_p2 r_fu_122_p2 icmp_ln205_fu_128_p2 select_ln204_fu_134_p3 select_ln204_1_fu_142_p3 icmp_ln212_fu_150_p2 c_7_fu_156_p2"
                 },
                 {
-                  "ModuleName": "qr_iteration_4_10_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6",
-                  "InstanceName": "grp_qr_iteration_4_10_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6_fu_126",
-                  "BindInstances": "icmp_ln194_fu_80_p2 add_ln194_fu_86_p2"
+                  "ModuleName": "qr_iteration_4_50_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6",
+                  "InstanceName": "grp_qr_iteration_4_50_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6_fu_126",
+                  "BindInstances": "icmp_ln195_fu_80_p2 add_ln195_fu_86_p2"
                 }
               ]
             },
             {
-              "ModuleName": "mdl_4_default_mdl_traits_s",
-              "InstanceName": "mdl_4_default_mdl_traits_U0",
+              "ModuleName": "mdl_4_s",
+              "InstanceName": "mdl_4_U0",
               "BindInstances": "eigvals_U noise_eigvals_0_U noise_eigvals_1_U noise_eigvals_2_U fmul_32ns_32ns_32_2_max_dsp_1_U549 fmul_32ns_32ns_32_2_max_dsp_1_U547 fdiv_32ns_32ns_32_5_no_dsp_1_U550 flog_32ns_32ns_32_3_full_dsp_1_U555 fmul_32ns_32ns_32_2_max_dsp_1_U547 fadd_32ns_32ns_32_2_full_dsp_1_U545 fdiv_32ns_32ns_32_5_no_dsp_1_U550 fdiv_32ns_32ns_32_5_no_dsp_1_U551 flog_32ns_32ns_32_3_full_dsp_1_U556 fmul_32ns_32ns_32_2_max_dsp_1_U548 fadd_32ns_32ns_32_2_full_dsp_1_U546 fmul_32ns_32ns_32_2_max_dsp_1_U548 fdiv_32ns_32ns_32_5_no_dsp_1_U552 flog_32ns_32ns_32_3_full_dsp_1_U557 fmul_32ns_32ns_32_2_max_dsp_1_U549 fpext_32ns_64_1_no_dsp_1_U554 dadd_64ns_64ns_64_2_full_dsp_1_U558 fptrunc_64ns_32_1_no_dsp_1_U553 fadd_32ns_32ns_32_2_full_dsp_1_U545 fdiv_32ns_32ns_32_5_no_dsp_1_U551 flog_32ns_32ns_32_3_full_dsp_1_U555 fmul_32ns_32ns_32_2_max_dsp_1_U547 fadd_32ns_32ns_32_2_full_dsp_1_U545",
               "Instances": [
                 {
-                  "ModuleName": "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1",
-                  "InstanceName": "grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1_fu_319",
-                  "BindInstances": "icmp_ln47_fu_84_p2 add_ln47_fu_90_p2 icmp_ln50_fu_128_p2 icmp_ln50_1_fu_134_p2 or_ln50_fu_140_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U486 and_ln50_fu_146_p2 select_ln50_fu_152_p3"
+                  "ModuleName": "mdl_4_Pipeline_VITIS_LOOP_43_1",
+                  "InstanceName": "grp_mdl_4_Pipeline_VITIS_LOOP_43_1_fu_321",
+                  "BindInstances": "icmp_ln43_fu_84_p2 add_ln43_fu_90_p2 icmp_ln46_fu_128_p2 icmp_ln46_1_fu_134_p2 or_ln46_fu_140_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U486 and_ln46_fu_146_p2 select_ln46_fu_152_p3"
                 },
                 {
                   "ModuleName": "pow_generic_float_s",
-                  "InstanceName": "grp_pow_generic_float_s_fu_327",
+                  "InstanceName": "grp_pow_generic_float_s_fu_329",
                   "BindInstances": "b_exp_fu_950_p2 m_exp_fu_960_p2 y_is_0_fu_970_p2 icmp_ln340_fu_976_p2 icmp_ln340_1_fu_493_p2 x_is_1_fu_982_p2 xor_ln341_fu_987_p2 x_is_p1_fu_992_p2 x_is_n1_fu_998_p2 icmp_ln18_fu_1003_p2 icmp_ln18_1_fu_1009_p2 y_is_inf_fu_1015_p2 xor_ln18_fu_1021_p2 y_is_NaN_fu_1027_p2 icmp_ln18_2_fu_1033_p2 xor_ln18_1_fu_1038_p2 x_is_NaN_fu_1043_p2 x_is_0_fu_1049_p2 x_is_inf_fu_1054_p2 or_ln357_fu_1059_p2 xor_ln357_fu_1065_p2 x_is_neg_fu_1071_p2 icmp_ln372_fu_1076_p2 add_ln373_fu_1100_p2 lshr_ln373_fu_1110_p2 and_ln373_1_fu_1116_p2 phi_ln_fu_1148_p4 or_ln373_fu_1128_p2 xor_ln373_fu_1134_p2 sparsemux_7_2_1_1_0_U503 and_ln378_fu_1168_p2 or_ln378_fu_1174_p2 or_ln378_1_fu_1180_p2 xor_ln386_fu_1186_p2 and_ln386_fu_1192_p2 and_ln386_1_fu_1198_p2 or_ln386_fu_1204_p2 or_ln386_2_fu_1210_p2 icmp_ln386_fu_1224_p2 y_is_pos_fu_1230_p2 y_is_pinf_fu_1236_p2 y_is_ninf_fu_1242_p2 x_abs_greater_1_fu_1256_p2 icmp_ln421_fu_1262_p2 icmp_ln422_fu_1268_p2 icmp_ln422_1_fu_1274_p2 sub_ln422_fu_1280_p2 xor_ln421_fu_1298_p2 and_ln422_fu_1304_p2 and_ln422_1_fu_1310_p2 sparsemux_7_2_1_1_0_U504 r_sign_fu_1344_p2 and_ln431_fu_1350_p2 and_ln431_1_fu_1356_p2 and_ln431_2_fu_1362_p2 and_ln431_3_fu_1368_p2 or_ln431_fu_1374_p2 or_ln431_1_fu_1380_p2 or_ln431_2_fu_1386_p2 icmp_ln431_fu_1400_p2 and_ln438_fu_1406_p2 and_ln438_1_fu_1412_p2 and_ln438_2_fu_1418_p2 and_ln438_3_fu_1424_p2 or_ln438_fu_1430_p2 or_ln438_1_fu_1436_p2 or_ln438_3_fu_1442_p2 icmp_ln438_fu_1456_p2 b_exp_1_fu_1462_p2 b_frac_2_fu_518_p3 b_exp_2_fu_1468_p3 mul_9s_45ns_52_1_0_U497 mul_25ns_6ns_31_1_0_U501 eZ_fu_609_p3 mul_39ns_4ns_43_1_0_U502 mul_6ns_41ns_47_1_0_U495 mul_6ns_44ns_50_1_0_U496 add_ln142_fu_1492_p2 add_ln142_1_fu_1497_p2 mul_23ns_23ns_46_1_0_U499 sub_ln522_fu_906_p2 add_ln525_1_fu_1534_p2 e_frac_1_fu_1562_p2 e_frac_2_fu_1568_p3 mul_42s_25s_66_1_0_U500 sub_ln545_fu_1590_p2 select_ln545_fu_1600_p3 ashr_ln545_fu_1616_p2 shl_ln545_fu_1626_p2 m_fix_l_fu_1632_p3 shl_ln546_fu_1644_p2 ashr_ln546_fu_1650_p2 m_fix_back_fu_1656_p3 shl_ln552_fu_1668_p2 select_ln553_fu_1682_p3 shl_ln553_fu_1698_p2 ashr_ln553_fu_1704_p2 select_ln553_1_fu_1710_p3 select_ln553_2_fu_1718_p3 mac_muladd_13s_12ns_16s_25_4_0_U507 mac_muladd_13s_12ns_16s_25_4_0_U507 icmp_ln563_fu_1810_p2 add_ln563_1_fu_1816_p2 select_ln563_fu_1822_p3 r_exp_fu_1830_p3 mul_10s_36s_36_1_0_U498 sub_ln574_fu_1853_p2 add_ln160_fu_1932_p2 add_ln616_fu_1958_p2 mul_18ns_18ns_36_1_0_U505 add_ln616_1_fu_1990_p2 r_exp_1_fu_2004_p2 r_exp_2_fu_2009_p3 icmp_ln628_fu_1766_p2 and_ln628_fu_2016_p2 icmp_ln628_1_fu_2030_p2 or_ln628_fu_2036_p2 icmp_ln645_fu_2042_p2 out_sig_fu_2068_p3 out_exp_fu_2080_p2 xor_ln378_fu_2099_p2 and_ln386_2_fu_2104_p2 and_ln342_fu_2109_p2 or_ln386_3_fu_2114_p2 xor_ln386_1_fu_2118_p2 xor_ln342_fu_2124_p2 and_ln342_1_fu_2129_p2 xor_ln431_fu_2135_p2 and_ln431_4_fu_2140_p2 and_ln431_5_fu_2146_p2 xor_ln438_fu_2151_p2 and_ln438_4_fu_2156_p2 and_ln438_5_fu_2162_p2 and_ln628_1_fu_2167_p2 and_ln629_fu_2173_p2 xor_ln629_fu_2178_p2 and_ln629_1_fu_2183_p2 xor_ln628_fu_2189_p2 and_ln645_fu_2195_p2 and_ln645_1_fu_2201_p2 sparsemux_19_8_32_1_0_U506 pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array_U pow_reduce_anonymous_namespace_log0_lut_table_array_U pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array_U pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array_U pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array_U pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array_U pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array_U"
                 },
                 {
-                  "ModuleName": "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_1",
-                  "InstanceName": "grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_1_fu_392",
+                  "ModuleName": "mdl_4_Pipeline_VITIS_LOOP_10_1",
+                  "InstanceName": "grp_mdl_4_Pipeline_VITIS_LOOP_10_1_fu_394",
                   "BindInstances": "icmp_ln10_fu_80_p2 add_ln10_fu_86_p2 fadd_32ns_32ns_32_2_full_dsp_1_U489"
                 },
                 {
-                  "ModuleName": "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_16",
-                  "InstanceName": "grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_16_fu_398",
+                  "ModuleName": "mdl_4_Pipeline_VITIS_LOOP_10_16",
+                  "InstanceName": "grp_mdl_4_Pipeline_VITIS_LOOP_10_16_fu_400",
                   "BindInstances": "icmp_ln10_fu_80_p2 add_ln10_fu_86_p2"
                 },
                 {
-                  "ModuleName": "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_18",
-                  "InstanceName": "grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_18_fu_404",
+                  "ModuleName": "mdl_4_Pipeline_VITIS_LOOP_10_18",
+                  "InstanceName": "grp_mdl_4_Pipeline_VITIS_LOOP_10_18_fu_406",
                   "BindInstances": "icmp_ln10_fu_80_p2 add_ln10_fu_86_p2"
                 },
                 {
-                  "ModuleName": "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_1",
-                  "InstanceName": "grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_1_fu_410",
+                  "ModuleName": "mdl_4_Pipeline_VITIS_LOOP_19_1",
+                  "InstanceName": "grp_mdl_4_Pipeline_VITIS_LOOP_19_1_fu_412",
                   "BindInstances": "icmp_ln19_fu_80_p2 add_ln19_fu_86_p2"
                 },
                 {
-                  "ModuleName": "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_17",
-                  "InstanceName": "grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_17_fu_416",
+                  "ModuleName": "mdl_4_Pipeline_VITIS_LOOP_19_17",
+                  "InstanceName": "grp_mdl_4_Pipeline_VITIS_LOOP_19_17_fu_418",
                   "BindInstances": "icmp_ln19_fu_80_p2 add_ln19_fu_86_p2"
                 },
                 {
-                  "ModuleName": "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_19",
-                  "InstanceName": "grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_19_fu_422",
+                  "ModuleName": "mdl_4_Pipeline_VITIS_LOOP_19_19",
+                  "InstanceName": "grp_mdl_4_Pipeline_VITIS_LOOP_19_19_fu_424",
                   "BindInstances": "icmp_ln19_fu_80_p2 add_ln19_fu_86_p2"
                 },
                 {
                   "ModuleName": "pow_generic_float_s",
-                  "InstanceName": "grp_pow_generic_float_s_fu_350",
+                  "InstanceName": "grp_pow_generic_float_s_fu_352",
                   "BindInstances": "b_exp_fu_950_p2 m_exp_fu_960_p2 y_is_0_fu_970_p2 icmp_ln340_fu_976_p2 icmp_ln340_1_fu_493_p2 x_is_1_fu_982_p2 xor_ln341_fu_987_p2 x_is_p1_fu_992_p2 x_is_n1_fu_998_p2 icmp_ln18_fu_1003_p2 icmp_ln18_1_fu_1009_p2 y_is_inf_fu_1015_p2 xor_ln18_fu_1021_p2 y_is_NaN_fu_1027_p2 icmp_ln18_2_fu_1033_p2 xor_ln18_1_fu_1038_p2 x_is_NaN_fu_1043_p2 x_is_0_fu_1049_p2 x_is_inf_fu_1054_p2 or_ln357_fu_1059_p2 xor_ln357_fu_1065_p2 x_is_neg_fu_1071_p2 icmp_ln372_fu_1076_p2 add_ln373_fu_1100_p2 lshr_ln373_fu_1110_p2 and_ln373_1_fu_1116_p2 phi_ln_fu_1148_p4 or_ln373_fu_1128_p2 xor_ln373_fu_1134_p2 sparsemux_7_2_1_1_0_U503 and_ln378_fu_1168_p2 or_ln378_fu_1174_p2 or_ln378_1_fu_1180_p2 xor_ln386_fu_1186_p2 and_ln386_fu_1192_p2 and_ln386_1_fu_1198_p2 or_ln386_fu_1204_p2 or_ln386_2_fu_1210_p2 icmp_ln386_fu_1224_p2 y_is_pos_fu_1230_p2 y_is_pinf_fu_1236_p2 y_is_ninf_fu_1242_p2 x_abs_greater_1_fu_1256_p2 icmp_ln421_fu_1262_p2 icmp_ln422_fu_1268_p2 icmp_ln422_1_fu_1274_p2 sub_ln422_fu_1280_p2 xor_ln421_fu_1298_p2 and_ln422_fu_1304_p2 and_ln422_1_fu_1310_p2 sparsemux_7_2_1_1_0_U504 r_sign_fu_1344_p2 and_ln431_fu_1350_p2 and_ln431_1_fu_1356_p2 and_ln431_2_fu_1362_p2 and_ln431_3_fu_1368_p2 or_ln431_fu_1374_p2 or_ln431_1_fu_1380_p2 or_ln431_2_fu_1386_p2 icmp_ln431_fu_1400_p2 and_ln438_fu_1406_p2 and_ln438_1_fu_1412_p2 and_ln438_2_fu_1418_p2 and_ln438_3_fu_1424_p2 or_ln438_fu_1430_p2 or_ln438_1_fu_1436_p2 or_ln438_3_fu_1442_p2 icmp_ln438_fu_1456_p2 b_exp_1_fu_1462_p2 b_frac_2_fu_518_p3 b_exp_2_fu_1468_p3 mul_9s_45ns_52_1_0_U497 mul_25ns_6ns_31_1_0_U501 eZ_fu_609_p3 mul_39ns_4ns_43_1_0_U502 mul_6ns_41ns_47_1_0_U495 mul_6ns_44ns_50_1_0_U496 add_ln142_fu_1492_p2 add_ln142_1_fu_1497_p2 mul_23ns_23ns_46_1_0_U499 sub_ln522_fu_906_p2 add_ln525_1_fu_1534_p2 e_frac_1_fu_1562_p2 e_frac_2_fu_1568_p3 mul_42s_25s_66_1_0_U500 sub_ln545_fu_1590_p2 select_ln545_fu_1600_p3 ashr_ln545_fu_1616_p2 shl_ln545_fu_1626_p2 m_fix_l_fu_1632_p3 shl_ln546_fu_1644_p2 ashr_ln546_fu_1650_p2 m_fix_back_fu_1656_p3 shl_ln552_fu_1668_p2 select_ln553_fu_1682_p3 shl_ln553_fu_1698_p2 ashr_ln553_fu_1704_p2 select_ln553_1_fu_1710_p3 select_ln553_2_fu_1718_p3 mac_muladd_13s_12ns_16s_25_4_0_U507 mac_muladd_13s_12ns_16s_25_4_0_U507 icmp_ln563_fu_1810_p2 add_ln563_1_fu_1816_p2 select_ln563_fu_1822_p3 r_exp_fu_1830_p3 mul_10s_36s_36_1_0_U498 sub_ln574_fu_1853_p2 add_ln160_fu_1932_p2 add_ln616_fu_1958_p2 mul_18ns_18ns_36_1_0_U505 add_ln616_1_fu_1990_p2 r_exp_1_fu_2004_p2 r_exp_2_fu_2009_p3 icmp_ln628_fu_1766_p2 and_ln628_fu_2016_p2 icmp_ln628_1_fu_2030_p2 or_ln628_fu_2036_p2 icmp_ln645_fu_2042_p2 out_sig_fu_2068_p3 out_exp_fu_2080_p2 xor_ln378_fu_2099_p2 and_ln386_2_fu_2104_p2 and_ln342_fu_2109_p2 or_ln386_3_fu_2114_p2 xor_ln386_1_fu_2118_p2 xor_ln342_fu_2124_p2 and_ln342_1_fu_2129_p2 xor_ln431_fu_2135_p2 and_ln431_4_fu_2140_p2 and_ln431_5_fu_2146_p2 xor_ln438_fu_2151_p2 and_ln438_4_fu_2156_p2 and_ln438_5_fu_2162_p2 and_ln628_1_fu_2167_p2 and_ln629_fu_2173_p2 xor_ln629_fu_2178_p2 and_ln629_1_fu_2183_p2 xor_ln628_fu_2189_p2 and_ln645_fu_2195_p2 and_ln645_1_fu_2201_p2 sparsemux_19_8_32_1_0_U506 pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array_U pow_reduce_anonymous_namespace_log0_lut_table_array_U pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array_U pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array_U pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array_U pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array_U pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array_U"
                 },
                 {
                   "ModuleName": "pow_generic_float_s",
-                  "InstanceName": "grp_pow_generic_float_s_fu_371",
+                  "InstanceName": "grp_pow_generic_float_s_fu_373",
                   "BindInstances": "b_exp_fu_950_p2 m_exp_fu_960_p2 y_is_0_fu_970_p2 icmp_ln340_fu_976_p2 icmp_ln340_1_fu_493_p2 x_is_1_fu_982_p2 xor_ln341_fu_987_p2 x_is_p1_fu_992_p2 x_is_n1_fu_998_p2 icmp_ln18_fu_1003_p2 icmp_ln18_1_fu_1009_p2 y_is_inf_fu_1015_p2 xor_ln18_fu_1021_p2 y_is_NaN_fu_1027_p2 icmp_ln18_2_fu_1033_p2 xor_ln18_1_fu_1038_p2 x_is_NaN_fu_1043_p2 x_is_0_fu_1049_p2 x_is_inf_fu_1054_p2 or_ln357_fu_1059_p2 xor_ln357_fu_1065_p2 x_is_neg_fu_1071_p2 icmp_ln372_fu_1076_p2 add_ln373_fu_1100_p2 lshr_ln373_fu_1110_p2 and_ln373_1_fu_1116_p2 phi_ln_fu_1148_p4 or_ln373_fu_1128_p2 xor_ln373_fu_1134_p2 sparsemux_7_2_1_1_0_U503 and_ln378_fu_1168_p2 or_ln378_fu_1174_p2 or_ln378_1_fu_1180_p2 xor_ln386_fu_1186_p2 and_ln386_fu_1192_p2 and_ln386_1_fu_1198_p2 or_ln386_fu_1204_p2 or_ln386_2_fu_1210_p2 icmp_ln386_fu_1224_p2 y_is_pos_fu_1230_p2 y_is_pinf_fu_1236_p2 y_is_ninf_fu_1242_p2 x_abs_greater_1_fu_1256_p2 icmp_ln421_fu_1262_p2 icmp_ln422_fu_1268_p2 icmp_ln422_1_fu_1274_p2 sub_ln422_fu_1280_p2 xor_ln421_fu_1298_p2 and_ln422_fu_1304_p2 and_ln422_1_fu_1310_p2 sparsemux_7_2_1_1_0_U504 r_sign_fu_1344_p2 and_ln431_fu_1350_p2 and_ln431_1_fu_1356_p2 and_ln431_2_fu_1362_p2 and_ln431_3_fu_1368_p2 or_ln431_fu_1374_p2 or_ln431_1_fu_1380_p2 or_ln431_2_fu_1386_p2 icmp_ln431_fu_1400_p2 and_ln438_fu_1406_p2 and_ln438_1_fu_1412_p2 and_ln438_2_fu_1418_p2 and_ln438_3_fu_1424_p2 or_ln438_fu_1430_p2 or_ln438_1_fu_1436_p2 or_ln438_3_fu_1442_p2 icmp_ln438_fu_1456_p2 b_exp_1_fu_1462_p2 b_frac_2_fu_518_p3 b_exp_2_fu_1468_p3 mul_9s_45ns_52_1_0_U497 mul_25ns_6ns_31_1_0_U501 eZ_fu_609_p3 mul_39ns_4ns_43_1_0_U502 mul_6ns_41ns_47_1_0_U495 mul_6ns_44ns_50_1_0_U496 add_ln142_fu_1492_p2 add_ln142_1_fu_1497_p2 mul_23ns_23ns_46_1_0_U499 sub_ln522_fu_906_p2 add_ln525_1_fu_1534_p2 e_frac_1_fu_1562_p2 e_frac_2_fu_1568_p3 mul_42s_25s_66_1_0_U500 sub_ln545_fu_1590_p2 select_ln545_fu_1600_p3 ashr_ln545_fu_1616_p2 shl_ln545_fu_1626_p2 m_fix_l_fu_1632_p3 shl_ln546_fu_1644_p2 ashr_ln546_fu_1650_p2 m_fix_back_fu_1656_p3 shl_ln552_fu_1668_p2 select_ln553_fu_1682_p3 shl_ln553_fu_1698_p2 ashr_ln553_fu_1704_p2 select_ln553_1_fu_1710_p3 select_ln553_2_fu_1718_p3 mac_muladd_13s_12ns_16s_25_4_0_U507 mac_muladd_13s_12ns_16s_25_4_0_U507 icmp_ln563_fu_1810_p2 add_ln563_1_fu_1816_p2 select_ln563_fu_1822_p3 r_exp_fu_1830_p3 mul_10s_36s_36_1_0_U498 sub_ln574_fu_1853_p2 add_ln160_fu_1932_p2 add_ln616_fu_1958_p2 mul_18ns_18ns_36_1_0_U505 add_ln616_1_fu_1990_p2 r_exp_1_fu_2004_p2 r_exp_2_fu_2009_p3 icmp_ln628_fu_1766_p2 and_ln628_fu_2016_p2 icmp_ln628_1_fu_2030_p2 or_ln628_fu_2036_p2 icmp_ln645_fu_2042_p2 out_sig_fu_2068_p3 out_exp_fu_2080_p2 xor_ln378_fu_2099_p2 and_ln386_2_fu_2104_p2 and_ln342_fu_2109_p2 or_ln386_3_fu_2114_p2 xor_ln386_1_fu_2118_p2 xor_ln342_fu_2124_p2 and_ln342_1_fu_2129_p2 xor_ln431_fu_2135_p2 and_ln431_4_fu_2140_p2 and_ln431_5_fu_2146_p2 xor_ln438_fu_2151_p2 and_ln438_4_fu_2156_p2 and_ln438_5_fu_2162_p2 and_ln628_1_fu_2167_p2 and_ln629_fu_2173_p2 xor_ln629_fu_2178_p2 and_ln629_1_fu_2183_p2 xor_ln628_fu_2189_p2 and_ln645_fu_2195_p2 and_ln645_1_fu_2201_p2 sparsemux_19_8_32_1_0_U506 pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array_U pow_reduce_anonymous_namespace_log0_lut_table_array_U pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array_U pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array_U pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array_U pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array_U pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array_U"
                 },
                 {
-                  "ModuleName": "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_28_1",
-                  "InstanceName": "grp_mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_28_1_fu_428",
+                  "ModuleName": "mdl_4_Pipeline_VITIS_LOOP_28_1",
+                  "InstanceName": "grp_mdl_4_Pipeline_VITIS_LOOP_28_1_fu_430",
                   "BindInstances": "icmp_ln28_fu_99_p2 icmp_ln30_fu_165_p2 icmp_ln30_1_fu_171_p2 or_ln30_fu_177_p2 icmp_ln30_2_fu_183_p2 icmp_ln30_3_fu_189_p2 or_ln30_1_fu_195_p2 and_ln30_fu_201_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U542 and_ln30_1_fu_207_p2 min_idx_4_fu_220_p3 add_ln28_fu_118_p2"
                 }
               ]
-            },
-            {
-              "ModuleName": "esprit_4_10_180_Block_entry_split_split_split_split_split_proc",
-              "InstanceName": "esprit_4_10_180_Block_entry_split_split_split_split_split_proc_U0"
             },
             {
               "ModuleName": "partition_least_squares_4_s",
@@ -1422,13 +1419,13 @@
               ]
             },
             {
-              "ModuleName": "esprit_Block_entry_split_split_split_split_split_split_split_split_split_split_s",
-              "InstanceName": "esprit_Block_entry_split_split_split_split_split_split_split_split_split_split_s_U0"
+              "ModuleName": "output_number_sources",
+              "InstanceName": "output_number_sources_U0"
             },
             {
               "ModuleName": "diagonal_loading_3_s",
               "InstanceName": "diagonal_loading_3_U0",
-              "BindInstances": "r_fu_118_p2 select_ln10_fu_124_p3 r_12_fu_132_p3 icmp_ln14_fu_159_p2 fadd_32ns_32ns_32_2_full_dsp_1_U590 select_ln14_fu_204_p3 c_fu_165_p2 add_ln10_fu_171_p2 icmp_ln11_fu_177_p2 icmp_ln10_fu_183_p2"
+              "BindInstances": "r_fu_118_p2 select_ln10_fu_124_p3 r_12_fu_132_p3 icmp_ln14_fu_159_p2 fadd_32ns_32ns_32_2_full_dsp_1_U589 select_ln14_fu_204_p3 c_fu_165_p2 add_ln10_fu_171_p2 icmp_ln11_fu_177_p2 icmp_ln10_fu_183_p2"
             },
             {
               "ModuleName": "least_squares_3_s",
@@ -1446,27 +1443,27 @@
                       "Instances": [{
                           "ModuleName": "qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s",
                           "InstanceName": "grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26",
-                          "BindInstances": "to_rot_fifo_U to_rot_1_fifo_U to_rot_2_fifo_U rotations_0_fifo_U rotations_1_fifo_U rotations_2_fifo_U rotations_3_fifo_U rotations_4_fifo_U q_i_re_U q_i_im_U r_i_re_U r_i_im_U icmp_ln739_fu_317_p2 add_ln739_fu_323_p2 empty_102_fu_342_p2 icmp_ln760_fu_367_p2 faddfsub_32ns_32ns_32_2_full_dsp_1_U684 faddfsub_32ns_32ns_32_2_full_dsp_1_U682 cmp60_fu_384_p2 faddfsub_32ns_32ns_32_2_full_dsp_1_U684 select_ln786_fu_407_p3 and_ln786_fu_413_p2 fmul_32ns_32ns_32_2_max_dsp_1_U688 sub_ln819_1_fu_562_p2 icmp_ln826_fu_580_p2 add_ln826_fu_586_p2 sub_ln833_fu_604_p2 CONFIG_BATCH_CNTS_U",
+                          "BindInstances": "to_rot_fifo_U to_rot_1_fifo_U to_rot_2_fifo_U rotations_0_fifo_U rotations_1_fifo_U rotations_2_fifo_U rotations_3_fifo_U rotations_4_fifo_U q_i_re_U q_i_im_U r_i_re_U r_i_im_U icmp_ln762_fu_317_p2 add_ln762_fu_323_p2 empty_102_fu_342_p2 icmp_ln783_fu_367_p2 faddfsub_32ns_32ns_32_2_full_dsp_1_U683 faddfsub_32ns_32ns_32_2_full_dsp_1_U681 cmp60_fu_384_p2 faddfsub_32ns_32ns_32_2_full_dsp_1_U683 select_ln809_fu_407_p3 and_ln809_fu_413_p2 fmul_32ns_32ns_32_2_max_dsp_1_U687 sub_ln842_1_fu_562_p2 icmp_ln849_fu_580_p2 add_ln849_fu_586_p2 sub_ln856_fu_604_p2 CONFIG_BATCH_CNTS_U",
                           "Instances": [
                             {
                               "ModuleName": "qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i",
                               "InstanceName": "grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_236",
-                              "BindInstances": "icmp_ln739_fu_177_p2 add_ln748_fu_187_p2 icmp_ln745_fu_199_p2 add_ln739_fu_205_p2"
+                              "BindInstances": "icmp_ln762_fu_177_p2 add_ln771_fu_187_p2 icmp_ln768_fu_199_p2 add_ln762_fu_205_p2"
                             },
                             {
                               "ModuleName": "qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations",
                               "InstanceName": "grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249",
-                              "BindInstances": "and_ln762_fu_707_p2 add_ln768_fu_722_p2 select_ln773_fu_733_p3 add_ln773_fu_749_p2 icmp_ln200_fu_934_p2 icmp_ln200_1_fu_940_p2 or_ln200_fu_946_p2 icmp_ln200_2_fu_952_p2 icmp_ln200_3_fu_958_p2 or_ln200_1_fu_964_p2 and_ln200_fu_970_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U615 and_ln200_2_fu_976_p2 grp_fu_611_p2 grp_fu_617_p2 grp_fu_622_p2 and_ln200_3_fu_982_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U616 and_ln200_4_fu_988_p2 grp_fu_637_p2 grp_fu_643_p2 grp_fu_648_p2 and_ln200_5_fu_994_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U617 and_ln200_6_fu_1000_p2 and_ln200_7_fu_1006_p2 and_ln200_1_fu_1012_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U618 and_ln205_fu_1018_p2 and_ln205_2_fu_1024_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U619 and_ln205_3_fu_1030_p2 and_ln205_4_fu_1036_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U620 and_ln205_5_fu_1042_p2 and_ln205_6_fu_1048_p2 and_ln205_1_fu_1054_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U621 and_ln210_4_fu_1060_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U622 and_ln210_5_fu_1066_p2 and_ln210_6_fu_1072_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U623 and_ln210_7_fu_1078_p2 and_ln210_8_fu_1084_p2 and_ln210_2_fu_1090_p2 d3_2_fu_1096_p3 largest_3_fu_1162_p6 v_5_fu_1112_p3 or_ln205_fu_1120_p2 v_6_fu_1126_p3 d3_3_fu_1134_p3 xor_ln200_fu_1142_p2 and_ln205_7_fu_1148_p2 sparsemux_7_2_32_1_1_U626 icmp_ln222_2_fu_1201_p2 icmp_ln222_3_fu_1207_p2 or_ln222_1_fu_1213_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U624 and_ln222_1_fu_1219_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U608 fdiv_32ns_32ns_32_5_no_dsp_1_U609 fdiv_32ns_32ns_32_5_no_dsp_1_U610 fsqrt_32ns_32ns_32_4_no_dsp_1_U625 or_ln371_fu_1225_p2 or_ln371_1_fu_1231_p2 or_ln371_2_fu_1237_p2 icmp_ln371_fu_1243_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U611 fdiv_32ns_32ns_32_5_no_dsp_1_U612 fdiv_32ns_32ns_32_5_no_dsp_1_U613 fdiv_32ns_32ns_32_5_no_dsp_1_U614 xor_ln345_fu_1387_p2 xor_ln345_4_fu_1422_p2 xor_ln260_fu_1457_p2 grp_fu_611_p2 grp_fu_617_p2 grp_fu_622_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U615 grp_fu_637_p2 grp_fu_643_p2 grp_fu_648_p2 and_ln210_1_fu_1257_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U616 and_ln210_3_fu_1263_p2 and_ln210_fu_1269_p2 d3_1_fu_1275_p3 largest_1_fu_1283_p3 icmp_ln222_fu_1310_p2 icmp_ln222_1_fu_1316_p2 or_ln222_fu_1322_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U617 and_ln222_fu_1328_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U608 fdiv_32ns_32ns_32_5_no_dsp_1_U609 fsqrt_32ns_32ns_32_4_no_dsp_1_U625 fcmp_32ns_32ns_1_1_no_dsp_1_U618 and_ln391_1_fu_1334_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U619 and_ln392_fu_1340_p2 and_ln391_fu_1346_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U611 fdiv_32ns_32ns_32_5_no_dsp_1_U612 xor_ln345_3_fu_1492_p2 void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_U void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_U void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_U"
+                              "BindInstances": "and_ln785_fu_707_p2 add_ln791_fu_722_p2 select_ln796_fu_733_p3 add_ln796_fu_749_p2 icmp_ln221_fu_934_p2 icmp_ln221_1_fu_940_p2 or_ln221_fu_946_p2 icmp_ln221_2_fu_952_p2 icmp_ln221_3_fu_958_p2 or_ln221_1_fu_964_p2 and_ln221_fu_970_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U614 and_ln221_2_fu_976_p2 grp_fu_611_p2 grp_fu_617_p2 grp_fu_622_p2 and_ln221_3_fu_982_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U615 and_ln221_4_fu_988_p2 grp_fu_637_p2 grp_fu_643_p2 grp_fu_648_p2 and_ln221_5_fu_994_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U616 and_ln221_6_fu_1000_p2 and_ln221_7_fu_1006_p2 and_ln221_1_fu_1012_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U617 and_ln226_fu_1018_p2 and_ln226_2_fu_1024_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U618 and_ln226_3_fu_1030_p2 and_ln226_4_fu_1036_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U619 and_ln226_5_fu_1042_p2 and_ln226_6_fu_1048_p2 and_ln226_1_fu_1054_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U620 and_ln231_4_fu_1060_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U621 and_ln231_5_fu_1066_p2 and_ln231_6_fu_1072_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U622 and_ln231_7_fu_1078_p2 and_ln231_8_fu_1084_p2 and_ln231_2_fu_1090_p2 d3_2_fu_1096_p3 largest_3_fu_1162_p6 v_5_fu_1112_p3 or_ln226_fu_1120_p2 v_6_fu_1126_p3 d3_3_fu_1134_p3 xor_ln221_fu_1142_p2 and_ln226_7_fu_1148_p2 sparsemux_7_2_32_1_1_U625 icmp_ln243_2_fu_1201_p2 icmp_ln243_3_fu_1207_p2 or_ln243_1_fu_1213_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U623 and_ln243_1_fu_1219_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U607 fdiv_32ns_32ns_32_5_no_dsp_1_U608 fdiv_32ns_32ns_32_5_no_dsp_1_U609 fsqrt_32ns_32ns_32_4_no_dsp_1_U624 or_ln394_fu_1225_p2 or_ln394_1_fu_1231_p2 or_ln394_2_fu_1237_p2 icmp_ln394_fu_1243_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U610 fdiv_32ns_32ns_32_5_no_dsp_1_U611 fdiv_32ns_32ns_32_5_no_dsp_1_U612 fdiv_32ns_32ns_32_5_no_dsp_1_U613 xor_ln345_fu_1387_p2 xor_ln345_4_fu_1422_p2 xor_ln260_fu_1457_p2 grp_fu_611_p2 grp_fu_617_p2 grp_fu_622_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U614 grp_fu_637_p2 grp_fu_643_p2 grp_fu_648_p2 and_ln231_1_fu_1257_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U615 and_ln231_3_fu_1263_p2 and_ln231_fu_1269_p2 d3_1_fu_1275_p3 largest_1_fu_1283_p3 icmp_ln243_fu_1310_p2 icmp_ln243_1_fu_1316_p2 or_ln243_fu_1322_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U616 and_ln243_fu_1328_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U607 fdiv_32ns_32ns_32_5_no_dsp_1_U608 fsqrt_32ns_32ns_32_4_no_dsp_1_U624 fcmp_32ns_32ns_1_1_no_dsp_1_U617 and_ln414_1_fu_1334_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U618 and_ln415_fu_1340_p2 and_ln414_fu_1346_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U610 fdiv_32ns_32ns_32_5_no_dsp_1_U611 xor_ln345_3_fu_1492_p2 void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_U void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_U void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_U"
                             },
                             {
                               "ModuleName": "qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q",
                               "InstanceName": "grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273",
-                              "BindInstances": "icmp_ln786_fu_454_p2 add_ln813_fu_464_p2 add_ln813_1_fu_478_p2 icmp_ln810_fu_496_p2 fmul_32ns_32ns_32_2_max_dsp_1_U654 fmul_32ns_32ns_32_2_max_dsp_1_U655 fmul_32ns_32ns_32_2_max_dsp_1_U656 fmul_32ns_32ns_32_2_max_dsp_1_U657 fadd_32ns_32ns_32_2_full_dsp_1_U647 fmul_32ns_32ns_32_2_max_dsp_1_U654 fmul_32ns_32ns_32_2_max_dsp_1_U655 fmul_32ns_32ns_32_2_max_dsp_1_U656 fmul_32ns_32ns_32_2_max_dsp_1_U657 fadd_32ns_32ns_32_2_full_dsp_1_U647 fadd_32ns_32ns_32_2_full_dsp_1_U647 fmul_32ns_32ns_32_2_max_dsp_1_U654 fmul_32ns_32ns_32_2_max_dsp_1_U655 fmul_32ns_32ns_32_2_max_dsp_1_U656 fmul_32ns_32ns_32_2_max_dsp_1_U657 faddfsub_32ns_32ns_32_2_full_dsp_1_U648 fadd_32ns_32ns_32_2_full_dsp_1_U649 faddfsub_32ns_32ns_32_2_full_dsp_1_U648 fadd_32ns_32ns_32_2_full_dsp_1_U649 fadd_32ns_32ns_32_2_full_dsp_1_U647 fmul_32ns_32ns_32_2_max_dsp_1_U654 fmul_32ns_32ns_32_2_max_dsp_1_U655 fmul_32ns_32ns_32_2_max_dsp_1_U656 fmul_32ns_32ns_32_2_max_dsp_1_U657 faddfsub_32ns_32ns_32_2_full_dsp_1_U648 fadd_32ns_32ns_32_2_full_dsp_1_U649 faddfsub_32ns_32ns_32_2_full_dsp_1_U648 fadd_32ns_32ns_32_2_full_dsp_1_U649 add_ln786_fu_502_p2"
+                              "BindInstances": "icmp_ln809_fu_454_p2 add_ln836_fu_464_p2 add_ln836_1_fu_478_p2 icmp_ln833_fu_496_p2 fmul_32ns_32ns_32_2_max_dsp_1_U653 fmul_32ns_32ns_32_2_max_dsp_1_U654 fmul_32ns_32ns_32_2_max_dsp_1_U655 fmul_32ns_32ns_32_2_max_dsp_1_U656 fadd_32ns_32ns_32_2_full_dsp_1_U646 fmul_32ns_32ns_32_2_max_dsp_1_U653 fmul_32ns_32ns_32_2_max_dsp_1_U654 fmul_32ns_32ns_32_2_max_dsp_1_U655 fmul_32ns_32ns_32_2_max_dsp_1_U656 fadd_32ns_32ns_32_2_full_dsp_1_U646 fadd_32ns_32ns_32_2_full_dsp_1_U646 fmul_32ns_32ns_32_2_max_dsp_1_U653 fmul_32ns_32ns_32_2_max_dsp_1_U654 fmul_32ns_32ns_32_2_max_dsp_1_U655 fmul_32ns_32ns_32_2_max_dsp_1_U656 faddfsub_32ns_32ns_32_2_full_dsp_1_U647 fadd_32ns_32ns_32_2_full_dsp_1_U648 faddfsub_32ns_32ns_32_2_full_dsp_1_U647 fadd_32ns_32ns_32_2_full_dsp_1_U648 fadd_32ns_32ns_32_2_full_dsp_1_U646 fmul_32ns_32ns_32_2_max_dsp_1_U653 fmul_32ns_32ns_32_2_max_dsp_1_U654 fmul_32ns_32ns_32_2_max_dsp_1_U655 fmul_32ns_32ns_32_2_max_dsp_1_U656 faddfsub_32ns_32ns_32_2_full_dsp_1_U647 fadd_32ns_32ns_32_2_full_dsp_1_U648 faddfsub_32ns_32ns_32_2_full_dsp_1_U647 fadd_32ns_32ns_32_2_full_dsp_1_U648 add_ln809_fu_502_p2"
                             },
                             {
                               "ModuleName": "qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop",
                               "InstanceName": "grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop_fu_295",
-                              "BindInstances": "icmp_ln830_fu_134_p2 add_ln830_fu_140_p2 add_ln833_fu_150_p2"
+                              "BindInstances": "icmp_ln853_fu_134_p2 add_ln853_fu_140_p2 add_ln856_fu_150_p2"
                             }
                           ]
                         }]
@@ -1489,12 +1486,12 @@
                             {
                               "ModuleName": "backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_di",
                               "InstanceName": "grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_di_fu_110",
-                              "BindInstances": "icmp_ln286_fu_95_p2 add_ln286_fu_101_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U708"
+                              "BindInstances": "icmp_ln286_fu_95_p2 add_ln286_fu_101_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U707"
                             },
                             {
                               "ModuleName": "backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s",
                               "InstanceName": "grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120",
-                              "BindInstances": "column_multiplier_im_U column_multiplier_re_U row_sum_im_U row_sum_re_U icmp_ln302_fu_370_p2 add_ln302_fu_376_p2 sub_ln319_fu_400_p2 add_ln319_fu_406_p2 add_ln328_fu_420_p2 icmp_ln307_fu_432_p2 icmp_ln310_fu_438_p2 fmul_32ns_32ns_32_2_max_dsp_1_U716 fmul_32ns_32ns_32_2_max_dsp_1_U717 fmul_32ns_32ns_32_2_max_dsp_1_U718 fmul_32ns_32ns_32_2_max_dsp_1_U719 fsub_32ns_32ns_32_2_full_dsp_1_U712 fadd_32ns_32ns_32_2_full_dsp_1_U713 fadd_32ns_32ns_32_2_full_dsp_1_U714 fadd_32ns_32ns_32_2_full_dsp_1_U715 subst_sum_fu_606_p3 xor_ln260_fu_461_p2 xor_ln261_fu_497_p2 fmul_32ns_32ns_32_2_max_dsp_1_U716 fmul_32ns_32ns_32_2_max_dsp_1_U717 fmul_32ns_32ns_32_2_max_dsp_1_U718 fmul_32ns_32ns_32_2_max_dsp_1_U719 fsub_32ns_32ns_32_2_full_dsp_1_U712 fadd_32ns_32ns_32_2_full_dsp_1_U713 select_column_multiplier_fu_543_p3"
+                              "BindInstances": "column_multiplier_im_U column_multiplier_re_U row_sum_im_U row_sum_re_U icmp_ln302_fu_370_p2 add_ln302_fu_376_p2 sub_ln319_fu_400_p2 add_ln319_fu_406_p2 add_ln328_fu_420_p2 icmp_ln307_fu_432_p2 icmp_ln310_fu_438_p2 fmul_32ns_32ns_32_2_max_dsp_1_U715 fmul_32ns_32ns_32_2_max_dsp_1_U716 fmul_32ns_32ns_32_2_max_dsp_1_U717 fmul_32ns_32ns_32_2_max_dsp_1_U718 fsub_32ns_32ns_32_2_full_dsp_1_U711 fadd_32ns_32ns_32_2_full_dsp_1_U712 fadd_32ns_32ns_32_2_full_dsp_1_U713 fadd_32ns_32ns_32_2_full_dsp_1_U714 subst_sum_fu_606_p3 xor_ln260_fu_461_p2 xor_ln261_fu_497_p2 fmul_32ns_32ns_32_2_max_dsp_1_U715 fmul_32ns_32ns_32_2_max_dsp_1_U716 fmul_32ns_32ns_32_2_max_dsp_1_U717 fmul_32ns_32ns_32_2_max_dsp_1_U718 fsub_32ns_32ns_32_2_full_dsp_1_U711 fadd_32ns_32ns_32_2_full_dsp_1_U712 select_column_multiplier_fu_543_p3"
                             }
                           ]
                         },
@@ -1523,7 +1520,7 @@
                         {
                           "ModuleName": "matrixMultiplyAlt2",
                           "InstanceName": "grp_matrixMultiplyAlt2_fu_70",
-                          "BindInstances": "sum_mult_re_U sum_mult_im_U icmp_ln364_fu_275_p2 add_ln364_1_fu_281_p2 add_ln364_fu_296_p2 icmp_ln366_fu_302_p2 select_ln364_fu_308_p3 xor_ln364_fu_316_p2 icmp_ln368_fu_322_p2 and_ln364_fu_328_p2 select_ln364_1_fu_334_p3 add_ln366_fu_342_p2 empty_fu_348_p2 c_mid2_fu_354_p3 select_ln366_fu_362_p3 empty_165_fu_400_p2 empty_166_fu_406_p2 add_ln383_fu_434_p2 fmul_32ns_32ns_32_2_max_dsp_1_U756 fmul_32ns_32ns_32_2_max_dsp_1_U757 fmul_32ns_32ns_32_2_max_dsp_1_U758 fmul_32ns_32ns_32_2_max_dsp_1_U759 fsub_32ns_32ns_32_2_full_dsp_1_U752 fadd_32ns_32ns_32_2_full_dsp_1_U753 fadd_32ns_32ns_32_2_full_dsp_1_U754 fadd_32ns_32ns_32_2_full_dsp_1_U755 fadd_32ns_32ns_32_2_full_dsp_1_U754 fadd_32ns_32ns_32_2_full_dsp_1_U755 add_ln368_fu_440_p2 add_ln366_1_fu_446_p2 select_ln366_1_fu_452_p3"
+                          "BindInstances": "sum_mult_re_U sum_mult_im_U icmp_ln364_fu_275_p2 add_ln364_1_fu_281_p2 add_ln364_fu_296_p2 icmp_ln366_fu_302_p2 select_ln364_fu_308_p3 xor_ln364_fu_316_p2 icmp_ln368_fu_322_p2 and_ln364_fu_328_p2 select_ln364_1_fu_334_p3 add_ln366_fu_342_p2 empty_fu_348_p2 c_mid2_fu_354_p3 select_ln366_fu_362_p3 empty_165_fu_400_p2 empty_166_fu_406_p2 add_ln383_fu_434_p2 fmul_32ns_32ns_32_2_max_dsp_1_U755 fmul_32ns_32ns_32_2_max_dsp_1_U756 fmul_32ns_32ns_32_2_max_dsp_1_U757 fmul_32ns_32ns_32_2_max_dsp_1_U758 fsub_32ns_32ns_32_2_full_dsp_1_U751 fadd_32ns_32ns_32_2_full_dsp_1_U752 fadd_32ns_32ns_32_2_full_dsp_1_U753 fadd_32ns_32ns_32_2_full_dsp_1_U754 fadd_32ns_32ns_32_2_full_dsp_1_U753 fadd_32ns_32ns_32_2_full_dsp_1_U754 add_ln368_fu_440_p2 add_ln366_1_fu_446_p2 select_ln366_1_fu_452_p3"
                         },
                         {
                           "ModuleName": "matrixMultiply_2_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6",
@@ -1552,7 +1549,7 @@
                     {
                       "ModuleName": "matrixMultiplyAddTree_2",
                       "InstanceName": "grp_matrixMultiplyAddTree_2_fu_114",
-                      "BindInstances": "icmp_ln432_fu_406_p2 add_ln432_1_fu_412_p2 add_ln432_fu_424_p2 icmp_ln434_fu_430_p2 select_ln432_fu_436_p3 select_ln432_1_fu_444_p3 fmul_32ns_32ns_32_2_max_dsp_1_U805 fmul_32ns_32ns_32_2_max_dsp_1_U806 fmul_32ns_32ns_32_2_max_dsp_1_U807 fmul_32ns_32ns_32_2_max_dsp_1_U808 fsub_32ns_32ns_32_2_full_dsp_1_U795 fadd_32ns_32ns_32_2_full_dsp_1_U796 fmul_32ns_32ns_32_2_max_dsp_1_U809 fmul_32ns_32ns_32_2_max_dsp_1_U810 fmul_32ns_32ns_32_2_max_dsp_1_U811 fmul_32ns_32ns_32_2_max_dsp_1_U812 fsub_32ns_32ns_32_2_full_dsp_1_U797 fadd_32ns_32ns_32_2_full_dsp_1_U798 fmul_32ns_32ns_32_2_max_dsp_1_U813 fmul_32ns_32ns_32_2_max_dsp_1_U814 fmul_32ns_32ns_32_2_max_dsp_1_U815 fmul_32ns_32ns_32_2_max_dsp_1_U816 fsub_32ns_32ns_32_2_full_dsp_1_U799 fadd_32ns_32ns_32_2_full_dsp_1_U800 fadd_32ns_32ns_32_2_full_dsp_1_U801 fadd_32ns_32ns_32_2_full_dsp_1_U802 fadd_32ns_32ns_32_2_full_dsp_1_U803 fadd_32ns_32ns_32_2_full_dsp_1_U804 add_ln434_fu_468_p2"
+                      "BindInstances": "icmp_ln432_fu_406_p2 add_ln432_1_fu_412_p2 add_ln432_fu_424_p2 icmp_ln434_fu_430_p2 select_ln432_fu_436_p3 select_ln432_1_fu_444_p3 fmul_32ns_32ns_32_2_max_dsp_1_U804 fmul_32ns_32ns_32_2_max_dsp_1_U805 fmul_32ns_32ns_32_2_max_dsp_1_U806 fmul_32ns_32ns_32_2_max_dsp_1_U807 fsub_32ns_32ns_32_2_full_dsp_1_U794 fadd_32ns_32ns_32_2_full_dsp_1_U795 fmul_32ns_32ns_32_2_max_dsp_1_U808 fmul_32ns_32ns_32_2_max_dsp_1_U809 fmul_32ns_32ns_32_2_max_dsp_1_U810 fmul_32ns_32ns_32_2_max_dsp_1_U811 fsub_32ns_32ns_32_2_full_dsp_1_U796 fadd_32ns_32ns_32_2_full_dsp_1_U797 fmul_32ns_32ns_32_2_max_dsp_1_U812 fmul_32ns_32ns_32_2_max_dsp_1_U813 fmul_32ns_32ns_32_2_max_dsp_1_U814 fmul_32ns_32ns_32_2_max_dsp_1_U815 fsub_32ns_32ns_32_2_full_dsp_1_U798 fadd_32ns_32ns_32_2_full_dsp_1_U799 fadd_32ns_32ns_32_2_full_dsp_1_U800 fadd_32ns_32ns_32_2_full_dsp_1_U801 fadd_32ns_32ns_32_2_full_dsp_1_U802 fadd_32ns_32ns_32_2_full_dsp_1_U803 add_ln434_fu_468_p2"
                     },
                     {
                       "ModuleName": "matrixMultiply_4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6",
@@ -1564,13 +1561,13 @@
               ]
             },
             {
-              "ModuleName": "qr_iteration_3_180_s",
-              "InstanceName": "qr_iteration_3_180_U0",
+              "ModuleName": "qr_iteration_3_100_s",
+              "InstanceName": "qr_iteration_3_100_U0",
               "BindInstances": "matrixTinStrm_fifo_U matrixToutStrm_fifo_U icmp_ln84_fu_114_p2 i_6_fu_120_p2",
               "Instances": [
                 {
-                  "ModuleName": "qr_iteration_3_180_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2",
-                  "InstanceName": "grp_qr_iteration_3_180_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72",
+                  "ModuleName": "qr_iteration_3_100_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2",
+                  "InstanceName": "grp_qr_iteration_3_100_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_72",
                   "BindInstances": "icmp_ln77_fu_62_p2 add_ln77_fu_68_p2"
                 },
                 {
@@ -1584,27 +1581,27 @@
                       "Instances": [{
                           "ModuleName": "qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s",
                           "InstanceName": "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26",
-                          "BindInstances": "to_rot_fifo_U to_rot_1_fifo_U to_rot_2_fifo_U rotations_0_fifo_U rotations_1_fifo_U rotations_2_fifo_U rotations_3_fifo_U rotations_4_fifo_U q_i_re_U q_i_im_U r_i_re_U r_i_im_U icmp_ln739_fu_318_p2 add_ln739_fu_324_p2 empty_133_fu_343_p2 icmp_ln760_fu_368_p2 faddfsub_32ns_32ns_32_2_full_dsp_1_U934 faddfsub_32ns_32ns_32_2_full_dsp_1_U932 cmp60_fu_385_p2 faddfsub_32ns_32ns_32_2_full_dsp_1_U934 select_ln786_fu_408_p3 and_ln786_fu_414_p2 fmul_32ns_32ns_32_2_max_dsp_1_U938 sub_ln819_2_fu_563_p2 icmp_ln826_fu_582_p2 add_ln826_fu_588_p2 sub_ln839_fu_606_p2 CONFIG_BATCH_CNTS_2_U",
+                          "BindInstances": "to_rot_fifo_U to_rot_1_fifo_U to_rot_2_fifo_U rotations_0_fifo_U rotations_1_fifo_U rotations_2_fifo_U rotations_3_fifo_U rotations_4_fifo_U q_i_re_U q_i_im_U r_i_re_U r_i_im_U icmp_ln762_fu_318_p2 add_ln762_fu_324_p2 empty_133_fu_343_p2 icmp_ln783_fu_368_p2 faddfsub_32ns_32ns_32_2_full_dsp_1_U933 faddfsub_32ns_32ns_32_2_full_dsp_1_U931 cmp60_fu_385_p2 faddfsub_32ns_32ns_32_2_full_dsp_1_U933 select_ln809_fu_408_p3 and_ln809_fu_414_p2 fmul_32ns_32ns_32_2_max_dsp_1_U937 sub_ln842_2_fu_563_p2 icmp_ln849_fu_582_p2 add_ln849_fu_588_p2 sub_ln862_fu_606_p2 CONFIG_BATCH_CNTS_2_U",
                           "Instances": [
                             {
                               "ModuleName": "qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1",
                               "InstanceName": "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236",
-                              "BindInstances": "icmp_ln739_fu_177_p2 add_ln748_fu_187_p2 icmp_ln745_fu_199_p2 add_ln739_fu_205_p2"
+                              "BindInstances": "icmp_ln762_fu_177_p2 add_ln771_fu_187_p2 icmp_ln768_fu_199_p2 add_ln762_fu_205_p2"
                             },
                             {
                               "ModuleName": "qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3",
                               "InstanceName": "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249",
-                              "BindInstances": "and_ln762_fu_707_p2 add_ln768_fu_722_p2 select_ln773_fu_733_p3 add_ln773_fu_749_p2 icmp_ln200_fu_934_p2 icmp_ln200_15_fu_940_p2 or_ln200_fu_946_p2 icmp_ln200_16_fu_952_p2 icmp_ln200_17_fu_958_p2 or_ln200_7_fu_964_p2 and_ln200_fu_970_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U867 and_ln200_14_fu_976_p2 grp_fu_611_p2 grp_fu_617_p2 grp_fu_622_p2 and_ln200_15_fu_982_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U868 and_ln200_16_fu_988_p2 grp_fu_637_p2 grp_fu_643_p2 grp_fu_648_p2 and_ln200_17_fu_994_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U869 and_ln200_18_fu_1000_p2 and_ln200_19_fu_1006_p2 and_ln200_3_fu_1012_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U870 and_ln205_fu_1018_p2 and_ln205_14_fu_1024_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U871 and_ln205_15_fu_1030_p2 and_ln205_16_fu_1036_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U872 and_ln205_17_fu_1042_p2 and_ln205_18_fu_1048_p2 and_ln205_3_fu_1054_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U873 and_ln210_18_fu_1060_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U874 and_ln210_19_fu_1066_p2 and_ln210_20_fu_1072_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U875 and_ln210_21_fu_1078_p2 and_ln210_22_fu_1084_p2 and_ln210_6_fu_1090_p2 d3_8_fu_1096_p3 largest_9_fu_1162_p6 v_17_fu_1112_p3 or_ln205_fu_1120_p2 v_18_fu_1126_p3 d3_9_fu_1134_p3 xor_ln200_fu_1142_p2 and_ln205_19_fu_1148_p2 sparsemux_7_2_32_1_1_U878 icmp_ln222_8_fu_1201_p2 icmp_ln222_9_fu_1207_p2 or_ln222_3_fu_1213_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U876 and_ln222_3_fu_1219_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U860 fdiv_32ns_32ns_32_5_no_dsp_1_U861 fdiv_32ns_32ns_32_5_no_dsp_1_U862 fsqrt_32ns_32ns_32_4_no_dsp_1_U877 or_ln371_fu_1225_p2 or_ln371_5_fu_1231_p2 or_ln371_6_fu_1237_p2 icmp_ln371_fu_1243_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U863 fdiv_32ns_32ns_32_5_no_dsp_1_U864 fdiv_32ns_32ns_32_5_no_dsp_1_U865 fdiv_32ns_32ns_32_5_no_dsp_1_U866 xor_ln345_9_fu_1387_p2 xor_ln345_10_fu_1422_p2 xor_ln260_fu_1457_p2 grp_fu_611_p2 grp_fu_617_p2 grp_fu_622_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U867 grp_fu_637_p2 grp_fu_643_p2 grp_fu_648_p2 and_ln210_16_fu_1257_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U868 and_ln210_17_fu_1263_p2 and_ln210_fu_1269_p2 d3_7_fu_1275_p3 largest_7_fu_1283_p3 icmp_ln222_fu_1310_p2 icmp_ln222_7_fu_1316_p2 or_ln222_fu_1322_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U869 and_ln222_fu_1328_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U860 fdiv_32ns_32ns_32_5_no_dsp_1_U861 fsqrt_32ns_32ns_32_4_no_dsp_1_U877 fcmp_32ns_32ns_1_1_no_dsp_1_U870 and_ln391_3_fu_1334_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U871 and_ln392_fu_1340_p2 and_ln391_fu_1346_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U863 fdiv_32ns_32ns_32_5_no_dsp_1_U864 xor_ln345_fu_1492_p2 void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2_U void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2_U void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2_U"
+                              "BindInstances": "and_ln785_fu_707_p2 add_ln791_fu_722_p2 select_ln796_fu_733_p3 add_ln796_fu_749_p2 icmp_ln221_fu_934_p2 icmp_ln221_15_fu_940_p2 or_ln221_fu_946_p2 icmp_ln221_16_fu_952_p2 icmp_ln221_17_fu_958_p2 or_ln221_7_fu_964_p2 and_ln221_fu_970_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U866 and_ln221_14_fu_976_p2 grp_fu_611_p2 grp_fu_617_p2 grp_fu_622_p2 and_ln221_15_fu_982_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U867 and_ln221_16_fu_988_p2 grp_fu_637_p2 grp_fu_643_p2 grp_fu_648_p2 and_ln221_17_fu_994_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U868 and_ln221_18_fu_1000_p2 and_ln221_19_fu_1006_p2 and_ln221_3_fu_1012_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U869 and_ln226_fu_1018_p2 and_ln226_14_fu_1024_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U870 and_ln226_15_fu_1030_p2 and_ln226_16_fu_1036_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U871 and_ln226_17_fu_1042_p2 and_ln226_18_fu_1048_p2 and_ln226_3_fu_1054_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U872 and_ln231_18_fu_1060_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U873 and_ln231_19_fu_1066_p2 and_ln231_20_fu_1072_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U874 and_ln231_21_fu_1078_p2 and_ln231_22_fu_1084_p2 and_ln231_6_fu_1090_p2 d3_8_fu_1096_p3 largest_9_fu_1162_p6 v_17_fu_1112_p3 or_ln226_fu_1120_p2 v_18_fu_1126_p3 d3_9_fu_1134_p3 xor_ln221_fu_1142_p2 and_ln226_19_fu_1148_p2 sparsemux_7_2_32_1_1_U877 icmp_ln243_8_fu_1201_p2 icmp_ln243_9_fu_1207_p2 or_ln243_3_fu_1213_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U875 and_ln243_3_fu_1219_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U859 fdiv_32ns_32ns_32_5_no_dsp_1_U860 fdiv_32ns_32ns_32_5_no_dsp_1_U861 fsqrt_32ns_32ns_32_4_no_dsp_1_U876 or_ln394_fu_1225_p2 or_ln394_5_fu_1231_p2 or_ln394_6_fu_1237_p2 icmp_ln394_fu_1243_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U862 fdiv_32ns_32ns_32_5_no_dsp_1_U863 fdiv_32ns_32ns_32_5_no_dsp_1_U864 fdiv_32ns_32ns_32_5_no_dsp_1_U865 xor_ln345_9_fu_1387_p2 xor_ln345_10_fu_1422_p2 xor_ln260_fu_1457_p2 grp_fu_611_p2 grp_fu_617_p2 grp_fu_622_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U866 grp_fu_637_p2 grp_fu_643_p2 grp_fu_648_p2 and_ln231_16_fu_1257_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U867 and_ln231_17_fu_1263_p2 and_ln231_fu_1269_p2 d3_7_fu_1275_p3 largest_7_fu_1283_p3 icmp_ln243_fu_1310_p2 icmp_ln243_7_fu_1316_p2 or_ln243_fu_1322_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U868 and_ln243_fu_1328_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U859 fdiv_32ns_32ns_32_5_no_dsp_1_U860 fsqrt_32ns_32ns_32_4_no_dsp_1_U876 fcmp_32ns_32ns_1_1_no_dsp_1_U869 and_ln414_3_fu_1334_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U870 and_ln415_fu_1340_p2 and_ln414_fu_1346_p2 fdiv_32ns_32ns_32_5_no_dsp_1_U862 fdiv_32ns_32ns_32_5_no_dsp_1_U863 xor_ln345_fu_1492_p2 void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2_U void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2_U void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2_U"
                             },
                             {
                               "ModuleName": "qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin",
                               "InstanceName": "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273",
-                              "BindInstances": "icmp_ln786_fu_454_p2 add_ln813_fu_464_p2 add_ln813_3_fu_478_p2 icmp_ln810_fu_496_p2 fmul_32ns_32ns_32_2_max_dsp_1_U903 fmul_32ns_32ns_32_2_max_dsp_1_U904 fmul_32ns_32ns_32_2_max_dsp_1_U905 fmul_32ns_32ns_32_2_max_dsp_1_U906 fadd_32ns_32ns_32_2_full_dsp_1_U896 fmul_32ns_32ns_32_2_max_dsp_1_U903 fmul_32ns_32ns_32_2_max_dsp_1_U904 fmul_32ns_32ns_32_2_max_dsp_1_U905 fmul_32ns_32ns_32_2_max_dsp_1_U906 fadd_32ns_32ns_32_2_full_dsp_1_U896 fadd_32ns_32ns_32_2_full_dsp_1_U896 fmul_32ns_32ns_32_2_max_dsp_1_U903 fmul_32ns_32ns_32_2_max_dsp_1_U904 fmul_32ns_32ns_32_2_max_dsp_1_U905 fmul_32ns_32ns_32_2_max_dsp_1_U906 faddfsub_32ns_32ns_32_2_full_dsp_1_U897 fadd_32ns_32ns_32_2_full_dsp_1_U898 faddfsub_32ns_32ns_32_2_full_dsp_1_U897 fadd_32ns_32ns_32_2_full_dsp_1_U898 fadd_32ns_32ns_32_2_full_dsp_1_U896 fmul_32ns_32ns_32_2_max_dsp_1_U903 fmul_32ns_32ns_32_2_max_dsp_1_U904 fmul_32ns_32ns_32_2_max_dsp_1_U905 fmul_32ns_32ns_32_2_max_dsp_1_U906 faddfsub_32ns_32ns_32_2_full_dsp_1_U897 fadd_32ns_32ns_32_2_full_dsp_1_U898 faddfsub_32ns_32ns_32_2_full_dsp_1_U897 fadd_32ns_32ns_32_2_full_dsp_1_U898 add_ln786_fu_502_p2"
+                              "BindInstances": "icmp_ln809_fu_454_p2 add_ln836_fu_464_p2 add_ln836_3_fu_478_p2 icmp_ln833_fu_496_p2 fmul_32ns_32ns_32_2_max_dsp_1_U902 fmul_32ns_32ns_32_2_max_dsp_1_U903 fmul_32ns_32ns_32_2_max_dsp_1_U904 fmul_32ns_32ns_32_2_max_dsp_1_U905 fadd_32ns_32ns_32_2_full_dsp_1_U895 fmul_32ns_32ns_32_2_max_dsp_1_U902 fmul_32ns_32ns_32_2_max_dsp_1_U903 fmul_32ns_32ns_32_2_max_dsp_1_U904 fmul_32ns_32ns_32_2_max_dsp_1_U905 fadd_32ns_32ns_32_2_full_dsp_1_U895 fadd_32ns_32ns_32_2_full_dsp_1_U895 fmul_32ns_32ns_32_2_max_dsp_1_U902 fmul_32ns_32ns_32_2_max_dsp_1_U903 fmul_32ns_32ns_32_2_max_dsp_1_U904 fmul_32ns_32ns_32_2_max_dsp_1_U905 faddfsub_32ns_32ns_32_2_full_dsp_1_U896 fadd_32ns_32ns_32_2_full_dsp_1_U897 faddfsub_32ns_32ns_32_2_full_dsp_1_U896 fadd_32ns_32ns_32_2_full_dsp_1_U897 fadd_32ns_32ns_32_2_full_dsp_1_U895 fmul_32ns_32ns_32_2_max_dsp_1_U902 fmul_32ns_32ns_32_2_max_dsp_1_U903 fmul_32ns_32ns_32_2_max_dsp_1_U904 fmul_32ns_32ns_32_2_max_dsp_1_U905 faddfsub_32ns_32ns_32_2_full_dsp_1_U896 fadd_32ns_32ns_32_2_full_dsp_1_U897 faddfsub_32ns_32ns_32_2_full_dsp_1_U896 fadd_32ns_32ns_32_2_full_dsp_1_U897 add_ln809_fu_502_p2"
                             },
                             {
                               "ModuleName": "qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2",
                               "InstanceName": "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295",
-                              "BindInstances": "icmp_ln830_fu_158_p2 add_ln830_fu_164_p2 add_ln839_fu_200_p2 xor_ln345_fu_229_p2"
+                              "BindInstances": "icmp_ln853_fu_158_p2 add_ln853_fu_164_p2 add_ln862_fu_200_p2 xor_ln345_fu_229_p2"
                             }
                           ]
                         }]
@@ -1627,7 +1624,7 @@
                         {
                           "ModuleName": "matrixMultiplyAddTree_1",
                           "InstanceName": "grp_matrixMultiplyAddTree_1_fu_114",
-                          "BindInstances": "icmp_ln432_fu_406_p2 add_ln432_2_fu_412_p2 add_ln432_fu_424_p2 icmp_ln434_fu_430_p2 select_ln432_fu_436_p3 select_ln432_2_fu_444_p3 fmul_32ns_32ns_32_2_max_dsp_1_U978 fmul_32ns_32ns_32_2_max_dsp_1_U979 fmul_32ns_32ns_32_2_max_dsp_1_U980 fmul_32ns_32ns_32_2_max_dsp_1_U981 fsub_32ns_32ns_32_2_full_dsp_1_U968 fadd_32ns_32ns_32_2_full_dsp_1_U969 fmul_32ns_32ns_32_2_max_dsp_1_U982 fmul_32ns_32ns_32_2_max_dsp_1_U983 fmul_32ns_32ns_32_2_max_dsp_1_U984 fmul_32ns_32ns_32_2_max_dsp_1_U985 fsub_32ns_32ns_32_2_full_dsp_1_U970 fadd_32ns_32ns_32_2_full_dsp_1_U971 fmul_32ns_32ns_32_2_max_dsp_1_U986 fmul_32ns_32ns_32_2_max_dsp_1_U987 fmul_32ns_32ns_32_2_max_dsp_1_U988 fmul_32ns_32ns_32_2_max_dsp_1_U989 fsub_32ns_32ns_32_2_full_dsp_1_U972 fadd_32ns_32ns_32_2_full_dsp_1_U973 fadd_32ns_32ns_32_2_full_dsp_1_U974 fadd_32ns_32ns_32_2_full_dsp_1_U975 fadd_32ns_32ns_32_2_full_dsp_1_U976 fadd_32ns_32ns_32_2_full_dsp_1_U977 add_ln434_fu_468_p2"
+                          "BindInstances": "icmp_ln432_fu_406_p2 add_ln432_2_fu_412_p2 add_ln432_fu_424_p2 icmp_ln434_fu_430_p2 select_ln432_fu_436_p3 select_ln432_2_fu_444_p3 fmul_32ns_32ns_32_2_max_dsp_1_U977 fmul_32ns_32ns_32_2_max_dsp_1_U978 fmul_32ns_32ns_32_2_max_dsp_1_U979 fmul_32ns_32ns_32_2_max_dsp_1_U980 fsub_32ns_32ns_32_2_full_dsp_1_U967 fadd_32ns_32ns_32_2_full_dsp_1_U968 fmul_32ns_32ns_32_2_max_dsp_1_U981 fmul_32ns_32ns_32_2_max_dsp_1_U982 fmul_32ns_32ns_32_2_max_dsp_1_U983 fmul_32ns_32ns_32_2_max_dsp_1_U984 fsub_32ns_32ns_32_2_full_dsp_1_U969 fadd_32ns_32ns_32_2_full_dsp_1_U970 fmul_32ns_32ns_32_2_max_dsp_1_U985 fmul_32ns_32ns_32_2_max_dsp_1_U986 fmul_32ns_32ns_32_2_max_dsp_1_U987 fmul_32ns_32ns_32_2_max_dsp_1_U988 fsub_32ns_32ns_32_2_full_dsp_1_U971 fadd_32ns_32ns_32_2_full_dsp_1_U972 fadd_32ns_32ns_32_2_full_dsp_1_U973 fadd_32ns_32ns_32_2_full_dsp_1_U974 fadd_32ns_32ns_32_2_full_dsp_1_U975 fadd_32ns_32ns_32_2_full_dsp_1_U976 add_ln434_fu_468_p2"
                         },
                         {
                           "ModuleName": "matrixMultiply_3_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6",
@@ -1639,13 +1636,13 @@
                   ]
                 },
                 {
-                  "ModuleName": "qr_iteration_3_180_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6",
-                  "InstanceName": "grp_qr_iteration_3_180_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93",
+                  "ModuleName": "qr_iteration_3_100_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6",
+                  "InstanceName": "grp_qr_iteration_3_100_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_93",
                   "BindInstances": "icmp_ln95_fu_86_p2 add_ln95_fu_92_p2 r_10_fu_104_p2 icmp_ln96_fu_110_p2 select_ln95_fu_116_p3 select_ln95_1_fu_124_p3 icmp_ln99_fu_132_p2 c_9_fu_138_p2"
                 },
                 {
-                  "ModuleName": "qr_iteration_3_180_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4",
-                  "InstanceName": "grp_qr_iteration_3_180_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100",
+                  "ModuleName": "qr_iteration_3_100_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4",
+                  "InstanceName": "grp_qr_iteration_3_100_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_100",
                   "BindInstances": "icmp_ln87_fu_62_p2 add_ln87_fu_68_p2"
                 }
               ]
@@ -1653,7 +1650,7 @@
             {
               "ModuleName": "clip_to_zero_3_s",
               "InstanceName": "clip_to_zero_3_U0",
-              "BindInstances": "icmp_ln75_fu_150_p2 icmp_ln75_1_fu_156_p2 or_ln75_fu_162_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U1024 and_ln75_fu_168_p2 icmp_ln78_fu_217_p2 icmp_ln78_1_fu_223_p2 or_ln78_fu_229_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U1025 and_ln78_fu_235_p2 select_ln81_fu_241_p3 select_ln81_1_fu_249_p3 r_fu_266_p2 icmp_ln72_fu_272_p2"
+              "BindInstances": "icmp_ln75_fu_150_p2 icmp_ln75_1_fu_156_p2 or_ln75_fu_162_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U1023 and_ln75_fu_168_p2 icmp_ln78_fu_217_p2 icmp_ln78_1_fu_223_p2 or_ln78_fu_229_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U1024 and_ln78_fu_235_p2 select_ln81_fu_241_p3 select_ln81_1_fu_249_p3 r_fu_266_p2 icmp_ln72_fu_272_p2"
             },
             {
               "ModuleName": "entry_proc",
@@ -1662,7 +1659,7 @@
             {
               "ModuleName": "retrieve_doas_3_s",
               "InstanceName": "retrieve_doas_3_U0",
-              "BindInstances": "Phasors_re_U Phasors_im_U DoAs_U fmul_32ns_32ns_32_2_max_dsp_1_U1050 fdiv_32ns_32ns_32_5_no_dsp_1_U1052 fmul_32ns_32ns_32_2_max_dsp_1_U1050 fdiv_32ns_32ns_32_5_no_dsp_1_U1052 fmul_32ns_32ns_32_2_max_dsp_1_U1050 fdiv_32ns_32ns_32_5_no_dsp_1_U1053 fmul_32ns_32ns_32_2_max_dsp_1_U1051 fdiv_32ns_32ns_32_5_no_dsp_1_U1052 fmul_32ns_32ns_32_2_max_dsp_1_U1050",
+              "BindInstances": "Phasors_re_U Phasors_im_U DoAs_U fmul_32ns_32ns_32_2_max_dsp_1_U1049 fdiv_32ns_32ns_32_5_no_dsp_1_U1051 fmul_32ns_32ns_32_2_max_dsp_1_U1049 fdiv_32ns_32ns_32_5_no_dsp_1_U1051 fmul_32ns_32ns_32_2_max_dsp_1_U1049 fdiv_32ns_32ns_32_5_no_dsp_1_U1052 fmul_32ns_32ns_32_2_max_dsp_1_U1050 fdiv_32ns_32ns_32_5_no_dsp_1_U1051 fmul_32ns_32ns_32_2_max_dsp_1_U1049",
               "Instances": [
                 {
                   "ModuleName": "retrieve_doas_3_Pipeline_VITIS_LOOP_18_1",
@@ -1672,11 +1669,11 @@
                 {
                   "ModuleName": "atan2_cordic_float_s",
                   "InstanceName": "grp_atan2_cordic_float_s_fu_193",
-                  "BindInstances": "icmp_ln18_fu_231_p2 icmp_ln18_3_fu_237_p2 xor_ln18_fu_243_p2 and_ln18_fu_249_p2 icmp_ln18_4_fu_255_p2 icmp_ln18_5_fu_261_p2 xor_ln18_2_fu_267_p2 and_ln18_1_fu_273_p2 icmp_ln733_fu_279_p2 and_ln733_fu_285_p2 icmp_ln737_fu_291_p2 and_ln737_fu_297_p2 and_ln18_2_fu_311_p2 and_ln18_3_fu_317_p2 icmp_ln715_fu_357_p2 icmp_ln717_fu_363_p2 or_ln717_fu_369_p2 icmp_ln717_1_fu_375_p2 or_ln717_1_fu_381_p2 and_ln717_fu_387_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U1039 and_ln717_1_fu_393_p2 fsub_32ns_32ns_32_2_full_dsp_1_U1038 fsub_32ns_32ns_32_2_full_dsp_1_U1038 xor_ln793_fu_411_p2 xor_ln797_fu_446_p2 select_ln780_fu_469_p3",
+                  "BindInstances": "icmp_ln18_fu_231_p2 icmp_ln18_3_fu_237_p2 xor_ln18_fu_243_p2 and_ln18_fu_249_p2 icmp_ln18_4_fu_255_p2 icmp_ln18_5_fu_261_p2 xor_ln18_2_fu_267_p2 and_ln18_1_fu_273_p2 icmp_ln733_fu_279_p2 and_ln733_fu_285_p2 icmp_ln737_fu_291_p2 and_ln737_fu_297_p2 and_ln18_2_fu_311_p2 and_ln18_3_fu_317_p2 icmp_ln715_fu_357_p2 icmp_ln717_fu_363_p2 or_ln717_fu_369_p2 icmp_ln717_1_fu_375_p2 or_ln717_1_fu_381_p2 and_ln717_fu_387_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U1038 and_ln717_1_fu_393_p2 fsub_32ns_32ns_32_2_full_dsp_1_U1037 fsub_32ns_32ns_32_2_full_dsp_1_U1037 xor_ln793_fu_411_p2 xor_ln797_fu_446_p2 select_ln780_fu_469_p3",
                   "Instances": [{
                       "ModuleName": "atan2_generic_float_s",
                       "InstanceName": "grp_atan2_generic_float_s_fu_158",
-                      "BindInstances": "add_ln655_fu_168_p2 icmp_ln655_fu_178_p2 icmp_ln662_fu_184_p2 d_exp_fu_190_p2 sub_ln695_fu_241_p2 select_ln695_fu_247_p3 shl_ln695_fu_259_p2 lshr_ln695_fu_265_p2 y_3_fu_271_p3 icmp_ln702_fu_283_p2 sub_ln702_fu_297_p2 select_ln702_fu_303_p3 tmp_53_fu_333_p3 sub_ln702_1_fu_349_p2 add_ln702_fu_355_p2 icmp_ln702_1_fu_371_p2 sub_ln702_4_fu_381_p2 lshr_ln702_2_fu_391_p2 and_ln702_fu_397_p2 icmp_ln702_2_fu_403_p2 phi_ln702_fu_409_p2 xor_ln702_fu_423_p2 phi_ln702_1_fu_437_p2 or_ln702_fu_443_p2 icmp_ln702_3_fu_457_p2 add_ln702_1_fu_463_p2 lshr_ln702_fu_473_p2 sub_ln702_2_fu_479_p2 shl_ln702_fu_489_p2 cond49_i_i_in_fu_495_p3 add_ln702_2_fu_511_p2 select_ln702_1_fu_539_p3 fdiv_32ns_32ns_32_5_no_dsp_1_U1035",
+                      "BindInstances": "add_ln655_fu_168_p2 icmp_ln655_fu_178_p2 icmp_ln662_fu_184_p2 d_exp_fu_190_p2 sub_ln695_fu_241_p2 select_ln695_fu_247_p3 shl_ln695_fu_259_p2 lshr_ln695_fu_265_p2 y_3_fu_271_p3 icmp_ln702_fu_283_p2 sub_ln702_fu_297_p2 select_ln702_fu_303_p3 tmp_53_fu_333_p3 sub_ln702_1_fu_349_p2 add_ln702_fu_355_p2 icmp_ln702_1_fu_371_p2 sub_ln702_4_fu_381_p2 lshr_ln702_2_fu_391_p2 and_ln702_fu_397_p2 icmp_ln702_2_fu_403_p2 phi_ln702_fu_409_p2 xor_ln702_fu_423_p2 phi_ln702_1_fu_437_p2 or_ln702_fu_443_p2 icmp_ln702_3_fu_457_p2 add_ln702_1_fu_463_p2 lshr_ln702_fu_473_p2 sub_ln702_2_fu_479_p2 shl_ln702_fu_489_p2 cond49_i_i_in_fu_495_p3 add_ln702_2_fu_511_p2 select_ln702_1_fu_539_p3 fdiv_32ns_32ns_32_5_no_dsp_1_U1034",
                       "Instances": [{
                           "ModuleName": "atan2_generic_float_Pipeline_1",
                           "InstanceName": "grp_atan2_generic_float_Pipeline_1_fu_120",
@@ -1687,11 +1684,11 @@
                 {
                   "ModuleName": "atan2_cordic_float_s",
                   "InstanceName": "grp_atan2_cordic_float_s_fu_203",
-                  "BindInstances": "icmp_ln18_fu_231_p2 icmp_ln18_3_fu_237_p2 xor_ln18_fu_243_p2 and_ln18_fu_249_p2 icmp_ln18_4_fu_255_p2 icmp_ln18_5_fu_261_p2 xor_ln18_2_fu_267_p2 and_ln18_1_fu_273_p2 icmp_ln733_fu_279_p2 and_ln733_fu_285_p2 icmp_ln737_fu_291_p2 and_ln737_fu_297_p2 and_ln18_2_fu_311_p2 and_ln18_3_fu_317_p2 icmp_ln715_fu_357_p2 icmp_ln717_fu_363_p2 or_ln717_fu_369_p2 icmp_ln717_1_fu_375_p2 or_ln717_1_fu_381_p2 and_ln717_fu_387_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U1039 and_ln717_1_fu_393_p2 fsub_32ns_32ns_32_2_full_dsp_1_U1038 fsub_32ns_32ns_32_2_full_dsp_1_U1038 xor_ln793_fu_411_p2 xor_ln797_fu_446_p2 select_ln780_fu_469_p3",
+                  "BindInstances": "icmp_ln18_fu_231_p2 icmp_ln18_3_fu_237_p2 xor_ln18_fu_243_p2 and_ln18_fu_249_p2 icmp_ln18_4_fu_255_p2 icmp_ln18_5_fu_261_p2 xor_ln18_2_fu_267_p2 and_ln18_1_fu_273_p2 icmp_ln733_fu_279_p2 and_ln733_fu_285_p2 icmp_ln737_fu_291_p2 and_ln737_fu_297_p2 and_ln18_2_fu_311_p2 and_ln18_3_fu_317_p2 icmp_ln715_fu_357_p2 icmp_ln717_fu_363_p2 or_ln717_fu_369_p2 icmp_ln717_1_fu_375_p2 or_ln717_1_fu_381_p2 and_ln717_fu_387_p2 fcmp_32ns_32ns_1_1_no_dsp_1_U1038 and_ln717_1_fu_393_p2 fsub_32ns_32ns_32_2_full_dsp_1_U1037 fsub_32ns_32ns_32_2_full_dsp_1_U1037 xor_ln793_fu_411_p2 xor_ln797_fu_446_p2 select_ln780_fu_469_p3",
                   "Instances": [{
                       "ModuleName": "atan2_generic_float_s",
                       "InstanceName": "grp_atan2_generic_float_s_fu_158",
-                      "BindInstances": "add_ln655_fu_168_p2 icmp_ln655_fu_178_p2 icmp_ln662_fu_184_p2 d_exp_fu_190_p2 sub_ln695_fu_241_p2 select_ln695_fu_247_p3 shl_ln695_fu_259_p2 lshr_ln695_fu_265_p2 y_3_fu_271_p3 icmp_ln702_fu_283_p2 sub_ln702_fu_297_p2 select_ln702_fu_303_p3 tmp_53_fu_333_p3 sub_ln702_1_fu_349_p2 add_ln702_fu_355_p2 icmp_ln702_1_fu_371_p2 sub_ln702_4_fu_381_p2 lshr_ln702_2_fu_391_p2 and_ln702_fu_397_p2 icmp_ln702_2_fu_403_p2 phi_ln702_fu_409_p2 xor_ln702_fu_423_p2 phi_ln702_1_fu_437_p2 or_ln702_fu_443_p2 icmp_ln702_3_fu_457_p2 add_ln702_1_fu_463_p2 lshr_ln702_fu_473_p2 sub_ln702_2_fu_479_p2 shl_ln702_fu_489_p2 cond49_i_i_in_fu_495_p3 add_ln702_2_fu_511_p2 select_ln702_1_fu_539_p3 fdiv_32ns_32ns_32_5_no_dsp_1_U1035",
+                      "BindInstances": "add_ln655_fu_168_p2 icmp_ln655_fu_178_p2 icmp_ln662_fu_184_p2 d_exp_fu_190_p2 sub_ln695_fu_241_p2 select_ln695_fu_247_p3 shl_ln695_fu_259_p2 lshr_ln695_fu_265_p2 y_3_fu_271_p3 icmp_ln702_fu_283_p2 sub_ln702_fu_297_p2 select_ln702_fu_303_p3 tmp_53_fu_333_p3 sub_ln702_1_fu_349_p2 add_ln702_fu_355_p2 icmp_ln702_1_fu_371_p2 sub_ln702_4_fu_381_p2 lshr_ln702_2_fu_391_p2 and_ln702_fu_397_p2 icmp_ln702_2_fu_403_p2 phi_ln702_fu_409_p2 xor_ln702_fu_423_p2 phi_ln702_1_fu_437_p2 or_ln702_fu_443_p2 icmp_ln702_3_fu_457_p2 add_ln702_1_fu_463_p2 lshr_ln702_fu_473_p2 sub_ln702_2_fu_479_p2 shl_ln702_fu_489_p2 cond49_i_i_in_fu_495_p3 add_ln702_2_fu_511_p2 select_ln702_1_fu_539_p3 fdiv_32ns_32ns_32_5_no_dsp_1_U1034",
                       "Instances": [{
                           "ModuleName": "atan2_generic_float_Pipeline_1",
                           "InstanceName": "grp_atan2_generic_float_Pipeline_1_fu_120",
@@ -1702,7 +1699,7 @@
                 {
                   "ModuleName": "generic_asin_float_s",
                   "InstanceName": "grp_generic_asin_float_s_fu_215",
-                  "BindInstances": "xor_ln67_fu_206_p2 pf_fu_177_p0 icmp_ln80_fu_237_p2 icmp_ln83_fu_243_p2 fpext_32ns_64_1_no_dsp_1_U1044 add_ln99_fu_287_p2 sub_ln99_fu_309_p2 select_ln99_fu_315_p3 icmp_ln99_fu_323_p2 sub_ln99_1_fu_333_p2 select_ln99_1_fu_347_p3 icmp_ln99_1_fu_355_p2 icmp_ln99_2_fu_365_p2 icmp_ln99_3_fu_371_p2 shl_ln99_fu_381_p2 t_ph_fu_477_p8 ashr_ln99_fu_399_p2 t_ph_fu_477_p10 xor_ln99_fu_417_p2 and_ln99_fu_423_p2 or_ln99_fu_429_p2 xor_ln99_1_fu_435_p2 and_ln99_1_fu_441_p2 and_ln99_2_fu_447_p2 or_ln99_1_fu_453_p2 xor_ln99_2_fu_459_p2 sparsemux_11_4_55_1_1_U1045 icmp_ln102_fu_515_p2 sub_ln102_fu_529_p2 select_ln102_fu_535_p3 tmp_63_fu_565_p3 sub_ln102_1_fu_581_p2 add_ln102_fu_587_p2 icmp_ln102_1_fu_603_p2 sub_ln102_4_fu_613_p2 lshr_ln102_2_fu_623_p2 and_ln102_fu_629_p2 icmp_ln102_2_fu_635_p2 phi_ln102_fu_641_p2 xor_ln102_fu_655_p2 phi_ln102_1_fu_669_p2 or_ln102_fu_675_p2 icmp_ln102_3_fu_689_p2 add_ln102_1_fu_695_p2 lshr_ln102_fu_705_p2 sub_ln102_2_fu_711_p2 shl_ln102_fu_721_p2 cond49_i_i_in_fu_727_p3 add_ln102_2_fu_743_p2 select_ln102_1_fu_771_p3 icmp_ln84_fu_506_p2 select_ln84_fu_861_p3 xor_ln108_fu_832_p2 out_1_fu_854_p3",
+                  "BindInstances": "xor_ln67_fu_206_p2 pf_fu_177_p0 icmp_ln80_fu_237_p2 icmp_ln83_fu_243_p2 fpext_32ns_64_1_no_dsp_1_U1043 add_ln99_fu_287_p2 sub_ln99_fu_309_p2 select_ln99_fu_315_p3 icmp_ln99_fu_323_p2 sub_ln99_1_fu_333_p2 select_ln99_1_fu_347_p3 icmp_ln99_1_fu_355_p2 icmp_ln99_2_fu_365_p2 icmp_ln99_3_fu_371_p2 shl_ln99_fu_381_p2 t_ph_fu_477_p8 ashr_ln99_fu_399_p2 t_ph_fu_477_p10 xor_ln99_fu_417_p2 and_ln99_fu_423_p2 or_ln99_fu_429_p2 xor_ln99_1_fu_435_p2 and_ln99_1_fu_441_p2 and_ln99_2_fu_447_p2 or_ln99_1_fu_453_p2 xor_ln99_2_fu_459_p2 sparsemux_11_4_55_1_1_U1044 icmp_ln102_fu_515_p2 sub_ln102_fu_529_p2 select_ln102_fu_535_p3 tmp_63_fu_565_p3 sub_ln102_1_fu_581_p2 add_ln102_fu_587_p2 icmp_ln102_1_fu_603_p2 sub_ln102_4_fu_613_p2 lshr_ln102_2_fu_623_p2 and_ln102_fu_629_p2 icmp_ln102_2_fu_635_p2 phi_ln102_fu_641_p2 xor_ln102_fu_655_p2 phi_ln102_1_fu_669_p2 or_ln102_fu_675_p2 icmp_ln102_3_fu_689_p2 add_ln102_1_fu_695_p2 lshr_ln102_fu_705_p2 sub_ln102_2_fu_711_p2 shl_ln102_fu_721_p2 cond49_i_i_in_fu_727_p3 add_ln102_2_fu_743_p2 select_ln102_1_fu_771_p3 icmp_ln84_fu_506_p2 select_ln84_fu_861_p3 xor_ln108_fu_832_p2 out_1_fu_854_p3",
                   "Instances": [{
                       "ModuleName": "generic_asin_float_Pipeline_1",
                       "InstanceName": "grp_generic_asin_float_Pipeline_1_fu_169",
@@ -1712,7 +1709,7 @@
                 {
                   "ModuleName": "generic_asin_float_s",
                   "InstanceName": "grp_generic_asin_float_s_fu_222",
-                  "BindInstances": "xor_ln67_fu_206_p2 pf_fu_177_p0 icmp_ln80_fu_237_p2 icmp_ln83_fu_243_p2 fpext_32ns_64_1_no_dsp_1_U1044 add_ln99_fu_287_p2 sub_ln99_fu_309_p2 select_ln99_fu_315_p3 icmp_ln99_fu_323_p2 sub_ln99_1_fu_333_p2 select_ln99_1_fu_347_p3 icmp_ln99_1_fu_355_p2 icmp_ln99_2_fu_365_p2 icmp_ln99_3_fu_371_p2 shl_ln99_fu_381_p2 t_ph_fu_477_p8 ashr_ln99_fu_399_p2 t_ph_fu_477_p10 xor_ln99_fu_417_p2 and_ln99_fu_423_p2 or_ln99_fu_429_p2 xor_ln99_1_fu_435_p2 and_ln99_1_fu_441_p2 and_ln99_2_fu_447_p2 or_ln99_1_fu_453_p2 xor_ln99_2_fu_459_p2 sparsemux_11_4_55_1_1_U1045 icmp_ln102_fu_515_p2 sub_ln102_fu_529_p2 select_ln102_fu_535_p3 tmp_63_fu_565_p3 sub_ln102_1_fu_581_p2 add_ln102_fu_587_p2 icmp_ln102_1_fu_603_p2 sub_ln102_4_fu_613_p2 lshr_ln102_2_fu_623_p2 and_ln102_fu_629_p2 icmp_ln102_2_fu_635_p2 phi_ln102_fu_641_p2 xor_ln102_fu_655_p2 phi_ln102_1_fu_669_p2 or_ln102_fu_675_p2 icmp_ln102_3_fu_689_p2 add_ln102_1_fu_695_p2 lshr_ln102_fu_705_p2 sub_ln102_2_fu_711_p2 shl_ln102_fu_721_p2 cond49_i_i_in_fu_727_p3 add_ln102_2_fu_743_p2 select_ln102_1_fu_771_p3 icmp_ln84_fu_506_p2 select_ln84_fu_861_p3 xor_ln108_fu_832_p2 out_1_fu_854_p3",
+                  "BindInstances": "xor_ln67_fu_206_p2 pf_fu_177_p0 icmp_ln80_fu_237_p2 icmp_ln83_fu_243_p2 fpext_32ns_64_1_no_dsp_1_U1043 add_ln99_fu_287_p2 sub_ln99_fu_309_p2 select_ln99_fu_315_p3 icmp_ln99_fu_323_p2 sub_ln99_1_fu_333_p2 select_ln99_1_fu_347_p3 icmp_ln99_1_fu_355_p2 icmp_ln99_2_fu_365_p2 icmp_ln99_3_fu_371_p2 shl_ln99_fu_381_p2 t_ph_fu_477_p8 ashr_ln99_fu_399_p2 t_ph_fu_477_p10 xor_ln99_fu_417_p2 and_ln99_fu_423_p2 or_ln99_fu_429_p2 xor_ln99_1_fu_435_p2 and_ln99_1_fu_441_p2 and_ln99_2_fu_447_p2 or_ln99_1_fu_453_p2 xor_ln99_2_fu_459_p2 sparsemux_11_4_55_1_1_U1044 icmp_ln102_fu_515_p2 sub_ln102_fu_529_p2 select_ln102_fu_535_p3 tmp_63_fu_565_p3 sub_ln102_1_fu_581_p2 add_ln102_fu_587_p2 icmp_ln102_1_fu_603_p2 sub_ln102_4_fu_613_p2 lshr_ln102_2_fu_623_p2 and_ln102_fu_629_p2 icmp_ln102_2_fu_635_p2 phi_ln102_fu_641_p2 xor_ln102_fu_655_p2 phi_ln102_1_fu_669_p2 or_ln102_fu_675_p2 icmp_ln102_3_fu_689_p2 add_ln102_1_fu_695_p2 lshr_ln102_fu_705_p2 sub_ln102_2_fu_711_p2 shl_ln102_fu_721_p2 cond49_i_i_in_fu_727_p3 add_ln102_2_fu_743_p2 select_ln102_1_fu_771_p3 icmp_ln84_fu_506_p2 select_ln84_fu_861_p3 xor_ln108_fu_832_p2 out_1_fu_854_p3",
                   "Instances": [{
                       "ModuleName": "generic_asin_float_Pipeline_1",
                       "InstanceName": "grp_generic_asin_float_Pipeline_1_fu_169",
@@ -1729,8 +1726,8 @@
           ]
         },
         {
-          "ModuleName": "Block_entry_split_split_split_proc10",
-          "InstanceName": "Block_entry_split_split_split_proc10_U0"
+          "ModuleName": "Block_entry_split_split_split_proc9",
+          "InstanceName": "Block_entry_split_split_split_proc9_U0"
         }
       ]
     },
@@ -1791,14 +1788,14 @@
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "qr_iteration_4_10_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2": {
+      "qr_iteration_4_50_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "qr_iteration_4_10_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4": {
+      "qr_iteration_4_50_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
@@ -1924,42 +1921,42 @@
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "qr_iteration_4_10_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6": {
+      "qr_iteration_4_50_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "qr_iteration_4_10_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8": {
+      "qr_iteration_4_50_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "qr_iteration_4_10_s": {
+      "qr_iteration_4_50_s": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "0",
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1": {
+      "mdl_4_Pipeline_VITIS_LOOP_43_1": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_1": {
+      "mdl_4_Pipeline_VITIS_LOOP_10_1": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_1": {
+      "mdl_4_Pipeline_VITIS_LOOP_19_1": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
@@ -1973,54 +1970,47 @@
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_16": {
+      "mdl_4_Pipeline_VITIS_LOOP_10_16": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_17": {
+      "mdl_4_Pipeline_VITIS_LOOP_19_17": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_18": {
+      "mdl_4_Pipeline_VITIS_LOOP_10_18": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_19": {
+      "mdl_4_Pipeline_VITIS_LOOP_19_19": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_28_1": {
+      "mdl_4_Pipeline_VITIS_LOOP_28_1": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "mdl_4_default_mdl_traits_s": {
+      "mdl_4_s": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "0",
         "isCombinational": "0",
         "isOneStateSeq": "0"
-      },
-      "esprit_4_10_180_Block_entry_split_split_split_split_split_proc": {
-        "FunctionProtocol": "ap_ctrl_hs",
-        "isTaskLevelControl": "0",
-        "isPipelined": "0",
-        "isCombinational": "0",
-        "isOneStateSeq": "1"
       },
       "partition_least_squares_4_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2": {
         "FunctionProtocol": "ap_ctrl_hs",
@@ -2225,7 +2215,7 @@
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "qr_iteration_3_180_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2": {
+      "qr_iteration_3_100_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
@@ -2316,21 +2306,21 @@
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "qr_iteration_3_180_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4": {
+      "qr_iteration_3_100_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "qr_iteration_3_180_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6": {
+      "qr_iteration_3_100_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "qr_iteration_3_180_s": {
+      "qr_iteration_3_100_s": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "0",
@@ -2400,21 +2390,21 @@
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "esprit_Block_entry_split_split_split_split_split_split_split_split_split_split_s": {
+      "output_number_sources": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "0",
         "isCombinational": "0",
         "isOneStateSeq": "1"
       },
-      "esprit_4_10_180_s": {
+      "esprit_4_50_100_s": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "Block_entry_split_split_split_proc10": {
+      "Block_entry_split_split_split_proc9": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "0",
@@ -2474,7 +2464,7 @@
         "Timing": {
           "Target": "40.00",
           "Uncertainty": "10.80",
-          "Estimate": "1.973"
+          "Estimate": "1.959"
         },
         "Area": {
           "FF": "3",
@@ -2728,7 +2718,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "qr_iteration_4_10_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2": {
+      "qr_iteration_4_50_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2": {
         "Latency": {
           "LatencyBest": "18",
           "LatencyAvg": "18",
@@ -2767,7 +2757,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "qr_iteration_4_10_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4": {
+      "qr_iteration_4_50_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4": {
         "Latency": {
           "LatencyBest": "18",
           "LatencyAvg": "18",
@@ -3480,7 +3470,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "qr_iteration_4_10_Pipeline_VITIS_LOOP_194_5_VITIS_LOOP_195_6": {
+      "qr_iteration_4_50_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6": {
         "Latency": {
           "LatencyBest": "18",
           "LatencyAvg": "18",
@@ -3495,7 +3485,7 @@
           "Estimate": "4.088"
         },
         "Loops": [{
-            "Name": "VITIS_LOOP_194_5_VITIS_LOOP_195_6",
+            "Name": "VITIS_LOOP_195_5_VITIS_LOOP_196_6",
             "TripCount": "16",
             "Latency": "16",
             "PipelineII": "1",
@@ -3519,7 +3509,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "qr_iteration_4_10_Pipeline_VITIS_LOOP_203_7_VITIS_LOOP_204_8": {
+      "qr_iteration_4_50_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8": {
         "Latency": {
           "LatencyBest": "18",
           "LatencyAvg": "18",
@@ -3534,7 +3524,7 @@
           "Estimate": "4.088"
         },
         "Loops": [{
-            "Name": "VITIS_LOOP_203_7_VITIS_LOOP_204_8",
+            "Name": "VITIS_LOOP_204_7_VITIS_LOOP_205_8",
             "TripCount": "16",
             "Latency": "16",
             "PipelineII": "1",
@@ -3558,14 +3548,14 @@
           "UTIL_URAM": "0"
         }
       },
-      "qr_iteration_4_10_s": {
+      "qr_iteration_4_50_s": {
         "Latency": {
-          "LatencyBest": "2311",
+          "LatencyBest": "11311",
           "LatencyAvg": "",
-          "LatencyWorst": "4661",
-          "PipelineIIMin": "2311",
-          "PipelineIIMax": "4661",
-          "PipelineII": "2311 ~ 4661",
+          "LatencyWorst": "23061",
+          "PipelineIIMin": "11311",
+          "PipelineIIMax": "23061",
+          "PipelineII": "11311 ~ 23061",
           "PipelineDepth": "",
           "PipelineType": "no"
         },
@@ -3576,10 +3566,10 @@
         },
         "Loops": [{
             "Name": "iteration_loop",
-            "TripCount": "10",
-            "LatencyMin": "2250",
-            "LatencyMax": "4600",
-            "Latency": "2250 ~ 4600",
+            "TripCount": "50",
+            "LatencyMin": "11250",
+            "LatencyMax": "23000",
+            "Latency": "11250 ~ 23000",
             "PipelineII": "",
             "PipelineDepthMin": "225",
             "PipelineDepthMax": "460",
@@ -3592,10 +3582,10 @@
           "DSP": "188",
           "AVAIL_DSP": "4272",
           "UTIL_DSP": "4",
-          "FF": "22081",
+          "FF": "22083",
           "AVAIL_FF": "850560",
           "UTIL_FF": "2",
-          "LUT": "21044",
+          "LUT": "21046",
           "AVAIL_LUT": "425280",
           "UTIL_LUT": "4",
           "URAM": "0",
@@ -3603,7 +3593,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_47_1": {
+      "mdl_4_Pipeline_VITIS_LOOP_43_1": {
         "Latency": {
           "LatencyBest": "6",
           "LatencyAvg": "6",
@@ -3618,7 +3608,7 @@
           "Estimate": "14.554"
         },
         "Loops": [{
-            "Name": "VITIS_LOOP_47_1",
+            "Name": "VITIS_LOOP_43_1",
             "TripCount": "4",
             "Latency": "4",
             "PipelineII": "1",
@@ -3642,7 +3632,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_1": {
+      "mdl_4_Pipeline_VITIS_LOOP_10_1": {
         "Latency": {
           "LatencyBest": "7",
           "LatencyAvg": "7",
@@ -3681,7 +3671,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_1": {
+      "mdl_4_Pipeline_VITIS_LOOP_19_1": {
         "Latency": {
           "LatencyBest": "7",
           "LatencyAvg": "7",
@@ -3752,7 +3742,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_16": {
+      "mdl_4_Pipeline_VITIS_LOOP_10_16": {
         "Latency": {
           "LatencyBest": "6",
           "LatencyAvg": "6",
@@ -3791,7 +3781,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_17": {
+      "mdl_4_Pipeline_VITIS_LOOP_19_17": {
         "Latency": {
           "LatencyBest": "6",
           "LatencyAvg": "6",
@@ -3830,7 +3820,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_10_18": {
+      "mdl_4_Pipeline_VITIS_LOOP_10_18": {
         "Latency": {
           "LatencyBest": "5",
           "LatencyAvg": "5",
@@ -3869,7 +3859,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_19_19": {
+      "mdl_4_Pipeline_VITIS_LOOP_19_19": {
         "Latency": {
           "LatencyBest": "5",
           "LatencyAvg": "5",
@@ -3908,7 +3898,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "mdl_4_default_mdl_traits_Pipeline_VITIS_LOOP_28_1": {
+      "mdl_4_Pipeline_VITIS_LOOP_28_1": {
         "Latency": {
           "LatencyBest": "5",
           "LatencyAvg": "5",
@@ -3947,7 +3937,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "mdl_4_default_mdl_traits_s": {
+      "mdl_4_s": {
         "Latency": {
           "LatencyBest": "56",
           "LatencyAvg": "56",
@@ -3974,38 +3964,6 @@
           "LUT": "16824",
           "AVAIL_LUT": "425280",
           "UTIL_LUT": "3",
-          "URAM": "0",
-          "AVAIL_URAM": "80",
-          "UTIL_URAM": "0"
-        }
-      },
-      "esprit_4_10_180_Block_entry_split_split_split_split_split_proc": {
-        "Latency": {
-          "LatencyBest": "0",
-          "LatencyAvg": "0",
-          "LatencyWorst": "0",
-          "PipelineII": "0",
-          "PipelineDepth": "",
-          "PipelineType": "no"
-        },
-        "Timing": {
-          "Target": "40.00",
-          "Uncertainty": "10.80",
-          "Estimate": "1.838"
-        },
-        "Area": {
-          "FF": "66",
-          "AVAIL_FF": "850560",
-          "UTIL_FF": "~0",
-          "LUT": "29",
-          "AVAIL_LUT": "425280",
-          "UTIL_LUT": "~0",
-          "BRAM_18K": "0",
-          "AVAIL_BRAM": "2160",
-          "UTIL_BRAM": "0",
-          "DSP": "0",
-          "AVAIL_DSP": "4272",
-          "UTIL_DSP": "0",
           "URAM": "0",
           "AVAIL_URAM": "80",
           "UTIL_URAM": "0"
@@ -5149,7 +5107,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "qr_iteration_3_180_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2": {
+      "qr_iteration_3_100_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2": {
         "Latency": {
           "LatencyBest": "11",
           "LatencyAvg": "11",
@@ -5670,7 +5628,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "qr_iteration_3_180_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4": {
+      "qr_iteration_3_100_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4": {
         "Latency": {
           "LatencyBest": "11",
           "LatencyAvg": "11",
@@ -5709,7 +5667,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "qr_iteration_3_180_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6": {
+      "qr_iteration_3_100_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6": {
         "Latency": {
           "LatencyBest": "11",
           "LatencyAvg": "11",
@@ -5748,14 +5706,14 @@
           "UTIL_URAM": "0"
         }
       },
-      "qr_iteration_3_180_s": {
+      "qr_iteration_3_100_s": {
         "Latency": {
-          "LatencyBest": "30446",
+          "LatencyBest": "16926",
           "LatencyAvg": "",
-          "LatencyWorst": "44126",
-          "PipelineIIMin": "30446",
-          "PipelineIIMax": "44126",
-          "PipelineII": "30446 ~ 44126",
+          "LatencyWorst": "24526",
+          "PipelineIIMin": "16926",
+          "PipelineIIMax": "24526",
+          "PipelineII": "16926 ~ 24526",
           "PipelineDepth": "",
           "PipelineType": "no"
         },
@@ -5766,10 +5724,10 @@
         },
         "Loops": [{
             "Name": "iteration_loop",
-            "TripCount": "180",
-            "LatencyMin": "30420",
-            "LatencyMax": "44100",
-            "Latency": "30420 ~ 44100",
+            "TripCount": "100",
+            "LatencyMin": "16900",
+            "LatencyMax": "24500",
+            "Latency": "16900 ~ 24500",
             "PipelineII": "",
             "PipelineDepthMin": "169",
             "PipelineDepthMax": "245",
@@ -5782,10 +5740,10 @@
           "DSP": "92",
           "AVAIL_DSP": "4272",
           "UTIL_DSP": "2",
-          "FF": "15109",
+          "FF": "15108",
           "AVAIL_FF": "850560",
           "UTIL_FF": "1",
-          "LUT": "12611",
+          "LUT": "12609",
           "AVAIL_LUT": "425280",
           "UTIL_LUT": "2",
           "URAM": "0",
@@ -6124,7 +6082,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "esprit_Block_entry_split_split_split_split_split_split_split_split_split_split_s": {
+      "output_number_sources": {
         "Latency": {
           "LatencyBest": "0",
           "LatencyAvg": "0",
@@ -6156,14 +6114,14 @@
           "UTIL_URAM": "0"
         }
       },
-      "esprit_4_10_180_s": {
+      "esprit_4_50_100_s": {
         "Latency": {
-          "LatencyBest": "30471",
+          "LatencyBest": "23023",
           "LatencyAvg": "",
-          "LatencyWorst": "44151",
-          "PipelineIIMin": "30447",
-          "PipelineIIMax": "44127",
-          "PipelineII": "30447 ~ 44127",
+          "LatencyWorst": "24551",
+          "PipelineIIMin": "23024",
+          "PipelineIIMax": "24527",
+          "PipelineII": "23024 ~ 24527",
           "PipelineDepth": "",
           "PipelineType": "dataflow"
         },
@@ -6179,10 +6137,10 @@
           "DSP": "560",
           "AVAIL_DSP": "4272",
           "UTIL_DSP": "13",
-          "FF": "73233",
+          "FF": "73069",
           "AVAIL_FF": "850560",
           "UTIL_FF": "8",
-          "LUT": "91391",
+          "LUT": "91295",
           "AVAIL_LUT": "425280",
           "UTIL_LUT": "21",
           "URAM": "0",
@@ -6190,7 +6148,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "Block_entry_split_split_split_proc10": {
+      "Block_entry_split_split_split_proc9": {
         "Latency": {
           "LatencyBest": "0",
           "LatencyAvg": "0",
@@ -6224,12 +6182,12 @@
       },
       "top": {
         "Latency": {
-          "LatencyBest": "30472",
+          "LatencyBest": "23024",
           "LatencyAvg": "",
-          "LatencyWorst": "44152",
-          "PipelineIIMin": "30447",
-          "PipelineIIMax": "44127",
-          "PipelineII": "30447 ~ 44127",
+          "LatencyWorst": "24552",
+          "PipelineIIMin": "23024",
+          "PipelineIIMax": "24527",
+          "PipelineII": "23024 ~ 24527",
           "PipelineDepth": "",
           "PipelineType": "dataflow"
         },
@@ -6245,10 +6203,10 @@
           "DSP": "560",
           "AVAIL_DSP": "4272",
           "UTIL_DSP": "13",
-          "FF": "73882",
+          "FF": "73718",
           "AVAIL_FF": "850560",
           "UTIL_FF": "8",
-          "LUT": "91996",
+          "LUT": "91900",
           "AVAIL_LUT": "425280",
           "UTIL_LUT": "21",
           "URAM": "0",
@@ -6261,7 +6219,7 @@
   "GenerateBdFiles": "0",
   "GenData": {
     "DataVersion": "0.2",
-    "Time": "2025-07-09 12:47:39 +0200",
+    "Time": "2025-07-10 09:55:18 +0200",
     "ToolName": "vitis_hls",
     "ToolVersion": "2024.1"
   }

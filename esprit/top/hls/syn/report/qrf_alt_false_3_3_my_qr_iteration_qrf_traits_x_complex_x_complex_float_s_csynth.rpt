@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s'
 ================================================================
-* Date:           Wed Jul  9 12:46:52 2025
+* Date:           Thu Jul 10 09:54:35 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -84,13 +84,13 @@
     +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+----+------+------+-----+
     |                                           Instance                                          |                                      Module                                      | BRAM_18K| DSP|  FF  |  LUT | URAM|
     +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+----+------+------+-----+
-    |fadd_32ns_32ns_32_2_full_dsp_1_U933                                                          |fadd_32ns_32ns_32_2_full_dsp_1                                                    |        0|   2|   177|   194|    0|
-    |faddfsub_32ns_32ns_32_2_full_dsp_1_U932                                                      |faddfsub_32ns_32ns_32_2_full_dsp_1                                                |        0|   2|   177|   194|    0|
-    |faddfsub_32ns_32ns_32_2_full_dsp_1_U934                                                      |faddfsub_32ns_32ns_32_2_full_dsp_1                                                |        0|   2|   177|   194|    0|
+    |fadd_32ns_32ns_32_2_full_dsp_1_U932                                                          |fadd_32ns_32ns_32_2_full_dsp_1                                                    |        0|   2|   177|   194|    0|
+    |faddfsub_32ns_32ns_32_2_full_dsp_1_U931                                                      |faddfsub_32ns_32ns_32_2_full_dsp_1                                                |        0|   2|   177|   194|    0|
+    |faddfsub_32ns_32ns_32_2_full_dsp_1_U933                                                      |faddfsub_32ns_32ns_32_2_full_dsp_1                                                |        0|   2|   177|   194|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U934                                                           |fmul_32ns_32ns_32_2_max_dsp_1                                                     |        0|   3|   128|   135|    0|
     |fmul_32ns_32ns_32_2_max_dsp_1_U935                                                           |fmul_32ns_32ns_32_2_max_dsp_1                                                     |        0|   3|   128|   135|    0|
     |fmul_32ns_32ns_32_2_max_dsp_1_U936                                                           |fmul_32ns_32ns_32_2_max_dsp_1                                                     |        0|   3|   128|   135|    0|
     |fmul_32ns_32ns_32_2_max_dsp_1_U937                                                           |fmul_32ns_32ns_32_2_max_dsp_1                                                     |        0|   3|   128|   135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U938                                                           |fmul_32ns_32ns_32_2_max_dsp_1                                                     |        0|   3|   128|   135|    0|
     |grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273    |qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin    |        0|  18|  1440|  1923|    0|
     |grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236  |qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1  |        0|   0|     9|   132|    0|
     |grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295  |qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2  |        0|   0|     5|   106|    0|
@@ -135,21 +135,21 @@
     +------------------------+----------+----+---+----+------------+------------+
     |      Variable Name     | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
     +------------------------+----------+----+---+----+------------+------------+
-    |add_ln739_fu_324_p2     |         +|   0|  0|   9|           2|           1|
-    |add_ln760_fu_374_p2     |         +|   0|  0|  10|           3|           1|
-    |add_ln826_fu_588_p2     |         +|   0|  0|   9|           2|           1|
+    |add_ln762_fu_324_p2     |         +|   0|  0|   9|           2|           1|
+    |add_ln783_fu_374_p2     |         +|   0|  0|  10|           3|           1|
+    |add_ln849_fu_588_p2     |         +|   0|  0|   9|           2|           1|
     |seq_cnt_4_fu_403_p2     |         +|   0|  0|  39|          32|          32|
     |empty_133_fu_343_p2     |         -|   0|  0|  12|           4|           4|
-    |sub_ln819_2_fu_563_p2   |         -|   0|  0|  12|           4|           4|
-    |sub_ln819_fu_540_p2     |         -|   0|  0|  12|           4|           4|
-    |sub_ln839_fu_606_p2     |         -|   0|  0|  12|           4|           4|
-    |and_ln786_fu_414_p2     |       and|   0|  0|   2|           1|           1|
+    |sub_ln842_2_fu_563_p2   |         -|   0|  0|  12|           4|           4|
+    |sub_ln842_fu_540_p2     |         -|   0|  0|  12|           4|           4|
+    |sub_ln862_fu_606_p2     |         -|   0|  0|  12|           4|           4|
+    |and_ln809_fu_414_p2     |       and|   0|  0|   2|           1|           1|
     |cmp60_fu_385_p2         |      icmp|   0|  0|  10|           3|           2|
-    |icmp_ln739_fu_318_p2    |      icmp|   0|  0|   9|           2|           2|
-    |icmp_ln760_fu_368_p2    |      icmp|   0|  0|  12|           3|           4|
-    |icmp_ln826_fu_582_p2    |      icmp|   0|  0|   9|           2|           2|
+    |icmp_ln762_fu_318_p2    |      icmp|   0|  0|   9|           2|           2|
+    |icmp_ln783_fu_368_p2    |      icmp|   0|  0|  12|           3|           4|
+    |icmp_ln849_fu_582_p2    |      icmp|   0|  0|   9|           2|           2|
     |ap_block_state8         |        or|   0|  0|   2|           1|           1|
-    |select_ln786_fu_408_p3  |    select|   0|  0|  32|           1|          32|
+    |select_ln809_fu_408_p3  |    select|   0|  0|  32|           1|          32|
     +------------------------+----------+----+---+----+------------+------------+
     |Total                   |          |   0|  0| 191|          68|          95|
     +------------------------+----------+----+---+----+------------+------------+
@@ -240,7 +240,7 @@
     |G_delay_re_8_reg_770                                                                                      |  32|   0|   32|          0|
     |G_delay_re_9_reg_780                                                                                      |  32|   0|   32|          0|
     |G_delay_re_reg_750                                                                                        |  32|   0|   32|          0|
-    |add_ln760_reg_708                                                                                         |   3|   0|    3|          0|
+    |add_ln783_reg_708                                                                                         |   3|   0|    3|          0|
     |ap_CS_fsm                                                                                                 |  11|   0|   11|          0|
     |batch_num_fu_162                                                                                          |   3|   0|    3|          0|
     |cmp60_reg_718                                                                                             |   1|   0|    1|          0|
@@ -257,11 +257,11 @@
     |r_7_reg_810                                                                                               |   2|   0|    2|          0|
     |r_fu_106                                                                                                  |   2|   0|    2|          0|
     |rot_col_reg_795                                                                                           |  32|   0|   32|          0|
-    |select_ln786_reg_742                                                                                      |  32|   0|   32|          0|
+    |select_ln809_reg_742                                                                                      |  32|   0|   32|          0|
     |seq_cnt_fu_158                                                                                            |  32|   0|   32|          0|
-    |sub_ln819_2_reg_805                                                                                       |   4|   0|    4|          0|
-    |sub_ln819_reg_800                                                                                         |   4|   0|    4|          0|
-    |sub_ln839_reg_818                                                                                         |   4|   0|    4|          0|
+    |sub_ln842_2_reg_805                                                                                       |   4|   0|    4|          0|
+    |sub_ln842_reg_800                                                                                         |   4|   0|    4|          0|
+    |sub_ln862_reg_818                                                                                         |   4|   0|    4|          0|
     +----------------------------------------------------------------------------------------------------------+----+----+-----+-----------+
     |Total                                                                                                     | 434|   0|  436|          2|
     +----------------------------------------------------------------------------------------------------------+----+----+-----+-----------+

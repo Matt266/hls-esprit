@@ -204,7 +204,7 @@ top_fsub_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fsub_32ns_32ns_32_2_full_dsp_1_U1038(
+fsub_32ns_32ns_32_2_full_dsp_1_U1037(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_166_p0),
@@ -219,7 +219,7 @@ top_fcmp_32ns_32ns_1_1_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 1 ))
-fcmp_32ns_32ns_1_1_no_dsp_1_U1039(
+fcmp_32ns_32ns_1_1_no_dsp_1_U1038(
     .din0(tmp_88_fu_175_p0),
     .din1(tmp_88_fu_175_p1),
     .opcode(5'd2),

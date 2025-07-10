@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3'" level="0">
-<item name = "Date">Wed Jul  9 12:46:47 2025
+<item name = "Date">Thu Jul 10 09:54:29 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -62,6 +62,7 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U866">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
 <column name="fcmp_32ns_32ns_1_1_no_dsp_1_U867">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
 <column name="fcmp_32ns_32ns_1_1_no_dsp_1_U868">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
 <column name="fcmp_32ns_32ns_1_1_no_dsp_1_U869">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
@@ -71,16 +72,15 @@
 <column name="fcmp_32ns_32ns_1_1_no_dsp_1_U873">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
 <column name="fcmp_32ns_32ns_1_1_no_dsp_1_U874">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
 <column name="fcmp_32ns_32ns_1_1_no_dsp_1_U875">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U876">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U859">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
 <column name="fdiv_32ns_32ns_32_5_no_dsp_1_U860">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
 <column name="fdiv_32ns_32ns_32_5_no_dsp_1_U861">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
 <column name="fdiv_32ns_32ns_32_5_no_dsp_1_U862">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
 <column name="fdiv_32ns_32ns_32_5_no_dsp_1_U863">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
 <column name="fdiv_32ns_32ns_32_5_no_dsp_1_U864">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
 <column name="fdiv_32ns_32ns_32_5_no_dsp_1_U865">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U866">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fsqrt_32ns_32ns_32_4_no_dsp_1_U877">fsqrt_32ns_32ns_32_4_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="sparsemux_7_2_32_1_1_U878">sparsemux_7_2_32_1_1, 0, 0, 0, 9, 0</column>
+<column name="fsqrt_32ns_32ns_32_4_no_dsp_1_U876">fsqrt_32ns_32ns_32_4_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="sparsemux_7_2_32_1_1_U877">sparsemux_7_2_32_1_1, 0, 0, 0, 9, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -100,41 +100,41 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="add_ln768_fu_722_p2">+, 0, 0, 40, 33, 1</column>
-<column name="add_ln773_2_fu_779_p2">+, 0, 0, 7, 4, 4</column>
-<column name="add_ln773_fu_749_p2">+, 0, 0, 10, 3, 3</column>
-<column name="sub_ln773_fu_773_p2">-, 0, 0, 7, 4, 4</column>
-<column name="and_ln200_14_fu_976_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln200_15_fu_982_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln200_16_fu_988_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln200_17_fu_994_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln200_18_fu_1000_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln200_19_fu_1006_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln200_3_fu_1012_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln200_fu_970_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln205_14_fu_1024_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln205_15_fu_1030_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln205_16_fu_1036_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln205_17_fu_1042_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln205_18_fu_1048_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln205_19_fu_1148_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln205_3_fu_1054_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln205_fu_1018_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln210_16_fu_1257_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln210_17_fu_1263_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln210_18_fu_1060_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln210_19_fu_1066_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln210_20_fu_1072_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln210_21_fu_1078_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln210_22_fu_1084_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln210_6_fu_1090_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln210_fu_1269_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln222_3_fu_1219_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln222_fu_1328_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln391_3_fu_1334_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln391_fu_1346_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln392_fu_1340_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln762_fu_707_p2">and, 0, 0, 2, 1, 1</column>
+<column name="add_ln791_fu_722_p2">+, 0, 0, 40, 33, 1</column>
+<column name="add_ln796_2_fu_779_p2">+, 0, 0, 7, 4, 4</column>
+<column name="add_ln796_fu_749_p2">+, 0, 0, 10, 3, 3</column>
+<column name="sub_ln796_fu_773_p2">-, 0, 0, 7, 4, 4</column>
+<column name="and_ln221_14_fu_976_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln221_15_fu_982_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln221_16_fu_988_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln221_17_fu_994_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln221_18_fu_1000_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln221_19_fu_1006_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln221_3_fu_1012_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln221_fu_970_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln226_14_fu_1024_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln226_15_fu_1030_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln226_16_fu_1036_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln226_17_fu_1042_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln226_18_fu_1048_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln226_19_fu_1148_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln226_3_fu_1054_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln226_fu_1018_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln231_16_fu_1257_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln231_17_fu_1263_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln231_18_fu_1060_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln231_19_fu_1066_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln231_20_fu_1072_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln231_21_fu_1078_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln231_22_fu_1084_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln231_6_fu_1090_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln231_fu_1269_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln243_3_fu_1219_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln243_fu_1328_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln414_3_fu_1334_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln414_fu_1346_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln415_fu_1340_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln785_fu_707_p2">and, 0, 0, 2, 1, 1</column>
 <column name="ap_block_state22_pp0_stage0_iter21">and, 0, 0, 2, 1, 1</column>
 <column name="ap_condition_2486">and, 0, 0, 2, 1, 1</column>
 <column name="ap_condition_2491">and, 0, 0, 2, 1, 1</column>
@@ -158,35 +158,35 @@
 <column name="grp_fu_617_p2">icmp, 0, 0, 30, 23, 1</column>
 <column name="grp_fu_637_p2">icmp, 0, 0, 15, 8, 2</column>
 <column name="grp_fu_643_p2">icmp, 0, 0, 30, 23, 1</column>
-<column name="icmp_ln200_15_fu_940_p2">icmp, 0, 0, 30, 23, 1</column>
-<column name="icmp_ln200_16_fu_952_p2">icmp, 0, 0, 15, 8, 2</column>
-<column name="icmp_ln200_17_fu_958_p2">icmp, 0, 0, 30, 23, 1</column>
-<column name="icmp_ln200_fu_934_p2">icmp, 0, 0, 15, 8, 2</column>
-<column name="icmp_ln222_7_fu_1316_p2">icmp, 0, 0, 30, 23, 1</column>
-<column name="icmp_ln222_8_fu_1201_p2">icmp, 0, 0, 15, 8, 2</column>
-<column name="icmp_ln222_9_fu_1207_p2">icmp, 0, 0, 30, 23, 1</column>
-<column name="icmp_ln222_fu_1310_p2">icmp, 0, 0, 15, 8, 2</column>
-<column name="icmp_ln371_fu_1243_p2">icmp, 0, 0, 39, 32, 1</column>
+<column name="icmp_ln221_15_fu_940_p2">icmp, 0, 0, 30, 23, 1</column>
+<column name="icmp_ln221_16_fu_952_p2">icmp, 0, 0, 15, 8, 2</column>
+<column name="icmp_ln221_17_fu_958_p2">icmp, 0, 0, 30, 23, 1</column>
+<column name="icmp_ln221_fu_934_p2">icmp, 0, 0, 15, 8, 2</column>
+<column name="icmp_ln243_7_fu_1316_p2">icmp, 0, 0, 30, 23, 1</column>
+<column name="icmp_ln243_8_fu_1201_p2">icmp, 0, 0, 15, 8, 2</column>
+<column name="icmp_ln243_9_fu_1207_p2">icmp, 0, 0, 30, 23, 1</column>
+<column name="icmp_ln243_fu_1310_p2">icmp, 0, 0, 15, 8, 2</column>
+<column name="icmp_ln394_fu_1243_p2">icmp, 0, 0, 39, 32, 1</column>
 <column name="grp_fu_622_p2">or, 0, 0, 2, 1, 1</column>
 <column name="grp_fu_648_p2">or, 0, 0, 2, 1, 1</column>
-<column name="or_ln200_7_fu_964_p2">or, 0, 0, 2, 1, 1</column>
-<column name="or_ln200_fu_946_p2">or, 0, 0, 2, 1, 1</column>
-<column name="or_ln205_fu_1120_p2">or, 0, 0, 2, 1, 1</column>
-<column name="or_ln222_3_fu_1213_p2">or, 0, 0, 2, 1, 1</column>
-<column name="or_ln222_fu_1322_p2">or, 0, 0, 2, 1, 1</column>
-<column name="or_ln371_5_fu_1231_p2">or, 0, 0, 32, 32, 32</column>
-<column name="or_ln371_6_fu_1237_p2">or, 0, 0, 32, 32, 32</column>
-<column name="or_ln371_fu_1225_p2">or, 0, 0, 32, 32, 32</column>
+<column name="or_ln221_7_fu_964_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln221_fu_946_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln226_fu_1120_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln243_3_fu_1213_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln243_fu_1322_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln394_5_fu_1231_p2">or, 0, 0, 32, 32, 32</column>
+<column name="or_ln394_6_fu_1237_p2">or, 0, 0, 32, 32, 32</column>
+<column name="or_ln394_fu_1225_p2">or, 0, 0, 32, 32, 32</column>
 <column name="d3_7_fu_1275_p3">select, 0, 0, 32, 1, 32</column>
 <column name="d3_8_fu_1096_p3">select, 0, 0, 32, 1, 32</column>
 <column name="d3_9_fu_1134_p3">select, 0, 0, 32, 1, 32</column>
 <column name="largest_7_fu_1283_p3">select, 0, 0, 32, 1, 32</column>
 <column name="largest_9_fu_1162_p6">select, 0, 0, 32, 1, 32</column>
-<column name="select_ln773_fu_733_p3">select, 0, 0, 2, 1, 2</column>
+<column name="select_ln796_fu_733_p3">select, 0, 0, 2, 1, 2</column>
 <column name="v_17_fu_1112_p3">select, 0, 0, 32, 1, 32</column>
 <column name="v_18_fu_1126_p3">select, 0, 0, 32, 1, 32</column>
 <column name="ap_enable_pp0">xor, 0, 0, 2, 1, 2</column>
-<column name="xor_ln200_fu_1142_p2">xor, 0, 0, 2, 2, 1</column>
+<column name="xor_ln221_fu_1142_p2">xor, 0, 0, 2, 2, 1</column>
 <column name="xor_ln260_fu_1457_p2">xor, 0, 0, 2, 1, 2</column>
 <column name="xor_ln345_10_fu_1422_p2">xor, 0, 0, 2, 1, 2</column>
 <column name="xor_ln345_9_fu_1387_p2">xor, 0, 0, 2, 1, 2</column>
@@ -251,10 +251,10 @@
 </item>
 <item name = "Register"><table name="" hasTotal="1">
 <keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
-<column name="and_ln222_3_reg_1711">1, 0, 1, 0</column>
-<column name="and_ln222_reg_1736">1, 0, 1, 0</column>
-<column name="and_ln391_reg_1740">1, 0, 1, 0</column>
-<column name="and_ln762_reg_1612">1, 0, 1, 0</column>
+<column name="and_ln243_3_reg_1711">1, 0, 1, 0</column>
+<column name="and_ln243_reg_1736">1, 0, 1, 0</column>
+<column name="and_ln414_reg_1740">1, 0, 1, 0</column>
+<column name="and_ln785_reg_1612">1, 0, 1, 0</column>
 <column name="ap_CS_fsm">1, 0, 1, 0</column>
 <column name="ap_loop_exit_ready_pp0_iter10_reg">1, 0, 1, 0</column>
 <column name="ap_loop_exit_ready_pp0_iter11_reg">1, 0, 1, 0</column>
@@ -441,7 +441,7 @@
 <column name="dc_8_reg_1666">32, 0, 32, 0</column>
 <column name="dc_9_reg_1671">32, 0, 32, 0</column>
 <column name="dc_reg_1676">32, 0, 32, 0</column>
-<column name="icmp_ln371_reg_1715">1, 0, 1, 0</column>
+<column name="icmp_ln394_reg_1715">1, 0, 1, 0</column>
 <column name="largest_7_reg_1729">31, 0, 32, 1</column>
 <column name="largest_9_reg_1703">32, 0, 32, 0</column>
 <column name="mag_re_3_reg_295">32, 0, 32, 0</column>
@@ -457,15 +457,15 @@
 <column name="tmp_reg_1719">1, 0, 1, 0</column>
 <column name="v_17_reg_1688">31, 0, 32, 1</column>
 <column name="v_18_reg_1693">31, 0, 32, 1</column>
-<column name="and_ln222_3_reg_1711">64, 32, 1, 0</column>
-<column name="and_ln222_reg_1736">64, 32, 1, 0</column>
-<column name="and_ln391_reg_1740">64, 32, 1, 0</column>
-<column name="and_ln762_reg_1612">64, 32, 1, 0</column>
+<column name="and_ln243_3_reg_1711">64, 32, 1, 0</column>
+<column name="and_ln243_reg_1736">64, 32, 1, 0</column>
+<column name="and_ln414_reg_1740">64, 32, 1, 0</column>
+<column name="and_ln785_reg_1612">64, 32, 1, 0</column>
 <column name="dc_7_reg_1682">64, 32, 32, 0</column>
 <column name="dc_8_reg_1666">64, 32, 32, 0</column>
 <column name="dc_9_reg_1671">64, 32, 32, 0</column>
 <column name="dc_reg_1676">64, 32, 32, 0</column>
-<column name="icmp_ln371_reg_1715">64, 32, 1, 0</column>
+<column name="icmp_ln394_reg_1715">64, 32, 1, 0</column>
 <column name="largest_7_reg_1729">64, 32, 32, 1</column>
 <column name="largest_9_reg_1703">64, 32, 32, 0</column>
 <column name="mag_re_3_reg_295">64, 32, 32, 0</column>
@@ -544,7 +544,7 @@
 <column name="to_rot_2_din">out, 32, ap_fifo, to_rot_2, pointer</column>
 <column name="to_rot_2_full_n">in, 1, ap_fifo, to_rot_2, pointer</column>
 <column name="to_rot_2_write">out, 1, ap_fifo, to_rot_2, pointer</column>
-<column name="sext_ln762">in, 32, ap_none, sext_ln762, scalar</column>
+<column name="sext_ln785">in, 32, ap_none, sext_ln785, scalar</column>
 <column name="CONFIG_BATCH_CNTS_2_load">in, 1, ap_none, CONFIG_BATCH_CNTS_2_load, scalar</column>
 <column name="r_i_re_address0">out, 4, ap_memory, r_i_re, array</column>
 <column name="r_i_re_ce0">out, 1, ap_memory, r_i_re, array</column>

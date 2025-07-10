@@ -9,12 +9,60 @@ INFO: [SIM 4] CSIM will launch CLANG as the compiler.
    Compiling ../../../../main.cpp in debug mode
    Compiling ../../../../top.cpp in debug mode
    Generating csim.exe
+Float Machine precision: 1.19209e-07
 Running Test Cases...
-
-Wrong Result for Eigenvalue '2': 
-5.999392509 +j3.000530243
-WARNING [HLS SIM]: hls::stream 'hls::stream<hls::x_complex<float>, 0>1' contains leftover data, which may result in RTL simulation hanging.
-EVD Return Value: 1
-INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 16
-ERR: [SIM 100] 'csim_design' failed: nonzero return value.
+Covariance Return Value: 0
+EVD Return Value: 0
+Least Squares Return Value: 0
+DoA Retrieval Return Value: 0
+MDL Return Value: 0
+ESPRIT Debug Test 0
+DoAs Vector: 
+    0.000000000000
+    0.000000000000
+    0.000000000000
+Number Sources: 0
+...
+...
+ESPRIT Debug End
+ESPRIT Debug Test 1
+DoAs Vector: 
+    -20.295684814453
+    0.000000000000
+    0.000000000000
+Number Sources: 1
+...
+...
+ESPRIT Debug End
+ESPRIT Debug Test 2
+DoAs Vector: 
+    -34.033817291260
+    -20.567369461060
+    0.000000000000
+Number Sources: 2
+...
+...
+ESPRIT Debug End
+ESPRIT Debug Test 3
+DoAs Vector: 
+    0.000000000000
+    0.000000000000
+    0.000000000000
+Number Sources: 0
+...
+...
+ESPRIT Debug End
+ESPRIT Debug Test 4
+DoAs Vector: 
+    -34.576702117920
+    -20.935529708862
+    4.131176471710
+Number Sources: 3
+...
+...
+ESPRIT Debug End
+ESPRIT Return Value: 0
+Finished All Test Cases!
+INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 2000
+INFO: [SIM 1] CSim done with 0 errors.
 INFO: [SIM 3] *************** CSIM finish ***************

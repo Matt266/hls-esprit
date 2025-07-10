@@ -18,8 +18,8 @@ set ap_memory_interface_dict [dict create]
 dict set ap_memory_interface_dict r_i_re { MEM_WIDTH 32 MEM_SIZE 64 MASTER_TYPE BRAM_CTRL MEM_ADDRESS_MODE WORD_ADDRESS PACKAGE_IO port READ_LATENCY 1 }
 dict set ap_memory_interface_dict r_i_im { MEM_WIDTH 32 MEM_SIZE 64 MASTER_TYPE BRAM_CTRL MEM_ADDRESS_MODE WORD_ADDRESS PACKAGE_IO port READ_LATENCY 1 }
 set C_modelArgList {
-	{ sext_ln762 int 32 regular  }
-	{ add_ln762 int 2 regular  }
+	{ sext_ln785 int 32 regular  }
+	{ add_ln785 int 2 regular  }
 	{ rotations_0 int 64 regular {fifo 1 volatile }  }
 	{ rotations_1 int 64 regular {fifo 1 volatile }  }
 	{ rotations_2 int 64 regular {fifo 1 volatile }  }
@@ -36,8 +36,8 @@ set hasAXIMCache 0
 set hasAXIML2Cache 0
 set AXIMCacheInstDict [dict create]
 set C_modelArgMapList {[ 
-	{ "Name" : "sext_ln762", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
- 	{ "Name" : "add_ln762", "interface" : "wire", "bitwidth" : 2, "direction" : "READONLY"} , 
+	{ "Name" : "sext_ln785", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
+ 	{ "Name" : "add_ln785", "interface" : "wire", "bitwidth" : 2, "direction" : "READONLY"} , 
  	{ "Name" : "rotations_0", "interface" : "fifo", "bitwidth" : 64, "direction" : "WRITEONLY"} , 
  	{ "Name" : "rotations_1", "interface" : "fifo", "bitwidth" : 64, "direction" : "WRITEONLY"} , 
  	{ "Name" : "rotations_2", "interface" : "fifo", "bitwidth" : 64, "direction" : "WRITEONLY"} , 
@@ -82,8 +82,8 @@ set portList {
 	{ to_rot_2_din sc_out sc_lv 32 signal 9 } 
 	{ to_rot_2_full_n sc_in sc_logic 1 signal 9 } 
 	{ to_rot_2_write sc_out sc_logic 1 signal 9 } 
-	{ sext_ln762 sc_in sc_lv 32 signal 0 } 
-	{ add_ln762 sc_in sc_lv 2 signal 1 } 
+	{ sext_ln785 sc_in sc_lv 32 signal 0 } 
+	{ add_ln785 sc_in sc_lv 2 signal 1 } 
 	{ r_i_re_address0 sc_out sc_lv 4 signal 10 } 
 	{ r_i_re_ce0 sc_out sc_logic 1 signal 10 } 
 	{ r_i_re_q0 sc_in sc_lv 32 signal 10 } 
@@ -160,8 +160,8 @@ set NewPortList {[
  	{ "name": "to_rot_2_din", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "to_rot_2", "role": "din" }} , 
  	{ "name": "to_rot_2_full_n", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "to_rot_2", "role": "full_n" }} , 
  	{ "name": "to_rot_2_write", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "to_rot_2", "role": "write" }} , 
- 	{ "name": "sext_ln762", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "sext_ln762", "role": "default" }} , 
- 	{ "name": "add_ln762", "direction": "in", "datatype": "sc_lv", "bitwidth":2, "type": "signal", "bundle":{"name": "add_ln762", "role": "default" }} , 
+ 	{ "name": "sext_ln785", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "sext_ln785", "role": "default" }} , 
+ 	{ "name": "add_ln785", "direction": "in", "datatype": "sc_lv", "bitwidth":2, "type": "signal", "bundle":{"name": "add_ln785", "role": "default" }} , 
  	{ "name": "r_i_re_address0", "direction": "out", "datatype": "sc_lv", "bitwidth":4, "type": "signal", "bundle":{"name": "r_i_re", "role": "address0" }} , 
  	{ "name": "r_i_re_ce0", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "r_i_re", "role": "ce0" }} , 
  	{ "name": "r_i_re_q0", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "r_i_re", "role": "q0" }} , 
@@ -223,8 +223,8 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "sext_ln762", "Type" : "None", "Direction" : "I"},
-			{"Name" : "add_ln762", "Type" : "None", "Direction" : "I"},
+			{"Name" : "sext_ln785", "Type" : "None", "Direction" : "I"},
+			{"Name" : "add_ln785", "Type" : "None", "Direction" : "I"},
 			{"Name" : "rotations_0", "Type" : "Fifo", "Direction" : "O",
 				"BlockSignal" : [
 					{"Name" : "rotations_0_blk_n", "Type" : "RtlSignal"}]},
@@ -293,8 +293,8 @@ set RtlHierarchyInfo {[
 
 set ArgLastReadFirstWriteLatency {
 	qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3 {
-		sext_ln762 {Type I LastRead 0 FirstWrite -1}
-		add_ln762 {Type I LastRead 0 FirstWrite -1}
+		sext_ln785 {Type I LastRead 0 FirstWrite -1}
+		add_ln785 {Type I LastRead 0 FirstWrite -1}
 		rotations_0 {Type O LastRead -1 FirstWrite 21}
 		rotations_1 {Type O LastRead -1 FirstWrite 21}
 		rotations_2 {Type O LastRead -1 FirstWrite 21}
@@ -322,8 +322,8 @@ set PipelineEnableSignalInfo {[
 ]}
 
 set Spec2ImplPortList { 
-	sext_ln762 { ap_none {  { sext_ln762 in_data 0 32 } } }
-	add_ln762 { ap_none {  { add_ln762 in_data 0 2 } } }
+	sext_ln785 { ap_none {  { sext_ln785 in_data 0 32 } } }
+	add_ln785 { ap_none {  { add_ln785 in_data 0 2 } } }
 	rotations_0 { ap_fifo {  { rotations_0_din fifo_data_in 1 64 }  { rotations_0_full_n fifo_status 0 1 }  { rotations_0_write fifo_port_we 1 1 } } }
 	rotations_1 { ap_fifo {  { rotations_1_din fifo_data_in 1 64 }  { rotations_1_full_n fifo_status 0 1 }  { rotations_1_write fifo_port_we 1 1 } } }
 	rotations_2 { ap_fifo {  { rotations_2_din fifo_data_in 1 64 }  { rotations_2_full_n fifo_status 0 1 }  { rotations_2_write fifo_port_we 1 1 } } }

@@ -132,7 +132,7 @@ attribute shreg_extract : string;
 
 
 begin
-    fdiv_32ns_32ns_32_5_no_dsp_1_U708 : component top_fdiv_32ns_32ns_32_5_no_dsp_1
+    fdiv_32ns_32ns_32_5_no_dsp_1_U707 : component top_fdiv_32ns_32ns_32_5_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 5,

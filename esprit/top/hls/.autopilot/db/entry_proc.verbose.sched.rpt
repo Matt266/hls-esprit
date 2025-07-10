@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'entry_proc'
 ================================================================
-* Date:           Wed Jul  9 12:44:31 2025
+* Date:           Thu Jul 10 09:51:49 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+----------+------------+
     |  Clock |  Target  | Estimated| Uncertainty|
     +--------+----------+----------+------------+
-    |ap_clk  |  40.00 ns|  1.973 ns|    10.80 ns|
+    |ap_clk  |  40.00 ns|  1.959 ns|    10.80 ns|
     +--------+----------+----------+------------+
 
 + Latency: 
@@ -74,16 +74,16 @@ IsGatedGlobalClock: 0
 
 * FSM state operations: 
 
-State 1 <SV = 0> <Delay = 1.97>
+State 1 <SV = 0> <Delay = 1.95>
 ST_1 : Operation 2 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_c_c, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 2 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 3 [1/1] (0.00ns)   --->   "%p_read25 = read i32 @_ssdm_op_Read.ap_auto.float, i32 %p_read2"   --->   Operation 3 'read' 'p_read25' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%p_read14 = read i32 @_ssdm_op_Read.ap_auto.float, i32 %p_read1"   --->   Operation 4 'read' 'p_read14' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%p_read_7 = read i32 @_ssdm_op_Read.ap_auto.float, i32 %p_read"   --->   Operation 5 'read' 'p_read_7' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 6 [1/1] (1.97ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_fifo.floatP0A, i32 %args_c_c, i32 %p_read25"   --->   Operation 6 'write' 'write_ln0' <Predicate = true> <Delay = 1.97> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.97> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 11> <FIFO>
+ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%p_read_6 = read i32 @_ssdm_op_Read.ap_auto.float, i32 %p_read"   --->   Operation 5 'read' 'p_read_6' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (1.95ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_fifo.floatP0A, i32 %args_c_c, i32 %p_read25"   --->   Operation 6 'write' 'write_ln0' <Predicate = true> <Delay = 1.95> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.95> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 10> <FIFO>
 ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_frequency_c, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 7 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 8 [1/1] (1.97ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_fifo.floatP0A, i32 %args_frequency_c, i32 %p_read14"   --->   Operation 8 'write' 'write_ln0' <Predicate = true> <Delay = 1.97> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.97> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 11> <FIFO>
+ST_1 : Operation 8 [1/1] (1.95ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_fifo.floatP0A, i32 %args_frequency_c, i32 %p_read14"   --->   Operation 8 'write' 'write_ln0' <Predicate = true> <Delay = 1.95> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.95> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 10> <FIFO>
 ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_Delta_c, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 9 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 10 [1/1] (1.97ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_fifo.floatP0A, i32 %args_Delta_c, i32 %p_read_7"   --->   Operation 10 'write' 'write_ln0' <Predicate = true> <Delay = 1.97> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.97> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 11> <FIFO>
+ST_1 : Operation 10 [1/1] (1.95ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_fifo.floatP0A, i32 %args_Delta_c, i32 %p_read_6"   --->   Operation 10 'write' 'write_ln0' <Predicate = true> <Delay = 1.95> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.95> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 10> <FIFO>
 ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%ret_ln0 = ret"   --->   Operation 11 'ret' 'ret_ln0' <Predicate = true> <Delay = 0.00>
 
 
@@ -92,10 +92,10 @@ ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%ret_ln0 = ret"   --->   Operation 
 ============================================================
 Target clock period: 40.000ns, clock uncertainty: 10.800ns.
 
- <State 1>: 1.973ns
+ <State 1>: 1.959ns
 The critical path consists of the following:
 	wire read operation ('p_read25') on port 'p_read2' [8]  (0.000 ns)
-	fifo write operation ('write_ln0') on port 'args_c_c' [11]  (1.973 ns)
+	fifo write operation ('write_ln0') on port 'args_c_c' [11]  (1.959 ns)
 
 
 ============================================================

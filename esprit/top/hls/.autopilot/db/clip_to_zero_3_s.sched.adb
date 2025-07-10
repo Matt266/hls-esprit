@@ -2713,7 +2713,7 @@
 					<bitwidth>32</bitwidth>
 				</Value>
 				<const_type>1</const_type>
-				<content>1e-09</content>
+				<content>1e-06</content>
 			</item>
 			<item class_id_reference="16" object_id="_49">
 				<Value>

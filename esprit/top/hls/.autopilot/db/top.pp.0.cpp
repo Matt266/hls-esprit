@@ -54112,9 +54112,9 @@ void matrixMultiply(hls::stream<InputType>& matrixAStrm,
 }
 # 7 "./qr_iteration.hpp" 2
 # 1 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qrf.hpp" 1
-# 36 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qrf.hpp"
+# 37 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qrf.hpp"
 # 1 "C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/8.3.0/win64.o/nt\\lib\\gcc\\x86_64-w64-mingw32\\8.3.0\\include\\c++\\stdlib.h" 1 3
-# 37 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qrf.hpp" 2
+# 38 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qrf.hpp" 2
 
 
 namespace xf {
@@ -54189,6 +54189,7 @@ inline bool is_zero<float>(float a) {
     zero_n.f = -0.0f;
     return (v.i == zero_p.i || v.i == zero_n.i);
 }
+# 131 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qrf.hpp"
 template <>
 inline bool is_zero<double>(double a) {
     union double_cast v;
@@ -54258,6 +54259,7 @@ Function_qrf_magnitude_real:;
         y = a / b;
         mag = b * x_sqrt(ONE + y * y);
     }
+
     return mag;
 }
 
@@ -54313,6 +54315,8 @@ Function_qrf_magnitude_complex:;
         T s1 = ONE + x1_sqd;
         T s2 = x2_sqd + x3_sqd;
         T s3 = s1 + s2;
+
+
 
         return largest * x_sqrt(s3);
     }
@@ -54374,7 +54378,7 @@ Function_qrf_magnitude_complex:;
         return largest * x_sqrt(s3);
     }
 }
-# 305 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qrf.hpp"
+# 328 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qrf.hpp"
 template <typename T>
 void qrf_givens(int extra_pass, T a, T b, T& c, T& s, T& ss, T& cc, T& r) {
 Function_qrf_givens_real:;
@@ -54396,7 +54400,7 @@ Function_qrf_givens_real:;
 
     r = mag;
 }
-# 352 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qrf.hpp"
+# 375 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qrf.hpp"
 template <typename T>
 void qrf_givens(int extra_pass,
                 hls::x_complex<T> a,
@@ -54890,7 +54894,7 @@ row_assign_loop:
     }
 
 }
-# 861 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qrf.hpp"
+# 884 "C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\\qrf.hpp"
 template <bool TransposedQ,
           int RowsA,
           int ColsA,
@@ -55085,10 +55089,11 @@ void qr_iteration(hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<h
     }
 
     iteration_loop: for(unsigned int i = 0; i < iters; i++){
+
         qr_single_iteration<N>(matrixTinStrm, matrixToutStrm, matrixUinStrm, matrixUoutStrm);
 
-        VITIS_LOOP_194_5: for(int r = 0; r < N; r++){
-            VITIS_LOOP_195_6: for(int c = 0; c < N; c++){
+        VITIS_LOOP_195_5: for(int r = 0; r < N; r++){
+            VITIS_LOOP_196_6: for(int c = 0; c < N; c++){
 #pragma HLS PIPELINE
  matrixTinStrm.write(matrixToutStrm.read());
             matrixUinStrm.write(matrixUoutStrm.read());
@@ -55096,8 +55101,8 @@ void qr_iteration(hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<h
         }
     }
 
-    VITIS_LOOP_203_7: for(int r = 0; r < N; r++){
-        VITIS_LOOP_204_8: for(int c = 0; c < N; c++){
+    VITIS_LOOP_204_7: for(int r = 0; r < N; r++){
+        VITIS_LOOP_205_8: for(int c = 0; c < N; c++){
 #pragma HLS PIPELINE
  hls::x_complex<float> val_eigval = matrixTinStrm.read();
             hls::x_complex<float> val_eigvec = matrixUinStrm.read();
@@ -55674,25 +55679,21 @@ inline int minimum_index(int N, float array[N]){
     return min_idx;
 }
 
-struct default_mdl_traits{
-    static constexpr float tol = 1e-6;
-};
-
-template <int N, typename MDL_TRAITS = default_mdl_traits>
-void mdl(int numberSnapshots, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm, int& numberSources){
+template <int N>
+void mdl(int numberSnapshots, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm, int& numberSources, float tol = 1e-6){
     float eigvals[N];
     float noise_eigvals[N][N];
     float mdl_costs[N];
 
-    VITIS_LOOP_47_1: for(int i = 0; i < N; i++){
+    VITIS_LOOP_43_1: for(int i = 0; i < N; i++){
 #pragma HLS PIPELINE
  float eigval = vectorEigvalsStrm.read().real();
-        eigvals[i] = eigval > MDL_TRAITS::tol ? eigval : MDL_TRAITS::tol;
+        eigvals[i] = eigval > tol ? eigval : tol;
     }
 
-    VITIS_LOOP_53_2: for(int d = 0; d < N; d++){
+    VITIS_LOOP_49_2: for(int d = 0; d < N; d++){
 #pragma HLS UNROLL
- VITIS_LOOP_55_3: for(int i = 0; i < (N-d); i++){
+ VITIS_LOOP_51_3: for(int i = 0; i < (N-d); i++){
 #pragma HLS UNROLL
  noise_eigvals[d][i] = eigvals[d+i];
         }
@@ -55715,7 +55716,7 @@ void mdl(int numberSnapshots, hls::stream<hls::x_complex<float>> &vectorEigvalsS
 
 
 template<int N>
-void diagonal_loading(hls::stream<hls::x_complex<float>> &matrixInStrm, hls::stream<hls::x_complex<float>> &matrixOutStrm, float loading_val=1e-9){
+void diagonal_loading(hls::stream<hls::x_complex<float>> &matrixInStrm, hls::stream<hls::x_complex<float>> &matrixOutStrm, float loading_val=1e-6){
     VITIS_LOOP_10_1: for(int r = 0; r < N; r++){
         VITIS_LOOP_11_2: for(int c = 0; c < N; c++){
 #pragma HLS PIPELINE
@@ -55753,7 +55754,7 @@ void partition_least_squares(int numberSources, hls::stream<hls::x_complex<float
  hls::x_complex<float> valA;
             hls::x_complex<float> valB;
 
-            if(c <= numberSources){
+            if(c < numberSources){
                 valA = matrixEigvecs[r][c];
                 valB = matrixEigvecs[r+1][c];
             } else {
@@ -55777,7 +55778,7 @@ void partition_least_squares(int numberSources, hls::stream<hls::x_complex<float
 }
 
 template<int N>
-void clip_to_zero(hls::stream<hls::x_complex<float>> &vectorInStrm, hls::stream<hls::x_complex<float>> &vectorOutStrm, float tol=1e-9){
+void clip_to_zero(hls::stream<hls::x_complex<float>> &vectorInStrm, hls::stream<hls::x_complex<float>> &vectorOutStrm, float tol=1e-6){
     VITIS_LOOP_72_1: for(int r = 0; r < N; r++){
 #pragma HLS PIPELINE
  hls::x_complex<float> val = vectorInStrm.read();
@@ -55799,8 +55800,12 @@ struct esprit_args{
     int num_snapshots;
 };
 
+inline void output_number_sources(int numberSourceIn, int& numberSourcesOut){
+    numberSourcesOut = numberSourceIn;
+}
+
 template <int N, int vec_iters=180, int val_iters=180>
-void esprit(const esprit_args &args, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<float> &vectorDoAsStrm, int& numberSources, float loading_val=1e-9, float clipping_tol=1e-9){
+void esprit(const esprit_args &args, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<float> &vectorDoAsStrm, int& numberSources, float clipping_tol_mdl=1e-6, float loading_val=1e-6, float clipping_tol=1e-6){
 #pragma HLS DATAFLOW
  hls::stream<hls::x_complex<float>> matrixCovarianceStrm;
 #pragma HLS STREAM variable = matrixCovarianceStrm depth = N*N
@@ -55825,14 +55830,14 @@ void esprit(const esprit_args &args, hls::stream<hls::x_complex<float>> &vectorX
 
     welford_covariance<N>(args.num_snapshots, vectorXStrm, matrixCovarianceStrm);
     qr_iteration<N, vec_iters>(matrixCovarianceStrm, vectorCovarianceEigvalsStrm, matrixCovarianceEigvecsStrm);
-    mdl<N>(args.num_snapshots, vectorCovarianceEigvalsStrm, number_sources);
+    mdl<N>(args.num_snapshots, vectorCovarianceEigvalsStrm, number_sources, clipping_tol_mdl);
     partition_least_squares<N>(number_sources, matrixCovarianceEigvecsStrm, matrixTempLeastSquaresAStrm, matrixLeastSquaresBStrm);
     diagonal_loading<N-1>(matrixTempLeastSquaresAStrm, matrixLeastSquaresAStrm, loading_val);
     least_squares<N-1>(matrixLeastSquaresAStrm, matrixLeastSquaresBStrm, matrixPsiStrm);
     qr_iteration<N-1, val_iters>(matrixPsiStrm, matrixTempPhiStrm);
     clip_to_zero<N-1>(matrixTempPhiStrm, matrixPhiStrm, clipping_tol);
     retrieve_doas<N-1>(args.Delta, args.frequency, args.c, matrixPhiStrm, vectorDoAsStrm);
-    numberSources = number_sources;
+    output_number_sources(number_sources, numberSources);
 }
 # 3 "top.cpp" 2
 
@@ -55857,6 +55862,6 @@ __attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args,
 
  int numberSources;
     esprit_args internal_args = {.Delta = args->Delta, .frequency = args->frequency, .c=args->c, .num_snapshots = num_snapshots};
-    esprit<N, 10>(internal_args, vectorXStrm, vectorDoAsStrm, numberSources);
+    esprit<N, 50, 100>(internal_args, vectorXStrm, vectorDoAsStrm, numberSources);
     NumberSourcesStrm.write(numberSources);
 }

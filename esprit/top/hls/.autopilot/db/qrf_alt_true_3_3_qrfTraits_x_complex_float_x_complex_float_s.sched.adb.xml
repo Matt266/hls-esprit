@@ -11,14 +11,14 @@
 
 <trans id="149" from="2" to="3">
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln739" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln762" val="0"/>
 </and_exp></or_exp>
 </condition>
 </trans>
 
 <trans id="152" from="2" to="4">
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln739" val="1"/>
+<or_exp><and_exp><literal name="icmp_ln762" val="1"/>
 </and_exp></or_exp>
 </condition>
 </trans>
@@ -31,14 +31,14 @@
 
 <trans id="153" from="4" to="5">
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln760" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln783" val="0"/>
 </and_exp></or_exp>
 </condition>
 </trans>
 
 <trans id="162" from="4" to="10">
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln760" val="1"/>
+<or_exp><and_exp><literal name="icmp_ln783" val="1"/>
 </and_exp></or_exp>
 </condition>
 </trans>
@@ -63,14 +63,14 @@
 
 <trans id="158" from="8" to="9">
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 </trans>
 
 <trans id="161" from="8" to="4">
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="0"/>
+<or_exp><and_exp><literal name="and_ln809" val="0"/>
 </and_exp></or_exp>
 </condition>
 </trans>
@@ -83,7 +83,7 @@
 
 <trans id="163" from="10" to="11">
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln826" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln849" val="0"/>
 </and_exp></or_exp>
 </condition>
 </trans>
@@ -590,10 +590,10 @@ entry:31 %r_i_im = alloca i64 1
 
 <Node id="40" bw="0" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-entry:32 %store_ln739 = store i2 0, i2 %r
+entry:32 %store_ln762 = store i2 0, i2 %r
 
 ]]></Node>
-<StgValue><ssdm name="store_ln739"/></StgValue>
+<StgValue><ssdm name="store_ln762"/></StgValue>
 </operation>
 
 <operation id="45" st_id="1" stage="1" lat="1">
@@ -605,10 +605,10 @@ entry:32 %store_ln739 = store i2 0, i2 %r
 
 <Node id="41" bw="0" op_0_bw="0">
 <![CDATA[
-entry:33 %br_ln739 = br void %col_copy_q_i
+entry:33 %br_ln762 = br void %col_copy_q_i
 
 ]]></Node>
-<StgValue><ssdm name="br_ln739"/></StgValue>
+<StgValue><ssdm name="br_ln762"/></StgValue>
 </operation>
 </state>
 
@@ -638,10 +638,10 @@ col_copy_q_i:0 %r_2 = load i2 %r
 
 <Node id="44" bw="1" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-col_copy_q_i:1 %icmp_ln739 = icmp_eq  i2 %r_2, i2 3
+col_copy_q_i:1 %icmp_ln762 = icmp_eq  i2 %r_2, i2 3
 
 ]]></Node>
-<StgValue><ssdm name="icmp_ln739"/></StgValue>
+<StgValue><ssdm name="icmp_ln762"/></StgValue>
 </operation>
 
 <operation id="48" st_id="2" stage="1" lat="1">
@@ -653,10 +653,10 @@ col_copy_q_i:1 %icmp_ln739 = icmp_eq  i2 %r_2, i2 3
 
 <Node id="45" bw="2" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-col_copy_q_i:2 %add_ln739 = add i2 %r_2, i2 1
+col_copy_q_i:2 %add_ln762 = add i2 %r_2, i2 1
 
 ]]></Node>
-<StgValue><ssdm name="add_ln739"/></StgValue>
+<StgValue><ssdm name="add_ln762"/></StgValue>
 </operation>
 
 <operation id="49" st_id="2" stage="1" lat="1">
@@ -668,17 +668,17 @@ col_copy_q_i:2 %add_ln739 = add i2 %r_2, i2 1
 
 <Node id="46" bw="0" op_0_bw="1" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-col_copy_q_i:3 %br_ln739 = br i1 %icmp_ln739, void %xlx_merge_loop.col_copy_q_i.6_begin, void %calc_rotations.preheader
+col_copy_q_i:3 %br_ln762 = br i1 %icmp_ln762, void %xlx_merge_loop.col_copy_q_i.6_begin, void %calc_rotations.preheader
 
 ]]></Node>
-<StgValue><ssdm name="br_ln739"/></StgValue>
+<StgValue><ssdm name="br_ln762"/></StgValue>
 </operation>
 
 <operation id="50" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln739" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln762" val="0"/>
 </and_exp></or_exp>
 </condition>
 
@@ -694,7 +694,7 @@ xlx_merge_loop.col_copy_q_i.6_begin:0 %r_cast = zext i2 %r_2
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln739" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln762" val="0"/>
 </and_exp></or_exp>
 </condition>
 
@@ -710,7 +710,7 @@ xlx_merge_loop.col_copy_q_i.6_begin:1 %p_shl1 = bitconcatenate i4 @_ssdm_op_BitC
 <core>Adder</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln739" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln762" val="0"/>
 </and_exp></or_exp>
 </condition>
 
@@ -726,7 +726,7 @@ xlx_merge_loop.col_copy_q_i.6_begin:2 %empty_102 = sub i4 %p_shl1, i4 %r_cast
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln739" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln762" val="0"/>
 </and_exp></or_exp>
 </condition>
 
@@ -742,39 +742,39 @@ xlx_merge_loop.col_copy_q_i.6_begin:5 %empty_103 = wait i32 @_ssdm_op_Wait
 <core></core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln739" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln762" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="54" bw="0" op_0_bw="0" op_1_bw="4" op_2_bw="32" op_3_bw="32" op_4_bw="64" op_5_bw="32" op_6_bw="32" op_7_bw="2" op_8_bw="4" op_9_bw="0">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.6_begin:6 %call_ln739 = call void @qrf_alt<true,3,3,qrfTraits,x_complex,x_complex >_Pipeline_col_copy_r_i, i4 %empty_102, i32 %r_i_re, i32 %r_i_im, i64 %matrixLeastSquaresAStrm, i32 %q_i_re, i32 %q_i_im, i2 %r_2, i4 %p_shl1
+xlx_merge_loop.col_copy_q_i.6_begin:6 %call_ln762 = call void @qrf_alt<true,3,3,qrfTraits,x_complex,x_complex >_Pipeline_col_copy_r_i, i4 %empty_102, i32 %r_i_re, i32 %r_i_im, i64 %matrixLeastSquaresAStrm, i32 %q_i_re, i32 %q_i_im, i2 %r_2, i4 %p_shl1
 
 ]]></Node>
-<StgValue><ssdm name="call_ln739"/></StgValue>
+<StgValue><ssdm name="call_ln762"/></StgValue>
 </operation>
 
 <operation id="55" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln739" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln762" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="55" bw="0" op_0_bw="2" op_1_bw="2" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.6_begin:7 %store_ln739 = store i2 %add_ln739, i2 %r
+xlx_merge_loop.col_copy_q_i.6_begin:7 %store_ln762 = store i2 %add_ln762, i2 %r
 
 ]]></Node>
-<StgValue><ssdm name="store_ln739"/></StgValue>
+<StgValue><ssdm name="store_ln762"/></StgValue>
 </operation>
 
 <operation id="56" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln739" val="1"/>
+<or_exp><and_exp><literal name="icmp_ln762" val="1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -790,7 +790,7 @@ calc_rotations.preheader:0 %seq_cnt = alloca i32 1
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln739" val="1"/>
+<or_exp><and_exp><literal name="icmp_ln762" val="1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -806,48 +806,48 @@ calc_rotations.preheader:1 %batch_num = alloca i32 1
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln739" val="1"/>
+<or_exp><and_exp><literal name="icmp_ln762" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="60" bw="0" op_0_bw="3" op_1_bw="3">
 <![CDATA[
-calc_rotations.preheader:2 %store_ln760 = store i3 0, i3 %batch_num
+calc_rotations.preheader:2 %store_ln783 = store i3 0, i3 %batch_num
 
 ]]></Node>
-<StgValue><ssdm name="store_ln760"/></StgValue>
+<StgValue><ssdm name="store_ln783"/></StgValue>
 </operation>
 
 <operation id="59" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln739" val="1"/>
+<or_exp><and_exp><literal name="icmp_ln762" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="61" bw="0" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-calc_rotations.preheader:3 %store_ln725 = store i32 0, i32 %seq_cnt
+calc_rotations.preheader:3 %store_ln748 = store i32 0, i32 %seq_cnt
 
 ]]></Node>
-<StgValue><ssdm name="store_ln725"/></StgValue>
+<StgValue><ssdm name="store_ln748"/></StgValue>
 </operation>
 
 <operation id="60" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln739" val="1"/>
+<or_exp><and_exp><literal name="icmp_ln762" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="62" bw="0" op_0_bw="0">
 <![CDATA[
-calc_rotations.preheader:4 %br_ln760 = br void %calc_rotations
+calc_rotations.preheader:4 %br_ln783 = br void %calc_rotations
 
 ]]></Node>
-<StgValue><ssdm name="br_ln760"/></StgValue>
+<StgValue><ssdm name="br_ln783"/></StgValue>
 </operation>
 </state>
 
@@ -862,10 +862,10 @@ calc_rotations.preheader:4 %br_ln760 = br void %calc_rotations
 
 <Node id="51" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.6_begin:3 %speclooptripcount_ln739 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 3, i64 3, i64 3
+xlx_merge_loop.col_copy_q_i.6_begin:3 %speclooptripcount_ln762 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 3, i64 3, i64 3
 
 ]]></Node>
-<StgValue><ssdm name="speclooptripcount_ln739"/></StgValue>
+<StgValue><ssdm name="speclooptripcount_ln762"/></StgValue>
 </operation>
 
 <operation id="62" st_id="3" stage="1" lat="1">
@@ -877,10 +877,10 @@ xlx_merge_loop.col_copy_q_i.6_begin:3 %speclooptripcount_ln739 = speclooptripcou
 
 <Node id="52" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.6_begin:4 %specloopname_ln739 = specloopname void @_ssdm_op_SpecLoopName, void @empty_21
+xlx_merge_loop.col_copy_q_i.6_begin:4 %specloopname_ln762 = specloopname void @_ssdm_op_SpecLoopName, void @empty_21
 
 ]]></Node>
-<StgValue><ssdm name="specloopname_ln739"/></StgValue>
+<StgValue><ssdm name="specloopname_ln762"/></StgValue>
 </operation>
 
 <operation id="63" st_id="3" stage="1" lat="2">
@@ -892,10 +892,10 @@ xlx_merge_loop.col_copy_q_i.6_begin:4 %specloopname_ln739 = specloopname void @_
 
 <Node id="54" bw="0" op_0_bw="0" op_1_bw="4" op_2_bw="32" op_3_bw="32" op_4_bw="64" op_5_bw="32" op_6_bw="32" op_7_bw="2" op_8_bw="4" op_9_bw="0">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.6_begin:6 %call_ln739 = call void @qrf_alt<true,3,3,qrfTraits,x_complex,x_complex >_Pipeline_col_copy_r_i, i4 %empty_102, i32 %r_i_re, i32 %r_i_im, i64 %matrixLeastSquaresAStrm, i32 %q_i_re, i32 %q_i_im, i2 %r_2, i4 %p_shl1
+xlx_merge_loop.col_copy_q_i.6_begin:6 %call_ln762 = call void @qrf_alt<true,3,3,qrfTraits,x_complex,x_complex >_Pipeline_col_copy_r_i, i4 %empty_102, i32 %r_i_re, i32 %r_i_im, i64 %matrixLeastSquaresAStrm, i32 %q_i_re, i32 %q_i_im, i2 %r_2, i4 %p_shl1
 
 ]]></Node>
-<StgValue><ssdm name="call_ln739"/></StgValue>
+<StgValue><ssdm name="call_ln762"/></StgValue>
 </operation>
 
 <operation id="64" st_id="3" stage="1" lat="1">
@@ -907,10 +907,10 @@ xlx_merge_loop.col_copy_q_i.6_begin:6 %call_ln739 = call void @qrf_alt<true,3,3,
 
 <Node id="56" bw="0" op_0_bw="0">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.6_begin:8 %br_ln739 = br void %col_copy_q_i
+xlx_merge_loop.col_copy_q_i.6_begin:8 %br_ln762 = br void %col_copy_q_i
 
 ]]></Node>
-<StgValue><ssdm name="br_ln739"/></StgValue>
+<StgValue><ssdm name="br_ln762"/></StgValue>
 </operation>
 </state>
 
@@ -940,10 +940,10 @@ calc_rotations:0 %batch_num_1 = load i3 %batch_num
 
 <Node id="65" bw="1" op_0_bw="3" op_1_bw="3">
 <![CDATA[
-calc_rotations:1 %icmp_ln760 = icmp_eq  i3 %batch_num_1, i3 4
+calc_rotations:1 %icmp_ln783 = icmp_eq  i3 %batch_num_1, i3 4
 
 ]]></Node>
-<StgValue><ssdm name="icmp_ln760"/></StgValue>
+<StgValue><ssdm name="icmp_ln783"/></StgValue>
 </operation>
 
 <operation id="67" st_id="4" stage="1" lat="1">
@@ -955,10 +955,10 @@ calc_rotations:1 %icmp_ln760 = icmp_eq  i3 %batch_num_1, i3 4
 
 <Node id="66" bw="3" op_0_bw="3" op_1_bw="3">
 <![CDATA[
-calc_rotations:2 %add_ln760 = add i3 %batch_num_1, i3 1
+calc_rotations:2 %add_ln783 = add i3 %batch_num_1, i3 1
 
 ]]></Node>
-<StgValue><ssdm name="add_ln760"/></StgValue>
+<StgValue><ssdm name="add_ln783"/></StgValue>
 </operation>
 
 <operation id="68" st_id="4" stage="1" lat="1">
@@ -970,39 +970,39 @@ calc_rotations:2 %add_ln760 = add i3 %batch_num_1, i3 1
 
 <Node id="67" bw="0" op_0_bw="1" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-calc_rotations:3 %br_ln760 = br i1 %icmp_ln760, void %calc_rotations.split, void %col_assign_loop.preheader
+calc_rotations:3 %br_ln783 = br i1 %icmp_ln783, void %calc_rotations.split, void %col_assign_loop.preheader
 
 ]]></Node>
-<StgValue><ssdm name="br_ln760"/></StgValue>
+<StgValue><ssdm name="br_ln783"/></StgValue>
 </operation>
 
 <operation id="69" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln760" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln783" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="70" bw="64" op_0_bw="3">
 <![CDATA[
-calc_rotations.split:1 %zext_ln760 = zext i3 %batch_num_1
+calc_rotations.split:1 %zext_ln783 = zext i3 %batch_num_1
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln760"/></StgValue>
+<StgValue><ssdm name="zext_ln783"/></StgValue>
 </operation>
 
 <operation id="70" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln760" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln783" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="73" bw="3" op_0_bw="1" op_1_bw="64" op_2_bw="64">
 <![CDATA[
-calc_rotations.split:4 %CONFIG_BATCH_CNTS_addr = getelementptr i1 %CONFIG_BATCH_CNTS, i64 0, i64 %zext_ln760
+calc_rotations.split:4 %CONFIG_BATCH_CNTS_addr = getelementptr i1 %CONFIG_BATCH_CNTS, i64 0, i64 %zext_ln783
 
 ]]></Node>
 <StgValue><ssdm name="CONFIG_BATCH_CNTS_addr"/></StgValue>
@@ -1012,7 +1012,7 @@ calc_rotations.split:4 %CONFIG_BATCH_CNTS_addr = getelementptr i1 %CONFIG_BATCH_
 <core>ROM</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln760" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln783" val="0"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1028,7 +1028,7 @@ calc_rotations.split:5 %CONFIG_BATCH_CNTS_load = load i3 %CONFIG_BATCH_CNTS_addr
 <core>Cmp</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln760" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln783" val="0"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1044,7 +1044,7 @@ calc_rotations.split:7 %cmp60 = icmp_eq  i3 %batch_num_1, i3 3
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln760" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln783" val="0"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1060,7 +1060,7 @@ calc_rotations.split:8 %empty_104 = wait i32 @_ssdm_op_Wait
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln760" val="1"/>
+<or_exp><and_exp><literal name="icmp_ln783" val="1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1076,32 +1076,32 @@ col_assign_loop.preheader:0 %r_1 = alloca i32 1
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln760" val="1"/>
+<or_exp><and_exp><literal name="icmp_ln783" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="132" bw="0" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-col_assign_loop.preheader:1 %store_ln826 = store i2 0, i2 %r_1
+col_assign_loop.preheader:1 %store_ln849 = store i2 0, i2 %r_1
 
 ]]></Node>
-<StgValue><ssdm name="store_ln826"/></StgValue>
+<StgValue><ssdm name="store_ln849"/></StgValue>
 </operation>
 
 <operation id="76" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln760" val="1"/>
+<or_exp><and_exp><literal name="icmp_ln783" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="133" bw="0" op_0_bw="0">
 <![CDATA[
-col_assign_loop.preheader:2 %br_ln826 = br void %col_assign_loop
+col_assign_loop.preheader:2 %br_ln849 = br void %col_assign_loop
 
 ]]></Node>
-<StgValue><ssdm name="br_ln826"/></StgValue>
+<StgValue><ssdm name="br_ln849"/></StgValue>
 </operation>
 </state>
 
@@ -1146,10 +1146,10 @@ calc_rotations.split:5 %CONFIG_BATCH_CNTS_load = load i3 %CONFIG_BATCH_CNTS_addr
 
 <Node id="78" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="1" op_3_bw="64" op_4_bw="64" op_5_bw="64" op_6_bw="64" op_7_bw="64" op_8_bw="32" op_9_bw="32" op_10_bw="32" op_11_bw="32" op_12_bw="32" op_13_bw="1" op_14_bw="1" op_15_bw="2" op_16_bw="2" op_17_bw="0">
 <![CDATA[
-calc_rotations.split:9 %call_ln762 = call void @qrf_alt<true,3,3,qrfTraits,x_complex,x_complex >_Pipeline_calc_rotations, i32 %seq_cnt_load, i1 %CONFIG_BATCH_CNTS_load, i64 %rotations_0, i64 %rotations_1, i64 %rotations_2, i64 %rotations_3, i64 %rotations_4, i32 %to_rot, i32 %to_rot_1, i32 %to_rot_2, i32 %r_i_re, i32 %r_i_im, i1 %cmp60, i1 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2
+calc_rotations.split:9 %call_ln785 = call void @qrf_alt<true,3,3,qrfTraits,x_complex,x_complex >_Pipeline_calc_rotations, i32 %seq_cnt_load, i1 %CONFIG_BATCH_CNTS_load, i64 %rotations_0, i64 %rotations_1, i64 %rotations_2, i64 %rotations_3, i64 %rotations_4, i32 %to_rot, i32 %to_rot_1, i32 %to_rot_2, i32 %r_i_re, i32 %r_i_im, i1 %cmp60, i1 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2
 
 ]]></Node>
-<StgValue><ssdm name="call_ln762"/></StgValue>
+<StgValue><ssdm name="call_ln785"/></StgValue>
 </operation>
 </state>
 
@@ -1164,10 +1164,10 @@ calc_rotations.split:9 %call_ln762 = call void @qrf_alt<true,3,3,qrfTraits,x_com
 
 <Node id="78" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="1" op_3_bw="64" op_4_bw="64" op_5_bw="64" op_6_bw="64" op_7_bw="64" op_8_bw="32" op_9_bw="32" op_10_bw="32" op_11_bw="32" op_12_bw="32" op_13_bw="1" op_14_bw="1" op_15_bw="2" op_16_bw="2" op_17_bw="0">
 <![CDATA[
-calc_rotations.split:9 %call_ln762 = call void @qrf_alt<true,3,3,qrfTraits,x_complex,x_complex >_Pipeline_calc_rotations, i32 %seq_cnt_load, i1 %CONFIG_BATCH_CNTS_load, i64 %rotations_0, i64 %rotations_1, i64 %rotations_2, i64 %rotations_3, i64 %rotations_4, i32 %to_rot, i32 %to_rot_1, i32 %to_rot_2, i32 %r_i_re, i32 %r_i_im, i1 %cmp60, i1 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2
+calc_rotations.split:9 %call_ln785 = call void @qrf_alt<true,3,3,qrfTraits,x_complex,x_complex >_Pipeline_calc_rotations, i32 %seq_cnt_load, i1 %CONFIG_BATCH_CNTS_load, i64 %rotations_0, i64 %rotations_1, i64 %rotations_2, i64 %rotations_3, i64 %rotations_4, i32 %to_rot, i32 %to_rot_1, i32 %to_rot_2, i32 %r_i_re, i32 %r_i_im, i1 %cmp60, i1 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2
 
 ]]></Node>
-<StgValue><ssdm name="call_ln762"/></StgValue>
+<StgValue><ssdm name="call_ln785"/></StgValue>
 </operation>
 </state>
 
@@ -1182,10 +1182,10 @@ calc_rotations.split:9 %call_ln762 = call void @qrf_alt<true,3,3,qrfTraits,x_com
 
 <Node id="71" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64">
 <![CDATA[
-calc_rotations.split:2 %speclooptripcount_ln760 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4
+calc_rotations.split:2 %speclooptripcount_ln783 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4
 
 ]]></Node>
-<StgValue><ssdm name="speclooptripcount_ln760"/></StgValue>
+<StgValue><ssdm name="speclooptripcount_ln783"/></StgValue>
 </operation>
 
 <operation id="82" st_id="7" stage="1" lat="1">
@@ -1197,10 +1197,10 @@ calc_rotations.split:2 %speclooptripcount_ln760 = speclooptripcount void @_ssdm_
 
 <Node id="72" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-calc_rotations.split:3 %specloopname_ln760 = specloopname void @_ssdm_op_SpecLoopName, void @empty_30
+calc_rotations.split:3 %specloopname_ln783 = specloopname void @_ssdm_op_SpecLoopName, void @empty_30
 
 ]]></Node>
-<StgValue><ssdm name="specloopname_ln760"/></StgValue>
+<StgValue><ssdm name="specloopname_ln783"/></StgValue>
 </operation>
 
 <operation id="83" st_id="7" stage="1" lat="1">
@@ -1259,10 +1259,10 @@ calc_rotations.split:11 %seq_cnt_1 = add i32 %seq_cnt_load, i32 %CONFIG_BATCH_CN
 
 <Node id="81" bw="32" op_0_bw="1" op_1_bw="32" op_2_bw="32">
 <![CDATA[
-calc_rotations.split:12 %select_ln786 = select i1 %CONFIG_BATCH_CNTS_load, i32 %seq_cnt_1, i32 %seq_cnt_load
+calc_rotations.split:12 %select_ln809 = select i1 %CONFIG_BATCH_CNTS_load, i32 %seq_cnt_1, i32 %seq_cnt_load
 
 ]]></Node>
-<StgValue><ssdm name="select_ln786"/></StgValue>
+<StgValue><ssdm name="select_ln809"/></StgValue>
 </operation>
 
 <operation id="87" st_id="7" stage="1" lat="1">
@@ -1274,10 +1274,10 @@ calc_rotations.split:12 %select_ln786 = select i1 %CONFIG_BATCH_CNTS_load, i32 %
 
 <Node id="82" bw="0" op_0_bw="0">
 <![CDATA[
-calc_rotations.split:13 %br_ln786 = br void %for.body105
+calc_rotations.split:13 %br_ln809 = br void %for.body105
 
 ]]></Node>
-<StgValue><ssdm name="br_ln786"/></StgValue>
+<StgValue><ssdm name="br_ln809"/></StgValue>
 </operation>
 </state>
 
@@ -1307,10 +1307,10 @@ for.body105:0 %px_cnt = phi i1 1, void %calc_rotations.split, i1 0, void %xlx_me
 
 <Node id="85" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-for.body105:1 %and_ln786 = and i1 %CONFIG_BATCH_CNTS_load, i1 %px_cnt
+for.body105:1 %and_ln809 = and i1 %CONFIG_BATCH_CNTS_load, i1 %px_cnt
 
 ]]></Node>
-<StgValue><ssdm name="and_ln786"/></StgValue>
+<StgValue><ssdm name="and_ln809"/></StgValue>
 </operation>
 
 <operation id="90" st_id="8" stage="1" lat="1">
@@ -1337,17 +1337,17 @@ for.body105:2 %speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoop
 
 <Node id="87" bw="0" op_0_bw="1" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-for.body105:3 %br_ln786 = br i1 %and_ln786, void %for.inc173.loopexit, void %xlx_merge_loop.for.body105.5_begin
+for.body105:3 %br_ln809 = br i1 %and_ln809, void %for.inc173.loopexit, void %xlx_merge_loop.for.body105.5_begin
 
 ]]></Node>
-<StgValue><ssdm name="br_ln786"/></StgValue>
+<StgValue><ssdm name="br_ln809"/></StgValue>
 </operation>
 
 <operation id="92" st_id="8" stage="1" lat="1">
 <core>FIFO_SRL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1363,45 +1363,45 @@ xlx_merge_loop.for.body105.5_begin:1 %rotations_0_read = read i64 @_ssdm_op_Read
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="91" bw="32" op_0_bw="64">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:2 %trunc_ln788 = trunc i64 %rotations_0_read
+xlx_merge_loop.for.body105.5_begin:2 %trunc_ln811 = trunc i64 %rotations_0_read
 
 ]]></Node>
-<StgValue><ssdm name="trunc_ln788"/></StgValue>
+<StgValue><ssdm name="trunc_ln811"/></StgValue>
 </operation>
 
 <operation id="94" st_id="8" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="92" bw="32" op_0_bw="32" op_1_bw="64" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:3 %trunc_ln788_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %rotations_0_read, i32 32, i32 63
+xlx_merge_loop.for.body105.5_begin:3 %trunc_ln811_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %rotations_0_read, i32 32, i32 63
 
 ]]></Node>
-<StgValue><ssdm name="trunc_ln788_1"/></StgValue>
+<StgValue><ssdm name="trunc_ln811_1"/></StgValue>
 </operation>
 
 <operation id="95" st_id="8" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="93" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:4 %G_delay_re = bitcast i32 %trunc_ln788
+xlx_merge_loop.for.body105.5_begin:4 %G_delay_re = bitcast i32 %trunc_ln811
 
 ]]></Node>
 <StgValue><ssdm name="G_delay_re"/></StgValue>
@@ -1411,13 +1411,13 @@ xlx_merge_loop.for.body105.5_begin:4 %G_delay_re = bitcast i32 %trunc_ln788
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="94" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:5 %G_delay_im = bitcast i32 %trunc_ln788_1
+xlx_merge_loop.for.body105.5_begin:5 %G_delay_im = bitcast i32 %trunc_ln811_1
 
 ]]></Node>
 <StgValue><ssdm name="G_delay_im"/></StgValue>
@@ -1427,7 +1427,7 @@ xlx_merge_loop.for.body105.5_begin:5 %G_delay_im = bitcast i32 %trunc_ln788_1
 <core>FIFO_SRL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1443,45 +1443,45 @@ xlx_merge_loop.for.body105.5_begin:6 %rotations_1_read = read i64 @_ssdm_op_Read
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="96" bw="32" op_0_bw="64">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:7 %trunc_ln789 = trunc i64 %rotations_1_read
+xlx_merge_loop.for.body105.5_begin:7 %trunc_ln812 = trunc i64 %rotations_1_read
 
 ]]></Node>
-<StgValue><ssdm name="trunc_ln789"/></StgValue>
+<StgValue><ssdm name="trunc_ln812"/></StgValue>
 </operation>
 
 <operation id="99" st_id="8" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="97" bw="32" op_0_bw="32" op_1_bw="64" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:8 %trunc_ln789_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %rotations_1_read, i32 32, i32 63
+xlx_merge_loop.for.body105.5_begin:8 %trunc_ln812_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %rotations_1_read, i32 32, i32 63
 
 ]]></Node>
-<StgValue><ssdm name="trunc_ln789_1"/></StgValue>
+<StgValue><ssdm name="trunc_ln812_1"/></StgValue>
 </operation>
 
 <operation id="100" st_id="8" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="98" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:9 %G_delay_re_1 = bitcast i32 %trunc_ln789
+xlx_merge_loop.for.body105.5_begin:9 %G_delay_re_1 = bitcast i32 %trunc_ln812
 
 ]]></Node>
 <StgValue><ssdm name="G_delay_re_1"/></StgValue>
@@ -1491,13 +1491,13 @@ xlx_merge_loop.for.body105.5_begin:9 %G_delay_re_1 = bitcast i32 %trunc_ln789
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="99" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:10 %G_delay_im_1 = bitcast i32 %trunc_ln789_1
+xlx_merge_loop.for.body105.5_begin:10 %G_delay_im_1 = bitcast i32 %trunc_ln812_1
 
 ]]></Node>
 <StgValue><ssdm name="G_delay_im_1"/></StgValue>
@@ -1507,7 +1507,7 @@ xlx_merge_loop.for.body105.5_begin:10 %G_delay_im_1 = bitcast i32 %trunc_ln789_1
 <core>FIFO_SRL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1523,45 +1523,45 @@ xlx_merge_loop.for.body105.5_begin:11 %rotations_2_read = read i64 @_ssdm_op_Rea
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="101" bw="32" op_0_bw="64">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:12 %trunc_ln790 = trunc i64 %rotations_2_read
+xlx_merge_loop.for.body105.5_begin:12 %trunc_ln813 = trunc i64 %rotations_2_read
 
 ]]></Node>
-<StgValue><ssdm name="trunc_ln790"/></StgValue>
+<StgValue><ssdm name="trunc_ln813"/></StgValue>
 </operation>
 
 <operation id="104" st_id="8" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="102" bw="32" op_0_bw="32" op_1_bw="64" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:13 %trunc_ln790_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %rotations_2_read, i32 32, i32 63
+xlx_merge_loop.for.body105.5_begin:13 %trunc_ln813_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %rotations_2_read, i32 32, i32 63
 
 ]]></Node>
-<StgValue><ssdm name="trunc_ln790_1"/></StgValue>
+<StgValue><ssdm name="trunc_ln813_1"/></StgValue>
 </operation>
 
 <operation id="105" st_id="8" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="103" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:14 %G_delay_re_2 = bitcast i32 %trunc_ln790
+xlx_merge_loop.for.body105.5_begin:14 %G_delay_re_2 = bitcast i32 %trunc_ln813
 
 ]]></Node>
 <StgValue><ssdm name="G_delay_re_2"/></StgValue>
@@ -1571,13 +1571,13 @@ xlx_merge_loop.for.body105.5_begin:14 %G_delay_re_2 = bitcast i32 %trunc_ln790
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="104" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:15 %G_delay_im_2 = bitcast i32 %trunc_ln790_1
+xlx_merge_loop.for.body105.5_begin:15 %G_delay_im_2 = bitcast i32 %trunc_ln813_1
 
 ]]></Node>
 <StgValue><ssdm name="G_delay_im_2"/></StgValue>
@@ -1587,7 +1587,7 @@ xlx_merge_loop.for.body105.5_begin:15 %G_delay_im_2 = bitcast i32 %trunc_ln790_1
 <core>FIFO_SRL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1603,45 +1603,45 @@ xlx_merge_loop.for.body105.5_begin:16 %rotations_3_read = read i64 @_ssdm_op_Rea
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="106" bw="32" op_0_bw="64">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:17 %trunc_ln791 = trunc i64 %rotations_3_read
+xlx_merge_loop.for.body105.5_begin:17 %trunc_ln814 = trunc i64 %rotations_3_read
 
 ]]></Node>
-<StgValue><ssdm name="trunc_ln791"/></StgValue>
+<StgValue><ssdm name="trunc_ln814"/></StgValue>
 </operation>
 
 <operation id="109" st_id="8" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="107" bw="32" op_0_bw="32" op_1_bw="64" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:18 %trunc_ln791_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %rotations_3_read, i32 32, i32 63
+xlx_merge_loop.for.body105.5_begin:18 %trunc_ln814_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %rotations_3_read, i32 32, i32 63
 
 ]]></Node>
-<StgValue><ssdm name="trunc_ln791_1"/></StgValue>
+<StgValue><ssdm name="trunc_ln814_1"/></StgValue>
 </operation>
 
 <operation id="110" st_id="8" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="108" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:19 %G_delay_re_3 = bitcast i32 %trunc_ln791
+xlx_merge_loop.for.body105.5_begin:19 %G_delay_re_3 = bitcast i32 %trunc_ln814
 
 ]]></Node>
 <StgValue><ssdm name="G_delay_re_3"/></StgValue>
@@ -1651,13 +1651,13 @@ xlx_merge_loop.for.body105.5_begin:19 %G_delay_re_3 = bitcast i32 %trunc_ln791
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="109" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:20 %G_delay_im_3 = bitcast i32 %trunc_ln791_1
+xlx_merge_loop.for.body105.5_begin:20 %G_delay_im_3 = bitcast i32 %trunc_ln814_1
 
 ]]></Node>
 <StgValue><ssdm name="G_delay_im_3"/></StgValue>
@@ -1667,7 +1667,7 @@ xlx_merge_loop.for.body105.5_begin:20 %G_delay_im_3 = bitcast i32 %trunc_ln791_1
 <core>FIFO_SRL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1683,29 +1683,29 @@ xlx_merge_loop.for.body105.5_begin:21 %rotations_4_read = read i64 @_ssdm_op_Rea
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="111" bw="32" op_0_bw="64">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:22 %trunc_ln792 = trunc i64 %rotations_4_read
+xlx_merge_loop.for.body105.5_begin:22 %trunc_ln815 = trunc i64 %rotations_4_read
 
 ]]></Node>
-<StgValue><ssdm name="trunc_ln792"/></StgValue>
+<StgValue><ssdm name="trunc_ln815"/></StgValue>
 </operation>
 
 <operation id="114" st_id="8" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="112" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:23 %empty_106 = bitcast i32 %trunc_ln792
+xlx_merge_loop.for.body105.5_begin:23 %empty_106 = bitcast i32 %trunc_ln815
 
 ]]></Node>
 <StgValue><ssdm name="empty_106"/></StgValue>
@@ -1715,7 +1715,7 @@ xlx_merge_loop.for.body105.5_begin:23 %empty_106 = bitcast i32 %trunc_ln792
 <core>FIFO_SRL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1731,7 +1731,7 @@ xlx_merge_loop.for.body105.5_begin:24 %rot_row1 = read i32 @_ssdm_op_Read.ap_fif
 <core>FIFO_SRL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1747,7 +1747,7 @@ xlx_merge_loop.for.body105.5_begin:25 %rot_row2 = read i32 @_ssdm_op_Read.ap_fif
 <core>FIFO_SRL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1763,45 +1763,45 @@ xlx_merge_loop.for.body105.5_begin:26 %rot_col = read i32 @_ssdm_op_Read.ap_fifo
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="116" bw="4" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:27 %trunc_ln819 = trunc i32 %rot_row1
+xlx_merge_loop.for.body105.5_begin:27 %trunc_ln842 = trunc i32 %rot_row1
 
 ]]></Node>
-<StgValue><ssdm name="trunc_ln819"/></StgValue>
+<StgValue><ssdm name="trunc_ln842"/></StgValue>
 </operation>
 
 <operation id="119" st_id="8" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="117" bw="2" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:28 %trunc_ln819_1 = trunc i32 %rot_row1
+xlx_merge_loop.for.body105.5_begin:28 %trunc_ln842_1 = trunc i32 %rot_row1
 
 ]]></Node>
-<StgValue><ssdm name="trunc_ln819_1"/></StgValue>
+<StgValue><ssdm name="trunc_ln842_1"/></StgValue>
 </operation>
 
 <operation id="120" st_id="8" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="118" bw="4" op_0_bw="4" op_1_bw="2" op_2_bw="2">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:29 %p_shl2 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %trunc_ln819_1, i2 0
+xlx_merge_loop.for.body105.5_begin:29 %p_shl2 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %trunc_ln842_1, i2 0
 
 ]]></Node>
 <StgValue><ssdm name="p_shl2"/></StgValue>
@@ -1811,61 +1811,61 @@ xlx_merge_loop.for.body105.5_begin:29 %p_shl2 = bitconcatenate i4 @_ssdm_op_BitC
 <core>Adder</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="119" bw="4" op_0_bw="4" op_1_bw="4">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:30 %sub_ln819 = sub i4 %p_shl2, i4 %trunc_ln819
+xlx_merge_loop.for.body105.5_begin:30 %sub_ln842 = sub i4 %p_shl2, i4 %trunc_ln842
 
 ]]></Node>
-<StgValue><ssdm name="sub_ln819"/></StgValue>
+<StgValue><ssdm name="sub_ln842"/></StgValue>
 </operation>
 
 <operation id="122" st_id="8" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="120" bw="4" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:31 %trunc_ln819_2 = trunc i32 %rot_row2
+xlx_merge_loop.for.body105.5_begin:31 %trunc_ln842_2 = trunc i32 %rot_row2
 
 ]]></Node>
-<StgValue><ssdm name="trunc_ln819_2"/></StgValue>
+<StgValue><ssdm name="trunc_ln842_2"/></StgValue>
 </operation>
 
 <operation id="123" st_id="8" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="121" bw="2" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:32 %trunc_ln819_3 = trunc i32 %rot_row2
+xlx_merge_loop.for.body105.5_begin:32 %trunc_ln842_3 = trunc i32 %rot_row2
 
 ]]></Node>
-<StgValue><ssdm name="trunc_ln819_3"/></StgValue>
+<StgValue><ssdm name="trunc_ln842_3"/></StgValue>
 </operation>
 
 <operation id="124" st_id="8" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="122" bw="4" op_0_bw="4" op_1_bw="2" op_2_bw="2">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:33 %p_shl3 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %trunc_ln819_3, i2 0
+xlx_merge_loop.for.body105.5_begin:33 %p_shl3 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %trunc_ln842_3, i2 0
 
 ]]></Node>
 <StgValue><ssdm name="p_shl3"/></StgValue>
@@ -1875,80 +1875,80 @@ xlx_merge_loop.for.body105.5_begin:33 %p_shl3 = bitconcatenate i4 @_ssdm_op_BitC
 <core>Adder</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="123" bw="4" op_0_bw="4" op_1_bw="4">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:34 %sub_ln819_1 = sub i4 %p_shl3, i4 %trunc_ln819_2
+xlx_merge_loop.for.body105.5_begin:34 %sub_ln842_1 = sub i4 %p_shl3, i4 %trunc_ln842_2
 
 ]]></Node>
-<StgValue><ssdm name="sub_ln819_1"/></StgValue>
+<StgValue><ssdm name="sub_ln842_1"/></StgValue>
 </operation>
 
 <operation id="126" st_id="8" stage="2" lat="2">
 <core></core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="1"/>
+<or_exp><and_exp><literal name="and_ln809" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="124" bw="0" op_0_bw="0" op_1_bw="4" op_2_bw="32" op_3_bw="4" op_4_bw="32" op_5_bw="32" op_6_bw="32" op_7_bw="32" op_8_bw="32" op_9_bw="32" op_10_bw="32" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="32" op_16_bw="32" op_17_bw="1" op_18_bw="0" op_19_bw="0">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:35 %call_ln819 = call void @qrf_alt<true,3,3,qrfTraits,x_complex,x_complex<float>>_Pipeline_update_q, i4 %sub_ln819, i32 %q_i_re, i4 %sub_ln819_1, i32 %q_i_im, i32 %G_delay_re, i32 %G_delay_im, i32 %G_delay_re_1, i32 %G_delay_im_1, i32 %G_delay_re_2, i32 %G_delay_im_2, i32 %G_delay_re_3, i32 %G_delay_im_3, i32 %r_i_re, i32 %r_i_im, i32 %rot_col, i32 %empty_106, i1 %cmp60
+xlx_merge_loop.for.body105.5_begin:35 %call_ln842 = call void @qrf_alt<true,3,3,qrfTraits,x_complex,x_complex<float>>_Pipeline_update_q, i4 %sub_ln842, i32 %q_i_re, i4 %sub_ln842_1, i32 %q_i_im, i32 %G_delay_re, i32 %G_delay_im, i32 %G_delay_re_1, i32 %G_delay_im_1, i32 %G_delay_re_2, i32 %G_delay_im_2, i32 %G_delay_re_3, i32 %G_delay_im_3, i32 %r_i_re, i32 %r_i_im, i32 %rot_col, i32 %empty_106, i1 %cmp60
 
 ]]></Node>
-<StgValue><ssdm name="call_ln819"/></StgValue>
+<StgValue><ssdm name="call_ln842"/></StgValue>
 </operation>
 
 <operation id="127" st_id="8" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="0"/>
+<or_exp><and_exp><literal name="and_ln809" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="127" bw="0" op_0_bw="3" op_1_bw="3" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-for.inc173.loopexit:0 %store_ln760 = store i3 %add_ln760, i3 %batch_num
+for.inc173.loopexit:0 %store_ln783 = store i3 %add_ln783, i3 %batch_num
 
 ]]></Node>
-<StgValue><ssdm name="store_ln760"/></StgValue>
+<StgValue><ssdm name="store_ln783"/></StgValue>
 </operation>
 
 <operation id="128" st_id="8" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="0"/>
+<or_exp><and_exp><literal name="and_ln809" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="128" bw="0" op_0_bw="32" op_1_bw="32" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-for.inc173.loopexit:1 %store_ln725 = store i32 %select_ln786, i32 %seq_cnt
+for.inc173.loopexit:1 %store_ln748 = store i32 %select_ln809, i32 %seq_cnt
 
 ]]></Node>
-<StgValue><ssdm name="store_ln725"/></StgValue>
+<StgValue><ssdm name="store_ln748"/></StgValue>
 </operation>
 
 <operation id="129" st_id="8" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="and_ln786" val="0"/>
+<or_exp><and_exp><literal name="and_ln809" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="129" bw="0" op_0_bw="0">
 <![CDATA[
-for.inc173.loopexit:2 %br_ln760 = br void %calc_rotations
+for.inc173.loopexit:2 %br_ln783 = br void %calc_rotations
 
 ]]></Node>
-<StgValue><ssdm name="br_ln760"/></StgValue>
+<StgValue><ssdm name="br_ln783"/></StgValue>
 </operation>
 </state>
 
@@ -1963,10 +1963,10 @@ for.inc173.loopexit:2 %br_ln760 = br void %calc_rotations
 
 <Node id="89" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:0 %specloopname_ln786 = specloopname void @_ssdm_op_SpecLoopName, void @empty_32
+xlx_merge_loop.for.body105.5_begin:0 %specloopname_ln809 = specloopname void @_ssdm_op_SpecLoopName, void @empty_32
 
 ]]></Node>
-<StgValue><ssdm name="specloopname_ln786"/></StgValue>
+<StgValue><ssdm name="specloopname_ln809"/></StgValue>
 </operation>
 
 <operation id="131" st_id="9" stage="1" lat="2">
@@ -1978,10 +1978,10 @@ xlx_merge_loop.for.body105.5_begin:0 %specloopname_ln786 = specloopname void @_s
 
 <Node id="124" bw="0" op_0_bw="0" op_1_bw="4" op_2_bw="32" op_3_bw="4" op_4_bw="32" op_5_bw="32" op_6_bw="32" op_7_bw="32" op_8_bw="32" op_9_bw="32" op_10_bw="32" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="32" op_16_bw="32" op_17_bw="1" op_18_bw="0" op_19_bw="0">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:35 %call_ln819 = call void @qrf_alt<true,3,3,qrfTraits,x_complex,x_complex<float>>_Pipeline_update_q, i4 %sub_ln819, i32 %q_i_re, i4 %sub_ln819_1, i32 %q_i_im, i32 %G_delay_re, i32 %G_delay_im, i32 %G_delay_re_1, i32 %G_delay_im_1, i32 %G_delay_re_2, i32 %G_delay_im_2, i32 %G_delay_re_3, i32 %G_delay_im_3, i32 %r_i_re, i32 %r_i_im, i32 %rot_col, i32 %empty_106, i1 %cmp60
+xlx_merge_loop.for.body105.5_begin:35 %call_ln842 = call void @qrf_alt<true,3,3,qrfTraits,x_complex,x_complex<float>>_Pipeline_update_q, i4 %sub_ln842, i32 %q_i_re, i4 %sub_ln842_1, i32 %q_i_im, i32 %G_delay_re, i32 %G_delay_im, i32 %G_delay_re_1, i32 %G_delay_im_1, i32 %G_delay_re_2, i32 %G_delay_im_2, i32 %G_delay_re_3, i32 %G_delay_im_3, i32 %r_i_re, i32 %r_i_im, i32 %rot_col, i32 %empty_106, i1 %cmp60
 
 ]]></Node>
-<StgValue><ssdm name="call_ln819"/></StgValue>
+<StgValue><ssdm name="call_ln842"/></StgValue>
 </operation>
 
 <operation id="132" st_id="9" stage="1" lat="1">
@@ -1993,10 +1993,10 @@ xlx_merge_loop.for.body105.5_begin:35 %call_ln819 = call void @qrf_alt<true,3,3,
 
 <Node id="125" bw="0" op_0_bw="0">
 <![CDATA[
-xlx_merge_loop.for.body105.5_begin:36 %br_ln786 = br void %for.body105
+xlx_merge_loop.for.body105.5_begin:36 %br_ln809 = br void %for.body105
 
 ]]></Node>
-<StgValue><ssdm name="br_ln786"/></StgValue>
+<StgValue><ssdm name="br_ln809"/></StgValue>
 </operation>
 </state>
 
@@ -2026,10 +2026,10 @@ col_assign_loop:0 %r_3 = load i2 %r_1
 
 <Node id="136" bw="1" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-col_assign_loop:1 %icmp_ln826 = icmp_eq  i2 %r_3, i2 3
+col_assign_loop:1 %icmp_ln849 = icmp_eq  i2 %r_3, i2 3
 
 ]]></Node>
-<StgValue><ssdm name="icmp_ln826"/></StgValue>
+<StgValue><ssdm name="icmp_ln849"/></StgValue>
 </operation>
 
 <operation id="135" st_id="10" stage="1" lat="1">
@@ -2041,10 +2041,10 @@ col_assign_loop:1 %icmp_ln826 = icmp_eq  i2 %r_3, i2 3
 
 <Node id="137" bw="2" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-col_assign_loop:2 %add_ln826 = add i2 %r_3, i2 1
+col_assign_loop:2 %add_ln849 = add i2 %r_3, i2 1
 
 ]]></Node>
-<StgValue><ssdm name="add_ln826"/></StgValue>
+<StgValue><ssdm name="add_ln849"/></StgValue>
 </operation>
 
 <operation id="136" st_id="10" stage="1" lat="1">
@@ -2056,33 +2056,33 @@ col_assign_loop:2 %add_ln826 = add i2 %r_3, i2 1
 
 <Node id="138" bw="0" op_0_bw="1" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-col_assign_loop:3 %br_ln826 = br i1 %icmp_ln826, void %xlx_merge_loop.col_assign_loop.4_begin, void %for.end202
+col_assign_loop:3 %br_ln849 = br i1 %icmp_ln849, void %xlx_merge_loop.col_assign_loop.4_begin, void %for.end202
 
 ]]></Node>
-<StgValue><ssdm name="br_ln826"/></StgValue>
+<StgValue><ssdm name="br_ln849"/></StgValue>
 </operation>
 
 <operation id="137" st_id="10" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln826" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln849" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="140" bw="4" op_0_bw="2">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.4_begin:0 %zext_ln833 = zext i2 %r_3
+xlx_merge_loop.col_assign_loop.4_begin:0 %zext_ln856 = zext i2 %r_3
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln833"/></StgValue>
+<StgValue><ssdm name="zext_ln856"/></StgValue>
 </operation>
 
 <operation id="138" st_id="10" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln826" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln849" val="0"/>
 </and_exp></or_exp>
 </condition>
 
@@ -2098,23 +2098,23 @@ xlx_merge_loop.col_assign_loop.4_begin:1 %p_shl = bitconcatenate i4 @_ssdm_op_Bi
 <core>Adder</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln826" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln849" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="142" bw="4" op_0_bw="4" op_1_bw="4">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.4_begin:2 %sub_ln833 = sub i4 %p_shl, i4 %zext_ln833
+xlx_merge_loop.col_assign_loop.4_begin:2 %sub_ln856 = sub i4 %p_shl, i4 %zext_ln856
 
 ]]></Node>
-<StgValue><ssdm name="sub_ln833"/></StgValue>
+<StgValue><ssdm name="sub_ln856"/></StgValue>
 </operation>
 
 <operation id="140" st_id="10" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln826" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln849" val="0"/>
 </and_exp></or_exp>
 </condition>
 
@@ -2130,48 +2130,48 @@ xlx_merge_loop.col_assign_loop.4_begin:5 %empty_107 = wait i32 @_ssdm_op_Wait
 <core></core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln826" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln849" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="146" bw="0" op_0_bw="0" op_1_bw="4" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="32" op_6_bw="64" op_7_bw="64" op_8_bw="0">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.4_begin:6 %call_ln833 = call void @qrf_alt<true,3,3,qrfTraits,x_complex,x_complex >_Pipeline_col_assign_loop, i4 %sub_ln833, i32 %q_i_re, i32 %q_i_im, i32 %r_i_re, i32 %r_i_im, i64 %matrixQStrm, i64 %matrixRStrm
+xlx_merge_loop.col_assign_loop.4_begin:6 %call_ln856 = call void @qrf_alt<true,3,3,qrfTraits,x_complex,x_complex >_Pipeline_col_assign_loop, i4 %sub_ln856, i32 %q_i_re, i32 %q_i_im, i32 %r_i_re, i32 %r_i_im, i64 %matrixQStrm, i64 %matrixRStrm
 
 ]]></Node>
-<StgValue><ssdm name="call_ln833"/></StgValue>
+<StgValue><ssdm name="call_ln856"/></StgValue>
 </operation>
 
 <operation id="142" st_id="10" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln826" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln849" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="147" bw="0" op_0_bw="2" op_1_bw="2" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.4_begin:7 %store_ln826 = store i2 %add_ln826, i2 %r_1
+xlx_merge_loop.col_assign_loop.4_begin:7 %store_ln849 = store i2 %add_ln849, i2 %r_1
 
 ]]></Node>
-<StgValue><ssdm name="store_ln826"/></StgValue>
+<StgValue><ssdm name="store_ln849"/></StgValue>
 </operation>
 
 <operation id="143" st_id="10" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln826" val="1"/>
+<or_exp><and_exp><literal name="icmp_ln849" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="150" bw="0">
 <![CDATA[
-for.end202:0 %ret_ln844 = ret
+for.end202:0 %ret_ln867 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln844"/></StgValue>
+<StgValue><ssdm name="ret_ln867"/></StgValue>
 </operation>
 </state>
 
@@ -2186,10 +2186,10 @@ for.end202:0 %ret_ln844 = ret
 
 <Node id="143" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.4_begin:3 %speclooptripcount_ln826 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 3, i64 3, i64 3
+xlx_merge_loop.col_assign_loop.4_begin:3 %speclooptripcount_ln849 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 3, i64 3, i64 3
 
 ]]></Node>
-<StgValue><ssdm name="speclooptripcount_ln826"/></StgValue>
+<StgValue><ssdm name="speclooptripcount_ln849"/></StgValue>
 </operation>
 
 <operation id="145" st_id="11" stage="1" lat="1">
@@ -2201,10 +2201,10 @@ xlx_merge_loop.col_assign_loop.4_begin:3 %speclooptripcount_ln826 = speclooptrip
 
 <Node id="144" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.4_begin:4 %specloopname_ln826 = specloopname void @_ssdm_op_SpecLoopName, void @empty_1
+xlx_merge_loop.col_assign_loop.4_begin:4 %specloopname_ln849 = specloopname void @_ssdm_op_SpecLoopName, void @empty_1
 
 ]]></Node>
-<StgValue><ssdm name="specloopname_ln826"/></StgValue>
+<StgValue><ssdm name="specloopname_ln849"/></StgValue>
 </operation>
 
 <operation id="146" st_id="11" stage="1" lat="2">
@@ -2216,10 +2216,10 @@ xlx_merge_loop.col_assign_loop.4_begin:4 %specloopname_ln826 = specloopname void
 
 <Node id="146" bw="0" op_0_bw="0" op_1_bw="4" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="32" op_6_bw="64" op_7_bw="64" op_8_bw="0">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.4_begin:6 %call_ln833 = call void @qrf_alt<true,3,3,qrfTraits,x_complex,x_complex >_Pipeline_col_assign_loop, i4 %sub_ln833, i32 %q_i_re, i32 %q_i_im, i32 %r_i_re, i32 %r_i_im, i64 %matrixQStrm, i64 %matrixRStrm
+xlx_merge_loop.col_assign_loop.4_begin:6 %call_ln856 = call void @qrf_alt<true,3,3,qrfTraits,x_complex,x_complex >_Pipeline_col_assign_loop, i4 %sub_ln856, i32 %q_i_re, i32 %q_i_im, i32 %r_i_re, i32 %r_i_im, i64 %matrixQStrm, i64 %matrixRStrm
 
 ]]></Node>
-<StgValue><ssdm name="call_ln833"/></StgValue>
+<StgValue><ssdm name="call_ln856"/></StgValue>
 </operation>
 
 <operation id="147" st_id="11" stage="1" lat="1">
@@ -2231,10 +2231,10 @@ xlx_merge_loop.col_assign_loop.4_begin:6 %call_ln833 = call void @qrf_alt<true,3
 
 <Node id="148" bw="0" op_0_bw="0">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.4_begin:8 %br_ln826 = br void %col_assign_loop
+xlx_merge_loop.col_assign_loop.4_begin:8 %br_ln849 = br void %col_assign_loop
 
 ]]></Node>
-<StgValue><ssdm name="br_ln826"/></StgValue>
+<StgValue><ssdm name="br_ln849"/></StgValue>
 </operation>
 </state>
 </state_list>

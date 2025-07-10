@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'retrieve_doas_3_s'
 ================================================================
-* Date:           Wed Jul  9 12:47:10 2025
+* Date:           Thu Jul 10 09:54:53 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -80,10 +80,10 @@
     +-----------------------------------------------------+------------------------------------------+---------+----+-----+------+-----+
     |grp_atan2_cordic_float_s_fu_193                      |atan2_cordic_float_s                      |        4|   2|  673|  3119|    0|
     |grp_atan2_cordic_float_s_fu_203                      |atan2_cordic_float_s                      |        4|   2|  673|  3119|    0|
+    |fdiv_32ns_32ns_32_5_no_dsp_1_U1051                   |fdiv_32ns_32ns_32_5_no_dsp_1              |        0|   0|    0|     0|    0|
     |fdiv_32ns_32ns_32_5_no_dsp_1_U1052                   |fdiv_32ns_32ns_32_5_no_dsp_1              |        0|   0|    0|     0|    0|
-    |fdiv_32ns_32ns_32_5_no_dsp_1_U1053                   |fdiv_32ns_32ns_32_5_no_dsp_1              |        0|   0|    0|     0|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U1049                  |fmul_32ns_32ns_32_2_max_dsp_1             |        0|   3|  128|   135|    0|
     |fmul_32ns_32ns_32_2_max_dsp_1_U1050                  |fmul_32ns_32ns_32_2_max_dsp_1             |        0|   3|  128|   135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U1051                  |fmul_32ns_32ns_32_2_max_dsp_1             |        0|   3|  128|   135|    0|
     |grp_generic_asin_float_s_fu_215                      |generic_asin_float_s                      |        4|   0|  368|  4432|    0|
     |grp_generic_asin_float_s_fu_222                      |generic_asin_float_s                      |        4|   0|  368|  4432|    0|
     |grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185  |retrieve_doas_3_Pipeline_VITIS_LOOP_18_1  |        0|   0|    7|    67|    0|

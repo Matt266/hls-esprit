@@ -291,7 +291,7 @@ begin
         x_in => grp_atan2_generic_float_s_fu_158_x_in,
         ap_return => grp_atan2_generic_float_s_fu_158_ap_return);
 
-    fsub_32ns_32ns_32_2_full_dsp_1_U1038 : component top_fsub_32ns_32ns_32_2_full_dsp_1
+    fsub_32ns_32ns_32_2_full_dsp_1_U1037 : component top_fsub_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -306,7 +306,7 @@ begin
         ce => ap_const_logic_1,
         dout => grp_fu_166_p2);
 
-    fcmp_32ns_32ns_1_1_no_dsp_1_U1039 : component top_fcmp_32ns_32ns_1_1_no_dsp_1
+    fcmp_32ns_32ns_1_1_no_dsp_1_U1038 : component top_fcmp_32ns_32ns_1_1_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,

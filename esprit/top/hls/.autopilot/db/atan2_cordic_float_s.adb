@@ -3085,7 +3085,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fcmp_32ns_32ns_1_1_no_dsp_1_U1039</rtlName>
+              <rtlName>fcmp_32ns_32ns_1_1_no_dsp_1_U1038</rtlName>
               <control>auto</control>
               <opType>fcmp</opType>
               <implIndex>auto</implIndex>
@@ -3431,7 +3431,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fsub_32ns_32ns_32_2_full_dsp_1_U1038</rtlName>
+              <rtlName>fsub_32ns_32ns_32_2_full_dsp_1_U1037</rtlName>
               <control>auto</control>
               <opType>fsub</opType>
               <implIndex>fulldsp</implIndex>
@@ -3605,7 +3605,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>d</originalName>
-              <rtlName>fsub_32ns_32ns_32_2_full_dsp_1_U1038</rtlName>
+              <rtlName>fsub_32ns_32ns_32_2_full_dsp_1_U1037</rtlName>
               <control>auto</control>
               <opType>fsub</opType>
               <implIndex>fulldsp</implIndex>
@@ -12575,14 +12575,14 @@
         <count>3</count>
         <item_version>0</item_version>
         <item class_id="38" tracking_level="0" version="0">
-          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U1039 (fcmp_32ns_32ns_1_1_no_dsp_1)</first>
+          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U1038 (fcmp_32ns_32ns_1_1_no_dsp_1)</first>
           <second class_id="39" tracking_level="0" version="0">
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fsub_32ns_32ns_32_2_full_dsp_1_U1038 (fsub_32ns_32ns_32_2_full_dsp_1)</first>
+          <first>fsub_32ns_32ns_32_2_full_dsp_1_U1037 (fsub_32ns_32ns_32_2_full_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -13873,14 +13873,14 @@
         <count>3</count>
         <item_version>0</item_version>
         <item>
-          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U1039</first>
+          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U1038</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fsub_32ns_32ns_32_2_full_dsp_1_U1038</first>
+          <first>fsub_32ns_32ns_32_2_full_dsp_1_U1037</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -13898,7 +13898,7 @@
         <count>3</count>
         <item_version>0</item_version>
         <item class_id="42" tracking_level="0" version="0">
-          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U1039 (fcmp_32ns_32ns_1_1_no_dsp_1)</first>
+          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U1038 (fcmp_32ns_32ns_1_1_no_dsp_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -13906,7 +13906,7 @@
           </second>
         </item>
         <item>
-          <first>fsub_32ns_32ns_32_2_full_dsp_1_U1038 (fsub_32ns_32ns_32_2_full_dsp_1)</first>
+          <first>fsub_32ns_32ns_32_2_full_dsp_1_U1037 (fsub_32ns_32ns_32_2_full_dsp_1)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>

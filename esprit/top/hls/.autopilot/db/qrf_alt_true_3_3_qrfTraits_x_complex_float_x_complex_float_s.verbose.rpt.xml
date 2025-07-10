@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s'" level="0">
-<item name = "Date">Wed Jul  9 12:46:27 2025
+<item name = "Date">Thu Jul 10 09:54:09 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -69,13 +69,13 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="fadd_32ns_32ns_32_2_full_dsp_1_U683">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
-<column name="faddfsub_32ns_32ns_32_2_full_dsp_1_U682">faddfsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
-<column name="faddfsub_32ns_32ns_32_2_full_dsp_1_U684">faddfsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="fadd_32ns_32ns_32_2_full_dsp_1_U682">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="faddfsub_32ns_32ns_32_2_full_dsp_1_U681">faddfsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="faddfsub_32ns_32ns_32_2_full_dsp_1_U683">faddfsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="fmul_32ns_32ns_32_2_max_dsp_1_U684">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
 <column name="fmul_32ns_32ns_32_2_max_dsp_1_U685">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
 <column name="fmul_32ns_32ns_32_2_max_dsp_1_U686">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
 <column name="fmul_32ns_32ns_32_2_max_dsp_1_U687">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U688">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
 <column name="grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249">qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations, 0, 0, 6722, 2005, 0</column>
 <column name="grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop_fu_295">qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop, 0, 0, 5, 90, 0</column>
 <column name="grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_236">qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i, 0, 0, 9, 132, 0</column>
@@ -109,21 +109,21 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="add_ln739_fu_323_p2">+, 0, 0, 9, 2, 1</column>
-<column name="add_ln760_fu_373_p2">+, 0, 0, 10, 3, 1</column>
-<column name="add_ln826_fu_586_p2">+, 0, 0, 9, 2, 1</column>
+<column name="add_ln762_fu_323_p2">+, 0, 0, 9, 2, 1</column>
+<column name="add_ln783_fu_373_p2">+, 0, 0, 10, 3, 1</column>
+<column name="add_ln849_fu_586_p2">+, 0, 0, 9, 2, 1</column>
 <column name="seq_cnt_1_fu_402_p2">+, 0, 0, 39, 32, 32</column>
 <column name="empty_102_fu_342_p2">-, 0, 0, 12, 4, 4</column>
-<column name="sub_ln819_1_fu_562_p2">-, 0, 0, 12, 4, 4</column>
-<column name="sub_ln819_fu_539_p2">-, 0, 0, 12, 4, 4</column>
-<column name="sub_ln833_fu_604_p2">-, 0, 0, 12, 4, 4</column>
-<column name="and_ln786_fu_413_p2">and, 0, 0, 2, 1, 1</column>
+<column name="sub_ln842_1_fu_562_p2">-, 0, 0, 12, 4, 4</column>
+<column name="sub_ln842_fu_539_p2">-, 0, 0, 12, 4, 4</column>
+<column name="sub_ln856_fu_604_p2">-, 0, 0, 12, 4, 4</column>
+<column name="and_ln809_fu_413_p2">and, 0, 0, 2, 1, 1</column>
 <column name="cmp60_fu_384_p2">icmp, 0, 0, 10, 3, 2</column>
-<column name="icmp_ln739_fu_317_p2">icmp, 0, 0, 9, 2, 2</column>
-<column name="icmp_ln760_fu_367_p2">icmp, 0, 0, 12, 3, 4</column>
-<column name="icmp_ln826_fu_580_p2">icmp, 0, 0, 9, 2, 2</column>
+<column name="icmp_ln762_fu_317_p2">icmp, 0, 0, 9, 2, 2</column>
+<column name="icmp_ln783_fu_367_p2">icmp, 0, 0, 12, 3, 4</column>
+<column name="icmp_ln849_fu_580_p2">icmp, 0, 0, 9, 2, 2</column>
 <column name="ap_block_state8">or, 0, 0, 2, 1, 1</column>
-<column name="select_ln786_fu_407_p3">select, 0, 0, 32, 1, 32</column>
+<column name="select_ln809_fu_407_p3">select, 0, 0, 32, 1, 32</column>
 </table>
 </item>
 <item name = "Multiplexer"><table name="" hasTotal="1">
@@ -206,7 +206,7 @@
 <column name="G_delay_re_2_reg_768">32, 0, 32, 0</column>
 <column name="G_delay_re_3_reg_778">32, 0, 32, 0</column>
 <column name="G_delay_re_reg_748">32, 0, 32, 0</column>
-<column name="add_ln760_reg_706">3, 0, 3, 0</column>
+<column name="add_ln783_reg_706">3, 0, 3, 0</column>
 <column name="ap_CS_fsm">11, 0, 11, 0</column>
 <column name="batch_num_fu_162">3, 0, 3, 0</column>
 <column name="cmp60_reg_716">1, 0, 1, 0</column>
@@ -222,11 +222,11 @@
 <column name="r_2_reg_671">2, 0, 2, 0</column>
 <column name="r_fu_106">2, 0, 2, 0</column>
 <column name="rot_col_reg_793">32, 0, 32, 0</column>
-<column name="select_ln786_reg_740">32, 0, 32, 0</column>
+<column name="select_ln809_reg_740">32, 0, 32, 0</column>
 <column name="seq_cnt_fu_158">32, 0, 32, 0</column>
-<column name="sub_ln819_1_reg_803">4, 0, 4, 0</column>
-<column name="sub_ln819_reg_798">4, 0, 4, 0</column>
-<column name="sub_ln833_reg_811">4, 0, 4, 0</column>
+<column name="sub_ln842_1_reg_803">4, 0, 4, 0</column>
+<column name="sub_ln842_reg_798">4, 0, 4, 0</column>
+<column name="sub_ln856_reg_811">4, 0, 4, 0</column>
 </table>
 </item>
 </section>

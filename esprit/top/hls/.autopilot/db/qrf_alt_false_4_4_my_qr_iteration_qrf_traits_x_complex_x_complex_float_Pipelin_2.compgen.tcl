@@ -87,14 +87,14 @@ puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored ge
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
     id 326 \
-    name zext_ln826 \
+    name zext_ln849 \
     type other \
     dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_zext_ln826 \
+    corename dc_zext_ln849 \
     op interface \
-    ports { zext_ln826 { I 2 vector } } \
+    ports { zext_ln849 { I 2 vector } } \
 } "
 }
 
@@ -102,14 +102,14 @@ eval "cg_default_interface_gen_dc { \
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
     id 329 \
-    name zext_ln839 \
+    name zext_ln862 \
     type other \
     dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_zext_ln839 \
+    corename dc_zext_ln862 \
     op interface \
-    ports { zext_ln839 { I 4 vector } } \
+    ports { zext_ln862 { I 4 vector } } \
 } "
 }
 

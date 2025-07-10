@@ -14,7 +14,7 @@ int test_eigvals (float tol) {
         }
     }
 
-    qr_iteration<N, 100>(matrixAStrm, vectorEigvalsStrm);
+    qr_iteration<N, 180>(matrixAStrm, vectorEigvalsStrm);
 
     for(int r = 0; r < N; r++){
         hls::x_complex<float> eigval = vectorEigvalsStrm.read();
@@ -42,8 +42,6 @@ int test_eigvals (float tol) {
     return 0;
 }
 
-//#include "utils/x_matrix_utils.hpp"
-
 int test_eigvecs (float tol) {
     hls::x_complex<float> matrixA[N][N];
     hls::x_complex<float> matrixEigvecs[N][N];
@@ -62,7 +60,7 @@ int test_eigvecs (float tol) {
         }
     }
 
-    qr_iteration<N, 100>(matrixAStrm, vectorEigvalsStrm, matrixEigvecsStrm);
+    qr_iteration<N, 180>(matrixAStrm, vectorEigvalsStrm, matrixEigvecsStrm);
 
     // validate eigvals
     for(int r = 0; r < N; r++){
@@ -125,11 +123,6 @@ int test_eigvecs (float tol) {
             }
         }
     }
-
-    //printf("LHS Matrix: \n");
-    //xf::solver::print_matrix<N, N, hls::x_complex<float>, xf::solver::NoTranspose>(matrixLHS);
-    //printf("RHS Matrix: \n");
-    //xf::solver::print_matrix<N, N, hls::x_complex<float>, xf::solver::NoTranspose>(matrixRHS);
 
     return 0;
 }

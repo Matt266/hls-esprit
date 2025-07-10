@@ -111,9 +111,9 @@ top_fcmp_32ns_32ns_1_1_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 1 ))
-fcmp_32ns_32ns_1_1_no_dsp_1_U1024(
+fcmp_32ns_32ns_1_1_no_dsp_1_U1023(
     .din0(tmp_82_fu_87_p0),
-    .din1(32'd814313567),
+    .din1(32'd897988541),
     .opcode(5'd5),
     .dout(tmp_82_fu_87_p2)
 );
@@ -124,9 +124,9 @@ top_fcmp_32ns_32ns_1_1_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 1 ))
-fcmp_32ns_32ns_1_1_no_dsp_1_U1025(
+fcmp_32ns_32ns_1_1_no_dsp_1_U1024(
     .din0(tmp_85_fu_92_p0),
-    .din1(32'd814313567),
+    .din1(32'd897988541),
     .opcode(5'd5),
     .dout(tmp_85_fu_92_p2)
 );

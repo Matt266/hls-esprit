@@ -23,7 +23,7 @@ module top_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_lo
         matrixRStrm_fifo_cap,
         matrixRStrm_full_n,
         matrixRStrm_write,
-        mul_ln833,
+        mul_ln856,
         q_i_re_address0,
         q_i_re_ce0,
         q_i_re_q0,
@@ -56,7 +56,7 @@ input  [4:0] matrixRStrm_num_data_valid;
 input  [4:0] matrixRStrm_fifo_cap;
 input   matrixRStrm_full_n;
 output   matrixRStrm_write;
-input  [3:0] mul_ln833;
+input  [3:0] mul_ln856;
 output  [3:0] q_i_re_address0;
 output   q_i_re_ce0;
 input  [31:0] q_i_re_q0;
@@ -79,7 +79,7 @@ reg    ap_enable_reg_pp0_iter1;
 reg    ap_idle_pp0;
 reg    ap_block_state2_pp0_stage0_iter1;
 reg    ap_block_pp0_stage0_subdone;
-wire   [0:0] icmp_ln830_fu_134_p2;
+wire   [0:0] icmp_ln853_fu_134_p2;
 reg    ap_condition_exit_pp0_iter0_stage0;
 wire    ap_loop_exit_ready;
 reg    ap_ready_int;
@@ -87,9 +87,9 @@ reg    matrixQStrm_blk_n;
 wire    ap_block_pp0_stage0;
 reg    matrixRStrm_blk_n;
 reg    ap_block_pp0_stage0_11001;
-wire   [63:0] zext_ln833_1_fu_156_p1;
+wire   [63:0] zext_ln856_1_fu_156_p1;
 reg   [1:0] c_fu_50;
-wire   [1:0] add_ln830_fu_140_p2;
+wire   [1:0] add_ln853_fu_140_p2;
 wire    ap_loop_init;
 reg   [1:0] ap_sig_allocacmp_c_2;
 wire   [63:0] p_s_fu_177_p3;
@@ -101,12 +101,12 @@ reg    q_i_re_ce0_local;
 reg    q_i_im_ce0_local;
 reg    r_i_re_ce0_local;
 reg    r_i_im_ce0_local;
-wire   [3:0] zext_ln833_fu_146_p1;
-wire   [3:0] add_ln833_fu_150_p2;
-wire   [31:0] bitcast_ln833_1_fu_173_p1;
-wire   [31:0] bitcast_ln833_fu_169_p1;
-wire   [31:0] bitcast_ln839_1_fu_190_p1;
-wire   [31:0] bitcast_ln839_fu_186_p1;
+wire   [3:0] zext_ln856_fu_146_p1;
+wire   [3:0] add_ln856_fu_150_p2;
+wire   [31:0] bitcast_ln856_1_fu_173_p1;
+wire   [31:0] bitcast_ln856_fu_169_p1;
+wire   [31:0] bitcast_ln862_1_fu_190_p1;
+wire   [31:0] bitcast_ln862_fu_186_p1;
 reg    ap_done_reg;
 wire    ap_continue_int;
 reg    ap_done_int;
@@ -174,8 +174,8 @@ end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        if (((icmp_ln830_fu_134_p2 == 1'd0) & (ap_enable_reg_pp0_iter0 == 1'b1))) begin
-            c_fu_50 <= add_ln830_fu_140_p2;
+        if (((icmp_ln853_fu_134_p2 == 1'd0) & (ap_enable_reg_pp0_iter0 == 1'b1))) begin
+            c_fu_50 <= add_ln853_fu_140_p2;
         end else if ((ap_loop_init == 1'b1)) begin
             c_fu_50 <= 2'd0;
         end
@@ -183,7 +183,7 @@ always @ (posedge ap_clk) begin
 end
 
 always @ (*) begin
-    if (((icmp_ln830_fu_134_p2 == 1'd1) & (1'b0 == ap_block_pp0_stage0_subdone) & (ap_enable_reg_pp0_iter0 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+    if (((icmp_ln853_fu_134_p2 == 1'd1) & (1'b0 == ap_block_pp0_stage0_subdone) & (ap_enable_reg_pp0_iter0 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         ap_condition_exit_pp0_iter0_stage0 = 1'b1;
     end else begin
         ap_condition_exit_pp0_iter0_stage0 = 1'b0;
@@ -305,9 +305,9 @@ always @ (*) begin
     endcase
 end
 
-assign add_ln830_fu_140_p2 = (ap_sig_allocacmp_c_2 + 2'd1);
+assign add_ln853_fu_140_p2 = (ap_sig_allocacmp_c_2 + 2'd1);
 
-assign add_ln833_fu_150_p2 = (mul_ln833 + zext_ln833_fu_146_p1);
+assign add_ln856_fu_150_p2 = (mul_ln856 + zext_ln856_fu_146_p1);
 
 assign ap_CS_fsm_pp0_stage0 = ap_CS_fsm[32'd0];
 
@@ -339,15 +339,15 @@ assign ap_loop_exit_ready = ap_condition_exit_pp0_iter0_stage0;
 
 assign ap_ready = ap_ready_sig;
 
-assign bitcast_ln833_1_fu_173_p1 = q_i_im_q0;
+assign bitcast_ln856_1_fu_173_p1 = q_i_im_q0;
 
-assign bitcast_ln833_fu_169_p1 = q_i_re_q0;
+assign bitcast_ln856_fu_169_p1 = q_i_re_q0;
 
-assign bitcast_ln839_1_fu_190_p1 = r_i_im_q0;
+assign bitcast_ln862_1_fu_190_p1 = r_i_im_q0;
 
-assign bitcast_ln839_fu_186_p1 = r_i_re_q0;
+assign bitcast_ln862_fu_186_p1 = r_i_re_q0;
 
-assign icmp_ln830_fu_134_p2 = ((ap_sig_allocacmp_c_2 == 2'd3) ? 1'b1 : 1'b0);
+assign icmp_ln853_fu_134_p2 = ((ap_sig_allocacmp_c_2 == 2'd3) ? 1'b1 : 1'b0);
 
 assign matrixQStrm_din = p_s_fu_177_p3;
 
@@ -357,28 +357,28 @@ assign matrixRStrm_din = p_0_fu_194_p3;
 
 assign matrixRStrm_write = matrixRStrm_write_local;
 
-assign p_0_fu_194_p3 = {{bitcast_ln839_1_fu_190_p1}, {bitcast_ln839_fu_186_p1}};
+assign p_0_fu_194_p3 = {{bitcast_ln862_1_fu_190_p1}, {bitcast_ln862_fu_186_p1}};
 
-assign p_s_fu_177_p3 = {{bitcast_ln833_1_fu_173_p1}, {bitcast_ln833_fu_169_p1}};
+assign p_s_fu_177_p3 = {{bitcast_ln856_1_fu_173_p1}, {bitcast_ln856_fu_169_p1}};
 
-assign q_i_im_address0 = zext_ln833_1_fu_156_p1;
+assign q_i_im_address0 = zext_ln856_1_fu_156_p1;
 
 assign q_i_im_ce0 = q_i_im_ce0_local;
 
-assign q_i_re_address0 = zext_ln833_1_fu_156_p1;
+assign q_i_re_address0 = zext_ln856_1_fu_156_p1;
 
 assign q_i_re_ce0 = q_i_re_ce0_local;
 
-assign r_i_im_address0 = zext_ln833_1_fu_156_p1;
+assign r_i_im_address0 = zext_ln856_1_fu_156_p1;
 
 assign r_i_im_ce0 = r_i_im_ce0_local;
 
-assign r_i_re_address0 = zext_ln833_1_fu_156_p1;
+assign r_i_re_address0 = zext_ln856_1_fu_156_p1;
 
 assign r_i_re_ce0 = r_i_re_ce0_local;
 
-assign zext_ln833_1_fu_156_p1 = add_ln833_fu_150_p2;
+assign zext_ln856_1_fu_156_p1 = add_ln856_fu_150_p2;
 
-assign zext_ln833_fu_146_p1 = ap_sig_allocacmp_c_2;
+assign zext_ln856_fu_146_p1 = ap_sig_allocacmp_c_2;
 
 endmodule //top_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop

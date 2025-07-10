@@ -375,7 +375,7 @@ begin
     empty_fu_242_p1 <= ap_sig_allocacmp_r_load(1 - 1 downto 0);
     icmp_ln41_fu_196_p2 <= "1" when (ap_sig_allocacmp_indvar_flatten6_load = ap_const_lv4_9) else "0";
     icmp_ln42_fu_214_p2 <= "1" when (ap_sig_allocacmp_c_load = ap_const_lv2_3) else "0";
-    icmp_ln47_fu_308_p2 <= "1" when (signed(zext_ln42_2_fu_304_p1) > signed(p_read)) else "0";
+    icmp_ln47_fu_308_p2 <= "1" when (signed(zext_ln42_2_fu_304_p1) < signed(p_read)) else "0";
     indvars_iv_next48_i99_fu_254_p2 <= std_logic_vector(unsigned(ap_sig_allocacmp_r_load) + unsigned(ap_const_lv2_1));
     indvars_iv_next48_i_mid1_fu_246_p3 <= (xor_val_fu_236_p2 & empty_fu_242_p1);
     matrixA_im_address0 <= zext_ln55_1_fu_360_p1(4 - 1 downto 0);
@@ -536,17 +536,17 @@ begin
     tmp_27_fu_276_p3 <= (select_ln41_1_fu_260_p3 & select_ln41_fu_220_p3);
     tmp_28_fu_290_p3 <= (select_ln41_2_fu_268_p3 & select_ln41_fu_220_p3);
     valA_im_1_fu_376_p3 <= 
-        ap_const_lv32_0 when (icmp_ln47_reg_455(0) = '1') else 
-        matrixEigvecs_im_q1;
+        matrixEigvecs_im_q1 when (icmp_ln47_reg_455(0) = '1') else 
+        ap_const_lv32_0;
     valA_re_1_fu_368_p3 <= 
-        ap_const_lv32_0 when (icmp_ln47_reg_455(0) = '1') else 
-        matrixEigvecs_re_q1;
+        matrixEigvecs_re_q1 when (icmp_ln47_reg_455(0) = '1') else 
+        ap_const_lv32_0;
     valB_im_1_fu_392_p3 <= 
-        ap_const_lv32_0 when (icmp_ln47_reg_455(0) = '1') else 
-        matrixEigvecs_im_q0;
+        matrixEigvecs_im_q0 when (icmp_ln47_reg_455(0) = '1') else 
+        ap_const_lv32_0;
     valB_re_1_fu_384_p3 <= 
-        ap_const_lv32_0 when (icmp_ln47_reg_455(0) = '1') else 
-        matrixEigvecs_re_q0;
+        matrixEigvecs_re_q0 when (icmp_ln47_reg_455(0) = '1') else 
+        ap_const_lv32_0;
     xor_val_fu_236_p2 <= (bit_sel_fu_228_p3 xor ap_const_lv1_1);
     zext_ln42_2_fu_304_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(select_ln41_fu_220_p3),32));
     zext_ln48_1_fu_351_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(select_ln41_reg_424),4));

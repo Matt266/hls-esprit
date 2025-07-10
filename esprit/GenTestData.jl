@@ -466,10 +466,10 @@ c0 = 299792458.0
 N = Int(500)
 SNR = 10 #dB
 
-vec_iters = 180
-val_iters = 180
-loading_val = 1e-9
-clipping_tol = 1e-9
+vec_iters = 50
+val_iters = 100
+loading_val = 1e-6
+clipping_tol = 1e-6
 
 # 0 Sources #
 n = sqrt(snr2σ²(SNR)/2)*(randn(length(pa), N) + 1im*randn(length(pa), N))

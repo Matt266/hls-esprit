@@ -39,7 +39,7 @@ architecture behav of top_clip_to_zero_3_s is
     constant ap_const_boolean_0 : BOOLEAN := false;
     constant ap_const_lv1_1 : STD_LOGIC_VECTOR (0 downto 0) := "1";
     constant ap_const_lv2_0 : STD_LOGIC_VECTOR (1 downto 0) := "00";
-    constant ap_const_lv32_3089705F : STD_LOGIC_VECTOR (31 downto 0) := "00110000100010010111000001011111";
+    constant ap_const_lv32_358637BD : STD_LOGIC_VECTOR (31 downto 0) := "00110101100001100011011110111101";
     constant ap_const_lv32_20 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000100000";
     constant ap_const_lv32_3F : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000111111";
     constant ap_const_lv1_0 : STD_LOGIC_VECTOR (0 downto 0) := "0";
@@ -143,7 +143,7 @@ attribute shreg_extract : string;
 
 
 begin
-    fcmp_32ns_32ns_1_1_no_dsp_1_U1024 : component top_fcmp_32ns_32ns_1_1_no_dsp_1
+    fcmp_32ns_32ns_1_1_no_dsp_1_U1023 : component top_fcmp_32ns_32ns_1_1_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -152,11 +152,11 @@ begin
         dout_WIDTH => 1)
     port map (
         din0 => tmp_82_fu_87_p0,
-        din1 => ap_const_lv32_3089705F,
+        din1 => ap_const_lv32_358637BD,
         opcode => ap_const_lv5_5,
         dout => tmp_82_fu_87_p2);
 
-    fcmp_32ns_32ns_1_1_no_dsp_1_U1025 : component top_fcmp_32ns_32ns_1_1_no_dsp_1
+    fcmp_32ns_32ns_1_1_no_dsp_1_U1024 : component top_fcmp_32ns_32ns_1_1_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -165,7 +165,7 @@ begin
         dout_WIDTH => 1)
     port map (
         din0 => tmp_85_fu_92_p0,
-        din1 => ap_const_lv32_3089705F,
+        din1 => ap_const_lv32_358637BD,
         opcode => ap_const_lv5_5,
         dout => tmp_85_fu_92_p2);
 

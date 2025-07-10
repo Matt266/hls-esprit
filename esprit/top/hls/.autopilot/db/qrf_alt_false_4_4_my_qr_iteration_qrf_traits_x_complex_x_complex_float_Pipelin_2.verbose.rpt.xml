@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2'" level="0">
-<item name = "Date">Wed Jul  9 12:45:50 2025
+<item name = "Date">Thu Jul 10 09:53:32 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -78,10 +78,10 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="add_ln830_fu_160_p2">+, 0, 0, 10, 3, 1</column>
-<column name="add_ln839_fu_188_p2">+, 0, 0, 12, 4, 4</column>
+<column name="add_ln853_fu_160_p2">+, 0, 0, 10, 3, 1</column>
+<column name="add_ln862_fu_188_p2">+, 0, 0, 12, 4, 4</column>
 <column name="ap_block_pp0_stage0_01001">and, 0, 0, 2, 1, 1</column>
-<column name="icmp_ln830_fu_154_p2">icmp, 0, 0, 12, 3, 4</column>
+<column name="icmp_ln853_fu_154_p2">icmp, 0, 0, 12, 3, 4</column>
 <column name="ap_block_state2_pp0_stage0_iter1">or, 0, 0, 2, 1, 1</column>
 <column name="ap_enable_pp0">xor, 0, 0, 2, 1, 2</column>
 <column name="xor_ln345_fu_217_p2">xor, 0, 0, 2, 1, 2</column>
@@ -128,14 +128,14 @@
 <column name="matrixRStrm_fifo_cap">in, 5, ap_fifo, matrixRStrm, pointer</column>
 <column name="matrixRStrm_full_n">in, 1, ap_fifo, matrixRStrm, pointer</column>
 <column name="matrixRStrm_write">out, 1, ap_fifo, matrixRStrm, pointer</column>
-<column name="zext_ln826">in, 2, ap_none, zext_ln826, scalar</column>
+<column name="zext_ln849">in, 2, ap_none, zext_ln849, scalar</column>
 <column name="q_i_re_address0">out, 4, ap_memory, q_i_re, array</column>
 <column name="q_i_re_ce0">out, 1, ap_memory, q_i_re, array</column>
 <column name="q_i_re_q0">in, 32, ap_memory, q_i_re, array</column>
 <column name="q_i_im_address0">out, 4, ap_memory, q_i_im, array</column>
 <column name="q_i_im_ce0">out, 1, ap_memory, q_i_im, array</column>
 <column name="q_i_im_q0">in, 32, ap_memory, q_i_im, array</column>
-<column name="zext_ln839">in, 4, ap_none, zext_ln839, scalar</column>
+<column name="zext_ln862">in, 4, ap_none, zext_ln862, scalar</column>
 <column name="r_i_re_address0">out, 4, ap_memory, r_i_re, array</column>
 <column name="r_i_re_ce0">out, 1, ap_memory, r_i_re, array</column>
 <column name="r_i_re_q0">in, 32, ap_memory, r_i_re, array</column>

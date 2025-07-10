@@ -13,7 +13,7 @@ module top_start_for_retrieve_doas_3_U0
     MEM_STYLE    = "shiftReg",
     DATA_WIDTH   = 1,
     ADDR_WIDTH   = 4,
-    DEPTH        = 10)
+    DEPTH        = 9)
 (
     // system signal
     input  wire                  clk,
@@ -126,7 +126,7 @@ module top_start_for_retrieve_doas_3_U0_ShiftReg
 #(parameter
     DATA_WIDTH  = 1,
     ADDR_WIDTH  = 4,
-    DEPTH       = 10)
+    DEPTH       = 9)
 (
     input  wire                  clk,
     input  wire                  we,

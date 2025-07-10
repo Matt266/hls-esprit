@@ -124,11 +124,11 @@ top_fadd_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fadd_32ns_32ns_32_2_full_dsp_1_U590(
+fadd_32ns_32ns_32_2_full_dsp_1_U589(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_89_p0),
-    .din1(32'd814313567),
+    .din1(32'd897988541),
     .ce(grp_fu_89_ce),
     .dout(grp_fu_89_p2)
 );

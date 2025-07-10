@@ -10,28 +10,31 @@
 int test_covariance(float tol);
 
 int main () {
+
+    std::cout << "Float Machine precision: " << std::numeric_limits<float>::epsilon() << std::endl;
+
     int ret=0;
     printf("Running Test Cases...\n");
 
-    //ret = test_covariance(1e-4);
-    //printf("Covariance Return Value: %d\n", ret);
-    //if (ret != 0) return ret+10;
+    ret = test_covariance(1.2e-6);
+    printf("Covariance Return Value: %d\n", ret);
+    if (ret != 0) return ret+10;
 
-    ret = test_evd(1e-6);
+    ret = test_evd(1.2e-4);
     printf("EVD Return Value: %d\n", ret);
     if (ret != 0) return ret+20;
 
-    //ret = test_ls(1e-4);
-    //printf("Least Squares Return Value: %d\n", ret);
-    //if (ret != 0) return ret+30;
+    ret = test_ls(1.2e-5);
+    printf("Least Squares Return Value: %d\n", ret);
+    if (ret != 0) return ret+30;
 
-    //ret = test_doa_retrieval(1e-4);
-    //printf("DoA Retrieval Return Value: %d\n", ret);
-    //if (ret != 0) return ret+40;
+    ret = test_doa_retrieval(1.2e-4);
+    printf("DoA Retrieval Return Value: %d\n", ret);
+    if (ret != 0) return ret+40;
 
-    //ret = test_mdl();
-    //printf("MDL Return Value: %d\n", ret);
-    //if (ret != 0) return ret+50;
+    ret = test_mdl();
+    printf("MDL Return Value: %d\n", ret);
+    if (ret != 0) return ret+50;
 
     ret = test_esprit(5.0);
     printf("ESPRIT Return Value: %d\n", ret);

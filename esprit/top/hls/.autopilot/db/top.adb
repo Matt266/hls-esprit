@@ -488,7 +488,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>esprit_4_10_180_U0</rtlName>
+              <rtlName>esprit_4_50_100_U0</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -557,7 +557,7 @@
                 <item_version>0</item_version>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>Block_entry_split_split_split_proc10_U0</rtlName>
+              <rtlName>Block_entry_split_split_split_proc9_U0</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -712,7 +712,7 @@
             <Obj>
               <type>2</type>
               <id>66</id>
-              <name>esprit_4_10_180_s</name>
+              <name>esprit_4_50_100_s</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -736,14 +736,14 @@
             <bitwidth>0</bitwidth>
           </Value>
           <const_type>6</const_type>
-          <content>&lt;constant:esprit&lt;4, 10, 180&gt;&gt;</content>
+          <content>&lt;constant:esprit&lt;4, 50, 100&gt;&gt;</content>
         </item>
         <item class_id_reference="16" object_id="_18">
           <Value>
             <Obj>
               <type>2</type>
               <id>74</id>
-              <name>Block_entry_split_split_split_proc10</name>
+              <name>Block_entry_split_split_split_proc9</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -767,7 +767,7 @@
             <bitwidth>0</bitwidth>
           </Value>
           <const_type>6</const_type>
-          <content>&lt;constant:Block_entry.split.split.split_proc10&gt;</content>
+          <content>&lt;constant:Block_entry.split.split.split_proc9&gt;</content>
         </item>
       </consts>
       <blocks class_id="17" tracking_level="0" version="0">
@@ -1118,8 +1118,8 @@
         <mDepth>-1</mDepth>
         <mMinTripCount>-1</mMinTripCount>
         <mMaxTripCount>-1</mMaxTripCount>
-        <mMinLatency>30472</mMinLatency>
-        <mMaxLatency>44152</mMaxLatency>
+        <mMinLatency>23024</mMinLatency>
+        <mMaxLatency>24552</mMaxLatency>
         <mIsDfPipe>1</mIsDfPipe>
         <mDfPipe class_id="23" tracking_level="1" version="0" object_id="_61">
           <port_list class_id="24" tracking_level="0" version="0">
@@ -1228,7 +1228,7 @@
             </item>
             <item class_id_reference="28" object_id="_76">
               <type>0</type>
-              <name>esprit_4_10_180_U0</name>
+              <name>esprit_4_50_100_U0</name>
               <ssdmobj_id>52</ssdmobj_id>
               <pins>
                 <count>2</count>
@@ -1244,7 +1244,7 @@
                   </port>
                   <inst class_id_reference="31" object_id="_79">
                     <type>0</type>
-                    <name>esprit_4_10_180_U0</name>
+                    <name>esprit_4_50_100_U0</name>
                     <ssdmobj_id>52</ssdmobj_id>
                   </inst>
                 </item>
@@ -1266,7 +1266,7 @@
             </item>
             <item class_id_reference="28" object_id="_82">
               <type>0</type>
-              <name>Block_entry_split_split_split_proc10_U0</name>
+              <name>Block_entry_split_split_split_proc9_U0</name>
               <ssdmobj_id>53</ssdmobj_id>
               <pins>
                 <count>1</count>
@@ -1282,7 +1282,7 @@
                   </port>
                   <inst class_id_reference="31" object_id="_85">
                     <type>0</type>
-                    <name>Block_entry_split_split_split_proc10_U0</name>
+                    <name>Block_entry_split_split_split_proc9_U0</name>
                     <ssdmobj_id>53</ssdmobj_id>
                   </inst>
                 </item>
@@ -1696,7 +1696,7 @@
           </second>
         </item>
         <item>
-          <first>Block_entry_split_split_split_proc10_U0 (Block_entry_split_split_split_proc10)</first>
+          <first>Block_entry_split_split_split_proc9_U0 (Block_entry_split_split_split_proc9)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -1734,7 +1734,7 @@
           </second>
         </item>
         <item>
-          <first>esprit_4_10_180_U0 (esprit_4_10_180_s)</first>
+          <first>esprit_4_50_100_U0 (esprit_4_50_100_s)</first>
           <second>
             <count>5</count>
             <item_version>0</item_version>
@@ -1748,11 +1748,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>73233</second>
+              <second>73069</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>91391</second>
+              <second>91295</second>
             </item>
             <item>
               <first>URAM</first>
@@ -1972,7 +1972,7 @@
           </second>
         </item>
         <item>
-          <first>esprit_4_10_180_U0_ap_start ( and ) </first>
+          <first>esprit_4_50_100_U0_ap_start ( and ) </first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -2268,7 +2268,7 @@
           </second>
         </item>
         <item>
-          <first>Block_entry_split_split_split_proc10_U0</first>
+          <first>Block_entry_split_split_split_proc9_U0</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -2282,7 +2282,7 @@
           </second>
         </item>
         <item>
-          <first>esprit_4_10_180_U0</first>
+          <first>esprit_4_50_100_U0</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -2301,7 +2301,7 @@
           </second>
         </item>
         <item>
-          <first>Block_entry_split_split_split_proc10_U0 (Block_entry_split_split_split_proc10)</first>
+          <first>Block_entry_split_split_split_proc9_U0 (Block_entry_split_split_split_proc9)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -2309,7 +2309,7 @@
           </second>
         </item>
         <item>
-          <first>esprit_4_10_180_U0 (esprit_4_10_180_s)</first>
+          <first>esprit_4_50_100_U0 (esprit_4_50_100_s)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -2585,7 +2585,7 @@
       <count>3</count>
       <item_version>0</item_version>
       <item>
-        <first>call_ln0_Block_entry_split_split_split_proc10_fu_164</first>
+        <first>call_ln0_Block_entry_split_split_split_proc9_fu_164</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -2601,7 +2601,7 @@
         </second>
       </item>
       <item>
-        <first>grp_esprit_4_10_180_s_fu_110</first>
+        <first>grp_esprit_4_50_100_s_fu_110</first>
         <second>
           <count>2</count>
           <item_version>0</item_version>

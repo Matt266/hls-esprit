@@ -24,14 +24,6 @@ int test_ls (float tol){
         }
     }
 
-    //#include "utils/x_matrix_utils.hpp"
-    //printf("LS Debug Start\n");
-    //printf("X Matrix: \n");
-    //xf::solver::print_matrix<N, N, hls::x_complex<float>, xf::solver::NoTranspose>(matrixX);
-    //printf("...\n");
-    //printf("...\n");
-    //printf("LS Debug End\n");
-
     for(int r = 0; r < N; r++){
         for(int c = 0; c < N; c++){
             if (abs(matrixX[r][c].real() - X_real[r][c]) > tol){

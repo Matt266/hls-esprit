@@ -40,10 +40,10 @@ newFuncRoot:0 %c = alloca i32 1
 
 <Node id="10" bw="4" op_0_bw="4" op_1_bw="4">
 <![CDATA[
-newFuncRoot:1 %zext_ln839_read = read i4 @_ssdm_op_Read.ap_auto.i4, i4 %zext_ln839
+newFuncRoot:1 %zext_ln862_read = read i4 @_ssdm_op_Read.ap_auto.i4, i4 %zext_ln862
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln839_read"/></StgValue>
+<StgValue><ssdm name="zext_ln862_read"/></StgValue>
 </operation>
 
 <operation id="7" st_id="1" stage="1" lat="1">
@@ -55,10 +55,10 @@ newFuncRoot:1 %zext_ln839_read = read i4 @_ssdm_op_Read.ap_auto.i4, i4 %zext_ln8
 
 <Node id="11" bw="2" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-newFuncRoot:2 %zext_ln826_read = read i2 @_ssdm_op_Read.ap_auto.i2, i2 %zext_ln826
+newFuncRoot:2 %zext_ln849_read = read i2 @_ssdm_op_Read.ap_auto.i2, i2 %zext_ln849
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln826_read"/></StgValue>
+<StgValue><ssdm name="zext_ln849_read"/></StgValue>
 </operation>
 
 <operation id="8" st_id="1" stage="1" lat="1">
@@ -100,10 +100,10 @@ newFuncRoot:4 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i
 
 <Node id="14" bw="0" op_0_bw="3" op_1_bw="3">
 <![CDATA[
-newFuncRoot:5 %store_ln830 = store i3 0, i3 %c
+newFuncRoot:5 %store_ln853 = store i3 0, i3 %c
 
 ]]></Node>
-<StgValue><ssdm name="store_ln830"/></StgValue>
+<StgValue><ssdm name="store_ln853"/></StgValue>
 </operation>
 
 <operation id="11" st_id="1" stage="1" lat="1">
@@ -145,10 +145,10 @@ for.body185:0 %c_3 = load i3 %c
 
 <Node id="18" bw="1" op_0_bw="3" op_1_bw="3">
 <![CDATA[
-for.body185:1 %icmp_ln830 = icmp_eq  i3 %c_3, i3 4
+for.body185:1 %icmp_ln853 = icmp_eq  i3 %c_3, i3 4
 
 ]]></Node>
-<StgValue><ssdm name="icmp_ln830"/></StgValue>
+<StgValue><ssdm name="icmp_ln853"/></StgValue>
 </operation>
 
 <operation id="14" st_id="1" stage="1" lat="1">
@@ -160,10 +160,10 @@ for.body185:1 %icmp_ln830 = icmp_eq  i3 %c_3, i3 4
 
 <Node id="19" bw="3" op_0_bw="3" op_1_bw="3">
 <![CDATA[
-for.body185:2 %add_ln830 = add i3 %c_3, i3 1
+for.body185:2 %add_ln853 = add i3 %c_3, i3 1
 
 ]]></Node>
-<StgValue><ssdm name="add_ln830"/></StgValue>
+<StgValue><ssdm name="add_ln853"/></StgValue>
 </operation>
 
 <operation id="15" st_id="1" stage="1" lat="1">
@@ -175,55 +175,55 @@ for.body185:2 %add_ln830 = add i3 %c_3, i3 1
 
 <Node id="20" bw="0" op_0_bw="1" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-for.body185:3 %br_ln830 = br i1 %icmp_ln830, void %for.body185.split, void %xlx_merge_loop.col_assign_loop.7_end.exitStub
+for.body185:3 %br_ln853 = br i1 %icmp_ln853, void %for.body185.split, void %xlx_merge_loop.col_assign_loop.7_end.exitStub
 
 ]]></Node>
-<StgValue><ssdm name="br_ln830"/></StgValue>
+<StgValue><ssdm name="br_ln853"/></StgValue>
 </operation>
 
 <operation id="16" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln830" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln853" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="22" bw="2" op_0_bw="3">
 <![CDATA[
-for.body185.split:0 %trunc_ln830 = trunc i3 %c_3
+for.body185.split:0 %trunc_ln853 = trunc i3 %c_3
 
 ]]></Node>
-<StgValue><ssdm name="trunc_ln830"/></StgValue>
+<StgValue><ssdm name="trunc_ln853"/></StgValue>
 </operation>
 
 <operation id="17" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln830" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln853" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="23" bw="4" op_0_bw="3">
 <![CDATA[
-for.body185.split:1 %zext_ln835 = zext i3 %c_3
+for.body185.split:1 %zext_ln858 = zext i3 %c_3
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln835"/></StgValue>
+<StgValue><ssdm name="zext_ln858"/></StgValue>
 </operation>
 
 <operation id="18" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln830" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln853" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="24" bw="4" op_0_bw="4" op_1_bw="2" op_2_bw="2">
 <![CDATA[
-for.body185.split:2 %add_ln = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %trunc_ln830, i2 %zext_ln826_read
+for.body185.split:2 %add_ln = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %trunc_ln853, i2 %zext_ln849_read
 
 ]]></Node>
 <StgValue><ssdm name="add_ln"/></StgValue>
@@ -233,29 +233,29 @@ for.body185.split:2 %add_ln = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln830" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln853" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="25" bw="64" op_0_bw="4">
 <![CDATA[
-for.body185.split:3 %zext_ln835_1 = zext i4 %add_ln
+for.body185.split:3 %zext_ln858_1 = zext i4 %add_ln
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln835_1"/></StgValue>
+<StgValue><ssdm name="zext_ln858_1"/></StgValue>
 </operation>
 
 <operation id="20" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln830" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln853" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="26" bw="4" op_0_bw="32" op_1_bw="64" op_2_bw="64">
 <![CDATA[
-for.body185.split:4 %din_re = getelementptr i32 %q_i_re, i64 0, i64 %zext_ln835_1
+for.body185.split:4 %din_re = getelementptr i32 %q_i_re, i64 0, i64 %zext_ln858_1
 
 ]]></Node>
 <StgValue><ssdm name="din_re"/></StgValue>
@@ -265,13 +265,13 @@ for.body185.split:4 %din_re = getelementptr i32 %q_i_re, i64 0, i64 %zext_ln835_
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln830" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln853" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="27" bw="4" op_0_bw="32" op_1_bw="64" op_2_bw="64">
 <![CDATA[
-for.body185.split:5 %din_im = getelementptr i32 %q_i_im, i64 0, i64 %zext_ln835_1
+for.body185.split:5 %din_im = getelementptr i32 %q_i_im, i64 0, i64 %zext_ln858_1
 
 ]]></Node>
 <StgValue><ssdm name="din_im"/></StgValue>
@@ -281,45 +281,45 @@ for.body185.split:5 %din_im = getelementptr i32 %q_i_im, i64 0, i64 %zext_ln835_
 <core>Adder</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln830" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln853" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="28" bw="4" op_0_bw="4" op_1_bw="4">
 <![CDATA[
-for.body185.split:6 %add_ln839 = add i4 %zext_ln839_read, i4 %zext_ln835
+for.body185.split:6 %add_ln862 = add i4 %zext_ln862_read, i4 %zext_ln858
 
 ]]></Node>
-<StgValue><ssdm name="add_ln839"/></StgValue>
+<StgValue><ssdm name="add_ln862"/></StgValue>
 </operation>
 
 <operation id="23" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln830" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln853" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="29" bw="64" op_0_bw="4">
 <![CDATA[
-for.body185.split:7 %zext_ln839_1 = zext i4 %add_ln839
+for.body185.split:7 %zext_ln862_1 = zext i4 %add_ln862
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln839_1"/></StgValue>
+<StgValue><ssdm name="zext_ln862_1"/></StgValue>
 </operation>
 
 <operation id="24" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln830" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln853" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="30" bw="4" op_0_bw="32" op_1_bw="64" op_2_bw="64">
 <![CDATA[
-for.body185.split:8 %r_i_re_addr = getelementptr i32 %r_i_re, i64 0, i64 %zext_ln839_1
+for.body185.split:8 %r_i_re_addr = getelementptr i32 %r_i_re, i64 0, i64 %zext_ln862_1
 
 ]]></Node>
 <StgValue><ssdm name="r_i_re_addr"/></StgValue>
@@ -329,13 +329,13 @@ for.body185.split:8 %r_i_re_addr = getelementptr i32 %r_i_re, i64 0, i64 %zext_l
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln830" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln853" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="31" bw="4" op_0_bw="32" op_1_bw="64" op_2_bw="64">
 <![CDATA[
-for.body185.split:9 %r_i_im_addr = getelementptr i32 %r_i_im, i64 0, i64 %zext_ln839_1
+for.body185.split:9 %r_i_im_addr = getelementptr i32 %r_i_im, i64 0, i64 %zext_ln862_1
 
 ]]></Node>
 <StgValue><ssdm name="r_i_im_addr"/></StgValue>
@@ -345,7 +345,7 @@ for.body185.split:9 %r_i_im_addr = getelementptr i32 %r_i_im, i64 0, i64 %zext_l
 <core>RAM</core>
 <MemPortIdVec>0 </MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln830" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln853" val="0"/>
 </and_exp></or_exp>
 </condition>
 
@@ -361,7 +361,7 @@ for.body185.split:13 %tmp_re = load i4 %din_re
 <core>RAM</core>
 <MemPortIdVec>0 </MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln830" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln853" val="0"/>
 </and_exp></or_exp>
 </condition>
 
@@ -377,7 +377,7 @@ for.body185.split:14 %tmp_im = load i4 %din_im
 <core>RAM</core>
 <MemPortIdVec>0 </MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln830" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln853" val="0"/>
 </and_exp></or_exp>
 </condition>
 
@@ -393,7 +393,7 @@ for.body185.split:22 %r_i_re_load = load i4 %r_i_re_addr
 <core>RAM</core>
 <MemPortIdVec>0 </MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln830" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln853" val="0"/>
 </and_exp></or_exp>
 </condition>
 
@@ -409,23 +409,23 @@ for.body185.split:23 %r_i_im_load = load i4 %r_i_im_addr
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln830" val="0"/>
+<or_exp><and_exp><literal name="icmp_ln853" val="0"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="50" bw="0" op_0_bw="3" op_1_bw="3" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-for.body185.split:28 %store_ln830 = store i3 %add_ln830, i3 %c
+for.body185.split:28 %store_ln853 = store i3 %add_ln853, i3 %c
 
 ]]></Node>
-<StgValue><ssdm name="store_ln830"/></StgValue>
+<StgValue><ssdm name="store_ln853"/></StgValue>
 </operation>
 
 <operation id="50" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln830" val="1"/>
+<or_exp><and_exp><literal name="icmp_ln853" val="1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -449,10 +449,10 @@ xlx_merge_loop.col_assign_loop.7_end.exitStub:0 %ret_ln0 = ret
 
 <Node id="32" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.body185.split:10 %specpipeline_ln831 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6
+for.body185.split:10 %specpipeline_ln854 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6
 
 ]]></Node>
-<StgValue><ssdm name="specpipeline_ln831"/></StgValue>
+<StgValue><ssdm name="specpipeline_ln854"/></StgValue>
 </operation>
 
 <operation id="32" st_id="2" stage="1" lat="1">
@@ -464,10 +464,10 @@ for.body185.split:10 %specpipeline_ln831 = specpipeline void @_ssdm_op_SpecPipel
 
 <Node id="33" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64">
 <![CDATA[
-for.body185.split:11 %speclooptripcount_ln830 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4
+for.body185.split:11 %speclooptripcount_ln853 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4
 
 ]]></Node>
-<StgValue><ssdm name="speclooptripcount_ln830"/></StgValue>
+<StgValue><ssdm name="speclooptripcount_ln853"/></StgValue>
 </operation>
 
 <operation id="33" st_id="2" stage="1" lat="1">
@@ -479,10 +479,10 @@ for.body185.split:11 %speclooptripcount_ln830 = speclooptripcount void @_ssdm_op
 
 <Node id="34" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body185.split:12 %specloopname_ln830 = specloopname void @_ssdm_op_SpecLoopName, void @empty_2
+for.body185.split:12 %specloopname_ln853 = specloopname void @_ssdm_op_SpecLoopName, void @empty_2
 
 ]]></Node>
-<StgValue><ssdm name="specloopname_ln830"/></StgValue>
+<StgValue><ssdm name="specloopname_ln853"/></StgValue>
 </operation>
 
 <operation id="34" st_id="2" stage="1" lat="2">
@@ -584,10 +584,10 @@ for.body185.split:18 %trunc_ln345 = trunc i32 %bitcast_ln345
 
 <Node id="41" bw="32" op_0_bw="32">
 <![CDATA[
-for.body185.split:19 %bitcast_ln835 = bitcast i32 %tmp_re
+for.body185.split:19 %bitcast_ln858 = bitcast i32 %tmp_re
 
 ]]></Node>
-<StgValue><ssdm name="bitcast_ln835"/></StgValue>
+<StgValue><ssdm name="bitcast_ln858"/></StgValue>
 </operation>
 
 <operation id="41" st_id="2" stage="1" lat="1">
@@ -599,7 +599,7 @@ for.body185.split:19 %bitcast_ln835 = bitcast i32 %tmp_re
 
 <Node id="42" bw="64" op_0_bw="64" op_1_bw="1" op_2_bw="31" op_3_bw="32">
 <![CDATA[
-for.body185.split:20 %p_s = bitconcatenate i64 @_ssdm_op_BitConcatenate.i64.i1.i31.i32, i1 %xor_ln345, i31 %trunc_ln345, i32 %bitcast_ln835
+for.body185.split:20 %p_s = bitconcatenate i64 @_ssdm_op_BitConcatenate.i64.i1.i31.i32, i1 %xor_ln345, i31 %trunc_ln345, i32 %bitcast_ln858
 
 ]]></Node>
 <StgValue><ssdm name="p_s"/></StgValue>
@@ -614,10 +614,10 @@ for.body185.split:20 %p_s = bitconcatenate i64 @_ssdm_op_BitConcatenate.i64.i1.i
 
 <Node id="43" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64">
 <![CDATA[
-for.body185.split:21 %write_ln835 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixQStrm1, i64 %p_s
+for.body185.split:21 %write_ln858 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixQStrm1, i64 %p_s
 
 ]]></Node>
-<StgValue><ssdm name="write_ln835"/></StgValue>
+<StgValue><ssdm name="write_ln858"/></StgValue>
 </operation>
 
 <operation id="43" st_id="2" stage="1" lat="2">
@@ -659,10 +659,10 @@ for.body185.split:23 %r_i_im_load = load i4 %r_i_im_addr
 
 <Node id="46" bw="32" op_0_bw="32">
 <![CDATA[
-for.body185.split:24 %bitcast_ln839 = bitcast i32 %r_i_re_load
+for.body185.split:24 %bitcast_ln862 = bitcast i32 %r_i_re_load
 
 ]]></Node>
-<StgValue><ssdm name="bitcast_ln839"/></StgValue>
+<StgValue><ssdm name="bitcast_ln862"/></StgValue>
 </operation>
 
 <operation id="46" st_id="2" stage="1" lat="1">
@@ -674,10 +674,10 @@ for.body185.split:24 %bitcast_ln839 = bitcast i32 %r_i_re_load
 
 <Node id="47" bw="32" op_0_bw="32">
 <![CDATA[
-for.body185.split:25 %bitcast_ln839_2 = bitcast i32 %r_i_im_load
+for.body185.split:25 %bitcast_ln862_2 = bitcast i32 %r_i_im_load
 
 ]]></Node>
-<StgValue><ssdm name="bitcast_ln839_2"/></StgValue>
+<StgValue><ssdm name="bitcast_ln862_2"/></StgValue>
 </operation>
 
 <operation id="47" st_id="2" stage="1" lat="1">
@@ -689,7 +689,7 @@ for.body185.split:25 %bitcast_ln839_2 = bitcast i32 %r_i_im_load
 
 <Node id="48" bw="64" op_0_bw="64" op_1_bw="32" op_2_bw="32">
 <![CDATA[
-for.body185.split:26 %p_0 = bitconcatenate i64 @_ssdm_op_BitConcatenate.i64.i32.i32, i32 %bitcast_ln839_2, i32 %bitcast_ln839
+for.body185.split:26 %p_0 = bitconcatenate i64 @_ssdm_op_BitConcatenate.i64.i32.i32, i32 %bitcast_ln862_2, i32 %bitcast_ln862
 
 ]]></Node>
 <StgValue><ssdm name="p_0"/></StgValue>
@@ -704,10 +704,10 @@ for.body185.split:26 %p_0 = bitconcatenate i64 @_ssdm_op_BitConcatenate.i64.i32.
 
 <Node id="49" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64">
 <![CDATA[
-for.body185.split:27 %write_ln839 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixRStrm, i64 %p_0
+for.body185.split:27 %write_ln862 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixRStrm, i64 %p_0
 
 ]]></Node>
-<StgValue><ssdm name="write_ln839"/></StgValue>
+<StgValue><ssdm name="write_ln862"/></StgValue>
 </operation>
 
 <operation id="49" st_id="2" stage="1" lat="1">
@@ -719,18 +719,18 @@ for.body185.split:27 %write_ln839 = write void @_ssdm_op_Write.ap_fifo.volatile.
 
 <Node id="51" bw="0" op_0_bw="0">
 <![CDATA[
-for.body185.split:29 %br_ln830 = br void %for.body185
+for.body185.split:29 %br_ln853 = br void %for.body185
 
 ]]></Node>
-<StgValue><ssdm name="br_ln830"/></StgValue>
+<StgValue><ssdm name="br_ln853"/></StgValue>
 </operation>
 </state>
 </state_list>
 
 
 <ports>
-<port id="60" name="zext_ln826" dir="0" iftype="0">
-<core>NULL</core><StgValue><ssdm name="zext_ln826"/></StgValue>
+<port id="60" name="zext_ln849" dir="0" iftype="0">
+<core>NULL</core><StgValue><ssdm name="zext_ln849"/></StgValue>
 </port>
 <port id="61" name="q_i_re" dir="0" iftype="1">
 <core>RAM</core><StgValue><ssdm name="q_i_re"/><MemPortTyVec>1 3 </MemPortTyVec>
@@ -740,8 +740,8 @@ for.body185.split:29 %br_ln830 = br void %for.body185
 <core>RAM</core><StgValue><ssdm name="q_i_im"/><MemPortTyVec>1 3 </MemPortTyVec>
 </StgValue>
 </port>
-<port id="63" name="zext_ln839" dir="0" iftype="0">
-<core>NULL</core><StgValue><ssdm name="zext_ln839"/></StgValue>
+<port id="63" name="zext_ln862" dir="0" iftype="0">
+<core>NULL</core><StgValue><ssdm name="zext_ln862"/></StgValue>
 </port>
 <port id="64" name="r_i_re" dir="0" iftype="1">
 <core>RAM</core><StgValue><ssdm name="r_i_re"/><MemPortTyVec>1 3 </MemPortTyVec>
@@ -763,13 +763,13 @@ for.body185.split:29 %br_ln830 = br void %for.body185
 <dataflows>
 <dataflow id="69" from="StgValue_68" to="c" fromId="68" toId="5">
 </dataflow>
-<dataflow id="71" from="_ssdm_op_Read.ap_auto.i4" to="zext_ln839_read" fromId="70" toId="6">
+<dataflow id="71" from="_ssdm_op_Read.ap_auto.i4" to="zext_ln862_read" fromId="70" toId="6">
 </dataflow>
-<dataflow id="72" from="zext_ln839" to="zext_ln839_read" fromId="63" toId="6">
+<dataflow id="72" from="zext_ln862" to="zext_ln862_read" fromId="63" toId="6">
 </dataflow>
-<dataflow id="74" from="_ssdm_op_Read.ap_auto.i2" to="zext_ln826_read" fromId="73" toId="7">
+<dataflow id="74" from="_ssdm_op_Read.ap_auto.i2" to="zext_ln849_read" fromId="73" toId="7">
 </dataflow>
-<dataflow id="75" from="zext_ln826" to="zext_ln826_read" fromId="60" toId="7">
+<dataflow id="75" from="zext_ln849" to="zext_ln849_read" fromId="60" toId="7">
 </dataflow>
 <dataflow id="77" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="76" toId="8">
 </dataflow>
@@ -851,63 +851,63 @@ for.body185.split:29 %br_ln830 = br void %for.body185
 </dataflow>
 <dataflow id="120" from="StgValue_81" to="specinterface_ln0" fromId="81" toId="9">
 </dataflow>
-<dataflow id="122" from="StgValue_121" to="store_ln830" fromId="121" toId="10">
+<dataflow id="122" from="StgValue_121" to="store_ln853" fromId="121" toId="10">
 </dataflow>
-<dataflow id="123" from="c" to="store_ln830" fromId="5" toId="10">
+<dataflow id="123" from="c" to="store_ln853" fromId="5" toId="10">
 </dataflow>
 <dataflow id="124" from="c" to="c_3" fromId="5" toId="12">
 </dataflow>
-<dataflow id="125" from="c_3" to="icmp_ln830" fromId="12" toId="13">
+<dataflow id="125" from="c_3" to="icmp_ln853" fromId="12" toId="13">
 </dataflow>
-<dataflow id="127" from="StgValue_126" to="icmp_ln830" fromId="126" toId="13">
+<dataflow id="127" from="StgValue_126" to="icmp_ln853" fromId="126" toId="13">
 </dataflow>
-<dataflow id="128" from="c_3" to="add_ln830" fromId="12" toId="14">
+<dataflow id="128" from="c_3" to="add_ln853" fromId="12" toId="14">
 </dataflow>
-<dataflow id="130" from="StgValue_129" to="add_ln830" fromId="129" toId="14">
+<dataflow id="130" from="StgValue_129" to="add_ln853" fromId="129" toId="14">
 </dataflow>
-<dataflow id="131" from="icmp_ln830" to="br_ln830" fromId="13" toId="15">
+<dataflow id="131" from="icmp_ln853" to="br_ln853" fromId="13" toId="15">
 </dataflow>
-<dataflow id="132" from="c_3" to="trunc_ln830" fromId="12" toId="16">
+<dataflow id="132" from="c_3" to="trunc_ln853" fromId="12" toId="16">
 </dataflow>
-<dataflow id="133" from="c_3" to="zext_ln835" fromId="12" toId="17">
+<dataflow id="133" from="c_3" to="zext_ln858" fromId="12" toId="17">
 </dataflow>
 <dataflow id="135" from="_ssdm_op_BitConcatenate.i4.i2.i2" to="add_ln" fromId="134" toId="18">
 </dataflow>
-<dataflow id="136" from="trunc_ln830" to="add_ln" fromId="16" toId="18">
+<dataflow id="136" from="trunc_ln853" to="add_ln" fromId="16" toId="18">
 </dataflow>
-<dataflow id="137" from="zext_ln826_read" to="add_ln" fromId="7" toId="18">
+<dataflow id="137" from="zext_ln849_read" to="add_ln" fromId="7" toId="18">
 </dataflow>
-<dataflow id="138" from="add_ln" to="zext_ln835_1" fromId="18" toId="19">
+<dataflow id="138" from="add_ln" to="zext_ln858_1" fromId="18" toId="19">
 </dataflow>
 <dataflow id="139" from="q_i_re" to="din_re" fromId="61" toId="20">
 </dataflow>
 <dataflow id="141" from="StgValue_140" to="din_re" fromId="140" toId="20">
 </dataflow>
-<dataflow id="142" from="zext_ln835_1" to="din_re" fromId="19" toId="20">
+<dataflow id="142" from="zext_ln858_1" to="din_re" fromId="19" toId="20">
 </dataflow>
 <dataflow id="143" from="q_i_im" to="din_im" fromId="62" toId="21">
 </dataflow>
 <dataflow id="144" from="StgValue_140" to="din_im" fromId="140" toId="21">
 </dataflow>
-<dataflow id="145" from="zext_ln835_1" to="din_im" fromId="19" toId="21">
+<dataflow id="145" from="zext_ln858_1" to="din_im" fromId="19" toId="21">
 </dataflow>
-<dataflow id="146" from="zext_ln839_read" to="add_ln839" fromId="6" toId="22">
+<dataflow id="146" from="zext_ln862_read" to="add_ln862" fromId="6" toId="22">
 </dataflow>
-<dataflow id="147" from="zext_ln835" to="add_ln839" fromId="17" toId="22">
+<dataflow id="147" from="zext_ln858" to="add_ln862" fromId="17" toId="22">
 </dataflow>
-<dataflow id="148" from="add_ln839" to="zext_ln839_1" fromId="22" toId="23">
+<dataflow id="148" from="add_ln862" to="zext_ln862_1" fromId="22" toId="23">
 </dataflow>
 <dataflow id="149" from="r_i_re" to="r_i_re_addr" fromId="64" toId="24">
 </dataflow>
 <dataflow id="150" from="StgValue_140" to="r_i_re_addr" fromId="140" toId="24">
 </dataflow>
-<dataflow id="151" from="zext_ln839_1" to="r_i_re_addr" fromId="23" toId="24">
+<dataflow id="151" from="zext_ln862_1" to="r_i_re_addr" fromId="23" toId="24">
 </dataflow>
 <dataflow id="152" from="r_i_im" to="r_i_im_addr" fromId="65" toId="25">
 </dataflow>
 <dataflow id="153" from="StgValue_140" to="r_i_im_addr" fromId="140" toId="25">
 </dataflow>
-<dataflow id="154" from="zext_ln839_1" to="r_i_im_addr" fromId="23" toId="25">
+<dataflow id="154" from="zext_ln862_1" to="r_i_im_addr" fromId="23" toId="25">
 </dataflow>
 <dataflow id="155" from="din_re" to="tmp_re" fromId="20" toId="26">
 </dataflow>
@@ -917,33 +917,33 @@ for.body185.split:29 %br_ln830 = br void %for.body185
 </dataflow>
 <dataflow id="158" from="r_i_im_addr" to="r_i_im_load" fromId="25" toId="29">
 </dataflow>
-<dataflow id="159" from="add_ln830" to="store_ln830" fromId="14" toId="30">
+<dataflow id="159" from="add_ln853" to="store_ln853" fromId="14" toId="30">
 </dataflow>
-<dataflow id="160" from="c" to="store_ln830" fromId="5" toId="30">
+<dataflow id="160" from="c" to="store_ln853" fromId="5" toId="30">
 </dataflow>
-<dataflow id="162" from="_ssdm_op_SpecPipeline" to="specpipeline_ln831" fromId="161" toId="31">
+<dataflow id="162" from="_ssdm_op_SpecPipeline" to="specpipeline_ln854" fromId="161" toId="31">
 </dataflow>
-<dataflow id="163" from="StgValue_97" to="specpipeline_ln831" fromId="97" toId="31">
+<dataflow id="163" from="StgValue_97" to="specpipeline_ln854" fromId="97" toId="31">
 </dataflow>
-<dataflow id="164" from="StgValue_81" to="specpipeline_ln831" fromId="81" toId="31">
+<dataflow id="164" from="StgValue_81" to="specpipeline_ln854" fromId="81" toId="31">
 </dataflow>
-<dataflow id="165" from="StgValue_81" to="specpipeline_ln831" fromId="81" toId="31">
+<dataflow id="165" from="StgValue_81" to="specpipeline_ln854" fromId="81" toId="31">
 </dataflow>
-<dataflow id="166" from="StgValue_81" to="specpipeline_ln831" fromId="81" toId="31">
+<dataflow id="166" from="StgValue_81" to="specpipeline_ln854" fromId="81" toId="31">
 </dataflow>
-<dataflow id="167" from="empty_6" to="specpipeline_ln831" fromId="84" toId="31">
+<dataflow id="167" from="empty_6" to="specpipeline_ln854" fromId="84" toId="31">
 </dataflow>
-<dataflow id="169" from="_ssdm_op_SpecLoopTripCount" to="speclooptripcount_ln830" fromId="168" toId="32">
+<dataflow id="169" from="_ssdm_op_SpecLoopTripCount" to="speclooptripcount_ln853" fromId="168" toId="32">
 </dataflow>
-<dataflow id="171" from="StgValue_170" to="speclooptripcount_ln830" fromId="170" toId="32">
+<dataflow id="171" from="StgValue_170" to="speclooptripcount_ln853" fromId="170" toId="32">
 </dataflow>
-<dataflow id="172" from="StgValue_170" to="speclooptripcount_ln830" fromId="170" toId="32">
+<dataflow id="172" from="StgValue_170" to="speclooptripcount_ln853" fromId="170" toId="32">
 </dataflow>
-<dataflow id="173" from="StgValue_170" to="speclooptripcount_ln830" fromId="170" toId="32">
+<dataflow id="173" from="StgValue_170" to="speclooptripcount_ln853" fromId="170" toId="32">
 </dataflow>
-<dataflow id="175" from="_ssdm_op_SpecLoopName" to="specloopname_ln830" fromId="174" toId="33">
+<dataflow id="175" from="_ssdm_op_SpecLoopName" to="specloopname_ln853" fromId="174" toId="33">
 </dataflow>
-<dataflow id="177" from="empty_2" to="specloopname_ln830" fromId="176" toId="33">
+<dataflow id="177" from="empty_2" to="specloopname_ln853" fromId="176" toId="33">
 </dataflow>
 <dataflow id="178" from="din_re" to="tmp_re" fromId="20" toId="34">
 </dataflow>
@@ -963,7 +963,7 @@ for.body185.split:29 %br_ln830 = br void %for.body185
 </dataflow>
 <dataflow id="189" from="bitcast_ln345" to="trunc_ln345" fromId="36" toId="39">
 </dataflow>
-<dataflow id="190" from="tmp_re" to="bitcast_ln835" fromId="34" toId="40">
+<dataflow id="190" from="tmp_re" to="bitcast_ln858" fromId="34" toId="40">
 </dataflow>
 <dataflow id="192" from="_ssdm_op_BitConcatenate.i64.i1.i31.i32" to="p_s" fromId="191" toId="41">
 </dataflow>
@@ -971,35 +971,35 @@ for.body185.split:29 %br_ln830 = br void %for.body185
 </dataflow>
 <dataflow id="194" from="trunc_ln345" to="p_s" fromId="39" toId="41">
 </dataflow>
-<dataflow id="195" from="bitcast_ln835" to="p_s" fromId="40" toId="41">
+<dataflow id="195" from="bitcast_ln858" to="p_s" fromId="40" toId="41">
 </dataflow>
-<dataflow id="197" from="_ssdm_op_Write.ap_fifo.volatile.i64P0A" to="write_ln835" fromId="196" toId="42">
+<dataflow id="197" from="_ssdm_op_Write.ap_fifo.volatile.i64P0A" to="write_ln858" fromId="196" toId="42">
 </dataflow>
-<dataflow id="198" from="matrixQStrm1" to="write_ln835" fromId="66" toId="42">
+<dataflow id="198" from="matrixQStrm1" to="write_ln858" fromId="66" toId="42">
 </dataflow>
-<dataflow id="199" from="p_s" to="write_ln835" fromId="41" toId="42">
+<dataflow id="199" from="p_s" to="write_ln858" fromId="41" toId="42">
 </dataflow>
 <dataflow id="200" from="r_i_re_addr" to="r_i_re_load" fromId="24" toId="43">
 </dataflow>
 <dataflow id="201" from="r_i_im_addr" to="r_i_im_load" fromId="25" toId="44">
 </dataflow>
-<dataflow id="202" from="r_i_re_load" to="bitcast_ln839" fromId="43" toId="45">
+<dataflow id="202" from="r_i_re_load" to="bitcast_ln862" fromId="43" toId="45">
 </dataflow>
-<dataflow id="203" from="r_i_im_load" to="bitcast_ln839_2" fromId="44" toId="46">
+<dataflow id="203" from="r_i_im_load" to="bitcast_ln862_2" fromId="44" toId="46">
 </dataflow>
 <dataflow id="205" from="_ssdm_op_BitConcatenate.i64.i32.i32" to="p_0" fromId="204" toId="47">
 </dataflow>
-<dataflow id="206" from="bitcast_ln839_2" to="p_0" fromId="46" toId="47">
+<dataflow id="206" from="bitcast_ln862_2" to="p_0" fromId="46" toId="47">
 </dataflow>
-<dataflow id="207" from="bitcast_ln839" to="p_0" fromId="45" toId="47">
+<dataflow id="207" from="bitcast_ln862" to="p_0" fromId="45" toId="47">
 </dataflow>
-<dataflow id="208" from="_ssdm_op_Write.ap_fifo.volatile.i64P0A" to="write_ln839" fromId="196" toId="48">
+<dataflow id="208" from="_ssdm_op_Write.ap_fifo.volatile.i64P0A" to="write_ln862" fromId="196" toId="48">
 </dataflow>
-<dataflow id="209" from="matrixRStrm" to="write_ln839" fromId="67" toId="48">
+<dataflow id="209" from="matrixRStrm" to="write_ln862" fromId="67" toId="48">
 </dataflow>
-<dataflow id="210" from="p_0" to="write_ln839" fromId="47" toId="48">
+<dataflow id="210" from="p_0" to="write_ln862" fromId="47" toId="48">
 </dataflow>
-<dataflow id="211" from="icmp_ln830" to="StgValue_2" fromId="13" toId="2">
+<dataflow id="211" from="icmp_ln853" to="StgValue_2" fromId="13" toId="2">
 </dataflow>
 </dataflows>
 

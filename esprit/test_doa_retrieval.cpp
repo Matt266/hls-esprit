@@ -3,8 +3,6 @@
 #include <hls_math.h>
 #include <utils/std_complex_utils.h>
 
-//#include "utils/x_matrix_utils.hpp"
-
 int test_doa_retrieval (float tol){
     hls::stream<hls::x_complex<float>> vectorPhasorsStrm;
     hls::stream<float> vectorDoAsStrm;
@@ -20,15 +18,9 @@ int test_doa_retrieval (float tol){
         DoAs[r] = vectorDoAsStrm.read();
     }
 
-    //printf("DoA Retrieval Debug Start\n");
-    //printf("DoAs: \n");
-    //xf::solver::print_matrix<N, 1, float, xf::solver::NoTranspose>(DoAs);
-    //printf("...\n");
-    //printf("...\n");
-    //printf("DoA Retrieval Debug End\n");
-
     for(int r = 0; r < N; r++){
         if (abs(DoAs[r] - angles_est[r]) > tol){
+            std::cout << "Wrong DoA. Got: " << std::setprecision(9) << DoAs[r] << " Expected: " << std::setprecision(9) << angles_est[r] << std::endl;
             return 1;
         }
     }

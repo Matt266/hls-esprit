@@ -316,7 +316,7 @@ top_fsub_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fsub_32ns_32ns_32_2_full_dsp_1_U712(
+fsub_32ns_32ns_32_2_full_dsp_1_U711(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_310_p2),
@@ -331,7 +331,7 @@ top_fadd_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fadd_32ns_32ns_32_2_full_dsp_1_U713(
+fadd_32ns_32ns_32_2_full_dsp_1_U712(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_322_p2),
@@ -346,7 +346,7 @@ top_fadd_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fadd_32ns_32ns_32_2_full_dsp_1_U714(
+fadd_32ns_32ns_32_2_full_dsp_1_U713(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(tmp_re_64_reg_756_pp0_iter2_reg),
@@ -361,7 +361,7 @@ top_fadd_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fadd_32ns_32ns_32_2_full_dsp_1_U715(
+fadd_32ns_32ns_32_2_full_dsp_1_U714(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(tmp_im_83_reg_761_pp0_iter2_reg),
@@ -376,7 +376,7 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U716(
+fmul_32ns_32ns_32_2_max_dsp_1_U715(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_310_p0),
@@ -391,7 +391,7 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U717(
+fmul_32ns_32ns_32_2_max_dsp_1_U716(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_316_p0),
@@ -406,7 +406,7 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U718(
+fmul_32ns_32ns_32_2_max_dsp_1_U717(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_322_p0),
@@ -421,7 +421,7 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U719(
+fmul_32ns_32ns_32_2_max_dsp_1_U718(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_328_p0),

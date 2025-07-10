@@ -18,6 +18,6 @@ void top(top_axil_args *args,
 
     int numberSources;
     esprit_args internal_args = {.Delta = args->Delta, .frequency = args->frequency, .c=args->c, .num_snapshots = num_snapshots};
-    esprit<N, 10>(internal_args, vectorXStrm, vectorDoAsStrm, numberSources);
+    esprit<N, 50, 100>(internal_args, vectorXStrm, vectorDoAsStrm, numberSources);
     NumberSourcesStrm.write(numberSources);
 }
