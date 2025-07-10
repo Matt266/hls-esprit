@@ -48,6 +48,7 @@ set C_modelArgList {
 	{ R_im_13_load float 32 regular  }
 	{ R_im_14_load float 32 regular  }
 	{ R_im_15_load float 32 regular  }
+	{ conv1_i float 32 regular  }
 	{ matrixCovarianceStrm int 64 regular {fifo 1 volatile }  }
 }
 set hasAXIMCache 0
@@ -86,9 +87,10 @@ set C_modelArgMapList {[
  	{ "Name" : "R_im_13_load", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
  	{ "Name" : "R_im_14_load", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
  	{ "Name" : "R_im_15_load", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
+ 	{ "Name" : "conv1_i", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
  	{ "Name" : "matrixCovarianceStrm", "interface" : "fifo", "bitwidth" : 64, "direction" : "WRITEONLY"} ]}
 # RTL Port declarations: 
-set portNum 51
+set portNum 52
 set portList { 
 	{ ap_clk sc_in sc_logic 1 clock -1 } 
 	{ ap_rst sc_in sc_logic 1 reset -1 active_high_sync } 
@@ -96,11 +98,11 @@ set portList {
 	{ ap_done sc_out sc_logic 1 predone -1 } 
 	{ ap_idle sc_out sc_logic 1 done -1 } 
 	{ ap_ready sc_out sc_logic 1 ready -1 } 
-	{ matrixCovarianceStrm_din sc_out sc_lv 64 signal 32 } 
-	{ matrixCovarianceStrm_num_data_valid sc_in sc_lv 5 signal 32 } 
-	{ matrixCovarianceStrm_fifo_cap sc_in sc_lv 5 signal 32 } 
-	{ matrixCovarianceStrm_full_n sc_in sc_logic 1 signal 32 } 
-	{ matrixCovarianceStrm_write sc_out sc_logic 1 signal 32 } 
+	{ matrixCovarianceStrm_din sc_out sc_lv 64 signal 33 } 
+	{ matrixCovarianceStrm_num_data_valid sc_in sc_lv 5 signal 33 } 
+	{ matrixCovarianceStrm_fifo_cap sc_in sc_lv 5 signal 33 } 
+	{ matrixCovarianceStrm_full_n sc_in sc_logic 1 signal 33 } 
+	{ matrixCovarianceStrm_write sc_out sc_logic 1 signal 33 } 
 	{ R_re_load sc_in sc_lv 32 signal 0 } 
 	{ R_re_1_load sc_in sc_lv 32 signal 1 } 
 	{ R_re_2_load sc_in sc_lv 32 signal 2 } 
@@ -133,14 +135,15 @@ set portList {
 	{ R_im_13_load sc_in sc_lv 32 signal 29 } 
 	{ R_im_14_load sc_in sc_lv 32 signal 30 } 
 	{ R_im_15_load sc_in sc_lv 32 signal 31 } 
-	{ grp_fu_2029_p_din0 sc_out sc_lv 32 signal -1 } 
-	{ grp_fu_2029_p_din1 sc_out sc_lv 32 signal -1 } 
-	{ grp_fu_2029_p_dout0 sc_in sc_lv 32 signal -1 } 
-	{ grp_fu_2029_p_ce sc_out sc_logic 1 signal -1 } 
-	{ grp_fu_2033_p_din0 sc_out sc_lv 32 signal -1 } 
-	{ grp_fu_2033_p_din1 sc_out sc_lv 32 signal -1 } 
-	{ grp_fu_2033_p_dout0 sc_in sc_lv 32 signal -1 } 
-	{ grp_fu_2033_p_ce sc_out sc_logic 1 signal -1 } 
+	{ conv1_i sc_in sc_lv 32 signal 32 } 
+	{ grp_fu_2003_p_din0 sc_out sc_lv 32 signal -1 } 
+	{ grp_fu_2003_p_din1 sc_out sc_lv 32 signal -1 } 
+	{ grp_fu_2003_p_dout0 sc_in sc_lv 32 signal -1 } 
+	{ grp_fu_2003_p_ce sc_out sc_logic 1 signal -1 } 
+	{ grp_fu_2007_p_din0 sc_out sc_lv 32 signal -1 } 
+	{ grp_fu_2007_p_din1 sc_out sc_lv 32 signal -1 } 
+	{ grp_fu_2007_p_dout0 sc_in sc_lv 32 signal -1 } 
+	{ grp_fu_2007_p_ce sc_out sc_logic 1 signal -1 } 
 }
 set NewPortList {[ 
 	{ "name": "ap_clk", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "clock", "bundle":{"name": "ap_clk", "role": "default" }} , 
@@ -186,14 +189,15 @@ set NewPortList {[
  	{ "name": "R_im_13_load", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "R_im_13_load", "role": "default" }} , 
  	{ "name": "R_im_14_load", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "R_im_14_load", "role": "default" }} , 
  	{ "name": "R_im_15_load", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "R_im_15_load", "role": "default" }} , 
- 	{ "name": "grp_fu_2029_p_din0", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_2029_p_din0", "role": "default" }} , 
- 	{ "name": "grp_fu_2029_p_din1", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_2029_p_din1", "role": "default" }} , 
- 	{ "name": "grp_fu_2029_p_dout0", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_2029_p_dout0", "role": "default" }} , 
- 	{ "name": "grp_fu_2029_p_ce", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "grp_fu_2029_p_ce", "role": "default" }} , 
- 	{ "name": "grp_fu_2033_p_din0", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_2033_p_din0", "role": "default" }} , 
- 	{ "name": "grp_fu_2033_p_din1", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_2033_p_din1", "role": "default" }} , 
- 	{ "name": "grp_fu_2033_p_dout0", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_2033_p_dout0", "role": "default" }} , 
- 	{ "name": "grp_fu_2033_p_ce", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "grp_fu_2033_p_ce", "role": "default" }}  ]}
+ 	{ "name": "conv1_i", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "conv1_i", "role": "default" }} , 
+ 	{ "name": "grp_fu_2003_p_din0", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_2003_p_din0", "role": "default" }} , 
+ 	{ "name": "grp_fu_2003_p_din1", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_2003_p_din1", "role": "default" }} , 
+ 	{ "name": "grp_fu_2003_p_dout0", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_2003_p_dout0", "role": "default" }} , 
+ 	{ "name": "grp_fu_2003_p_ce", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "grp_fu_2003_p_ce", "role": "default" }} , 
+ 	{ "name": "grp_fu_2007_p_din0", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_2007_p_din0", "role": "default" }} , 
+ 	{ "name": "grp_fu_2007_p_din1", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_2007_p_din1", "role": "default" }} , 
+ 	{ "name": "grp_fu_2007_p_dout0", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_2007_p_dout0", "role": "default" }} , 
+ 	{ "name": "grp_fu_2007_p_ce", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "grp_fu_2007_p_ce", "role": "default" }}  ]}
 
 set RtlHierarchyInfo {[
 	{"ID" : "0", "Level" : "0", "Path" : "`AUTOTB_DUT_INST", "Parent" : "", "Child" : ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11"],
@@ -243,22 +247,23 @@ set RtlHierarchyInfo {[
 			{"Name" : "R_im_13_load", "Type" : "None", "Direction" : "I"},
 			{"Name" : "R_im_14_load", "Type" : "None", "Direction" : "I"},
 			{"Name" : "R_im_15_load", "Type" : "None", "Direction" : "I"},
+			{"Name" : "conv1_i", "Type" : "None", "Direction" : "I"},
 			{"Name" : "matrixCovarianceStrm", "Type" : "Fifo", "Direction" : "O",
 				"BlockSignal" : [
 					{"Name" : "matrixCovarianceStrm_blk_n", "Type" : "RtlSignal"}]}],
 		"Loop" : [
 			{"Name" : "output_row_output_col", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter4", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter4", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "1", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U179", "Parent" : "0"},
-	{"ID" : "2", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U180", "Parent" : "0"},
-	{"ID" : "3", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U181", "Parent" : "0"},
-	{"ID" : "4", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U182", "Parent" : "0"},
-	{"ID" : "5", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U183", "Parent" : "0"},
-	{"ID" : "6", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U184", "Parent" : "0"},
-	{"ID" : "7", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U185", "Parent" : "0"},
-	{"ID" : "8", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U186", "Parent" : "0"},
-	{"ID" : "9", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U187", "Parent" : "0"},
-	{"ID" : "10", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U188", "Parent" : "0"},
+	{"ID" : "1", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U186", "Parent" : "0"},
+	{"ID" : "2", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U187", "Parent" : "0"},
+	{"ID" : "3", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U188", "Parent" : "0"},
+	{"ID" : "4", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U189", "Parent" : "0"},
+	{"ID" : "5", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U190", "Parent" : "0"},
+	{"ID" : "6", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U191", "Parent" : "0"},
+	{"ID" : "7", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U192", "Parent" : "0"},
+	{"ID" : "8", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U193", "Parent" : "0"},
+	{"ID" : "9", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U194", "Parent" : "0"},
+	{"ID" : "10", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U195", "Parent" : "0"},
 	{"ID" : "11", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.flow_control_loop_pipe_sequential_init_U", "Parent" : "0"}]}
 
 
@@ -296,6 +301,7 @@ set ArgLastReadFirstWriteLatency {
 		R_im_13_load {Type I LastRead 0 FirstWrite -1}
 		R_im_14_load {Type I LastRead 0 FirstWrite -1}
 		R_im_15_load {Type I LastRead 0 FirstWrite -1}
+		conv1_i {Type I LastRead 0 FirstWrite -1}
 		matrixCovarianceStrm {Type O LastRead -1 FirstWrite 4}}}
 
 set hasDtUnsupportedChannel 0
@@ -342,5 +348,6 @@ set Spec2ImplPortList {
 	R_im_13_load { ap_none {  { R_im_13_load in_data 0 32 } } }
 	R_im_14_load { ap_none {  { R_im_14_load in_data 0 32 } } }
 	R_im_15_load { ap_none {  { R_im_15_load in_data 0 32 } } }
+	conv1_i { ap_none {  { conv1_i in_data 0 32 } } }
 	matrixCovarianceStrm { ap_fifo {  { matrixCovarianceStrm_din fifo_data_in 1 64 }  { matrixCovarianceStrm_num_data_valid fifo_status_num_data_valid 0 5 }  { matrixCovarianceStrm_fifo_cap fifo_update 0 5 }  { matrixCovarianceStrm_full_n fifo_status 0 1 }  { matrixCovarianceStrm_write fifo_port_we 1 1 } } }
 }

@@ -70,7 +70,7 @@ newFuncRoot:2 %r_read = read i2 @_ssdm_op_Read.ap_auto.i2, i2 %r
 
 <Node id="12" bw="4" op_0_bw="4" op_1_bw="4">
 <![CDATA[
-newFuncRoot:3 %tmp_2 = read i4 @_ssdm_op_Read.ap_auto.i4, i4 %empty_38
+newFuncRoot:3 %tmp_2 = read i4 @_ssdm_op_Read.ap_auto.i4, i4 %empty_41
 
 ]]></Node>
 <StgValue><ssdm name="tmp_2"/></StgValue>
@@ -115,7 +115,7 @@ newFuncRoot:5 %r_cast = zext i2 %r_read
 
 <Node id="15" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -334,7 +334,7 @@ for.body13:7 %specpipeline_ln767 = specpipeline void @_ssdm_op_SpecPipeline, i32
 
 <Node id="31" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body13:8 %specloopname_ln766 = specloopname void @_ssdm_op_SpecLoopName, void @empty_28
+for.body13:8 %specloopname_ln766 = specloopname void @_ssdm_op_SpecLoopName, void @empty_39
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln766"/></StgValue>
@@ -594,7 +594,7 @@ for.inc:3 %speclooptripcount_ln775 = speclooptripcount void @_ssdm_op_SpecLoopTr
 
 <Node id="47" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.inc:4 %specloopname_ln775 = specloopname void @_ssdm_op_SpecLoopName, void @empty_23
+for.inc:4 %specloopname_ln775 = specloopname void @_ssdm_op_SpecLoopName, void @empty_26
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln775"/></StgValue>
@@ -654,10 +654,10 @@ for.inc:7 %trunc_ln777_2 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, 
 
 <Node id="51" bw="32" op_0_bw="32">
 <![CDATA[
-for.inc:8 %empty_108 = bitcast i32 %trunc_ln777
+for.inc:8 %empty_111 = bitcast i32 %trunc_ln777
 
 ]]></Node>
-<StgValue><ssdm name="empty_108"/></StgValue>
+<StgValue><ssdm name="empty_111"/></StgValue>
 </operation>
 
 <operation id="45" st_id="2" stage="1" lat="1">
@@ -669,10 +669,10 @@ for.inc:8 %empty_108 = bitcast i32 %trunc_ln777
 
 <Node id="52" bw="32" op_0_bw="32">
 <![CDATA[
-for.inc:9 %empty_109 = bitcast i32 %trunc_ln777_2
+for.inc:9 %empty_112 = bitcast i32 %trunc_ln777_2
 
 ]]></Node>
-<StgValue><ssdm name="empty_109"/></StgValue>
+<StgValue><ssdm name="empty_112"/></StgValue>
 </operation>
 
 <operation id="46" st_id="2" stage="1" lat="1">
@@ -684,7 +684,7 @@ for.inc:9 %empty_109 = bitcast i32 %trunc_ln777_2
 
 <Node id="53" bw="0" op_0_bw="32" op_1_bw="4">
 <![CDATA[
-for.inc:10 %store_ln777 = store i32 %empty_108, i4 %r_i_re_addr
+for.inc:10 %store_ln777 = store i32 %empty_111, i4 %r_i_re_addr
 
 ]]></Node>
 <StgValue><ssdm name="store_ln777"/></StgValue>
@@ -699,7 +699,7 @@ for.inc:10 %store_ln777 = store i32 %empty_108, i4 %r_i_re_addr
 
 <Node id="54" bw="0" op_0_bw="32" op_1_bw="4">
 <![CDATA[
-for.inc:11 %store_ln777 = store i32 %empty_109, i4 %r_i_im_addr
+for.inc:11 %store_ln777 = store i32 %empty_112, i4 %r_i_im_addr
 
 ]]></Node>
 <StgValue><ssdm name="store_ln777"/></StgValue>
@@ -724,8 +724,8 @@ for.inc:14 %br_ln762 = br void %merge_header
 
 
 <ports>
-<port id="60" name="empty_38" dir="0" iftype="0">
-<core>NULL</core><StgValue><ssdm name="empty_38"/></StgValue>
+<port id="60" name="empty_41" dir="0" iftype="0">
+<core>NULL</core><StgValue><ssdm name="empty_41"/></StgValue>
 </port>
 <port id="61" name="r_i_re" dir="1" iftype="1">
 <core>RAM</core><StgValue><ssdm name="r_i_re"/><MemPortTyVec>0 3 </MemPortTyVec>
@@ -768,7 +768,7 @@ for.inc:14 %br_ln762 = br void %merge_header
 </dataflow>
 <dataflow id="76" from="_ssdm_op_Read.ap_auto.i4" to="tmp_2" fromId="70" toId="8">
 </dataflow>
-<dataflow id="77" from="empty_38" to="tmp_2" fromId="60" toId="8">
+<dataflow id="77" from="empty_41" to="tmp_2" fromId="60" toId="8">
 </dataflow>
 <dataflow id="78" from="tmp" to="p_cast2" fromId="6" toId="9">
 </dataflow>
@@ -778,7 +778,7 @@ for.inc:14 %br_ln762 = br void %merge_header
 </dataflow>
 <dataflow id="82" from="matrixTinStrm" to="specinterface_ln0" fromId="63" toId="11">
 </dataflow>
-<dataflow id="84" from="empty_13" to="specinterface_ln0" fromId="83" toId="11">
+<dataflow id="84" from="empty_16" to="specinterface_ln0" fromId="83" toId="11">
 </dataflow>
 <dataflow id="86" from="StgValue_85" to="specinterface_ln0" fromId="85" toId="11">
 </dataflow>
@@ -872,7 +872,7 @@ for.inc:14 %br_ln762 = br void %merge_header
 </dataflow>
 <dataflow id="138" from="_ssdm_op_SpecLoopName" to="specloopname_ln766" fromId="137" toId="25">
 </dataflow>
-<dataflow id="140" from="empty_28" to="specloopname_ln766" fromId="139" toId="25">
+<dataflow id="140" from="empty_39" to="specloopname_ln766" fromId="139" toId="25">
 </dataflow>
 <dataflow id="141" from="r_cast" to="icmp_ln768" fromId="10" toId="26">
 </dataflow>
@@ -938,7 +938,7 @@ for.inc:14 %br_ln762 = br void %merge_header
 </dataflow>
 <dataflow id="177" from="_ssdm_op_SpecLoopName" to="specloopname_ln775" fromId="137" toId="40">
 </dataflow>
-<dataflow id="179" from="empty_23" to="specloopname_ln775" fromId="178" toId="40">
+<dataflow id="179" from="empty_26" to="specloopname_ln775" fromId="178" toId="40">
 </dataflow>
 <dataflow id="181" from="_ssdm_op_Read.ap_fifo.volatile.i64P0A" to="matrixTinStrm_read" fromId="180" toId="41">
 </dataflow>
@@ -954,15 +954,15 @@ for.inc:14 %br_ln762 = br void %merge_header
 </dataflow>
 <dataflow id="190" from="StgValue_189" to="trunc_ln777_2" fromId="189" toId="43">
 </dataflow>
-<dataflow id="191" from="trunc_ln777" to="empty_108" fromId="42" toId="44">
+<dataflow id="191" from="trunc_ln777" to="empty_111" fromId="42" toId="44">
 </dataflow>
-<dataflow id="192" from="trunc_ln777_2" to="empty_109" fromId="43" toId="45">
+<dataflow id="192" from="trunc_ln777_2" to="empty_112" fromId="43" toId="45">
 </dataflow>
-<dataflow id="193" from="empty_108" to="store_ln777" fromId="44" toId="46">
+<dataflow id="193" from="empty_111" to="store_ln777" fromId="44" toId="46">
 </dataflow>
 <dataflow id="194" from="r_i_re_addr" to="store_ln777" fromId="36" toId="46">
 </dataflow>
-<dataflow id="195" from="empty_109" to="store_ln777" fromId="45" toId="47">
+<dataflow id="195" from="empty_112" to="store_ln777" fromId="45" toId="47">
 </dataflow>
 <dataflow id="196" from="r_i_im_addr" to="store_ln777" fromId="37" toId="47">
 </dataflow>

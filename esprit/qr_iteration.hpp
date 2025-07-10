@@ -65,8 +65,8 @@ void qr_single_iteration (hls::stream<hls::x_complex<float>> &matrixTinStrm, hls
  * @param vectorEigvalsStrm     Stream of eigenvalues of A
  */
 
-template<int N, int iters=180>
-void qr_iteration (hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm) {
+template<int N>
+void qr_iteration (hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm, int iters=180) {
     // values become 'NaN' after some iterations for float
     hls::stream<hls::x_complex<float>> matrixTinStrm;
     #pragma HLS STREAM variable = matrixTinStrm depth = N*N
@@ -157,8 +157,8 @@ void qr_single_iteration(hls::stream<hls::x_complex<float>> &matrixTinStrm, hls:
  * @param vectorEigvecsStrm     Stream of eigenvectors of A
  */
  
-template<int N, int iters=180>
-void qr_iteration(hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm, hls::stream<hls::x_complex<float>> &matrixEigvecsStrm){
+template<int N>
+void qr_iteration(hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm, hls::stream<hls::x_complex<float>> &matrixEigvecsStrm, int iters=180){
     // values become 'NaN' after some iterations for float
     hls::stream<hls::x_complex<float>> matrixTinStrm;
     #pragma HLS STREAM variable = matrixTinStrm depth = N*N

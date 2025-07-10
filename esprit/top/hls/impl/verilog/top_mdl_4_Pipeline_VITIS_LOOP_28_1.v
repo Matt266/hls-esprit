@@ -75,14 +75,14 @@ wire   [7:0] tmp_s_fu_133_p4;
 wire   [22:0] trunc_ln30_fu_143_p1;
 wire   [0:0] icmp_ln30_1_fu_171_p2;
 wire   [0:0] icmp_ln30_fu_165_p2;
-wire   [7:0] tmp_79_fu_151_p4;
+wire   [7:0] tmp_71_fu_151_p4;
 wire   [22:0] trunc_ln30_1_fu_161_p1;
 wire   [0:0] icmp_ln30_3_fu_189_p2;
 wire   [0:0] icmp_ln30_2_fu_183_p2;
 wire   [0:0] or_ln30_fu_177_p2;
 wire   [0:0] or_ln30_1_fu_195_p2;
 wire   [0:0] and_ln30_fu_201_p2;
-wire   [0:0] tmp_80_fu_80_p2;
+wire   [0:0] tmp_72_fu_80_p2;
 wire   [1:0] trunc_ln30_2_fu_213_p1;
 wire   [0:0] and_ln30_1_fu_207_p2;
 wire   [31:0] zext_ln30_1_fu_216_p1;
@@ -113,11 +113,11 @@ top_fcmp_32ns_32ns_1_1_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 1 ))
-fcmp_32ns_32ns_1_1_no_dsp_1_U542(
+fcmp_32ns_32ns_1_1_no_dsp_1_U553(
     .din0(mdl_costs_q1),
     .din1(mdl_costs_q0),
     .opcode(5'd4),
-    .dout(tmp_80_fu_80_p2)
+    .dout(tmp_72_fu_80_p2)
 );
 
 top_flow_control_loop_pipe_sequential_init flow_control_loop_pipe_sequential_init_U(
@@ -291,7 +291,7 @@ end
 
 assign add_ln28_fu_118_p2 = (min_idx_1_fu_44 + 3'd1);
 
-assign and_ln30_1_fu_207_p2 = (tmp_80_fu_80_p2 & and_ln30_fu_201_p2);
+assign and_ln30_1_fu_207_p2 = (tmp_72_fu_80_p2 & and_ln30_fu_201_p2);
 
 assign and_ln30_fu_201_p2 = (or_ln30_fu_177_p2 & or_ln30_1_fu_195_p2);
 
@@ -325,7 +325,7 @@ assign icmp_ln28_fu_99_p2 = ((min_idx_1_fu_44 == 3'd4) ? 1'b1 : 1'b0);
 
 assign icmp_ln30_1_fu_171_p2 = ((trunc_ln30_fu_143_p1 == 23'd0) ? 1'b1 : 1'b0);
 
-assign icmp_ln30_2_fu_183_p2 = ((tmp_79_fu_151_p4 != 8'd255) ? 1'b1 : 1'b0);
+assign icmp_ln30_2_fu_183_p2 = ((tmp_71_fu_151_p4 != 8'd255) ? 1'b1 : 1'b0);
 
 assign icmp_ln30_3_fu_189_p2 = ((trunc_ln30_1_fu_161_p1 == 23'd0) ? 1'b1 : 1'b0);
 
@@ -347,7 +347,7 @@ assign or_ln30_1_fu_195_p2 = (icmp_ln30_3_fu_189_p2 | icmp_ln30_2_fu_183_p2);
 
 assign or_ln30_fu_177_p2 = (icmp_ln30_fu_165_p2 | icmp_ln30_1_fu_171_p2);
 
-assign tmp_79_fu_151_p4 = {{bitcast_ln30_1_fu_147_p1[30:23]}};
+assign tmp_71_fu_151_p4 = {{bitcast_ln30_1_fu_147_p1[30:23]}};
 
 assign tmp_s_fu_133_p4 = {{bitcast_ln30_fu_129_p1[30:23]}};
 

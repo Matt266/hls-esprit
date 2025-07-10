@@ -353,9 +353,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -416,9 +416,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -479,9 +479,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -609,7 +609,7 @@
 					<Obj>
 						<type>0</type>
 						<id>21</id>
-						<name>empty_90</name>
+						<name>empty_93</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -677,9 +677,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -741,9 +741,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -805,9 +805,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -869,9 +869,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -934,9 +934,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -999,9 +999,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -1063,9 +1063,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -1127,9 +1127,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -1215,9 +1215,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -1279,9 +1279,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -1373,9 +1373,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -1437,9 +1437,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -1502,9 +1502,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -1566,9 +1566,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -1631,9 +1631,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -1696,9 +1696,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -1760,9 +1760,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -1824,9 +1824,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -1912,9 +1912,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -1952,7 +1952,7 @@
 					<Obj>
 						<type>0</type>
 						<id>41</id>
-						<name>tmp_i_91</name>
+						<name>tmp_i_94</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>38</lineNumber>
@@ -1976,9 +1976,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -2070,9 +2070,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -2134,9 +2134,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -2199,9 +2199,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -2263,9 +2263,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -2328,9 +2328,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -2393,9 +2393,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -2457,9 +2457,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -2521,9 +2521,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -2609,9 +2609,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -2673,9 +2673,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -2767,9 +2767,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -2831,9 +2831,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -2896,9 +2896,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>
@@ -2936,7 +2936,7 @@
 					<Obj>
 						<type>0</type>
 						<id>55</id>
-						<name>empty_92</name>
+						<name>empty_95</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -3033,12 +3033,12 @@
 					<Obj>
 						<type>0</type>
 						<id>57</id>
-						<name>_ln57</name>
+						<name>_ln59</name>
 						<fileName>./esprit.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>57</lineNumber>
-						<contextFuncName>esprit&amp;lt;4, 50, 100&amp;gt;</contextFuncName>
-						<contextNormFuncName>esprit_4_50_100_s</contextNormFuncName>
+						<lineNumber>59</lineNumber>
+						<contextFuncName>esprit&amp;lt;4&amp;gt;</contextFuncName>
+						<contextNormFuncName>esprit_4_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -3050,9 +3050,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>57</second>
+										<second>59</second>
 									</item>
 								</second>
 							</item>

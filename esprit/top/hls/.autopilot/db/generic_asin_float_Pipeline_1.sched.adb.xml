@@ -1073,10 +1073,10 @@ for.body.i.split:41 %cordic_apfixed_circ_table_arctan_128_load = load i7 %cordic
 
 <Node id="64" bw="52" op_0_bw="52" op_1_bw="126" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-for.body.i.split:42 %tmp_29 = partselect i52 @_ssdm_op_PartSelect.i52.i126.i32.i32, i126 %cordic_apfixed_circ_table_arctan_128_load, i32 74, i32 125
+for.body.i.split:42 %tmp_41 = partselect i52 @_ssdm_op_PartSelect.i52.i126.i32.i32, i126 %cordic_apfixed_circ_table_arctan_128_load, i32 74, i32 125
 
 ]]></Node>
-<StgValue><ssdm name="tmp_29"/></StgValue>
+<StgValue><ssdm name="tmp_41"/></StgValue>
 </operation>
 
 <operation id="69" st_id="3" stage="1" lat="1">
@@ -1088,7 +1088,7 @@ for.body.i.split:42 %tmp_29 = partselect i52 @_ssdm_op_PartSelect.i52.i126.i32.i
 
 <Node id="65" bw="53" op_0_bw="53" op_1_bw="52" op_2_bw="1">
 <![CDATA[
-for.body.i.split:43 %z_s = bitconcatenate i53 @_ssdm_op_BitConcatenate.i53.i52.i1, i52 %tmp_29, i1 0
+for.body.i.split:43 %z_s = bitconcatenate i53 @_ssdm_op_BitConcatenate.i53.i52.i1, i52 %tmp_41, i1 0
 
 ]]></Node>
 <StgValue><ssdm name="z_s"/></StgValue>

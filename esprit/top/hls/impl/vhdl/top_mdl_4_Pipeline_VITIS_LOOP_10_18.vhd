@@ -20,12 +20,7 @@ port (
     noise_eigvals_2_ce0 : OUT STD_LOGIC;
     noise_eigvals_2_q0 : IN STD_LOGIC_VECTOR (31 downto 0);
     sum_4_out : OUT STD_LOGIC_VECTOR (31 downto 0);
-    sum_4_out_ap_vld : OUT STD_LOGIC;
-    grp_fu_445_p_din0 : OUT STD_LOGIC_VECTOR (31 downto 0);
-    grp_fu_445_p_din1 : OUT STD_LOGIC_VECTOR (31 downto 0);
-    grp_fu_445_p_opcode : OUT STD_LOGIC_VECTOR (1 downto 0);
-    grp_fu_445_p_dout0 : IN STD_LOGIC_VECTOR (31 downto 0);
-    grp_fu_445_p_ce : OUT STD_LOGIC );
+    sum_4_out_ap_vld : OUT STD_LOGIC );
 end;
 
 
@@ -62,6 +57,7 @@ attribute shreg_extract : string;
     signal zext_ln10_fu_92_p1 : STD_LOGIC_VECTOR (63 downto 0);
     signal ap_block_pp0_stage0 : BOOLEAN;
     signal sum_fu_34 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
+    signal grp_fu_62_p2 : STD_LOGIC_VECTOR (31 downto 0);
     signal ap_sig_allocacmp_sum_load_1 : STD_LOGIC_VECTOR (31 downto 0);
     signal ap_loop_init : STD_LOGIC;
     signal ap_loop_exit_ready_pp0_iter1_reg : STD_LOGIC;
@@ -78,7 +74,6 @@ attribute shreg_extract : string;
     signal ap_start_int : STD_LOGIC;
     signal ap_ready_sig : STD_LOGIC;
     signal ap_done_sig : STD_LOGIC;
-    signal ap_block_pp0_stage0_00001 : BOOLEAN;
     signal ap_ce_reg : STD_LOGIC;
 
     component top_fadd_32ns_32ns_32_2_full_dsp_1 IS
@@ -117,6 +112,21 @@ attribute shreg_extract : string;
 
 
 begin
+    fadd_32ns_32ns_32_2_full_dsp_1_U547 : component top_fadd_32ns_32ns_32_2_full_dsp_1
+    generic map (
+        ID => 1,
+        NUM_STAGE => 2,
+        din0_WIDTH => 32,
+        din1_WIDTH => 32,
+        dout_WIDTH => 32)
+    port map (
+        clk => ap_clk,
+        reset => ap_rst,
+        din0 => ap_sig_allocacmp_sum_load_1,
+        din1 => noise_eigvals_2_q0,
+        ce => ap_const_logic_1,
+        dout => grp_fu_62_p2);
+
     flow_control_loop_pipe_sequential_init_U : component top_flow_control_loop_pipe_sequential_init
     port map (
         ap_clk => ap_clk,
@@ -214,7 +224,7 @@ begin
                 if (((ap_loop_init = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_pp0_stage0))) then 
                     sum_fu_34 <= ap_const_lv32_0;
                 elsif ((ap_enable_reg_pp0_iter2 = ap_const_logic_1)) then 
-                    sum_fu_34 <= grp_fu_445_p_dout0;
+                    sum_fu_34 <= grp_fu_62_p2;
                 end if;
             end if; 
         end if;
@@ -241,7 +251,6 @@ begin
     add_ln10_fu_86_p2 <= std_logic_vector(unsigned(ap_sig_allocacmp_i) + unsigned(ap_const_lv2_1));
     ap_CS_fsm_pp0_stage0 <= ap_CS_fsm(0);
         ap_block_pp0_stage0 <= not((ap_const_boolean_1 = ap_const_boolean_1));
-        ap_block_pp0_stage0_00001 <= not((ap_const_boolean_1 = ap_const_boolean_1));
         ap_block_pp0_stage0_01001 <= not((ap_const_boolean_1 = ap_const_boolean_1));
         ap_block_pp0_stage0_11001 <= not((ap_const_boolean_1 = ap_const_boolean_1));
         ap_block_pp0_stage0_subdone <= not((ap_const_boolean_1 = ap_const_boolean_1));
@@ -311,19 +320,15 @@ begin
     end process;
 
 
-    ap_sig_allocacmp_sum_load_1_assign_proc : process(ap_enable_reg_pp0_iter2, ap_block_pp0_stage0, sum_fu_34, grp_fu_445_p_dout0)
+    ap_sig_allocacmp_sum_load_1_assign_proc : process(ap_enable_reg_pp0_iter2, ap_block_pp0_stage0, sum_fu_34, grp_fu_62_p2)
     begin
         if (((ap_const_boolean_0 = ap_block_pp0_stage0) and (ap_enable_reg_pp0_iter2 = ap_const_logic_1))) then 
-            ap_sig_allocacmp_sum_load_1 <= grp_fu_445_p_dout0;
+            ap_sig_allocacmp_sum_load_1 <= grp_fu_62_p2;
         else 
             ap_sig_allocacmp_sum_load_1 <= sum_fu_34;
         end if; 
     end process;
 
-    grp_fu_445_p_ce <= ap_const_logic_1;
-    grp_fu_445_p_din0 <= ap_sig_allocacmp_sum_load_1;
-    grp_fu_445_p_din1 <= noise_eigvals_2_q0;
-    grp_fu_445_p_opcode <= ap_const_lv2_0;
     icmp_ln10_fu_80_p2 <= "1" when (ap_sig_allocacmp_i = ap_const_lv2_2) else "0";
     noise_eigvals_2_address0 <= zext_ln10_fu_92_p1(2 - 1 downto 0);
     noise_eigvals_2_ce0 <= noise_eigvals_2_ce0_local;

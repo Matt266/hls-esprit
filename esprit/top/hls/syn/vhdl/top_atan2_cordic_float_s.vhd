@@ -170,8 +170,8 @@ attribute shreg_extract : string;
     signal grp_fu_166_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal ap_CS_fsm_state6 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state6 : signal is "none";
-    signal tmp_88_fu_175_p0 : STD_LOGIC_VECTOR (31 downto 0);
-    signal tmp_88_fu_175_p1 : STD_LOGIC_VECTOR (31 downto 0);
+    signal tmp_80_fu_175_p0 : STD_LOGIC_VECTOR (31 downto 0);
+    signal tmp_80_fu_175_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal data_fu_179_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal data_13_fu_205_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal fpsy_exp_fu_217_p4 : STD_LOGIC_VECTOR (7 downto 0);
@@ -194,7 +194,7 @@ attribute shreg_extract : string;
     signal or_ln717_fu_369_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal or_ln717_1_fu_381_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal and_ln717_fu_387_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal tmp_88_fu_175_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal tmp_80_fu_175_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal bitcast_ln793_fu_399_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal bit_sel_fu_403_p3 : STD_LOGIC_VECTOR (0 downto 0);
     signal xor_ln793_fu_411_p2 : STD_LOGIC_VECTOR (0 downto 0);
@@ -291,7 +291,7 @@ begin
         x_in => grp_atan2_generic_float_s_fu_158_x_in,
         ap_return => grp_atan2_generic_float_s_fu_158_ap_return);
 
-    fsub_32ns_32ns_32_2_full_dsp_1_U1037 : component top_fsub_32ns_32ns_32_2_full_dsp_1
+    fsub_32ns_32ns_32_2_full_dsp_1_U1062 : component top_fsub_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -306,7 +306,7 @@ begin
         ce => ap_const_logic_1,
         dout => grp_fu_166_p2);
 
-    fcmp_32ns_32ns_1_1_no_dsp_1_U1038 : component top_fcmp_32ns_32ns_1_1_no_dsp_1
+    fcmp_32ns_32ns_1_1_no_dsp_1_U1063 : component top_fcmp_32ns_32ns_1_1_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -314,10 +314,10 @@ begin
         din1_WIDTH => 32,
         dout_WIDTH => 1)
     port map (
-        din0 => tmp_88_fu_175_p0,
-        din1 => tmp_88_fu_175_p1,
+        din0 => tmp_80_fu_175_p0,
+        din1 => tmp_80_fu_175_p1,
         opcode => ap_const_lv5_2,
-        dout => tmp_88_fu_175_p2);
+        dout => tmp_80_fu_175_p2);
 
 
 
@@ -530,7 +530,7 @@ begin
     and_ln18_2_fu_311_p2 <= (icmp_ln18_5_fu_261_p2 and icmp_ln18_4_fu_255_p2);
     and_ln18_3_fu_317_p2 <= (icmp_ln18_fu_231_p2 and icmp_ln18_3_fu_237_p2);
     and_ln18_fu_249_p2 <= (xor_ln18_fu_243_p2 and icmp_ln18_fu_231_p2);
-    and_ln717_1_fu_393_p2 <= (tmp_88_fu_175_p2 and and_ln717_fu_387_p2);
+    and_ln717_1_fu_393_p2 <= (tmp_80_fu_175_p2 and and_ln717_fu_387_p2);
     and_ln717_fu_387_p2 <= (or_ln717_fu_369_p2 and or_ln717_1_fu_381_p2);
     and_ln733_fu_285_p2 <= (icmp_ln733_fu_279_p2 and icmp_ln18_3_fu_237_p2);
     and_ln737_fu_297_p2 <= (icmp_ln737_fu_291_p2 and icmp_ln18_5_fu_261_p2);
@@ -759,8 +759,8 @@ begin
     t_24_fu_327_p3 <= (ap_const_lv1_0 & trunc_ln313_fu_323_p1);
     t_25_fu_344_p3 <= (ap_const_lv1_0 & trunc_ln313_10_fu_340_p1);
     t_fu_531_p3 <= (fpsy_sign_reg_545 & ap_const_lv31_40490FDB);
-    tmp_88_fu_175_p0 <= t_24_fu_327_p3;
-    tmp_88_fu_175_p1 <= t_25_fu_344_p3;
+    tmp_80_fu_175_p0 <= t_24_fu_327_p3;
+    tmp_80_fu_175_p1 <= t_25_fu_344_p3;
     tmp_8_fu_303_p3 <= (fpsx_sign_fu_183_p3 & fpsy_sign_fu_209_p3);
     trunc_ln313_10_fu_340_p1 <= data_fu_179_p1(31 - 1 downto 0);
     trunc_ln313_fu_323_p1 <= data_13_fu_205_p1(31 - 1 downto 0);

@@ -70,10 +70,10 @@ newFuncRoot:2 %indvar_flatten6 = alloca i32 1
 
 <Node id="11" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-newFuncRoot:3 %p_read_1 = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %p_read
+newFuncRoot:3 %p_read_2 = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %p_read
 
 ]]></Node>
-<StgValue><ssdm name="p_read_1"/></StgValue>
+<StgValue><ssdm name="p_read_2"/></StgValue>
 </operation>
 
 <operation id="9" st_id="1" stage="1" lat="1">
@@ -382,10 +382,10 @@ for.inc43.i:15 %select_ln41_2 = select i1 %icmp_ln42, i2 %indvars_iv_next48_i_mi
 
 <Node id="39" bw="4" op_0_bw="4" op_1_bw="2" op_2_bw="2">
 <![CDATA[
-for.inc43.i:17 %tmp_27 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %select_ln41_1, i2 %select_ln41
+for.inc43.i:17 %tmp_34 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %select_ln41_1, i2 %select_ln41
 
 ]]></Node>
-<StgValue><ssdm name="tmp_27"/></StgValue>
+<StgValue><ssdm name="tmp_34"/></StgValue>
 </operation>
 
 <operation id="29" st_id="1" stage="1" lat="1">
@@ -398,7 +398,7 @@ for.inc43.i:17 %tmp_27 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2
 
 <Node id="40" bw="64" op_0_bw="4">
 <![CDATA[
-for.inc43.i:18 %zext_ln48 = zext i4 %tmp_27
+for.inc43.i:18 %zext_ln48 = zext i4 %tmp_34
 
 ]]></Node>
 <StgValue><ssdm name="zext_ln48"/></StgValue>
@@ -430,10 +430,10 @@ for.inc43.i:19 %matrixEigvecs_re_addr = getelementptr i32 %matrixEigvecs_re, i64
 
 <Node id="42" bw="4" op_0_bw="4" op_1_bw="2" op_2_bw="2">
 <![CDATA[
-for.inc43.i:20 %tmp_28 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %select_ln41_2, i2 %select_ln41
+for.inc43.i:20 %tmp_35 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %select_ln41_2, i2 %select_ln41
 
 ]]></Node>
-<StgValue><ssdm name="tmp_28"/></StgValue>
+<StgValue><ssdm name="tmp_35"/></StgValue>
 </operation>
 
 <operation id="32" st_id="1" stage="1" lat="1">
@@ -446,7 +446,7 @@ for.inc43.i:20 %tmp_28 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2
 
 <Node id="43" bw="64" op_0_bw="4">
 <![CDATA[
-for.inc43.i:21 %zext_ln49 = zext i4 %tmp_28
+for.inc43.i:21 %zext_ln49 = zext i4 %tmp_35
 
 ]]></Node>
 <StgValue><ssdm name="zext_ln49"/></StgValue>
@@ -526,7 +526,7 @@ for.inc43.i:31 %zext_ln42_2 = zext i2 %select_ln41
 
 <Node id="55" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.inc43.i:33 %icmp_ln47 = icmp_slt  i32 %zext_ln42_2, i32 %p_read_1
+for.inc43.i:33 %icmp_ln47 = icmp_slt  i32 %zext_ln42_2, i32 %p_read_2
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln47"/></StgValue>

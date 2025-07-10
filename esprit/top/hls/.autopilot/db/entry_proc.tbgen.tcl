@@ -22,6 +22,10 @@ set C_modelArgList {
 	{ args_frequency_c float 32 regular {fifo 1}  }
 	{ p_read2 float 32 regular  }
 	{ args_c_c float 32 regular {fifo 1}  }
+	{ p_read3 int 32 regular  }
+	{ args_vec_iters_c int 32 regular {fifo 1}  }
+	{ p_read4 int 32 regular  }
+	{ args_val_iters_c int 32 regular {fifo 1}  }
 }
 set hasAXIMCache 0
 set hasAXIML2Cache 0
@@ -32,9 +36,13 @@ set C_modelArgMapList {[
  	{ "Name" : "p_read1", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
  	{ "Name" : "args_frequency_c", "interface" : "fifo", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
  	{ "Name" : "p_read2", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
- 	{ "Name" : "args_c_c", "interface" : "fifo", "bitwidth" : 32, "direction" : "WRITEONLY"} ]}
+ 	{ "Name" : "args_c_c", "interface" : "fifo", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
+ 	{ "Name" : "p_read3", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
+ 	{ "Name" : "args_vec_iters_c", "interface" : "fifo", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
+ 	{ "Name" : "p_read4", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
+ 	{ "Name" : "args_val_iters_c", "interface" : "fifo", "bitwidth" : 32, "direction" : "WRITEONLY"} ]}
 # RTL Port declarations: 
-set portNum 28
+set portNum 40
 set portList { 
 	{ ap_clk sc_in sc_logic 1 clock -1 } 
 	{ ap_rst sc_in sc_logic 1 reset -1 active_high_sync } 
@@ -64,6 +72,18 @@ set portList {
 	{ args_c_c_fifo_cap sc_in sc_lv 5 signal 5 } 
 	{ args_c_c_full_n sc_in sc_logic 1 signal 5 } 
 	{ args_c_c_write sc_out sc_logic 1 signal 5 } 
+	{ p_read3 sc_in sc_lv 32 signal 6 } 
+	{ args_vec_iters_c_din sc_out sc_lv 32 signal 7 } 
+	{ args_vec_iters_c_num_data_valid sc_in sc_lv 3 signal 7 } 
+	{ args_vec_iters_c_fifo_cap sc_in sc_lv 3 signal 7 } 
+	{ args_vec_iters_c_full_n sc_in sc_logic 1 signal 7 } 
+	{ args_vec_iters_c_write sc_out sc_logic 1 signal 7 } 
+	{ p_read4 sc_in sc_lv 32 signal 8 } 
+	{ args_val_iters_c_din sc_out sc_lv 32 signal 9 } 
+	{ args_val_iters_c_num_data_valid sc_in sc_lv 4 signal 9 } 
+	{ args_val_iters_c_fifo_cap sc_in sc_lv 4 signal 9 } 
+	{ args_val_iters_c_full_n sc_in sc_logic 1 signal 9 } 
+	{ args_val_iters_c_write sc_out sc_logic 1 signal 9 } 
 }
 set NewPortList {[ 
 	{ "name": "ap_clk", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "clock", "bundle":{"name": "ap_clk", "role": "default" }} , 
@@ -93,7 +113,19 @@ set NewPortList {[
  	{ "name": "args_c_c_num_data_valid", "direction": "in", "datatype": "sc_lv", "bitwidth":5, "type": "signal", "bundle":{"name": "args_c_c", "role": "num_data_valid" }} , 
  	{ "name": "args_c_c_fifo_cap", "direction": "in", "datatype": "sc_lv", "bitwidth":5, "type": "signal", "bundle":{"name": "args_c_c", "role": "fifo_cap" }} , 
  	{ "name": "args_c_c_full_n", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "args_c_c", "role": "full_n" }} , 
- 	{ "name": "args_c_c_write", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "args_c_c", "role": "write" }}  ]}
+ 	{ "name": "args_c_c_write", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "args_c_c", "role": "write" }} , 
+ 	{ "name": "p_read3", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "p_read3", "role": "default" }} , 
+ 	{ "name": "args_vec_iters_c_din", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "args_vec_iters_c", "role": "din" }} , 
+ 	{ "name": "args_vec_iters_c_num_data_valid", "direction": "in", "datatype": "sc_lv", "bitwidth":3, "type": "signal", "bundle":{"name": "args_vec_iters_c", "role": "num_data_valid" }} , 
+ 	{ "name": "args_vec_iters_c_fifo_cap", "direction": "in", "datatype": "sc_lv", "bitwidth":3, "type": "signal", "bundle":{"name": "args_vec_iters_c", "role": "fifo_cap" }} , 
+ 	{ "name": "args_vec_iters_c_full_n", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "args_vec_iters_c", "role": "full_n" }} , 
+ 	{ "name": "args_vec_iters_c_write", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "args_vec_iters_c", "role": "write" }} , 
+ 	{ "name": "p_read4", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "p_read4", "role": "default" }} , 
+ 	{ "name": "args_val_iters_c_din", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "args_val_iters_c", "role": "din" }} , 
+ 	{ "name": "args_val_iters_c_num_data_valid", "direction": "in", "datatype": "sc_lv", "bitwidth":4, "type": "signal", "bundle":{"name": "args_val_iters_c", "role": "num_data_valid" }} , 
+ 	{ "name": "args_val_iters_c_fifo_cap", "direction": "in", "datatype": "sc_lv", "bitwidth":4, "type": "signal", "bundle":{"name": "args_val_iters_c", "role": "fifo_cap" }} , 
+ 	{ "name": "args_val_iters_c_full_n", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "args_val_iters_c", "role": "full_n" }} , 
+ 	{ "name": "args_val_iters_c_write", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "args_val_iters_c", "role": "write" }}  ]}
 
 set RtlHierarchyInfo {[
 	{"ID" : "0", "Level" : "0", "Path" : "`AUTOTB_DUT_INST", "Parent" : "",
@@ -122,7 +154,15 @@ set RtlHierarchyInfo {[
 			{"Name" : "p_read2", "Type" : "None", "Direction" : "I", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "2", "DependentChanType" : "1"},
 			{"Name" : "args_c_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "10", "DependentChanType" : "2",
 				"BlockSignal" : [
-					{"Name" : "args_c_c_blk_n", "Type" : "RtlSignal"}]}]}]}
+					{"Name" : "args_c_c_blk_n", "Type" : "RtlSignal"}]},
+			{"Name" : "p_read3", "Type" : "None", "Direction" : "I", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "2", "DependentChanType" : "1"},
+			{"Name" : "args_vec_iters_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "3", "DependentChanType" : "2",
+				"BlockSignal" : [
+					{"Name" : "args_vec_iters_c_blk_n", "Type" : "RtlSignal"}]},
+			{"Name" : "p_read4", "Type" : "None", "Direction" : "I", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "2", "DependentChanType" : "1"},
+			{"Name" : "args_val_iters_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "8", "DependentChanType" : "2",
+				"BlockSignal" : [
+					{"Name" : "args_val_iters_c_blk_n", "Type" : "RtlSignal"}]}]}]}
 
 
 set ArgLastReadFirstWriteLatency {
@@ -132,7 +172,11 @@ set ArgLastReadFirstWriteLatency {
 		p_read1 {Type I LastRead 0 FirstWrite -1}
 		args_frequency_c {Type O LastRead -1 FirstWrite 0}
 		p_read2 {Type I LastRead 0 FirstWrite -1}
-		args_c_c {Type O LastRead -1 FirstWrite 0}}}
+		args_c_c {Type O LastRead -1 FirstWrite 0}
+		p_read3 {Type I LastRead 0 FirstWrite -1}
+		args_vec_iters_c {Type O LastRead -1 FirstWrite 0}
+		p_read4 {Type I LastRead 0 FirstWrite -1}
+		args_val_iters_c {Type O LastRead -1 FirstWrite 0}}}
 
 set hasDtUnsupportedChannel 0
 
@@ -151,4 +195,8 @@ set Spec2ImplPortList {
 	args_frequency_c { ap_fifo {  { args_frequency_c_din fifo_data_in 1 32 }  { args_frequency_c_num_data_valid fifo_status_num_data_valid 0 5 }  { args_frequency_c_fifo_cap fifo_update 0 5 }  { args_frequency_c_full_n fifo_status 0 1 }  { args_frequency_c_write fifo_port_we 1 1 } } }
 	p_read2 { ap_none {  { p_read2 in_data 0 32 } } }
 	args_c_c { ap_fifo {  { args_c_c_din fifo_data_in 1 32 }  { args_c_c_num_data_valid fifo_status_num_data_valid 0 5 }  { args_c_c_fifo_cap fifo_update 0 5 }  { args_c_c_full_n fifo_status 0 1 }  { args_c_c_write fifo_port_we 1 1 } } }
+	p_read3 { ap_none {  { p_read3 in_data 0 32 } } }
+	args_vec_iters_c { ap_fifo {  { args_vec_iters_c_din fifo_data_in 1 32 }  { args_vec_iters_c_num_data_valid fifo_status_num_data_valid 0 3 }  { args_vec_iters_c_fifo_cap fifo_update 0 3 }  { args_vec_iters_c_full_n fifo_status 0 1 }  { args_vec_iters_c_write fifo_port_we 1 1 } } }
+	p_read4 { ap_none {  { p_read4 in_data 0 32 } } }
+	args_val_iters_c { ap_fifo {  { args_val_iters_c_din fifo_data_in 1 32 }  { args_val_iters_c_num_data_valid fifo_status_num_data_valid 0 4 }  { args_val_iters_c_fifo_cap fifo_update 0 4 }  { args_val_iters_c_full_n fifo_status 0 1 }  { args_val_iters_c_write fifo_port_we 1 1 } } }
 }

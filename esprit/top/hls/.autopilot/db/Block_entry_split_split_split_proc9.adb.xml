@@ -19,7 +19,7 @@
 
 <Node id="3" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:0 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %NumberSourcesStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:0 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %NumberSourcesStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -49,10 +49,10 @@ newFuncRoot:1 %numberSources_read = read i32 @_ssdm_op_Read.ap_auto.i32P0A, i32 
 
 <Node id="5" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32">
 <![CDATA[
-newFuncRoot:2 %write_ln22 = write void @_ssdm_op_Write.ap_fifo.volatile.i32P0A, i32 %NumberSourcesStrm, i32 %numberSources_read
+newFuncRoot:2 %write_ln25 = write void @_ssdm_op_Write.ap_fifo.volatile.i32P0A, i32 %NumberSourcesStrm, i32 %numberSources_read
 
 ]]></Node>
-<StgValue><ssdm name="write_ln22"/></StgValue>
+<StgValue><ssdm name="write_ln25"/></StgValue>
 </operation>
 
 <operation id="5" st_id="1" stage="1" lat="1">
@@ -88,7 +88,7 @@ newFuncRoot:3 %ret_ln0 = ret
 </dataflow>
 <dataflow id="10" from="NumberSourcesStrm" to="specinterface_ln0" fromId="7" toId="2">
 </dataflow>
-<dataflow id="12" from="empty_13" to="specinterface_ln0" fromId="11" toId="2">
+<dataflow id="12" from="empty_16" to="specinterface_ln0" fromId="11" toId="2">
 </dataflow>
 <dataflow id="14" from="StgValue_13" to="specinterface_ln0" fromId="13" toId="2">
 </dataflow>
@@ -128,11 +128,11 @@ newFuncRoot:3 %ret_ln0 = ret
 </dataflow>
 <dataflow id="35" from="numberSources" to="numberSources_read" fromId="6" toId="3">
 </dataflow>
-<dataflow id="37" from="_ssdm_op_Write.ap_fifo.volatile.i32P0A" to="write_ln22" fromId="36" toId="4">
+<dataflow id="37" from="_ssdm_op_Write.ap_fifo.volatile.i32P0A" to="write_ln25" fromId="36" toId="4">
 </dataflow>
-<dataflow id="38" from="NumberSourcesStrm" to="write_ln22" fromId="7" toId="4">
+<dataflow id="38" from="NumberSourcesStrm" to="write_ln25" fromId="7" toId="4">
 </dataflow>
-<dataflow id="39" from="numberSources_read" to="write_ln22" fromId="3" toId="4">
+<dataflow id="39" from="numberSources_read" to="write_ln25" fromId="3" toId="4">
 </dataflow>
 </dataflows>
 

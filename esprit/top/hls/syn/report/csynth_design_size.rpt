@@ -6,30 +6,30 @@
 +---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
 | Phase         | Step                        | Instructions | Description                                                                            |
 +---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
-| Compile/Link  |                             | 113,703 *    | After all functions are compiled and linked into a single design                       |
+| Compile/Link  |                             | 113,723 *    | After all functions are compiled and linked into a single design                       |
 |               |                             |              |                                                                                        |
 | Unroll/Inline |                             |              | After user unroll and inline pragmas are applied                                       |
-|               | (1) unroll                  |  28,314      | user unroll pragmas are applied                                                        |
-|               | (2) simplification          |  18,926      | simplification of applied user unroll pragmas                                          |
-|               | (3) inline                  |  18,997      | user inline pragmas are applied                                                        |
-|               | (4) simplification          |   8,662      | simplification of applied user inline pragmas                                          |
+|               | (1) unroll                  |  28,338      | user unroll pragmas are applied                                                        |
+|               | (2) simplification          |  18,944      | simplification of applied user unroll pragmas                                          |
+|               | (3) inline                  |  19,017      | user inline pragmas are applied                                                        |
+|               | (4) simplification          |   8,682      | simplification of applied user inline pragmas                                          |
 |               |                             |              |                                                                                        |
 | Array/Struct  |                             |              | After user array partition and struct aggregate/disaggregate pragmas are applied       |
-|               | (1) array partition         |   9,827      | user array partition pragmas are applied                                               |
-|               | (2) simplification          |   9,390      | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
-|               | (3) aggregate/disaggregate  |   9,491      | user struct aggregate/disaggregate pragmas are applied                                 |
-|               | (4) array reshape           |  10,112      | apply array reshape pragmas                                                            |
-|               | (5) access patterns         |  10,334      | array access pattern optmizations                                                      |
+|               | (1) array partition         |   9,846      | user array partition pragmas are applied                                               |
+|               | (2) simplification          |   9,409      | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
+|               | (3) aggregate/disaggregate  |   9,510      | user struct aggregate/disaggregate pragmas are applied                                 |
+|               | (4) array reshape           |  10,131      | apply array reshape pragmas                                                            |
+|               | (5) access patterns         |  10,372      | array access pattern optmizations                                                      |
 |               |                             |              |                                                                                        |
 | Performance   |                             |              | After transformations are applied to meet performance pragma targets                   |
-|               | (1) loop simplification     |   9,700      | loop and instruction simplification                                                    |
-|               | (2) parallelization         |   9,367      | loops are unrolled or pipelined to meet performance targets                            |
-|               | (3) array partition         |   8,993      | arrays are partitioned to meet performance targets                                     |
-|               | (4) simplification          |   8,975      | simplification of design after performance transformations                             |
+|               | (1) loop simplification     |   9,738      | loop and instruction simplification                                                    |
+|               | (2) parallelization         |   9,405      | loops are unrolled or pipelined to meet performance targets                            |
+|               | (3) array partition         |   9,028      | arrays are partitioned to meet performance targets                                     |
+|               | (4) simplification          |   9,010      | simplification of design after performance transformations                             |
 |               |                             |              |                                                                                        |
 | HW Transforms |                             |              | After hardware transfomations                                                          |
-|               | (1) lowering                |   9,129      | initial conversion to HW specific instructions                                         |
-|               | (2) optimizations           |   9,245      | high level synthesis optimizations                                                     |
+|               | (1) lowering                |   9,170      | initial conversion to HW specific instructions                                         |
+|               | (2) optimizations           |   9,278      | high level synthesis optimizations                                                     |
 +---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
     * - Exceeded design size warning message threshold
 
@@ -37,9 +37,9 @@
 +-------------------------------------------+---------------------------+-------------------+-----------------+------------------+-----------------+-----------------+
 | Function                                  | Location                  | Compile/Link      | Unroll/Inline   | Array/Struct     | Performance     | HW Transforms   |
 +-------------------------------------------+---------------------------+-------------------+-----------------+------------------+-----------------+-----------------+
-| + top                                     | top.cpp:4                 | 113,703 *         | 8,662           | 10,334           | 8,975           | 9,245           |
-|  + esprit<4, 50, 100>                     | esprit.hpp:26             | 113,652           | 8,635           | 10,315           | 8,947           | 9,194           |
-|   + welford_covariance<4>                 | welford_covariance.hpp:8  |    663            |  225            |   864            |  612            |  542            |
+| + top                                     | top.cpp:4                 | 113,723 *         | 8,682           | 10,372           | 9,010           | 9,278           |
+|  + esprit<4>                              | esprit.hpp:28             | 113,656           | 8,643           | 10,341           | 8,970           | 9,209           |
+|   + welford_covariance<4>                 | welford_covariance.hpp:8  |    663            |  225            |   868            |  615            |  543            |
 |      x_complex                            | hls_x_complex.h:50        |     24 (4 calls)  |                 |                  |                 |                 |
 |    + operator-                            | hls_x_complex.h:244       |    111 (3 calls)  |                 |                  |                 |                 |
 |     + operator-=                          | hls_x_complex.h:220       |     99 (3 calls)  |                 |                  |                 |                 |
@@ -59,7 +59,7 @@
 |        real                               | hls_x_complex.h:65        |      4 (2 calls)  |                 |                  |                 |                 |
 |        imag                               | hls_x_complex.h:70        |      4 (2 calls)  |                 |                  |                 |                 |
 |        x_complex                          | hls_x_complex.h:48        |      7            |                 |                  |                 |                 |
-|   + qr_iteration<4, 50>                   | qr_iteration.hpp:161      | 18,249            | 1,219           | 1,722            | 1,425           | 1,507           |
+|   + qr_iteration<4>                       | qr_iteration.hpp:161      | 18,249            | 1,222           | 1,725            | 1,427           | 1,506           |
 |      x_complex                            | hls_x_complex.h:50        |     12 (2 calls)  |                 |                  |                 |                 |
 |    + qr_single_iteration<4>               | qr_iteration.hpp:121      | 17,996            | 1,134           | 1,532            | 1,233           | 1,303           |
 |     + qrf<false, 4, 4, hls::x_comp...     | qrf.hpp:890               | 17,116            |  618            |   770            |  631            |  634            |
@@ -160,7 +160,7 @@
 |            imag                           | hls_x_complex.h:70        |      4 (2 calls)  |                 |                  |                 |                 |
 |      + matrixMultiplyAddTree<xf::so...    | matrix_multiply.hpp:407   |                   |  322 (2 calls)  |   322 (2 calls)  |  162 (2 calls)  |  176 (2 calls)  |
 |         operator*                         | hls_x_complex.h:119       |                   |  104 (8 calls)  |   104 (8 calls)  |                 |                 |
-|   + mdl<4>                                | mdl.hpp:38                | 18,837            | 2,251           | 2,192            | 1,945           | 1,969           |
+|   + mdl<4>                                | mdl.hpp:38                | 18,837            | 2,251           | 2,205            | 1,958           | 1,982           |
 |      real                                 | hls_x_complex.h:65        |      2            |                 |                  |                 |                 |
 |      arithmetic_mean                      | mdl.hpp:8                 |     18            |                 |                  |                 |                 |
 |    + geometric_mean                       | mdl.hpp:17                | 18,678            |                 |                  |                 |                 |
@@ -332,7 +332,7 @@
 |           imag                            | hls_x_complex.h:70        |      2            |                 |                  |                 |                 |
 |     + matrixMultiplyAddTree<xf::so...     | matrix_multiply.hpp:407   |                   |  127            |   127            |   65            |   72            |
 |        operator*                          | hls_x_complex.h:119       |                   |   39 (3 calls)  |    39 (3 calls)  |                 |                 |
-|   + qr_iteration<3, 100>                  | qr_iteration.hpp:69       | 17,671            |  890            | 1,169            |  968            | 1,024           |
+|   + qr_iteration<3>                       | qr_iteration.hpp:69       | 17,671            |  893            | 1,172            |  970            | 1,023           |
 |    + qr_single_iteration<3>               | qr_iteration.hpp:43       | 17,536            |  834            | 1,071            |  870            |  905            |
 |     + qrf<false, 3, 3, hls::x_comp...     | qrf.hpp:890               | 17,116            |  618            |   770            |  631            |  634            |
 |      + qrf_alt<false, 3, 3, my_qr_i...    | qrf.hpp:725               | 17,114            |  616            |   768            |  629            |  632            |
@@ -458,7 +458,7 @@
 |             data                          | x_hls_utils.h:309         |    837 (3 calls)  |                 |                  |                 |                 |
 |          doublecordic_apfixed<55, 3, ...  | hls_cordic_apfixed.h:107  |  3,283            |                 |                  |                 |                 |
 |      generic_asin<float>                  | hls_asin_acos.h:55        |                   |  531 (3 calls)  |   534 (3 calls)  |  531 (3 calls)  |  531 (3 calls)  |
-|     output_number_sources                 | esprit.hpp:21             |      2            |    2            |     2            |    2            |    2            |
+|     output_number_sources                 | esprit.hpp:23             |      2            |    2            |     2            |    2            |    2            |
 +-------------------------------------------+---------------------------+-------------------+-----------------+------------------+-----------------+-----------------+
     * - Exceeded design size warning message threshold
 

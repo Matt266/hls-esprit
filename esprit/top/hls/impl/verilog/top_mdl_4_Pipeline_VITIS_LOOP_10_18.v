@@ -17,12 +17,7 @@ module top_mdl_4_Pipeline_VITIS_LOOP_10_18 (
         noise_eigvals_2_ce0,
         noise_eigvals_2_q0,
         sum_4_out,
-        sum_4_out_ap_vld,
-        grp_fu_445_p_din0,
-        grp_fu_445_p_din1,
-        grp_fu_445_p_opcode,
-        grp_fu_445_p_dout0,
-        grp_fu_445_p_ce
+        sum_4_out_ap_vld
 );
 
 parameter    ap_ST_fsm_pp0_stage0 = 1'd1;
@@ -38,11 +33,6 @@ output   noise_eigvals_2_ce0;
 input  [31:0] noise_eigvals_2_q0;
 output  [31:0] sum_4_out;
 output   sum_4_out_ap_vld;
-output  [31:0] grp_fu_445_p_din0;
-output  [31:0] grp_fu_445_p_din1;
-output  [1:0] grp_fu_445_p_opcode;
-input  [31:0] grp_fu_445_p_dout0;
-output   grp_fu_445_p_ce;
 
 reg ap_idle;
 reg sum_4_out_ap_vld;
@@ -63,6 +53,7 @@ reg   [0:0] icmp_ln10_reg_130;
 wire   [63:0] zext_ln10_fu_92_p1;
 wire    ap_block_pp0_stage0;
 reg   [31:0] sum_fu_34;
+wire   [31:0] grp_fu_62_p2;
 reg   [31:0] ap_sig_allocacmp_sum_load_1;
 wire    ap_loop_init;
 reg    ap_loop_exit_ready_pp0_iter1_reg;
@@ -79,7 +70,6 @@ wire    ap_enable_pp0;
 wire    ap_start_int;
 wire    ap_ready_sig;
 wire    ap_done_sig;
-wire    ap_block_pp0_stage0_00001;
 wire    ap_ce_reg;
 
 // power-on initialization
@@ -91,6 +81,21 @@ initial begin
 #0 i_8_fu_38 = 2'd0;
 #0 ap_done_reg = 1'b0;
 end
+
+top_fadd_32ns_32ns_32_2_full_dsp_1 #(
+    .ID( 1 ),
+    .NUM_STAGE( 2 ),
+    .din0_WIDTH( 32 ),
+    .din1_WIDTH( 32 ),
+    .dout_WIDTH( 32 ))
+fadd_32ns_32ns_32_2_full_dsp_1_U547(
+    .clk(ap_clk),
+    .reset(ap_rst),
+    .din0(ap_sig_allocacmp_sum_load_1),
+    .din1(noise_eigvals_2_q0),
+    .ce(1'b1),
+    .dout(grp_fu_62_p2)
+);
 
 top_flow_control_loop_pipe_sequential_init flow_control_loop_pipe_sequential_init_U(
     .ap_clk(ap_clk),
@@ -164,7 +169,7 @@ always @ (posedge ap_clk) begin
         if (((ap_loop_init == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
             sum_fu_34 <= 32'd0;
         end else if ((ap_enable_reg_pp0_iter2 == 1'b1)) begin
-            sum_fu_34 <= grp_fu_445_p_dout0;
+            sum_fu_34 <= grp_fu_62_p2;
         end
     end
 end
@@ -226,7 +231,7 @@ end
 
 always @ (*) begin
     if (((1'b0 == ap_block_pp0_stage0) & (ap_enable_reg_pp0_iter2 == 1'b1))) begin
-        ap_sig_allocacmp_sum_load_1 = grp_fu_445_p_dout0;
+        ap_sig_allocacmp_sum_load_1 = grp_fu_62_p2;
     end else begin
         ap_sig_allocacmp_sum_load_1 = sum_fu_34;
     end
@@ -265,8 +270,6 @@ assign ap_CS_fsm_pp0_stage0 = ap_CS_fsm[32'd0];
 
 assign ap_block_pp0_stage0 = ~(1'b1 == 1'b1);
 
-assign ap_block_pp0_stage0_00001 = ~(1'b1 == 1'b1);
-
 assign ap_block_pp0_stage0_01001 = ~(1'b1 == 1'b1);
 
 assign ap_block_pp0_stage0_11001 = ~(1'b1 == 1'b1);
@@ -282,14 +285,6 @@ assign ap_enable_reg_pp0_iter0 = ap_start_int;
 assign ap_loop_exit_ready = ap_condition_exit_pp0_iter0_stage0;
 
 assign ap_ready = ap_ready_sig;
-
-assign grp_fu_445_p_ce = 1'b1;
-
-assign grp_fu_445_p_din0 = ap_sig_allocacmp_sum_load_1;
-
-assign grp_fu_445_p_din1 = noise_eigvals_2_q0;
-
-assign grp_fu_445_p_opcode = 2'd0;
 
 assign icmp_ln10_fu_80_p2 = ((ap_sig_allocacmp_i == 2'd2) ? 1'b1 : 1'b0);
 

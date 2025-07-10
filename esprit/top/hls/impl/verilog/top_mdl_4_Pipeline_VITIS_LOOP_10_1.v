@@ -88,7 +88,7 @@ top_fadd_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fadd_32ns_32ns_32_2_full_dsp_1_U489(
+fadd_32ns_32ns_32_2_full_dsp_1_U500(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(ap_sig_allocacmp_sum_load),

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2'
 ================================================================
-* Date:           Thu Jul 10 09:52:00 2025
+* Date:           Thu Jul 10 10:28:10 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -88,8 +88,8 @@ State 1 <SV = 0> <Delay = 1.90>
 ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%c = alloca i32 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:853]   --->   Operation 5 'alloca' 'c' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%zext_ln862_read = read i4 @_ssdm_op_Read.ap_auto.i4, i4 %zext_ln862"   --->   Operation 6 'read' 'zext_ln862_read' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%zext_ln849_read = read i2 @_ssdm_op_Read.ap_auto.i2, i2 %zext_ln849"   --->   Operation 7 'read' 'zext_ln849_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 8 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm1, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 9 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 8 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm1, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 9 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 10 [1/1] (0.42ns)   --->   "%store_ln853 = store i3 0, i3 %c" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:853]   --->   Operation 10 'store' 'store_ln853' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%br_ln0 = br void %for.body185"   --->   Operation 11 'br' 'br_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%c_3 = load i3 %c" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:853]   --->   Operation 12 'load' 'c_3' <Predicate = true> <Delay = 0.00>
@@ -116,7 +116,7 @@ ST_1 : Operation 50 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 
 State 2 <SV = 1> <Delay = 3.00>
 ST_2 : Operation 31 [1/1] (0.00ns)   --->   "%specpipeline_ln854 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:854]   --->   Operation 31 'specpipeline' 'specpipeline_ln854' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 32 [1/1] (0.00ns)   --->   "%speclooptripcount_ln853 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:853]   --->   Operation 32 'speclooptripcount' 'speclooptripcount_ln853' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 33 [1/1] (0.00ns)   --->   "%specloopname_ln853 = specloopname void @_ssdm_op_SpecLoopName, void @empty_2" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:853]   --->   Operation 33 'specloopname' 'specloopname_ln853' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 33 [1/1] (0.00ns)   --->   "%specloopname_ln853 = specloopname void @_ssdm_op_SpecLoopName, void @empty_3" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:853]   --->   Operation 33 'specloopname' 'specloopname_ln853' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 34 [1/2] (0.67ns)   --->   "%tmp_re = load i4 %din_re" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:352->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:858]   --->   Operation 34 'load' 'tmp_re' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 16> <RAM>
 ST_2 : Operation 35 [1/2] (0.67ns)   --->   "%tmp_im = load i4 %din_im" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:352->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:858]   --->   Operation 35 'load' 'tmp_im' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 16> <RAM>
 ST_2 : Operation 36 [1/1] (0.00ns)   --->   "%bitcast_ln345 = bitcast i32 %tmp_im" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:345->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:353->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:858]   --->   Operation 36 'bitcast' 'bitcast_ln345' <Predicate = true> <Delay = 0.00>
@@ -324,7 +324,7 @@ ret_ln0                 (ret              ) [ 000]
 <pin id="25" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_13"/></StgValue>
+<StgValue><ssdm name="empty_16"/></StgValue>
 </bind>
 </comp>
 
@@ -441,7 +441,7 @@ ret_ln0                 (ret              ) [ 000]
 <pin id="51" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_2"/></StgValue>
+<StgValue><ssdm name="empty_3"/></StgValue>
 </bind>
 </comp>
 

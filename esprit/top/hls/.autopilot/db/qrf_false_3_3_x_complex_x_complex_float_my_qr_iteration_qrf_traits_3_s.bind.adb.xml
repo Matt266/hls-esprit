@@ -43,7 +43,7 @@ entry:3 %call_ln899 = call void @qrf_alt<false,3,3,my_qr_iteration_qrf_traits,x_
 
 <Node id="8" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:0 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:0 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -58,7 +58,7 @@ entry:0 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %ma
 
 <Node id="9" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -73,7 +73,7 @@ entry:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %ma
 
 <Node id="10" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:2 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:2 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -162,7 +162,7 @@ entry:4 %ret_ln907 = ret
 </dataflow>
 <dataflow id="28" from="matrixRStrm" to="specinterface_ln0" fromId="12" toId="4">
 </dataflow>
-<dataflow id="30" from="empty_13" to="specinterface_ln0" fromId="29" toId="4">
+<dataflow id="30" from="empty_16" to="specinterface_ln0" fromId="29" toId="4">
 </dataflow>
 <dataflow id="32" from="StgValue_31" to="specinterface_ln0" fromId="31" toId="4">
 </dataflow>
@@ -202,7 +202,7 @@ entry:4 %ret_ln907 = ret
 </dataflow>
 <dataflow id="52" from="matrixQStrm" to="specinterface_ln0" fromId="11" toId="5">
 </dataflow>
-<dataflow id="53" from="empty_13" to="specinterface_ln0" fromId="29" toId="5">
+<dataflow id="53" from="empty_16" to="specinterface_ln0" fromId="29" toId="5">
 </dataflow>
 <dataflow id="54" from="StgValue_31" to="specinterface_ln0" fromId="31" toId="5">
 </dataflow>
@@ -242,7 +242,7 @@ entry:4 %ret_ln907 = ret
 </dataflow>
 <dataflow id="72" from="matrixTinStrm" to="specinterface_ln0" fromId="10" toId="6">
 </dataflow>
-<dataflow id="73" from="empty_13" to="specinterface_ln0" fromId="29" toId="6">
+<dataflow id="73" from="empty_16" to="specinterface_ln0" fromId="29" toId="6">
 </dataflow>
 <dataflow id="74" from="StgValue_31" to="specinterface_ln0" fromId="31" toId="6">
 </dataflow>

@@ -37,7 +37,19 @@ port (
     args_c_c_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
     args_c_c_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
     args_c_c_full_n : IN STD_LOGIC;
-    args_c_c_write : OUT STD_LOGIC );
+    args_c_c_write : OUT STD_LOGIC;
+    p_read3 : IN STD_LOGIC_VECTOR (31 downto 0);
+    args_vec_iters_c_din : OUT STD_LOGIC_VECTOR (31 downto 0);
+    args_vec_iters_c_num_data_valid : IN STD_LOGIC_VECTOR (2 downto 0);
+    args_vec_iters_c_fifo_cap : IN STD_LOGIC_VECTOR (2 downto 0);
+    args_vec_iters_c_full_n : IN STD_LOGIC;
+    args_vec_iters_c_write : OUT STD_LOGIC;
+    p_read4 : IN STD_LOGIC_VECTOR (31 downto 0);
+    args_val_iters_c_din : OUT STD_LOGIC_VECTOR (31 downto 0);
+    args_val_iters_c_num_data_valid : IN STD_LOGIC_VECTOR (3 downto 0);
+    args_val_iters_c_fifo_cap : IN STD_LOGIC_VECTOR (3 downto 0);
+    args_val_iters_c_full_n : IN STD_LOGIC;
+    args_val_iters_c_write : OUT STD_LOGIC );
 end;
 
 
@@ -62,7 +74,11 @@ attribute shreg_extract : string;
     signal args_Delta_c_blk_n : STD_LOGIC;
     signal args_frequency_c_blk_n : STD_LOGIC;
     signal args_c_c_blk_n : STD_LOGIC;
+    signal args_vec_iters_c_blk_n : STD_LOGIC;
+    signal args_val_iters_c_blk_n : STD_LOGIC;
     signal ap_block_state1 : BOOLEAN;
+    signal args_val_iters_c_write_local : STD_LOGIC;
+    signal args_vec_iters_c_write_local : STD_LOGIC;
     signal args_c_c_write_local : STD_LOGIC;
     signal args_frequency_c_write_local : STD_LOGIC;
     signal args_Delta_c_write_local : STD_LOGIC;
@@ -141,9 +157,9 @@ begin
     end process;
 
 
-    ap_block_state1_assign_proc : process(real_start, ap_done_reg, args_Delta_c_full_n, args_frequency_c_full_n, args_c_c_full_n)
+    ap_block_state1_assign_proc : process(real_start, ap_done_reg, args_Delta_c_full_n, args_frequency_c_full_n, args_c_c_full_n, args_vec_iters_c_full_n, args_val_iters_c_full_n)
     begin
-                ap_block_state1 <= ((real_start = ap_const_logic_0) or (args_c_c_full_n = ap_const_logic_0) or (args_frequency_c_full_n = ap_const_logic_0) or (args_Delta_c_full_n = ap_const_logic_0) or (ap_done_reg = ap_const_logic_1));
+                ap_block_state1 <= ((real_start = ap_const_logic_0) or (args_val_iters_c_full_n = ap_const_logic_0) or (args_vec_iters_c_full_n = ap_const_logic_0) or (args_c_c_full_n = ap_const_logic_0) or (args_frequency_c_full_n = ap_const_logic_0) or (args_Delta_c_full_n = ap_const_logic_0) or (ap_done_reg = ap_const_logic_1));
     end process;
 
 
@@ -230,6 +246,50 @@ begin
             args_frequency_c_write_local <= ap_const_logic_1;
         else 
             args_frequency_c_write_local <= ap_const_logic_0;
+        end if; 
+    end process;
+
+
+    args_val_iters_c_blk_n_assign_proc : process(real_start, ap_done_reg, ap_CS_fsm_state1, args_val_iters_c_full_n)
+    begin
+        if ((not(((real_start = ap_const_logic_0) or (ap_done_reg = ap_const_logic_1))) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
+            args_val_iters_c_blk_n <= args_val_iters_c_full_n;
+        else 
+            args_val_iters_c_blk_n <= ap_const_logic_1;
+        end if; 
+    end process;
+
+    args_val_iters_c_din <= p_read4;
+    args_val_iters_c_write <= args_val_iters_c_write_local;
+
+    args_val_iters_c_write_local_assign_proc : process(ap_CS_fsm_state1, ap_block_state1)
+    begin
+        if (((ap_const_boolean_0 = ap_block_state1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
+            args_val_iters_c_write_local <= ap_const_logic_1;
+        else 
+            args_val_iters_c_write_local <= ap_const_logic_0;
+        end if; 
+    end process;
+
+
+    args_vec_iters_c_blk_n_assign_proc : process(real_start, ap_done_reg, ap_CS_fsm_state1, args_vec_iters_c_full_n)
+    begin
+        if ((not(((real_start = ap_const_logic_0) or (ap_done_reg = ap_const_logic_1))) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
+            args_vec_iters_c_blk_n <= args_vec_iters_c_full_n;
+        else 
+            args_vec_iters_c_blk_n <= ap_const_logic_1;
+        end if; 
+    end process;
+
+    args_vec_iters_c_din <= p_read3;
+    args_vec_iters_c_write <= args_vec_iters_c_write_local;
+
+    args_vec_iters_c_write_local_assign_proc : process(ap_CS_fsm_state1, ap_block_state1)
+    begin
+        if (((ap_const_boolean_0 = ap_block_state1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
+            args_vec_iters_c_write_local <= ap_const_logic_1;
+        else 
+            args_vec_iters_c_write_local <= ap_const_logic_0;
         end if; 
     end process;
 

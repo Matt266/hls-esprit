@@ -25,6 +25,12 @@ using namespace std;
 #define AUTOTB_TVOUT_args_frequency "../tv/cdatafile/c.top.autotvout_args_frequency.dat"
 #define AUTOTB_TVIN_args_c "../tv/cdatafile/c.top.autotvin_args_c.dat"
 #define AUTOTB_TVOUT_args_c "../tv/cdatafile/c.top.autotvout_args_c.dat"
+#define AUTOTB_TVIN_args_num_snapshots "../tv/cdatafile/c.top.autotvin_args_num_snapshots.dat"
+#define AUTOTB_TVOUT_args_num_snapshots "../tv/cdatafile/c.top.autotvout_args_num_snapshots.dat"
+#define AUTOTB_TVIN_args_vec_iters "../tv/cdatafile/c.top.autotvin_args_vec_iters.dat"
+#define AUTOTB_TVOUT_args_vec_iters "../tv/cdatafile/c.top.autotvout_args_vec_iters.dat"
+#define AUTOTB_TVIN_args_val_iters "../tv/cdatafile/c.top.autotvin_args_val_iters.dat"
+#define AUTOTB_TVOUT_args_val_iters "../tv/cdatafile/c.top.autotvout_args_val_iters.dat"
 #define AUTOTB_TVIN_vectorXStrm "../tv/cdatafile/c.top.autotvin_vectorXStrm.dat"
 #define WRAPC_STREAM_SIZE_IN_vectorXStrm "../tv/stream_size/stream_size_in_vectorXStrm.dat"
 #define WRAPC_STREAM_INGRESS_STATUS_vectorXStrm "../tv/stream_size/stream_ingress_status_vectorXStrm.dat"
@@ -1169,10 +1175,10 @@ namespace hls::sim
 
 
 extern "C"
-void top_hw_stub_wrapper(void*, void*, void*, void*, void*, void*);
+void top_hw_stub_wrapper(void*, void*, void*, void*, void*, void*, void*, void*, void*);
 
 extern "C"
-void apatb_top_hw(void* __xlx_apatb_param_args_Delta, void* __xlx_apatb_param_args_frequency, void* __xlx_apatb_param_args_c, void* __xlx_apatb_param_vectorXStrm, void* __xlx_apatb_param_vectorDoAsStrm, void* __xlx_apatb_param_NumberSourcesStrm)
+void apatb_top_hw(void* __xlx_apatb_param_args_Delta, void* __xlx_apatb_param_args_frequency, void* __xlx_apatb_param_args_c, void* __xlx_apatb_param_args_num_snapshots, void* __xlx_apatb_param_args_vec_iters, void* __xlx_apatb_param_args_val_iters, void* __xlx_apatb_param_vectorXStrm, void* __xlx_apatb_param_vectorDoAsStrm, void* __xlx_apatb_param_NumberSourcesStrm)
 {
   static hls::sim::Register port0 {
     .name = "args_Delta",
@@ -1207,7 +1213,40 @@ void apatb_top_hw(void* __xlx_apatb_param_args_Delta, void* __xlx_apatb_param_ar
   };
   port2.param = __xlx_apatb_param_args_c;
 
-  static hls::sim::Stream<hls::sim::Byte<8>> port3 {
+  static hls::sim::Register port3 {
+    .name = "args_num_snapshots",
+    .width = 32,
+#ifdef POST_CHECK
+#else
+    .owriter = nullptr,
+    .iwriter = new hls::sim::Writer(AUTOTB_TVIN_args_num_snapshots),
+#endif
+  };
+  port3.param = __xlx_apatb_param_args_num_snapshots;
+
+  static hls::sim::Register port4 {
+    .name = "args_vec_iters",
+    .width = 32,
+#ifdef POST_CHECK
+#else
+    .owriter = nullptr,
+    .iwriter = new hls::sim::Writer(AUTOTB_TVIN_args_vec_iters),
+#endif
+  };
+  port4.param = __xlx_apatb_param_args_vec_iters;
+
+  static hls::sim::Register port5 {
+    .name = "args_val_iters",
+    .width = 32,
+#ifdef POST_CHECK
+#else
+    .owriter = nullptr,
+    .iwriter = new hls::sim::Writer(AUTOTB_TVIN_args_val_iters),
+#endif
+  };
+  port5.param = __xlx_apatb_param_args_val_iters;
+
+  static hls::sim::Stream<hls::sim::Byte<8>> port6 {
     .width = 64,
     .name = "vectorXStrm",
 #ifdef POST_CHECK
@@ -1218,10 +1257,10 @@ void apatb_top_hw(void* __xlx_apatb_param_args_Delta, void* __xlx_apatb_param_ar
     .gwriter = new hls::sim::Writer(WRAPC_STREAM_INGRESS_STATUS_vectorXStrm),
 #endif
   };
-  port3.param = (hls::stream<hls::sim::Byte<8>>*)__xlx_apatb_param_vectorXStrm;
-  port3.hasWrite = false;
+  port6.param = (hls::stream<hls::sim::Byte<8>>*)__xlx_apatb_param_vectorXStrm;
+  port6.hasWrite = false;
 
-  static hls::sim::Stream<float> port4 {
+  static hls::sim::Stream<float> port7 {
     .width = 32,
     .name = "vectorDoAsStrm",
 #ifdef POST_CHECK
@@ -1232,10 +1271,10 @@ void apatb_top_hw(void* __xlx_apatb_param_args_Delta, void* __xlx_apatb_param_ar
     .gwriter = new hls::sim::Writer(WRAPC_STREAM_EGRESS_STATUS_vectorDoAsStrm),
 #endif
   };
-  port4.param = (hls::stream<float>*)__xlx_apatb_param_vectorDoAsStrm;
-  port4.hasWrite = true;
+  port7.param = (hls::stream<float>*)__xlx_apatb_param_vectorDoAsStrm;
+  port7.hasWrite = true;
 
-  static hls::sim::Stream<hls::sim::Byte<4>> port5 {
+  static hls::sim::Stream<hls::sim::Byte<4>> port8 {
     .width = 32,
     .name = "NumberSourcesStrm",
 #ifdef POST_CHECK
@@ -1246,39 +1285,45 @@ void apatb_top_hw(void* __xlx_apatb_param_args_Delta, void* __xlx_apatb_param_ar
     .gwriter = new hls::sim::Writer(WRAPC_STREAM_EGRESS_STATUS_NumberSourcesStrm),
 #endif
   };
-  port5.param = (hls::stream<hls::sim::Byte<4>>*)__xlx_apatb_param_NumberSourcesStrm;
-  port5.hasWrite = true;
+  port8.param = (hls::stream<hls::sim::Byte<4>>*)__xlx_apatb_param_NumberSourcesStrm;
+  port8.hasWrite = true;
 
   try {
 #ifdef POST_CHECK
     CodeState = ENTER_WRAPC_PC;
-    check(port3);
-    check(port4);
-    check(port5);
+    check(port6);
+    check(port7);
+    check(port8);
 #else
     static hls::sim::RefTCL tcl("../tv/cdatafile/ref.tcl");
     CodeState = DUMP_INPUTS;
     dump(port0, port0.iwriter, tcl.AESL_transaction);
     dump(port1, port1.iwriter, tcl.AESL_transaction);
     dump(port2, port2.iwriter, tcl.AESL_transaction);
+    dump(port3, port3.iwriter, tcl.AESL_transaction);
+    dump(port4, port4.iwriter, tcl.AESL_transaction);
+    dump(port5, port5.iwriter, tcl.AESL_transaction);
     port0.doTCL(tcl);
     port1.doTCL(tcl);
     port2.doTCL(tcl);
-    port3.markSize();
-    port3.buffer();
-    port4.markSize();
-    port5.markSize();
-    CodeState = CALL_C_DUT;
-    top_hw_stub_wrapper(__xlx_apatb_param_args_Delta, __xlx_apatb_param_args_frequency, __xlx_apatb_param_args_c, __xlx_apatb_param_vectorXStrm, __xlx_apatb_param_vectorDoAsStrm, __xlx_apatb_param_NumberSourcesStrm);
-    port4.buffer();
-    port5.buffer();
-    dump(port3, tcl.AESL_transaction);
     port3.doTCL(tcl);
-    CodeState = DUMP_OUTPUTS;
-    dump(port4, tcl.AESL_transaction);
-    dump(port5, tcl.AESL_transaction);
     port4.doTCL(tcl);
     port5.doTCL(tcl);
+    port6.markSize();
+    port6.buffer();
+    port7.markSize();
+    port8.markSize();
+    CodeState = CALL_C_DUT;
+    top_hw_stub_wrapper(__xlx_apatb_param_args_Delta, __xlx_apatb_param_args_frequency, __xlx_apatb_param_args_c, __xlx_apatb_param_args_num_snapshots, __xlx_apatb_param_args_vec_iters, __xlx_apatb_param_args_val_iters, __xlx_apatb_param_vectorXStrm, __xlx_apatb_param_vectorDoAsStrm, __xlx_apatb_param_NumberSourcesStrm);
+    port7.buffer();
+    port8.buffer();
+    dump(port6, tcl.AESL_transaction);
+    port6.doTCL(tcl);
+    CodeState = DUMP_OUTPUTS;
+    dump(port7, tcl.AESL_transaction);
+    dump(port8, tcl.AESL_transaction);
+    port7.doTCL(tcl);
+    port8.doTCL(tcl);
     tcl.AESL_transaction++;
 #endif
   } catch (const hls::sim::SimException &e) {

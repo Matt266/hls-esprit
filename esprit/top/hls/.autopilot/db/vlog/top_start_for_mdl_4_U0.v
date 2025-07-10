@@ -12,8 +12,8 @@ module top_start_for_mdl_4_U0
 #(parameter
     MEM_STYLE    = "shiftReg",
     DATA_WIDTH   = 1,
-    ADDR_WIDTH   = 1,
-    DEPTH        = 2)
+    ADDR_WIDTH   = 2,
+    DEPTH        = 3)
 (
     // system signal
     input  wire                  clk,
@@ -125,8 +125,8 @@ endmodule
 module top_start_for_mdl_4_U0_ShiftReg
 #(parameter
     DATA_WIDTH  = 1,
-    ADDR_WIDTH  = 1,
-    DEPTH       = 2)
+    ADDR_WIDTH  = 2,
+    DEPTH       = 3)
 (
     input  wire                  clk,
     input  wire                  we,

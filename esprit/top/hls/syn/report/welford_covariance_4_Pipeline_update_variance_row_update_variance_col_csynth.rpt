@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_4_Pipeline_update_variance_row_update_variance_col'
 ================================================================
-* Date:           Thu Jul 10 09:53:21 2025
+* Date:           Thu Jul 10 10:29:39 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -73,21 +73,14 @@
     +------------------------------------+--------------------------------+---------+----+-----+-----+-----+
     |              Instance              |             Module             | BRAM_18K| DSP|  FF | LUT | URAM|
     +------------------------------------+--------------------------------+---------+----+-----+-----+-----+
-    |fadd_32ns_32ns_32_2_full_dsp_1_U76  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
-    |fadd_32ns_32ns_32_2_full_dsp_1_U77  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
-    |fadd_32ns_32ns_32_2_full_dsp_1_U78  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U79   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U80   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U81   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U82   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fsub_32ns_32ns_32_2_full_dsp_1_U75  |fsub_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
-    |sparsemux_9_2_32_1_1_U83            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U84            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U85            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U86            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U87            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U88            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U89            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |fadd_32ns_32ns_32_2_full_dsp_1_U83  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fadd_32ns_32ns_32_2_full_dsp_1_U84  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fadd_32ns_32ns_32_2_full_dsp_1_U85  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U86   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U87   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U88   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U89   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fsub_32ns_32ns_32_2_full_dsp_1_U82  |fsub_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
     |sparsemux_9_2_32_1_1_U90            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
     |sparsemux_9_2_32_1_1_U91            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
     |sparsemux_9_2_32_1_1_U92            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
@@ -99,6 +92,13 @@
     |sparsemux_9_2_32_1_1_U98            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
     |sparsemux_9_2_32_1_1_U99            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
     |sparsemux_9_2_32_1_1_U100           |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U101           |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U102           |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U103           |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U104           |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U105           |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U106           |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U107           |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
     +------------------------------------+--------------------------------+---------+----+-----+-----+-----+
     |Total                               |                                |        0|  20| 1220| 1676|    0|
     +------------------------------------+--------------------------------+---------+----+-----+-----+-----+
@@ -211,154 +211,154 @@
 == Interface
 ================================================================
 * Summary: 
-+-------------------------+-----+-----+------------+------------------------------------------------------------------------+--------------+
-|        RTL Ports        | Dir | Bits|  Protocol  |                              Source Object                             |    C Type    |
-+-------------------------+-----+-----+------------+------------------------------------------------------------------------+--------------+
-|ap_clk                   |   in|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|ap_rst                   |   in|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|ap_start                 |   in|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|ap_done                  |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|ap_idle                  |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|ap_ready                 |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2013_p_din0       |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2013_p_din1       |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2013_p_opcode     |  out|    2|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2013_p_dout0      |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2013_p_ce         |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2017_p_din0       |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2017_p_din1       |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2017_p_opcode     |  out|    2|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2017_p_dout0      |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2017_p_ce         |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2021_p_din0       |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2021_p_din1       |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2021_p_opcode     |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2021_p_dout0      |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2021_p_ce         |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2025_p_din0       |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2025_p_din1       |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2025_p_opcode     |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2025_p_dout0      |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|grp_fu_2025_p_ce         |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
-|R_re_i                   |   in|   32|     ap_ovld|                                                                    R_re|       pointer|
-|R_re_o                   |  out|   32|     ap_ovld|                                                                    R_re|       pointer|
-|R_re_o_ap_vld            |  out|    1|     ap_ovld|                                                                    R_re|       pointer|
-|R_im_i                   |   in|   32|     ap_ovld|                                                                    R_im|       pointer|
-|R_im_o                   |  out|   32|     ap_ovld|                                                                    R_im|       pointer|
-|R_im_o_ap_vld            |  out|    1|     ap_ovld|                                                                    R_im|       pointer|
-|mux_case_0352_reload     |   in|   32|     ap_none|                                                    mux_case_0352_reload|        scalar|
-|mux_case_1356_reload     |   in|   32|     ap_none|                                                    mux_case_1356_reload|        scalar|
-|mux_case_2362_reload     |   in|   32|     ap_none|                                                    mux_case_2362_reload|        scalar|
-|mux_case_3368_reload     |   in|   32|     ap_none|                                                    mux_case_3368_reload|        scalar|
-|mux_case_0172374_reload  |   in|   32|     ap_none|                                                 mux_case_0172374_reload|        scalar|
-|mux_case_1173378_reload  |   in|   32|     ap_none|                                                 mux_case_1173378_reload|        scalar|
-|mux_case_2174384_reload  |   in|   32|     ap_none|                                                 mux_case_2174384_reload|        scalar|
-|mux_case_3175390_reload  |   in|   32|     ap_none|                                                 mux_case_3175390_reload|        scalar|
-|mux_case_0176396         |   in|   32|     ap_none|                                                        mux_case_0176396|        scalar|
-|mux_case_1177400         |   in|   32|     ap_none|                                                        mux_case_1177400|        scalar|
-|mux_case_2178406         |   in|   32|     ap_none|                                                        mux_case_2178406|        scalar|
-|mux_case_3179412         |   in|   32|     ap_none|                                                        mux_case_3179412|        scalar|
-|mux_case_0180418         |   in|   32|     ap_none|                                                        mux_case_0180418|        scalar|
-|mux_case_1181422         |   in|   32|     ap_none|                                                        mux_case_1181422|        scalar|
-|mux_case_2182428         |   in|   32|     ap_none|                                                        mux_case_2182428|        scalar|
-|mux_case_3183434         |   in|   32|     ap_none|                                                        mux_case_3183434|        scalar|
-|R_im_15_i                |   in|   32|     ap_ovld|                                                                 R_im_15|       pointer|
-|R_im_15_o                |  out|   32|     ap_ovld|                                                                 R_im_15|       pointer|
-|R_im_15_o_ap_vld         |  out|    1|     ap_ovld|                                                                 R_im_15|       pointer|
-|R_im_14_i                |   in|   32|     ap_ovld|                                                                 R_im_14|       pointer|
-|R_im_14_o                |  out|   32|     ap_ovld|                                                                 R_im_14|       pointer|
-|R_im_14_o_ap_vld         |  out|    1|     ap_ovld|                                                                 R_im_14|       pointer|
-|R_im_13_i                |   in|   32|     ap_ovld|                                                                 R_im_13|       pointer|
-|R_im_13_o                |  out|   32|     ap_ovld|                                                                 R_im_13|       pointer|
-|R_im_13_o_ap_vld         |  out|    1|     ap_ovld|                                                                 R_im_13|       pointer|
-|R_im_12_i                |   in|   32|     ap_ovld|                                                                 R_im_12|       pointer|
-|R_im_12_o                |  out|   32|     ap_ovld|                                                                 R_im_12|       pointer|
-|R_im_12_o_ap_vld         |  out|    1|     ap_ovld|                                                                 R_im_12|       pointer|
-|R_im_11_i                |   in|   32|     ap_ovld|                                                                 R_im_11|       pointer|
-|R_im_11_o                |  out|   32|     ap_ovld|                                                                 R_im_11|       pointer|
-|R_im_11_o_ap_vld         |  out|    1|     ap_ovld|                                                                 R_im_11|       pointer|
-|R_im_10_i                |   in|   32|     ap_ovld|                                                                 R_im_10|       pointer|
-|R_im_10_o                |  out|   32|     ap_ovld|                                                                 R_im_10|       pointer|
-|R_im_10_o_ap_vld         |  out|    1|     ap_ovld|                                                                 R_im_10|       pointer|
-|R_im_9_i                 |   in|   32|     ap_ovld|                                                                  R_im_9|       pointer|
-|R_im_9_o                 |  out|   32|     ap_ovld|                                                                  R_im_9|       pointer|
-|R_im_9_o_ap_vld          |  out|    1|     ap_ovld|                                                                  R_im_9|       pointer|
-|R_im_8_i                 |   in|   32|     ap_ovld|                                                                  R_im_8|       pointer|
-|R_im_8_o                 |  out|   32|     ap_ovld|                                                                  R_im_8|       pointer|
-|R_im_8_o_ap_vld          |  out|    1|     ap_ovld|                                                                  R_im_8|       pointer|
-|R_im_7_i                 |   in|   32|     ap_ovld|                                                                  R_im_7|       pointer|
-|R_im_7_o                 |  out|   32|     ap_ovld|                                                                  R_im_7|       pointer|
-|R_im_7_o_ap_vld          |  out|    1|     ap_ovld|                                                                  R_im_7|       pointer|
-|R_im_6_i                 |   in|   32|     ap_ovld|                                                                  R_im_6|       pointer|
-|R_im_6_o                 |  out|   32|     ap_ovld|                                                                  R_im_6|       pointer|
-|R_im_6_o_ap_vld          |  out|    1|     ap_ovld|                                                                  R_im_6|       pointer|
-|R_im_5_i                 |   in|   32|     ap_ovld|                                                                  R_im_5|       pointer|
-|R_im_5_o                 |  out|   32|     ap_ovld|                                                                  R_im_5|       pointer|
-|R_im_5_o_ap_vld          |  out|    1|     ap_ovld|                                                                  R_im_5|       pointer|
-|R_im_4_i                 |   in|   32|     ap_ovld|                                                                  R_im_4|       pointer|
-|R_im_4_o                 |  out|   32|     ap_ovld|                                                                  R_im_4|       pointer|
-|R_im_4_o_ap_vld          |  out|    1|     ap_ovld|                                                                  R_im_4|       pointer|
-|R_im_3_i                 |   in|   32|     ap_ovld|                                                                  R_im_3|       pointer|
-|R_im_3_o                 |  out|   32|     ap_ovld|                                                                  R_im_3|       pointer|
-|R_im_3_o_ap_vld          |  out|    1|     ap_ovld|                                                                  R_im_3|       pointer|
-|R_im_2_i                 |   in|   32|     ap_ovld|                                                                  R_im_2|       pointer|
-|R_im_2_o                 |  out|   32|     ap_ovld|                                                                  R_im_2|       pointer|
-|R_im_2_o_ap_vld          |  out|    1|     ap_ovld|                                                                  R_im_2|       pointer|
-|R_im_1_i                 |   in|   32|     ap_ovld|                                                                  R_im_1|       pointer|
-|R_im_1_o                 |  out|   32|     ap_ovld|                                                                  R_im_1|       pointer|
-|R_im_1_o_ap_vld          |  out|    1|     ap_ovld|                                                                  R_im_1|       pointer|
-|R_re_15_i                |   in|   32|     ap_ovld|                                                                 R_re_15|       pointer|
-|R_re_15_o                |  out|   32|     ap_ovld|                                                                 R_re_15|       pointer|
-|R_re_15_o_ap_vld         |  out|    1|     ap_ovld|                                                                 R_re_15|       pointer|
-|R_re_14_i                |   in|   32|     ap_ovld|                                                                 R_re_14|       pointer|
-|R_re_14_o                |  out|   32|     ap_ovld|                                                                 R_re_14|       pointer|
-|R_re_14_o_ap_vld         |  out|    1|     ap_ovld|                                                                 R_re_14|       pointer|
-|R_re_13_i                |   in|   32|     ap_ovld|                                                                 R_re_13|       pointer|
-|R_re_13_o                |  out|   32|     ap_ovld|                                                                 R_re_13|       pointer|
-|R_re_13_o_ap_vld         |  out|    1|     ap_ovld|                                                                 R_re_13|       pointer|
-|R_re_12_i                |   in|   32|     ap_ovld|                                                                 R_re_12|       pointer|
-|R_re_12_o                |  out|   32|     ap_ovld|                                                                 R_re_12|       pointer|
-|R_re_12_o_ap_vld         |  out|    1|     ap_ovld|                                                                 R_re_12|       pointer|
-|R_re_11_i                |   in|   32|     ap_ovld|                                                                 R_re_11|       pointer|
-|R_re_11_o                |  out|   32|     ap_ovld|                                                                 R_re_11|       pointer|
-|R_re_11_o_ap_vld         |  out|    1|     ap_ovld|                                                                 R_re_11|       pointer|
-|R_re_10_i                |   in|   32|     ap_ovld|                                                                 R_re_10|       pointer|
-|R_re_10_o                |  out|   32|     ap_ovld|                                                                 R_re_10|       pointer|
-|R_re_10_o_ap_vld         |  out|    1|     ap_ovld|                                                                 R_re_10|       pointer|
-|R_re_9_i                 |   in|   32|     ap_ovld|                                                                  R_re_9|       pointer|
-|R_re_9_o                 |  out|   32|     ap_ovld|                                                                  R_re_9|       pointer|
-|R_re_9_o_ap_vld          |  out|    1|     ap_ovld|                                                                  R_re_9|       pointer|
-|R_re_8_i                 |   in|   32|     ap_ovld|                                                                  R_re_8|       pointer|
-|R_re_8_o                 |  out|   32|     ap_ovld|                                                                  R_re_8|       pointer|
-|R_re_8_o_ap_vld          |  out|    1|     ap_ovld|                                                                  R_re_8|       pointer|
-|R_re_7_i                 |   in|   32|     ap_ovld|                                                                  R_re_7|       pointer|
-|R_re_7_o                 |  out|   32|     ap_ovld|                                                                  R_re_7|       pointer|
-|R_re_7_o_ap_vld          |  out|    1|     ap_ovld|                                                                  R_re_7|       pointer|
-|R_re_6_i                 |   in|   32|     ap_ovld|                                                                  R_re_6|       pointer|
-|R_re_6_o                 |  out|   32|     ap_ovld|                                                                  R_re_6|       pointer|
-|R_re_6_o_ap_vld          |  out|    1|     ap_ovld|                                                                  R_re_6|       pointer|
-|R_re_5_i                 |   in|   32|     ap_ovld|                                                                  R_re_5|       pointer|
-|R_re_5_o                 |  out|   32|     ap_ovld|                                                                  R_re_5|       pointer|
-|R_re_5_o_ap_vld          |  out|    1|     ap_ovld|                                                                  R_re_5|       pointer|
-|R_re_4_i                 |   in|   32|     ap_ovld|                                                                  R_re_4|       pointer|
-|R_re_4_o                 |  out|   32|     ap_ovld|                                                                  R_re_4|       pointer|
-|R_re_4_o_ap_vld          |  out|    1|     ap_ovld|                                                                  R_re_4|       pointer|
-|R_re_3_i                 |   in|   32|     ap_ovld|                                                                  R_re_3|       pointer|
-|R_re_3_o                 |  out|   32|     ap_ovld|                                                                  R_re_3|       pointer|
-|R_re_3_o_ap_vld          |  out|    1|     ap_ovld|                                                                  R_re_3|       pointer|
-|R_re_2_i                 |   in|   32|     ap_ovld|                                                                  R_re_2|       pointer|
-|R_re_2_o                 |  out|   32|     ap_ovld|                                                                  R_re_2|       pointer|
-|R_re_2_o_ap_vld          |  out|    1|     ap_ovld|                                                                  R_re_2|       pointer|
-|R_re_1_i                 |   in|   32|     ap_ovld|                                                                  R_re_1|       pointer|
-|R_re_1_o                 |  out|   32|     ap_ovld|                                                                  R_re_1|       pointer|
-|R_re_1_o_ap_vld          |  out|    1|     ap_ovld|                                                                  R_re_1|       pointer|
-|mux_case_0208465_reload  |   in|   32|     ap_none|                                                 mux_case_0208465_reload|        scalar|
-|mux_case_1209470_reload  |   in|   32|     ap_none|                                                 mux_case_1209470_reload|        scalar|
-|mux_case_2210477_reload  |   in|   32|     ap_none|                                                 mux_case_2210477_reload|        scalar|
-|mux_case_3211484_reload  |   in|   32|     ap_none|                                                 mux_case_3211484_reload|        scalar|
-|mux_case_0212491_reload  |   in|   32|     ap_none|                                                 mux_case_0212491_reload|        scalar|
-|mux_case_1213496_reload  |   in|   32|     ap_none|                                                 mux_case_1213496_reload|        scalar|
-|mux_case_2214503_reload  |   in|   32|     ap_none|                                                 mux_case_2214503_reload|        scalar|
-|mux_case_3215510_reload  |   in|   32|     ap_none|                                                 mux_case_3215510_reload|        scalar|
-+-------------------------+-----+-----+------------+------------------------------------------------------------------------+--------------+
++---------------------------+-----+-----+------------+------------------------------------------------------------------------+--------------+
+|         RTL Ports         | Dir | Bits|  Protocol  |                              Source Object                             |    C Type    |
++---------------------------+-----+-----+------------+------------------------------------------------------------------------+--------------+
+|ap_clk                     |   in|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|ap_rst                     |   in|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|ap_start                   |   in|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|ap_done                    |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|ap_idle                    |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|ap_ready                   |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1987_p_din0         |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1987_p_din1         |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1987_p_opcode       |  out|    2|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1987_p_dout0        |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1987_p_ce           |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1991_p_din0         |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1991_p_din1         |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1991_p_opcode       |  out|    2|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1991_p_dout0        |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1991_p_ce           |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1995_p_din0         |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1995_p_din1         |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1995_p_opcode       |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1995_p_dout0        |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1995_p_ce           |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1999_p_din0         |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1999_p_din1         |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1999_p_opcode       |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1999_p_dout0        |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|grp_fu_1999_p_ce           |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_update_variance_row_update_variance_col|  return value|
+|R_re_i                     |   in|   32|     ap_ovld|                                                                    R_re|       pointer|
+|R_re_o                     |  out|   32|     ap_ovld|                                                                    R_re|       pointer|
+|R_re_o_ap_vld              |  out|    1|     ap_ovld|                                                                    R_re|       pointer|
+|R_im_i                     |   in|   32|     ap_ovld|                                                                    R_im|       pointer|
+|R_im_o                     |  out|   32|     ap_ovld|                                                                    R_im|       pointer|
+|R_im_o_ap_vld              |  out|    1|     ap_ovld|                                                                    R_im|       pointer|
+|mux_case_0352_i_reload     |   in|   32|     ap_none|                                                  mux_case_0352_i_reload|        scalar|
+|mux_case_1356_i_reload     |   in|   32|     ap_none|                                                  mux_case_1356_i_reload|        scalar|
+|mux_case_2362_i_reload     |   in|   32|     ap_none|                                                  mux_case_2362_i_reload|        scalar|
+|mux_case_3368_i_reload     |   in|   32|     ap_none|                                                  mux_case_3368_i_reload|        scalar|
+|mux_case_0172374_i_reload  |   in|   32|     ap_none|                                               mux_case_0172374_i_reload|        scalar|
+|mux_case_1173378_i_reload  |   in|   32|     ap_none|                                               mux_case_1173378_i_reload|        scalar|
+|mux_case_2174384_i_reload  |   in|   32|     ap_none|                                               mux_case_2174384_i_reload|        scalar|
+|mux_case_3175390_i_reload  |   in|   32|     ap_none|                                               mux_case_3175390_i_reload|        scalar|
+|mux_case_0176396_i         |   in|   32|     ap_none|                                                      mux_case_0176396_i|        scalar|
+|mux_case_1177400_i         |   in|   32|     ap_none|                                                      mux_case_1177400_i|        scalar|
+|mux_case_2178406_i         |   in|   32|     ap_none|                                                      mux_case_2178406_i|        scalar|
+|mux_case_3179412_i         |   in|   32|     ap_none|                                                      mux_case_3179412_i|        scalar|
+|mux_case_0180418_i         |   in|   32|     ap_none|                                                      mux_case_0180418_i|        scalar|
+|mux_case_1181422_i         |   in|   32|     ap_none|                                                      mux_case_1181422_i|        scalar|
+|mux_case_2182428_i         |   in|   32|     ap_none|                                                      mux_case_2182428_i|        scalar|
+|mux_case_3183434_i         |   in|   32|     ap_none|                                                      mux_case_3183434_i|        scalar|
+|R_im_15_i                  |   in|   32|     ap_ovld|                                                                 R_im_15|       pointer|
+|R_im_15_o                  |  out|   32|     ap_ovld|                                                                 R_im_15|       pointer|
+|R_im_15_o_ap_vld           |  out|    1|     ap_ovld|                                                                 R_im_15|       pointer|
+|R_im_14_i                  |   in|   32|     ap_ovld|                                                                 R_im_14|       pointer|
+|R_im_14_o                  |  out|   32|     ap_ovld|                                                                 R_im_14|       pointer|
+|R_im_14_o_ap_vld           |  out|    1|     ap_ovld|                                                                 R_im_14|       pointer|
+|R_im_13_i                  |   in|   32|     ap_ovld|                                                                 R_im_13|       pointer|
+|R_im_13_o                  |  out|   32|     ap_ovld|                                                                 R_im_13|       pointer|
+|R_im_13_o_ap_vld           |  out|    1|     ap_ovld|                                                                 R_im_13|       pointer|
+|R_im_12_i                  |   in|   32|     ap_ovld|                                                                 R_im_12|       pointer|
+|R_im_12_o                  |  out|   32|     ap_ovld|                                                                 R_im_12|       pointer|
+|R_im_12_o_ap_vld           |  out|    1|     ap_ovld|                                                                 R_im_12|       pointer|
+|R_im_11_i                  |   in|   32|     ap_ovld|                                                                 R_im_11|       pointer|
+|R_im_11_o                  |  out|   32|     ap_ovld|                                                                 R_im_11|       pointer|
+|R_im_11_o_ap_vld           |  out|    1|     ap_ovld|                                                                 R_im_11|       pointer|
+|R_im_10_i                  |   in|   32|     ap_ovld|                                                                 R_im_10|       pointer|
+|R_im_10_o                  |  out|   32|     ap_ovld|                                                                 R_im_10|       pointer|
+|R_im_10_o_ap_vld           |  out|    1|     ap_ovld|                                                                 R_im_10|       pointer|
+|R_im_9_i                   |   in|   32|     ap_ovld|                                                                  R_im_9|       pointer|
+|R_im_9_o                   |  out|   32|     ap_ovld|                                                                  R_im_9|       pointer|
+|R_im_9_o_ap_vld            |  out|    1|     ap_ovld|                                                                  R_im_9|       pointer|
+|R_im_8_i                   |   in|   32|     ap_ovld|                                                                  R_im_8|       pointer|
+|R_im_8_o                   |  out|   32|     ap_ovld|                                                                  R_im_8|       pointer|
+|R_im_8_o_ap_vld            |  out|    1|     ap_ovld|                                                                  R_im_8|       pointer|
+|R_im_7_i                   |   in|   32|     ap_ovld|                                                                  R_im_7|       pointer|
+|R_im_7_o                   |  out|   32|     ap_ovld|                                                                  R_im_7|       pointer|
+|R_im_7_o_ap_vld            |  out|    1|     ap_ovld|                                                                  R_im_7|       pointer|
+|R_im_6_i                   |   in|   32|     ap_ovld|                                                                  R_im_6|       pointer|
+|R_im_6_o                   |  out|   32|     ap_ovld|                                                                  R_im_6|       pointer|
+|R_im_6_o_ap_vld            |  out|    1|     ap_ovld|                                                                  R_im_6|       pointer|
+|R_im_5_i                   |   in|   32|     ap_ovld|                                                                  R_im_5|       pointer|
+|R_im_5_o                   |  out|   32|     ap_ovld|                                                                  R_im_5|       pointer|
+|R_im_5_o_ap_vld            |  out|    1|     ap_ovld|                                                                  R_im_5|       pointer|
+|R_im_4_i                   |   in|   32|     ap_ovld|                                                                  R_im_4|       pointer|
+|R_im_4_o                   |  out|   32|     ap_ovld|                                                                  R_im_4|       pointer|
+|R_im_4_o_ap_vld            |  out|    1|     ap_ovld|                                                                  R_im_4|       pointer|
+|R_im_3_i                   |   in|   32|     ap_ovld|                                                                  R_im_3|       pointer|
+|R_im_3_o                   |  out|   32|     ap_ovld|                                                                  R_im_3|       pointer|
+|R_im_3_o_ap_vld            |  out|    1|     ap_ovld|                                                                  R_im_3|       pointer|
+|R_im_2_i                   |   in|   32|     ap_ovld|                                                                  R_im_2|       pointer|
+|R_im_2_o                   |  out|   32|     ap_ovld|                                                                  R_im_2|       pointer|
+|R_im_2_o_ap_vld            |  out|    1|     ap_ovld|                                                                  R_im_2|       pointer|
+|R_im_1_i                   |   in|   32|     ap_ovld|                                                                  R_im_1|       pointer|
+|R_im_1_o                   |  out|   32|     ap_ovld|                                                                  R_im_1|       pointer|
+|R_im_1_o_ap_vld            |  out|    1|     ap_ovld|                                                                  R_im_1|       pointer|
+|R_re_15_i                  |   in|   32|     ap_ovld|                                                                 R_re_15|       pointer|
+|R_re_15_o                  |  out|   32|     ap_ovld|                                                                 R_re_15|       pointer|
+|R_re_15_o_ap_vld           |  out|    1|     ap_ovld|                                                                 R_re_15|       pointer|
+|R_re_14_i                  |   in|   32|     ap_ovld|                                                                 R_re_14|       pointer|
+|R_re_14_o                  |  out|   32|     ap_ovld|                                                                 R_re_14|       pointer|
+|R_re_14_o_ap_vld           |  out|    1|     ap_ovld|                                                                 R_re_14|       pointer|
+|R_re_13_i                  |   in|   32|     ap_ovld|                                                                 R_re_13|       pointer|
+|R_re_13_o                  |  out|   32|     ap_ovld|                                                                 R_re_13|       pointer|
+|R_re_13_o_ap_vld           |  out|    1|     ap_ovld|                                                                 R_re_13|       pointer|
+|R_re_12_i                  |   in|   32|     ap_ovld|                                                                 R_re_12|       pointer|
+|R_re_12_o                  |  out|   32|     ap_ovld|                                                                 R_re_12|       pointer|
+|R_re_12_o_ap_vld           |  out|    1|     ap_ovld|                                                                 R_re_12|       pointer|
+|R_re_11_i                  |   in|   32|     ap_ovld|                                                                 R_re_11|       pointer|
+|R_re_11_o                  |  out|   32|     ap_ovld|                                                                 R_re_11|       pointer|
+|R_re_11_o_ap_vld           |  out|    1|     ap_ovld|                                                                 R_re_11|       pointer|
+|R_re_10_i                  |   in|   32|     ap_ovld|                                                                 R_re_10|       pointer|
+|R_re_10_o                  |  out|   32|     ap_ovld|                                                                 R_re_10|       pointer|
+|R_re_10_o_ap_vld           |  out|    1|     ap_ovld|                                                                 R_re_10|       pointer|
+|R_re_9_i                   |   in|   32|     ap_ovld|                                                                  R_re_9|       pointer|
+|R_re_9_o                   |  out|   32|     ap_ovld|                                                                  R_re_9|       pointer|
+|R_re_9_o_ap_vld            |  out|    1|     ap_ovld|                                                                  R_re_9|       pointer|
+|R_re_8_i                   |   in|   32|     ap_ovld|                                                                  R_re_8|       pointer|
+|R_re_8_o                   |  out|   32|     ap_ovld|                                                                  R_re_8|       pointer|
+|R_re_8_o_ap_vld            |  out|    1|     ap_ovld|                                                                  R_re_8|       pointer|
+|R_re_7_i                   |   in|   32|     ap_ovld|                                                                  R_re_7|       pointer|
+|R_re_7_o                   |  out|   32|     ap_ovld|                                                                  R_re_7|       pointer|
+|R_re_7_o_ap_vld            |  out|    1|     ap_ovld|                                                                  R_re_7|       pointer|
+|R_re_6_i                   |   in|   32|     ap_ovld|                                                                  R_re_6|       pointer|
+|R_re_6_o                   |  out|   32|     ap_ovld|                                                                  R_re_6|       pointer|
+|R_re_6_o_ap_vld            |  out|    1|     ap_ovld|                                                                  R_re_6|       pointer|
+|R_re_5_i                   |   in|   32|     ap_ovld|                                                                  R_re_5|       pointer|
+|R_re_5_o                   |  out|   32|     ap_ovld|                                                                  R_re_5|       pointer|
+|R_re_5_o_ap_vld            |  out|    1|     ap_ovld|                                                                  R_re_5|       pointer|
+|R_re_4_i                   |   in|   32|     ap_ovld|                                                                  R_re_4|       pointer|
+|R_re_4_o                   |  out|   32|     ap_ovld|                                                                  R_re_4|       pointer|
+|R_re_4_o_ap_vld            |  out|    1|     ap_ovld|                                                                  R_re_4|       pointer|
+|R_re_3_i                   |   in|   32|     ap_ovld|                                                                  R_re_3|       pointer|
+|R_re_3_o                   |  out|   32|     ap_ovld|                                                                  R_re_3|       pointer|
+|R_re_3_o_ap_vld            |  out|    1|     ap_ovld|                                                                  R_re_3|       pointer|
+|R_re_2_i                   |   in|   32|     ap_ovld|                                                                  R_re_2|       pointer|
+|R_re_2_o                   |  out|   32|     ap_ovld|                                                                  R_re_2|       pointer|
+|R_re_2_o_ap_vld            |  out|    1|     ap_ovld|                                                                  R_re_2|       pointer|
+|R_re_1_i                   |   in|   32|     ap_ovld|                                                                  R_re_1|       pointer|
+|R_re_1_o                   |  out|   32|     ap_ovld|                                                                  R_re_1|       pointer|
+|R_re_1_o_ap_vld            |  out|    1|     ap_ovld|                                                                  R_re_1|       pointer|
+|mux_case_0208465_i_reload  |   in|   32|     ap_none|                                               mux_case_0208465_i_reload|        scalar|
+|mux_case_1209470_i_reload  |   in|   32|     ap_none|                                               mux_case_1209470_i_reload|        scalar|
+|mux_case_2210477_i_reload  |   in|   32|     ap_none|                                               mux_case_2210477_i_reload|        scalar|
+|mux_case_3211484_i_reload  |   in|   32|     ap_none|                                               mux_case_3211484_i_reload|        scalar|
+|mux_case_0212491_i_reload  |   in|   32|     ap_none|                                               mux_case_0212491_i_reload|        scalar|
+|mux_case_1213496_i_reload  |   in|   32|     ap_none|                                               mux_case_1213496_i_reload|        scalar|
+|mux_case_2214503_i_reload  |   in|   32|     ap_none|                                               mux_case_2214503_i_reload|        scalar|
+|mux_case_3215510_i_reload  |   in|   32|     ap_none|                                               mux_case_3215510_i_reload|        scalar|
++---------------------------+-----+-----+------------+------------------------------------------------------------------------+--------------+
 

@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'welford_covariance_4_Pipeline_read_data_vector'" level="0">
-<item name = "Date">Thu Jul 10 09:53:19 2025
+<item name = "Date">Thu Jul 10 10:29:37 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -89,14 +89,14 @@
 <column name="ap_done_int">9, 2, 1, 2</column>
 <column name="ap_enable_reg_pp0_iter1">9, 2, 1, 2</column>
 <column name="ap_sig_allocacmp_n_2">9, 2, 3, 6</column>
-<column name="mux_case_0172374_fu_100">9, 2, 32, 64</column>
-<column name="mux_case_0352_fu_84">9, 2, 32, 64</column>
-<column name="mux_case_1173378_fu_104">9, 2, 32, 64</column>
-<column name="mux_case_1356_fu_88">9, 2, 32, 64</column>
-<column name="mux_case_2174384_fu_108">9, 2, 32, 64</column>
-<column name="mux_case_2362_fu_92">9, 2, 32, 64</column>
-<column name="mux_case_3175390_fu_112">9, 2, 32, 64</column>
-<column name="mux_case_3368_fu_96">9, 2, 32, 64</column>
+<column name="mux_case_0172374_i_fu_100">9, 2, 32, 64</column>
+<column name="mux_case_0352_i_fu_84">9, 2, 32, 64</column>
+<column name="mux_case_1173378_i_fu_104">9, 2, 32, 64</column>
+<column name="mux_case_1356_i_fu_88">9, 2, 32, 64</column>
+<column name="mux_case_2174384_i_fu_108">9, 2, 32, 64</column>
+<column name="mux_case_2362_i_fu_92">9, 2, 32, 64</column>
+<column name="mux_case_3175390_i_fu_112">9, 2, 32, 64</column>
+<column name="mux_case_3368_i_fu_96">9, 2, 32, 64</column>
 <column name="n_fu_80">9, 2, 3, 6</column>
 <column name="vectorXStrm_blk_n">9, 2, 1, 2</column>
 </table>
@@ -106,14 +106,14 @@
 <column name="ap_CS_fsm">1, 0, 1, 0</column>
 <column name="ap_done_reg">1, 0, 1, 0</column>
 <column name="ap_enable_reg_pp0_iter1">1, 0, 1, 0</column>
-<column name="mux_case_0172374_fu_100">32, 0, 32, 0</column>
-<column name="mux_case_0352_fu_84">32, 0, 32, 0</column>
-<column name="mux_case_1173378_fu_104">32, 0, 32, 0</column>
-<column name="mux_case_1356_fu_88">32, 0, 32, 0</column>
-<column name="mux_case_2174384_fu_108">32, 0, 32, 0</column>
-<column name="mux_case_2362_fu_92">32, 0, 32, 0</column>
-<column name="mux_case_3175390_fu_112">32, 0, 32, 0</column>
-<column name="mux_case_3368_fu_96">32, 0, 32, 0</column>
+<column name="mux_case_0172374_i_fu_100">32, 0, 32, 0</column>
+<column name="mux_case_0352_i_fu_84">32, 0, 32, 0</column>
+<column name="mux_case_1173378_i_fu_104">32, 0, 32, 0</column>
+<column name="mux_case_1356_i_fu_88">32, 0, 32, 0</column>
+<column name="mux_case_2174384_i_fu_108">32, 0, 32, 0</column>
+<column name="mux_case_2362_i_fu_92">32, 0, 32, 0</column>
+<column name="mux_case_3175390_i_fu_112">32, 0, 32, 0</column>
+<column name="mux_case_3368_i_fu_96">32, 0, 32, 0</column>
 <column name="n_fu_80">3, 0, 3, 0</column>
 <column name="trunc_ln19_reg_455">2, 0, 2, 0</column>
 </table>
@@ -134,30 +134,30 @@
 <column name="vectorXStrm_dout">in, 64, ap_fifo, vectorXStrm, pointer</column>
 <column name="vectorXStrm_empty_n">in, 1, ap_fifo, vectorXStrm, pointer</column>
 <column name="vectorXStrm_read">out, 1, ap_fifo, vectorXStrm, pointer</column>
-<column name="mux_case_3175392">in, 32, ap_none, mux_case_3175392, scalar</column>
-<column name="mux_case_2174386">in, 32, ap_none, mux_case_2174386, scalar</column>
-<column name="mux_case_1173380">in, 32, ap_none, mux_case_1173380, scalar</column>
-<column name="mux_case_0172376">in, 32, ap_none, mux_case_0172376, scalar</column>
-<column name="mux_case_3370">in, 32, ap_none, mux_case_3370, scalar</column>
-<column name="mux_case_2364">in, 32, ap_none, mux_case_2364, scalar</column>
-<column name="mux_case_1358">in, 32, ap_none, mux_case_1358, scalar</column>
-<column name="mux_case_0354">in, 32, ap_none, mux_case_0354, scalar</column>
-<column name="mux_case_3175390_out">out, 32, ap_vld, mux_case_3175390_out, pointer</column>
-<column name="mux_case_3175390_out_ap_vld">out, 1, ap_vld, mux_case_3175390_out, pointer</column>
-<column name="mux_case_2174384_out">out, 32, ap_vld, mux_case_2174384_out, pointer</column>
-<column name="mux_case_2174384_out_ap_vld">out, 1, ap_vld, mux_case_2174384_out, pointer</column>
-<column name="mux_case_1173378_out">out, 32, ap_vld, mux_case_1173378_out, pointer</column>
-<column name="mux_case_1173378_out_ap_vld">out, 1, ap_vld, mux_case_1173378_out, pointer</column>
-<column name="mux_case_0172374_out">out, 32, ap_vld, mux_case_0172374_out, pointer</column>
-<column name="mux_case_0172374_out_ap_vld">out, 1, ap_vld, mux_case_0172374_out, pointer</column>
-<column name="mux_case_3368_out">out, 32, ap_vld, mux_case_3368_out, pointer</column>
-<column name="mux_case_3368_out_ap_vld">out, 1, ap_vld, mux_case_3368_out, pointer</column>
-<column name="mux_case_2362_out">out, 32, ap_vld, mux_case_2362_out, pointer</column>
-<column name="mux_case_2362_out_ap_vld">out, 1, ap_vld, mux_case_2362_out, pointer</column>
-<column name="mux_case_1356_out">out, 32, ap_vld, mux_case_1356_out, pointer</column>
-<column name="mux_case_1356_out_ap_vld">out, 1, ap_vld, mux_case_1356_out, pointer</column>
-<column name="mux_case_0352_out">out, 32, ap_vld, mux_case_0352_out, pointer</column>
-<column name="mux_case_0352_out_ap_vld">out, 1, ap_vld, mux_case_0352_out, pointer</column>
+<column name="mux_case_3175392_i">in, 32, ap_none, mux_case_3175392_i, scalar</column>
+<column name="mux_case_2174386_i">in, 32, ap_none, mux_case_2174386_i, scalar</column>
+<column name="mux_case_1173380_i">in, 32, ap_none, mux_case_1173380_i, scalar</column>
+<column name="mux_case_0172376_i">in, 32, ap_none, mux_case_0172376_i, scalar</column>
+<column name="mux_case_3370_i">in, 32, ap_none, mux_case_3370_i, scalar</column>
+<column name="mux_case_2364_i">in, 32, ap_none, mux_case_2364_i, scalar</column>
+<column name="mux_case_1358_i">in, 32, ap_none, mux_case_1358_i, scalar</column>
+<column name="mux_case_0354_i">in, 32, ap_none, mux_case_0354_i, scalar</column>
+<column name="mux_case_3175390_i_out">out, 32, ap_vld, mux_case_3175390_i_out, pointer</column>
+<column name="mux_case_3175390_i_out_ap_vld">out, 1, ap_vld, mux_case_3175390_i_out, pointer</column>
+<column name="mux_case_2174384_i_out">out, 32, ap_vld, mux_case_2174384_i_out, pointer</column>
+<column name="mux_case_2174384_i_out_ap_vld">out, 1, ap_vld, mux_case_2174384_i_out, pointer</column>
+<column name="mux_case_1173378_i_out">out, 32, ap_vld, mux_case_1173378_i_out, pointer</column>
+<column name="mux_case_1173378_i_out_ap_vld">out, 1, ap_vld, mux_case_1173378_i_out, pointer</column>
+<column name="mux_case_0172374_i_out">out, 32, ap_vld, mux_case_0172374_i_out, pointer</column>
+<column name="mux_case_0172374_i_out_ap_vld">out, 1, ap_vld, mux_case_0172374_i_out, pointer</column>
+<column name="mux_case_3368_i_out">out, 32, ap_vld, mux_case_3368_i_out, pointer</column>
+<column name="mux_case_3368_i_out_ap_vld">out, 1, ap_vld, mux_case_3368_i_out, pointer</column>
+<column name="mux_case_2362_i_out">out, 32, ap_vld, mux_case_2362_i_out, pointer</column>
+<column name="mux_case_2362_i_out_ap_vld">out, 1, ap_vld, mux_case_2362_i_out, pointer</column>
+<column name="mux_case_1356_i_out">out, 32, ap_vld, mux_case_1356_i_out, pointer</column>
+<column name="mux_case_1356_i_out_ap_vld">out, 1, ap_vld, mux_case_1356_i_out, pointer</column>
+<column name="mux_case_0352_i_out">out, 32, ap_vld, mux_case_0352_i_out, pointer</column>
+<column name="mux_case_0352_i_out_ap_vld">out, 1, ap_vld, mux_case_0352_i_out, pointer</column>
 </table>
 </item>
 </section>

@@ -7153,7 +7153,7 @@
 					<Obj>
 						<type>0</type>
 						<id>130</id>
-						<name>tmp_18</name>
+						<name>tmp_25</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>42</lineNumber>
@@ -7437,7 +7437,7 @@
 					<Obj>
 						<type>0</type>
 						<id>134</id>
-						<name>tmp_20</name>
+						<name>tmp_27</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>42</lineNumber>
@@ -8716,7 +8716,7 @@
 					<Obj>
 						<type>0</type>
 						<id>152</id>
-						<name>tmp_21</name>
+						<name>tmp_28</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>44</lineNumber>
@@ -10199,7 +10199,7 @@
 					<Obj>
 						<type>0</type>
 						<id>173</id>
-						<name>tmp_22</name>
+						<name>tmp_29</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>44</lineNumber>
@@ -11369,7 +11369,7 @@
 					<Obj>
 						<type>0</type>
 						<id>190</id>
-						<name>tmp_23</name>
+						<name>tmp_30</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>519</lineNumber>
@@ -11428,7 +11428,7 @@
 					<Obj>
 						<type>0</type>
 						<id>191</id>
-						<name>tmp_24</name>
+						<name>tmp_31</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>522</lineNumber>
@@ -17293,7 +17293,7 @@
 					<Obj>
 						<type>0</type>
 						<id>292</id>
-						<name>tmp_77</name>
+						<name>tmp_70</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>656</lineNumber>
@@ -34405,7 +34405,7 @@
 			</second>
 		</item>
 		<item>
-			<first>tmp_18_fu_573</first>
+			<first>tmp_25_fu_573</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -34413,7 +34413,7 @@
 			</second>
 		</item>
 		<item>
-			<first>tmp_20_fu_597</first>
+			<first>tmp_27_fu_597</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -34421,7 +34421,7 @@
 			</second>
 		</item>
 		<item>
-			<first>tmp_21_fu_692</first>
+			<first>tmp_28_fu_692</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -34429,7 +34429,7 @@
 			</second>
 		</item>
 		<item>
-			<first>tmp_22_fu_799</first>
+			<first>tmp_29_fu_799</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -34437,7 +34437,7 @@
 			</second>
 		</item>
 		<item>
-			<first>tmp_23_fu_854</first>
+			<first>tmp_30_fu_854</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -34445,7 +34445,7 @@
 			</second>
 		</item>
 		<item>
-			<first>tmp_24_fu_864</first>
+			<first>tmp_31_fu_864</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -34469,7 +34469,7 @@
 			</second>
 		</item>
 		<item>
-			<first>tmp_77_fu_2058</first>
+			<first>tmp_70_fu_2058</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>

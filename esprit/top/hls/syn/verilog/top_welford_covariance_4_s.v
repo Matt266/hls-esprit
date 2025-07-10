@@ -17,6 +17,7 @@ module top_welford_covariance_4_s (
         ap_ready,
         start_out,
         start_write,
+        p_read,
         vectorXStrm_dout,
         vectorXStrm_empty_n,
         vectorXStrm_read,
@@ -24,17 +25,23 @@ module top_welford_covariance_4_s (
         matrixCovarianceStrm_num_data_valid,
         matrixCovarianceStrm_fifo_cap,
         matrixCovarianceStrm_full_n,
-        matrixCovarianceStrm_write
+        matrixCovarianceStrm_write,
+        args_num_snapshots_c_din,
+        args_num_snapshots_c_num_data_valid,
+        args_num_snapshots_c_fifo_cap,
+        args_num_snapshots_c_full_n,
+        args_num_snapshots_c_write
 );
 
-parameter    ap_ST_fsm_state1 = 8'd1;
-parameter    ap_ST_fsm_state2 = 8'd2;
-parameter    ap_ST_fsm_state3 = 8'd4;
-parameter    ap_ST_fsm_state4 = 8'd8;
-parameter    ap_ST_fsm_state5 = 8'd16;
-parameter    ap_ST_fsm_state6 = 8'd32;
-parameter    ap_ST_fsm_state7 = 8'd64;
-parameter    ap_ST_fsm_state8 = 8'd128;
+parameter    ap_ST_fsm_state1 = 9'd1;
+parameter    ap_ST_fsm_state2 = 9'd2;
+parameter    ap_ST_fsm_state3 = 9'd4;
+parameter    ap_ST_fsm_state4 = 9'd8;
+parameter    ap_ST_fsm_state5 = 9'd16;
+parameter    ap_ST_fsm_state6 = 9'd32;
+parameter    ap_ST_fsm_state7 = 9'd64;
+parameter    ap_ST_fsm_state8 = 9'd128;
+parameter    ap_ST_fsm_state9 = 9'd256;
 
 input   ap_clk;
 input   ap_rst;
@@ -46,6 +53,7 @@ output   ap_idle;
 output   ap_ready;
 output   start_out;
 output   start_write;
+input  [31:0] p_read;
 input  [63:0] vectorXStrm_dout;
 input   vectorXStrm_empty_n;
 output   vectorXStrm_read;
@@ -54,6 +62,11 @@ input  [4:0] matrixCovarianceStrm_num_data_valid;
 input  [4:0] matrixCovarianceStrm_fifo_cap;
 input   matrixCovarianceStrm_full_n;
 output   matrixCovarianceStrm_write;
+output  [31:0] args_num_snapshots_c_din;
+input  [2:0] args_num_snapshots_c_num_data_valid;
+input  [2:0] args_num_snapshots_c_fifo_cap;
+input   args_num_snapshots_c_full_n;
+output   args_num_snapshots_c_write;
 
 reg ap_done;
 reg ap_idle;
@@ -64,300 +77,305 @@ reg matrixCovarianceStrm_write;
 reg    real_start;
 reg    start_once_reg;
 reg    ap_done_reg;
-(* fsm_encoding = "none" *) reg   [7:0] ap_CS_fsm;
+(* fsm_encoding = "none" *) reg   [8:0] ap_CS_fsm;
 wire    ap_CS_fsm_state1;
 reg    internal_ap_ready;
-wire   [8:0] m_1_fu_813_p2;
-reg   [8:0] m_1_reg_1702;
-wire    ap_CS_fsm_state2;
-wire    ap_CS_fsm_state3;
-wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_ap_done;
-reg   [31:0] mux_case_0176396_load_reg_1896;
+reg    args_num_snapshots_c_blk_n;
+wire   [31:0] grp_fu_542_p1;
+reg   [31:0] reg_547;
 wire    ap_CS_fsm_state4;
-reg   [31:0] mux_case_1177400_load_reg_1901;
-reg   [31:0] mux_case_2178406_load_reg_1906;
-reg   [31:0] mux_case_3179412_load_reg_1911;
-reg   [31:0] mux_case_0180418_load_reg_1916;
-reg   [31:0] mux_case_1181422_load_reg_1921;
-reg   [31:0] mux_case_2182428_load_reg_1926;
-reg   [31:0] mux_case_3183434_load_reg_1931;
-wire   [31:0] grp_fu_515_p1;
-reg   [31:0] conv_reg_1984;
-wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_ap_start;
-wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_ap_idle;
-wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_ap_ready;
-wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_vectorXStrm_read;
-wire   [31:0] grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_3175390_out;
-wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_3175390_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_2174384_out;
-wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_2174384_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_1173378_out;
-wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_1173378_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_0172374_out;
-wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_0172374_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_3368_out;
-wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_3368_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_2362_out;
-wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_2362_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_1356_out;
-wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_1356_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_0352_out;
-wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_0352_out_ap_vld;
-wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_start;
-wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_done;
-wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_idle;
-wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_ready;
-wire   [63:0] grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_matrixCovarianceStrm_din;
-wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_matrixCovarianceStrm_write;
-wire   [31:0] grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_grp_fu_2029_p_din0;
-wire   [31:0] grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_grp_fu_2029_p_din1;
-wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_grp_fu_2029_p_ce;
-wire   [31:0] grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_grp_fu_2033_p_din0;
-wire   [31:0] grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_grp_fu_2033_p_din1;
-wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_grp_fu_2033_p_ce;
-wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_ap_start;
-wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_ap_done;
-wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_ap_idle;
-wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_ap_ready;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_3215510_out;
-wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_3215510_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_2214503_out;
-wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_2214503_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_1213496_out;
-wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_1213496_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_0212491_out;
-wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_0212491_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_3211484_out;
-wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_3211484_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_2210477_out;
-wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_2210477_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_1209470_out;
-wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_1209470_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_0208465_out;
-wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_0208465_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2013_p_din0;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2013_p_din1;
-wire   [1:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2013_p_opcode;
-wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2013_p_ce;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2017_p_din0;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2017_p_din1;
-wire   [1:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2017_p_opcode;
-wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2017_p_ce;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2021_p_din0;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2021_p_din1;
-wire   [0:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2021_p_opcode;
-wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2021_p_ce;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2025_p_din0;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2025_p_din1;
-wire   [0:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2025_p_opcode;
-wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2025_p_ce;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2029_p_din0;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2029_p_din1;
-wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2029_p_ce;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2033_p_din0;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2033_p_din1;
-wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2033_p_ce;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_ap_start;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_ap_done;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_ap_idle;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_ap_ready;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_15_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_15_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_14_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_14_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_13_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_13_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_12_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_12_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_11_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_11_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_10_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_10_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_9_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_9_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_8_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_8_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_7_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_7_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_6_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_6_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_5_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_5_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_4_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_4_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_3_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_3_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_2_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_2_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_1_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_1_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_15_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_15_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_14_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_14_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_13_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_13_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_12_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_12_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_11_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_11_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_10_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_10_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_9_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_9_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_8_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_8_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_7_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_7_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_6_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_6_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_5_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_5_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_4_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_4_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_3_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_3_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_2_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_2_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_1_o;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_1_o_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2013_p_din0;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2013_p_din1;
-wire   [1:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2013_p_opcode;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2013_p_ce;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2017_p_din0;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2017_p_din1;
-wire   [1:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2017_p_opcode;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2017_p_ce;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2021_p_din0;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2021_p_din1;
-wire   [0:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2021_p_opcode;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2021_p_ce;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2025_p_din0;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2025_p_din1;
-wire   [0:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2025_p_opcode;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2025_p_ce;
-wire    grp_welford_covariance_4_Pipeline_update_mean_fu_495_ap_start;
-wire    grp_welford_covariance_4_Pipeline_update_mean_fu_495_ap_done;
-wire    grp_welford_covariance_4_Pipeline_update_mean_fu_495_ap_idle;
-wire    grp_welford_covariance_4_Pipeline_update_mean_fu_495_ap_ready;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_3183435_out;
-wire    grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_3183435_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_2182429_out;
-wire    grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_2182429_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_1181423_out;
-wire    grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_1181423_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_0180419_out;
-wire    grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_0180419_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_3179413_out;
-wire    grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_3179413_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_2178407_out;
-wire    grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_2178407_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_1177401_out;
-wire    grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_1177401_out_ap_vld;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_0176397_out;
-wire    grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_0176397_out_ap_vld;
-reg    grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_ap_start_reg;
-wire   [0:0] icmp_ln18_fu_807_p2;
-reg    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_start_reg;
 wire    ap_CS_fsm_state8;
-reg    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_ap_start_reg;
-wire    ap_CS_fsm_state5;
-reg    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_ap_start_reg;
-wire    ap_CS_fsm_state6;
-reg   [31:0] R_re_fu_210;
-wire    ap_CS_fsm_state7;
-reg   [31:0] R_im_fu_274;
-reg   [31:0] R_im_15_fu_334;
-reg   [31:0] R_im_14_fu_330;
-reg   [31:0] R_im_13_fu_326;
-reg   [31:0] R_im_12_fu_322;
-reg   [31:0] R_im_11_fu_318;
-reg   [31:0] R_im_10_fu_314;
-reg   [31:0] R_im_9_fu_310;
-reg   [31:0] R_im_8_fu_306;
-reg   [31:0] R_im_7_fu_302;
-reg   [31:0] R_im_6_fu_298;
-reg   [31:0] R_im_5_fu_294;
-reg   [31:0] R_im_4_fu_290;
-reg   [31:0] R_im_3_fu_286;
-reg   [31:0] R_im_2_fu_282;
-reg   [31:0] R_im_1_fu_278;
-reg   [31:0] R_re_15_fu_270;
-reg   [31:0] R_re_14_fu_266;
-reg   [31:0] R_re_13_fu_262;
-reg   [31:0] R_re_12_fu_258;
-reg   [31:0] R_re_11_fu_254;
-reg   [31:0] R_re_10_fu_250;
-reg   [31:0] R_re_9_fu_246;
-reg   [31:0] R_re_8_fu_242;
-reg   [31:0] R_re_7_fu_238;
-reg   [31:0] R_re_6_fu_234;
-reg   [31:0] R_re_5_fu_230;
-reg   [31:0] R_re_4_fu_226;
-reg   [31:0] R_re_3_fu_222;
-reg   [31:0] R_re_2_fu_218;
-reg   [31:0] R_re_1_fu_214;
-reg    grp_welford_covariance_4_Pipeline_update_mean_fu_495_ap_start_reg;
-reg   [31:0] mux_case_3183434_fu_110;
-reg   [31:0] mux_case_2182428_fu_106;
-reg   [31:0] mux_case_1181422_fu_102;
-reg   [31:0] mux_case_0180418_fu_98;
-reg   [31:0] mux_case_3179412_fu_94;
-reg   [31:0] mux_case_2178406_fu_90;
-reg   [31:0] mux_case_1177400_fu_86;
-reg   [31:0] mux_case_0176396_fu_82;
-reg   [8:0] m_fu_46;
 reg    ap_block_state1;
-reg   [31:0] mux_case_0354_fu_50;
-reg   [31:0] mux_case_1358_fu_54;
-reg   [31:0] mux_case_2364_fu_58;
-reg   [31:0] mux_case_3370_fu_62;
-reg   [31:0] mux_case_0172376_fu_66;
-reg   [31:0] mux_case_1173380_fu_70;
-reg   [31:0] mux_case_2174386_fu_74;
-reg   [31:0] mux_case_3175392_fu_78;
-reg   [31:0] mux_case_0208467_fu_114;
-reg   [31:0] mux_case_1209472_fu_118;
-reg   [31:0] mux_case_2210479_fu_122;
-reg   [31:0] mux_case_3211486_fu_126;
-reg   [31:0] mux_case_0212493_fu_130;
-reg   [31:0] mux_case_1213498_fu_134;
-reg   [31:0] mux_case_2214505_fu_138;
-reg   [31:0] mux_case_3215512_fu_142;
-wire   [31:0] grp_fu_515_p0;
-reg    grp_fu_515_ce;
-wire   [31:0] grp_fu_2013_p2;
-reg   [31:0] grp_fu_2013_p0;
-reg   [31:0] grp_fu_2013_p1;
-reg    grp_fu_2013_ce;
-wire   [31:0] grp_fu_2017_p2;
-reg   [31:0] grp_fu_2017_p0;
-reg   [31:0] grp_fu_2017_p1;
-reg    grp_fu_2017_ce;
-wire   [31:0] grp_fu_2021_p2;
-reg   [31:0] grp_fu_2021_p0;
-reg   [31:0] grp_fu_2021_p1;
-reg   [1:0] grp_fu_2021_opcode;
-reg    grp_fu_2021_ce;
-wire   [31:0] grp_fu_2025_p2;
-reg   [31:0] grp_fu_2025_p0;
-reg   [31:0] grp_fu_2025_p1;
-reg   [1:0] grp_fu_2025_opcode;
-reg    grp_fu_2025_ce;
-wire   [31:0] grp_fu_2029_p2;
-reg   [31:0] grp_fu_2029_p0;
-reg   [31:0] grp_fu_2029_p1;
-reg    grp_fu_2029_ce;
-wire   [31:0] grp_fu_2033_p2;
-reg   [31:0] grp_fu_2033_p0;
-reg   [31:0] grp_fu_2033_p1;
-reg    grp_fu_2033_ce;
-reg   [7:0] ap_NS_fsm;
+wire   [30:0] m_1_fu_850_p2;
+reg   [30:0] m_1_reg_1745;
+wire    ap_CS_fsm_state2;
+wire   [31:0] m_1_cast_i_fu_893_p1;
+wire    ap_CS_fsm_state3;
+wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_done;
+reg   [31:0] mux_case_0176396_i_load_reg_1779;
+reg   [31:0] mux_case_1177400_i_load_reg_1784;
+reg   [31:0] mux_case_2178406_i_load_reg_1789;
+reg   [31:0] mux_case_3179412_i_load_reg_1794;
+reg   [31:0] mux_case_0180418_i_load_reg_1799;
+reg   [31:0] mux_case_1181422_i_load_reg_1804;
+reg   [31:0] mux_case_2182428_i_load_reg_1809;
+reg   [31:0] mux_case_3183434_i_load_reg_1814;
+wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_start;
+wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_idle;
+wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_ready;
+wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_vectorXStrm_read;
+wire   [31:0] grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_3175390_i_out;
+wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_3175390_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_2174384_i_out;
+wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_2174384_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_1173378_i_out;
+wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_1173378_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_0172374_i_out;
+wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_0172374_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_3368_i_out;
+wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_3368_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_2362_i_out;
+wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_2362_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_1356_i_out;
+wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_1356_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_0352_i_out;
+wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_0352_i_out_ap_vld;
+wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_start;
+wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_done;
+wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_idle;
+wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_ready;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_3215510_i_out;
+wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_3215510_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_2214503_i_out;
+wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_2214503_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1213496_i_out;
+wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1213496_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0212491_i_out;
+wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0212491_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_3211484_i_out;
+wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_3211484_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_2210477_i_out;
+wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_2210477_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1209470_i_out;
+wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1209470_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0208465_i_out;
+wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0208465_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_din0;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_din1;
+wire   [1:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_opcode;
+wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_ce;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_din0;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_din1;
+wire   [1:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_opcode;
+wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_ce;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_din0;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_din1;
+wire   [0:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_opcode;
+wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_ce;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_din0;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_din1;
+wire   [0:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_opcode;
+wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_ce;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2003_p_din0;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2003_p_din1;
+wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2003_p_ce;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2007_p_din0;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2007_p_din1;
+wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2007_p_ce;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_start;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_done;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_idle;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_ready;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_15_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_15_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_14_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_14_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_13_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_13_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_12_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_12_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_11_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_11_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_10_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_10_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_9_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_9_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_8_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_8_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_7_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_7_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_6_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_6_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_5_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_5_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_4_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_4_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_3_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_3_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_2_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_2_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_1_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_1_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_15_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_15_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_14_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_14_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_13_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_13_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_12_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_12_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_11_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_11_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_10_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_10_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_9_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_9_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_8_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_8_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_7_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_7_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_6_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_6_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_5_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_5_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_4_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_4_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_3_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_3_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_2_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_2_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_1_o;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_1_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_din0;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_din1;
+wire   [1:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_opcode;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_ce;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_din0;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_din1;
+wire   [1:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_opcode;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_ce;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_din0;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_din1;
+wire   [0:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_opcode;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_ce;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_din0;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_din1;
+wire   [0:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_opcode;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_ce;
+wire    grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_start;
+wire    grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_done;
+wire    grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_idle;
+wire    grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_ready;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_3183435_i_out;
+wire    grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_3183435_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_2182429_i_out;
+wire    grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_2182429_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_1181423_i_out;
+wire    grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_1181423_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_0180419_i_out;
+wire    grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_0180419_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_3179413_i_out;
+wire    grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_3179413_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_2178407_i_out;
+wire    grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_2178407_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_1177401_i_out;
+wire    grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_1177401_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_0176397_i_out;
+wire    grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_0176397_i_out_ap_vld;
+wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_start;
+wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_done;
+wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_idle;
+wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_ready;
+wire   [63:0] grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_matrixCovarianceStrm_din;
+wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_matrixCovarianceStrm_write;
+wire   [31:0] grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_din0;
+wire   [31:0] grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_din1;
+wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_ce;
+wire   [31:0] grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2007_p_din0;
+wire   [31:0] grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2007_p_din1;
+wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2007_p_ce;
+reg    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_start_reg;
+wire   [0:0] icmp_ln18_fu_845_p2;
+reg    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_start_reg;
+wire    ap_CS_fsm_state5;
+reg    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_start_reg;
+wire    ap_CS_fsm_state6;
+reg   [31:0] R_re_fu_222;
+wire    ap_CS_fsm_state7;
+reg   [31:0] R_im_fu_286;
+reg   [31:0] R_im_15_fu_346;
+reg   [31:0] R_im_14_fu_342;
+reg   [31:0] R_im_13_fu_338;
+reg   [31:0] R_im_12_fu_334;
+reg   [31:0] R_im_11_fu_330;
+reg   [31:0] R_im_10_fu_326;
+reg   [31:0] R_im_9_fu_322;
+reg   [31:0] R_im_8_fu_318;
+reg   [31:0] R_im_7_fu_314;
+reg   [31:0] R_im_6_fu_310;
+reg   [31:0] R_im_5_fu_306;
+reg   [31:0] R_im_4_fu_302;
+reg   [31:0] R_im_3_fu_298;
+reg   [31:0] R_im_2_fu_294;
+reg   [31:0] R_im_1_fu_290;
+reg   [31:0] R_re_15_fu_282;
+reg   [31:0] R_re_14_fu_278;
+reg   [31:0] R_re_13_fu_274;
+reg   [31:0] R_re_12_fu_270;
+reg   [31:0] R_re_11_fu_266;
+reg   [31:0] R_re_10_fu_262;
+reg   [31:0] R_re_9_fu_258;
+reg   [31:0] R_re_8_fu_254;
+reg   [31:0] R_re_7_fu_250;
+reg   [31:0] R_re_6_fu_246;
+reg   [31:0] R_re_5_fu_242;
+reg   [31:0] R_re_4_fu_238;
+reg   [31:0] R_re_3_fu_234;
+reg   [31:0] R_re_2_fu_230;
+reg   [31:0] R_re_1_fu_226;
+reg    grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_start_reg;
+reg   [31:0] mux_case_3183434_i_fu_122;
+reg   [31:0] mux_case_2182428_i_fu_118;
+reg   [31:0] mux_case_1181422_i_fu_114;
+reg   [31:0] mux_case_0180418_i_fu_110;
+reg   [31:0] mux_case_3179412_i_fu_106;
+reg   [31:0] mux_case_2178406_i_fu_102;
+reg   [31:0] mux_case_1177400_i_fu_98;
+reg   [31:0] mux_case_0176396_i_fu_94;
+reg    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_start_reg;
+wire    ap_CS_fsm_state9;
+reg   [30:0] m_fu_58;
+reg   [31:0] mux_case_0354_i_fu_62;
+reg   [31:0] mux_case_1358_i_fu_66;
+reg   [31:0] mux_case_2364_i_fu_70;
+reg   [31:0] mux_case_3370_i_fu_74;
+reg   [31:0] mux_case_0172376_i_fu_78;
+reg   [31:0] mux_case_1173380_i_fu_82;
+reg   [31:0] mux_case_2174386_i_fu_86;
+reg   [31:0] mux_case_3175392_i_fu_90;
+reg   [31:0] mux_case_0208467_i_fu_126;
+reg   [31:0] mux_case_1209472_i_fu_130;
+reg   [31:0] mux_case_2210479_i_fu_134;
+reg   [31:0] mux_case_3211486_i_fu_138;
+reg   [31:0] mux_case_0212493_i_fu_142;
+reg   [31:0] mux_case_1213498_i_fu_146;
+reg   [31:0] mux_case_2214505_i_fu_150;
+reg   [31:0] mux_case_3215512_i_fu_154;
+reg    args_num_snapshots_c_write_local;
+reg   [31:0] grp_fu_542_p0;
+wire   [31:0] zext_ln18_fu_841_p1;
+reg    grp_fu_542_ce;
+wire   [31:0] grp_fu_1987_p2;
+reg   [31:0] grp_fu_1987_p0;
+reg   [31:0] grp_fu_1987_p1;
+reg    grp_fu_1987_ce;
+wire   [31:0] grp_fu_1991_p2;
+reg   [31:0] grp_fu_1991_p0;
+reg   [31:0] grp_fu_1991_p1;
+reg    grp_fu_1991_ce;
+wire   [31:0] grp_fu_1995_p2;
+reg   [31:0] grp_fu_1995_p0;
+reg   [31:0] grp_fu_1995_p1;
+reg   [1:0] grp_fu_1995_opcode;
+reg    grp_fu_1995_ce;
+wire   [31:0] grp_fu_1999_p2;
+reg   [31:0] grp_fu_1999_p0;
+reg   [31:0] grp_fu_1999_p1;
+reg   [1:0] grp_fu_1999_opcode;
+reg    grp_fu_1999_ce;
+wire   [31:0] grp_fu_2003_p2;
+reg   [31:0] grp_fu_2003_p0;
+reg   [31:0] grp_fu_2003_p1;
+reg    grp_fu_2003_ce;
+wire   [31:0] grp_fu_2007_p2;
+reg   [31:0] grp_fu_2007_p0;
+reg   [31:0] grp_fu_2007_p1;
+reg    grp_fu_2007_ce;
+reg   [8:0] ap_NS_fsm;
 reg    ap_ST_fsm_state1_blk;
 wire    ap_ST_fsm_state2_blk;
 reg    ap_ST_fsm_state3_blk;
@@ -366,426 +384,428 @@ reg    ap_ST_fsm_state5_blk;
 wire    ap_ST_fsm_state6_blk;
 reg    ap_block_state7_on_subcall_done;
 reg    ap_ST_fsm_state7_blk;
-reg    ap_ST_fsm_state8_blk;
+wire    ap_ST_fsm_state8_blk;
+reg    ap_ST_fsm_state9_blk;
 wire    ap_ce_reg;
 
 // power-on initialization
 initial begin
 #0 start_once_reg = 1'b0;
 #0 ap_done_reg = 1'b0;
-#0 ap_CS_fsm = 8'd1;
-#0 grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_ap_start_reg = 1'b0;
-#0 grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_start_reg = 1'b0;
-#0 grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_ap_start_reg = 1'b0;
-#0 grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_ap_start_reg = 1'b0;
-#0 R_re_fu_210 = 32'd0;
-#0 R_im_fu_274 = 32'd0;
-#0 R_im_15_fu_334 = 32'd0;
-#0 R_im_14_fu_330 = 32'd0;
-#0 R_im_13_fu_326 = 32'd0;
-#0 R_im_12_fu_322 = 32'd0;
-#0 R_im_11_fu_318 = 32'd0;
-#0 R_im_10_fu_314 = 32'd0;
-#0 R_im_9_fu_310 = 32'd0;
-#0 R_im_8_fu_306 = 32'd0;
-#0 R_im_7_fu_302 = 32'd0;
-#0 R_im_6_fu_298 = 32'd0;
-#0 R_im_5_fu_294 = 32'd0;
-#0 R_im_4_fu_290 = 32'd0;
-#0 R_im_3_fu_286 = 32'd0;
-#0 R_im_2_fu_282 = 32'd0;
-#0 R_im_1_fu_278 = 32'd0;
-#0 R_re_15_fu_270 = 32'd0;
-#0 R_re_14_fu_266 = 32'd0;
-#0 R_re_13_fu_262 = 32'd0;
-#0 R_re_12_fu_258 = 32'd0;
-#0 R_re_11_fu_254 = 32'd0;
-#0 R_re_10_fu_250 = 32'd0;
-#0 R_re_9_fu_246 = 32'd0;
-#0 R_re_8_fu_242 = 32'd0;
-#0 R_re_7_fu_238 = 32'd0;
-#0 R_re_6_fu_234 = 32'd0;
-#0 R_re_5_fu_230 = 32'd0;
-#0 R_re_4_fu_226 = 32'd0;
-#0 R_re_3_fu_222 = 32'd0;
-#0 R_re_2_fu_218 = 32'd0;
-#0 R_re_1_fu_214 = 32'd0;
-#0 grp_welford_covariance_4_Pipeline_update_mean_fu_495_ap_start_reg = 1'b0;
-#0 mux_case_3183434_fu_110 = 32'd0;
-#0 mux_case_2182428_fu_106 = 32'd0;
-#0 mux_case_1181422_fu_102 = 32'd0;
-#0 mux_case_0180418_fu_98 = 32'd0;
-#0 mux_case_3179412_fu_94 = 32'd0;
-#0 mux_case_2178406_fu_90 = 32'd0;
-#0 mux_case_1177400_fu_86 = 32'd0;
-#0 mux_case_0176396_fu_82 = 32'd0;
-#0 m_fu_46 = 9'd0;
-#0 mux_case_0354_fu_50 = 32'd0;
-#0 mux_case_1358_fu_54 = 32'd0;
-#0 mux_case_2364_fu_58 = 32'd0;
-#0 mux_case_3370_fu_62 = 32'd0;
-#0 mux_case_0172376_fu_66 = 32'd0;
-#0 mux_case_1173380_fu_70 = 32'd0;
-#0 mux_case_2174386_fu_74 = 32'd0;
-#0 mux_case_3175392_fu_78 = 32'd0;
-#0 mux_case_0208467_fu_114 = 32'd0;
-#0 mux_case_1209472_fu_118 = 32'd0;
-#0 mux_case_2210479_fu_122 = 32'd0;
-#0 mux_case_3211486_fu_126 = 32'd0;
-#0 mux_case_0212493_fu_130 = 32'd0;
-#0 mux_case_1213498_fu_134 = 32'd0;
-#0 mux_case_2214505_fu_138 = 32'd0;
-#0 mux_case_3215512_fu_142 = 32'd0;
+#0 ap_CS_fsm = 9'd1;
+#0 grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_start_reg = 1'b0;
+#0 grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_start_reg = 1'b0;
+#0 grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_start_reg = 1'b0;
+#0 R_re_fu_222 = 32'd0;
+#0 R_im_fu_286 = 32'd0;
+#0 R_im_15_fu_346 = 32'd0;
+#0 R_im_14_fu_342 = 32'd0;
+#0 R_im_13_fu_338 = 32'd0;
+#0 R_im_12_fu_334 = 32'd0;
+#0 R_im_11_fu_330 = 32'd0;
+#0 R_im_10_fu_326 = 32'd0;
+#0 R_im_9_fu_322 = 32'd0;
+#0 R_im_8_fu_318 = 32'd0;
+#0 R_im_7_fu_314 = 32'd0;
+#0 R_im_6_fu_310 = 32'd0;
+#0 R_im_5_fu_306 = 32'd0;
+#0 R_im_4_fu_302 = 32'd0;
+#0 R_im_3_fu_298 = 32'd0;
+#0 R_im_2_fu_294 = 32'd0;
+#0 R_im_1_fu_290 = 32'd0;
+#0 R_re_15_fu_282 = 32'd0;
+#0 R_re_14_fu_278 = 32'd0;
+#0 R_re_13_fu_274 = 32'd0;
+#0 R_re_12_fu_270 = 32'd0;
+#0 R_re_11_fu_266 = 32'd0;
+#0 R_re_10_fu_262 = 32'd0;
+#0 R_re_9_fu_258 = 32'd0;
+#0 R_re_8_fu_254 = 32'd0;
+#0 R_re_7_fu_250 = 32'd0;
+#0 R_re_6_fu_246 = 32'd0;
+#0 R_re_5_fu_242 = 32'd0;
+#0 R_re_4_fu_238 = 32'd0;
+#0 R_re_3_fu_234 = 32'd0;
+#0 R_re_2_fu_230 = 32'd0;
+#0 R_re_1_fu_226 = 32'd0;
+#0 grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_start_reg = 1'b0;
+#0 mux_case_3183434_i_fu_122 = 32'd0;
+#0 mux_case_2182428_i_fu_118 = 32'd0;
+#0 mux_case_1181422_i_fu_114 = 32'd0;
+#0 mux_case_0180418_i_fu_110 = 32'd0;
+#0 mux_case_3179412_i_fu_106 = 32'd0;
+#0 mux_case_2178406_i_fu_102 = 32'd0;
+#0 mux_case_1177400_i_fu_98 = 32'd0;
+#0 mux_case_0176396_i_fu_94 = 32'd0;
+#0 grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_start_reg = 1'b0;
+#0 m_fu_58 = 31'd0;
+#0 mux_case_0354_i_fu_62 = 32'd0;
+#0 mux_case_1358_i_fu_66 = 32'd0;
+#0 mux_case_2364_i_fu_70 = 32'd0;
+#0 mux_case_3370_i_fu_74 = 32'd0;
+#0 mux_case_0172376_i_fu_78 = 32'd0;
+#0 mux_case_1173380_i_fu_82 = 32'd0;
+#0 mux_case_2174386_i_fu_86 = 32'd0;
+#0 mux_case_3175392_i_fu_90 = 32'd0;
+#0 mux_case_0208467_i_fu_126 = 32'd0;
+#0 mux_case_1209472_i_fu_130 = 32'd0;
+#0 mux_case_2210479_i_fu_134 = 32'd0;
+#0 mux_case_3211486_i_fu_138 = 32'd0;
+#0 mux_case_0212493_i_fu_142 = 32'd0;
+#0 mux_case_1213498_i_fu_146 = 32'd0;
+#0 mux_case_2214505_i_fu_150 = 32'd0;
+#0 mux_case_3215512_i_fu_154 = 32'd0;
 end
 
-top_welford_covariance_4_Pipeline_read_data_vector grp_welford_covariance_4_Pipeline_read_data_vector_fu_338(
+top_welford_covariance_4_Pipeline_read_data_vector grp_welford_covariance_4_Pipeline_read_data_vector_fu_364(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst),
-    .ap_start(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_ap_start),
-    .ap_done(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_ap_done),
-    .ap_idle(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_ap_idle),
-    .ap_ready(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_ap_ready),
+    .ap_start(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_start),
+    .ap_done(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_done),
+    .ap_idle(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_idle),
+    .ap_ready(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_ready),
     .vectorXStrm_dout(vectorXStrm_dout),
     .vectorXStrm_empty_n(vectorXStrm_empty_n),
-    .vectorXStrm_read(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_vectorXStrm_read),
-    .mux_case_3175392(mux_case_3175392_fu_78),
-    .mux_case_2174386(mux_case_2174386_fu_74),
-    .mux_case_1173380(mux_case_1173380_fu_70),
-    .mux_case_0172376(mux_case_0172376_fu_66),
-    .mux_case_3370(mux_case_3370_fu_62),
-    .mux_case_2364(mux_case_2364_fu_58),
-    .mux_case_1358(mux_case_1358_fu_54),
-    .mux_case_0354(mux_case_0354_fu_50),
-    .mux_case_3175390_out(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_3175390_out),
-    .mux_case_3175390_out_ap_vld(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_3175390_out_ap_vld),
-    .mux_case_2174384_out(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_2174384_out),
-    .mux_case_2174384_out_ap_vld(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_2174384_out_ap_vld),
-    .mux_case_1173378_out(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_1173378_out),
-    .mux_case_1173378_out_ap_vld(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_1173378_out_ap_vld),
-    .mux_case_0172374_out(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_0172374_out),
-    .mux_case_0172374_out_ap_vld(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_0172374_out_ap_vld),
-    .mux_case_3368_out(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_3368_out),
-    .mux_case_3368_out_ap_vld(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_3368_out_ap_vld),
-    .mux_case_2362_out(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_2362_out),
-    .mux_case_2362_out_ap_vld(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_2362_out_ap_vld),
-    .mux_case_1356_out(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_1356_out),
-    .mux_case_1356_out_ap_vld(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_1356_out_ap_vld),
-    .mux_case_0352_out(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_0352_out),
-    .mux_case_0352_out_ap_vld(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_0352_out_ap_vld)
+    .vectorXStrm_read(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_vectorXStrm_read),
+    .mux_case_3175392_i(mux_case_3175392_i_fu_90),
+    .mux_case_2174386_i(mux_case_2174386_i_fu_86),
+    .mux_case_1173380_i(mux_case_1173380_i_fu_82),
+    .mux_case_0172376_i(mux_case_0172376_i_fu_78),
+    .mux_case_3370_i(mux_case_3370_i_fu_74),
+    .mux_case_2364_i(mux_case_2364_i_fu_70),
+    .mux_case_1358_i(mux_case_1358_i_fu_66),
+    .mux_case_0354_i(mux_case_0354_i_fu_62),
+    .mux_case_3175390_i_out(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_3175390_i_out),
+    .mux_case_3175390_i_out_ap_vld(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_3175390_i_out_ap_vld),
+    .mux_case_2174384_i_out(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_2174384_i_out),
+    .mux_case_2174384_i_out_ap_vld(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_2174384_i_out_ap_vld),
+    .mux_case_1173378_i_out(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_1173378_i_out),
+    .mux_case_1173378_i_out_ap_vld(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_1173378_i_out_ap_vld),
+    .mux_case_0172374_i_out(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_0172374_i_out),
+    .mux_case_0172374_i_out_ap_vld(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_0172374_i_out_ap_vld),
+    .mux_case_3368_i_out(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_3368_i_out),
+    .mux_case_3368_i_out_ap_vld(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_3368_i_out_ap_vld),
+    .mux_case_2362_i_out(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_2362_i_out),
+    .mux_case_2362_i_out_ap_vld(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_2362_i_out_ap_vld),
+    .mux_case_1356_i_out(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_1356_i_out),
+    .mux_case_1356_i_out_ap_vld(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_1356_i_out_ap_vld),
+    .mux_case_0352_i_out(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_0352_i_out),
+    .mux_case_0352_i_out_ap_vld(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_0352_i_out_ap_vld)
 );
 
-top_welford_covariance_4_Pipeline_output_row_output_col grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360(
+top_welford_covariance_4_Pipeline_calc_mean_next grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst),
-    .ap_start(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_start),
-    .ap_done(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_done),
-    .ap_idle(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_idle),
-    .ap_ready(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_ready),
-    .matrixCovarianceStrm_din(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_matrixCovarianceStrm_din),
+    .ap_start(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_start),
+    .ap_done(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_done),
+    .ap_idle(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_idle),
+    .ap_ready(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_ready),
+    .mux_case_3215512_i(mux_case_3215512_i_fu_154),
+    .mux_case_2214505_i(mux_case_2214505_i_fu_150),
+    .mux_case_1213498_i(mux_case_1213498_i_fu_146),
+    .mux_case_0212493_i(mux_case_0212493_i_fu_142),
+    .mux_case_3211486_i(mux_case_3211486_i_fu_138),
+    .mux_case_2210479_i(mux_case_2210479_i_fu_134),
+    .mux_case_1209472_i(mux_case_1209472_i_fu_130),
+    .mux_case_0208467_i(mux_case_0208467_i_fu_126),
+    .mux_case_0352_i_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_0352_i_out),
+    .mux_case_1356_i_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_1356_i_out),
+    .mux_case_2362_i_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_2362_i_out),
+    .mux_case_3368_i_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_3368_i_out),
+    .mux_case_0172374_i_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_0172374_i_out),
+    .mux_case_1173378_i_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_1173378_i_out),
+    .mux_case_2174384_i_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_2174384_i_out),
+    .mux_case_3175390_i_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_3175390_i_out),
+    .mux_case_0176396_i(mux_case_0176396_i_fu_94),
+    .mux_case_1177400_i(mux_case_1177400_i_fu_98),
+    .mux_case_2178406_i(mux_case_2178406_i_fu_102),
+    .mux_case_3179412_i(mux_case_3179412_i_fu_106),
+    .mux_case_0180418_i(mux_case_0180418_i_fu_110),
+    .mux_case_1181422_i(mux_case_1181422_i_fu_114),
+    .mux_case_2182428_i(mux_case_2182428_i_fu_118),
+    .mux_case_3183434_i(mux_case_3183434_i_fu_122),
+    .conv_i(reg_547),
+    .mux_case_3215510_i_out(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_3215510_i_out),
+    .mux_case_3215510_i_out_ap_vld(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_3215510_i_out_ap_vld),
+    .mux_case_2214503_i_out(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_2214503_i_out),
+    .mux_case_2214503_i_out_ap_vld(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_2214503_i_out_ap_vld),
+    .mux_case_1213496_i_out(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1213496_i_out),
+    .mux_case_1213496_i_out_ap_vld(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1213496_i_out_ap_vld),
+    .mux_case_0212491_i_out(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0212491_i_out),
+    .mux_case_0212491_i_out_ap_vld(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0212491_i_out_ap_vld),
+    .mux_case_3211484_i_out(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_3211484_i_out),
+    .mux_case_3211484_i_out_ap_vld(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_3211484_i_out_ap_vld),
+    .mux_case_2210477_i_out(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_2210477_i_out),
+    .mux_case_2210477_i_out_ap_vld(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_2210477_i_out_ap_vld),
+    .mux_case_1209470_i_out(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1209470_i_out),
+    .mux_case_1209470_i_out_ap_vld(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1209470_i_out_ap_vld),
+    .mux_case_0208465_i_out(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0208465_i_out),
+    .mux_case_0208465_i_out_ap_vld(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0208465_i_out_ap_vld),
+    .grp_fu_1987_p_din0(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_din0),
+    .grp_fu_1987_p_din1(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_din1),
+    .grp_fu_1987_p_opcode(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_opcode),
+    .grp_fu_1987_p_dout0(grp_fu_1987_p2),
+    .grp_fu_1987_p_ce(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_ce),
+    .grp_fu_1991_p_din0(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_din0),
+    .grp_fu_1991_p_din1(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_din1),
+    .grp_fu_1991_p_opcode(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_opcode),
+    .grp_fu_1991_p_dout0(grp_fu_1991_p2),
+    .grp_fu_1991_p_ce(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_ce),
+    .grp_fu_1995_p_din0(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_din0),
+    .grp_fu_1995_p_din1(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_din1),
+    .grp_fu_1995_p_opcode(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_opcode),
+    .grp_fu_1995_p_dout0(grp_fu_1995_p2),
+    .grp_fu_1995_p_ce(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_ce),
+    .grp_fu_1999_p_din0(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_din0),
+    .grp_fu_1999_p_din1(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_din1),
+    .grp_fu_1999_p_opcode(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_opcode),
+    .grp_fu_1999_p_dout0(grp_fu_1999_p2),
+    .grp_fu_1999_p_ce(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_ce),
+    .grp_fu_2003_p_din0(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2003_p_din0),
+    .grp_fu_2003_p_din1(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2003_p_din1),
+    .grp_fu_2003_p_dout0(grp_fu_2003_p2),
+    .grp_fu_2003_p_ce(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2003_p_ce),
+    .grp_fu_2007_p_din0(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2007_p_din0),
+    .grp_fu_2007_p_din1(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2007_p_din1),
+    .grp_fu_2007_p_dout0(grp_fu_2007_p2),
+    .grp_fu_2007_p_ce(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2007_p_ce)
+);
+
+top_welford_covariance_4_Pipeline_update_variance_row_update_variance_col grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423(
+    .ap_clk(ap_clk),
+    .ap_rst(ap_rst),
+    .ap_start(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_start),
+    .ap_done(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_done),
+    .ap_idle(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_idle),
+    .ap_ready(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_ready),
+    .R_re_i(R_re_fu_222),
+    .R_re_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_o),
+    .R_re_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_o_ap_vld),
+    .R_im_i(R_im_fu_286),
+    .R_im_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_o),
+    .R_im_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_o_ap_vld),
+    .mux_case_0352_i_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_0352_i_out),
+    .mux_case_1356_i_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_1356_i_out),
+    .mux_case_2362_i_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_2362_i_out),
+    .mux_case_3368_i_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_3368_i_out),
+    .mux_case_0172374_i_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_0172374_i_out),
+    .mux_case_1173378_i_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_1173378_i_out),
+    .mux_case_2174384_i_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_2174384_i_out),
+    .mux_case_3175390_i_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_3175390_i_out),
+    .mux_case_0176396_i(mux_case_0176396_i_load_reg_1779),
+    .mux_case_1177400_i(mux_case_1177400_i_load_reg_1784),
+    .mux_case_2178406_i(mux_case_2178406_i_load_reg_1789),
+    .mux_case_3179412_i(mux_case_3179412_i_load_reg_1794),
+    .mux_case_0180418_i(mux_case_0180418_i_load_reg_1799),
+    .mux_case_1181422_i(mux_case_1181422_i_load_reg_1804),
+    .mux_case_2182428_i(mux_case_2182428_i_load_reg_1809),
+    .mux_case_3183434_i(mux_case_3183434_i_load_reg_1814),
+    .R_im_15_i(R_im_15_fu_346),
+    .R_im_15_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_15_o),
+    .R_im_15_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_15_o_ap_vld),
+    .R_im_14_i(R_im_14_fu_342),
+    .R_im_14_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_14_o),
+    .R_im_14_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_14_o_ap_vld),
+    .R_im_13_i(R_im_13_fu_338),
+    .R_im_13_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_13_o),
+    .R_im_13_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_13_o_ap_vld),
+    .R_im_12_i(R_im_12_fu_334),
+    .R_im_12_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_12_o),
+    .R_im_12_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_12_o_ap_vld),
+    .R_im_11_i(R_im_11_fu_330),
+    .R_im_11_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_11_o),
+    .R_im_11_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_11_o_ap_vld),
+    .R_im_10_i(R_im_10_fu_326),
+    .R_im_10_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_10_o),
+    .R_im_10_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_10_o_ap_vld),
+    .R_im_9_i(R_im_9_fu_322),
+    .R_im_9_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_9_o),
+    .R_im_9_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_9_o_ap_vld),
+    .R_im_8_i(R_im_8_fu_318),
+    .R_im_8_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_8_o),
+    .R_im_8_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_8_o_ap_vld),
+    .R_im_7_i(R_im_7_fu_314),
+    .R_im_7_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_7_o),
+    .R_im_7_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_7_o_ap_vld),
+    .R_im_6_i(R_im_6_fu_310),
+    .R_im_6_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_6_o),
+    .R_im_6_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_6_o_ap_vld),
+    .R_im_5_i(R_im_5_fu_306),
+    .R_im_5_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_5_o),
+    .R_im_5_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_5_o_ap_vld),
+    .R_im_4_i(R_im_4_fu_302),
+    .R_im_4_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_4_o),
+    .R_im_4_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_4_o_ap_vld),
+    .R_im_3_i(R_im_3_fu_298),
+    .R_im_3_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_3_o),
+    .R_im_3_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_3_o_ap_vld),
+    .R_im_2_i(R_im_2_fu_294),
+    .R_im_2_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_2_o),
+    .R_im_2_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_2_o_ap_vld),
+    .R_im_1_i(R_im_1_fu_290),
+    .R_im_1_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_1_o),
+    .R_im_1_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_1_o_ap_vld),
+    .R_re_15_i(R_re_15_fu_282),
+    .R_re_15_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_15_o),
+    .R_re_15_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_15_o_ap_vld),
+    .R_re_14_i(R_re_14_fu_278),
+    .R_re_14_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_14_o),
+    .R_re_14_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_14_o_ap_vld),
+    .R_re_13_i(R_re_13_fu_274),
+    .R_re_13_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_13_o),
+    .R_re_13_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_13_o_ap_vld),
+    .R_re_12_i(R_re_12_fu_270),
+    .R_re_12_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_12_o),
+    .R_re_12_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_12_o_ap_vld),
+    .R_re_11_i(R_re_11_fu_266),
+    .R_re_11_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_11_o),
+    .R_re_11_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_11_o_ap_vld),
+    .R_re_10_i(R_re_10_fu_262),
+    .R_re_10_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_10_o),
+    .R_re_10_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_10_o_ap_vld),
+    .R_re_9_i(R_re_9_fu_258),
+    .R_re_9_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_9_o),
+    .R_re_9_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_9_o_ap_vld),
+    .R_re_8_i(R_re_8_fu_254),
+    .R_re_8_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_8_o),
+    .R_re_8_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_8_o_ap_vld),
+    .R_re_7_i(R_re_7_fu_250),
+    .R_re_7_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_7_o),
+    .R_re_7_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_7_o_ap_vld),
+    .R_re_6_i(R_re_6_fu_246),
+    .R_re_6_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_6_o),
+    .R_re_6_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_6_o_ap_vld),
+    .R_re_5_i(R_re_5_fu_242),
+    .R_re_5_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_5_o),
+    .R_re_5_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_5_o_ap_vld),
+    .R_re_4_i(R_re_4_fu_238),
+    .R_re_4_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_4_o),
+    .R_re_4_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_4_o_ap_vld),
+    .R_re_3_i(R_re_3_fu_234),
+    .R_re_3_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_3_o),
+    .R_re_3_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_3_o_ap_vld),
+    .R_re_2_i(R_re_2_fu_230),
+    .R_re_2_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_2_o),
+    .R_re_2_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_2_o_ap_vld),
+    .R_re_1_i(R_re_1_fu_226),
+    .R_re_1_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_1_o),
+    .R_re_1_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_1_o_ap_vld),
+    .mux_case_0208465_i_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0208465_i_out),
+    .mux_case_1209470_i_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1209470_i_out),
+    .mux_case_2210477_i_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_2210477_i_out),
+    .mux_case_3211484_i_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_3211484_i_out),
+    .mux_case_0212491_i_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0212491_i_out),
+    .mux_case_1213496_i_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1213496_i_out),
+    .mux_case_2214503_i_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_2214503_i_out),
+    .mux_case_3215510_i_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_3215510_i_out),
+    .grp_fu_1987_p_din0(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_din0),
+    .grp_fu_1987_p_din1(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_din1),
+    .grp_fu_1987_p_opcode(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_opcode),
+    .grp_fu_1987_p_dout0(grp_fu_1987_p2),
+    .grp_fu_1987_p_ce(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_ce),
+    .grp_fu_1991_p_din0(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_din0),
+    .grp_fu_1991_p_din1(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_din1),
+    .grp_fu_1991_p_opcode(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_opcode),
+    .grp_fu_1991_p_dout0(grp_fu_1991_p2),
+    .grp_fu_1991_p_ce(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_ce),
+    .grp_fu_1995_p_din0(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_din0),
+    .grp_fu_1995_p_din1(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_din1),
+    .grp_fu_1995_p_opcode(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_opcode),
+    .grp_fu_1995_p_dout0(grp_fu_1995_p2),
+    .grp_fu_1995_p_ce(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_ce),
+    .grp_fu_1999_p_din0(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_din0),
+    .grp_fu_1999_p_din1(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_din1),
+    .grp_fu_1999_p_opcode(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_opcode),
+    .grp_fu_1999_p_dout0(grp_fu_1999_p2),
+    .grp_fu_1999_p_ce(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_ce)
+);
+
+top_welford_covariance_4_Pipeline_update_mean grp_welford_covariance_4_Pipeline_update_mean_fu_483(
+    .ap_clk(ap_clk),
+    .ap_rst(ap_rst),
+    .ap_start(grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_start),
+    .ap_done(grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_done),
+    .ap_idle(grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_idle),
+    .ap_ready(grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_ready),
+    .mux_case_0208465_i_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0208465_i_out),
+    .mux_case_1209470_i_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1209470_i_out),
+    .mux_case_2210477_i_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_2210477_i_out),
+    .mux_case_3211484_i_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_3211484_i_out),
+    .mux_case_0212491_i_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0212491_i_out),
+    .mux_case_1213496_i_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1213496_i_out),
+    .mux_case_2214503_i_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_2214503_i_out),
+    .mux_case_3215510_i_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_3215510_i_out),
+    .mux_case_3183435_i_out(grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_3183435_i_out),
+    .mux_case_3183435_i_out_ap_vld(grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_3183435_i_out_ap_vld),
+    .mux_case_2182429_i_out(grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_2182429_i_out),
+    .mux_case_2182429_i_out_ap_vld(grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_2182429_i_out_ap_vld),
+    .mux_case_1181423_i_out(grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_1181423_i_out),
+    .mux_case_1181423_i_out_ap_vld(grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_1181423_i_out_ap_vld),
+    .mux_case_0180419_i_out(grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_0180419_i_out),
+    .mux_case_0180419_i_out_ap_vld(grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_0180419_i_out_ap_vld),
+    .mux_case_3179413_i_out(grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_3179413_i_out),
+    .mux_case_3179413_i_out_ap_vld(grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_3179413_i_out_ap_vld),
+    .mux_case_2178407_i_out(grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_2178407_i_out),
+    .mux_case_2178407_i_out_ap_vld(grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_2178407_i_out_ap_vld),
+    .mux_case_1177401_i_out(grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_1177401_i_out),
+    .mux_case_1177401_i_out_ap_vld(grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_1177401_i_out_ap_vld),
+    .mux_case_0176397_i_out(grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_0176397_i_out),
+    .mux_case_0176397_i_out_ap_vld(grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_0176397_i_out_ap_vld)
+);
+
+top_welford_covariance_4_Pipeline_output_row_output_col grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503(
+    .ap_clk(ap_clk),
+    .ap_rst(ap_rst),
+    .ap_start(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_start),
+    .ap_done(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_done),
+    .ap_idle(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_idle),
+    .ap_ready(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_ready),
+    .matrixCovarianceStrm_din(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_matrixCovarianceStrm_din),
     .matrixCovarianceStrm_num_data_valid(5'd0),
     .matrixCovarianceStrm_fifo_cap(5'd0),
     .matrixCovarianceStrm_full_n(matrixCovarianceStrm_full_n),
-    .matrixCovarianceStrm_write(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_matrixCovarianceStrm_write),
-    .R_re_load(R_re_fu_210),
-    .R_re_1_load(R_re_1_fu_214),
-    .R_re_2_load(R_re_2_fu_218),
-    .R_re_3_load(R_re_3_fu_222),
-    .R_re_4_load(R_re_4_fu_226),
-    .R_re_5_load(R_re_5_fu_230),
-    .R_re_6_load(R_re_6_fu_234),
-    .R_re_7_load(R_re_7_fu_238),
-    .R_re_8_load(R_re_8_fu_242),
-    .R_re_9_load(R_re_9_fu_246),
-    .R_re_10_load(R_re_10_fu_250),
-    .R_re_11_load(R_re_11_fu_254),
-    .R_re_12_load(R_re_12_fu_258),
-    .R_re_13_load(R_re_13_fu_262),
-    .R_re_14_load(R_re_14_fu_266),
-    .R_re_15_load(R_re_15_fu_270),
-    .R_im_load(R_im_fu_274),
-    .R_im_1_load(R_im_1_fu_278),
-    .R_im_2_load(R_im_2_fu_282),
-    .R_im_3_load(R_im_3_fu_286),
-    .R_im_4_load(R_im_4_fu_290),
-    .R_im_5_load(R_im_5_fu_294),
-    .R_im_6_load(R_im_6_fu_298),
-    .R_im_7_load(R_im_7_fu_302),
-    .R_im_8_load(R_im_8_fu_306),
-    .R_im_9_load(R_im_9_fu_310),
-    .R_im_10_load(R_im_10_fu_314),
-    .R_im_11_load(R_im_11_fu_318),
-    .R_im_12_load(R_im_12_fu_322),
-    .R_im_13_load(R_im_13_fu_326),
-    .R_im_14_load(R_im_14_fu_330),
-    .R_im_15_load(R_im_15_fu_334),
-    .grp_fu_2029_p_din0(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_grp_fu_2029_p_din0),
-    .grp_fu_2029_p_din1(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_grp_fu_2029_p_din1),
-    .grp_fu_2029_p_dout0(grp_fu_2029_p2),
-    .grp_fu_2029_p_ce(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_grp_fu_2029_p_ce),
-    .grp_fu_2033_p_din0(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_grp_fu_2033_p_din0),
-    .grp_fu_2033_p_din1(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_grp_fu_2033_p_din1),
-    .grp_fu_2033_p_dout0(grp_fu_2033_p2),
-    .grp_fu_2033_p_ce(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_grp_fu_2033_p_ce)
-);
-
-top_welford_covariance_4_Pipeline_calc_mean_next grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398(
-    .ap_clk(ap_clk),
-    .ap_rst(ap_rst),
-    .ap_start(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_ap_start),
-    .ap_done(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_ap_done),
-    .ap_idle(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_ap_idle),
-    .ap_ready(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_ap_ready),
-    .mux_case_3215512(mux_case_3215512_fu_142),
-    .mux_case_2214505(mux_case_2214505_fu_138),
-    .mux_case_1213498(mux_case_1213498_fu_134),
-    .mux_case_0212493(mux_case_0212493_fu_130),
-    .mux_case_3211486(mux_case_3211486_fu_126),
-    .mux_case_2210479(mux_case_2210479_fu_122),
-    .mux_case_1209472(mux_case_1209472_fu_118),
-    .mux_case_0208467(mux_case_0208467_fu_114),
-    .mux_case_0352_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_0352_out),
-    .mux_case_1356_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_1356_out),
-    .mux_case_2362_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_2362_out),
-    .mux_case_3368_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_3368_out),
-    .mux_case_0172374_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_0172374_out),
-    .mux_case_1173378_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_1173378_out),
-    .mux_case_2174384_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_2174384_out),
-    .mux_case_3175390_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_3175390_out),
-    .mux_case_0176396(mux_case_0176396_fu_82),
-    .mux_case_1177400(mux_case_1177400_fu_86),
-    .mux_case_2178406(mux_case_2178406_fu_90),
-    .mux_case_3179412(mux_case_3179412_fu_94),
-    .mux_case_0180418(mux_case_0180418_fu_98),
-    .mux_case_1181422(mux_case_1181422_fu_102),
-    .mux_case_2182428(mux_case_2182428_fu_106),
-    .mux_case_3183434(mux_case_3183434_fu_110),
-    .conv(conv_reg_1984),
-    .mux_case_3215510_out(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_3215510_out),
-    .mux_case_3215510_out_ap_vld(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_3215510_out_ap_vld),
-    .mux_case_2214503_out(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_2214503_out),
-    .mux_case_2214503_out_ap_vld(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_2214503_out_ap_vld),
-    .mux_case_1213496_out(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_1213496_out),
-    .mux_case_1213496_out_ap_vld(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_1213496_out_ap_vld),
-    .mux_case_0212491_out(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_0212491_out),
-    .mux_case_0212491_out_ap_vld(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_0212491_out_ap_vld),
-    .mux_case_3211484_out(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_3211484_out),
-    .mux_case_3211484_out_ap_vld(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_3211484_out_ap_vld),
-    .mux_case_2210477_out(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_2210477_out),
-    .mux_case_2210477_out_ap_vld(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_2210477_out_ap_vld),
-    .mux_case_1209470_out(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_1209470_out),
-    .mux_case_1209470_out_ap_vld(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_1209470_out_ap_vld),
-    .mux_case_0208465_out(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_0208465_out),
-    .mux_case_0208465_out_ap_vld(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_0208465_out_ap_vld),
-    .grp_fu_2013_p_din0(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2013_p_din0),
-    .grp_fu_2013_p_din1(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2013_p_din1),
-    .grp_fu_2013_p_opcode(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2013_p_opcode),
-    .grp_fu_2013_p_dout0(grp_fu_2013_p2),
-    .grp_fu_2013_p_ce(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2013_p_ce),
-    .grp_fu_2017_p_din0(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2017_p_din0),
-    .grp_fu_2017_p_din1(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2017_p_din1),
-    .grp_fu_2017_p_opcode(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2017_p_opcode),
-    .grp_fu_2017_p_dout0(grp_fu_2017_p2),
-    .grp_fu_2017_p_ce(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2017_p_ce),
-    .grp_fu_2021_p_din0(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2021_p_din0),
-    .grp_fu_2021_p_din1(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2021_p_din1),
-    .grp_fu_2021_p_opcode(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2021_p_opcode),
-    .grp_fu_2021_p_dout0(grp_fu_2021_p2),
-    .grp_fu_2021_p_ce(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2021_p_ce),
-    .grp_fu_2025_p_din0(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2025_p_din0),
-    .grp_fu_2025_p_din1(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2025_p_din1),
-    .grp_fu_2025_p_opcode(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2025_p_opcode),
-    .grp_fu_2025_p_dout0(grp_fu_2025_p2),
-    .grp_fu_2025_p_ce(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2025_p_ce),
-    .grp_fu_2029_p_din0(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2029_p_din0),
-    .grp_fu_2029_p_din1(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2029_p_din1),
-    .grp_fu_2029_p_dout0(grp_fu_2029_p2),
-    .grp_fu_2029_p_ce(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2029_p_ce),
-    .grp_fu_2033_p_din0(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2033_p_din0),
-    .grp_fu_2033_p_din1(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2033_p_din1),
-    .grp_fu_2033_p_dout0(grp_fu_2033_p2),
-    .grp_fu_2033_p_ce(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2033_p_ce)
-);
-
-top_welford_covariance_4_Pipeline_update_variance_row_update_variance_col grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435(
-    .ap_clk(ap_clk),
-    .ap_rst(ap_rst),
-    .ap_start(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_ap_start),
-    .ap_done(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_ap_done),
-    .ap_idle(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_ap_idle),
-    .ap_ready(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_ap_ready),
-    .R_re_i(R_re_fu_210),
-    .R_re_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_o),
-    .R_re_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_o_ap_vld),
-    .R_im_i(R_im_fu_274),
-    .R_im_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_o),
-    .R_im_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_o_ap_vld),
-    .mux_case_0352_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_0352_out),
-    .mux_case_1356_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_1356_out),
-    .mux_case_2362_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_2362_out),
-    .mux_case_3368_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_3368_out),
-    .mux_case_0172374_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_0172374_out),
-    .mux_case_1173378_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_1173378_out),
-    .mux_case_2174384_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_2174384_out),
-    .mux_case_3175390_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_3175390_out),
-    .mux_case_0176396(mux_case_0176396_load_reg_1896),
-    .mux_case_1177400(mux_case_1177400_load_reg_1901),
-    .mux_case_2178406(mux_case_2178406_load_reg_1906),
-    .mux_case_3179412(mux_case_3179412_load_reg_1911),
-    .mux_case_0180418(mux_case_0180418_load_reg_1916),
-    .mux_case_1181422(mux_case_1181422_load_reg_1921),
-    .mux_case_2182428(mux_case_2182428_load_reg_1926),
-    .mux_case_3183434(mux_case_3183434_load_reg_1931),
-    .R_im_15_i(R_im_15_fu_334),
-    .R_im_15_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_15_o),
-    .R_im_15_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_15_o_ap_vld),
-    .R_im_14_i(R_im_14_fu_330),
-    .R_im_14_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_14_o),
-    .R_im_14_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_14_o_ap_vld),
-    .R_im_13_i(R_im_13_fu_326),
-    .R_im_13_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_13_o),
-    .R_im_13_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_13_o_ap_vld),
-    .R_im_12_i(R_im_12_fu_322),
-    .R_im_12_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_12_o),
-    .R_im_12_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_12_o_ap_vld),
-    .R_im_11_i(R_im_11_fu_318),
-    .R_im_11_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_11_o),
-    .R_im_11_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_11_o_ap_vld),
-    .R_im_10_i(R_im_10_fu_314),
-    .R_im_10_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_10_o),
-    .R_im_10_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_10_o_ap_vld),
-    .R_im_9_i(R_im_9_fu_310),
-    .R_im_9_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_9_o),
-    .R_im_9_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_9_o_ap_vld),
-    .R_im_8_i(R_im_8_fu_306),
-    .R_im_8_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_8_o),
-    .R_im_8_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_8_o_ap_vld),
-    .R_im_7_i(R_im_7_fu_302),
-    .R_im_7_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_7_o),
-    .R_im_7_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_7_o_ap_vld),
-    .R_im_6_i(R_im_6_fu_298),
-    .R_im_6_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_6_o),
-    .R_im_6_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_6_o_ap_vld),
-    .R_im_5_i(R_im_5_fu_294),
-    .R_im_5_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_5_o),
-    .R_im_5_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_5_o_ap_vld),
-    .R_im_4_i(R_im_4_fu_290),
-    .R_im_4_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_4_o),
-    .R_im_4_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_4_o_ap_vld),
-    .R_im_3_i(R_im_3_fu_286),
-    .R_im_3_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_3_o),
-    .R_im_3_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_3_o_ap_vld),
-    .R_im_2_i(R_im_2_fu_282),
-    .R_im_2_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_2_o),
-    .R_im_2_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_2_o_ap_vld),
-    .R_im_1_i(R_im_1_fu_278),
-    .R_im_1_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_1_o),
-    .R_im_1_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_1_o_ap_vld),
-    .R_re_15_i(R_re_15_fu_270),
-    .R_re_15_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_15_o),
-    .R_re_15_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_15_o_ap_vld),
-    .R_re_14_i(R_re_14_fu_266),
-    .R_re_14_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_14_o),
-    .R_re_14_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_14_o_ap_vld),
-    .R_re_13_i(R_re_13_fu_262),
-    .R_re_13_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_13_o),
-    .R_re_13_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_13_o_ap_vld),
-    .R_re_12_i(R_re_12_fu_258),
-    .R_re_12_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_12_o),
-    .R_re_12_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_12_o_ap_vld),
-    .R_re_11_i(R_re_11_fu_254),
-    .R_re_11_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_11_o),
-    .R_re_11_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_11_o_ap_vld),
-    .R_re_10_i(R_re_10_fu_250),
-    .R_re_10_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_10_o),
-    .R_re_10_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_10_o_ap_vld),
-    .R_re_9_i(R_re_9_fu_246),
-    .R_re_9_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_9_o),
-    .R_re_9_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_9_o_ap_vld),
-    .R_re_8_i(R_re_8_fu_242),
-    .R_re_8_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_8_o),
-    .R_re_8_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_8_o_ap_vld),
-    .R_re_7_i(R_re_7_fu_238),
-    .R_re_7_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_7_o),
-    .R_re_7_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_7_o_ap_vld),
-    .R_re_6_i(R_re_6_fu_234),
-    .R_re_6_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_6_o),
-    .R_re_6_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_6_o_ap_vld),
-    .R_re_5_i(R_re_5_fu_230),
-    .R_re_5_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_5_o),
-    .R_re_5_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_5_o_ap_vld),
-    .R_re_4_i(R_re_4_fu_226),
-    .R_re_4_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_4_o),
-    .R_re_4_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_4_o_ap_vld),
-    .R_re_3_i(R_re_3_fu_222),
-    .R_re_3_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_3_o),
-    .R_re_3_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_3_o_ap_vld),
-    .R_re_2_i(R_re_2_fu_218),
-    .R_re_2_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_2_o),
-    .R_re_2_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_2_o_ap_vld),
-    .R_re_1_i(R_re_1_fu_214),
-    .R_re_1_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_1_o),
-    .R_re_1_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_1_o_ap_vld),
-    .mux_case_0208465_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_0208465_out),
-    .mux_case_1209470_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_1209470_out),
-    .mux_case_2210477_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_2210477_out),
-    .mux_case_3211484_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_3211484_out),
-    .mux_case_0212491_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_0212491_out),
-    .mux_case_1213496_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_1213496_out),
-    .mux_case_2214503_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_2214503_out),
-    .mux_case_3215510_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_3215510_out),
-    .grp_fu_2013_p_din0(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2013_p_din0),
-    .grp_fu_2013_p_din1(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2013_p_din1),
-    .grp_fu_2013_p_opcode(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2013_p_opcode),
-    .grp_fu_2013_p_dout0(grp_fu_2013_p2),
-    .grp_fu_2013_p_ce(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2013_p_ce),
-    .grp_fu_2017_p_din0(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2017_p_din0),
-    .grp_fu_2017_p_din1(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2017_p_din1),
-    .grp_fu_2017_p_opcode(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2017_p_opcode),
-    .grp_fu_2017_p_dout0(grp_fu_2017_p2),
-    .grp_fu_2017_p_ce(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2017_p_ce),
-    .grp_fu_2021_p_din0(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2021_p_din0),
-    .grp_fu_2021_p_din1(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2021_p_din1),
-    .grp_fu_2021_p_opcode(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2021_p_opcode),
-    .grp_fu_2021_p_dout0(grp_fu_2021_p2),
-    .grp_fu_2021_p_ce(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2021_p_ce),
-    .grp_fu_2025_p_din0(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2025_p_din0),
-    .grp_fu_2025_p_din1(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2025_p_din1),
-    .grp_fu_2025_p_opcode(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2025_p_opcode),
-    .grp_fu_2025_p_dout0(grp_fu_2025_p2),
-    .grp_fu_2025_p_ce(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2025_p_ce)
-);
-
-top_welford_covariance_4_Pipeline_update_mean grp_welford_covariance_4_Pipeline_update_mean_fu_495(
-    .ap_clk(ap_clk),
-    .ap_rst(ap_rst),
-    .ap_start(grp_welford_covariance_4_Pipeline_update_mean_fu_495_ap_start),
-    .ap_done(grp_welford_covariance_4_Pipeline_update_mean_fu_495_ap_done),
-    .ap_idle(grp_welford_covariance_4_Pipeline_update_mean_fu_495_ap_idle),
-    .ap_ready(grp_welford_covariance_4_Pipeline_update_mean_fu_495_ap_ready),
-    .mux_case_0208465_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_0208465_out),
-    .mux_case_1209470_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_1209470_out),
-    .mux_case_2210477_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_2210477_out),
-    .mux_case_3211484_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_3211484_out),
-    .mux_case_0212491_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_0212491_out),
-    .mux_case_1213496_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_1213496_out),
-    .mux_case_2214503_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_2214503_out),
-    .mux_case_3215510_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_3215510_out),
-    .mux_case_3183435_out(grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_3183435_out),
-    .mux_case_3183435_out_ap_vld(grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_3183435_out_ap_vld),
-    .mux_case_2182429_out(grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_2182429_out),
-    .mux_case_2182429_out_ap_vld(grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_2182429_out_ap_vld),
-    .mux_case_1181423_out(grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_1181423_out),
-    .mux_case_1181423_out_ap_vld(grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_1181423_out_ap_vld),
-    .mux_case_0180419_out(grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_0180419_out),
-    .mux_case_0180419_out_ap_vld(grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_0180419_out_ap_vld),
-    .mux_case_3179413_out(grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_3179413_out),
-    .mux_case_3179413_out_ap_vld(grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_3179413_out_ap_vld),
-    .mux_case_2178407_out(grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_2178407_out),
-    .mux_case_2178407_out_ap_vld(grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_2178407_out_ap_vld),
-    .mux_case_1177401_out(grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_1177401_out),
-    .mux_case_1177401_out_ap_vld(grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_1177401_out_ap_vld),
-    .mux_case_0176397_out(grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_0176397_out),
-    .mux_case_0176397_out_ap_vld(grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_0176397_out_ap_vld)
+    .matrixCovarianceStrm_write(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_matrixCovarianceStrm_write),
+    .R_re_load(R_re_fu_222),
+    .R_re_1_load(R_re_1_fu_226),
+    .R_re_2_load(R_re_2_fu_230),
+    .R_re_3_load(R_re_3_fu_234),
+    .R_re_4_load(R_re_4_fu_238),
+    .R_re_5_load(R_re_5_fu_242),
+    .R_re_6_load(R_re_6_fu_246),
+    .R_re_7_load(R_re_7_fu_250),
+    .R_re_8_load(R_re_8_fu_254),
+    .R_re_9_load(R_re_9_fu_258),
+    .R_re_10_load(R_re_10_fu_262),
+    .R_re_11_load(R_re_11_fu_266),
+    .R_re_12_load(R_re_12_fu_270),
+    .R_re_13_load(R_re_13_fu_274),
+    .R_re_14_load(R_re_14_fu_278),
+    .R_re_15_load(R_re_15_fu_282),
+    .R_im_load(R_im_fu_286),
+    .R_im_1_load(R_im_1_fu_290),
+    .R_im_2_load(R_im_2_fu_294),
+    .R_im_3_load(R_im_3_fu_298),
+    .R_im_4_load(R_im_4_fu_302),
+    .R_im_5_load(R_im_5_fu_306),
+    .R_im_6_load(R_im_6_fu_310),
+    .R_im_7_load(R_im_7_fu_314),
+    .R_im_8_load(R_im_8_fu_318),
+    .R_im_9_load(R_im_9_fu_322),
+    .R_im_10_load(R_im_10_fu_326),
+    .R_im_11_load(R_im_11_fu_330),
+    .R_im_12_load(R_im_12_fu_334),
+    .R_im_13_load(R_im_13_fu_338),
+    .R_im_14_load(R_im_14_fu_342),
+    .R_im_15_load(R_im_15_fu_346),
+    .conv1_i(reg_547),
+    .grp_fu_2003_p_din0(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_din0),
+    .grp_fu_2003_p_din1(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_din1),
+    .grp_fu_2003_p_dout0(grp_fu_2003_p2),
+    .grp_fu_2003_p_ce(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_ce),
+    .grp_fu_2007_p_din0(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2007_p_din0),
+    .grp_fu_2007_p_din1(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2007_p_din1),
+    .grp_fu_2007_p_dout0(grp_fu_2007_p2),
+    .grp_fu_2007_p_ce(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2007_p_ce)
 );
 
 top_sitofp_32ns_32_2_no_dsp_1 #(
@@ -793,12 +813,12 @@ top_sitofp_32ns_32_2_no_dsp_1 #(
     .NUM_STAGE( 2 ),
     .din0_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-sitofp_32ns_32_2_no_dsp_1_U222(
+sitofp_32ns_32_2_no_dsp_1_U230(
     .clk(ap_clk),
     .reset(ap_rst),
-    .din0(grp_fu_515_p0),
-    .ce(grp_fu_515_ce),
-    .dout(grp_fu_515_p1)
+    .din0(grp_fu_542_p0),
+    .ce(grp_fu_542_ce),
+    .dout(grp_fu_542_p1)
 );
 
 top_fsub_32ns_32ns_32_2_full_dsp_1 #(
@@ -807,13 +827,13 @@ top_fsub_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fsub_32ns_32ns_32_2_full_dsp_1_U223(
+fsub_32ns_32ns_32_2_full_dsp_1_U231(
     .clk(ap_clk),
     .reset(ap_rst),
-    .din0(grp_fu_2013_p0),
-    .din1(grp_fu_2013_p1),
-    .ce(grp_fu_2013_ce),
-    .dout(grp_fu_2013_p2)
+    .din0(grp_fu_1987_p0),
+    .din1(grp_fu_1987_p1),
+    .ce(grp_fu_1987_ce),
+    .dout(grp_fu_1987_p2)
 );
 
 top_fsub_32ns_32ns_32_2_full_dsp_1 #(
@@ -822,13 +842,13 @@ top_fsub_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fsub_32ns_32ns_32_2_full_dsp_1_U224(
+fsub_32ns_32ns_32_2_full_dsp_1_U232(
     .clk(ap_clk),
     .reset(ap_rst),
-    .din0(grp_fu_2017_p0),
-    .din1(grp_fu_2017_p1),
-    .ce(grp_fu_2017_ce),
-    .dout(grp_fu_2017_p2)
+    .din0(grp_fu_1991_p0),
+    .din1(grp_fu_1991_p1),
+    .ce(grp_fu_1991_ce),
+    .dout(grp_fu_1991_p2)
 );
 
 top_faddfsub_32ns_32ns_32_2_full_dsp_1 #(
@@ -837,14 +857,14 @@ top_faddfsub_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-faddfsub_32ns_32ns_32_2_full_dsp_1_U225(
+faddfsub_32ns_32ns_32_2_full_dsp_1_U233(
     .clk(ap_clk),
     .reset(ap_rst),
-    .din0(grp_fu_2021_p0),
-    .din1(grp_fu_2021_p1),
-    .opcode(grp_fu_2021_opcode),
-    .ce(grp_fu_2021_ce),
-    .dout(grp_fu_2021_p2)
+    .din0(grp_fu_1995_p0),
+    .din1(grp_fu_1995_p1),
+    .opcode(grp_fu_1995_opcode),
+    .ce(grp_fu_1995_ce),
+    .dout(grp_fu_1995_p2)
 );
 
 top_faddfsub_32ns_32ns_32_2_full_dsp_1 #(
@@ -853,14 +873,14 @@ top_faddfsub_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-faddfsub_32ns_32ns_32_2_full_dsp_1_U226(
+faddfsub_32ns_32ns_32_2_full_dsp_1_U234(
     .clk(ap_clk),
     .reset(ap_rst),
-    .din0(grp_fu_2025_p0),
-    .din1(grp_fu_2025_p1),
-    .opcode(grp_fu_2025_opcode),
-    .ce(grp_fu_2025_ce),
-    .dout(grp_fu_2025_p2)
+    .din0(grp_fu_1999_p0),
+    .din1(grp_fu_1999_p1),
+    .opcode(grp_fu_1999_opcode),
+    .ce(grp_fu_1999_ce),
+    .dout(grp_fu_1999_p2)
 );
 
 top_fdiv_32ns_32ns_32_5_no_dsp_1 #(
@@ -869,13 +889,13 @@ top_fdiv_32ns_32ns_32_5_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fdiv_32ns_32ns_32_5_no_dsp_1_U227(
+fdiv_32ns_32ns_32_5_no_dsp_1_U235(
     .clk(ap_clk),
     .reset(ap_rst),
-    .din0(grp_fu_2029_p0),
-    .din1(grp_fu_2029_p1),
-    .ce(grp_fu_2029_ce),
-    .dout(grp_fu_2029_p2)
+    .din0(grp_fu_2003_p0),
+    .din1(grp_fu_2003_p1),
+    .ce(grp_fu_2003_ce),
+    .dout(grp_fu_2003_p2)
 );
 
 top_fdiv_32ns_32ns_32_5_no_dsp_1 #(
@@ -884,13 +904,13 @@ top_fdiv_32ns_32ns_32_5_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fdiv_32ns_32ns_32_5_no_dsp_1_U228(
+fdiv_32ns_32ns_32_5_no_dsp_1_U236(
     .clk(ap_clk),
     .reset(ap_rst),
-    .din0(grp_fu_2033_p0),
-    .din1(grp_fu_2033_p1),
-    .ce(grp_fu_2033_ce),
-    .dout(grp_fu_2033_p2)
+    .din0(grp_fu_2007_p0),
+    .din1(grp_fu_2007_p1),
+    .ce(grp_fu_2007_ce),
+    .dout(grp_fu_2007_p2)
 );
 
 always @ (posedge ap_clk) begin
@@ -907,7 +927,7 @@ always @ (posedge ap_clk) begin
     end else begin
         if ((ap_continue == 1'b1)) begin
             ap_done_reg <= 1'b0;
-        end else if (((1'b1 == ap_CS_fsm_state8) & (grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_done == 1'b1))) begin
+        end else if (((grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state9))) begin
             ap_done_reg <= 1'b1;
         end
     end
@@ -915,60 +935,60 @@ end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_ap_start_reg <= 1'b0;
+        grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_start_reg <= 1'b0;
     end else begin
         if ((1'b1 == ap_CS_fsm_state4)) begin
-            grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_ap_start_reg <= 1'b1;
-        end else if ((grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_ap_ready == 1'b1)) begin
-            grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_ap_start_reg <= 1'b0;
+            grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_start_reg <= 1'b1;
+        end else if ((grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_ready == 1'b1)) begin
+            grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_start_reg <= 1'b0;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_start_reg <= 1'b0;
+        grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_start_reg <= 1'b0;
     end else begin
-        if (((icmp_ln18_fu_807_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state2))) begin
-            grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_start_reg <= 1'b1;
-        end else if ((grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_ready == 1'b1)) begin
-            grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_start_reg <= 1'b0;
+        if ((1'b1 == ap_CS_fsm_state8)) begin
+            grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_start_reg <= 1'b1;
+        end else if ((grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_ready == 1'b1)) begin
+            grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_start_reg <= 1'b0;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_ap_start_reg <= 1'b0;
+        grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_start_reg <= 1'b0;
     end else begin
-        if (((icmp_ln18_fu_807_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state2))) begin
-            grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_ap_start_reg <= 1'b1;
-        end else if ((grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_ap_ready == 1'b1)) begin
-            grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_ap_start_reg <= 1'b0;
+        if (((icmp_ln18_fu_845_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state2))) begin
+            grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_start_reg <= 1'b1;
+        end else if ((grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_ready == 1'b1)) begin
+            grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_start_reg <= 1'b0;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        grp_welford_covariance_4_Pipeline_update_mean_fu_495_ap_start_reg <= 1'b0;
-    end else begin
-        if ((1'b1 == ap_CS_fsm_state6)) begin
-            grp_welford_covariance_4_Pipeline_update_mean_fu_495_ap_start_reg <= 1'b1;
-        end else if ((grp_welford_covariance_4_Pipeline_update_mean_fu_495_ap_ready == 1'b1)) begin
-            grp_welford_covariance_4_Pipeline_update_mean_fu_495_ap_start_reg <= 1'b0;
-        end
-    end
-end
-
-always @ (posedge ap_clk) begin
-    if (ap_rst == 1'b1) begin
-        grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_ap_start_reg <= 1'b0;
+        grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_start_reg <= 1'b0;
     end else begin
         if ((1'b1 == ap_CS_fsm_state6)) begin
-            grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_ap_start_reg <= 1'b1;
-        end else if ((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_ap_ready == 1'b1)) begin
-            grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_ap_start_reg <= 1'b0;
+            grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_start_reg <= 1'b1;
+        end else if ((grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_ready == 1'b1)) begin
+            grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_start_reg <= 1'b0;
+        end
+    end
+end
+
+always @ (posedge ap_clk) begin
+    if (ap_rst == 1'b1) begin
+        grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_start_reg <= 1'b0;
+    end else begin
+        if ((1'b1 == ap_CS_fsm_state6)) begin
+            grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_start_reg <= 1'b1;
+        end else if ((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_ready == 1'b1)) begin
+            grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_start_reg <= 1'b0;
         end
     end
 end
@@ -987,477 +1007,482 @@ end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_im_10_fu_314 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_10_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_im_10_fu_314 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_10_o;
+        R_im_10_fu_326 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_10_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_im_10_fu_326 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_10_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_im_11_fu_318 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_11_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_im_11_fu_318 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_11_o;
+        R_im_11_fu_330 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_11_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_im_11_fu_330 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_11_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_im_12_fu_322 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_12_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_im_12_fu_322 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_12_o;
+        R_im_12_fu_334 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_12_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_im_12_fu_334 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_12_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_im_13_fu_326 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_13_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_im_13_fu_326 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_13_o;
+        R_im_13_fu_338 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_13_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_im_13_fu_338 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_13_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_im_14_fu_330 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_14_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_im_14_fu_330 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_14_o;
+        R_im_14_fu_342 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_14_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_im_14_fu_342 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_14_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_im_15_fu_334 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_15_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_im_15_fu_334 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_15_o;
+        R_im_15_fu_346 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_15_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_im_15_fu_346 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_15_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_im_1_fu_278 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_1_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_im_1_fu_278 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_1_o;
+        R_im_1_fu_290 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_1_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_im_1_fu_290 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_1_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_im_2_fu_282 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_2_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_im_2_fu_282 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_2_o;
+        R_im_2_fu_294 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_2_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_im_2_fu_294 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_2_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_im_3_fu_286 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_3_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_im_3_fu_286 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_3_o;
+        R_im_3_fu_298 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_3_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_im_3_fu_298 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_3_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_im_4_fu_290 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_4_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_im_4_fu_290 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_4_o;
+        R_im_4_fu_302 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_4_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_im_4_fu_302 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_4_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_im_5_fu_294 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_5_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_im_5_fu_294 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_5_o;
+        R_im_5_fu_306 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_5_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_im_5_fu_306 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_5_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_im_6_fu_298 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_6_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_im_6_fu_298 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_6_o;
+        R_im_6_fu_310 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_6_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_im_6_fu_310 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_6_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_im_7_fu_302 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_7_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_im_7_fu_302 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_7_o;
+        R_im_7_fu_314 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_7_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_im_7_fu_314 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_7_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_im_8_fu_306 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_8_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_im_8_fu_306 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_8_o;
+        R_im_8_fu_318 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_8_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_im_8_fu_318 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_8_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_im_9_fu_310 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_9_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_im_9_fu_310 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_9_o;
+        R_im_9_fu_322 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_9_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_im_9_fu_322 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_9_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_im_fu_274 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_im_fu_274 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_im_o;
+        R_im_fu_286 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_im_fu_286 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_re_10_fu_250 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_10_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_re_10_fu_250 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_10_o;
+        R_re_10_fu_262 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_10_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_re_10_fu_262 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_10_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_re_11_fu_254 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_11_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_re_11_fu_254 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_11_o;
+        R_re_11_fu_266 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_11_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_re_11_fu_266 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_11_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_re_12_fu_258 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_12_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_re_12_fu_258 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_12_o;
+        R_re_12_fu_270 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_12_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_re_12_fu_270 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_12_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_re_13_fu_262 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_13_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_re_13_fu_262 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_13_o;
+        R_re_13_fu_274 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_13_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_re_13_fu_274 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_13_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_re_14_fu_266 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_14_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_re_14_fu_266 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_14_o;
+        R_re_14_fu_278 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_14_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_re_14_fu_278 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_14_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_re_15_fu_270 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_15_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_re_15_fu_270 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_15_o;
+        R_re_15_fu_282 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_15_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_re_15_fu_282 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_15_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_re_1_fu_214 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_1_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_re_1_fu_214 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_1_o;
+        R_re_1_fu_226 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_1_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_re_1_fu_226 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_1_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_re_2_fu_218 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_2_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_re_2_fu_218 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_2_o;
+        R_re_2_fu_230 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_2_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_re_2_fu_230 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_2_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_re_3_fu_222 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_3_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_re_3_fu_222 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_3_o;
+        R_re_3_fu_234 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_3_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_re_3_fu_234 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_3_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_re_4_fu_226 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_4_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_re_4_fu_226 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_4_o;
+        R_re_4_fu_238 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_4_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_re_4_fu_238 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_4_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_re_5_fu_230 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_5_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_re_5_fu_230 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_5_o;
+        R_re_5_fu_242 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_5_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_re_5_fu_242 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_5_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_re_6_fu_234 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_6_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_re_6_fu_234 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_6_o;
+        R_re_6_fu_246 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_6_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_re_6_fu_246 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_6_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_re_7_fu_238 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_7_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_re_7_fu_238 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_7_o;
+        R_re_7_fu_250 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_7_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_re_7_fu_250 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_7_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_re_8_fu_242 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_8_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_re_8_fu_242 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_8_o;
+        R_re_8_fu_254 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_8_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_re_8_fu_254 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_8_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_re_9_fu_246 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_9_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_re_9_fu_246 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_9_o;
+        R_re_9_fu_258 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_9_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_re_9_fu_258 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_9_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        R_re_fu_210 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        R_re_fu_210 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_R_re_o;
+        R_re_fu_222 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        R_re_fu_222 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_o;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        m_fu_46 <= 9'd0;
-    end else if (((icmp_ln18_fu_807_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state2))) begin
-        m_fu_46 <= m_1_fu_813_p2;
+        m_fu_58 <= 31'd0;
+    end else if (((icmp_ln18_fu_845_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state2))) begin
+        m_fu_58 <= m_1_fu_850_p2;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_0172376_fu_66 <= 32'd0;
+        mux_case_0172376_i_fu_78 <= 32'd0;
     end else if ((1'b1 == ap_CS_fsm_state4)) begin
-        mux_case_0172376_fu_66 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_0172374_out;
+        mux_case_0172376_i_fu_78 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_0172374_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_0176396_fu_82 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_0176397_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        mux_case_0176396_fu_82 <= grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_0176397_out;
+        mux_case_0176396_i_fu_94 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_0176397_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        mux_case_0176396_i_fu_94 <= grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_0176397_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_0180418_fu_98 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_0180419_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        mux_case_0180418_fu_98 <= grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_0180419_out;
+        mux_case_0180418_i_fu_110 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_0180419_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        mux_case_0180418_i_fu_110 <= grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_0180419_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_0208467_fu_114 <= 32'd0;
+        mux_case_0208467_i_fu_126 <= 32'd0;
     end else if ((1'b1 == ap_CS_fsm_state6)) begin
-        mux_case_0208467_fu_114 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_0208465_out;
+        mux_case_0208467_i_fu_126 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0208465_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_0212493_fu_130 <= 32'd0;
+        mux_case_0212493_i_fu_142 <= 32'd0;
     end else if ((1'b1 == ap_CS_fsm_state6)) begin
-        mux_case_0212493_fu_130 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_0212491_out;
+        mux_case_0212493_i_fu_142 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0212491_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_0354_fu_50 <= 32'd0;
+        mux_case_0354_i_fu_62 <= 32'd0;
     end else if ((1'b1 == ap_CS_fsm_state4)) begin
-        mux_case_0354_fu_50 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_0352_out;
+        mux_case_0354_i_fu_62 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_0352_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_1173380_fu_70 <= 32'd0;
+        mux_case_1173380_i_fu_82 <= 32'd0;
     end else if ((1'b1 == ap_CS_fsm_state4)) begin
-        mux_case_1173380_fu_70 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_1173378_out;
+        mux_case_1173380_i_fu_82 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_1173378_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_1177400_fu_86 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_1177401_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        mux_case_1177400_fu_86 <= grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_1177401_out;
+        mux_case_1177400_i_fu_98 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_1177401_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        mux_case_1177400_i_fu_98 <= grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_1177401_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_1181422_fu_102 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_1181423_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        mux_case_1181422_fu_102 <= grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_1181423_out;
+        mux_case_1181422_i_fu_114 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_1181423_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        mux_case_1181422_i_fu_114 <= grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_1181423_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_1209472_fu_118 <= 32'd0;
+        mux_case_1209472_i_fu_130 <= 32'd0;
     end else if ((1'b1 == ap_CS_fsm_state6)) begin
-        mux_case_1209472_fu_118 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_1209470_out;
+        mux_case_1209472_i_fu_130 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1209470_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_1213498_fu_134 <= 32'd0;
+        mux_case_1213498_i_fu_146 <= 32'd0;
     end else if ((1'b1 == ap_CS_fsm_state6)) begin
-        mux_case_1213498_fu_134 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_1213496_out;
+        mux_case_1213498_i_fu_146 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1213496_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_1358_fu_54 <= 32'd0;
+        mux_case_1358_i_fu_66 <= 32'd0;
     end else if ((1'b1 == ap_CS_fsm_state4)) begin
-        mux_case_1358_fu_54 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_1356_out;
+        mux_case_1358_i_fu_66 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_1356_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_2174386_fu_74 <= 32'd0;
+        mux_case_2174386_i_fu_86 <= 32'd0;
     end else if ((1'b1 == ap_CS_fsm_state4)) begin
-        mux_case_2174386_fu_74 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_2174384_out;
+        mux_case_2174386_i_fu_86 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_2174384_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_2178406_fu_90 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_2178407_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        mux_case_2178406_fu_90 <= grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_2178407_out;
+        mux_case_2178406_i_fu_102 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_2178407_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        mux_case_2178406_i_fu_102 <= grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_2178407_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_2182428_fu_106 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_2182429_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        mux_case_2182428_fu_106 <= grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_2182429_out;
+        mux_case_2182428_i_fu_118 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_2182429_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        mux_case_2182428_i_fu_118 <= grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_2182429_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_2210479_fu_122 <= 32'd0;
+        mux_case_2210479_i_fu_134 <= 32'd0;
     end else if ((1'b1 == ap_CS_fsm_state6)) begin
-        mux_case_2210479_fu_122 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_2210477_out;
+        mux_case_2210479_i_fu_134 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_2210477_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_2214505_fu_138 <= 32'd0;
+        mux_case_2214505_i_fu_150 <= 32'd0;
     end else if ((1'b1 == ap_CS_fsm_state6)) begin
-        mux_case_2214505_fu_138 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_2214503_out;
+        mux_case_2214505_i_fu_150 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_2214503_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_2364_fu_58 <= 32'd0;
+        mux_case_2364_i_fu_70 <= 32'd0;
     end else if ((1'b1 == ap_CS_fsm_state4)) begin
-        mux_case_2364_fu_58 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_2362_out;
+        mux_case_2364_i_fu_70 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_2362_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_3175392_fu_78 <= 32'd0;
+        mux_case_3175392_i_fu_90 <= 32'd0;
     end else if ((1'b1 == ap_CS_fsm_state4)) begin
-        mux_case_3175392_fu_78 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_3175390_out;
+        mux_case_3175392_i_fu_90 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_3175390_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_3179412_fu_94 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_3179413_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        mux_case_3179412_fu_94 <= grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_3179413_out;
+        mux_case_3179412_i_fu_106 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_3179413_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        mux_case_3179412_i_fu_106 <= grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_3179413_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_3183434_fu_110 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_3183435_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
-        mux_case_3183434_fu_110 <= grp_welford_covariance_4_Pipeline_update_mean_fu_495_mux_case_3183435_out;
+        mux_case_3183434_i_fu_122 <= 32'd0;
+    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_3183435_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+        mux_case_3183434_i_fu_122 <= grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_3183435_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_3211486_fu_126 <= 32'd0;
+        mux_case_3211486_i_fu_138 <= 32'd0;
     end else if ((1'b1 == ap_CS_fsm_state6)) begin
-        mux_case_3211486_fu_126 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_3211484_out;
+        mux_case_3211486_i_fu_138 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_3211484_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_3215512_fu_142 <= 32'd0;
+        mux_case_3215512_i_fu_154 <= 32'd0;
     end else if ((1'b1 == ap_CS_fsm_state6)) begin
-        mux_case_3215512_fu_142 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_mux_case_3215510_out;
+        mux_case_3215512_i_fu_154 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_3215510_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_3370_fu_62 <= 32'd0;
+        mux_case_3370_i_fu_74 <= 32'd0;
     end else if ((1'b1 == ap_CS_fsm_state4)) begin
-        mux_case_3370_fu_62 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_mux_case_3368_out;
-    end
-end
-
-always @ (posedge ap_clk) begin
-    if ((1'b1 == ap_CS_fsm_state4)) begin
-        conv_reg_1984 <= grp_fu_515_p1;
-        mux_case_0176396_load_reg_1896 <= mux_case_0176396_fu_82;
-        mux_case_0180418_load_reg_1916 <= mux_case_0180418_fu_98;
-        mux_case_1177400_load_reg_1901 <= mux_case_1177400_fu_86;
-        mux_case_1181422_load_reg_1921 <= mux_case_1181422_fu_102;
-        mux_case_2178406_load_reg_1906 <= mux_case_2178406_fu_90;
-        mux_case_2182428_load_reg_1926 <= mux_case_2182428_fu_106;
-        mux_case_3179412_load_reg_1911 <= mux_case_3179412_fu_94;
-        mux_case_3183434_load_reg_1931 <= mux_case_3183434_fu_110;
+        mux_case_3370_i_fu_74 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_3368_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state2)) begin
-        m_1_reg_1702 <= m_1_fu_813_p2;
+        m_1_reg_1745 <= m_1_fu_850_p2;
+    end
+end
+
+always @ (posedge ap_clk) begin
+    if ((1'b1 == ap_CS_fsm_state4)) begin
+        mux_case_0176396_i_load_reg_1779 <= mux_case_0176396_i_fu_94;
+        mux_case_0180418_i_load_reg_1799 <= mux_case_0180418_i_fu_110;
+        mux_case_1177400_i_load_reg_1784 <= mux_case_1177400_i_fu_98;
+        mux_case_1181422_i_load_reg_1804 <= mux_case_1181422_i_fu_114;
+        mux_case_2178406_i_load_reg_1789 <= mux_case_2178406_i_fu_102;
+        mux_case_2182428_i_load_reg_1809 <= mux_case_2182428_i_fu_118;
+        mux_case_3179412_i_load_reg_1794 <= mux_case_3179412_i_fu_106;
+        mux_case_3183434_i_load_reg_1814 <= mux_case_3183434_i_fu_122;
+    end
+end
+
+always @ (posedge ap_clk) begin
+    if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state4))) begin
+        reg_547 <= grp_fu_542_p1;
     end
 end
 
@@ -1472,7 +1497,7 @@ end
 assign ap_ST_fsm_state2_blk = 1'b0;
 
 always @ (*) begin
-    if ((grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_ap_done == 1'b0)) begin
+    if ((grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_done == 1'b0)) begin
         ap_ST_fsm_state3_blk = 1'b1;
     end else begin
         ap_ST_fsm_state3_blk = 1'b0;
@@ -1482,7 +1507,7 @@ end
 assign ap_ST_fsm_state4_blk = 1'b0;
 
 always @ (*) begin
-    if ((grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_ap_done == 1'b0)) begin
+    if ((grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_done == 1'b0)) begin
         ap_ST_fsm_state5_blk = 1'b1;
     end else begin
         ap_ST_fsm_state5_blk = 1'b0;
@@ -1499,16 +1524,18 @@ always @ (*) begin
     end
 end
 
+assign ap_ST_fsm_state8_blk = 1'b0;
+
 always @ (*) begin
-    if ((grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_done == 1'b0)) begin
-        ap_ST_fsm_state8_blk = 1'b1;
+    if ((grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_done == 1'b0)) begin
+        ap_ST_fsm_state9_blk = 1'b1;
     end else begin
-        ap_ST_fsm_state8_blk = 1'b0;
+        ap_ST_fsm_state9_blk = 1'b0;
     end
 end
 
 always @ (*) begin
-    if (((1'b1 == ap_CS_fsm_state8) & (grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_done == 1'b1))) begin
+    if (((grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state9))) begin
         ap_done = 1'b1;
     end else begin
         ap_done = ap_done_reg;
@@ -1524,215 +1551,241 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state7)) begin
-        grp_fu_2013_ce = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2013_p_ce;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2013_ce = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2013_p_ce;
+    if ((~((ap_done_reg == 1'b1) | (real_start == 1'b0)) & (1'b1 == ap_CS_fsm_state1))) begin
+        args_num_snapshots_c_blk_n = args_num_snapshots_c_full_n;
     end else begin
-        grp_fu_2013_ce = 1'b1;
+        args_num_snapshots_c_blk_n = 1'b1;
+    end
+end
+
+always @ (*) begin
+    if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
+        args_num_snapshots_c_write_local = 1'b1;
+    end else begin
+        args_num_snapshots_c_write_local = 1'b0;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state7)) begin
-        grp_fu_2013_p0 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2013_p_din0;
+        grp_fu_1987_ce = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_ce;
     end else if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2013_p0 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2013_p_din0;
+        grp_fu_1987_ce = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_ce;
     end else begin
-        grp_fu_2013_p0 = 'bx;
+        grp_fu_1987_ce = 1'b1;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state7)) begin
-        grp_fu_2013_p1 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2013_p_din1;
+        grp_fu_1987_p0 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_din0;
     end else if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2013_p1 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2013_p_din1;
+        grp_fu_1987_p0 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_din0;
     end else begin
-        grp_fu_2013_p1 = 'bx;
+        grp_fu_1987_p0 = 'bx;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state7)) begin
-        grp_fu_2017_ce = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2017_p_ce;
+        grp_fu_1987_p1 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_din1;
     end else if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2017_ce = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2017_p_ce;
+        grp_fu_1987_p1 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_din1;
     end else begin
-        grp_fu_2017_ce = 1'b1;
+        grp_fu_1987_p1 = 'bx;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state7)) begin
-        grp_fu_2017_p0 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2017_p_din0;
+        grp_fu_1991_ce = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_ce;
     end else if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2017_p0 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2017_p_din0;
+        grp_fu_1991_ce = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_ce;
     end else begin
-        grp_fu_2017_p0 = 'bx;
+        grp_fu_1991_ce = 1'b1;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state7)) begin
-        grp_fu_2017_p1 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2017_p_din1;
+        grp_fu_1991_p0 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_din0;
     end else if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2017_p1 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2017_p_din1;
+        grp_fu_1991_p0 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_din0;
     end else begin
-        grp_fu_2017_p1 = 'bx;
+        grp_fu_1991_p0 = 'bx;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state7)) begin
-        grp_fu_2021_ce = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2021_p_ce;
+        grp_fu_1991_p1 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_din1;
     end else if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2021_ce = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2021_p_ce;
+        grp_fu_1991_p1 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_din1;
     end else begin
-        grp_fu_2021_ce = 1'b1;
+        grp_fu_1991_p1 = 'bx;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state7)) begin
-        grp_fu_2021_opcode = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2021_p_opcode;
+        grp_fu_1995_ce = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_ce;
     end else if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2021_opcode = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2021_p_opcode;
+        grp_fu_1995_ce = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_ce;
     end else begin
-        grp_fu_2021_opcode = 'bx;
+        grp_fu_1995_ce = 1'b1;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state7)) begin
-        grp_fu_2021_p0 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2021_p_din0;
+        grp_fu_1995_opcode = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_opcode;
     end else if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2021_p0 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2021_p_din0;
+        grp_fu_1995_opcode = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_opcode;
     end else begin
-        grp_fu_2021_p0 = 'bx;
+        grp_fu_1995_opcode = 'bx;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state7)) begin
-        grp_fu_2021_p1 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2021_p_din1;
+        grp_fu_1995_p0 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_din0;
     end else if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2021_p1 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2021_p_din1;
+        grp_fu_1995_p0 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_din0;
     end else begin
-        grp_fu_2021_p1 = 'bx;
+        grp_fu_1995_p0 = 'bx;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state7)) begin
-        grp_fu_2025_ce = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2025_p_ce;
+        grp_fu_1995_p1 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_din1;
     end else if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2025_ce = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2025_p_ce;
+        grp_fu_1995_p1 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_din1;
     end else begin
-        grp_fu_2025_ce = 1'b1;
+        grp_fu_1995_p1 = 'bx;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state7)) begin
-        grp_fu_2025_opcode = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2025_p_opcode;
+        grp_fu_1999_ce = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_ce;
     end else if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2025_opcode = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2025_p_opcode;
+        grp_fu_1999_ce = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_ce;
     end else begin
-        grp_fu_2025_opcode = 'bx;
+        grp_fu_1999_ce = 1'b1;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state7)) begin
-        grp_fu_2025_p0 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2025_p_din0;
+        grp_fu_1999_opcode = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_opcode;
     end else if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2025_p0 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2025_p_din0;
+        grp_fu_1999_opcode = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_opcode;
     end else begin
-        grp_fu_2025_p0 = 'bx;
+        grp_fu_1999_opcode = 'bx;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state7)) begin
-        grp_fu_2025_p1 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_grp_fu_2025_p_din1;
+        grp_fu_1999_p0 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_din0;
     end else if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2025_p1 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2025_p_din1;
+        grp_fu_1999_p0 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_din0;
     end else begin
-        grp_fu_2025_p1 = 'bx;
+        grp_fu_1999_p0 = 'bx;
     end
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2029_ce = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2029_p_ce;
-    end else if ((1'b1 == ap_CS_fsm_state8)) begin
-        grp_fu_2029_ce = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_grp_fu_2029_p_ce;
+    if ((1'b1 == ap_CS_fsm_state7)) begin
+        grp_fu_1999_p1 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_din1;
+    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+        grp_fu_1999_p1 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_din1;
     end else begin
-        grp_fu_2029_ce = 1'b1;
+        grp_fu_1999_p1 = 'bx;
     end
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2029_p0 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2029_p_din0;
-    end else if ((1'b1 == ap_CS_fsm_state8)) begin
-        grp_fu_2029_p0 = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_grp_fu_2029_p_din0;
+    if ((1'b1 == ap_CS_fsm_state9)) begin
+        grp_fu_2003_ce = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_ce;
+    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+        grp_fu_2003_ce = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2003_p_ce;
     end else begin
-        grp_fu_2029_p0 = 'bx;
+        grp_fu_2003_ce = 1'b1;
     end
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2029_p1 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2029_p_din1;
-    end else if ((1'b1 == ap_CS_fsm_state8)) begin
-        grp_fu_2029_p1 = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_grp_fu_2029_p_din1;
+    if ((1'b1 == ap_CS_fsm_state9)) begin
+        grp_fu_2003_p0 = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_din0;
+    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+        grp_fu_2003_p0 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2003_p_din0;
     end else begin
-        grp_fu_2029_p1 = 'bx;
+        grp_fu_2003_p0 = 'bx;
     end
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2033_ce = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2033_p_ce;
-    end else if ((1'b1 == ap_CS_fsm_state8)) begin
-        grp_fu_2033_ce = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_grp_fu_2033_p_ce;
+    if ((1'b1 == ap_CS_fsm_state9)) begin
+        grp_fu_2003_p1 = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_din1;
+    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+        grp_fu_2003_p1 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2003_p_din1;
     end else begin
-        grp_fu_2033_ce = 1'b1;
+        grp_fu_2003_p1 = 'bx;
     end
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2033_p0 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2033_p_din0;
-    end else if ((1'b1 == ap_CS_fsm_state8)) begin
-        grp_fu_2033_p0 = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_grp_fu_2033_p_din0;
+    if ((1'b1 == ap_CS_fsm_state9)) begin
+        grp_fu_2007_ce = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2007_p_ce;
+    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+        grp_fu_2007_ce = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2007_p_ce;
     end else begin
-        grp_fu_2033_p0 = 'bx;
+        grp_fu_2007_ce = 1'b1;
     end
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2033_p1 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_grp_fu_2033_p_din1;
-    end else if ((1'b1 == ap_CS_fsm_state8)) begin
-        grp_fu_2033_p1 = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_grp_fu_2033_p_din1;
+    if ((1'b1 == ap_CS_fsm_state9)) begin
+        grp_fu_2007_p0 = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2007_p_din0;
+    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+        grp_fu_2007_p0 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2007_p_din0;
     end else begin
-        grp_fu_2033_p1 = 'bx;
+        grp_fu_2007_p0 = 'bx;
     end
 end
 
 always @ (*) begin
-    if (((1'b1 == ap_CS_fsm_state4) | ((1'b1 == ap_CS_fsm_state3) & (grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_ap_done == 1'b1)))) begin
-        grp_fu_515_ce = 1'b1;
+    if ((1'b1 == ap_CS_fsm_state9)) begin
+        grp_fu_2007_p1 = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2007_p_din1;
+    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+        grp_fu_2007_p1 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2007_p_din1;
     end else begin
-        grp_fu_515_ce = 1'b0;
+        grp_fu_2007_p1 = 'bx;
     end
 end
 
 always @ (*) begin
-    if (((1'b1 == ap_CS_fsm_state8) & (grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_done == 1'b1))) begin
+    if (((1'b1 == ap_CS_fsm_state2) | (1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state4) | ((1'b1 == ap_CS_fsm_state3) & (grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_done == 1'b1)))) begin
+        grp_fu_542_ce = 1'b1;
+    end else begin
+        grp_fu_542_ce = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if ((1'b1 == ap_CS_fsm_state3)) begin
+        grp_fu_542_p0 = m_1_cast_i_fu_893_p1;
+    end else if ((1'b1 == ap_CS_fsm_state2)) begin
+        grp_fu_542_p0 = p_read;
+    end else begin
+        grp_fu_542_p0 = 'bx;
+    end
+end
+
+always @ (*) begin
+    if (((grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state9))) begin
         internal_ap_ready = 1'b1;
     end else begin
         internal_ap_ready = 1'b0;
@@ -1740,8 +1793,8 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state8)) begin
-        matrixCovarianceStrm_write = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_matrixCovarianceStrm_write;
+    if ((1'b1 == ap_CS_fsm_state9)) begin
+        matrixCovarianceStrm_write = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_matrixCovarianceStrm_write;
     end else begin
         matrixCovarianceStrm_write = 1'b0;
     end
@@ -1765,7 +1818,7 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state3)) begin
-        vectorXStrm_read = grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_vectorXStrm_read;
+        vectorXStrm_read = grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_vectorXStrm_read;
     end else begin
         vectorXStrm_read = 1'b0;
     end
@@ -1781,14 +1834,14 @@ always @ (*) begin
             end
         end
         ap_ST_fsm_state2 : begin
-            if (((icmp_ln18_fu_807_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state2))) begin
+            if (((icmp_ln18_fu_845_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state2))) begin
                 ap_NS_fsm = ap_ST_fsm_state8;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state3;
             end
         end
         ap_ST_fsm_state3 : begin
-            if (((1'b1 == ap_CS_fsm_state3) & (grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_ap_done == 1'b1))) begin
+            if (((1'b1 == ap_CS_fsm_state3) & (grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_done == 1'b1))) begin
                 ap_NS_fsm = ap_ST_fsm_state4;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state3;
@@ -1798,7 +1851,7 @@ always @ (*) begin
             ap_NS_fsm = ap_ST_fsm_state5;
         end
         ap_ST_fsm_state5 : begin
-            if (((grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state5))) begin
+            if (((1'b1 == ap_CS_fsm_state5) & (grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_done == 1'b1))) begin
                 ap_NS_fsm = ap_ST_fsm_state6;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state5;
@@ -1815,10 +1868,13 @@ always @ (*) begin
             end
         end
         ap_ST_fsm_state8 : begin
-            if (((1'b1 == ap_CS_fsm_state8) & (grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_done == 1'b1))) begin
+            ap_NS_fsm = ap_ST_fsm_state9;
+        end
+        ap_ST_fsm_state9 : begin
+            if (((grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state9))) begin
                 ap_NS_fsm = ap_ST_fsm_state1;
             end else begin
-                ap_NS_fsm = ap_ST_fsm_state8;
+                ap_NS_fsm = ap_ST_fsm_state9;
             end
         end
         default : begin
@@ -1843,34 +1899,42 @@ assign ap_CS_fsm_state7 = ap_CS_fsm[32'd6];
 
 assign ap_CS_fsm_state8 = ap_CS_fsm[32'd7];
 
+assign ap_CS_fsm_state9 = ap_CS_fsm[32'd8];
+
 always @ (*) begin
-    ap_block_state1 = ((ap_done_reg == 1'b1) | (real_start == 1'b0));
+    ap_block_state1 = ((args_num_snapshots_c_full_n == 1'b0) | (ap_done_reg == 1'b1) | (real_start == 1'b0));
 end
 
 always @ (*) begin
-    ap_block_state7_on_subcall_done = ((grp_welford_covariance_4_Pipeline_update_mean_fu_495_ap_done == 1'b0) | (grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_ap_done == 1'b0));
+    ap_block_state7_on_subcall_done = ((grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_done == 1'b0) | (grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_done == 1'b0));
 end
 
 assign ap_ready = internal_ap_ready;
 
-assign grp_fu_515_p0 = m_1_reg_1702;
+assign args_num_snapshots_c_din = p_read;
 
-assign grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_ap_start = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_398_ap_start_reg;
+assign args_num_snapshots_c_write = args_num_snapshots_c_write_local;
 
-assign grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_start = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_ap_start_reg;
+assign grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_start = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_start_reg;
 
-assign grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_ap_start = grp_welford_covariance_4_Pipeline_read_data_vector_fu_338_ap_start_reg;
+assign grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_start = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_start_reg;
 
-assign grp_welford_covariance_4_Pipeline_update_mean_fu_495_ap_start = grp_welford_covariance_4_Pipeline_update_mean_fu_495_ap_start_reg;
+assign grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_start = grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_start_reg;
 
-assign grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_ap_start = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_435_ap_start_reg;
+assign grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_start = grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_start_reg;
 
-assign icmp_ln18_fu_807_p2 = ((m_fu_46 == 9'd500) ? 1'b1 : 1'b0);
+assign grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_start = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_start_reg;
 
-assign m_1_fu_813_p2 = (m_fu_46 + 9'd1);
+assign icmp_ln18_fu_845_p2 = (($signed(zext_ln18_fu_841_p1) < $signed(p_read)) ? 1'b1 : 1'b0);
 
-assign matrixCovarianceStrm_din = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_360_matrixCovarianceStrm_din;
+assign m_1_cast_i_fu_893_p1 = m_1_reg_1745;
+
+assign m_1_fu_850_p2 = (m_fu_58 + 31'd1);
+
+assign matrixCovarianceStrm_din = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_matrixCovarianceStrm_din;
 
 assign start_out = real_start;
+
+assign zext_ln18_fu_841_p1 = m_fu_58;
 
 endmodule //top_welford_covariance_4_s

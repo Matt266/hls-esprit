@@ -20,7 +20,7 @@ int main () {
     printf("Covariance Return Value: %d\n", ret);
     if (ret != 0) return ret+10;
 
-    ret = test_evd(1.2e-4);
+    ret = test_evd(1.2e-4, 180, 180);
     printf("EVD Return Value: %d\n", ret);
     if (ret != 0) return ret+20;
 

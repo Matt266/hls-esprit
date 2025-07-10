@@ -6186,17 +6186,13 @@ typename x_complex<T1>::MULT_RT operator*(const T1 &lhs, x_complex<T1> &rhs) {
 }
 # 6 "./top.hpp" 2
 
-
-constexpr int N = 4;
-
-constexpr int num_snapshots = 500;
-
-constexpr float c0 = 299792458.000000;
-
 struct top_axil_args{
     float Delta;
     float frequency;
     float c;
+    int num_snapshots;
+    int vec_iters;
+    int val_iters;
 };
 
 void top(top_axil_args *args,
@@ -54974,8 +54970,8 @@ void qr_single_iteration (hls::stream<hls::x_complex<float>> &matrixTinStrm, hls
         (matrixRStrm, matrixQStrm, matrixToutStrm);
 }
 # 68 "./qr_iteration.hpp"
-template<int N, int iters=180>
-void qr_iteration (hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm) {
+template<int N>
+void qr_iteration (hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm, int iters=180) {
 
     hls::stream<hls::x_complex<float>> matrixTinStrm;
 #pragma HLS STREAM variable = matrixTinStrm depth = N*N
@@ -55057,8 +55053,8 @@ void qr_single_iteration(hls::stream<hls::x_complex<float>> &matrixTinStrm, hls:
         (matrixUinStrm, matrixQStrm3, matrixUoutStrm);
 }
 # 160 "./qr_iteration.hpp"
-template<int N, int iters=180>
-void qr_iteration(hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm, hls::stream<hls::x_complex<float>> &matrixEigvecsStrm){
+template<int N>
+void qr_iteration(hls::stream<hls::x_complex<float>> &matrixAStrm, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm, hls::stream<hls::x_complex<float>> &matrixEigvecsStrm, int iters=180){
 
     hls::stream<hls::x_complex<float>> matrixTinStrm;
 #pragma HLS STREAM variable = matrixTinStrm depth = N*N
@@ -55798,13 +55794,15 @@ struct esprit_args{
     float frequency;
     float c;
     int num_snapshots;
+    int vec_iters;
+    int val_iters;
 };
 
 inline void output_number_sources(int numberSourceIn, int& numberSourcesOut){
     numberSourcesOut = numberSourceIn;
 }
 
-template <int N, int vec_iters=180, int val_iters=180>
+template <int N>
 void esprit(const esprit_args &args, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<float> &vectorDoAsStrm, int& numberSources, float clipping_tol_mdl=1e-6, float loading_val=1e-6, float clipping_tol=1e-6){
 #pragma HLS DATAFLOW
  hls::stream<hls::x_complex<float>> matrixCovarianceStrm;
@@ -55829,12 +55827,12 @@ void esprit(const esprit_args &args, hls::stream<hls::x_complex<float>> &vectorX
  int number_sources;
 
     welford_covariance<N>(args.num_snapshots, vectorXStrm, matrixCovarianceStrm);
-    qr_iteration<N, vec_iters>(matrixCovarianceStrm, vectorCovarianceEigvalsStrm, matrixCovarianceEigvecsStrm);
+    qr_iteration<N>(matrixCovarianceStrm, vectorCovarianceEigvalsStrm, matrixCovarianceEigvecsStrm, args.vec_iters);
     mdl<N>(args.num_snapshots, vectorCovarianceEigvalsStrm, number_sources, clipping_tol_mdl);
     partition_least_squares<N>(number_sources, matrixCovarianceEigvecsStrm, matrixTempLeastSquaresAStrm, matrixLeastSquaresBStrm);
     diagonal_loading<N-1>(matrixTempLeastSquaresAStrm, matrixLeastSquaresAStrm, loading_val);
     least_squares<N-1>(matrixLeastSquaresAStrm, matrixLeastSquaresBStrm, matrixPsiStrm);
-    qr_iteration<N-1, val_iters>(matrixPsiStrm, matrixTempPhiStrm);
+    qr_iteration<N-1>(matrixPsiStrm, matrixTempPhiStrm, args.val_iters);
     clip_to_zero<N-1>(matrixTempPhiStrm, matrixPhiStrm, clipping_tol);
     retrieve_doas<N-1>(args.Delta, args.frequency, args.c, matrixPhiStrm, vectorDoAsStrm);
     output_number_sources(number_sources, numberSources);
@@ -55857,11 +55855,14 @@ __attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args,
 #pragma HLS interface s_axilite port = args->Delta
 #pragma HLS interface s_axilite port = args->frequency
 #pragma HLS interface s_axilite port = args->c
+#pragma HLS interface s_axilite port = args->num_snapshots
+#pragma HLS interface s_axilite port = args->vec_iters
+#pragma HLS interface s_axilite port = args->val_iters
 
 #pragma HLS DATAFLOW
 
  int numberSources;
-    esprit_args internal_args = {.Delta = args->Delta, .frequency = args->frequency, .c=args->c, .num_snapshots = num_snapshots};
-    esprit<N, 50, 100>(internal_args, vectorXStrm, vectorDoAsStrm, numberSources);
+    esprit_args internal_args = {.Delta=args->Delta, .frequency=args->frequency, .c=args->c, .num_snapshots = args->num_snapshots, .vec_iters=args->vec_iters, .val_iters=args->val_iters};
+    esprit<4>(internal_args, vectorXStrm, vectorDoAsStrm, numberSources);
     NumberSourcesStrm.write(numberSources);
 }

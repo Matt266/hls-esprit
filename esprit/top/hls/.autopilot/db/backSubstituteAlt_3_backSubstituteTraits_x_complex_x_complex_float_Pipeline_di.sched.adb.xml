@@ -171,10 +171,10 @@ for.body.split:0 %zext_ln286 = zext i2 %i_9
 
 <Node id="14" bw="4" op_0_bw="4" op_1_bw="2" op_2_bw="2">
 <![CDATA[
-for.body.split:1 %tmp_30 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %i_9, i2 0
+for.body.split:1 %tmp_42 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %i_9, i2 0
 
 ]]></Node>
-<StgValue><ssdm name="tmp_30"/></StgValue>
+<StgValue><ssdm name="tmp_42"/></StgValue>
 </operation>
 
 <operation id="18" st_id="1" stage="1" lat="1">
@@ -187,7 +187,7 @@ for.body.split:1 %tmp_30 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, 
 
 <Node id="15" bw="64" op_0_bw="4">
 <![CDATA[
-for.body.split:2 %zext_ln288 = zext i4 %tmp_30
+for.body.split:2 %zext_ln288 = zext i4 %tmp_42
 
 ]]></Node>
 <StgValue><ssdm name="zext_ln288"/></StgValue>
@@ -418,7 +418,7 @@ for.body.split:5 %speclooptripcount_ln286 = speclooptripcount void @_ssdm_op_Spe
 
 <Node id="19" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body.split:6 %specloopname_ln286 = specloopname void @_ssdm_op_SpecLoopName, void @empty_34
+for.body.split:6 %specloopname_ln286 = specloopname void @_ssdm_op_SpecLoopName, void @empty_36
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln286"/></StgValue>

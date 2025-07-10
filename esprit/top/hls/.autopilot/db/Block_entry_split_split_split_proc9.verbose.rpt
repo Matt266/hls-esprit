@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'Block_entry_split_split_split_proc9'
 ================================================================
-* Date:           Thu Jul 10 09:54:57 2025
+* Date:           Thu Jul 10 10:31:30 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -163,9 +163,9 @@ IsGatedGlobalClock: 0
 * FSM state operations: 
 
 State 1 <SV = 0> <Delay = 3.47>
-ST_1 : Operation 2 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %NumberSourcesStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 2 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 3 [1/1] (1.83ns)   --->   "%numberSources_read = read i32 @_ssdm_op_Read.ap_auto.i32P0A, i32 %numberSources" [top.cpp:22]   --->   Operation 3 'read' 'numberSources_read' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
-ST_1 : Operation 4 [1/1] (1.63ns)   --->   "%write_ln22 = write void @_ssdm_op_Write.ap_fifo.volatile.i32P0A, i32 %NumberSourcesStrm, i32 %numberSources_read" [top.cpp:22]   --->   Operation 4 'write' 'write_ln22' <Predicate = true> <Delay = 1.63> <CoreInst = "FIFO">   --->   Core 77 'FIFO' <Latency = 0> <II = 1> <Delay = 1.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_1 : Operation 2 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %NumberSourcesStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 2 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 3 [1/1] (1.83ns)   --->   "%numberSources_read = read i32 @_ssdm_op_Read.ap_auto.i32P0A, i32 %numberSources" [top.cpp:25]   --->   Operation 3 'read' 'numberSources_read' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_1 : Operation 4 [1/1] (1.63ns)   --->   "%write_ln25 = write void @_ssdm_op_Write.ap_fifo.volatile.i32P0A, i32 %NumberSourcesStrm, i32 %numberSources_read" [top.cpp:25]   --->   Operation 4 'write' 'write_ln25' <Predicate = true> <Delay = 1.63> <CoreInst = "FIFO">   --->   Core 77 'FIFO' <Latency = 0> <II = 1> <Delay = 1.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
 ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%ret_ln0 = ret"   --->   Operation 5 'ret' 'ret_ln0' <Predicate = true> <Delay = 0.00>
 
 
@@ -190,7 +190,7 @@ Port [ NumberSourcesStrm]:  wired=1; compound=1; hidden=0; nouse=0; global=0; st
 <method=bitvector/>
 specinterface_ln0  (specinterface) [ 00]
 numberSources_read (read         ) [ 00]
-write_ln22         (write        ) [ 00]
+write_ln25         (write        ) [ 00]
 ret_ln0            (ret          ) [ 00]
 </LifeTime>
 
@@ -229,7 +229,7 @@ ret_ln0            (ret          ) [ 00]
 <pin id="7" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_13"/></StgValue>
+<StgValue><ssdm name="empty_16"/></StgValue>
 </bind>
 </comp>
 
@@ -290,7 +290,7 @@ ret_ln0            (ret          ) [ 00]
 </bind>
 </comp>
 
-<comp id="24" class="1004" name="write_ln22_write_fu_24">
+<comp id="24" class="1004" name="write_ln25_write_fu_24">
 <pin_list>
 <pin id="25" dir="0" index="0" bw="0" slack="0"/>
 <pin id="26" dir="0" index="1" bw="32" slack="0"/>
@@ -299,7 +299,7 @@ ret_ln0            (ret          ) [ 00]
 </pin_list>
 <bind>
 <opcode="write(1151) " fcode="write"/>
-<opset="write_ln22/1 "/>
+<opset="write_ln25/1 "/>
 </bind>
 </comp>
 
@@ -341,7 +341,7 @@ ret_ln0            (ret          ) [ 00]
 |----------|-------------------------------|
 |   read   | numberSources_read_read_fu_18 |
 |----------|-------------------------------|
-|   write  |     write_ln22_write_fu_24    |
+|   write  |     write_ln25_write_fu_24    |
 |----------|-------------------------------|
 |   Total  |                               |
 |----------|-------------------------------|

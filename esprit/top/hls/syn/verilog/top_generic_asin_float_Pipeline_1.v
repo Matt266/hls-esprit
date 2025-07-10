@@ -93,7 +93,7 @@ wire   [54:0] zext_ln167_fu_344_p1;
 wire   [54:0] t_s_fu_348_p2;
 wire   [0:0] icmp_ln166_fu_338_p2;
 wire   [54:0] t_16_fu_354_p2;
-wire   [51:0] tmp_29_fu_391_p4;
+wire   [51:0] tmp_41_fu_391_p4;
 wire   [52:0] z_s_fu_401_p3;
 wire   [54:0] zext_ln173_fu_409_p1;
 wire   [54:0] sub_ln176_fu_413_p2;
@@ -393,7 +393,7 @@ assign t_s_fu_348_p2 = $signed(t_fu_78) >>> zext_ln167_fu_344_p1;
 
 assign tmp_15_fu_192_p3 = add_ln147_fu_186_p2[32'd6];
 
-assign tmp_29_fu_391_p4 = {{cordic_apfixed_circ_table_arctan_128_q0[125:74]}};
+assign tmp_41_fu_391_p4 = {{cordic_apfixed_circ_table_arctan_128_q0[125:74]}};
 
 assign tmp_fu_166_p3 = conv_i_i_i5225_i_fu_66[32'd54];
 
@@ -409,7 +409,7 @@ assign y_s2_fu_272_p2 = $signed(y_s_fu_254_p3) >>> zext_ln149_fu_262_p1;
 
 assign y_s_fu_254_p3 = ((tmp_15_fu_192_p3[0:0] == 1'b1) ? shl_ln148_fu_242_p2 : ashr_ln148_fu_248_p2);
 
-assign z_s_fu_401_p3 = {{tmp_29_fu_391_p4}, {1'd0}};
+assign z_s_fu_401_p3 = {{tmp_41_fu_391_p4}, {1'd0}};
 
 assign zext_ln114_1_fu_162_p1 = n_fu_74;
 

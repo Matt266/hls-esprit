@@ -322,10 +322,10 @@ entry:15 %k = fdiv i32 %mul_i, i32 %c
 
 <Node id="21" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-entry:13 %empty_90 = wait i32 @_ssdm_op_Wait
+entry:13 %empty_93 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_90"/></StgValue>
+<StgValue><ssdm name="empty_93"/></StgValue>
 </operation>
 
 <operation id="32" st_id="4" stage="3" lat="5">
@@ -1021,10 +1021,10 @@ entry:23 %tmp_i = call i32 @generic_asin<float>, i32 %x_assign_s, i126 %cordic_a
 
 <Node id="41" bw="32" op_0_bw="32" op_1_bw="32" op_2_bw="126" op_3_bw="0">
 <![CDATA[
-entry:33 %tmp_i_91 = call i32 @generic_asin<float>, i32 %x_assign_1, i126 %cordic_apfixed_circ_table_arctan_128
+entry:33 %tmp_i_94 = call i32 @generic_asin<float>, i32 %x_assign_1, i126 %cordic_apfixed_circ_table_arctan_128
 
 ]]></Node>
-<StgValue><ssdm name="tmp_i_91"/></StgValue>
+<StgValue><ssdm name="tmp_i_94"/></StgValue>
 </operation>
 
 <operation id="77" st_id="12" stage="1" lat="5">
@@ -1084,10 +1084,10 @@ entry:24 %mul2_i = fmul i32 %tmp_i, i32 57.2958
 
 <Node id="41" bw="32" op_0_bw="32" op_1_bw="32" op_2_bw="126" op_3_bw="0">
 <![CDATA[
-entry:33 %tmp_i_91 = call i32 @generic_asin<float>, i32 %x_assign_1, i126 %cordic_apfixed_circ_table_arctan_128
+entry:33 %tmp_i_94 = call i32 @generic_asin<float>, i32 %x_assign_1, i126 %cordic_apfixed_circ_table_arctan_128
 
 ]]></Node>
-<StgValue><ssdm name="tmp_i_91"/></StgValue>
+<StgValue><ssdm name="tmp_i_94"/></StgValue>
 </operation>
 
 <operation id="81" st_id="13" stage="2" lat="2">
@@ -1099,7 +1099,7 @@ entry:33 %tmp_i_91 = call i32 @generic_asin<float>, i32 %x_assign_1, i126 %cordi
 
 <Node id="42" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:34 %mul15_1_i = fmul i32 %tmp_i_91, i32 57.2958
+entry:34 %mul15_1_i = fmul i32 %tmp_i_94, i32 57.2958
 
 ]]></Node>
 <StgValue><ssdm name="mul15_1_i"/></StgValue>
@@ -1177,7 +1177,7 @@ entry:26 %store_ln28 = store i32 %mul2_i, i2 %DoAs_addr
 
 <Node id="42" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:34 %mul15_1_i = fmul i32 %tmp_i_91, i32 57.2958
+entry:34 %mul15_1_i = fmul i32 %tmp_i_94, i32 57.2958
 
 ]]></Node>
 <StgValue><ssdm name="mul15_1_i"/></StgValue>
@@ -1303,10 +1303,10 @@ entry:46 %store_ln28 = store i32 %mul15_2_i, i2 %DoAs_addr_2
 
 <Node id="55" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="0" op_3_bw="0" op_4_bw="0" op_5_bw="0" op_6_bw="0" op_7_bw="0">
 <![CDATA[
-entry:47 %empty_92 = wait i32 @_ssdm_op_Wait
+entry:47 %empty_95 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_92"/></StgValue>
+<StgValue><ssdm name="empty_95"/></StgValue>
 </operation>
 
 <operation id="95" st_id="16" stage="2" lat="2">
@@ -1381,7 +1381,7 @@ entry:4 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %ar
 
 <Node id="17" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:9 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPhiStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:9 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPhiStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -1396,7 +1396,7 @@ entry:9 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %ma
 
 <Node id="18" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:10 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:10 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -1426,10 +1426,10 @@ entry:48 %call_ln0 = call void @retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3, i32 %
 
 <Node id="57" bw="0">
 <![CDATA[
-entry:49 %ret_ln57 = ret
+entry:49 %ret_ln59 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln57"/></StgValue>
+<StgValue><ssdm name="ret_ln59"/></StgValue>
 </operation>
 </state>
 </state_list>
@@ -1515,7 +1515,7 @@ entry:49 %ret_ln57 = ret
 </dataflow>
 <dataflow id="156" from="c" to="k" fromId="18" toId="30">
 </dataflow>
-<dataflow id="157" from="_ssdm_op_Wait" to="empty_90" fromId="140" toId="31">
+<dataflow id="157" from="_ssdm_op_Wait" to="empty_93" fromId="140" toId="31">
 </dataflow>
 <dataflow id="158" from="mul_i" to="k" fromId="27" toId="32">
 </dataflow>
@@ -1707,11 +1707,11 @@ entry:49 %ret_ln57 = ret
 </dataflow>
 <dataflow id="256" from="cordic_apfixed_circ_table_arctan_128" to="tmp_i" fromId="125" toId="75">
 </dataflow>
-<dataflow id="257" from="generic_asin<float>" to="tmp_i_91" fromId="253" toId="76">
+<dataflow id="257" from="generic_asin<float>" to="tmp_i_94" fromId="253" toId="76">
 </dataflow>
-<dataflow id="258" from="x_assign_1" to="tmp_i_91" fromId="73" toId="76">
+<dataflow id="258" from="x_assign_1" to="tmp_i_94" fromId="73" toId="76">
 </dataflow>
-<dataflow id="259" from="cordic_apfixed_circ_table_arctan_128" to="tmp_i_91" fromId="125" toId="76">
+<dataflow id="259" from="cordic_apfixed_circ_table_arctan_128" to="tmp_i_94" fromId="125" toId="76">
 </dataflow>
 <dataflow id="260" from="angle_2" to="x_assign_2" fromId="62" toId="77">
 </dataflow>
@@ -1727,13 +1727,13 @@ entry:49 %ret_ln57 = ret
 </dataflow>
 <dataflow id="267" from="StgValue_266" to="mul2_i" fromId="266" toId="79">
 </dataflow>
-<dataflow id="268" from="generic_asin<float>" to="tmp_i_91" fromId="253" toId="80">
+<dataflow id="268" from="generic_asin<float>" to="tmp_i_94" fromId="253" toId="80">
 </dataflow>
-<dataflow id="269" from="x_assign_1" to="tmp_i_91" fromId="73" toId="80">
+<dataflow id="269" from="x_assign_1" to="tmp_i_94" fromId="73" toId="80">
 </dataflow>
-<dataflow id="270" from="cordic_apfixed_circ_table_arctan_128" to="tmp_i_91" fromId="125" toId="80">
+<dataflow id="270" from="cordic_apfixed_circ_table_arctan_128" to="tmp_i_94" fromId="125" toId="80">
 </dataflow>
-<dataflow id="271" from="tmp_i_91" to="mul15_1_i" fromId="80" toId="81">
+<dataflow id="271" from="tmp_i_94" to="mul15_1_i" fromId="80" toId="81">
 </dataflow>
 <dataflow id="272" from="StgValue_266" to="mul15_1_i" fromId="266" toId="81">
 </dataflow>
@@ -1757,7 +1757,7 @@ entry:49 %ret_ln57 = ret
 </dataflow>
 <dataflow id="282" from="DoAs_addr" to="store_ln28" fromId="84" toId="85">
 </dataflow>
-<dataflow id="283" from="tmp_i_91" to="mul15_1_i" fromId="80" toId="86">
+<dataflow id="283" from="tmp_i_94" to="mul15_1_i" fromId="80" toId="86">
 </dataflow>
 <dataflow id="284" from="StgValue_266" to="mul15_1_i" fromId="266" toId="86">
 </dataflow>
@@ -1795,7 +1795,7 @@ entry:49 %ret_ln57 = ret
 </dataflow>
 <dataflow id="301" from="DoAs_addr_2" to="store_ln28" fromId="92" toId="93">
 </dataflow>
-<dataflow id="302" from="_ssdm_op_Wait" to="empty_92" fromId="140" toId="94">
+<dataflow id="302" from="_ssdm_op_Wait" to="empty_95" fromId="140" toId="94">
 </dataflow>
 <dataflow id="304" from="retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3" to="call_ln0" fromId="303" toId="95">
 </dataflow>
@@ -1927,7 +1927,7 @@ entry:49 %ret_ln57 = ret
 </dataflow>
 <dataflow id="376" from="matrixPhiStrm" to="specinterface_ln0" fromId="122" toId="99">
 </dataflow>
-<dataflow id="378" from="empty_13" to="specinterface_ln0" fromId="377" toId="99">
+<dataflow id="378" from="empty_16" to="specinterface_ln0" fromId="377" toId="99">
 </dataflow>
 <dataflow id="379" from="StgValue_312" to="specinterface_ln0" fromId="312" toId="99">
 </dataflow>
@@ -1967,7 +1967,7 @@ entry:49 %ret_ln57 = ret
 </dataflow>
 <dataflow id="398" from="vectorDoAsStrm" to="specinterface_ln0" fromId="123" toId="100">
 </dataflow>
-<dataflow id="399" from="empty_13" to="specinterface_ln0" fromId="377" toId="100">
+<dataflow id="399" from="empty_16" to="specinterface_ln0" fromId="377" toId="100">
 </dataflow>
 <dataflow id="400" from="StgValue_312" to="specinterface_ln0" fromId="312" toId="100">
 </dataflow>

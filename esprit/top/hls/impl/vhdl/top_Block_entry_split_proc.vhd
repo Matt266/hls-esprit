@@ -20,9 +20,15 @@ port (
     args_Delta : IN STD_LOGIC_VECTOR (31 downto 0);
     args_frequency : IN STD_LOGIC_VECTOR (31 downto 0);
     args_c : IN STD_LOGIC_VECTOR (31 downto 0);
+    args_num_snapshots : IN STD_LOGIC_VECTOR (31 downto 0);
+    args_vec_iters : IN STD_LOGIC_VECTOR (31 downto 0);
+    args_val_iters : IN STD_LOGIC_VECTOR (31 downto 0);
     ap_return_0 : OUT STD_LOGIC_VECTOR (31 downto 0);
     ap_return_1 : OUT STD_LOGIC_VECTOR (31 downto 0);
-    ap_return_2 : OUT STD_LOGIC_VECTOR (31 downto 0) );
+    ap_return_2 : OUT STD_LOGIC_VECTOR (31 downto 0);
+    ap_return_3 : OUT STD_LOGIC_VECTOR (31 downto 0);
+    ap_return_4 : OUT STD_LOGIC_VECTOR (31 downto 0);
+    ap_return_5 : OUT STD_LOGIC_VECTOR (31 downto 0) );
 end;
 
 
@@ -42,12 +48,15 @@ attribute shreg_extract : string;
     signal ap_CS_fsm_state1 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state1 : signal is "none";
     signal ap_block_state1 : BOOLEAN;
-    signal internal_args_Delta_fu_28_p1 : STD_LOGIC_VECTOR (31 downto 0);
-    signal internal_args_frequency_fu_32_p1 : STD_LOGIC_VECTOR (31 downto 0);
-    signal internal_args_c_fu_36_p1 : STD_LOGIC_VECTOR (31 downto 0);
+    signal internal_args_Delta_fu_52_p1 : STD_LOGIC_VECTOR (31 downto 0);
+    signal internal_args_frequency_fu_56_p1 : STD_LOGIC_VECTOR (31 downto 0);
+    signal internal_args_c_fu_60_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal ap_return_0_preg : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
     signal ap_return_1_preg : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
     signal ap_return_2_preg : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
+    signal ap_return_3_preg : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
+    signal ap_return_4_preg : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
+    signal ap_return_5_preg : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
     signal ap_NS_fsm : STD_LOGIC_VECTOR (0 downto 0);
     signal ap_ST_fsm_state1_blk : STD_LOGIC;
     signal ap_ce_reg : STD_LOGIC;
@@ -93,7 +102,7 @@ begin
                 ap_return_0_preg <= ap_const_lv32_0;
             else
                 if (((ap_const_boolean_0 = ap_block_state1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
-                    ap_return_0_preg <= internal_args_Delta_fu_28_p1;
+                    ap_return_0_preg <= internal_args_Delta_fu_52_p1;
                 end if; 
             end if;
         end if;
@@ -107,7 +116,7 @@ begin
                 ap_return_1_preg <= ap_const_lv32_0;
             else
                 if (((ap_const_boolean_0 = ap_block_state1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
-                    ap_return_1_preg <= internal_args_frequency_fu_32_p1;
+                    ap_return_1_preg <= internal_args_frequency_fu_56_p1;
                 end if; 
             end if;
         end if;
@@ -121,7 +130,49 @@ begin
                 ap_return_2_preg <= ap_const_lv32_0;
             else
                 if (((ap_const_boolean_0 = ap_block_state1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
-                    ap_return_2_preg <= internal_args_c_fu_36_p1;
+                    ap_return_2_preg <= internal_args_c_fu_60_p1;
+                end if; 
+            end if;
+        end if;
+    end process;
+
+
+    ap_return_3_preg_assign_proc : process(ap_clk)
+    begin
+        if (ap_clk'event and ap_clk =  '1') then
+            if (ap_rst = '1') then
+                ap_return_3_preg <= ap_const_lv32_0;
+            else
+                if (((ap_const_boolean_0 = ap_block_state1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
+                    ap_return_3_preg <= args_num_snapshots;
+                end if; 
+            end if;
+        end if;
+    end process;
+
+
+    ap_return_4_preg_assign_proc : process(ap_clk)
+    begin
+        if (ap_clk'event and ap_clk =  '1') then
+            if (ap_rst = '1') then
+                ap_return_4_preg <= ap_const_lv32_0;
+            else
+                if (((ap_const_boolean_0 = ap_block_state1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
+                    ap_return_4_preg <= args_vec_iters;
+                end if; 
+            end if;
+        end if;
+    end process;
+
+
+    ap_return_5_preg_assign_proc : process(ap_clk)
+    begin
+        if (ap_clk'event and ap_clk =  '1') then
+            if (ap_rst = '1') then
+                ap_return_5_preg <= ap_const_lv32_0;
+            else
+                if (((ap_const_boolean_0 = ap_block_state1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
+                    ap_return_5_preg <= args_val_iters;
                 end if; 
             end if;
         end if;
@@ -185,36 +236,66 @@ begin
     end process;
 
 
-    ap_return_0_assign_proc : process(ap_CS_fsm_state1, ap_block_state1, internal_args_Delta_fu_28_p1, ap_return_0_preg)
+    ap_return_0_assign_proc : process(ap_CS_fsm_state1, ap_block_state1, internal_args_Delta_fu_52_p1, ap_return_0_preg)
     begin
         if (((ap_const_boolean_0 = ap_block_state1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
-            ap_return_0 <= internal_args_Delta_fu_28_p1;
+            ap_return_0 <= internal_args_Delta_fu_52_p1;
         else 
             ap_return_0 <= ap_return_0_preg;
         end if; 
     end process;
 
 
-    ap_return_1_assign_proc : process(ap_CS_fsm_state1, ap_block_state1, internal_args_frequency_fu_32_p1, ap_return_1_preg)
+    ap_return_1_assign_proc : process(ap_CS_fsm_state1, ap_block_state1, internal_args_frequency_fu_56_p1, ap_return_1_preg)
     begin
         if (((ap_const_boolean_0 = ap_block_state1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
-            ap_return_1 <= internal_args_frequency_fu_32_p1;
+            ap_return_1 <= internal_args_frequency_fu_56_p1;
         else 
             ap_return_1 <= ap_return_1_preg;
         end if; 
     end process;
 
 
-    ap_return_2_assign_proc : process(ap_CS_fsm_state1, ap_block_state1, internal_args_c_fu_36_p1, ap_return_2_preg)
+    ap_return_2_assign_proc : process(ap_CS_fsm_state1, ap_block_state1, internal_args_c_fu_60_p1, ap_return_2_preg)
     begin
         if (((ap_const_boolean_0 = ap_block_state1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
-            ap_return_2 <= internal_args_c_fu_36_p1;
+            ap_return_2 <= internal_args_c_fu_60_p1;
         else 
             ap_return_2 <= ap_return_2_preg;
         end if; 
     end process;
 
-    internal_args_Delta_fu_28_p1 <= args_Delta;
-    internal_args_c_fu_36_p1 <= args_c;
-    internal_args_frequency_fu_32_p1 <= args_frequency;
+
+    ap_return_3_assign_proc : process(ap_CS_fsm_state1, args_num_snapshots, ap_block_state1, ap_return_3_preg)
+    begin
+        if (((ap_const_boolean_0 = ap_block_state1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
+            ap_return_3 <= args_num_snapshots;
+        else 
+            ap_return_3 <= ap_return_3_preg;
+        end if; 
+    end process;
+
+
+    ap_return_4_assign_proc : process(ap_CS_fsm_state1, args_vec_iters, ap_block_state1, ap_return_4_preg)
+    begin
+        if (((ap_const_boolean_0 = ap_block_state1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
+            ap_return_4 <= args_vec_iters;
+        else 
+            ap_return_4 <= ap_return_4_preg;
+        end if; 
+    end process;
+
+
+    ap_return_5_assign_proc : process(ap_CS_fsm_state1, args_val_iters, ap_block_state1, ap_return_5_preg)
+    begin
+        if (((ap_const_boolean_0 = ap_block_state1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
+            ap_return_5 <= args_val_iters;
+        else 
+            ap_return_5 <= ap_return_5_preg;
+        end if; 
+    end process;
+
+    internal_args_Delta_fu_52_p1 <= args_Delta;
+    internal_args_c_fu_60_p1 <= args_c;
+    internal_args_frequency_fu_56_p1 <= args_frequency;
 end behav;

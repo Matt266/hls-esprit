@@ -7,10 +7,6 @@
 `timescale 1 ns / 1 ps 
 
 module top_least_squares_3_s (
-        ap_start,
-        start_full_n,
-        start_out,
-        start_write,
         matrixLeastSquaresAStrm_dout,
         matrixLeastSquaresAStrm_empty_n,
         matrixLeastSquaresAStrm_read,
@@ -22,6 +18,7 @@ module top_least_squares_3_s (
         matrixPsiStrm_write,
         ap_clk,
         ap_rst,
+        ap_start,
         ap_done,
         ap_ready,
         ap_idle,
@@ -29,10 +26,6 @@ module top_least_squares_3_s (
 );
 
 
-input   ap_start;
-input   start_full_n;
-output   start_out;
-output   start_write;
 input  [63:0] matrixLeastSquaresAStrm_dout;
 input   matrixLeastSquaresAStrm_empty_n;
 output   matrixLeastSquaresAStrm_read;
@@ -44,16 +37,12 @@ input   matrixPsiStrm_full_n;
 output   matrixPsiStrm_write;
 input   ap_clk;
 input   ap_rst;
+input   ap_start;
 output   ap_done;
 output   ap_ready;
 output   ap_idle;
 input   ap_continue;
 
-reg start_write;
-
-reg    real_start;
-reg    start_once_reg;
-wire    internal_ap_ready;
 wire    qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_ap_start;
 wire    qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_start_out;
 wire    qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_start_write;
@@ -78,17 +67,10 @@ wire   [63:0] matrixInverseAStrm_dout;
 wire   [4:0] matrixInverseAStrm_num_data_valid;
 wire   [4:0] matrixInverseAStrm_fifo_cap;
 wire    matrixInverseAStrm_empty_n;
-wire    ap_sync_ready;
 wire   [0:0] start_for_matrixMultiply_4_U0_din;
 wire    start_for_matrixMultiply_4_U0_full_n;
 wire   [0:0] start_for_matrixMultiply_4_U0_dout;
 wire    start_for_matrixMultiply_4_U0_empty_n;
-wire    ap_ce_reg;
-
-// power-on initialization
-initial begin
-#0 start_once_reg = 1'b0;
-end
 
 top_qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_s qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0(
     .ap_start(qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_ap_start),
@@ -162,43 +144,11 @@ top_start_for_matrixMultiply_4_U0 start_for_matrixMultiply_4_U0_U(
     .if_read(matrixMultiply_4_U0_ap_ready)
 );
 
-always @ (posedge ap_clk) begin
-    if (ap_rst == 1'b1) begin
-        start_once_reg <= 1'b0;
-    end else begin
-        if (((real_start == 1'b1) & (internal_ap_ready == 1'b0))) begin
-            start_once_reg <= 1'b1;
-        end else if ((internal_ap_ready == 1'b1)) begin
-            start_once_reg <= 1'b0;
-        end
-    end
-end
-
-always @ (*) begin
-    if (((start_once_reg == 1'b0) & (start_full_n == 1'b0))) begin
-        real_start = 1'b0;
-    end else begin
-        real_start = ap_start;
-    end
-end
-
-always @ (*) begin
-    if (((start_once_reg == 1'b0) & (real_start == 1'b1))) begin
-        start_write = 1'b1;
-    end else begin
-        start_write = 1'b0;
-    end
-end
-
 assign ap_done = matrixMultiply_4_U0_ap_done;
 
 assign ap_idle = (qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_ap_idle & matrixMultiply_4_U0_ap_idle);
 
 assign ap_ready = qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_ap_ready;
-
-assign ap_sync_ready = qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_ap_ready;
-
-assign internal_ap_ready = ap_sync_ready;
 
 assign matrixLeastSquaresAStrm_read = qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_matrixLeastSquaresAStrm_read;
 
@@ -214,10 +164,8 @@ assign matrixPsiStrm_write = matrixMultiply_4_U0_matrixPsiStrm_write;
 
 assign qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_ap_continue = 1'b1;
 
-assign qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_ap_start = real_start;
+assign qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_ap_start = ap_start;
 
 assign start_for_matrixMultiply_4_U0_din = 1'b1;
-
-assign start_out = real_start;
 
 endmodule //top_least_squares_3_s

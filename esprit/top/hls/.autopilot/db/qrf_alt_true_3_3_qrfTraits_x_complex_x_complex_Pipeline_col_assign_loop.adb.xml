@@ -40,7 +40,7 @@ newFuncRoot:0 %c = alloca i32 1
 
 <Node id="9" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -55,7 +55,7 @@ newFuncRoot:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i
 
 <Node id="10" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:2 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:2 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -416,7 +416,7 @@ for.body185.split:8 %speclooptripcount_ln853 = speclooptripcount void @_ssdm_op_
 
 <Node id="29" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body185.split:9 %specloopname_ln853 = specloopname void @_ssdm_op_SpecLoopName, void @empty_2
+for.body185.split:9 %specloopname_ln853 = specloopname void @_ssdm_op_SpecLoopName, void @empty_3
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln853"/></StgValue>
@@ -656,7 +656,7 @@ for.body185.split:23 %br_ln853 = br void %for.body185
 </dataflow>
 <dataflow id="64" from="matrixRStrm" to="specinterface_ln0" fromId="59" toId="6">
 </dataflow>
-<dataflow id="66" from="empty_13" to="specinterface_ln0" fromId="65" toId="6">
+<dataflow id="66" from="empty_16" to="specinterface_ln0" fromId="65" toId="6">
 </dataflow>
 <dataflow id="68" from="StgValue_67" to="specinterface_ln0" fromId="67" toId="6">
 </dataflow>
@@ -696,7 +696,7 @@ for.body185.split:23 %br_ln853 = br void %for.body185
 </dataflow>
 <dataflow id="88" from="matrixQStrm" to="specinterface_ln0" fromId="58" toId="7">
 </dataflow>
-<dataflow id="89" from="empty_13" to="specinterface_ln0" fromId="65" toId="7">
+<dataflow id="89" from="empty_16" to="specinterface_ln0" fromId="65" toId="7">
 </dataflow>
 <dataflow id="90" from="StgValue_67" to="specinterface_ln0" fromId="67" toId="7">
 </dataflow>
@@ -818,7 +818,7 @@ for.body185.split:23 %br_ln853 = br void %for.body185
 </dataflow>
 <dataflow id="158" from="_ssdm_op_SpecLoopName" to="specloopname_ln853" fromId="157" toId="29">
 </dataflow>
-<dataflow id="160" from="empty_2" to="specloopname_ln853" fromId="159" toId="29">
+<dataflow id="160" from="empty_3" to="specloopname_ln853" fromId="159" toId="29">
 </dataflow>
 <dataflow id="161" from="q_i_re_addr" to="q_i_re_load" fromId="18" toId="30">
 </dataflow>

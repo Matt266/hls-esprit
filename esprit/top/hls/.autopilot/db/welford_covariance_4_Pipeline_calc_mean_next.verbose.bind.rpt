@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_4_Pipeline_calc_mean_next'
 ================================================================
-* Date:           Thu Jul 10 09:51:51 2025
+* Date:           Thu Jul 10 10:28:02 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -92,128 +92,128 @@ IsGatedGlobalClock: 0
 * FSM state operations: 
 
 State 1 <SV = 0> <Delay = 13.6>
-ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%n_1 = alloca i32 1" [./welford_covariance.hpp:24]   --->   Operation 12 'alloca' 'n_1' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%mux_case_0208465 = alloca i32 1"   --->   Operation 13 'alloca' 'mux_case_0208465' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%mux_case_1209470 = alloca i32 1"   --->   Operation 14 'alloca' 'mux_case_1209470' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%mux_case_2210477 = alloca i32 1"   --->   Operation 15 'alloca' 'mux_case_2210477' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%mux_case_3211484 = alloca i32 1"   --->   Operation 16 'alloca' 'mux_case_3211484' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%mux_case_0212491 = alloca i32 1"   --->   Operation 17 'alloca' 'mux_case_0212491' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%mux_case_1213496 = alloca i32 1"   --->   Operation 18 'alloca' 'mux_case_1213496' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%mux_case_2214503 = alloca i32 1"   --->   Operation 19 'alloca' 'mux_case_2214503' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%mux_case_3215510 = alloca i32 1"   --->   Operation 20 'alloca' 'mux_case_3215510' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%conv_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %conv"   --->   Operation 21 'read' 'conv_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%mux_case_3183434_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_3183434"   --->   Operation 22 'read' 'mux_case_3183434_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%mux_case_2182428_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_2182428"   --->   Operation 23 'read' 'mux_case_2182428_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%mux_case_1181422_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_1181422"   --->   Operation 24 'read' 'mux_case_1181422_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 25 [1/1] (0.00ns)   --->   "%mux_case_0180418_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_0180418"   --->   Operation 25 'read' 'mux_case_0180418_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%mux_case_3179412_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_3179412"   --->   Operation 26 'read' 'mux_case_3179412_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%mux_case_2178406_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_2178406"   --->   Operation 27 'read' 'mux_case_2178406_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%mux_case_1177400_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_1177400"   --->   Operation 28 'read' 'mux_case_1177400_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%mux_case_0176396_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_0176396"   --->   Operation 29 'read' 'mux_case_0176396_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 30 [1/1] (0.00ns)   --->   "%mux_case_3175390_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_3175390_reload"   --->   Operation 30 'read' 'mux_case_3175390_reload_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%mux_case_2174384_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_2174384_reload"   --->   Operation 31 'read' 'mux_case_2174384_reload_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%mux_case_1173378_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_1173378_reload"   --->   Operation 32 'read' 'mux_case_1173378_reload_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%mux_case_0172374_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_0172374_reload"   --->   Operation 33 'read' 'mux_case_0172374_reload_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%mux_case_3368_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_3368_reload"   --->   Operation 34 'read' 'mux_case_3368_reload_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%mux_case_2362_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_2362_reload"   --->   Operation 35 'read' 'mux_case_2362_reload_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%mux_case_1356_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_1356_reload"   --->   Operation 36 'read' 'mux_case_1356_reload_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 37 [1/1] (0.00ns)   --->   "%mux_case_0352_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_0352_reload"   --->   Operation 37 'read' 'mux_case_0352_reload_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 38 [1/1] (0.00ns)   --->   "%mux_case_0208467_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_0208467"   --->   Operation 38 'read' 'mux_case_0208467_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 39 [1/1] (0.00ns)   --->   "%mux_case_1209472_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_1209472"   --->   Operation 39 'read' 'mux_case_1209472_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 40 [1/1] (0.00ns)   --->   "%mux_case_2210479_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_2210479"   --->   Operation 40 'read' 'mux_case_2210479_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 41 [1/1] (0.00ns)   --->   "%mux_case_3211486_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_3211486"   --->   Operation 41 'read' 'mux_case_3211486_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 42 [1/1] (0.00ns)   --->   "%mux_case_0212493_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_0212493"   --->   Operation 42 'read' 'mux_case_0212493_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 43 [1/1] (0.00ns)   --->   "%mux_case_1213498_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_1213498"   --->   Operation 43 'read' 'mux_case_1213498_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 44 [1/1] (0.00ns)   --->   "%mux_case_2214505_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_2214505"   --->   Operation 44 'read' 'mux_case_2214505_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 45 [1/1] (0.00ns)   --->   "%mux_case_3215512_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_3215512"   --->   Operation 45 'read' 'mux_case_3215512_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 46 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 %mux_case_3215512_read, i32 %mux_case_3215510"   --->   Operation 46 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 47 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 %mux_case_2214505_read, i32 %mux_case_2214503"   --->   Operation 47 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 48 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 %mux_case_1213498_read, i32 %mux_case_1213496"   --->   Operation 48 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 49 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 %mux_case_0212493_read, i32 %mux_case_0212491"   --->   Operation 49 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 50 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 %mux_case_3211486_read, i32 %mux_case_3211484"   --->   Operation 50 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 51 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 %mux_case_2210479_read, i32 %mux_case_2210477"   --->   Operation 51 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 52 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 %mux_case_1209472_read, i32 %mux_case_1209470"   --->   Operation 52 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 53 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 %mux_case_0208467_read, i32 %mux_case_0208465"   --->   Operation 53 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 54 [1/1] (0.42ns)   --->   "%store_ln24 = store i3 0, i3 %n_1" [./welford_covariance.hpp:24]   --->   Operation 54 'store' 'store_ln24' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 55 [1/1] (0.00ns)   --->   "%br_ln0 = br void %for.inc60"   --->   Operation 55 'br' 'br_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 56 [1/1] (0.00ns)   --->   "%n = load i3 %n_1" [./welford_covariance.hpp:24]   --->   Operation 56 'load' 'n' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 57 [1/1] (0.67ns)   --->   "%icmp_ln24 = icmp_eq  i3 %n, i3 4" [./welford_covariance.hpp:24]   --->   Operation 57 'icmp' 'icmp_ln24' <Predicate = true> <Delay = 0.67> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.67> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 58 [1/1] (0.67ns)   --->   "%add_ln24 = add i3 %n, i3 1" [./welford_covariance.hpp:24]   --->   Operation 58 'add' 'add_ln24' <Predicate = true> <Delay = 0.67> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.67> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 59 [1/1] (0.00ns)   --->   "%br_ln24 = br i1 %icmp_ln24, void %for.inc60.split, void %for.inc92.preheader.exitStub" [./welford_covariance.hpp:24]   --->   Operation 59 'br' 'br_ln24' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 60 [1/1] (0.00ns)   --->   "%trunc_ln24 = trunc i3 %n" [./welford_covariance.hpp:24]   --->   Operation 60 'trunc' 'trunc_ln24' <Predicate = (!icmp_ln24)> <Delay = 0.00>
-ST_1 : Operation 61 [1/1] (0.52ns)   --->   "%tmp_re_8 = sparsemux i32 @_ssdm_op_SparseMux.ap_auto.4float.float.i2, i2 0, i32 %mux_case_0352_reload_read, i2 1, i32 %mux_case_1356_reload_read, i2 2, i32 %mux_case_2362_reload_read, i2 3, i32 %mux_case_3368_reload_read, i32 <undef>, i2 %trunc_ln24" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:246->./welford_covariance.hpp:26]   --->   Operation 61 'sparsemux' 'tmp_re_8' <Predicate = (!icmp_ln24)> <Delay = 0.52> <CoreInst = "SparseMux">   --->   Core 144 'SparseMux' <Latency = 0> <II = 1> <Delay = 0.52> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 62 [1/1] (0.52ns)   --->   "%tmp_im_9 = sparsemux i32 @_ssdm_op_SparseMux.ap_auto.4float.float.i2, i2 0, i32 %mux_case_0172374_reload_read, i2 1, i32 %mux_case_1173378_reload_read, i2 2, i32 %mux_case_2174384_reload_read, i2 3, i32 %mux_case_3175390_reload_read, i32 <undef>, i2 %trunc_ln24" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:246->./welford_covariance.hpp:26]   --->   Operation 62 'sparsemux' 'tmp_im_9' <Predicate = (!icmp_ln24)> <Delay = 0.52> <CoreInst = "SparseMux">   --->   Core 144 'SparseMux' <Latency = 0> <II = 1> <Delay = 0.52> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 63 [1/1] (0.52ns)   --->   "%tmp_re = sparsemux i32 @_ssdm_op_SparseMux.ap_auto.4float.float.i2, i2 0, i32 %mux_case_0176396_read, i2 1, i32 %mux_case_1177400_read, i2 2, i32 %mux_case_2178406_read, i2 3, i32 %mux_case_3179412_read, i32 <undef>, i2 %trunc_ln24" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:221->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:247->./welford_covariance.hpp:26]   --->   Operation 63 'sparsemux' 'tmp_re' <Predicate = (!icmp_ln24)> <Delay = 0.52> <CoreInst = "SparseMux">   --->   Core 144 'SparseMux' <Latency = 0> <II = 1> <Delay = 0.52> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 64 [1/1] (0.52ns)   --->   "%tmp_im = sparsemux i32 @_ssdm_op_SparseMux.ap_auto.4float.float.i2, i2 0, i32 %mux_case_0180418_read, i2 1, i32 %mux_case_1181422_read, i2 2, i32 %mux_case_2182428_read, i2 3, i32 %mux_case_3183434_read, i32 <undef>, i2 %trunc_ln24" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:221->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:247->./welford_covariance.hpp:26]   --->   Operation 64 'sparsemux' 'tmp_im' <Predicate = (!icmp_ln24)> <Delay = 0.52> <CoreInst = "SparseMux">   --->   Core 144 'SparseMux' <Latency = 0> <II = 1> <Delay = 0.52> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 65 [2/2] (12.6ns)   --->   "%tmp2_re_9 = fsub i32 %tmp_re_8, i32 %tmp_re" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:223->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:247->./welford_covariance.hpp:26]   --->   Operation 65 'fsub' 'tmp2_re_9' <Predicate = (!icmp_ln24)> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 66 [2/2] (12.6ns)   --->   "%tmp2_im_9 = fsub i32 %tmp_im_9, i32 %tmp_im" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:224->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:247->./welford_covariance.hpp:26]   --->   Operation 66 'fsub' 'tmp2_im_9' <Predicate = (!icmp_ln24)> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 67 [1/1] (0.73ns)   --->   "%switch_ln26 = switch i2 %trunc_ln24, void %arrayidx59.142.case.3, i2 0, void %for.inc60.split.arrayidx59.142.exit_crit_edge, i2 1, void %for.inc60.split.arrayidx59.142.exit_crit_edge27, i2 2, void %arrayidx59.142.case.2" [./welford_covariance.hpp:26]   --->   Operation 67 'switch' 'switch_ln26' <Predicate = (!icmp_ln24)> <Delay = 0.73>
-ST_1 : Operation 68 [1/1] (0.42ns)   --->   "%store_ln24 = store i3 %add_ln24, i3 %n_1" [./welford_covariance.hpp:24]   --->   Operation 68 'store' 'store_ln24' <Predicate = (!icmp_ln24)> <Delay = 0.42>
-ST_1 : Operation 69 [1/1] (0.00ns)   --->   "%br_ln24 = br void %for.inc60" [./welford_covariance.hpp:24]   --->   Operation 69 'br' 'br_ln24' <Predicate = (!icmp_ln24)> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%n_1 = alloca i32 1" [./welford_covariance.hpp:24->./esprit.hpp:51]   --->   Operation 12 'alloca' 'n_1' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%mux_case_0208465_i = alloca i32 1"   --->   Operation 13 'alloca' 'mux_case_0208465_i' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%mux_case_1209470_i = alloca i32 1"   --->   Operation 14 'alloca' 'mux_case_1209470_i' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%mux_case_2210477_i = alloca i32 1"   --->   Operation 15 'alloca' 'mux_case_2210477_i' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%mux_case_3211484_i = alloca i32 1"   --->   Operation 16 'alloca' 'mux_case_3211484_i' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%mux_case_0212491_i = alloca i32 1"   --->   Operation 17 'alloca' 'mux_case_0212491_i' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%mux_case_1213496_i = alloca i32 1"   --->   Operation 18 'alloca' 'mux_case_1213496_i' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%mux_case_2214503_i = alloca i32 1"   --->   Operation 19 'alloca' 'mux_case_2214503_i' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%mux_case_3215510_i = alloca i32 1"   --->   Operation 20 'alloca' 'mux_case_3215510_i' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%conv_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %conv_i"   --->   Operation 21 'read' 'conv_i_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%mux_case_3183434_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_3183434_i"   --->   Operation 22 'read' 'mux_case_3183434_i_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%mux_case_2182428_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_2182428_i"   --->   Operation 23 'read' 'mux_case_2182428_i_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%mux_case_1181422_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_1181422_i"   --->   Operation 24 'read' 'mux_case_1181422_i_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 25 [1/1] (0.00ns)   --->   "%mux_case_0180418_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_0180418_i"   --->   Operation 25 'read' 'mux_case_0180418_i_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%mux_case_3179412_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_3179412_i"   --->   Operation 26 'read' 'mux_case_3179412_i_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%mux_case_2178406_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_2178406_i"   --->   Operation 27 'read' 'mux_case_2178406_i_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%mux_case_1177400_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_1177400_i"   --->   Operation 28 'read' 'mux_case_1177400_i_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%mux_case_0176396_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_0176396_i"   --->   Operation 29 'read' 'mux_case_0176396_i_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 30 [1/1] (0.00ns)   --->   "%mux_case_3175390_i_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_3175390_i_reload"   --->   Operation 30 'read' 'mux_case_3175390_i_reload_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%mux_case_2174384_i_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_2174384_i_reload"   --->   Operation 31 'read' 'mux_case_2174384_i_reload_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%mux_case_1173378_i_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_1173378_i_reload"   --->   Operation 32 'read' 'mux_case_1173378_i_reload_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%mux_case_0172374_i_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_0172374_i_reload"   --->   Operation 33 'read' 'mux_case_0172374_i_reload_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%mux_case_3368_i_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_3368_i_reload"   --->   Operation 34 'read' 'mux_case_3368_i_reload_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%mux_case_2362_i_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_2362_i_reload"   --->   Operation 35 'read' 'mux_case_2362_i_reload_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%mux_case_1356_i_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_1356_i_reload"   --->   Operation 36 'read' 'mux_case_1356_i_reload_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 37 [1/1] (0.00ns)   --->   "%mux_case_0352_i_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_0352_i_reload"   --->   Operation 37 'read' 'mux_case_0352_i_reload_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 38 [1/1] (0.00ns)   --->   "%mux_case_0208467_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_0208467_i"   --->   Operation 38 'read' 'mux_case_0208467_i_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 39 [1/1] (0.00ns)   --->   "%mux_case_1209472_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_1209472_i"   --->   Operation 39 'read' 'mux_case_1209472_i_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 40 [1/1] (0.00ns)   --->   "%mux_case_2210479_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_2210479_i"   --->   Operation 40 'read' 'mux_case_2210479_i_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 41 [1/1] (0.00ns)   --->   "%mux_case_3211486_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_3211486_i"   --->   Operation 41 'read' 'mux_case_3211486_i_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 42 [1/1] (0.00ns)   --->   "%mux_case_0212493_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_0212493_i"   --->   Operation 42 'read' 'mux_case_0212493_i_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 43 [1/1] (0.00ns)   --->   "%mux_case_1213498_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_1213498_i"   --->   Operation 43 'read' 'mux_case_1213498_i_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 44 [1/1] (0.00ns)   --->   "%mux_case_2214505_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_2214505_i"   --->   Operation 44 'read' 'mux_case_2214505_i_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 45 [1/1] (0.00ns)   --->   "%mux_case_3215512_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_3215512_i"   --->   Operation 45 'read' 'mux_case_3215512_i_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 46 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 %mux_case_3215512_i_read, i32 %mux_case_3215510_i"   --->   Operation 46 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 47 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 %mux_case_2214505_i_read, i32 %mux_case_2214503_i"   --->   Operation 47 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 48 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 %mux_case_1213498_i_read, i32 %mux_case_1213496_i"   --->   Operation 48 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 49 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 %mux_case_0212493_i_read, i32 %mux_case_0212491_i"   --->   Operation 49 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 50 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 %mux_case_3211486_i_read, i32 %mux_case_3211484_i"   --->   Operation 50 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 51 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 %mux_case_2210479_i_read, i32 %mux_case_2210477_i"   --->   Operation 51 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 52 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 %mux_case_1209472_i_read, i32 %mux_case_1209470_i"   --->   Operation 52 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 53 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 %mux_case_0208467_i_read, i32 %mux_case_0208465_i"   --->   Operation 53 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 54 [1/1] (0.42ns)   --->   "%store_ln24 = store i3 0, i3 %n_1" [./welford_covariance.hpp:24->./esprit.hpp:51]   --->   Operation 54 'store' 'store_ln24' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 55 [1/1] (0.00ns)   --->   "%br_ln0 = br void %for.inc60.i"   --->   Operation 55 'br' 'br_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 56 [1/1] (0.00ns)   --->   "%n = load i3 %n_1" [./welford_covariance.hpp:24->./esprit.hpp:51]   --->   Operation 56 'load' 'n' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 57 [1/1] (0.67ns)   --->   "%icmp_ln24 = icmp_eq  i3 %n, i3 4" [./welford_covariance.hpp:24->./esprit.hpp:51]   --->   Operation 57 'icmp' 'icmp_ln24' <Predicate = true> <Delay = 0.67> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.67> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 58 [1/1] (0.67ns)   --->   "%add_ln24 = add i3 %n, i3 1" [./welford_covariance.hpp:24->./esprit.hpp:51]   --->   Operation 58 'add' 'add_ln24' <Predicate = true> <Delay = 0.67> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.67> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 59 [1/1] (0.00ns)   --->   "%br_ln24 = br i1 %icmp_ln24, void %for.inc60.split.i, void %for.inc92.i.preheader.exitStub" [./welford_covariance.hpp:24->./esprit.hpp:51]   --->   Operation 59 'br' 'br_ln24' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 60 [1/1] (0.00ns)   --->   "%trunc_ln24 = trunc i3 %n" [./welford_covariance.hpp:24->./esprit.hpp:51]   --->   Operation 60 'trunc' 'trunc_ln24' <Predicate = (!icmp_ln24)> <Delay = 0.00>
+ST_1 : Operation 61 [1/1] (0.52ns)   --->   "%tmp_re_8 = sparsemux i32 @_ssdm_op_SparseMux.ap_auto.4float.float.i2, i2 0, i32 %mux_case_0352_i_reload_read, i2 1, i32 %mux_case_1356_i_reload_read, i2 2, i32 %mux_case_2362_i_reload_read, i2 3, i32 %mux_case_3368_i_reload_read, i32 <undef>, i2 %trunc_ln24" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:246->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 61 'sparsemux' 'tmp_re_8' <Predicate = (!icmp_ln24)> <Delay = 0.52> <CoreInst = "SparseMux">   --->   Core 144 'SparseMux' <Latency = 0> <II = 1> <Delay = 0.52> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 62 [1/1] (0.52ns)   --->   "%tmp_im_9 = sparsemux i32 @_ssdm_op_SparseMux.ap_auto.4float.float.i2, i2 0, i32 %mux_case_0172374_i_reload_read, i2 1, i32 %mux_case_1173378_i_reload_read, i2 2, i32 %mux_case_2174384_i_reload_read, i2 3, i32 %mux_case_3175390_i_reload_read, i32 <undef>, i2 %trunc_ln24" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:246->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 62 'sparsemux' 'tmp_im_9' <Predicate = (!icmp_ln24)> <Delay = 0.52> <CoreInst = "SparseMux">   --->   Core 144 'SparseMux' <Latency = 0> <II = 1> <Delay = 0.52> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 63 [1/1] (0.52ns)   --->   "%tmp_re = sparsemux i32 @_ssdm_op_SparseMux.ap_auto.4float.float.i2, i2 0, i32 %mux_case_0176396_i_read, i2 1, i32 %mux_case_1177400_i_read, i2 2, i32 %mux_case_2178406_i_read, i2 3, i32 %mux_case_3179412_i_read, i32 <undef>, i2 %trunc_ln24" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:221->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:247->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 63 'sparsemux' 'tmp_re' <Predicate = (!icmp_ln24)> <Delay = 0.52> <CoreInst = "SparseMux">   --->   Core 144 'SparseMux' <Latency = 0> <II = 1> <Delay = 0.52> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 64 [1/1] (0.52ns)   --->   "%tmp_im = sparsemux i32 @_ssdm_op_SparseMux.ap_auto.4float.float.i2, i2 0, i32 %mux_case_0180418_i_read, i2 1, i32 %mux_case_1181422_i_read, i2 2, i32 %mux_case_2182428_i_read, i2 3, i32 %mux_case_3183434_i_read, i32 <undef>, i2 %trunc_ln24" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:221->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:247->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 64 'sparsemux' 'tmp_im' <Predicate = (!icmp_ln24)> <Delay = 0.52> <CoreInst = "SparseMux">   --->   Core 144 'SparseMux' <Latency = 0> <II = 1> <Delay = 0.52> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 65 [2/2] (12.6ns)   --->   "%tmp2_re = fsub i32 %tmp_re_8, i32 %tmp_re" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:223->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:247->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 65 'fsub' 'tmp2_re' <Predicate = (!icmp_ln24)> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 66 [2/2] (12.6ns)   --->   "%tmp2_im = fsub i32 %tmp_im_9, i32 %tmp_im" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:224->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:247->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 66 'fsub' 'tmp2_im' <Predicate = (!icmp_ln24)> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 67 [1/1] (0.73ns)   --->   "%switch_ln26 = switch i2 %trunc_ln24, void %arrayidx59.142.case.3.i, i2 0, void %for.inc60.split.i.arrayidx59.142.exit.i_crit_edge, i2 1, void %for.inc60.split.i.arrayidx59.142.exit.i_crit_edge27, i2 2, void %arrayidx59.142.case.2.i" [./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 67 'switch' 'switch_ln26' <Predicate = (!icmp_ln24)> <Delay = 0.73>
+ST_1 : Operation 68 [1/1] (0.42ns)   --->   "%store_ln24 = store i3 %add_ln24, i3 %n_1" [./welford_covariance.hpp:24->./esprit.hpp:51]   --->   Operation 68 'store' 'store_ln24' <Predicate = (!icmp_ln24)> <Delay = 0.42>
+ST_1 : Operation 69 [1/1] (0.00ns)   --->   "%br_ln24 = br void %for.inc60.i" [./welford_covariance.hpp:24->./esprit.hpp:51]   --->   Operation 69 'br' 'br_ln24' <Predicate = (!icmp_ln24)> <Delay = 0.00>
 
 State 2 <SV = 1> <Delay = 12.6>
-ST_2 : Operation 70 [1/2] (12.6ns)   --->   "%tmp2_re_9 = fsub i32 %tmp_re_8, i32 %tmp_re" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:223->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:247->./welford_covariance.hpp:26]   --->   Operation 70 'fsub' 'tmp2_re_9' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 71 [1/2] (12.6ns)   --->   "%tmp2_im_9 = fsub i32 %tmp_im_9, i32 %tmp_im" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:224->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:247->./welford_covariance.hpp:26]   --->   Operation 71 'fsub' 'tmp2_im_9' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 70 [1/2] (12.6ns)   --->   "%tmp2_re = fsub i32 %tmp_re_8, i32 %tmp_re" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:223->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:247->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 70 'fsub' 'tmp2_re' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 71 [1/2] (12.6ns)   --->   "%tmp2_im = fsub i32 %tmp_im_9, i32 %tmp_im" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:224->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:247->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 71 'fsub' 'tmp2_im' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
 
 State 3 <SV = 2> <Delay = 17.6>
-ST_3 : Operation 72 [5/5] (17.6ns)   --->   "%tmp_re_1 = fdiv i32 %tmp2_re_9, i32 %conv_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26]   --->   Operation 72 'fdiv' 'tmp_re_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
-ST_3 : Operation 73 [5/5] (17.6ns)   --->   "%tmp_im_1 = fdiv i32 %tmp2_im_9, i32 %conv_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:134->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26]   --->   Operation 73 'fdiv' 'tmp_im_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 72 [5/5] (17.6ns)   --->   "%tmp_re_3 = fdiv i32 %tmp2_re, i32 %conv_i_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 72 'fdiv' 'tmp_re_3' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 73 [5/5] (17.6ns)   --->   "%tmp_im_3 = fdiv i32 %tmp2_im, i32 %conv_i_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:134->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 73 'fdiv' 'tmp_im_3' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 
 State 4 <SV = 3> <Delay = 17.6>
-ST_4 : Operation 74 [4/5] (17.6ns)   --->   "%tmp_re_1 = fdiv i32 %tmp2_re_9, i32 %conv_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26]   --->   Operation 74 'fdiv' 'tmp_re_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
-ST_4 : Operation 75 [4/5] (17.6ns)   --->   "%tmp_im_1 = fdiv i32 %tmp2_im_9, i32 %conv_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:134->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26]   --->   Operation 75 'fdiv' 'tmp_im_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 74 [4/5] (17.6ns)   --->   "%tmp_re_3 = fdiv i32 %tmp2_re, i32 %conv_i_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 74 'fdiv' 'tmp_re_3' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 75 [4/5] (17.6ns)   --->   "%tmp_im_3 = fdiv i32 %tmp2_im, i32 %conv_i_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:134->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 75 'fdiv' 'tmp_im_3' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 
 State 5 <SV = 4> <Delay = 17.6>
-ST_5 : Operation 76 [3/5] (17.6ns)   --->   "%tmp_re_1 = fdiv i32 %tmp2_re_9, i32 %conv_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26]   --->   Operation 76 'fdiv' 'tmp_re_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
-ST_5 : Operation 77 [3/5] (17.6ns)   --->   "%tmp_im_1 = fdiv i32 %tmp2_im_9, i32 %conv_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:134->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26]   --->   Operation 77 'fdiv' 'tmp_im_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 76 [3/5] (17.6ns)   --->   "%tmp_re_3 = fdiv i32 %tmp2_re, i32 %conv_i_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 76 'fdiv' 'tmp_re_3' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 77 [3/5] (17.6ns)   --->   "%tmp_im_3 = fdiv i32 %tmp2_im, i32 %conv_i_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:134->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 77 'fdiv' 'tmp_im_3' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 
 State 6 <SV = 5> <Delay = 17.6>
-ST_6 : Operation 78 [2/5] (17.6ns)   --->   "%tmp_re_1 = fdiv i32 %tmp2_re_9, i32 %conv_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26]   --->   Operation 78 'fdiv' 'tmp_re_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
-ST_6 : Operation 79 [2/5] (17.6ns)   --->   "%tmp_im_1 = fdiv i32 %tmp2_im_9, i32 %conv_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:134->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26]   --->   Operation 79 'fdiv' 'tmp_im_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 78 [2/5] (17.6ns)   --->   "%tmp_re_3 = fdiv i32 %tmp2_re, i32 %conv_i_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 78 'fdiv' 'tmp_re_3' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 79 [2/5] (17.6ns)   --->   "%tmp_im_3 = fdiv i32 %tmp2_im, i32 %conv_i_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:134->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 79 'fdiv' 'tmp_im_3' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 
 State 7 <SV = 6> <Delay = 17.6>
-ST_7 : Operation 80 [1/5] (17.6ns)   --->   "%tmp_re_1 = fdiv i32 %tmp2_re_9, i32 %conv_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26]   --->   Operation 80 'fdiv' 'tmp_re_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
-ST_7 : Operation 81 [1/5] (17.6ns)   --->   "%tmp_im_1 = fdiv i32 %tmp2_im_9, i32 %conv_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:134->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26]   --->   Operation 81 'fdiv' 'tmp_im_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 80 [1/5] (17.6ns)   --->   "%tmp_re_3 = fdiv i32 %tmp2_re, i32 %conv_i_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 80 'fdiv' 'tmp_re_3' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 81 [1/5] (17.6ns)   --->   "%tmp_im_3 = fdiv i32 %tmp2_im, i32 %conv_i_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:134->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 81 'fdiv' 'tmp_im_3' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 
 State 8 <SV = 7> <Delay = 12.6>
-ST_8 : Operation 82 [2/2] (12.6ns)   --->   "%mean_next_re = fadd i32 %tmp_re, i32 %tmp_re_1" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26]   --->   Operation 82 'fadd' 'mean_next_re' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
-ST_8 : Operation 83 [2/2] (12.6ns)   --->   "%mean_next_im = fadd i32 %tmp_im, i32 %tmp_im_1" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26]   --->   Operation 83 'fadd' 'mean_next_im' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
-ST_8 : Operation 101 [1/1] (0.00ns)   --->   "%mux_case_0208465_load = load i32 %mux_case_0208465"   --->   Operation 101 'load' 'mux_case_0208465_load' <Predicate = (icmp_ln24)> <Delay = 0.00>
-ST_8 : Operation 102 [1/1] (0.00ns)   --->   "%mux_case_1209470_load = load i32 %mux_case_1209470"   --->   Operation 102 'load' 'mux_case_1209470_load' <Predicate = (icmp_ln24)> <Delay = 0.00>
-ST_8 : Operation 103 [1/1] (0.00ns)   --->   "%mux_case_2210477_load = load i32 %mux_case_2210477"   --->   Operation 103 'load' 'mux_case_2210477_load' <Predicate = (icmp_ln24)> <Delay = 0.00>
-ST_8 : Operation 104 [1/1] (0.00ns)   --->   "%mux_case_3211484_load = load i32 %mux_case_3211484"   --->   Operation 104 'load' 'mux_case_3211484_load' <Predicate = (icmp_ln24)> <Delay = 0.00>
-ST_8 : Operation 105 [1/1] (0.00ns)   --->   "%mux_case_0212491_load = load i32 %mux_case_0212491"   --->   Operation 105 'load' 'mux_case_0212491_load' <Predicate = (icmp_ln24)> <Delay = 0.00>
-ST_8 : Operation 106 [1/1] (0.00ns)   --->   "%mux_case_1213496_load = load i32 %mux_case_1213496"   --->   Operation 106 'load' 'mux_case_1213496_load' <Predicate = (icmp_ln24)> <Delay = 0.00>
-ST_8 : Operation 107 [1/1] (0.00ns)   --->   "%mux_case_2214503_load = load i32 %mux_case_2214503"   --->   Operation 107 'load' 'mux_case_2214503_load' <Predicate = (icmp_ln24)> <Delay = 0.00>
-ST_8 : Operation 108 [1/1] (0.00ns)   --->   "%mux_case_3215510_load = load i32 %mux_case_3215510"   --->   Operation 108 'load' 'mux_case_3215510_load' <Predicate = (icmp_ln24)> <Delay = 0.00>
-ST_8 : Operation 109 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %mux_case_3215510_out, i32 %mux_case_3215510_load"   --->   Operation 109 'write' 'write_ln0' <Predicate = (icmp_ln24)> <Delay = 0.00>
-ST_8 : Operation 110 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %mux_case_2214503_out, i32 %mux_case_2214503_load"   --->   Operation 110 'write' 'write_ln0' <Predicate = (icmp_ln24)> <Delay = 0.00>
-ST_8 : Operation 111 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %mux_case_1213496_out, i32 %mux_case_1213496_load"   --->   Operation 111 'write' 'write_ln0' <Predicate = (icmp_ln24)> <Delay = 0.00>
-ST_8 : Operation 112 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %mux_case_0212491_out, i32 %mux_case_0212491_load"   --->   Operation 112 'write' 'write_ln0' <Predicate = (icmp_ln24)> <Delay = 0.00>
-ST_8 : Operation 113 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %mux_case_3211484_out, i32 %mux_case_3211484_load"   --->   Operation 113 'write' 'write_ln0' <Predicate = (icmp_ln24)> <Delay = 0.00>
-ST_8 : Operation 114 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %mux_case_2210477_out, i32 %mux_case_2210477_load"   --->   Operation 114 'write' 'write_ln0' <Predicate = (icmp_ln24)> <Delay = 0.00>
-ST_8 : Operation 115 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %mux_case_1209470_out, i32 %mux_case_1209470_load"   --->   Operation 115 'write' 'write_ln0' <Predicate = (icmp_ln24)> <Delay = 0.00>
-ST_8 : Operation 116 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %mux_case_0208465_out, i32 %mux_case_0208465_load"   --->   Operation 116 'write' 'write_ln0' <Predicate = (icmp_ln24)> <Delay = 0.00>
+ST_8 : Operation 82 [2/2] (12.6ns)   --->   "%mean_next_re = fadd i32 %tmp_re, i32 %tmp_re_3" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 82 'fadd' 'mean_next_re' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_8 : Operation 83 [2/2] (12.6ns)   --->   "%mean_next_im = fadd i32 %tmp_im, i32 %tmp_im_3" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 83 'fadd' 'mean_next_im' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_8 : Operation 101 [1/1] (0.00ns)   --->   "%mux_case_0208465_i_load = load i32 %mux_case_0208465_i"   --->   Operation 101 'load' 'mux_case_0208465_i_load' <Predicate = (icmp_ln24)> <Delay = 0.00>
+ST_8 : Operation 102 [1/1] (0.00ns)   --->   "%mux_case_1209470_i_load = load i32 %mux_case_1209470_i"   --->   Operation 102 'load' 'mux_case_1209470_i_load' <Predicate = (icmp_ln24)> <Delay = 0.00>
+ST_8 : Operation 103 [1/1] (0.00ns)   --->   "%mux_case_2210477_i_load = load i32 %mux_case_2210477_i"   --->   Operation 103 'load' 'mux_case_2210477_i_load' <Predicate = (icmp_ln24)> <Delay = 0.00>
+ST_8 : Operation 104 [1/1] (0.00ns)   --->   "%mux_case_3211484_i_load = load i32 %mux_case_3211484_i"   --->   Operation 104 'load' 'mux_case_3211484_i_load' <Predicate = (icmp_ln24)> <Delay = 0.00>
+ST_8 : Operation 105 [1/1] (0.00ns)   --->   "%mux_case_0212491_i_load = load i32 %mux_case_0212491_i"   --->   Operation 105 'load' 'mux_case_0212491_i_load' <Predicate = (icmp_ln24)> <Delay = 0.00>
+ST_8 : Operation 106 [1/1] (0.00ns)   --->   "%mux_case_1213496_i_load = load i32 %mux_case_1213496_i"   --->   Operation 106 'load' 'mux_case_1213496_i_load' <Predicate = (icmp_ln24)> <Delay = 0.00>
+ST_8 : Operation 107 [1/1] (0.00ns)   --->   "%mux_case_2214503_i_load = load i32 %mux_case_2214503_i"   --->   Operation 107 'load' 'mux_case_2214503_i_load' <Predicate = (icmp_ln24)> <Delay = 0.00>
+ST_8 : Operation 108 [1/1] (0.00ns)   --->   "%mux_case_3215510_i_load = load i32 %mux_case_3215510_i"   --->   Operation 108 'load' 'mux_case_3215510_i_load' <Predicate = (icmp_ln24)> <Delay = 0.00>
+ST_8 : Operation 109 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %mux_case_3215510_i_out, i32 %mux_case_3215510_i_load"   --->   Operation 109 'write' 'write_ln0' <Predicate = (icmp_ln24)> <Delay = 0.00>
+ST_8 : Operation 110 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %mux_case_2214503_i_out, i32 %mux_case_2214503_i_load"   --->   Operation 110 'write' 'write_ln0' <Predicate = (icmp_ln24)> <Delay = 0.00>
+ST_8 : Operation 111 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %mux_case_1213496_i_out, i32 %mux_case_1213496_i_load"   --->   Operation 111 'write' 'write_ln0' <Predicate = (icmp_ln24)> <Delay = 0.00>
+ST_8 : Operation 112 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %mux_case_0212491_i_out, i32 %mux_case_0212491_i_load"   --->   Operation 112 'write' 'write_ln0' <Predicate = (icmp_ln24)> <Delay = 0.00>
+ST_8 : Operation 113 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %mux_case_3211484_i_out, i32 %mux_case_3211484_i_load"   --->   Operation 113 'write' 'write_ln0' <Predicate = (icmp_ln24)> <Delay = 0.00>
+ST_8 : Operation 114 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %mux_case_2210477_i_out, i32 %mux_case_2210477_i_load"   --->   Operation 114 'write' 'write_ln0' <Predicate = (icmp_ln24)> <Delay = 0.00>
+ST_8 : Operation 115 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %mux_case_1209470_i_out, i32 %mux_case_1209470_i_load"   --->   Operation 115 'write' 'write_ln0' <Predicate = (icmp_ln24)> <Delay = 0.00>
+ST_8 : Operation 116 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %mux_case_0208465_i_out, i32 %mux_case_0208465_i_load"   --->   Operation 116 'write' 'write_ln0' <Predicate = (icmp_ln24)> <Delay = 0.00>
 ST_8 : Operation 117 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 117 'ret' 'ret_ln0' <Predicate = (icmp_ln24)> <Delay = 0.42>
 
 State 9 <SV = 8> <Delay = 13.0>
-ST_9 : Operation 84 [1/1] (0.00ns)   --->   "%specpipeline_ln25 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6" [./welford_covariance.hpp:25]   --->   Operation 84 'specpipeline' 'specpipeline_ln25' <Predicate = true> <Delay = 0.00>
-ST_9 : Operation 85 [1/1] (0.00ns)   --->   "%speclooptripcount_ln24 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4" [./welford_covariance.hpp:24]   --->   Operation 85 'speclooptripcount' 'speclooptripcount_ln24' <Predicate = true> <Delay = 0.00>
-ST_9 : Operation 86 [1/1] (0.00ns)   --->   "%specloopname_ln24 = specloopname void @_ssdm_op_SpecLoopName, void @empty_17" [./welford_covariance.hpp:24]   --->   Operation 86 'specloopname' 'specloopname_ln24' <Predicate = true> <Delay = 0.00>
-ST_9 : Operation 87 [1/2] (12.6ns)   --->   "%mean_next_re = fadd i32 %tmp_re, i32 %tmp_re_1" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26]   --->   Operation 87 'fadd' 'mean_next_re' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
-ST_9 : Operation 88 [1/2] (12.6ns)   --->   "%mean_next_im = fadd i32 %tmp_im, i32 %tmp_im_1" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26]   --->   Operation 88 'fadd' 'mean_next_im' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
-ST_9 : Operation 89 [1/1] (0.42ns)   --->   "%store_ln181 = store i32 %mean_next_im, i32 %mux_case_2214503" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26]   --->   Operation 89 'store' 'store_ln181' <Predicate = (trunc_ln24 == 2)> <Delay = 0.42>
-ST_9 : Operation 90 [1/1] (0.42ns)   --->   "%store_ln180 = store i32 %mean_next_re, i32 %mux_case_2210477" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26]   --->   Operation 90 'store' 'store_ln180' <Predicate = (trunc_ln24 == 2)> <Delay = 0.42>
-ST_9 : Operation 91 [1/1] (0.00ns)   --->   "%br_ln26 = br void %arrayidx59.142.exit" [./welford_covariance.hpp:26]   --->   Operation 91 'br' 'br_ln26' <Predicate = (trunc_ln24 == 2)> <Delay = 0.00>
-ST_9 : Operation 92 [1/1] (0.42ns)   --->   "%store_ln181 = store i32 %mean_next_im, i32 %mux_case_1213496" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26]   --->   Operation 92 'store' 'store_ln181' <Predicate = (trunc_ln24 == 1)> <Delay = 0.42>
-ST_9 : Operation 93 [1/1] (0.42ns)   --->   "%store_ln180 = store i32 %mean_next_re, i32 %mux_case_1209470" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26]   --->   Operation 93 'store' 'store_ln180' <Predicate = (trunc_ln24 == 1)> <Delay = 0.42>
-ST_9 : Operation 94 [1/1] (0.00ns)   --->   "%br_ln26 = br void %arrayidx59.142.exit" [./welford_covariance.hpp:26]   --->   Operation 94 'br' 'br_ln26' <Predicate = (trunc_ln24 == 1)> <Delay = 0.00>
-ST_9 : Operation 95 [1/1] (0.42ns)   --->   "%store_ln181 = store i32 %mean_next_im, i32 %mux_case_0212491" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26]   --->   Operation 95 'store' 'store_ln181' <Predicate = (trunc_ln24 == 0)> <Delay = 0.42>
-ST_9 : Operation 96 [1/1] (0.42ns)   --->   "%store_ln180 = store i32 %mean_next_re, i32 %mux_case_0208465" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26]   --->   Operation 96 'store' 'store_ln180' <Predicate = (trunc_ln24 == 0)> <Delay = 0.42>
-ST_9 : Operation 97 [1/1] (0.00ns)   --->   "%br_ln26 = br void %arrayidx59.142.exit" [./welford_covariance.hpp:26]   --->   Operation 97 'br' 'br_ln26' <Predicate = (trunc_ln24 == 0)> <Delay = 0.00>
-ST_9 : Operation 98 [1/1] (0.42ns)   --->   "%store_ln181 = store i32 %mean_next_im, i32 %mux_case_3215510" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26]   --->   Operation 98 'store' 'store_ln181' <Predicate = (trunc_ln24 == 3)> <Delay = 0.42>
-ST_9 : Operation 99 [1/1] (0.42ns)   --->   "%store_ln180 = store i32 %mean_next_re, i32 %mux_case_3211484" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26]   --->   Operation 99 'store' 'store_ln180' <Predicate = (trunc_ln24 == 3)> <Delay = 0.42>
-ST_9 : Operation 100 [1/1] (0.00ns)   --->   "%br_ln26 = br void %arrayidx59.142.exit" [./welford_covariance.hpp:26]   --->   Operation 100 'br' 'br_ln26' <Predicate = (trunc_ln24 == 3)> <Delay = 0.00>
+ST_9 : Operation 84 [1/1] (0.00ns)   --->   "%specpipeline_ln25 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6" [./welford_covariance.hpp:25->./esprit.hpp:51]   --->   Operation 84 'specpipeline' 'specpipeline_ln25' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 85 [1/1] (0.00ns)   --->   "%speclooptripcount_ln24 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4" [./welford_covariance.hpp:24->./esprit.hpp:51]   --->   Operation 85 'speclooptripcount' 'speclooptripcount_ln24' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 86 [1/1] (0.00ns)   --->   "%specloopname_ln24 = specloopname void @_ssdm_op_SpecLoopName, void @empty_19" [./welford_covariance.hpp:24->./esprit.hpp:51]   --->   Operation 86 'specloopname' 'specloopname_ln24' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 87 [1/2] (12.6ns)   --->   "%mean_next_re = fadd i32 %tmp_re, i32 %tmp_re_3" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 87 'fadd' 'mean_next_re' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_9 : Operation 88 [1/2] (12.6ns)   --->   "%mean_next_im = fadd i32 %tmp_im, i32 %tmp_im_3" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 88 'fadd' 'mean_next_im' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_9 : Operation 89 [1/1] (0.42ns)   --->   "%store_ln181 = store i32 %mean_next_im, i32 %mux_case_2214503_i" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 89 'store' 'store_ln181' <Predicate = (trunc_ln24 == 2)> <Delay = 0.42>
+ST_9 : Operation 90 [1/1] (0.42ns)   --->   "%store_ln180 = store i32 %mean_next_re, i32 %mux_case_2210477_i" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 90 'store' 'store_ln180' <Predicate = (trunc_ln24 == 2)> <Delay = 0.42>
+ST_9 : Operation 91 [1/1] (0.00ns)   --->   "%br_ln26 = br void %arrayidx59.142.exit.i" [./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 91 'br' 'br_ln26' <Predicate = (trunc_ln24 == 2)> <Delay = 0.00>
+ST_9 : Operation 92 [1/1] (0.42ns)   --->   "%store_ln181 = store i32 %mean_next_im, i32 %mux_case_1213496_i" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 92 'store' 'store_ln181' <Predicate = (trunc_ln24 == 1)> <Delay = 0.42>
+ST_9 : Operation 93 [1/1] (0.42ns)   --->   "%store_ln180 = store i32 %mean_next_re, i32 %mux_case_1209470_i" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 93 'store' 'store_ln180' <Predicate = (trunc_ln24 == 1)> <Delay = 0.42>
+ST_9 : Operation 94 [1/1] (0.00ns)   --->   "%br_ln26 = br void %arrayidx59.142.exit.i" [./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 94 'br' 'br_ln26' <Predicate = (trunc_ln24 == 1)> <Delay = 0.00>
+ST_9 : Operation 95 [1/1] (0.42ns)   --->   "%store_ln181 = store i32 %mean_next_im, i32 %mux_case_0212491_i" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 95 'store' 'store_ln181' <Predicate = (trunc_ln24 == 0)> <Delay = 0.42>
+ST_9 : Operation 96 [1/1] (0.42ns)   --->   "%store_ln180 = store i32 %mean_next_re, i32 %mux_case_0208465_i" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 96 'store' 'store_ln180' <Predicate = (trunc_ln24 == 0)> <Delay = 0.42>
+ST_9 : Operation 97 [1/1] (0.00ns)   --->   "%br_ln26 = br void %arrayidx59.142.exit.i" [./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 97 'br' 'br_ln26' <Predicate = (trunc_ln24 == 0)> <Delay = 0.00>
+ST_9 : Operation 98 [1/1] (0.42ns)   --->   "%store_ln181 = store i32 %mean_next_im, i32 %mux_case_3215510_i" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 98 'store' 'store_ln181' <Predicate = (trunc_ln24 == 3)> <Delay = 0.42>
+ST_9 : Operation 99 [1/1] (0.42ns)   --->   "%store_ln180 = store i32 %mean_next_re, i32 %mux_case_3211484_i" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 99 'store' 'store_ln180' <Predicate = (trunc_ln24 == 3)> <Delay = 0.42>
+ST_9 : Operation 100 [1/1] (0.00ns)   --->   "%br_ln26 = br void %arrayidx59.142.exit.i" [./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 100 'br' 'br_ln26' <Predicate = (trunc_ln24 == 3)> <Delay = 0.00>
 
 
 ============================================================
@@ -227,438 +227,438 @@ STG Binding:
 - Is pipelined: 0
 - Is top level: 0
 Port [ Return ] is wired: 1; IO mode=ap_ctrl_hs:ce=0
-Port [ mux_case_3215512]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_2214505]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_1213498]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_0212493]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_3211486]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_2210479]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_1209472]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_0208467]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_0352_reload]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_1356_reload]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_2362_reload]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_3368_reload]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_0172374_reload]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_1173378_reload]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_2174384_reload]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_3175390_reload]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_0176396]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_1177400]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_2178406]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_3179412]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_0180418]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_1181422]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_2182428]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_3183434]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ conv]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
-Port [ mux_case_3215510_out]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=ap_vld:ce=0
-Port [ mux_case_2214503_out]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=ap_vld:ce=0
-Port [ mux_case_1213496_out]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=ap_vld:ce=0
-Port [ mux_case_0212491_out]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=ap_vld:ce=0
-Port [ mux_case_3211484_out]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=ap_vld:ce=0
-Port [ mux_case_2210477_out]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=ap_vld:ce=0
-Port [ mux_case_1209470_out]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=ap_vld:ce=0
-Port [ mux_case_0208465_out]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=ap_vld:ce=0
+Port [ mux_case_3215512_i]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_2214505_i]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_1213498_i]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_0212493_i]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_3211486_i]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_2210479_i]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_1209472_i]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_0208467_i]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_0352_i_reload]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_1356_i_reload]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_2362_i_reload]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_3368_i_reload]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_0172374_i_reload]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_1173378_i_reload]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_2174384_i_reload]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_3175390_i_reload]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_0176396_i]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_1177400_i]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_2178406_i]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_3179412_i]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_0180418_i]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_1181422_i]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_2182428_i]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_3183434_i]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ conv_i]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ mux_case_3215510_i_out]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=ap_vld:ce=0
+Port [ mux_case_2214503_i_out]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=ap_vld:ce=0
+Port [ mux_case_1213496_i_out]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=ap_vld:ce=0
+Port [ mux_case_0212491_i_out]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=ap_vld:ce=0
+Port [ mux_case_3211484_i_out]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=ap_vld:ce=0
+Port [ mux_case_2210477_i_out]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=ap_vld:ce=0
+Port [ mux_case_1209470_i_out]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=ap_vld:ce=0
+Port [ mux_case_0208465_i_out]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=ap_vld:ce=0
 ---------------- STG Properties END ------------------
 
 ---------------- Datapath Model BEGIN ----------------
 
 <LifeTime>
 <method=bitvector/>
-n_1                          (alloca           ) [ 0100000000]
-mux_case_0208465             (alloca           ) [ 0111111111]
-mux_case_1209470             (alloca           ) [ 0111111111]
-mux_case_2210477             (alloca           ) [ 0111111111]
-mux_case_3211484             (alloca           ) [ 0111111111]
-mux_case_0212491             (alloca           ) [ 0111111111]
-mux_case_1213496             (alloca           ) [ 0111111111]
-mux_case_2214503             (alloca           ) [ 0111111111]
-mux_case_3215510             (alloca           ) [ 0111111111]
-conv_read                    (read             ) [ 0111111100]
-mux_case_3183434_read        (read             ) [ 0000000000]
-mux_case_2182428_read        (read             ) [ 0000000000]
-mux_case_1181422_read        (read             ) [ 0000000000]
-mux_case_0180418_read        (read             ) [ 0000000000]
-mux_case_3179412_read        (read             ) [ 0000000000]
-mux_case_2178406_read        (read             ) [ 0000000000]
-mux_case_1177400_read        (read             ) [ 0000000000]
-mux_case_0176396_read        (read             ) [ 0000000000]
-mux_case_3175390_reload_read (read             ) [ 0000000000]
-mux_case_2174384_reload_read (read             ) [ 0000000000]
-mux_case_1173378_reload_read (read             ) [ 0000000000]
-mux_case_0172374_reload_read (read             ) [ 0000000000]
-mux_case_3368_reload_read    (read             ) [ 0000000000]
-mux_case_2362_reload_read    (read             ) [ 0000000000]
-mux_case_1356_reload_read    (read             ) [ 0000000000]
-mux_case_0352_reload_read    (read             ) [ 0000000000]
-mux_case_0208467_read        (read             ) [ 0000000000]
-mux_case_1209472_read        (read             ) [ 0000000000]
-mux_case_2210479_read        (read             ) [ 0000000000]
-mux_case_3211486_read        (read             ) [ 0000000000]
-mux_case_0212493_read        (read             ) [ 0000000000]
-mux_case_1213498_read        (read             ) [ 0000000000]
-mux_case_2214505_read        (read             ) [ 0000000000]
-mux_case_3215512_read        (read             ) [ 0000000000]
-store_ln0                    (store            ) [ 0000000000]
-store_ln0                    (store            ) [ 0000000000]
-store_ln0                    (store            ) [ 0000000000]
-store_ln0                    (store            ) [ 0000000000]
-store_ln0                    (store            ) [ 0000000000]
-store_ln0                    (store            ) [ 0000000000]
-store_ln0                    (store            ) [ 0000000000]
-store_ln0                    (store            ) [ 0000000000]
-store_ln24                   (store            ) [ 0000000000]
-br_ln0                       (br               ) [ 0000000000]
-n                            (load             ) [ 0000000000]
-icmp_ln24                    (icmp             ) [ 0111111110]
-add_ln24                     (add              ) [ 0000000000]
-br_ln24                      (br               ) [ 0000000000]
-trunc_ln24                   (trunc            ) [ 0111111111]
-tmp_re_8                     (sparsemux        ) [ 0110000000]
-tmp_im_9                     (sparsemux        ) [ 0110000000]
-tmp_re                       (sparsemux        ) [ 0111111111]
-tmp_im                       (sparsemux        ) [ 0111111111]
-switch_ln26                  (switch           ) [ 0000000000]
-store_ln24                   (store            ) [ 0000000000]
-br_ln24                      (br               ) [ 0000000000]
-tmp2_re_9                    (fsub             ) [ 0101111100]
-tmp2_im_9                    (fsub             ) [ 0101111100]
-tmp_re_1                     (fdiv             ) [ 0100000011]
-tmp_im_1                     (fdiv             ) [ 0100000011]
-specpipeline_ln25            (specpipeline     ) [ 0000000000]
-speclooptripcount_ln24       (speclooptripcount) [ 0000000000]
-specloopname_ln24            (specloopname     ) [ 0000000000]
-mean_next_re                 (fadd             ) [ 0000000000]
-mean_next_im                 (fadd             ) [ 0000000000]
-store_ln181                  (store            ) [ 0000000000]
-store_ln180                  (store            ) [ 0000000000]
-br_ln26                      (br               ) [ 0000000000]
-store_ln181                  (store            ) [ 0000000000]
-store_ln180                  (store            ) [ 0000000000]
-br_ln26                      (br               ) [ 0000000000]
-store_ln181                  (store            ) [ 0000000000]
-store_ln180                  (store            ) [ 0000000000]
-br_ln26                      (br               ) [ 0000000000]
-store_ln181                  (store            ) [ 0000000000]
-store_ln180                  (store            ) [ 0000000000]
-br_ln26                      (br               ) [ 0000000000]
-mux_case_0208465_load        (load             ) [ 0000000000]
-mux_case_1209470_load        (load             ) [ 0000000000]
-mux_case_2210477_load        (load             ) [ 0000000000]
-mux_case_3211484_load        (load             ) [ 0000000000]
-mux_case_0212491_load        (load             ) [ 0000000000]
-mux_case_1213496_load        (load             ) [ 0000000000]
-mux_case_2214503_load        (load             ) [ 0000000000]
-mux_case_3215510_load        (load             ) [ 0000000000]
-write_ln0                    (write            ) [ 0000000000]
-write_ln0                    (write            ) [ 0000000000]
-write_ln0                    (write            ) [ 0000000000]
-write_ln0                    (write            ) [ 0000000000]
-write_ln0                    (write            ) [ 0000000000]
-write_ln0                    (write            ) [ 0000000000]
-write_ln0                    (write            ) [ 0000000000]
-write_ln0                    (write            ) [ 0000000000]
-ret_ln0                      (ret              ) [ 0000000000]
+n_1                            (alloca           ) [ 0100000000]
+mux_case_0208465_i             (alloca           ) [ 0111111111]
+mux_case_1209470_i             (alloca           ) [ 0111111111]
+mux_case_2210477_i             (alloca           ) [ 0111111111]
+mux_case_3211484_i             (alloca           ) [ 0111111111]
+mux_case_0212491_i             (alloca           ) [ 0111111111]
+mux_case_1213496_i             (alloca           ) [ 0111111111]
+mux_case_2214503_i             (alloca           ) [ 0111111111]
+mux_case_3215510_i             (alloca           ) [ 0111111111]
+conv_i_read                    (read             ) [ 0111111100]
+mux_case_3183434_i_read        (read             ) [ 0000000000]
+mux_case_2182428_i_read        (read             ) [ 0000000000]
+mux_case_1181422_i_read        (read             ) [ 0000000000]
+mux_case_0180418_i_read        (read             ) [ 0000000000]
+mux_case_3179412_i_read        (read             ) [ 0000000000]
+mux_case_2178406_i_read        (read             ) [ 0000000000]
+mux_case_1177400_i_read        (read             ) [ 0000000000]
+mux_case_0176396_i_read        (read             ) [ 0000000000]
+mux_case_3175390_i_reload_read (read             ) [ 0000000000]
+mux_case_2174384_i_reload_read (read             ) [ 0000000000]
+mux_case_1173378_i_reload_read (read             ) [ 0000000000]
+mux_case_0172374_i_reload_read (read             ) [ 0000000000]
+mux_case_3368_i_reload_read    (read             ) [ 0000000000]
+mux_case_2362_i_reload_read    (read             ) [ 0000000000]
+mux_case_1356_i_reload_read    (read             ) [ 0000000000]
+mux_case_0352_i_reload_read    (read             ) [ 0000000000]
+mux_case_0208467_i_read        (read             ) [ 0000000000]
+mux_case_1209472_i_read        (read             ) [ 0000000000]
+mux_case_2210479_i_read        (read             ) [ 0000000000]
+mux_case_3211486_i_read        (read             ) [ 0000000000]
+mux_case_0212493_i_read        (read             ) [ 0000000000]
+mux_case_1213498_i_read        (read             ) [ 0000000000]
+mux_case_2214505_i_read        (read             ) [ 0000000000]
+mux_case_3215512_i_read        (read             ) [ 0000000000]
+store_ln0                      (store            ) [ 0000000000]
+store_ln0                      (store            ) [ 0000000000]
+store_ln0                      (store            ) [ 0000000000]
+store_ln0                      (store            ) [ 0000000000]
+store_ln0                      (store            ) [ 0000000000]
+store_ln0                      (store            ) [ 0000000000]
+store_ln0                      (store            ) [ 0000000000]
+store_ln0                      (store            ) [ 0000000000]
+store_ln24                     (store            ) [ 0000000000]
+br_ln0                         (br               ) [ 0000000000]
+n                              (load             ) [ 0000000000]
+icmp_ln24                      (icmp             ) [ 0111111110]
+add_ln24                       (add              ) [ 0000000000]
+br_ln24                        (br               ) [ 0000000000]
+trunc_ln24                     (trunc            ) [ 0111111111]
+tmp_re_8                       (sparsemux        ) [ 0110000000]
+tmp_im_9                       (sparsemux        ) [ 0110000000]
+tmp_re                         (sparsemux        ) [ 0111111111]
+tmp_im                         (sparsemux        ) [ 0111111111]
+switch_ln26                    (switch           ) [ 0000000000]
+store_ln24                     (store            ) [ 0000000000]
+br_ln24                        (br               ) [ 0000000000]
+tmp2_re                        (fsub             ) [ 0101111100]
+tmp2_im                        (fsub             ) [ 0101111100]
+tmp_re_3                       (fdiv             ) [ 0100000011]
+tmp_im_3                       (fdiv             ) [ 0100000011]
+specpipeline_ln25              (specpipeline     ) [ 0000000000]
+speclooptripcount_ln24         (speclooptripcount) [ 0000000000]
+specloopname_ln24              (specloopname     ) [ 0000000000]
+mean_next_re                   (fadd             ) [ 0000000000]
+mean_next_im                   (fadd             ) [ 0000000000]
+store_ln181                    (store            ) [ 0000000000]
+store_ln180                    (store            ) [ 0000000000]
+br_ln26                        (br               ) [ 0000000000]
+store_ln181                    (store            ) [ 0000000000]
+store_ln180                    (store            ) [ 0000000000]
+br_ln26                        (br               ) [ 0000000000]
+store_ln181                    (store            ) [ 0000000000]
+store_ln180                    (store            ) [ 0000000000]
+br_ln26                        (br               ) [ 0000000000]
+store_ln181                    (store            ) [ 0000000000]
+store_ln180                    (store            ) [ 0000000000]
+br_ln26                        (br               ) [ 0000000000]
+mux_case_0208465_i_load        (load             ) [ 0000000000]
+mux_case_1209470_i_load        (load             ) [ 0000000000]
+mux_case_2210477_i_load        (load             ) [ 0000000000]
+mux_case_3211484_i_load        (load             ) [ 0000000000]
+mux_case_0212491_i_load        (load             ) [ 0000000000]
+mux_case_1213496_i_load        (load             ) [ 0000000000]
+mux_case_2214503_i_load        (load             ) [ 0000000000]
+mux_case_3215510_i_load        (load             ) [ 0000000000]
+write_ln0                      (write            ) [ 0000000000]
+write_ln0                      (write            ) [ 0000000000]
+write_ln0                      (write            ) [ 0000000000]
+write_ln0                      (write            ) [ 0000000000]
+write_ln0                      (write            ) [ 0000000000]
+write_ln0                      (write            ) [ 0000000000]
+write_ln0                      (write            ) [ 0000000000]
+write_ln0                      (write            ) [ 0000000000]
+ret_ln0                        (ret              ) [ 0000000000]
 </LifeTime>
 
 <model>
 
 <comp_list>
-<comp id="0" class="1000" name="mux_case_3215512">
+<comp id="0" class="1000" name="mux_case_3215512_i">
 <pin_list>
 <pin id="1" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_3215512"/></StgValue>
+<StgValue><ssdm name="mux_case_3215512_i"/></StgValue>
 </bind>
 </comp>
 
-<comp id="2" class="1000" name="mux_case_2214505">
+<comp id="2" class="1000" name="mux_case_2214505_i">
 <pin_list>
 <pin id="3" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_2214505"/></StgValue>
+<StgValue><ssdm name="mux_case_2214505_i"/></StgValue>
 </bind>
 </comp>
 
-<comp id="4" class="1000" name="mux_case_1213498">
+<comp id="4" class="1000" name="mux_case_1213498_i">
 <pin_list>
 <pin id="5" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_1213498"/></StgValue>
+<StgValue><ssdm name="mux_case_1213498_i"/></StgValue>
 </bind>
 </comp>
 
-<comp id="6" class="1000" name="mux_case_0212493">
+<comp id="6" class="1000" name="mux_case_0212493_i">
 <pin_list>
 <pin id="7" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_0212493"/></StgValue>
+<StgValue><ssdm name="mux_case_0212493_i"/></StgValue>
 </bind>
 </comp>
 
-<comp id="8" class="1000" name="mux_case_3211486">
+<comp id="8" class="1000" name="mux_case_3211486_i">
 <pin_list>
 <pin id="9" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_3211486"/></StgValue>
+<StgValue><ssdm name="mux_case_3211486_i"/></StgValue>
 </bind>
 </comp>
 
-<comp id="10" class="1000" name="mux_case_2210479">
+<comp id="10" class="1000" name="mux_case_2210479_i">
 <pin_list>
 <pin id="11" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_2210479"/></StgValue>
+<StgValue><ssdm name="mux_case_2210479_i"/></StgValue>
 </bind>
 </comp>
 
-<comp id="12" class="1000" name="mux_case_1209472">
+<comp id="12" class="1000" name="mux_case_1209472_i">
 <pin_list>
 <pin id="13" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_1209472"/></StgValue>
+<StgValue><ssdm name="mux_case_1209472_i"/></StgValue>
 </bind>
 </comp>
 
-<comp id="14" class="1000" name="mux_case_0208467">
+<comp id="14" class="1000" name="mux_case_0208467_i">
 <pin_list>
 <pin id="15" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_0208467"/></StgValue>
+<StgValue><ssdm name="mux_case_0208467_i"/></StgValue>
 </bind>
 </comp>
 
-<comp id="16" class="1000" name="mux_case_0352_reload">
+<comp id="16" class="1000" name="mux_case_0352_i_reload">
 <pin_list>
 <pin id="17" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_0352_reload"/></StgValue>
+<StgValue><ssdm name="mux_case_0352_i_reload"/></StgValue>
 </bind>
 </comp>
 
-<comp id="18" class="1000" name="mux_case_1356_reload">
+<comp id="18" class="1000" name="mux_case_1356_i_reload">
 <pin_list>
 <pin id="19" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_1356_reload"/></StgValue>
+<StgValue><ssdm name="mux_case_1356_i_reload"/></StgValue>
 </bind>
 </comp>
 
-<comp id="20" class="1000" name="mux_case_2362_reload">
+<comp id="20" class="1000" name="mux_case_2362_i_reload">
 <pin_list>
 <pin id="21" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_2362_reload"/></StgValue>
+<StgValue><ssdm name="mux_case_2362_i_reload"/></StgValue>
 </bind>
 </comp>
 
-<comp id="22" class="1000" name="mux_case_3368_reload">
+<comp id="22" class="1000" name="mux_case_3368_i_reload">
 <pin_list>
 <pin id="23" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_3368_reload"/></StgValue>
+<StgValue><ssdm name="mux_case_3368_i_reload"/></StgValue>
 </bind>
 </comp>
 
-<comp id="24" class="1000" name="mux_case_0172374_reload">
+<comp id="24" class="1000" name="mux_case_0172374_i_reload">
 <pin_list>
 <pin id="25" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_0172374_reload"/></StgValue>
+<StgValue><ssdm name="mux_case_0172374_i_reload"/></StgValue>
 </bind>
 </comp>
 
-<comp id="26" class="1000" name="mux_case_1173378_reload">
+<comp id="26" class="1000" name="mux_case_1173378_i_reload">
 <pin_list>
 <pin id="27" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_1173378_reload"/></StgValue>
+<StgValue><ssdm name="mux_case_1173378_i_reload"/></StgValue>
 </bind>
 </comp>
 
-<comp id="28" class="1000" name="mux_case_2174384_reload">
+<comp id="28" class="1000" name="mux_case_2174384_i_reload">
 <pin_list>
 <pin id="29" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_2174384_reload"/></StgValue>
+<StgValue><ssdm name="mux_case_2174384_i_reload"/></StgValue>
 </bind>
 </comp>
 
-<comp id="30" class="1000" name="mux_case_3175390_reload">
+<comp id="30" class="1000" name="mux_case_3175390_i_reload">
 <pin_list>
 <pin id="31" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_3175390_reload"/></StgValue>
+<StgValue><ssdm name="mux_case_3175390_i_reload"/></StgValue>
 </bind>
 </comp>
 
-<comp id="32" class="1000" name="mux_case_0176396">
+<comp id="32" class="1000" name="mux_case_0176396_i">
 <pin_list>
 <pin id="33" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_0176396"/></StgValue>
+<StgValue><ssdm name="mux_case_0176396_i"/></StgValue>
 </bind>
 </comp>
 
-<comp id="34" class="1000" name="mux_case_1177400">
+<comp id="34" class="1000" name="mux_case_1177400_i">
 <pin_list>
 <pin id="35" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_1177400"/></StgValue>
+<StgValue><ssdm name="mux_case_1177400_i"/></StgValue>
 </bind>
 </comp>
 
-<comp id="36" class="1000" name="mux_case_2178406">
+<comp id="36" class="1000" name="mux_case_2178406_i">
 <pin_list>
 <pin id="37" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_2178406"/></StgValue>
+<StgValue><ssdm name="mux_case_2178406_i"/></StgValue>
 </bind>
 </comp>
 
-<comp id="38" class="1000" name="mux_case_3179412">
+<comp id="38" class="1000" name="mux_case_3179412_i">
 <pin_list>
 <pin id="39" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_3179412"/></StgValue>
+<StgValue><ssdm name="mux_case_3179412_i"/></StgValue>
 </bind>
 </comp>
 
-<comp id="40" class="1000" name="mux_case_0180418">
+<comp id="40" class="1000" name="mux_case_0180418_i">
 <pin_list>
 <pin id="41" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_0180418"/></StgValue>
+<StgValue><ssdm name="mux_case_0180418_i"/></StgValue>
 </bind>
 </comp>
 
-<comp id="42" class="1000" name="mux_case_1181422">
+<comp id="42" class="1000" name="mux_case_1181422_i">
 <pin_list>
 <pin id="43" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_1181422"/></StgValue>
+<StgValue><ssdm name="mux_case_1181422_i"/></StgValue>
 </bind>
 </comp>
 
-<comp id="44" class="1000" name="mux_case_2182428">
+<comp id="44" class="1000" name="mux_case_2182428_i">
 <pin_list>
 <pin id="45" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_2182428"/></StgValue>
+<StgValue><ssdm name="mux_case_2182428_i"/></StgValue>
 </bind>
 </comp>
 
-<comp id="46" class="1000" name="mux_case_3183434">
+<comp id="46" class="1000" name="mux_case_3183434_i">
 <pin_list>
 <pin id="47" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_3183434"/></StgValue>
+<StgValue><ssdm name="mux_case_3183434_i"/></StgValue>
 </bind>
 </comp>
 
-<comp id="48" class="1000" name="conv">
+<comp id="48" class="1000" name="conv_i">
 <pin_list>
 <pin id="49" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="conv"/></StgValue>
+<StgValue><ssdm name="conv_i"/></StgValue>
 </bind>
 </comp>
 
-<comp id="50" class="1000" name="mux_case_3215510_out">
+<comp id="50" class="1000" name="mux_case_3215510_i_out">
 <pin_list>
 <pin id="51" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_3215510_out"/></StgValue>
+<StgValue><ssdm name="mux_case_3215510_i_out"/></StgValue>
 </bind>
 </comp>
 
-<comp id="52" class="1000" name="mux_case_2214503_out">
+<comp id="52" class="1000" name="mux_case_2214503_i_out">
 <pin_list>
 <pin id="53" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_2214503_out"/></StgValue>
+<StgValue><ssdm name="mux_case_2214503_i_out"/></StgValue>
 </bind>
 </comp>
 
-<comp id="54" class="1000" name="mux_case_1213496_out">
+<comp id="54" class="1000" name="mux_case_1213496_i_out">
 <pin_list>
 <pin id="55" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_1213496_out"/></StgValue>
+<StgValue><ssdm name="mux_case_1213496_i_out"/></StgValue>
 </bind>
 </comp>
 
-<comp id="56" class="1000" name="mux_case_0212491_out">
+<comp id="56" class="1000" name="mux_case_0212491_i_out">
 <pin_list>
 <pin id="57" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_0212491_out"/></StgValue>
+<StgValue><ssdm name="mux_case_0212491_i_out"/></StgValue>
 </bind>
 </comp>
 
-<comp id="58" class="1000" name="mux_case_3211484_out">
+<comp id="58" class="1000" name="mux_case_3211484_i_out">
 <pin_list>
 <pin id="59" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_3211484_out"/></StgValue>
+<StgValue><ssdm name="mux_case_3211484_i_out"/></StgValue>
 </bind>
 </comp>
 
-<comp id="60" class="1000" name="mux_case_2210477_out">
+<comp id="60" class="1000" name="mux_case_2210477_i_out">
 <pin_list>
 <pin id="61" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_2210477_out"/></StgValue>
+<StgValue><ssdm name="mux_case_2210477_i_out"/></StgValue>
 </bind>
 </comp>
 
-<comp id="62" class="1000" name="mux_case_1209470_out">
+<comp id="62" class="1000" name="mux_case_1209470_i_out">
 <pin_list>
 <pin id="63" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_1209470_out"/></StgValue>
+<StgValue><ssdm name="mux_case_1209470_i_out"/></StgValue>
 </bind>
 </comp>
 
-<comp id="64" class="1000" name="mux_case_0208465_out">
+<comp id="64" class="1000" name="mux_case_0208465_i_out">
 <pin_list>
 <pin id="65" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="mux_case_0208465_out"/></StgValue>
+<StgValue><ssdm name="mux_case_0208465_i_out"/></StgValue>
 </bind>
 </comp>
 
@@ -829,7 +829,7 @@ ret_ln0                      (ret              ) [ 0000000000]
 <pin id="103" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_17"/></StgValue>
+<StgValue><ssdm name="empty_19"/></StgValue>
 </bind>
 </comp>
 
@@ -853,95 +853,95 @@ ret_ln0                      (ret              ) [ 0000000000]
 </bind>
 </comp>
 
-<comp id="110" class="1004" name="mux_case_0208465_fu_110">
+<comp id="110" class="1004" name="mux_case_0208465_i_fu_110">
 <pin_list>
 <pin id="111" dir="0" index="0" bw="1" slack="0"/>
 <pin id="112" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="alloca(26) " fcode="alloca"/>
-<opset="mux_case_0208465/1 "/>
+<opset="mux_case_0208465_i/1 "/>
 </bind>
 </comp>
 
-<comp id="114" class="1004" name="mux_case_1209470_fu_114">
+<comp id="114" class="1004" name="mux_case_1209470_i_fu_114">
 <pin_list>
 <pin id="115" dir="0" index="0" bw="1" slack="0"/>
 <pin id="116" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="alloca(26) " fcode="alloca"/>
-<opset="mux_case_1209470/1 "/>
+<opset="mux_case_1209470_i/1 "/>
 </bind>
 </comp>
 
-<comp id="118" class="1004" name="mux_case_2210477_fu_118">
+<comp id="118" class="1004" name="mux_case_2210477_i_fu_118">
 <pin_list>
 <pin id="119" dir="0" index="0" bw="1" slack="0"/>
 <pin id="120" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="alloca(26) " fcode="alloca"/>
-<opset="mux_case_2210477/1 "/>
+<opset="mux_case_2210477_i/1 "/>
 </bind>
 </comp>
 
-<comp id="122" class="1004" name="mux_case_3211484_fu_122">
+<comp id="122" class="1004" name="mux_case_3211484_i_fu_122">
 <pin_list>
 <pin id="123" dir="0" index="0" bw="1" slack="0"/>
 <pin id="124" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="alloca(26) " fcode="alloca"/>
-<opset="mux_case_3211484/1 "/>
+<opset="mux_case_3211484_i/1 "/>
 </bind>
 </comp>
 
-<comp id="126" class="1004" name="mux_case_0212491_fu_126">
+<comp id="126" class="1004" name="mux_case_0212491_i_fu_126">
 <pin_list>
 <pin id="127" dir="0" index="0" bw="1" slack="0"/>
 <pin id="128" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="alloca(26) " fcode="alloca"/>
-<opset="mux_case_0212491/1 "/>
+<opset="mux_case_0212491_i/1 "/>
 </bind>
 </comp>
 
-<comp id="130" class="1004" name="mux_case_1213496_fu_130">
+<comp id="130" class="1004" name="mux_case_1213496_i_fu_130">
 <pin_list>
 <pin id="131" dir="0" index="0" bw="1" slack="0"/>
 <pin id="132" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="alloca(26) " fcode="alloca"/>
-<opset="mux_case_1213496/1 "/>
+<opset="mux_case_1213496_i/1 "/>
 </bind>
 </comp>
 
-<comp id="134" class="1004" name="mux_case_2214503_fu_134">
+<comp id="134" class="1004" name="mux_case_2214503_i_fu_134">
 <pin_list>
 <pin id="135" dir="0" index="0" bw="1" slack="0"/>
 <pin id="136" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="alloca(26) " fcode="alloca"/>
-<opset="mux_case_2214503/1 "/>
+<opset="mux_case_2214503_i/1 "/>
 </bind>
 </comp>
 
-<comp id="138" class="1004" name="mux_case_3215510_fu_138">
+<comp id="138" class="1004" name="mux_case_3215510_i_fu_138">
 <pin_list>
 <pin id="139" dir="0" index="0" bw="1" slack="0"/>
 <pin id="140" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="alloca(26) " fcode="alloca"/>
-<opset="mux_case_3215510/1 "/>
+<opset="mux_case_3215510_i/1 "/>
 </bind>
 </comp>
 
-<comp id="142" class="1004" name="conv_read_read_fu_142">
+<comp id="142" class="1004" name="conv_i_read_read_fu_142">
 <pin_list>
 <pin id="143" dir="0" index="0" bw="32" slack="0"/>
 <pin id="144" dir="0" index="1" bw="32" slack="0"/>
@@ -949,11 +949,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="conv_read/1 "/>
+<opset="conv_i_read/1 "/>
 </bind>
 </comp>
 
-<comp id="148" class="1004" name="mux_case_3183434_read_read_fu_148">
+<comp id="148" class="1004" name="mux_case_3183434_i_read_read_fu_148">
 <pin_list>
 <pin id="149" dir="0" index="0" bw="32" slack="0"/>
 <pin id="150" dir="0" index="1" bw="32" slack="0"/>
@@ -961,11 +961,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_3183434_read/1 "/>
+<opset="mux_case_3183434_i_read/1 "/>
 </bind>
 </comp>
 
-<comp id="154" class="1004" name="mux_case_2182428_read_read_fu_154">
+<comp id="154" class="1004" name="mux_case_2182428_i_read_read_fu_154">
 <pin_list>
 <pin id="155" dir="0" index="0" bw="32" slack="0"/>
 <pin id="156" dir="0" index="1" bw="32" slack="0"/>
@@ -973,11 +973,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_2182428_read/1 "/>
+<opset="mux_case_2182428_i_read/1 "/>
 </bind>
 </comp>
 
-<comp id="160" class="1004" name="mux_case_1181422_read_read_fu_160">
+<comp id="160" class="1004" name="mux_case_1181422_i_read_read_fu_160">
 <pin_list>
 <pin id="161" dir="0" index="0" bw="32" slack="0"/>
 <pin id="162" dir="0" index="1" bw="32" slack="0"/>
@@ -985,11 +985,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_1181422_read/1 "/>
+<opset="mux_case_1181422_i_read/1 "/>
 </bind>
 </comp>
 
-<comp id="166" class="1004" name="mux_case_0180418_read_read_fu_166">
+<comp id="166" class="1004" name="mux_case_0180418_i_read_read_fu_166">
 <pin_list>
 <pin id="167" dir="0" index="0" bw="32" slack="0"/>
 <pin id="168" dir="0" index="1" bw="32" slack="0"/>
@@ -997,11 +997,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_0180418_read/1 "/>
+<opset="mux_case_0180418_i_read/1 "/>
 </bind>
 </comp>
 
-<comp id="172" class="1004" name="mux_case_3179412_read_read_fu_172">
+<comp id="172" class="1004" name="mux_case_3179412_i_read_read_fu_172">
 <pin_list>
 <pin id="173" dir="0" index="0" bw="32" slack="0"/>
 <pin id="174" dir="0" index="1" bw="32" slack="0"/>
@@ -1009,11 +1009,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_3179412_read/1 "/>
+<opset="mux_case_3179412_i_read/1 "/>
 </bind>
 </comp>
 
-<comp id="178" class="1004" name="mux_case_2178406_read_read_fu_178">
+<comp id="178" class="1004" name="mux_case_2178406_i_read_read_fu_178">
 <pin_list>
 <pin id="179" dir="0" index="0" bw="32" slack="0"/>
 <pin id="180" dir="0" index="1" bw="32" slack="0"/>
@@ -1021,11 +1021,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_2178406_read/1 "/>
+<opset="mux_case_2178406_i_read/1 "/>
 </bind>
 </comp>
 
-<comp id="184" class="1004" name="mux_case_1177400_read_read_fu_184">
+<comp id="184" class="1004" name="mux_case_1177400_i_read_read_fu_184">
 <pin_list>
 <pin id="185" dir="0" index="0" bw="32" slack="0"/>
 <pin id="186" dir="0" index="1" bw="32" slack="0"/>
@@ -1033,11 +1033,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_1177400_read/1 "/>
+<opset="mux_case_1177400_i_read/1 "/>
 </bind>
 </comp>
 
-<comp id="190" class="1004" name="mux_case_0176396_read_read_fu_190">
+<comp id="190" class="1004" name="mux_case_0176396_i_read_read_fu_190">
 <pin_list>
 <pin id="191" dir="0" index="0" bw="32" slack="0"/>
 <pin id="192" dir="0" index="1" bw="32" slack="0"/>
@@ -1045,11 +1045,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_0176396_read/1 "/>
+<opset="mux_case_0176396_i_read/1 "/>
 </bind>
 </comp>
 
-<comp id="196" class="1004" name="mux_case_3175390_reload_read_read_fu_196">
+<comp id="196" class="1004" name="mux_case_3175390_i_reload_read_read_fu_196">
 <pin_list>
 <pin id="197" dir="0" index="0" bw="32" slack="0"/>
 <pin id="198" dir="0" index="1" bw="32" slack="0"/>
@@ -1057,11 +1057,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_3175390_reload_read/1 "/>
+<opset="mux_case_3175390_i_reload_read/1 "/>
 </bind>
 </comp>
 
-<comp id="202" class="1004" name="mux_case_2174384_reload_read_read_fu_202">
+<comp id="202" class="1004" name="mux_case_2174384_i_reload_read_read_fu_202">
 <pin_list>
 <pin id="203" dir="0" index="0" bw="32" slack="0"/>
 <pin id="204" dir="0" index="1" bw="32" slack="0"/>
@@ -1069,11 +1069,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_2174384_reload_read/1 "/>
+<opset="mux_case_2174384_i_reload_read/1 "/>
 </bind>
 </comp>
 
-<comp id="208" class="1004" name="mux_case_1173378_reload_read_read_fu_208">
+<comp id="208" class="1004" name="mux_case_1173378_i_reload_read_read_fu_208">
 <pin_list>
 <pin id="209" dir="0" index="0" bw="32" slack="0"/>
 <pin id="210" dir="0" index="1" bw="32" slack="0"/>
@@ -1081,11 +1081,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_1173378_reload_read/1 "/>
+<opset="mux_case_1173378_i_reload_read/1 "/>
 </bind>
 </comp>
 
-<comp id="214" class="1004" name="mux_case_0172374_reload_read_read_fu_214">
+<comp id="214" class="1004" name="mux_case_0172374_i_reload_read_read_fu_214">
 <pin_list>
 <pin id="215" dir="0" index="0" bw="32" slack="0"/>
 <pin id="216" dir="0" index="1" bw="32" slack="0"/>
@@ -1093,11 +1093,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_0172374_reload_read/1 "/>
+<opset="mux_case_0172374_i_reload_read/1 "/>
 </bind>
 </comp>
 
-<comp id="220" class="1004" name="mux_case_3368_reload_read_read_fu_220">
+<comp id="220" class="1004" name="mux_case_3368_i_reload_read_read_fu_220">
 <pin_list>
 <pin id="221" dir="0" index="0" bw="32" slack="0"/>
 <pin id="222" dir="0" index="1" bw="32" slack="0"/>
@@ -1105,11 +1105,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_3368_reload_read/1 "/>
+<opset="mux_case_3368_i_reload_read/1 "/>
 </bind>
 </comp>
 
-<comp id="226" class="1004" name="mux_case_2362_reload_read_read_fu_226">
+<comp id="226" class="1004" name="mux_case_2362_i_reload_read_read_fu_226">
 <pin_list>
 <pin id="227" dir="0" index="0" bw="32" slack="0"/>
 <pin id="228" dir="0" index="1" bw="32" slack="0"/>
@@ -1117,11 +1117,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_2362_reload_read/1 "/>
+<opset="mux_case_2362_i_reload_read/1 "/>
 </bind>
 </comp>
 
-<comp id="232" class="1004" name="mux_case_1356_reload_read_read_fu_232">
+<comp id="232" class="1004" name="mux_case_1356_i_reload_read_read_fu_232">
 <pin_list>
 <pin id="233" dir="0" index="0" bw="32" slack="0"/>
 <pin id="234" dir="0" index="1" bw="32" slack="0"/>
@@ -1129,11 +1129,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_1356_reload_read/1 "/>
+<opset="mux_case_1356_i_reload_read/1 "/>
 </bind>
 </comp>
 
-<comp id="238" class="1004" name="mux_case_0352_reload_read_read_fu_238">
+<comp id="238" class="1004" name="mux_case_0352_i_reload_read_read_fu_238">
 <pin_list>
 <pin id="239" dir="0" index="0" bw="32" slack="0"/>
 <pin id="240" dir="0" index="1" bw="32" slack="0"/>
@@ -1141,11 +1141,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_0352_reload_read/1 "/>
+<opset="mux_case_0352_i_reload_read/1 "/>
 </bind>
 </comp>
 
-<comp id="244" class="1004" name="mux_case_0208467_read_read_fu_244">
+<comp id="244" class="1004" name="mux_case_0208467_i_read_read_fu_244">
 <pin_list>
 <pin id="245" dir="0" index="0" bw="32" slack="0"/>
 <pin id="246" dir="0" index="1" bw="32" slack="0"/>
@@ -1153,11 +1153,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_0208467_read/1 "/>
+<opset="mux_case_0208467_i_read/1 "/>
 </bind>
 </comp>
 
-<comp id="250" class="1004" name="mux_case_1209472_read_read_fu_250">
+<comp id="250" class="1004" name="mux_case_1209472_i_read_read_fu_250">
 <pin_list>
 <pin id="251" dir="0" index="0" bw="32" slack="0"/>
 <pin id="252" dir="0" index="1" bw="32" slack="0"/>
@@ -1165,11 +1165,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_1209472_read/1 "/>
+<opset="mux_case_1209472_i_read/1 "/>
 </bind>
 </comp>
 
-<comp id="256" class="1004" name="mux_case_2210479_read_read_fu_256">
+<comp id="256" class="1004" name="mux_case_2210479_i_read_read_fu_256">
 <pin_list>
 <pin id="257" dir="0" index="0" bw="32" slack="0"/>
 <pin id="258" dir="0" index="1" bw="32" slack="0"/>
@@ -1177,11 +1177,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_2210479_read/1 "/>
+<opset="mux_case_2210479_i_read/1 "/>
 </bind>
 </comp>
 
-<comp id="262" class="1004" name="mux_case_3211486_read_read_fu_262">
+<comp id="262" class="1004" name="mux_case_3211486_i_read_read_fu_262">
 <pin_list>
 <pin id="263" dir="0" index="0" bw="32" slack="0"/>
 <pin id="264" dir="0" index="1" bw="32" slack="0"/>
@@ -1189,11 +1189,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_3211486_read/1 "/>
+<opset="mux_case_3211486_i_read/1 "/>
 </bind>
 </comp>
 
-<comp id="268" class="1004" name="mux_case_0212493_read_read_fu_268">
+<comp id="268" class="1004" name="mux_case_0212493_i_read_read_fu_268">
 <pin_list>
 <pin id="269" dir="0" index="0" bw="32" slack="0"/>
 <pin id="270" dir="0" index="1" bw="32" slack="0"/>
@@ -1201,11 +1201,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_0212493_read/1 "/>
+<opset="mux_case_0212493_i_read/1 "/>
 </bind>
 </comp>
 
-<comp id="274" class="1004" name="mux_case_1213498_read_read_fu_274">
+<comp id="274" class="1004" name="mux_case_1213498_i_read_read_fu_274">
 <pin_list>
 <pin id="275" dir="0" index="0" bw="32" slack="0"/>
 <pin id="276" dir="0" index="1" bw="32" slack="0"/>
@@ -1213,11 +1213,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_1213498_read/1 "/>
+<opset="mux_case_1213498_i_read/1 "/>
 </bind>
 </comp>
 
-<comp id="280" class="1004" name="mux_case_2214505_read_read_fu_280">
+<comp id="280" class="1004" name="mux_case_2214505_i_read_read_fu_280">
 <pin_list>
 <pin id="281" dir="0" index="0" bw="32" slack="0"/>
 <pin id="282" dir="0" index="1" bw="32" slack="0"/>
@@ -1225,11 +1225,11 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_2214505_read/1 "/>
+<opset="mux_case_2214505_i_read/1 "/>
 </bind>
 </comp>
 
-<comp id="286" class="1004" name="mux_case_3215512_read_read_fu_286">
+<comp id="286" class="1004" name="mux_case_3215512_i_read_read_fu_286">
 <pin_list>
 <pin id="287" dir="0" index="0" bw="32" slack="0"/>
 <pin id="288" dir="0" index="1" bw="32" slack="0"/>
@@ -1237,7 +1237,7 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="mux_case_3215512_read/1 "/>
+<opset="mux_case_3215512_i_read/1 "/>
 </bind>
 </comp>
 
@@ -1353,7 +1353,7 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="fsub(11) " fcode="fadd"/>
-<opset="tmp2_re_9/1 "/>
+<opset="tmp2_re/1 "/>
 </bind>
 </comp>
 
@@ -1365,7 +1365,7 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="fsub(11) " fcode="fadd"/>
-<opset="tmp2_im_9/1 "/>
+<opset="tmp2_im/1 "/>
 </bind>
 </comp>
 
@@ -1401,7 +1401,7 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="fdiv(16) " fcode="fdiv"/>
-<opset="tmp_re_1/3 "/>
+<opset="tmp_re_3/3 "/>
 </bind>
 </comp>
 
@@ -1413,7 +1413,7 @@ ret_ln0                      (ret              ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="fdiv(16) " fcode="fdiv"/>
-<opset="tmp_im_1/3 "/>
+<opset="tmp_im_3/3 "/>
 </bind>
 </comp>
 
@@ -1763,91 +1763,91 @@ ret_ln0                      (ret              ) [ 0000000000]
 </bind>
 </comp>
 
-<comp id="581" class="1004" name="mux_case_0208465_load_load_fu_581">
+<comp id="581" class="1004" name="mux_case_0208465_i_load_load_fu_581">
 <pin_list>
 <pin id="582" dir="0" index="0" bw="32" slack="7"/>
 <pin id="583" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="load(27) " fcode="load"/>
-<opset="mux_case_0208465_load/8 "/>
+<opset="mux_case_0208465_i_load/8 "/>
 </bind>
 </comp>
 
-<comp id="585" class="1004" name="mux_case_1209470_load_load_fu_585">
+<comp id="585" class="1004" name="mux_case_1209470_i_load_load_fu_585">
 <pin_list>
 <pin id="586" dir="0" index="0" bw="32" slack="7"/>
 <pin id="587" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="load(27) " fcode="load"/>
-<opset="mux_case_1209470_load/8 "/>
+<opset="mux_case_1209470_i_load/8 "/>
 </bind>
 </comp>
 
-<comp id="589" class="1004" name="mux_case_2210477_load_load_fu_589">
+<comp id="589" class="1004" name="mux_case_2210477_i_load_load_fu_589">
 <pin_list>
 <pin id="590" dir="0" index="0" bw="32" slack="7"/>
 <pin id="591" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="load(27) " fcode="load"/>
-<opset="mux_case_2210477_load/8 "/>
+<opset="mux_case_2210477_i_load/8 "/>
 </bind>
 </comp>
 
-<comp id="593" class="1004" name="mux_case_3211484_load_load_fu_593">
+<comp id="593" class="1004" name="mux_case_3211484_i_load_load_fu_593">
 <pin_list>
 <pin id="594" dir="0" index="0" bw="32" slack="7"/>
 <pin id="595" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="load(27) " fcode="load"/>
-<opset="mux_case_3211484_load/8 "/>
+<opset="mux_case_3211484_i_load/8 "/>
 </bind>
 </comp>
 
-<comp id="597" class="1004" name="mux_case_0212491_load_load_fu_597">
+<comp id="597" class="1004" name="mux_case_0212491_i_load_load_fu_597">
 <pin_list>
 <pin id="598" dir="0" index="0" bw="32" slack="7"/>
 <pin id="599" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="load(27) " fcode="load"/>
-<opset="mux_case_0212491_load/8 "/>
+<opset="mux_case_0212491_i_load/8 "/>
 </bind>
 </comp>
 
-<comp id="601" class="1004" name="mux_case_1213496_load_load_fu_601">
+<comp id="601" class="1004" name="mux_case_1213496_i_load_load_fu_601">
 <pin_list>
 <pin id="602" dir="0" index="0" bw="32" slack="7"/>
 <pin id="603" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="load(27) " fcode="load"/>
-<opset="mux_case_1213496_load/8 "/>
+<opset="mux_case_1213496_i_load/8 "/>
 </bind>
 </comp>
 
-<comp id="605" class="1004" name="mux_case_2214503_load_load_fu_605">
+<comp id="605" class="1004" name="mux_case_2214503_i_load_load_fu_605">
 <pin_list>
 <pin id="606" dir="0" index="0" bw="32" slack="7"/>
 <pin id="607" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="load(27) " fcode="load"/>
-<opset="mux_case_2214503_load/8 "/>
+<opset="mux_case_2214503_i_load/8 "/>
 </bind>
 </comp>
 
-<comp id="609" class="1004" name="mux_case_3215510_load_load_fu_609">
+<comp id="609" class="1004" name="mux_case_3215510_i_load_load_fu_609">
 <pin_list>
 <pin id="610" dir="0" index="0" bw="32" slack="7"/>
 <pin id="611" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="load(27) " fcode="load"/>
-<opset="mux_case_3215510_load/8 "/>
+<opset="mux_case_3215510_i_load/8 "/>
 </bind>
 </comp>
 
@@ -1861,93 +1861,93 @@ ret_ln0                      (ret              ) [ 0000000000]
 </bind>
 </comp>
 
-<comp id="620" class="1005" name="mux_case_0208465_reg_620">
+<comp id="620" class="1005" name="mux_case_0208465_i_reg_620">
 <pin_list>
 <pin id="621" dir="0" index="0" bw="32" slack="0"/>
 <pin id="622" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
-<opset="mux_case_0208465 "/>
+<opset="mux_case_0208465_i "/>
 </bind>
 </comp>
 
-<comp id="627" class="1005" name="mux_case_1209470_reg_627">
+<comp id="627" class="1005" name="mux_case_1209470_i_reg_627">
 <pin_list>
 <pin id="628" dir="0" index="0" bw="32" slack="0"/>
 <pin id="629" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
-<opset="mux_case_1209470 "/>
+<opset="mux_case_1209470_i "/>
 </bind>
 </comp>
 
-<comp id="634" class="1005" name="mux_case_2210477_reg_634">
+<comp id="634" class="1005" name="mux_case_2210477_i_reg_634">
 <pin_list>
 <pin id="635" dir="0" index="0" bw="32" slack="0"/>
 <pin id="636" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
-<opset="mux_case_2210477 "/>
+<opset="mux_case_2210477_i "/>
 </bind>
 </comp>
 
-<comp id="641" class="1005" name="mux_case_3211484_reg_641">
+<comp id="641" class="1005" name="mux_case_3211484_i_reg_641">
 <pin_list>
 <pin id="642" dir="0" index="0" bw="32" slack="0"/>
 <pin id="643" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
-<opset="mux_case_3211484 "/>
+<opset="mux_case_3211484_i "/>
 </bind>
 </comp>
 
-<comp id="648" class="1005" name="mux_case_0212491_reg_648">
+<comp id="648" class="1005" name="mux_case_0212491_i_reg_648">
 <pin_list>
 <pin id="649" dir="0" index="0" bw="32" slack="0"/>
 <pin id="650" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
-<opset="mux_case_0212491 "/>
+<opset="mux_case_0212491_i "/>
 </bind>
 </comp>
 
-<comp id="655" class="1005" name="mux_case_1213496_reg_655">
+<comp id="655" class="1005" name="mux_case_1213496_i_reg_655">
 <pin_list>
 <pin id="656" dir="0" index="0" bw="32" slack="0"/>
 <pin id="657" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
-<opset="mux_case_1213496 "/>
+<opset="mux_case_1213496_i "/>
 </bind>
 </comp>
 
-<comp id="662" class="1005" name="mux_case_2214503_reg_662">
+<comp id="662" class="1005" name="mux_case_2214503_i_reg_662">
 <pin_list>
 <pin id="663" dir="0" index="0" bw="32" slack="0"/>
 <pin id="664" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
-<opset="mux_case_2214503 "/>
+<opset="mux_case_2214503_i "/>
 </bind>
 </comp>
 
-<comp id="669" class="1005" name="mux_case_3215510_reg_669">
+<comp id="669" class="1005" name="mux_case_3215510_i_reg_669">
 <pin_list>
 <pin id="670" dir="0" index="0" bw="32" slack="0"/>
 <pin id="671" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
-<opset="mux_case_3215510 "/>
+<opset="mux_case_3215510_i "/>
 </bind>
 </comp>
 
-<comp id="676" class="1005" name="conv_read_reg_676">
+<comp id="676" class="1005" name="conv_i_read_reg_676">
 <pin_list>
 <pin id="677" dir="0" index="0" bw="32" slack="2"/>
 <pin id="678" dir="1" index="1" bw="32" slack="2"/>
 </pin_list>
 <bind>
-<opset="conv_read "/>
+<opset="conv_i_read "/>
 </bind>
 </comp>
 
@@ -2011,43 +2011,43 @@ ret_ln0                      (ret              ) [ 0000000000]
 </bind>
 </comp>
 
-<comp id="712" class="1005" name="tmp2_re_9_reg_712">
+<comp id="712" class="1005" name="tmp2_re_reg_712">
 <pin_list>
 <pin id="713" dir="0" index="0" bw="32" slack="1"/>
 <pin id="714" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
-<opset="tmp2_re_9 "/>
+<opset="tmp2_re "/>
 </bind>
 </comp>
 
-<comp id="717" class="1005" name="tmp2_im_9_reg_717">
+<comp id="717" class="1005" name="tmp2_im_reg_717">
 <pin_list>
 <pin id="718" dir="0" index="0" bw="32" slack="1"/>
 <pin id="719" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
-<opset="tmp2_im_9 "/>
+<opset="tmp2_im "/>
 </bind>
 </comp>
 
-<comp id="722" class="1005" name="tmp_re_1_reg_722">
+<comp id="722" class="1005" name="tmp_re_3_reg_722">
 <pin_list>
 <pin id="723" dir="0" index="0" bw="32" slack="1"/>
 <pin id="724" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
-<opset="tmp_re_1 "/>
+<opset="tmp_re_3 "/>
 </bind>
 </comp>
 
-<comp id="727" class="1005" name="tmp_im_1_reg_727">
+<comp id="727" class="1005" name="tmp_im_3_reg_727">
 <pin_list>
 <pin id="728" dir="0" index="0" bw="32" slack="1"/>
 <pin id="729" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
-<opset="tmp_im_1 "/>
+<opset="tmp_im_3 "/>
 </bind>
 </comp>
 
@@ -2487,40 +2487,40 @@ ret_ln0                      (ret              ) [ 0000000000]
 
 * FSMD analyzer results:
   - Output states:
-	Port: mux_case_3215510_out | {8 }
-	Port: mux_case_2214503_out | {8 }
-	Port: mux_case_1213496_out | {8 }
-	Port: mux_case_0212491_out | {8 }
-	Port: mux_case_3211484_out | {8 }
-	Port: mux_case_2210477_out | {8 }
-	Port: mux_case_1209470_out | {8 }
-	Port: mux_case_0208465_out | {8 }
+	Port: mux_case_3215510_i_out | {8 }
+	Port: mux_case_2214503_i_out | {8 }
+	Port: mux_case_1213496_i_out | {8 }
+	Port: mux_case_0212491_i_out | {8 }
+	Port: mux_case_3211484_i_out | {8 }
+	Port: mux_case_2210477_i_out | {8 }
+	Port: mux_case_1209470_i_out | {8 }
+	Port: mux_case_0208465_i_out | {8 }
  - Input state : 
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_3215512 | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_2214505 | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_1213498 | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_0212493 | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_3211486 | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_2210479 | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_1209472 | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_0208467 | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_0352_reload | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_1356_reload | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_2362_reload | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_3368_reload | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_0172374_reload | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_1173378_reload | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_2174384_reload | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_3175390_reload | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_0176396 | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_1177400 | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_2178406 | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_3179412 | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_0180418 | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_1181422 | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_2182428 | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_3183434 | {1 }
-	Port: welford_covariance<4>_Pipeline_calc_mean_next : conv | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_3215512_i | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_2214505_i | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_1213498_i | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_0212493_i | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_3211486_i | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_2210479_i | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_1209472_i | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_0208467_i | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_0352_i_reload | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_1356_i_reload | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_2362_i_reload | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_3368_i_reload | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_0172374_i_reload | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_1173378_i_reload | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_2174384_i_reload | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_3175390_i_reload | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_0176396_i | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_1177400_i | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_2178406_i | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_3179412_i | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_0180418_i | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_1181422_i | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_2182428_i | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : mux_case_3183434_i | {1 }
+	Port: welford_covariance<4>_Pipeline_calc_mean_next : conv_i | {1 }
   - Chain level:
 	State 1
 		store_ln24 : 1
@@ -2533,8 +2533,8 @@ ret_ln0                      (ret              ) [ 0000000000]
 		tmp_im_9 : 3
 		tmp_re : 3
 		tmp_im : 3
-		tmp2_re_9 : 4
-		tmp2_im_9 : 4
+		tmp2_re : 4
+		tmp2_im : 4
 		switch_ln26 : 3
 		store_ln24 : 3
 	State 2
@@ -2568,96 +2568,96 @@ ret_ln0                      (ret              ) [ 0000000000]
 ============================================================
 
 * Functional unit list:
-|----------|------------------------------------------|---------|---------|---------|
-| Operation|              Functional Unit             |   DSP   |    FF   |   LUT   |
-|----------|------------------------------------------|---------|---------|---------|
-|          |                grp_fu_348                |    2    |   177   |   194   |
-|   fadd   |                grp_fu_352                |    2    |   177   |   194   |
-|          |                grp_fu_356                |    2    |   177   |   194   |
-|          |                grp_fu_360                |    2    |   177   |   194   |
-|----------|------------------------------------------|---------|---------|---------|
-|          |              tmp_re_8_fu_436             |    0    |    0    |    20   |
-| sparsemux|              tmp_im_9_fu_461             |    0    |    0    |    20   |
-|          |               tmp_re_fu_486              |    0    |    0    |    20   |
-|          |               tmp_im_fu_511              |    0    |    0    |    20   |
-|----------|------------------------------------------|---------|---------|---------|
-|   icmp   |             icmp_ln24_fu_420             |    0    |    0    |    10   |
-|----------|------------------------------------------|---------|---------|---------|
-|    add   |              add_ln24_fu_426             |    0    |    0    |    10   |
-|----------|------------------------------------------|---------|---------|---------|
-|          |           conv_read_read_fu_142          |    0    |    0    |    0    |
-|          |     mux_case_3183434_read_read_fu_148    |    0    |    0    |    0    |
-|          |     mux_case_2182428_read_read_fu_154    |    0    |    0    |    0    |
-|          |     mux_case_1181422_read_read_fu_160    |    0    |    0    |    0    |
-|          |     mux_case_0180418_read_read_fu_166    |    0    |    0    |    0    |
-|          |     mux_case_3179412_read_read_fu_172    |    0    |    0    |    0    |
-|          |     mux_case_2178406_read_read_fu_178    |    0    |    0    |    0    |
-|          |     mux_case_1177400_read_read_fu_184    |    0    |    0    |    0    |
-|          |     mux_case_0176396_read_read_fu_190    |    0    |    0    |    0    |
-|          | mux_case_3175390_reload_read_read_fu_196 |    0    |    0    |    0    |
-|          | mux_case_2174384_reload_read_read_fu_202 |    0    |    0    |    0    |
-|          | mux_case_1173378_reload_read_read_fu_208 |    0    |    0    |    0    |
-|   read   | mux_case_0172374_reload_read_read_fu_214 |    0    |    0    |    0    |
-|          |   mux_case_3368_reload_read_read_fu_220  |    0    |    0    |    0    |
-|          |   mux_case_2362_reload_read_read_fu_226  |    0    |    0    |    0    |
-|          |   mux_case_1356_reload_read_read_fu_232  |    0    |    0    |    0    |
-|          |   mux_case_0352_reload_read_read_fu_238  |    0    |    0    |    0    |
-|          |     mux_case_0208467_read_read_fu_244    |    0    |    0    |    0    |
-|          |     mux_case_1209472_read_read_fu_250    |    0    |    0    |    0    |
-|          |     mux_case_2210479_read_read_fu_256    |    0    |    0    |    0    |
-|          |     mux_case_3211486_read_read_fu_262    |    0    |    0    |    0    |
-|          |     mux_case_0212493_read_read_fu_268    |    0    |    0    |    0    |
-|          |     mux_case_1213498_read_read_fu_274    |    0    |    0    |    0    |
-|          |     mux_case_2214505_read_read_fu_280    |    0    |    0    |    0    |
-|          |     mux_case_3215512_read_read_fu_286    |    0    |    0    |    0    |
-|----------|------------------------------------------|---------|---------|---------|
-|          |          write_ln0_write_fu_292          |    0    |    0    |    0    |
-|          |          write_ln0_write_fu_299          |    0    |    0    |    0    |
-|          |          write_ln0_write_fu_306          |    0    |    0    |    0    |
-|   write  |          write_ln0_write_fu_313          |    0    |    0    |    0    |
-|          |          write_ln0_write_fu_320          |    0    |    0    |    0    |
-|          |          write_ln0_write_fu_327          |    0    |    0    |    0    |
-|          |          write_ln0_write_fu_334          |    0    |    0    |    0    |
-|          |          write_ln0_write_fu_341          |    0    |    0    |    0    |
-|----------|------------------------------------------|---------|---------|---------|
-|   fdiv   |                grp_fu_364                |    0    |    0    |    0    |
-|          |                grp_fu_368                |    0    |    0    |    0    |
-|----------|------------------------------------------|---------|---------|---------|
-|   trunc  |             trunc_ln24_fu_432            |    0    |    0    |    0    |
-|----------|------------------------------------------|---------|---------|---------|
-|   Total  |                                          |    8    |   708   |   876   |
-|----------|------------------------------------------|---------|---------|---------|
+|----------|--------------------------------------------|---------|---------|---------|
+| Operation|               Functional Unit              |   DSP   |    FF   |   LUT   |
+|----------|--------------------------------------------|---------|---------|---------|
+|          |                 grp_fu_348                 |    2    |   177   |   194   |
+|   fadd   |                 grp_fu_352                 |    2    |   177   |   194   |
+|          |                 grp_fu_356                 |    2    |   177   |   194   |
+|          |                 grp_fu_360                 |    2    |   177   |   194   |
+|----------|--------------------------------------------|---------|---------|---------|
+|          |               tmp_re_8_fu_436              |    0    |    0    |    20   |
+| sparsemux|               tmp_im_9_fu_461              |    0    |    0    |    20   |
+|          |                tmp_re_fu_486               |    0    |    0    |    20   |
+|          |                tmp_im_fu_511               |    0    |    0    |    20   |
+|----------|--------------------------------------------|---------|---------|---------|
+|   icmp   |              icmp_ln24_fu_420              |    0    |    0    |    10   |
+|----------|--------------------------------------------|---------|---------|---------|
+|    add   |               add_ln24_fu_426              |    0    |    0    |    10   |
+|----------|--------------------------------------------|---------|---------|---------|
+|          |           conv_i_read_read_fu_142          |    0    |    0    |    0    |
+|          |     mux_case_3183434_i_read_read_fu_148    |    0    |    0    |    0    |
+|          |     mux_case_2182428_i_read_read_fu_154    |    0    |    0    |    0    |
+|          |     mux_case_1181422_i_read_read_fu_160    |    0    |    0    |    0    |
+|          |     mux_case_0180418_i_read_read_fu_166    |    0    |    0    |    0    |
+|          |     mux_case_3179412_i_read_read_fu_172    |    0    |    0    |    0    |
+|          |     mux_case_2178406_i_read_read_fu_178    |    0    |    0    |    0    |
+|          |     mux_case_1177400_i_read_read_fu_184    |    0    |    0    |    0    |
+|          |     mux_case_0176396_i_read_read_fu_190    |    0    |    0    |    0    |
+|          | mux_case_3175390_i_reload_read_read_fu_196 |    0    |    0    |    0    |
+|          | mux_case_2174384_i_reload_read_read_fu_202 |    0    |    0    |    0    |
+|          | mux_case_1173378_i_reload_read_read_fu_208 |    0    |    0    |    0    |
+|   read   | mux_case_0172374_i_reload_read_read_fu_214 |    0    |    0    |    0    |
+|          |   mux_case_3368_i_reload_read_read_fu_220  |    0    |    0    |    0    |
+|          |   mux_case_2362_i_reload_read_read_fu_226  |    0    |    0    |    0    |
+|          |   mux_case_1356_i_reload_read_read_fu_232  |    0    |    0    |    0    |
+|          |   mux_case_0352_i_reload_read_read_fu_238  |    0    |    0    |    0    |
+|          |     mux_case_0208467_i_read_read_fu_244    |    0    |    0    |    0    |
+|          |     mux_case_1209472_i_read_read_fu_250    |    0    |    0    |    0    |
+|          |     mux_case_2210479_i_read_read_fu_256    |    0    |    0    |    0    |
+|          |     mux_case_3211486_i_read_read_fu_262    |    0    |    0    |    0    |
+|          |     mux_case_0212493_i_read_read_fu_268    |    0    |    0    |    0    |
+|          |     mux_case_1213498_i_read_read_fu_274    |    0    |    0    |    0    |
+|          |     mux_case_2214505_i_read_read_fu_280    |    0    |    0    |    0    |
+|          |     mux_case_3215512_i_read_read_fu_286    |    0    |    0    |    0    |
+|----------|--------------------------------------------|---------|---------|---------|
+|          |           write_ln0_write_fu_292           |    0    |    0    |    0    |
+|          |           write_ln0_write_fu_299           |    0    |    0    |    0    |
+|          |           write_ln0_write_fu_306           |    0    |    0    |    0    |
+|   write  |           write_ln0_write_fu_313           |    0    |    0    |    0    |
+|          |           write_ln0_write_fu_320           |    0    |    0    |    0    |
+|          |           write_ln0_write_fu_327           |    0    |    0    |    0    |
+|          |           write_ln0_write_fu_334           |    0    |    0    |    0    |
+|          |           write_ln0_write_fu_341           |    0    |    0    |    0    |
+|----------|--------------------------------------------|---------|---------|---------|
+|   fdiv   |                 grp_fu_364                 |    0    |    0    |    0    |
+|          |                 grp_fu_368                 |    0    |    0    |    0    |
+|----------|--------------------------------------------|---------|---------|---------|
+|   trunc  |              trunc_ln24_fu_432             |    0    |    0    |    0    |
+|----------|--------------------------------------------|---------|---------|---------|
+|   Total  |                                            |    8    |   708   |   876   |
+|----------|--------------------------------------------|---------|---------|---------|
 
 Memories:
 N/A
 
 * Register list:
-+------------------------+--------+
-|                        |   FF   |
-+------------------------+--------+
-|    conv_read_reg_676   |   32   |
-|    icmp_ln24_reg_682   |    1   |
-|mux_case_0208465_reg_620|   32   |
-|mux_case_0212491_reg_648|   32   |
-|mux_case_1209470_reg_627|   32   |
-|mux_case_1213496_reg_655|   32   |
-|mux_case_2210477_reg_634|   32   |
-|mux_case_2214503_reg_662|   32   |
-|mux_case_3211484_reg_641|   32   |
-|mux_case_3215510_reg_669|   32   |
-|       n_1_reg_613      |    3   |
-|    tmp2_im_9_reg_717   |   32   |
-|    tmp2_re_9_reg_712   |   32   |
-|    tmp_im_1_reg_727    |   32   |
-|    tmp_im_9_reg_695    |   32   |
-|     tmp_im_reg_706     |   32   |
-|    tmp_re_1_reg_722    |   32   |
-|    tmp_re_8_reg_690    |   32   |
-|     tmp_re_reg_700     |   32   |
-|   trunc_ln24_reg_686   |    2   |
-+------------------------+--------+
-|          Total         |   550  |
-+------------------------+--------+
++--------------------------+--------+
+|                          |   FF   |
++--------------------------+--------+
+|    conv_i_read_reg_676   |   32   |
+|     icmp_ln24_reg_682    |    1   |
+|mux_case_0208465_i_reg_620|   32   |
+|mux_case_0212491_i_reg_648|   32   |
+|mux_case_1209470_i_reg_627|   32   |
+|mux_case_1213496_i_reg_655|   32   |
+|mux_case_2210477_i_reg_634|   32   |
+|mux_case_2214503_i_reg_662|   32   |
+|mux_case_3211484_i_reg_641|   32   |
+|mux_case_3215510_i_reg_669|   32   |
+|        n_1_reg_613       |    3   |
+|      tmp2_im_reg_717     |   32   |
+|      tmp2_re_reg_712     |   32   |
+|     tmp_im_3_reg_727     |   32   |
+|     tmp_im_9_reg_695     |   32   |
+|      tmp_im_reg_706      |   32   |
+|     tmp_re_3_reg_722     |   32   |
+|     tmp_re_8_reg_690     |   32   |
+|      tmp_re_reg_700      |   32   |
+|    trunc_ln24_reg_686    |    2   |
++--------------------------+--------+
+|           Total          |   550  |
++--------------------------+--------+
 
 * Multiplexer (MUX) list: 
 |------------|------|------|------|--------||---------||---------||---------|

@@ -21,11 +21,11 @@ port (
     noise_eigvals_1_q0 : IN STD_LOGIC_VECTOR (31 downto 0);
     sum_2_out : OUT STD_LOGIC_VECTOR (31 downto 0);
     sum_2_out_ap_vld : OUT STD_LOGIC;
-    grp_fu_436_p_din0 : OUT STD_LOGIC_VECTOR (31 downto 0);
-    grp_fu_436_p_din1 : OUT STD_LOGIC_VECTOR (31 downto 0);
-    grp_fu_436_p_opcode : OUT STD_LOGIC_VECTOR (1 downto 0);
-    grp_fu_436_p_dout0 : IN STD_LOGIC_VECTOR (31 downto 0);
-    grp_fu_436_p_ce : OUT STD_LOGIC );
+    grp_fu_449_p_din0 : OUT STD_LOGIC_VECTOR (31 downto 0);
+    grp_fu_449_p_din1 : OUT STD_LOGIC_VECTOR (31 downto 0);
+    grp_fu_449_p_opcode : OUT STD_LOGIC_VECTOR (1 downto 0);
+    grp_fu_449_p_dout0 : IN STD_LOGIC_VECTOR (31 downto 0);
+    grp_fu_449_p_ce : OUT STD_LOGIC );
 end;
 
 
@@ -214,7 +214,7 @@ begin
                 if (((ap_loop_init = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_pp0_stage0))) then 
                     sum_fu_34 <= ap_const_lv32_0;
                 elsif ((ap_enable_reg_pp0_iter2 = ap_const_logic_1)) then 
-                    sum_fu_34 <= grp_fu_436_p_dout0;
+                    sum_fu_34 <= grp_fu_449_p_dout0;
                 end if;
             end if; 
         end if;
@@ -311,19 +311,19 @@ begin
     end process;
 
 
-    ap_sig_allocacmp_sum_load_2_assign_proc : process(ap_enable_reg_pp0_iter2, ap_block_pp0_stage0, sum_fu_34, grp_fu_436_p_dout0)
+    ap_sig_allocacmp_sum_load_2_assign_proc : process(ap_enable_reg_pp0_iter2, ap_block_pp0_stage0, sum_fu_34, grp_fu_449_p_dout0)
     begin
         if (((ap_const_boolean_0 = ap_block_pp0_stage0) and (ap_enable_reg_pp0_iter2 = ap_const_logic_1))) then 
-            ap_sig_allocacmp_sum_load_2 <= grp_fu_436_p_dout0;
+            ap_sig_allocacmp_sum_load_2 <= grp_fu_449_p_dout0;
         else 
             ap_sig_allocacmp_sum_load_2 <= sum_fu_34;
         end if; 
     end process;
 
-    grp_fu_436_p_ce <= ap_const_logic_1;
-    grp_fu_436_p_din0 <= ap_sig_allocacmp_sum_load_2;
-    grp_fu_436_p_din1 <= noise_eigvals_1_q0;
-    grp_fu_436_p_opcode <= ap_const_lv2_0;
+    grp_fu_449_p_ce <= ap_const_logic_1;
+    grp_fu_449_p_din0 <= ap_sig_allocacmp_sum_load_2;
+    grp_fu_449_p_din1 <= noise_eigvals_1_q0;
+    grp_fu_449_p_opcode <= ap_const_lv2_0;
     icmp_ln10_fu_80_p2 <= "1" when (ap_sig_allocacmp_i = ap_const_lv2_3) else "0";
     noise_eigvals_1_address0 <= zext_ln10_fu_92_p1(2 - 1 downto 0);
     noise_eigvals_1_ce0 <= noise_eigvals_1_ce0_local;

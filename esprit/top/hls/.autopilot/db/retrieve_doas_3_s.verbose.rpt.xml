@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'retrieve_doas_3_s'" level="0">
-<item name = "Date">Thu Jul 10 09:54:53 2025
+<item name = "Date">Thu Jul 10 10:31:24 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -69,10 +69,10 @@
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
 <column name="grp_atan2_cordic_float_s_fu_193">atan2_cordic_float_s, 4, 2, 673, 3119, 0</column>
 <column name="grp_atan2_cordic_float_s_fu_203">atan2_cordic_float_s, 4, 2, 673, 3119, 0</column>
-<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U1051">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U1052">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U1049">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U1050">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U1076">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U1077">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fmul_32ns_32ns_32_2_max_dsp_1_U1074">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fmul_32ns_32ns_32_2_max_dsp_1_U1075">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
 <column name="grp_generic_asin_float_s_fu_215">generic_asin_float_s, 4, 0, 368, 4432, 0</column>
 <column name="grp_generic_asin_float_s_fu_222">generic_asin_float_s, 4, 0, 368, 4432, 0</column>
 <column name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185">retrieve_doas_3_Pipeline_VITIS_LOOP_18_1, 0, 0, 7, 67, 0</column>

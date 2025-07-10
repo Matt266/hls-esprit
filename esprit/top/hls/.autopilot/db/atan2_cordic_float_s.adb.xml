@@ -1105,10 +1105,10 @@ if.else.i:4 %and_ln717 = and i1 %or_ln717, i1 %or_ln717_1
 
 <Node id="59" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-if.else.i:5 %tmp_88 = fcmp_ogt  i32 %a, i32 %b
+if.else.i:5 %tmp_80 = fcmp_ogt  i32 %a, i32 %b
 
 ]]></Node>
-<StgValue><ssdm name="tmp_88"/></StgValue>
+<StgValue><ssdm name="tmp_80"/></StgValue>
 </operation>
 
 <operation id="63" st_id="1" stage="1" lat="1">
@@ -1129,7 +1129,7 @@ if.else.i:5 %tmp_88 = fcmp_ogt  i32 %a, i32 %b
 
 <Node id="60" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-if.else.i:6 %and_ln717_1 = and i1 %and_ln717, i1 %tmp_88
+if.else.i:6 %and_ln717_1 = and i1 %and_ln717, i1 %tmp_80
 
 ]]></Node>
 <StgValue><ssdm name="and_ln717_1"/></StgValue>
@@ -1438,10 +1438,10 @@ if.then:0 %br_ln729 = br void %UnifiedReturnBlock
 
 <Node id="63" bw="32" op_0_bw="32" op_1_bw="32" op_2_bw="32" op_3_bw="126">
 <![CDATA[
-if.else7.i:0 %tmp_57 = call i32 @atan2_generic<float>, i32 %a, i32 %b, i126 %cordic_ctab_table_128
+if.else7.i:0 %tmp_31 = call i32 @atan2_generic<float>, i32 %a, i32 %b, i126 %cordic_ctab_table_128
 
 ]]></Node>
-<StgValue><ssdm name="tmp_57"/></StgValue>
+<StgValue><ssdm name="tmp_31"/></StgValue>
 </operation>
 </state>
 
@@ -1456,10 +1456,10 @@ if.else7.i:0 %tmp_57 = call i32 @atan2_generic<float>, i32 %a, i32 %b, i126 %cor
 
 <Node id="63" bw="32" op_0_bw="32" op_1_bw="32" op_2_bw="32" op_3_bw="126">
 <![CDATA[
-if.else7.i:0 %tmp_57 = call i32 @atan2_generic<float>, i32 %a, i32 %b, i126 %cordic_ctab_table_128
+if.else7.i:0 %tmp_31 = call i32 @atan2_generic<float>, i32 %a, i32 %b, i126 %cordic_ctab_table_128
 
 ]]></Node>
-<StgValue><ssdm name="tmp_57"/></StgValue>
+<StgValue><ssdm name="tmp_31"/></StgValue>
 </operation>
 
 <operation id="79" st_id="3" stage="1" lat="1">
@@ -1577,7 +1577,7 @@ if.then3.i:2 %br_ln787 = br void %_ZN7cordic_L15atan2_cordic_Q1IfEET_S1_S1_.exit
 
 <Node id="70" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32" op_3_bw="0" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-_ZN7cordic_L15atan2_cordic_Q1IfEET_S1_S1_.exit:0 %c = phi i32 %sub_i, void %if.then3.i, i32 %tmp_57, void %if.else7.i, i32 0.785398, void %if.else127
+_ZN7cordic_L15atan2_cordic_Q1IfEET_S1_S1_.exit:0 %c = phi i32 %sub_i, void %if.then3.i, i32 %tmp_31, void %if.else7.i, i32 0.785398, void %if.else127
 
 ]]></Node>
 <StgValue><ssdm name="c"/></StgValue>
@@ -2544,13 +2544,13 @@ if.then9:2 %br_ln734 = br void %UnifiedReturnBlock
 </dataflow>
 <dataflow id="258" from="or_ln717_1" to="and_ln717" fromId="60" toId="61">
 </dataflow>
-<dataflow id="259" from="a" to="tmp_88" fromId="51" toId="62">
+<dataflow id="259" from="a" to="tmp_80" fromId="51" toId="62">
 </dataflow>
-<dataflow id="260" from="b" to="tmp_88" fromId="54" toId="62">
+<dataflow id="260" from="b" to="tmp_80" fromId="54" toId="62">
 </dataflow>
 <dataflow id="261" from="and_ln717" to="and_ln717_1" fromId="61" toId="63">
 </dataflow>
-<dataflow id="262" from="tmp_88" to="and_ln717_1" fromId="62" toId="63">
+<dataflow id="262" from="tmp_80" to="and_ln717_1" fromId="62" toId="63">
 </dataflow>
 <dataflow id="263" from="and_ln717_1" to="br_ln787" fromId="63" toId="64">
 </dataflow>
@@ -2576,21 +2576,21 @@ if.then9:2 %br_ln734 = br void %UnifiedReturnBlock
 </dataflow>
 <dataflow id="277" from="fpsx_sign" to="br_ln733" fromId="19" toId="75">
 </dataflow>
-<dataflow id="279" from="atan2_generic<float>" to="tmp_57" fromId="278" toId="77">
+<dataflow id="279" from="atan2_generic<float>" to="tmp_31" fromId="278" toId="77">
 </dataflow>
-<dataflow id="280" from="a" to="tmp_57" fromId="51" toId="77">
+<dataflow id="280" from="a" to="tmp_31" fromId="51" toId="77">
 </dataflow>
-<dataflow id="281" from="b" to="tmp_57" fromId="54" toId="77">
+<dataflow id="281" from="b" to="tmp_31" fromId="54" toId="77">
 </dataflow>
-<dataflow id="282" from="cordic_ctab_table_128" to="tmp_57" fromId="161" toId="77">
+<dataflow id="282" from="cordic_ctab_table_128" to="tmp_31" fromId="161" toId="77">
 </dataflow>
-<dataflow id="283" from="atan2_generic<float>" to="tmp_57" fromId="278" toId="78">
+<dataflow id="283" from="atan2_generic<float>" to="tmp_31" fromId="278" toId="78">
 </dataflow>
-<dataflow id="284" from="a" to="tmp_57" fromId="51" toId="78">
+<dataflow id="284" from="a" to="tmp_31" fromId="51" toId="78">
 </dataflow>
-<dataflow id="285" from="b" to="tmp_57" fromId="54" toId="78">
+<dataflow id="285" from="b" to="tmp_31" fromId="54" toId="78">
 </dataflow>
-<dataflow id="286" from="cordic_ctab_table_128" to="tmp_57" fromId="161" toId="78">
+<dataflow id="286" from="cordic_ctab_table_128" to="tmp_31" fromId="161" toId="78">
 </dataflow>
 <dataflow id="287" from="atan2_generic<float>" to="tmp_s" fromId="278" toId="80">
 </dataflow>
@@ -2625,7 +2625,7 @@ if.then9:2 %br_ln734 = br void %UnifiedReturnBlock
 </dataflow>
 <dataflow id="301" from="br_ln787" to="c" fromId="84" toId="85">
 </dataflow>
-<dataflow id="302" from="tmp_57" to="c" fromId="78" toId="85">
+<dataflow id="302" from="tmp_31" to="c" fromId="78" toId="85">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>

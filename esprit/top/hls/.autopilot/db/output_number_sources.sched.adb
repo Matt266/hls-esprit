@@ -95,7 +95,7 @@
 						<name>numberSourceIn_read</name>
 						<fileName>./esprit.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>21</lineNumber>
+						<lineNumber>23</lineNumber>
 						<contextFuncName>output_number_sources</contextFuncName>
 						<contextNormFuncName>output_number_sources</contextNormFuncName>
 						<inlineStackInfo>
@@ -109,16 +109,16 @@
 									<item class_id="12" tracking_level="0" version="0">
 										<first class_id="13" tracking_level="0" version="0">
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>60</second>
 									</item>
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
 											<second>output_number_sources</second>
 										</first>
-										<second>21</second>
+										<second>23</second>
 									</item>
 								</second>
 							</item>
@@ -156,10 +156,10 @@
 					<Obj>
 						<type>0</type>
 						<id>4</id>
-						<name>numberSourcesOut_write_ln22</name>
+						<name>numberSourcesOut_write_ln24</name>
 						<fileName>./esprit.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>22</lineNumber>
+						<lineNumber>24</lineNumber>
 						<contextFuncName>output_number_sources</contextFuncName>
 						<contextNormFuncName>output_number_sources</contextNormFuncName>
 						<inlineStackInfo>
@@ -173,16 +173,16 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>60</second>
 									</item>
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
 											<second>output_number_sources</second>
 										</first>
-										<second>22</second>
+										<second>24</second>
 									</item>
 								</second>
 							</item>
@@ -221,12 +221,12 @@
 					<Obj>
 						<type>0</type>
 						<id>5</id>
-						<name>_ln58</name>
+						<name>_ln60</name>
 						<fileName>./esprit.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
-						<lineNumber>58</lineNumber>
-						<contextFuncName>esprit&amp;lt;4, 50, 100&amp;gt;</contextFuncName>
-						<contextNormFuncName>esprit_4_50_100_s</contextNormFuncName>
+						<lineNumber>60</lineNumber>
+						<contextFuncName>esprit&amp;lt;4&amp;gt;</contextFuncName>
+						<contextNormFuncName>esprit_4_s</contextNormFuncName>
 						<inlineStackInfo>
 							<count>1</count>
 							<item_version>0</item_version>
@@ -238,9 +238,9 @@
 									<item>
 										<first>
 											<first>./esprit.hpp</first>
-											<second>esprit&amp;lt;4, 50, 100&amp;gt;</second>
+											<second>esprit&amp;lt;4&amp;gt;</second>
 										</first>
-										<second>58</second>
+										<second>60</second>
 									</item>
 								</second>
 							</item>

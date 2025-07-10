@@ -112,7 +112,7 @@ attribute shreg_extract : string;
 
 
 begin
-    fadd_32ns_32ns_32_2_full_dsp_1_U489 : component top_fadd_32ns_32ns_32_2_full_dsp_1
+    fadd_32ns_32ns_32_2_full_dsp_1_U500 : component top_fadd_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,

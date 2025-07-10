@@ -118,8 +118,8 @@ wire    ap_CS_fsm_state4;
 reg   [31:0] grp_fu_166_p0;
 reg   [31:0] grp_fu_166_p1;
 wire    ap_CS_fsm_state6;
-wire   [31:0] tmp_88_fu_175_p0;
-wire   [31:0] tmp_88_fu_175_p1;
+wire   [31:0] tmp_80_fu_175_p0;
+wire   [31:0] tmp_80_fu_175_p1;
 wire   [31:0] data_fu_179_p1;
 wire   [31:0] data_13_fu_205_p1;
 wire   [7:0] fpsy_exp_fu_217_p4;
@@ -142,7 +142,7 @@ wire   [0:0] icmp_ln717_1_fu_375_p2;
 wire   [0:0] or_ln717_fu_369_p2;
 wire   [0:0] or_ln717_1_fu_381_p2;
 wire   [0:0] and_ln717_fu_387_p2;
-wire   [0:0] tmp_88_fu_175_p2;
+wire   [0:0] tmp_80_fu_175_p2;
 wire   [31:0] bitcast_ln793_fu_399_p1;
 wire   [0:0] bit_sel_fu_403_p3;
 wire   [0:0] xor_ln793_fu_411_p2;
@@ -204,7 +204,7 @@ top_fsub_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fsub_32ns_32ns_32_2_full_dsp_1_U1037(
+fsub_32ns_32ns_32_2_full_dsp_1_U1062(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_166_p0),
@@ -219,11 +219,11 @@ top_fcmp_32ns_32ns_1_1_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 1 ))
-fcmp_32ns_32ns_1_1_no_dsp_1_U1038(
-    .din0(tmp_88_fu_175_p0),
-    .din1(tmp_88_fu_175_p1),
+fcmp_32ns_32ns_1_1_no_dsp_1_U1063(
+    .din0(tmp_80_fu_175_p0),
+    .din1(tmp_80_fu_175_p1),
     .opcode(5'd2),
-    .dout(tmp_88_fu_175_p2)
+    .dout(tmp_80_fu_175_p2)
 );
 
 always @ (posedge ap_clk) begin
@@ -576,7 +576,7 @@ assign and_ln18_3_fu_317_p2 = (icmp_ln18_fu_231_p2 & icmp_ln18_3_fu_237_p2);
 
 assign and_ln18_fu_249_p2 = (xor_ln18_fu_243_p2 & icmp_ln18_fu_231_p2);
 
-assign and_ln717_1_fu_393_p2 = (tmp_88_fu_175_p2 & and_ln717_fu_387_p2);
+assign and_ln717_1_fu_393_p2 = (tmp_80_fu_175_p2 & and_ln717_fu_387_p2);
 
 assign and_ln717_fu_387_p2 = (or_ln717_fu_369_p2 & or_ln717_1_fu_381_p2);
 
@@ -702,9 +702,9 @@ assign t_25_fu_344_p3 = {{1'd0}, {trunc_ln313_10_fu_340_p1}};
 
 assign t_fu_531_p3 = {{fpsy_sign_reg_545}, {31'd1078530011}};
 
-assign tmp_88_fu_175_p0 = t_24_fu_327_p3;
+assign tmp_80_fu_175_p0 = t_24_fu_327_p3;
 
-assign tmp_88_fu_175_p1 = t_25_fu_344_p3;
+assign tmp_80_fu_175_p1 = t_25_fu_344_p3;
 
 assign tmp_8_fu_303_p3 = {{fpsx_sign_fu_183_p3}, {fpsy_sign_fu_209_p3}};
 

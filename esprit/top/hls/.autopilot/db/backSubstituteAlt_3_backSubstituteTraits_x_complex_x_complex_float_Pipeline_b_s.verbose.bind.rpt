@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s'
 ================================================================
-* Date:           Thu Jul 10 09:52:35 2025
+* Date:           Thu Jul 10 10:28:46 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -127,7 +127,7 @@ ST_1 : Operation 43 [1/1] (0.00ns)   --->   "%row_sum_im_addr = getelementptr i3
 ST_1 : Operation 44 [1/1] (0.00ns)   --->   "%this_im = getelementptr i32 %row_sum_im, i64 0, i64 %zext_ln328" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:328]   --->   Operation 44 'getelementptr' 'this_im' <Predicate = (!icmp_ln302)> <Delay = 0.00>
 ST_1 : Operation 45 [1/1] (0.00ns)   --->   "%specpipeline_ln303 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_6" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:303]   --->   Operation 45 'specpipeline' 'specpipeline_ln303' <Predicate = (!icmp_ln302)> <Delay = 0.00>
 ST_1 : Operation 46 [1/1] (0.00ns)   --->   "%speclooptripcount_ln302 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 3, i64 3, i64 3" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:302]   --->   Operation 46 'speclooptripcount' 'speclooptripcount_ln302' <Predicate = (!icmp_ln302)> <Delay = 0.00>
-ST_1 : Operation 47 [1/1] (0.00ns)   --->   "%specloopname_ln302 = specloopname void @_ssdm_op_SpecLoopName, void @empty_24" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:302]   --->   Operation 47 'specloopname' 'specloopname_ln302' <Predicate = (!icmp_ln302)> <Delay = 0.00>
+ST_1 : Operation 47 [1/1] (0.00ns)   --->   "%specloopname_ln302 = specloopname void @_ssdm_op_SpecLoopName, void @empty_28" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:302]   --->   Operation 47 'specloopname' 'specloopname_ln302' <Predicate = (!icmp_ln302)> <Delay = 0.00>
 ST_1 : Operation 48 [1/1] (0.54ns)   --->   "%icmp_ln307 = icmp_ugt  i2 %k_4, i2 %i_1_read" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:307]   --->   Operation 48 'icmp' 'icmp_ln307' <Predicate = (!icmp_ln302)> <Delay = 0.54> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
 ST_1 : Operation 49 [1/1] (0.00ns)   --->   "%br_ln307 = br i1 %icmp_ln307, void %if.then26, void %if.else64" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:307]   --->   Operation 49 'br' 'br_ln307' <Predicate = (!icmp_ln302)> <Delay = 0.00>
 ST_1 : Operation 50 [1/1] (0.54ns)   --->   "%icmp_ln310 = icmp_eq  i2 %k_4, i2 %i_1_read" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:310]   --->   Operation 50 'icmp' 'icmp_ln310' <Predicate = (!icmp_ln302 & !icmp_ln307)> <Delay = 0.54> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
@@ -206,8 +206,8 @@ ST_4 : Operation 116 [1/1] (0.00ns)   --->   "%column_multiplier_im_addr = getel
 ST_4 : Operation 117 [1/1] (0.00ns)   --->   "%trunc_ln318 = trunc i64 %select_column_multiplier" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:318]   --->   Operation 117 'trunc' 'trunc_ln318' <Predicate = (!icmp_ln307 & cmp27_read)> <Delay = 0.00>
 ST_4 : Operation 118 [1/1] (0.00ns)   --->   "%bitcast_ln318 = bitcast i32 %trunc_ln318" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:318]   --->   Operation 118 'bitcast' 'bitcast_ln318' <Predicate = (!icmp_ln307 & cmp27_read)> <Delay = 0.00>
 ST_4 : Operation 119 [1/1] (0.67ns)   --->   "%store_ln318 = store i32 %bitcast_ln318, i2 %column_multiplier_re_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:318]   --->   Operation 119 'store' 'store_ln318' <Predicate = (!icmp_ln307 & cmp27_read)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_4 : Operation 120 [1/1] (0.00ns)   --->   "%tmp_86 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %select_column_multiplier, i32 32, i32 63" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:318]   --->   Operation 120 'partselect' 'tmp_86' <Predicate = (!icmp_ln307 & cmp27_read)> <Delay = 0.00>
-ST_4 : Operation 121 [1/1] (0.00ns)   --->   "%bitcast_ln318_1 = bitcast i32 %tmp_86" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:318]   --->   Operation 121 'bitcast' 'bitcast_ln318_1' <Predicate = (!icmp_ln307 & cmp27_read)> <Delay = 0.00>
+ST_4 : Operation 120 [1/1] (0.00ns)   --->   "%tmp_78 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %select_column_multiplier, i32 32, i32 63" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:318]   --->   Operation 120 'partselect' 'tmp_78' <Predicate = (!icmp_ln307 & cmp27_read)> <Delay = 0.00>
+ST_4 : Operation 121 [1/1] (0.00ns)   --->   "%bitcast_ln318_1 = bitcast i32 %tmp_78" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:318]   --->   Operation 121 'bitcast' 'bitcast_ln318_1' <Predicate = (!icmp_ln307 & cmp27_read)> <Delay = 0.00>
 ST_4 : Operation 122 [1/1] (0.67ns)   --->   "%store_ln318 = store i32 %bitcast_ln318_1, i2 %column_multiplier_im_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:318]   --->   Operation 122 'store' 'store_ln318' <Predicate = (!icmp_ln307 & cmp27_read)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
 ST_4 : Operation 123 [1/1] (0.67ns)   --->   "%store_ln319 = store i32 %bitcast_ln318, i4 %B_re_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:319]   --->   Operation 123 'store' 'store_ln319' <Predicate = (!icmp_ln307 & cmp27_read)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 9> <RAM>
 ST_4 : Operation 124 [1/1] (0.67ns)   --->   "%store_ln319 = store i32 %bitcast_ln318_1, i4 %B_im_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:319]   --->   Operation 124 'store' 'store_ln319' <Predicate = (!icmp_ln307 & cmp27_read)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 9> <RAM>
@@ -227,8 +227,8 @@ ST_5 : Operation 134 [1/1] (0.42ns)   --->   "%subst_sum = select i1 %icmp_ln310
 ST_5 : Operation 135 [1/1] (0.00ns)   --->   "%trunc_ln330 = trunc i64 %subst_sum" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:330]   --->   Operation 135 'trunc' 'trunc_ln330' <Predicate = (!icmp_ln307 & !cmp27_read)> <Delay = 0.00>
 ST_5 : Operation 136 [1/1] (0.00ns)   --->   "%bitcast_ln330 = bitcast i32 %trunc_ln330" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:330]   --->   Operation 136 'bitcast' 'bitcast_ln330' <Predicate = (!icmp_ln307 & !cmp27_read)> <Delay = 0.00>
 ST_5 : Operation 137 [1/1] (0.67ns)   --->   "%store_ln330 = store i32 %bitcast_ln330, i4 %this_re" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:330]   --->   Operation 137 'store' 'store_ln330' <Predicate = (!icmp_ln307 & !cmp27_read)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 9> <RAM>
-ST_5 : Operation 138 [1/1] (0.00ns)   --->   "%tmp_87 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %subst_sum, i32 32, i32 63" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:330]   --->   Operation 138 'partselect' 'tmp_87' <Predicate = (!icmp_ln307 & !cmp27_read)> <Delay = 0.00>
-ST_5 : Operation 139 [1/1] (0.00ns)   --->   "%bitcast_ln330_1 = bitcast i32 %tmp_87" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:330]   --->   Operation 139 'bitcast' 'bitcast_ln330_1' <Predicate = (!icmp_ln307 & !cmp27_read)> <Delay = 0.00>
+ST_5 : Operation 138 [1/1] (0.00ns)   --->   "%tmp_79 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %subst_sum, i32 32, i32 63" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:330]   --->   Operation 138 'partselect' 'tmp_79' <Predicate = (!icmp_ln307 & !cmp27_read)> <Delay = 0.00>
+ST_5 : Operation 139 [1/1] (0.00ns)   --->   "%bitcast_ln330_1 = bitcast i32 %tmp_79" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:330]   --->   Operation 139 'bitcast' 'bitcast_ln330_1' <Predicate = (!icmp_ln307 & !cmp27_read)> <Delay = 0.00>
 ST_5 : Operation 140 [1/1] (0.67ns)   --->   "%store_ln330 = store i32 %bitcast_ln330_1, i4 %this_im" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:330]   --->   Operation 140 'store' 'store_ln330' <Predicate = (!icmp_ln307 & !cmp27_read)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 9> <RAM>
 ST_5 : Operation 141 [1/1] (0.00ns)   --->   "%br_ln0 = br void %if.end63"   --->   Operation 141 'br' 'br_ln0' <Predicate = (!icmp_ln307 & !cmp27_read)> <Delay = 0.00>
 
@@ -354,7 +354,7 @@ column_multiplier_im_addr (getelementptr    ) [ 000000]
 trunc_ln318               (trunc            ) [ 000000]
 bitcast_ln318             (bitcast          ) [ 000000]
 store_ln318               (store            ) [ 000000]
-tmp_86                    (partselect       ) [ 000000]
+tmp_78                    (partselect       ) [ 000000]
 bitcast_ln318_1           (bitcast          ) [ 000000]
 store_ln318               (store            ) [ 000000]
 store_ln319               (store            ) [ 000000]
@@ -372,7 +372,7 @@ subst_sum                 (select           ) [ 000000]
 trunc_ln330               (trunc            ) [ 000000]
 bitcast_ln330             (bitcast          ) [ 000000]
 store_ln330               (store            ) [ 000000]
-tmp_87                    (partselect       ) [ 000000]
+tmp_79                    (partselect       ) [ 000000]
 bitcast_ln330_1           (bitcast          ) [ 000000]
 store_ln330               (store            ) [ 000000]
 br_ln0                    (br               ) [ 000000]
@@ -650,7 +650,7 @@ ret_ln0                   (ret              ) [ 000000]
 <pin id="59" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_24"/></StgValue>
+<StgValue><ssdm name="empty_28"/></StgValue>
 </bind>
 </comp>
 
@@ -1701,7 +1701,7 @@ ret_ln0                   (ret              ) [ 000000]
 </bind>
 </comp>
 
-<comp id="560" class="1004" name="tmp_86_fu_560">
+<comp id="560" class="1004" name="tmp_78_fu_560">
 <pin_list>
 <pin id="561" dir="0" index="0" bw="32" slack="0"/>
 <pin id="562" dir="0" index="1" bw="64" slack="0"/>
@@ -1711,7 +1711,7 @@ ret_ln0                   (ret              ) [ 000000]
 </pin_list>
 <bind>
 <opcode="partselect(1002) " fcode="partselect"/>
-<opset="tmp_86/4 "/>
+<opset="tmp_78/4 "/>
 </bind>
 </comp>
 
@@ -1831,7 +1831,7 @@ ret_ln0                   (ret              ) [ 000000]
 </bind>
 </comp>
 
-<comp id="622" class="1004" name="tmp_87_fu_622">
+<comp id="622" class="1004" name="tmp_79_fu_622">
 <pin_list>
 <pin id="623" dir="0" index="0" bw="32" slack="0"/>
 <pin id="624" dir="0" index="1" bw="64" slack="0"/>
@@ -1841,7 +1841,7 @@ ret_ln0                   (ret              ) [ 000000]
 </pin_list>
 <bind>
 <opcode="partselect(1002) " fcode="partselect"/>
-<opset="tmp_87/5 "/>
+<opset="tmp_79/5 "/>
 </bind>
 </comp>
 
@@ -2708,7 +2708,7 @@ ret_ln0                   (ret              ) [ 000000]
 		trunc_ln318 : 4
 		bitcast_ln318 : 5
 		store_ln318 : 6
-		tmp_86 : 4
+		tmp_78 : 4
 		bitcast_ln318_1 : 5
 		store_ln318 : 6
 		store_ln319 : 6
@@ -2722,7 +2722,7 @@ ret_ln0                   (ret              ) [ 000000]
 		trunc_ln330 : 4
 		bitcast_ln330 : 5
 		store_ln330 : 6
-		tmp_87 : 4
+		tmp_79 : 4
 		bitcast_ln330_1 : 5
 		store_ln330 : 6
 
@@ -2795,8 +2795,8 @@ ret_ln0                   (ret              ) [ 000000]
 |          |         trunc_ln318_fu_550         |    0    |    0    |    0    |
 |          |         trunc_ln330_fu_613         |    0    |    0    |    0    |
 |----------|------------------------------------|---------|---------|---------|
-|partselect|            tmp_86_fu_560           |    0    |    0    |    0    |
-|          |            tmp_87_fu_622           |    0    |    0    |    0    |
+|partselect|            tmp_78_fu_560           |    0    |    0    |    0    |
+|          |            tmp_79_fu_622           |    0    |    0    |    0    |
 |----------|------------------------------------|---------|---------|---------|
 |   Total  |                                    |    20   |   1220  |   1520  |
 |----------|------------------------------------|---------|---------|---------|

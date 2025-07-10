@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'welford_covariance_4_Pipeline_update_mean'" level="0">
-<item name = "Date">Thu Jul 10 09:53:23 2025
+<item name = "Date">Thu Jul 10 10:29:41 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -62,8 +62,8 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="sparsemux_9_2_32_1_1_U159">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
-<column name="sparsemux_9_2_32_1_1_U160">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U166">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U167">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -111,30 +111,30 @@
 <column name="ap_done">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_mean, return value</column>
 <column name="ap_idle">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_mean, return value</column>
 <column name="ap_ready">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_mean, return value</column>
-<column name="mux_case_0208465_reload">in, 32, ap_none, mux_case_0208465_reload, scalar</column>
-<column name="mux_case_1209470_reload">in, 32, ap_none, mux_case_1209470_reload, scalar</column>
-<column name="mux_case_2210477_reload">in, 32, ap_none, mux_case_2210477_reload, scalar</column>
-<column name="mux_case_3211484_reload">in, 32, ap_none, mux_case_3211484_reload, scalar</column>
-<column name="mux_case_0212491_reload">in, 32, ap_none, mux_case_0212491_reload, scalar</column>
-<column name="mux_case_1213496_reload">in, 32, ap_none, mux_case_1213496_reload, scalar</column>
-<column name="mux_case_2214503_reload">in, 32, ap_none, mux_case_2214503_reload, scalar</column>
-<column name="mux_case_3215510_reload">in, 32, ap_none, mux_case_3215510_reload, scalar</column>
-<column name="mux_case_3183435_out">out, 32, ap_vld, mux_case_3183435_out, pointer</column>
-<column name="mux_case_3183435_out_ap_vld">out, 1, ap_vld, mux_case_3183435_out, pointer</column>
-<column name="mux_case_2182429_out">out, 32, ap_vld, mux_case_2182429_out, pointer</column>
-<column name="mux_case_2182429_out_ap_vld">out, 1, ap_vld, mux_case_2182429_out, pointer</column>
-<column name="mux_case_1181423_out">out, 32, ap_vld, mux_case_1181423_out, pointer</column>
-<column name="mux_case_1181423_out_ap_vld">out, 1, ap_vld, mux_case_1181423_out, pointer</column>
-<column name="mux_case_0180419_out">out, 32, ap_vld, mux_case_0180419_out, pointer</column>
-<column name="mux_case_0180419_out_ap_vld">out, 1, ap_vld, mux_case_0180419_out, pointer</column>
-<column name="mux_case_3179413_out">out, 32, ap_vld, mux_case_3179413_out, pointer</column>
-<column name="mux_case_3179413_out_ap_vld">out, 1, ap_vld, mux_case_3179413_out, pointer</column>
-<column name="mux_case_2178407_out">out, 32, ap_vld, mux_case_2178407_out, pointer</column>
-<column name="mux_case_2178407_out_ap_vld">out, 1, ap_vld, mux_case_2178407_out, pointer</column>
-<column name="mux_case_1177401_out">out, 32, ap_vld, mux_case_1177401_out, pointer</column>
-<column name="mux_case_1177401_out_ap_vld">out, 1, ap_vld, mux_case_1177401_out, pointer</column>
-<column name="mux_case_0176397_out">out, 32, ap_vld, mux_case_0176397_out, pointer</column>
-<column name="mux_case_0176397_out_ap_vld">out, 1, ap_vld, mux_case_0176397_out, pointer</column>
+<column name="mux_case_0208465_i_reload">in, 32, ap_none, mux_case_0208465_i_reload, scalar</column>
+<column name="mux_case_1209470_i_reload">in, 32, ap_none, mux_case_1209470_i_reload, scalar</column>
+<column name="mux_case_2210477_i_reload">in, 32, ap_none, mux_case_2210477_i_reload, scalar</column>
+<column name="mux_case_3211484_i_reload">in, 32, ap_none, mux_case_3211484_i_reload, scalar</column>
+<column name="mux_case_0212491_i_reload">in, 32, ap_none, mux_case_0212491_i_reload, scalar</column>
+<column name="mux_case_1213496_i_reload">in, 32, ap_none, mux_case_1213496_i_reload, scalar</column>
+<column name="mux_case_2214503_i_reload">in, 32, ap_none, mux_case_2214503_i_reload, scalar</column>
+<column name="mux_case_3215510_i_reload">in, 32, ap_none, mux_case_3215510_i_reload, scalar</column>
+<column name="mux_case_3183435_i_out">out, 32, ap_vld, mux_case_3183435_i_out, pointer</column>
+<column name="mux_case_3183435_i_out_ap_vld">out, 1, ap_vld, mux_case_3183435_i_out, pointer</column>
+<column name="mux_case_2182429_i_out">out, 32, ap_vld, mux_case_2182429_i_out, pointer</column>
+<column name="mux_case_2182429_i_out_ap_vld">out, 1, ap_vld, mux_case_2182429_i_out, pointer</column>
+<column name="mux_case_1181423_i_out">out, 32, ap_vld, mux_case_1181423_i_out, pointer</column>
+<column name="mux_case_1181423_i_out_ap_vld">out, 1, ap_vld, mux_case_1181423_i_out, pointer</column>
+<column name="mux_case_0180419_i_out">out, 32, ap_vld, mux_case_0180419_i_out, pointer</column>
+<column name="mux_case_0180419_i_out_ap_vld">out, 1, ap_vld, mux_case_0180419_i_out, pointer</column>
+<column name="mux_case_3179413_i_out">out, 32, ap_vld, mux_case_3179413_i_out, pointer</column>
+<column name="mux_case_3179413_i_out_ap_vld">out, 1, ap_vld, mux_case_3179413_i_out, pointer</column>
+<column name="mux_case_2178407_i_out">out, 32, ap_vld, mux_case_2178407_i_out, pointer</column>
+<column name="mux_case_2178407_i_out_ap_vld">out, 1, ap_vld, mux_case_2178407_i_out, pointer</column>
+<column name="mux_case_1177401_i_out">out, 32, ap_vld, mux_case_1177401_i_out, pointer</column>
+<column name="mux_case_1177401_i_out_ap_vld">out, 1, ap_vld, mux_case_1177401_i_out, pointer</column>
+<column name="mux_case_0176397_i_out">out, 32, ap_vld, mux_case_0176397_i_out, pointer</column>
+<column name="mux_case_0176397_i_out_ap_vld">out, 1, ap_vld, mux_case_0176397_i_out, pointer</column>
 </table>
 </item>
 </section>

@@ -2082,7 +2082,7 @@
             <Obj>
               <type>0</type>
               <id>42</id>
-              <name>tmp_51</name>
+              <name>tmp_25</name>
               <fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h</fileName>
               <fileDirectory>../../../../../../../../../scratch/2024.1/hls_product/545/2024.1/src/shared/hls/clib/hlsmath</fileDirectory>
               <lineNumber>702</lineNumber>
@@ -2107,7 +2107,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>tmp_51_fu_311_p4</rtlName>
+              <rtlName>tmp_25_fu_311_p4</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -2141,7 +2141,7 @@
             <Obj>
               <type>0</type>
               <id>43</id>
-              <name>tmp_52</name>
+              <name>tmp_26</name>
               <fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h</fileName>
               <fileDirectory>../../../../../../../../../scratch/2024.1/hls_product/545/2024.1/src/shared/hls/clib/hlsmath</fileDirectory>
               <lineNumber>702</lineNumber>
@@ -2166,7 +2166,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>tmp_52_fu_321_p3</rtlName>
+              <rtlName>tmp_26_fu_321_p3</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -2255,7 +2255,7 @@
             <Obj>
               <type>0</type>
               <id>45</id>
-              <name>tmp_53</name>
+              <name>tmp_27</name>
               <fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h</fileName>
               <fileDirectory>../../../../../../../../../scratch/2024.1/hls_product/545/2024.1/src/shared/hls/clib/hlsmath</fileDirectory>
               <lineNumber>702</lineNumber>
@@ -2280,7 +2280,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>tmp_53_fu_333_p3</rtlName>
+              <rtlName>tmp_27_fu_333_p3</rtlName>
               <control>auto</control>
               <opType>cttz</opType>
               <implIndex>auto</implIndex>
@@ -3052,7 +3052,7 @@
             <Obj>
               <type>0</type>
               <id>59</id>
-              <name>tmp_25</name>
+              <name>tmp_28</name>
               <fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h</fileName>
               <fileDirectory>../../../../../../../../../scratch/2024.1/hls_product/545/2024.1/src/shared/hls/clib/hlsmath</fileDirectory>
               <lineNumber>702</lineNumber>
@@ -3077,7 +3077,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>tmp_25_fu_415_p3</rtlName>
+              <rtlName>tmp_28_fu_415_p3</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -3167,7 +3167,7 @@
             <Obj>
               <type>0</type>
               <id>61</id>
-              <name>tmp_26</name>
+              <name>tmp_29</name>
               <fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h</fileName>
               <fileDirectory>../../../../../../../../../scratch/2024.1/hls_product/545/2024.1/src/shared/hls/clib/hlsmath</fileDirectory>
               <lineNumber>702</lineNumber>
@@ -3192,7 +3192,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>tmp_26_fu_429_p3</rtlName>
+              <rtlName>tmp_29_fu_429_p3</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -4136,7 +4136,7 @@
             <Obj>
               <type>0</type>
               <id>78</id>
-              <name>tmp_27</name>
+              <name>tmp_30</name>
               <fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h</fileName>
               <fileDirectory>../../../../../../../../../scratch/2024.1/hls_product/545/2024.1/src/shared/hls/clib/hlsmath</fileDirectory>
               <lineNumber>702</lineNumber>
@@ -4161,7 +4161,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>tmp_27_fu_531_p3</rtlName>
+              <rtlName>tmp_30_fu_531_p3</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -4677,7 +4677,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fdiv_32ns_32ns_32_5_no_dsp_1_U1034</rtlName>
+              <rtlName>fdiv_32ns_32ns_32_5_no_dsp_1_U1059</rtlName>
               <control>auto</control>
               <opType>fdiv</opType>
               <implIndex>fabric</implIndex>
@@ -7906,7 +7906,7 @@
         <count>2</count>
         <item_version>0</item_version>
         <item class_id="38" tracking_level="0" version="0">
-          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U1034 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
+          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U1059 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
           <second class_id="39" tracking_level="0" version="0">
             <count>0</count>
             <item_version>0</item_version>
@@ -8665,7 +8665,7 @@
           </second>
         </item>
         <item>
-          <first>tmp_53_fu_333_p3 ( cttz ) </first>
+          <first>tmp_27_fu_333_p3 ( cttz ) </first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -8995,7 +8995,7 @@
         <count>2</count>
         <item_version>0</item_version>
         <item>
-          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U1034</first>
+          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U1059</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -9013,7 +9013,7 @@
         <count>2</count>
         <item_version>0</item_version>
         <item class_id="42" tracking_level="0" version="0">
-          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U1034 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
+          <first>fdiv_32ns_32ns_32_5_no_dsp_1_U1059 (fdiv_32ns_32ns_32_5_no_dsp_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -9281,7 +9281,7 @@
           </second>
         </item>
         <item>
-          <first>tmp_53_fu_333_p3 ( cttz ) </first>
+          <first>tmp_27_fu_333_p3 ( cttz ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -10945,31 +10945,7 @@
         </second>
       </item>
       <item>
-        <first>tmp_25_fu_415</first>
-        <second>
-          <count>1</count>
-          <item_version>0</item_version>
-          <item>59</item>
-        </second>
-      </item>
-      <item>
-        <first>tmp_26_fu_429</first>
-        <second>
-          <count>1</count>
-          <item_version>0</item_version>
-          <item>61</item>
-        </second>
-      </item>
-      <item>
-        <first>tmp_27_fu_531</first>
-        <second>
-          <count>1</count>
-          <item_version>0</item_version>
-          <item>78</item>
-        </second>
-      </item>
-      <item>
-        <first>tmp_51_fu_311</first>
+        <first>tmp_25_fu_311</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -10977,7 +10953,7 @@
         </second>
       </item>
       <item>
-        <first>tmp_52_fu_321</first>
+        <first>tmp_26_fu_321</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -10985,11 +10961,35 @@
         </second>
       </item>
       <item>
-        <first>tmp_53_fu_333</first>
+        <first>tmp_27_fu_333</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
           <item>45</item>
+        </second>
+      </item>
+      <item>
+        <first>tmp_28_fu_415</first>
+        <second>
+          <count>1</count>
+          <item_version>0</item_version>
+          <item>59</item>
+        </second>
+      </item>
+      <item>
+        <first>tmp_29_fu_429</first>
+        <second>
+          <count>1</count>
+          <item_version>0</item_version>
+          <item>61</item>
+        </second>
+      </item>
+      <item>
+        <first>tmp_30_fu_531</first>
+        <second>
+          <count>1</count>
+          <item_version>0</item_version>
+          <item>78</item>
         </second>
       </item>
       <item>

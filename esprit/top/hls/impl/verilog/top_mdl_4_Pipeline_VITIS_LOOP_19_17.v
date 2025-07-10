@@ -18,10 +18,10 @@ module top_mdl_4_Pipeline_VITIS_LOOP_19_17 (
         noise_eigvals_1_q0,
         product_2_out,
         product_2_out_ap_vld,
-        grp_fu_451_p_din0,
-        grp_fu_451_p_din1,
-        grp_fu_451_p_dout0,
-        grp_fu_451_p_ce
+        grp_fu_454_p_din0,
+        grp_fu_454_p_din1,
+        grp_fu_454_p_dout0,
+        grp_fu_454_p_ce
 );
 
 parameter    ap_ST_fsm_pp0_stage0 = 1'd1;
@@ -37,10 +37,10 @@ output   noise_eigvals_1_ce0;
 input  [31:0] noise_eigvals_1_q0;
 output  [31:0] product_2_out;
 output   product_2_out_ap_vld;
-output  [31:0] grp_fu_451_p_din0;
-output  [31:0] grp_fu_451_p_din1;
-input  [31:0] grp_fu_451_p_dout0;
-output   grp_fu_451_p_ce;
+output  [31:0] grp_fu_454_p_din0;
+output  [31:0] grp_fu_454_p_din1;
+input  [31:0] grp_fu_454_p_dout0;
+output   grp_fu_454_p_ce;
 
 reg ap_idle;
 reg product_2_out_ap_vld;
@@ -161,7 +161,7 @@ always @ (posedge ap_clk) begin
         if (((ap_loop_init == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
             product_fu_34 <= 32'd1065353216;
         end else if ((ap_enable_reg_pp0_iter2 == 1'b1)) begin
-            product_fu_34 <= grp_fu_451_p_dout0;
+            product_fu_34 <= grp_fu_454_p_dout0;
         end
     end
 end
@@ -223,7 +223,7 @@ end
 
 always @ (*) begin
     if (((1'b0 == ap_block_pp0_stage0) & (ap_enable_reg_pp0_iter2 == 1'b1))) begin
-        ap_sig_allocacmp_product_load_2 = grp_fu_451_p_dout0;
+        ap_sig_allocacmp_product_load_2 = grp_fu_454_p_dout0;
     end else begin
         ap_sig_allocacmp_product_load_2 = product_fu_34;
     end
@@ -278,11 +278,11 @@ assign ap_loop_exit_ready = ap_condition_exit_pp0_iter0_stage0;
 
 assign ap_ready = ap_ready_sig;
 
-assign grp_fu_451_p_ce = 1'b1;
+assign grp_fu_454_p_ce = 1'b1;
 
-assign grp_fu_451_p_din0 = ap_sig_allocacmp_product_load_2;
+assign grp_fu_454_p_din0 = ap_sig_allocacmp_product_load_2;
 
-assign grp_fu_451_p_din1 = noise_eigvals_1_q0;
+assign grp_fu_454_p_din1 = noise_eigvals_1_q0;
 
 assign icmp_ln19_fu_80_p2 = ((ap_sig_allocacmp_i == 2'd3) ? 1'b1 : 1'b0);
 

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'generic_asin_float_s'
 ================================================================
-* Date:           Thu Jul 10 09:54:50 2025
+* Date:           Thu Jul 10 10:31:21 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -73,9 +73,9 @@
     +------------------------------------------+-------------------------------+---------+----+-----+------+-----+
     |                 Instance                 |             Module            | BRAM_18K| DSP|  FF |  LUT | URAM|
     +------------------------------------------+-------------------------------+---------+----+-----+------+-----+
-    |fpext_32ns_64_1_no_dsp_1_U1043            |fpext_32ns_64_1_no_dsp_1       |        0|   0|    0|     0|    0|
+    |fpext_32ns_64_1_no_dsp_1_U1068            |fpext_32ns_64_1_no_dsp_1       |        0|   0|    0|     0|    0|
     |grp_generic_asin_float_Pipeline_1_fu_169  |generic_asin_float_Pipeline_1  |        4|   0|  231|  2216|    0|
-    |sparsemux_11_4_55_1_1_U1044               |sparsemux_11_4_55_1_1          |        0|   0|    0|    20|    0|
+    |sparsemux_11_4_55_1_1_U1069               |sparsemux_11_4_55_1_1          |        0|   0|    0|    20|    0|
     +------------------------------------------+-------------------------------+---------+----+-----+------+-----+
     |Total                                     |                               |        4|   0|  231|  2236|    0|
     +------------------------------------------+-------------------------------+---------+----+-----+------+-----+
@@ -113,7 +113,7 @@
     |phi_ln102_1_fu_669_p2     |       and|   0|  0|    2|           1|           1|
     |phi_ln102_fu_641_p2       |       and|   0|  0|    2|           1|           1|
     |ashr_ln99_fu_399_p2       |      ashr|   0|  0|  159|          54|          54|
-    |tmp_63_fu_565_p3          |      cttz|   0|  0|   92|          64|           0|
+    |tmp_37_fu_565_p3          |      cttz|   0|  0|   92|          64|           0|
     |icmp_ln102_1_fu_603_p2    |      icmp|   0|  0|   38|          31|           1|
     |icmp_ln102_2_fu_635_p2    |      icmp|   0|  0|   62|          55|           1|
     |icmp_ln102_3_fu_689_p2    |      icmp|   0|  0|   39|          32|           1|
@@ -311,12 +311,12 @@ ST_3 : Operation 67 [1/1] (0.57ns)   --->   "%br_ln102 = br i1 %icmp_ln102, void
 ST_3 : Operation 68 [1/1] (0.00ns)   --->   "%tmp_18 = bitselect i1 @_ssdm_op_BitSelect.i1.i55.i32, i55 %tz_0_0_0_08_i_loc_load, i32 54" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:102]   --->   Operation 68 'bitselect' 'tmp_18' <Predicate = (din_exp != 255 & din_exp != 0 & !icmp_ln80 & !icmp_ln83 & !tmp & !icmp_ln102)> <Delay = 0.00>
 ST_3 : Operation 69 [1/1] (1.09ns)   --->   "%sub_ln102 = sub i55 0, i55 %tz_0_0_0_08_i_loc_load" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:102]   --->   Operation 69 'sub' 'sub_ln102' <Predicate = (din_exp != 255 & din_exp != 0 & !icmp_ln80 & !icmp_ln83 & !tmp & !icmp_ln102)> <Delay = 1.09> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.09> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_3 : Operation 70 [1/1] (0.38ns)   --->   "%select_ln102 = select i1 %tmp_18, i55 %sub_ln102, i55 %tz_0_0_0_08_i_loc_load" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:102]   --->   Operation 70 'select' 'select_ln102' <Predicate = (din_exp != 255 & din_exp != 0 & !icmp_ln80 & !icmp_ln83 & !tmp & !icmp_ln102)> <Delay = 0.38> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.38> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
-ST_3 : Operation 71 [1/1] (0.00ns)   --->   "%tmp_61 = partselect i55 @llvm.part.select.i55, i55 %select_ln102, i32 54, i32 0" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:102]   --->   Operation 71 'partselect' 'tmp_61' <Predicate = (din_exp != 255 & din_exp != 0 & !icmp_ln80 & !icmp_ln83 & !tmp & !icmp_ln102)> <Delay = 0.00>
-ST_3 : Operation 72 [1/1] (0.00ns)   --->   "%tmp_62 = bitconcatenate i56 @_ssdm_op_BitConcatenate.i56.i1.i55, i1 1, i55 %tmp_61" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:102]   --->   Operation 72 'bitconcatenate' 'tmp_62' <Predicate = (din_exp != 255 & din_exp != 0 & !icmp_ln80 & !icmp_ln83 & !tmp & !icmp_ln102)> <Delay = 0.00>
-ST_3 : Operation 73 [1/1] (0.00ns)   --->   "%sext_ln102 = sext i56 %tmp_62" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:102]   --->   Operation 73 'sext' 'sext_ln102' <Predicate = (din_exp != 255 & din_exp != 0 & !icmp_ln80 & !icmp_ln83 & !tmp & !icmp_ln102)> <Delay = 0.00>
-ST_3 : Operation 74 [1/1] (0.70ns)   --->   "%tmp_63 = cttz i64 @llvm.cttz.i64, i64 %sext_ln102, i1 1" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:102]   --->   Operation 74 'cttz' 'tmp_63' <Predicate = (din_exp != 255 & din_exp != 0 & !icmp_ln80 & !icmp_ln83 & !tmp & !icmp_ln102)> <Delay = 0.70> <CoreInst = "cttz">   --->   Core 145 'cttz' <Latency = 0> <II = 1> <Delay = 0.75> <FuncUnit> <Opcode : 'cttz'> <InPorts = 1> <OutPorts = 1>
-ST_3 : Operation 75 [1/1] (0.00ns)   --->   "%trunc_ln102 = trunc i64 %tmp_63" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:102]   --->   Operation 75 'trunc' 'trunc_ln102' <Predicate = (din_exp != 255 & din_exp != 0 & !icmp_ln80 & !icmp_ln83 & !tmp & !icmp_ln102)> <Delay = 0.00>
-ST_3 : Operation 76 [1/1] (0.00ns)   --->   "%trunc_ln102_1 = trunc i64 %tmp_63" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:102]   --->   Operation 76 'trunc' 'trunc_ln102_1' <Predicate = (din_exp != 255 & din_exp != 0 & !icmp_ln80 & !icmp_ln83 & !tmp & !icmp_ln102)> <Delay = 0.00>
+ST_3 : Operation 71 [1/1] (0.00ns)   --->   "%tmp_35 = partselect i55 @llvm.part.select.i55, i55 %select_ln102, i32 54, i32 0" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:102]   --->   Operation 71 'partselect' 'tmp_35' <Predicate = (din_exp != 255 & din_exp != 0 & !icmp_ln80 & !icmp_ln83 & !tmp & !icmp_ln102)> <Delay = 0.00>
+ST_3 : Operation 72 [1/1] (0.00ns)   --->   "%tmp_36 = bitconcatenate i56 @_ssdm_op_BitConcatenate.i56.i1.i55, i1 1, i55 %tmp_35" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:102]   --->   Operation 72 'bitconcatenate' 'tmp_36' <Predicate = (din_exp != 255 & din_exp != 0 & !icmp_ln80 & !icmp_ln83 & !tmp & !icmp_ln102)> <Delay = 0.00>
+ST_3 : Operation 73 [1/1] (0.00ns)   --->   "%sext_ln102 = sext i56 %tmp_36" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:102]   --->   Operation 73 'sext' 'sext_ln102' <Predicate = (din_exp != 255 & din_exp != 0 & !icmp_ln80 & !icmp_ln83 & !tmp & !icmp_ln102)> <Delay = 0.00>
+ST_3 : Operation 74 [1/1] (0.70ns)   --->   "%tmp_37 = cttz i64 @llvm.cttz.i64, i64 %sext_ln102, i1 1" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:102]   --->   Operation 74 'cttz' 'tmp_37' <Predicate = (din_exp != 255 & din_exp != 0 & !icmp_ln80 & !icmp_ln83 & !tmp & !icmp_ln102)> <Delay = 0.70> <CoreInst = "cttz">   --->   Core 145 'cttz' <Latency = 0> <II = 1> <Delay = 0.75> <FuncUnit> <Opcode : 'cttz'> <InPorts = 1> <OutPorts = 1>
+ST_3 : Operation 75 [1/1] (0.00ns)   --->   "%trunc_ln102 = trunc i64 %tmp_37" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:102]   --->   Operation 75 'trunc' 'trunc_ln102' <Predicate = (din_exp != 255 & din_exp != 0 & !icmp_ln80 & !icmp_ln83 & !tmp & !icmp_ln102)> <Delay = 0.00>
+ST_3 : Operation 76 [1/1] (0.00ns)   --->   "%trunc_ln102_1 = trunc i64 %tmp_37" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:102]   --->   Operation 76 'trunc' 'trunc_ln102_1' <Predicate = (din_exp != 255 & din_exp != 0 & !icmp_ln80 & !icmp_ln83 & !tmp & !icmp_ln102)> <Delay = 0.00>
 ST_3 : Operation 77 [1/1] (1.01ns)   --->   "%sub_ln102_1 = sub i32 55, i32 %trunc_ln102" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:102]   --->   Operation 77 'sub' 'sub_ln102_1' <Predicate = (din_exp != 255 & din_exp != 0 & !icmp_ln80 & !icmp_ln83 & !tmp & !icmp_ln102)> <Delay = 1.01> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.01> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_3 : Operation 78 [1/1] (1.01ns)   --->   "%add_ln102 = add i32 %sub_ln102_1, i32 4294967272" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:102]   --->   Operation 78 'add' 'add_ln102' <Predicate = (din_exp != 255 & din_exp != 0 & !icmp_ln80 & !icmp_ln83 & !tmp & !icmp_ln102)> <Delay = 1.01> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.01> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_3 : Operation 79 [1/1] (0.00ns)   --->   "%tmp_19 = partselect i31 @_ssdm_op_PartSelect.i31.i32.i32.i32, i32 %add_ln102, i32 1, i32 31" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:102]   --->   Operation 79 'partselect' 'tmp_19' <Predicate = (din_exp != 255 & din_exp != 0 & !icmp_ln80 & !icmp_ln83 & !tmp & !icmp_ln102)> <Delay = 0.00>
@@ -455,10 +455,10 @@ br_ln102               (br            ) [ 00000]
 tmp_18                 (bitselect     ) [ 00000]
 sub_ln102              (sub           ) [ 00000]
 select_ln102           (select        ) [ 00000]
-tmp_61                 (partselect    ) [ 00000]
-tmp_62                 (bitconcatenate) [ 00000]
+tmp_35                 (partselect    ) [ 00000]
+tmp_36                 (bitconcatenate) [ 00000]
 sext_ln102             (sext          ) [ 00000]
-tmp_63                 (cttz          ) [ 00000]
+tmp_37                 (cttz          ) [ 00000]
 trunc_ln102            (trunc         ) [ 00000]
 trunc_ln102_1          (trunc         ) [ 00000]
 sub_ln102_1            (sub           ) [ 00000]
@@ -1878,7 +1878,7 @@ br_ln84                (br            ) [ 01011]
 </bind>
 </comp>
 
-<comp id="543" class="1004" name="tmp_61_fu_543">
+<comp id="543" class="1004" name="tmp_35_fu_543">
 <pin_list>
 <pin id="544" dir="0" index="0" bw="55" slack="0"/>
 <pin id="545" dir="0" index="1" bw="55" slack="0"/>
@@ -1888,11 +1888,11 @@ br_ln84                (br            ) [ 01011]
 </pin_list>
 <bind>
 <opcode="partselect(1002) " fcode="partselect"/>
-<opset="tmp_61/3 "/>
+<opset="tmp_35/3 "/>
 </bind>
 </comp>
 
-<comp id="553" class="1004" name="tmp_62_fu_553">
+<comp id="553" class="1004" name="tmp_36_fu_553">
 <pin_list>
 <pin id="554" dir="0" index="0" bw="56" slack="0"/>
 <pin id="555" dir="0" index="1" bw="1" slack="0"/>
@@ -1901,7 +1901,7 @@ br_ln84                (br            ) [ 01011]
 </pin_list>
 <bind>
 <opcode="bitconcatenate(1004) " fcode="bitconcatenate"/>
-<opset="tmp_62/3 "/>
+<opset="tmp_36/3 "/>
 </bind>
 </comp>
 
@@ -1916,7 +1916,7 @@ br_ln84                (br            ) [ 01011]
 </bind>
 </comp>
 
-<comp id="565" class="1004" name="tmp_63_fu_565">
+<comp id="565" class="1004" name="tmp_37_fu_565">
 <pin_list>
 <pin id="566" dir="0" index="0" bw="64" slack="0"/>
 <pin id="567" dir="0" index="1" bw="56" slack="0"/>
@@ -1925,7 +1925,7 @@ br_ln84                (br            ) [ 01011]
 </pin_list>
 <bind>
 <opcode="cttz(524) " fcode="cttz"/>
-<opset="tmp_63/3 "/>
+<opset="tmp_37/3 "/>
 </bind>
 </comp>
 
@@ -3217,10 +3217,10 @@ br_ln84                (br            ) [ 01011]
 		tmp_18 : 1
 		sub_ln102 : 1
 		select_ln102 : 2
-		tmp_61 : 3
-		tmp_62 : 4
+		tmp_35 : 3
+		tmp_36 : 4
 		sext_ln102 : 5
-		tmp_63 : 6
+		tmp_37 : 6
 		trunc_ln102 : 7
 		trunc_ln102_1 : 7
 		sub_ln102_1 : 8
@@ -3328,7 +3328,7 @@ br_ln84                (br            ) [ 01011]
 |----------|------------------------------------------|---------|---------|---------|
 |   ashr   |             ashr_ln99_fu_399             |    0    |    0    |   159   |
 |----------|------------------------------------------|---------|---------|---------|
-|   cttz   |               tmp_63_fu_565              |    0    |    0    |    80   |
+|   cttz   |               tmp_37_fu_565              |    0    |    0    |    80   |
 |----------|------------------------------------------|---------|---------|---------|
 |          |              and_ln99_fu_423             |    0    |    0    |    2    |
 |          |             and_ln99_1_fu_441            |    0    |    0    |    2    |
@@ -3366,7 +3366,7 @@ br_ln84                (br            ) [ 01011]
 |----------|------------------------------------------|---------|---------|---------|
 |          |              din_exp_fu_192              |    0    |    0    |    0    |
 |          |               tmp_8_fu_273               |    0    |    0    |    0    |
-|partselect|               tmp_61_fu_543              |    0    |    0    |    0    |
+|partselect|               tmp_35_fu_543              |    0    |    0    |    0    |
 |          |               tmp_19_fu_593              |    0    |    0    |    0    |
 |          |            lshr_ln102_1_fu_749           |    0    |    0    |    0    |
 |----------|------------------------------------------|---------|---------|---------|
@@ -3384,7 +3384,7 @@ br_ln84                (br            ) [ 01011]
 |          |               xor_ln_fu_216              |    0    |    0    |    0    |
 |          |          zext_ln99_1_cast_fu_297         |    0    |    0    |    0    |
 |          |              sel_tmp_fu_465              |    0    |    0    |    0    |
-|bitconcatenate|               tmp_62_fu_553              |    0    |    0    |    0    |
+|bitconcatenate|               tmp_36_fu_553              |    0    |    0    |    0    |
 |          |               or_ln_fu_681               |    0    |    0    |    0    |
 |          |               tmp_14_fu_791              |    0    |    0    |    0    |
 |          |              xor_ln2_fu_842              |    0    |    0    |    0    |

@@ -81,7 +81,7 @@ attribute shreg_extract : string;
     signal diag_re_we0_local : STD_LOGIC;
     signal grp_fu_80_p2 : STD_LOGIC_VECTOR (31 downto 0);
     signal diag_re_ce0_local : STD_LOGIC;
-    signal tmp_30_fu_112_p3 : STD_LOGIC_VECTOR (3 downto 0);
+    signal tmp_42_fu_112_p3 : STD_LOGIC_VECTOR (3 downto 0);
     signal ap_done_reg : STD_LOGIC := '0';
     signal ap_continue_int : STD_LOGIC;
     signal ap_done_int : STD_LOGIC;
@@ -132,7 +132,7 @@ attribute shreg_extract : string;
 
 
 begin
-    fdiv_32ns_32ns_32_5_no_dsp_1_U707 : component top_fdiv_32ns_32ns_32_5_no_dsp_1
+    fdiv_32ns_32ns_32_5_no_dsp_1_U731 : component top_fdiv_32ns_32ns_32_5_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 5,
@@ -447,7 +447,7 @@ begin
     end process;
 
     icmp_ln286_fu_95_p2 <= "1" when (ap_sig_allocacmp_i_9 = ap_const_lv2_3) else "0";
-    tmp_30_fu_112_p3 <= (ap_sig_allocacmp_i_9 & ap_const_lv2_0);
+    tmp_42_fu_112_p3 <= (ap_sig_allocacmp_i_9 & ap_const_lv2_0);
     zext_ln286_fu_107_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(ap_sig_allocacmp_i_9),64));
-    zext_ln288_fu_120_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(tmp_30_fu_112_p3),64));
+    zext_ln288_fu_120_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(tmp_42_fu_112_p3),64));
 end behav;

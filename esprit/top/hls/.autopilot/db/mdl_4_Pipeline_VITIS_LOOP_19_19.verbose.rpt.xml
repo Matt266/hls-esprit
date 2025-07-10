@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'mdl_4_Pipeline_VITIS_LOOP_19_19'" level="0">
-<item name = "Date">Thu Jul 10 09:53:54 2025
+<item name = "Date">Thu Jul 10 10:30:17 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -118,10 +118,10 @@
 <column name="ap_done">out, 1, ap_ctrl_hs, mdl&lt;4&gt;_Pipeline_VITIS_LOOP_19_19, return value</column>
 <column name="ap_idle">out, 1, ap_ctrl_hs, mdl&lt;4&gt;_Pipeline_VITIS_LOOP_19_19, return value</column>
 <column name="ap_ready">out, 1, ap_ctrl_hs, mdl&lt;4&gt;_Pipeline_VITIS_LOOP_19_19, return value</column>
-<column name="grp_fu_456_p_din0">out, 32, ap_ctrl_hs, mdl&lt;4&gt;_Pipeline_VITIS_LOOP_19_19, return value</column>
-<column name="grp_fu_456_p_din1">out, 32, ap_ctrl_hs, mdl&lt;4&gt;_Pipeline_VITIS_LOOP_19_19, return value</column>
-<column name="grp_fu_456_p_dout0">in, 32, ap_ctrl_hs, mdl&lt;4&gt;_Pipeline_VITIS_LOOP_19_19, return value</column>
-<column name="grp_fu_456_p_ce">out, 1, ap_ctrl_hs, mdl&lt;4&gt;_Pipeline_VITIS_LOOP_19_19, return value</column>
+<column name="grp_fu_459_p_din0">out, 32, ap_ctrl_hs, mdl&lt;4&gt;_Pipeline_VITIS_LOOP_19_19, return value</column>
+<column name="grp_fu_459_p_din1">out, 32, ap_ctrl_hs, mdl&lt;4&gt;_Pipeline_VITIS_LOOP_19_19, return value</column>
+<column name="grp_fu_459_p_dout0">in, 32, ap_ctrl_hs, mdl&lt;4&gt;_Pipeline_VITIS_LOOP_19_19, return value</column>
+<column name="grp_fu_459_p_ce">out, 1, ap_ctrl_hs, mdl&lt;4&gt;_Pipeline_VITIS_LOOP_19_19, return value</column>
 <column name="noise_eigvals_2_address0">out, 2, ap_memory, noise_eigvals_2, array</column>
 <column name="noise_eigvals_2_ce0">out, 1, ap_memory, noise_eigvals_2, array</column>
 <column name="noise_eigvals_2_q0">in, 32, ap_memory, noise_eigvals_2, array</column>

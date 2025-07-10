@@ -8,6 +8,8 @@
 constexpr int N = 4;
 
 constexpr int num_snapshots = 500;
+constexpr int vec_iters = 50;
+constexpr int val_iters = 100;
 
 constexpr float c0 = 299792458.000000;
 

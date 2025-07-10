@@ -645,7 +645,7 @@ for.body24.split:15 %speclooptripcount_ln302 = speclooptripcount void @_ssdm_op_
 
 <Node id="54" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body24.split:16 %specloopname_ln302 = specloopname void @_ssdm_op_SpecLoopName, void @empty_24
+for.body24.split:16 %specloopname_ln302 = specloopname void @_ssdm_op_SpecLoopName, void @empty_28
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln302"/></StgValue>
@@ -1929,10 +1929,10 @@ if.then28_ifconv:29 %store_ln318 = store i32 %bitcast_ln318, i2 %column_multipli
 
 <Node id="120" bw="32" op_0_bw="32" op_1_bw="64" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-if.then28_ifconv:30 %tmp_86 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %select_column_multiplier, i32 32, i32 63
+if.then28_ifconv:30 %tmp_78 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %select_column_multiplier, i32 32, i32 63
 
 ]]></Node>
-<StgValue><ssdm name="tmp_86"/></StgValue>
+<StgValue><ssdm name="tmp_78"/></StgValue>
 </operation>
 
 <operation id="121" st_id="4" stage="1" lat="1">
@@ -1946,7 +1946,7 @@ if.then28_ifconv:30 %tmp_86 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i3
 
 <Node id="121" bw="32" op_0_bw="32">
 <![CDATA[
-if.then28_ifconv:31 %bitcast_ln318_1 = bitcast i32 %tmp_86
+if.then28_ifconv:31 %bitcast_ln318_1 = bitcast i32 %tmp_78
 
 ]]></Node>
 <StgValue><ssdm name="bitcast_ln318_1"/></StgValue>
@@ -2262,10 +2262,10 @@ if.else42_ifconv:23 %store_ln330 = store i32 %bitcast_ln330, i4 %this_re
 
 <Node id="85" bw="32" op_0_bw="32" op_1_bw="64" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-if.else42_ifconv:24 %tmp_87 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %subst_sum, i32 32, i32 63
+if.else42_ifconv:24 %tmp_79 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %subst_sum, i32 32, i32 63
 
 ]]></Node>
-<StgValue><ssdm name="tmp_87"/></StgValue>
+<StgValue><ssdm name="tmp_79"/></StgValue>
 </operation>
 
 <operation id="139" st_id="5" stage="1" lat="1">
@@ -2279,7 +2279,7 @@ if.else42_ifconv:24 %tmp_87 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i3
 
 <Node id="86" bw="32" op_0_bw="32">
 <![CDATA[
-if.else42_ifconv:25 %bitcast_ln330_1 = bitcast i32 %tmp_87
+if.else42_ifconv:25 %bitcast_ln330_1 = bitcast i32 %tmp_79
 
 ]]></Node>
 <StgValue><ssdm name="bitcast_ln330_1"/></StgValue>

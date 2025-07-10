@@ -16,13 +16,15 @@ struct esprit_args{
     float frequency;
     float c;
     int num_snapshots;
+    int vec_iters;
+    int val_iters;
 };
 
 inline void output_number_sources(int numberSourceIn, int& numberSourcesOut){
     numberSourcesOut = numberSourceIn;
 }
 
-template <int N, int vec_iters=180, int val_iters=180>
+template <int N>
 void esprit(const esprit_args &args, hls::stream<hls::x_complex<float>> &vectorXStrm, hls::stream<float> &vectorDoAsStrm, int& numberSources, float clipping_tol_mdl=1e-6, float loading_val=1e-6, float clipping_tol=1e-6){
 #pragma HLS DATAFLOW
     hls::stream<hls::x_complex<float>> matrixCovarianceStrm;
@@ -47,12 +49,12 @@ void esprit(const esprit_args &args, hls::stream<hls::x_complex<float>> &vectorX
     int number_sources; 
 
     welford_covariance<N>(args.num_snapshots, vectorXStrm, matrixCovarianceStrm);
-    qr_iteration<N, vec_iters>(matrixCovarianceStrm, vectorCovarianceEigvalsStrm, matrixCovarianceEigvecsStrm);
+    qr_iteration<N>(matrixCovarianceStrm, vectorCovarianceEigvalsStrm, matrixCovarianceEigvecsStrm, args.vec_iters);
     mdl<N>(args.num_snapshots, vectorCovarianceEigvalsStrm, number_sources, clipping_tol_mdl);
     partition_least_squares<N>(number_sources, matrixCovarianceEigvecsStrm, matrixTempLeastSquaresAStrm, matrixLeastSquaresBStrm);
     diagonal_loading<N-1>(matrixTempLeastSquaresAStrm, matrixLeastSquaresAStrm, loading_val);
     least_squares<N-1>(matrixLeastSquaresAStrm, matrixLeastSquaresBStrm, matrixPsiStrm);
-    qr_iteration<N-1, val_iters>(matrixPsiStrm, matrixTempPhiStrm);
+    qr_iteration<N-1>(matrixPsiStrm, matrixTempPhiStrm, args.val_iters);
     clip_to_zero<N-1>(matrixTempPhiStrm, matrixPhiStrm, clipping_tol);
     retrieve_doas<N-1>(args.Delta, args.frequency, args.c, matrixPhiStrm, vectorDoAsStrm);
     output_number_sources(number_sources, numberSources);

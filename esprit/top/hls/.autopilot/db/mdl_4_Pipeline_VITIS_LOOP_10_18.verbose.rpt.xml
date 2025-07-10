@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'mdl_4_Pipeline_VITIS_LOOP_10_18'" level="0">
-<item name = "Date">Thu Jul 10 09:53:53 2025
+<item name = "Date">Thu Jul 10 10:30:17 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -50,18 +50,19 @@
 <column name="DSP">-, -, -, -, -</column>
 <column name="Expression">-, -, 0, 21, -</column>
 <column name="FIFO">-, -, -, -, -</column>
-<column name="Instance">-, -, -, -, -</column>
+<column name="Instance">-, 2, 177, 194, -</column>
 <column name="Memory">-, -, -, -, -</column>
 <column name="Multiplexer">-, -, 0, 54, -</column>
 <column name="Register">-, -, 40, -, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
-<specialColumn name="Utilization (%)">0, 0, ~0, ~0, 0</specialColumn>
+<specialColumn name="Utilization (%)">0, ~0, ~0, ~0, 0</specialColumn>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="fadd_32ns_32ns_32_2_full_dsp_1_U547">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -118,11 +119,6 @@
 <column name="ap_done">out, 1, ap_ctrl_hs, mdl&lt;4&gt;_Pipeline_VITIS_LOOP_10_18, return value</column>
 <column name="ap_idle">out, 1, ap_ctrl_hs, mdl&lt;4&gt;_Pipeline_VITIS_LOOP_10_18, return value</column>
 <column name="ap_ready">out, 1, ap_ctrl_hs, mdl&lt;4&gt;_Pipeline_VITIS_LOOP_10_18, return value</column>
-<column name="grp_fu_445_p_din0">out, 32, ap_ctrl_hs, mdl&lt;4&gt;_Pipeline_VITIS_LOOP_10_18, return value</column>
-<column name="grp_fu_445_p_din1">out, 32, ap_ctrl_hs, mdl&lt;4&gt;_Pipeline_VITIS_LOOP_10_18, return value</column>
-<column name="grp_fu_445_p_opcode">out, 2, ap_ctrl_hs, mdl&lt;4&gt;_Pipeline_VITIS_LOOP_10_18, return value</column>
-<column name="grp_fu_445_p_dout0">in, 32, ap_ctrl_hs, mdl&lt;4&gt;_Pipeline_VITIS_LOOP_10_18, return value</column>
-<column name="grp_fu_445_p_ce">out, 1, ap_ctrl_hs, mdl&lt;4&gt;_Pipeline_VITIS_LOOP_10_18, return value</column>
 <column name="noise_eigvals_2_address0">out, 2, ap_memory, noise_eigvals_2, array</column>
 <column name="noise_eigvals_2_ce0">out, 1, ap_memory, noise_eigvals_2, array</column>
 <column name="noise_eigvals_2_q0">in, 32, ap_memory, noise_eigvals_2, array</column>

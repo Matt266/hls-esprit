@@ -81,7 +81,7 @@ reg    diag_im_ce0_local;
 reg    diag_re_we0_local;
 wire   [31:0] grp_fu_80_p2;
 reg    diag_re_ce0_local;
-wire   [3:0] tmp_30_fu_112_p3;
+wire   [3:0] tmp_42_fu_112_p3;
 reg    ap_done_reg;
 wire    ap_continue_int;
 reg    ap_done_int;
@@ -114,7 +114,7 @@ top_fdiv_32ns_32ns_32_5_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fdiv_32ns_32ns_32_5_no_dsp_1_U707(
+fdiv_32ns_32ns_32_5_no_dsp_1_U731(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(32'd1065353216),
@@ -380,11 +380,11 @@ assign diag_re_we0 = diag_re_we0_local;
 
 assign icmp_ln286_fu_95_p2 = ((ap_sig_allocacmp_i_9 == 2'd3) ? 1'b1 : 1'b0);
 
-assign tmp_30_fu_112_p3 = {{ap_sig_allocacmp_i_9}, {2'd0}};
+assign tmp_42_fu_112_p3 = {{ap_sig_allocacmp_i_9}, {2'd0}};
 
 assign zext_ln286_fu_107_p1 = ap_sig_allocacmp_i_9;
 
-assign zext_ln288_fu_120_p1 = tmp_30_fu_112_p3;
+assign zext_ln288_fu_120_p1 = tmp_42_fu_112_p3;
 
 always @ (posedge ap_clk) begin
     zext_ln286_reg_141[63:2] <= 62'b00000000000000000000000000000000000000000000000000000000000000;

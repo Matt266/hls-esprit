@@ -34,10 +34,10 @@ newFuncRoot:0 %n = alloca i32 1
 
 <Node id="18" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-newFuncRoot:1 %mux_case_3215510_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_3215510_reload
+newFuncRoot:1 %mux_case_3215510_i_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_3215510_i_reload
 
 ]]></Node>
-<StgValue><ssdm name="mux_case_3215510_reload_read"/></StgValue>
+<StgValue><ssdm name="mux_case_3215510_i_reload_read"/></StgValue>
 </operation>
 
 <operation id="6" st_id="1" stage="1" lat="1">
@@ -49,10 +49,10 @@ newFuncRoot:1 %mux_case_3215510_reload_read = read i32 @_ssdm_op_Read.ap_auto.fl
 
 <Node id="19" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-newFuncRoot:2 %mux_case_2214503_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_2214503_reload
+newFuncRoot:2 %mux_case_2214503_i_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_2214503_i_reload
 
 ]]></Node>
-<StgValue><ssdm name="mux_case_2214503_reload_read"/></StgValue>
+<StgValue><ssdm name="mux_case_2214503_i_reload_read"/></StgValue>
 </operation>
 
 <operation id="7" st_id="1" stage="1" lat="1">
@@ -64,10 +64,10 @@ newFuncRoot:2 %mux_case_2214503_reload_read = read i32 @_ssdm_op_Read.ap_auto.fl
 
 <Node id="20" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-newFuncRoot:3 %mux_case_1213496_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_1213496_reload
+newFuncRoot:3 %mux_case_1213496_i_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_1213496_i_reload
 
 ]]></Node>
-<StgValue><ssdm name="mux_case_1213496_reload_read"/></StgValue>
+<StgValue><ssdm name="mux_case_1213496_i_reload_read"/></StgValue>
 </operation>
 
 <operation id="8" st_id="1" stage="1" lat="1">
@@ -79,10 +79,10 @@ newFuncRoot:3 %mux_case_1213496_reload_read = read i32 @_ssdm_op_Read.ap_auto.fl
 
 <Node id="21" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-newFuncRoot:4 %mux_case_0212491_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_0212491_reload
+newFuncRoot:4 %mux_case_0212491_i_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_0212491_i_reload
 
 ]]></Node>
-<StgValue><ssdm name="mux_case_0212491_reload_read"/></StgValue>
+<StgValue><ssdm name="mux_case_0212491_i_reload_read"/></StgValue>
 </operation>
 
 <operation id="9" st_id="1" stage="1" lat="1">
@@ -94,10 +94,10 @@ newFuncRoot:4 %mux_case_0212491_reload_read = read i32 @_ssdm_op_Read.ap_auto.fl
 
 <Node id="22" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-newFuncRoot:5 %mux_case_3211484_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_3211484_reload
+newFuncRoot:5 %mux_case_3211484_i_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_3211484_i_reload
 
 ]]></Node>
-<StgValue><ssdm name="mux_case_3211484_reload_read"/></StgValue>
+<StgValue><ssdm name="mux_case_3211484_i_reload_read"/></StgValue>
 </operation>
 
 <operation id="10" st_id="1" stage="1" lat="1">
@@ -109,10 +109,10 @@ newFuncRoot:5 %mux_case_3211484_reload_read = read i32 @_ssdm_op_Read.ap_auto.fl
 
 <Node id="23" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-newFuncRoot:6 %mux_case_2210477_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_2210477_reload
+newFuncRoot:6 %mux_case_2210477_i_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_2210477_i_reload
 
 ]]></Node>
-<StgValue><ssdm name="mux_case_2210477_reload_read"/></StgValue>
+<StgValue><ssdm name="mux_case_2210477_i_reload_read"/></StgValue>
 </operation>
 
 <operation id="11" st_id="1" stage="1" lat="1">
@@ -124,10 +124,10 @@ newFuncRoot:6 %mux_case_2210477_reload_read = read i32 @_ssdm_op_Read.ap_auto.fl
 
 <Node id="24" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-newFuncRoot:7 %mux_case_1209470_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_1209470_reload
+newFuncRoot:7 %mux_case_1209470_i_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_1209470_i_reload
 
 ]]></Node>
-<StgValue><ssdm name="mux_case_1209470_reload_read"/></StgValue>
+<StgValue><ssdm name="mux_case_1209470_i_reload_read"/></StgValue>
 </operation>
 
 <operation id="12" st_id="1" stage="1" lat="1">
@@ -139,10 +139,10 @@ newFuncRoot:7 %mux_case_1209470_reload_read = read i32 @_ssdm_op_Read.ap_auto.fl
 
 <Node id="25" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-newFuncRoot:8 %mux_case_0208465_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_0208465_reload
+newFuncRoot:8 %mux_case_0208465_i_reload_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_0208465_i_reload
 
 ]]></Node>
-<StgValue><ssdm name="mux_case_0208465_reload_read"/></StgValue>
+<StgValue><ssdm name="mux_case_0208465_i_reload_read"/></StgValue>
 </operation>
 
 <operation id="13" st_id="1" stage="1" lat="1">
@@ -169,7 +169,7 @@ newFuncRoot:9 %store_ln36 = store i3 0, i3 %n
 
 <Node id="27" bw="0" op_0_bw="0">
 <![CDATA[
-newFuncRoot:10 %br_ln0 = br void %for.inc107
+newFuncRoot:10 %br_ln0 = br void %for.inc107.i
 
 ]]></Node>
 <StgValue><ssdm name="br_ln0"/></StgValue>
@@ -184,7 +184,7 @@ newFuncRoot:10 %br_ln0 = br void %for.inc107
 
 <Node id="29" bw="3" op_0_bw="3" op_1_bw="0">
 <![CDATA[
-for.inc107:0 %n_1 = load i3 %n
+for.inc107.i:0 %n_1 = load i3 %n
 
 ]]></Node>
 <StgValue><ssdm name="n_1"/></StgValue>
@@ -199,7 +199,7 @@ for.inc107:0 %n_1 = load i3 %n
 
 <Node id="30" bw="1" op_0_bw="3" op_1_bw="3">
 <![CDATA[
-for.inc107:1 %icmp_ln36 = icmp_eq  i3 %n_1, i3 4
+for.inc107.i:1 %icmp_ln36 = icmp_eq  i3 %n_1, i3 4
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln36"/></StgValue>
@@ -214,7 +214,7 @@ for.inc107:1 %icmp_ln36 = icmp_eq  i3 %n_1, i3 4
 
 <Node id="31" bw="3" op_0_bw="3" op_1_bw="3">
 <![CDATA[
-for.inc107:2 %add_ln36 = add i3 %n_1, i3 1
+for.inc107.i:2 %add_ln36 = add i3 %n_1, i3 1
 
 ]]></Node>
 <StgValue><ssdm name="add_ln36"/></StgValue>
@@ -229,7 +229,7 @@ for.inc107:2 %add_ln36 = add i3 %n_1, i3 1
 
 <Node id="32" bw="0" op_0_bw="1" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-for.inc107:3 %br_ln36 = br i1 %icmp_ln36, void %for.inc107.split, void %for.inc110.exitStub
+for.inc107.i:3 %br_ln36 = br i1 %icmp_ln36, void %for.inc107.split.i, void %for.inc110.i.exitStub
 
 ]]></Node>
 <StgValue><ssdm name="br_ln36"/></StgValue>
@@ -245,7 +245,7 @@ for.inc107:3 %br_ln36 = br i1 %icmp_ln36, void %for.inc107.split, void %for.inc1
 
 <Node id="34" bw="2" op_0_bw="3">
 <![CDATA[
-for.inc107.split:0 %trunc_ln36 = trunc i3 %n_1
+for.inc107.split.i:0 %trunc_ln36 = trunc i3 %n_1
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln36"/></StgValue>
@@ -261,7 +261,7 @@ for.inc107.split:0 %trunc_ln36 = trunc i3 %n_1
 
 <Node id="35" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc107.split:1 %specpipeline_ln37 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6
+for.inc107.split.i:1 %specpipeline_ln37 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln37"/></StgValue>
@@ -277,7 +277,7 @@ for.inc107.split:1 %specpipeline_ln37 = specpipeline void @_ssdm_op_SpecPipeline
 
 <Node id="36" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64">
 <![CDATA[
-for.inc107.split:2 %speclooptripcount_ln36 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4
+for.inc107.split.i:2 %speclooptripcount_ln36 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4
 
 ]]></Node>
 <StgValue><ssdm name="speclooptripcount_ln36"/></StgValue>
@@ -293,7 +293,7 @@ for.inc107.split:2 %speclooptripcount_ln36 = speclooptripcount void @_ssdm_op_Sp
 
 <Node id="37" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.inc107.split:3 %specloopname_ln36 = specloopname void @_ssdm_op_SpecLoopName, void @empty_18
+for.inc107.split.i:3 %specloopname_ln36 = specloopname void @_ssdm_op_SpecLoopName, void @empty_20
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln36"/></StgValue>
@@ -309,7 +309,7 @@ for.inc107.split:3 %specloopname_ln36 = specloopname void @_ssdm_op_SpecLoopName
 
 <Node id="38" bw="32" op_0_bw="32" op_1_bw="2" op_2_bw="32" op_3_bw="2" op_4_bw="32" op_5_bw="2" op_6_bw="32" op_7_bw="2" op_8_bw="32" op_9_bw="32" op_10_bw="2">
 <![CDATA[
-for.inc107.split:4 %mean_re = sparsemux i32 @_ssdm_op_SparseMux.ap_auto.4float.float.i2, i2 0, i32 %mux_case_0208465_reload_read, i2 1, i32 %mux_case_1209470_reload_read, i2 2, i32 %mux_case_2210477_reload_read, i2 3, i32 %mux_case_3211484_reload_read, i32 <undef>, i2 %trunc_ln36
+for.inc107.split.i:4 %mean_re = sparsemux i32 @_ssdm_op_SparseMux.ap_auto.4float.float.i2, i2 0, i32 %mux_case_0208465_i_reload_read, i2 1, i32 %mux_case_1209470_i_reload_read, i2 2, i32 %mux_case_2210477_i_reload_read, i2 3, i32 %mux_case_3211484_i_reload_read, i32 <undef>, i2 %trunc_ln36
 
 ]]></Node>
 <StgValue><ssdm name="mean_re"/></StgValue>
@@ -325,7 +325,7 @@ for.inc107.split:4 %mean_re = sparsemux i32 @_ssdm_op_SparseMux.ap_auto.4float.f
 
 <Node id="39" bw="32" op_0_bw="32" op_1_bw="2" op_2_bw="32" op_3_bw="2" op_4_bw="32" op_5_bw="2" op_6_bw="32" op_7_bw="2" op_8_bw="32" op_9_bw="32" op_10_bw="2">
 <![CDATA[
-for.inc107.split:5 %mean_im = sparsemux i32 @_ssdm_op_SparseMux.ap_auto.4float.float.i2, i2 0, i32 %mux_case_0212491_reload_read, i2 1, i32 %mux_case_1213496_reload_read, i2 2, i32 %mux_case_2214503_reload_read, i2 3, i32 %mux_case_3215510_reload_read, i32 <undef>, i2 %trunc_ln36
+for.inc107.split.i:5 %mean_im = sparsemux i32 @_ssdm_op_SparseMux.ap_auto.4float.float.i2, i2 0, i32 %mux_case_0212491_i_reload_read, i2 1, i32 %mux_case_1213496_i_reload_read, i2 2, i32 %mux_case_2214503_i_reload_read, i2 3, i32 %mux_case_3215510_i_reload_read, i32 <undef>, i2 %trunc_ln36
 
 ]]></Node>
 <StgValue><ssdm name="mean_im"/></StgValue>
@@ -341,7 +341,7 @@ for.inc107.split:5 %mean_im = sparsemux i32 @_ssdm_op_SparseMux.ap_auto.4float.f
 
 <Node id="40" bw="0" op_0_bw="2" op_1_bw="0" op_2_bw="2" op_3_bw="0" op_4_bw="2" op_5_bw="0" op_6_bw="2" op_7_bw="0">
 <![CDATA[
-for.inc107.split:6 %switch_ln38 = switch i2 %trunc_ln36, void %arrayidx106.148.case.3, i2 0, void %for.inc107.split.arrayidx106.148.exit_crit_edge, i2 1, void %for.inc107.split.arrayidx106.148.exit_crit_edge18, i2 2, void %arrayidx106.148.case.2
+for.inc107.split.i:6 %switch_ln38 = switch i2 %trunc_ln36, void %arrayidx106.148.case.3.i, i2 0, void %for.inc107.split.i.arrayidx106.148.exit.i_crit_edge, i2 1, void %for.inc107.split.i.arrayidx106.148.exit.i_crit_edge18, i2 2, void %arrayidx106.148.case.2.i
 
 ]]></Node>
 <StgValue><ssdm name="switch_ln38"/></StgValue>
@@ -358,7 +358,7 @@ for.inc107.split:6 %switch_ln38 = switch i2 %trunc_ln36, void %arrayidx106.148.c
 
 <Node id="42" bw="0" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-arrayidx106.148.case.2:0 %store_ln38 = store i32 %mean_im, i32 %mux_case_2182429_out
+arrayidx106.148.case.2.i:0 %store_ln38 = store i32 %mean_im, i32 %mux_case_2182429_i_out
 
 ]]></Node>
 <StgValue><ssdm name="store_ln38"/></StgValue>
@@ -375,7 +375,7 @@ arrayidx106.148.case.2:0 %store_ln38 = store i32 %mean_im, i32 %mux_case_2182429
 
 <Node id="43" bw="0" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-arrayidx106.148.case.2:1 %store_ln38 = store i32 %mean_re, i32 %mux_case_2178407_out
+arrayidx106.148.case.2.i:1 %store_ln38 = store i32 %mean_re, i32 %mux_case_2178407_i_out
 
 ]]></Node>
 <StgValue><ssdm name="store_ln38"/></StgValue>
@@ -392,7 +392,7 @@ arrayidx106.148.case.2:1 %store_ln38 = store i32 %mean_re, i32 %mux_case_2178407
 
 <Node id="44" bw="0" op_0_bw="0">
 <![CDATA[
-arrayidx106.148.case.2:2 %br_ln38 = br void %arrayidx106.148.exit
+arrayidx106.148.case.2.i:2 %br_ln38 = br void %arrayidx106.148.exit.i
 
 ]]></Node>
 <StgValue><ssdm name="br_ln38"/></StgValue>
@@ -409,7 +409,7 @@ arrayidx106.148.case.2:2 %br_ln38 = br void %arrayidx106.148.exit
 
 <Node id="46" bw="0" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.inc107.split.arrayidx106.148.exit_crit_edge18:0 %store_ln38 = store i32 %mean_im, i32 %mux_case_1181423_out
+for.inc107.split.i.arrayidx106.148.exit.i_crit_edge18:0 %store_ln38 = store i32 %mean_im, i32 %mux_case_1181423_i_out
 
 ]]></Node>
 <StgValue><ssdm name="store_ln38"/></StgValue>
@@ -426,7 +426,7 @@ for.inc107.split.arrayidx106.148.exit_crit_edge18:0 %store_ln38 = store i32 %mea
 
 <Node id="47" bw="0" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.inc107.split.arrayidx106.148.exit_crit_edge18:1 %store_ln38 = store i32 %mean_re, i32 %mux_case_1177401_out
+for.inc107.split.i.arrayidx106.148.exit.i_crit_edge18:1 %store_ln38 = store i32 %mean_re, i32 %mux_case_1177401_i_out
 
 ]]></Node>
 <StgValue><ssdm name="store_ln38"/></StgValue>
@@ -443,7 +443,7 @@ for.inc107.split.arrayidx106.148.exit_crit_edge18:1 %store_ln38 = store i32 %mea
 
 <Node id="48" bw="0" op_0_bw="0">
 <![CDATA[
-for.inc107.split.arrayidx106.148.exit_crit_edge18:2 %br_ln38 = br void %arrayidx106.148.exit
+for.inc107.split.i.arrayidx106.148.exit.i_crit_edge18:2 %br_ln38 = br void %arrayidx106.148.exit.i
 
 ]]></Node>
 <StgValue><ssdm name="br_ln38"/></StgValue>
@@ -460,7 +460,7 @@ for.inc107.split.arrayidx106.148.exit_crit_edge18:2 %br_ln38 = br void %arrayidx
 
 <Node id="50" bw="0" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.inc107.split.arrayidx106.148.exit_crit_edge:0 %store_ln38 = store i32 %mean_im, i32 %mux_case_0180419_out
+for.inc107.split.i.arrayidx106.148.exit.i_crit_edge:0 %store_ln38 = store i32 %mean_im, i32 %mux_case_0180419_i_out
 
 ]]></Node>
 <StgValue><ssdm name="store_ln38"/></StgValue>
@@ -477,7 +477,7 @@ for.inc107.split.arrayidx106.148.exit_crit_edge:0 %store_ln38 = store i32 %mean_
 
 <Node id="51" bw="0" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.inc107.split.arrayidx106.148.exit_crit_edge:1 %store_ln38 = store i32 %mean_re, i32 %mux_case_0176397_out
+for.inc107.split.i.arrayidx106.148.exit.i_crit_edge:1 %store_ln38 = store i32 %mean_re, i32 %mux_case_0176397_i_out
 
 ]]></Node>
 <StgValue><ssdm name="store_ln38"/></StgValue>
@@ -494,7 +494,7 @@ for.inc107.split.arrayidx106.148.exit_crit_edge:1 %store_ln38 = store i32 %mean_
 
 <Node id="52" bw="0" op_0_bw="0">
 <![CDATA[
-for.inc107.split.arrayidx106.148.exit_crit_edge:2 %br_ln38 = br void %arrayidx106.148.exit
+for.inc107.split.i.arrayidx106.148.exit.i_crit_edge:2 %br_ln38 = br void %arrayidx106.148.exit.i
 
 ]]></Node>
 <StgValue><ssdm name="br_ln38"/></StgValue>
@@ -511,7 +511,7 @@ for.inc107.split.arrayidx106.148.exit_crit_edge:2 %br_ln38 = br void %arrayidx10
 
 <Node id="54" bw="0" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-arrayidx106.148.case.3:0 %store_ln38 = store i32 %mean_im, i32 %mux_case_3183435_out
+arrayidx106.148.case.3.i:0 %store_ln38 = store i32 %mean_im, i32 %mux_case_3183435_i_out
 
 ]]></Node>
 <StgValue><ssdm name="store_ln38"/></StgValue>
@@ -528,7 +528,7 @@ arrayidx106.148.case.3:0 %store_ln38 = store i32 %mean_im, i32 %mux_case_3183435
 
 <Node id="55" bw="0" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-arrayidx106.148.case.3:1 %store_ln38 = store i32 %mean_re, i32 %mux_case_3179413_out
+arrayidx106.148.case.3.i:1 %store_ln38 = store i32 %mean_re, i32 %mux_case_3179413_i_out
 
 ]]></Node>
 <StgValue><ssdm name="store_ln38"/></StgValue>
@@ -545,7 +545,7 @@ arrayidx106.148.case.3:1 %store_ln38 = store i32 %mean_re, i32 %mux_case_3179413
 
 <Node id="56" bw="0" op_0_bw="0">
 <![CDATA[
-arrayidx106.148.case.3:2 %br_ln38 = br void %arrayidx106.148.exit
+arrayidx106.148.case.3.i:2 %br_ln38 = br void %arrayidx106.148.exit.i
 
 ]]></Node>
 <StgValue><ssdm name="br_ln38"/></StgValue>
@@ -561,7 +561,7 @@ arrayidx106.148.case.3:2 %br_ln38 = br void %arrayidx106.148.exit
 
 <Node id="58" bw="0" op_0_bw="3" op_1_bw="3" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-arrayidx106.148.exit:0 %store_ln36 = store i3 %add_ln36, i3 %n
+arrayidx106.148.exit.i:0 %store_ln36 = store i3 %add_ln36, i3 %n
 
 ]]></Node>
 <StgValue><ssdm name="store_ln36"/></StgValue>
@@ -577,7 +577,7 @@ arrayidx106.148.exit:0 %store_ln36 = store i3 %add_ln36, i3 %n
 
 <Node id="59" bw="0" op_0_bw="0">
 <![CDATA[
-arrayidx106.148.exit:1 %br_ln36 = br void %for.inc107
+arrayidx106.148.exit.i:1 %br_ln36 = br void %for.inc107.i
 
 ]]></Node>
 <StgValue><ssdm name="br_ln36"/></StgValue>
@@ -593,7 +593,7 @@ arrayidx106.148.exit:1 %br_ln36 = br void %for.inc107
 
 <Node id="61" bw="0">
 <![CDATA[
-for.inc110.exitStub:0 %ret_ln0 = ret
+for.inc110.i.exitStub:0 %ret_ln0 = ret
 
 ]]></Node>
 <StgValue><ssdm name="ret_ln0"/></StgValue>

@@ -52,7 +52,22 @@ if {${::AESL::PGuard_autoexp_gen}} {
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 236 \
+    id 244 \
+    name p_read \
+    type other \
+    dir I \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_p_read \
+    op interface \
+    ports { p_read { I 32 vector } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 245 \
     name vectorXStrm \
     type fifo \
     dir I \
@@ -67,7 +82,7 @@ eval "cg_default_interface_gen_dc { \
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 237 \
+    id 246 \
     name matrixCovarianceStrm \
     type fifo \
     dir O \
@@ -76,6 +91,21 @@ eval "cg_default_interface_gen_dc { \
     corename dc_matrixCovarianceStrm \
     op interface \
     ports { matrixCovarianceStrm_din { O 64 vector } matrixCovarianceStrm_num_data_valid { I 5 vector } matrixCovarianceStrm_fifo_cap { I 5 vector } matrixCovarianceStrm_full_n { I 1 bit } matrixCovarianceStrm_write { O 1 bit } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 247 \
+    name args_num_snapshots_c \
+    type fifo \
+    dir O \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_args_num_snapshots_c \
+    op interface \
+    ports { args_num_snapshots_c_din { O 32 vector } args_num_snapshots_c_num_data_valid { I 3 vector } args_num_snapshots_c_fifo_cap { I 3 vector } args_num_snapshots_c_full_n { I 1 bit } args_num_snapshots_c_write { O 1 bit } } \
 } "
 }
 

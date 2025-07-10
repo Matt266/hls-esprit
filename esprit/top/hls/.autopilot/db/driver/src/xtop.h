@@ -105,6 +105,12 @@ void XTop_Set_args_frequency(XTop *InstancePtr, u32 Data);
 u32 XTop_Get_args_frequency(XTop *InstancePtr);
 void XTop_Set_args_c(XTop *InstancePtr, u32 Data);
 u32 XTop_Get_args_c(XTop *InstancePtr);
+void XTop_Set_args_num_snapshots(XTop *InstancePtr, u32 Data);
+u32 XTop_Get_args_num_snapshots(XTop *InstancePtr);
+void XTop_Set_args_vec_iters(XTop *InstancePtr, u32 Data);
+u32 XTop_Get_args_vec_iters(XTop *InstancePtr);
+void XTop_Set_args_val_iters(XTop *InstancePtr, u32 Data);
+u32 XTop_Get_args_val_iters(XTop *InstancePtr);
 
 void XTop_InterruptGlobalEnable(XTop *InstancePtr);
 void XTop_InterruptGlobalDisable(XTop *InstancePtr);

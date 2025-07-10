@@ -1116,7 +1116,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fadd_32ns_32ns_32_2_full_dsp_1_U589</rtlName>
+              <rtlName>fadd_32ns_32ns_32_2_full_dsp_1_U613</rtlName>
               <control>auto</control>
               <opType>fadd</opType>
               <implIndex>fulldsp</implIndex>
@@ -3210,7 +3210,7 @@
         <count>2</count>
         <item_version>0</item_version>
         <item class_id="36" tracking_level="0" version="0">
-          <first>fadd_32ns_32ns_32_2_full_dsp_1_U589 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U613 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
           <second class_id="37" tracking_level="0" version="0">
             <count>3</count>
             <item_version>0</item_version>
@@ -4119,7 +4119,7 @@
         <count>2</count>
         <item_version>0</item_version>
         <item>
-          <first>fadd_32ns_32ns_32_2_full_dsp_1_U589</first>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U613</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -4137,7 +4137,7 @@
         <count>1</count>
         <item_version>0</item_version>
         <item class_id="40" tracking_level="0" version="0">
-          <first>fadd_32ns_32ns_32_2_full_dsp_1_U589 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U613 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>

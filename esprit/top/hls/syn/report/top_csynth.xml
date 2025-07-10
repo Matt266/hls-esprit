@@ -22,34 +22,29 @@
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>23024</Best-caseLatency>
+<Best-caseLatency>undef</Best-caseLatency>
 <Average-caseLatency>undef</Average-caseLatency>
-<Worst-caseLatency>24552</Worst-caseLatency>
-<Best-caseRealTimeLatency>0.921 ms</Best-caseRealTimeLatency>
+<Worst-caseLatency>undef</Worst-caseLatency>
+<Best-caseRealTimeLatency>undef</Best-caseRealTimeLatency>
 <Average-caseRealTimeLatency>undef</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>0.982 ms</Worst-caseRealTimeLatency>
-<DataflowPipelineThroughput>
-<range>
-<min>23024</min>
-<max>24527</max>
-</range>
-</DataflowPipelineThroughput>
-<Interval-min>23024</Interval-min>
-<Interval-max>24527</Interval-max>
+<Worst-caseRealTimeLatency>undef</Worst-caseRealTimeLatency>
+<DataflowPipelineThroughput>undef</DataflowPipelineThroughput>
+<Interval-min>undef</Interval-min>
+<Interval-max>undef</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>top.cpp:19</SourceLocation>
+<SourceLocation>top.cpp:22</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 
 <AreaEstimates>
 <Resources>
 <BRAM_18K>37</BRAM_18K>
-<DSP>560</DSP>
-<FF>73718</FF>
-<LUT>91900</LUT>
+<DSP>599</DSP>
+<FF>76747</FF>
+<LUT>94734</LUT>
 <URAM>0</URAM>
 </Resources>
 <AvailableResources>
@@ -90,7 +85,7 @@
 <Type>pointer</Type>
 <IOProtocol>s_axi</IOProtocol>
 <Dir>in</Dir>
-<Bits>6</Bits>
+<Bits>7</Bits>
 <Attribute>unknown</Attribute>
 <CType>int</CType>
 <HasCtrl>1</HasCtrl>
@@ -167,7 +162,7 @@
 <Type>pointer</Type>
 <IOProtocol>s_axi</IOProtocol>
 <Dir>in</Dir>
-<Bits>6</Bits>
+<Bits>7</Bits>
 <Attribute>unknown</Attribute>
 <CType>int</CType>
 <HasCtrl>1</HasCtrl>

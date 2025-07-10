@@ -249,8 +249,8 @@ static AESL_RUNTIME_BC __xlx_vectorDoAsStrm_V_size_Reader("../tv/stream_size/str
 unsigned int ap_apatb_NumberSourcesStrm_cap_bc;
 static AESL_RUNTIME_BC __xlx_NumberSourcesStrm_V_size_Reader("../tv/stream_size/stream_size_out_NumberSourcesStrm.dat");
 using hls::sim::Byte;
-extern "C" void top(volatile void *, volatile void *, volatile void *, long long*, float*, int*);
-extern "C" void apatb_top_hw(volatile void * __xlx_apatb_param_args_Delta, volatile void * __xlx_apatb_param_args_frequency, volatile void * __xlx_apatb_param_args_c, volatile void * __xlx_apatb_param_vectorXStrm, volatile void * __xlx_apatb_param_vectorDoAsStrm, volatile void * __xlx_apatb_param_NumberSourcesStrm) {
+extern "C" void top(volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, long long*, float*, int*);
+extern "C" void apatb_top_hw(volatile void * __xlx_apatb_param_args_Delta, volatile void * __xlx_apatb_param_args_frequency, volatile void * __xlx_apatb_param_args_c, volatile void * __xlx_apatb_param_args_num_snapshots, volatile void * __xlx_apatb_param_args_vec_iters, volatile void * __xlx_apatb_param_args_val_iters, volatile void * __xlx_apatb_param_vectorXStrm, volatile void * __xlx_apatb_param_vectorDoAsStrm, volatile void * __xlx_apatb_param_NumberSourcesStrm) {
 using hls::sim::createStream;
 auto* svectorXStrm = createStream((hls::stream<long long>*)__xlx_apatb_param_vectorXStrm);
   //Create input buffer for vectorDoAsStrm
@@ -262,7 +262,7 @@ auto* svectorDoAsStrm = createStream((hls::stream<float>*)__xlx_apatb_param_vect
   int* __xlx_NumberSourcesStrm_input_buffer= new int[ap_apatb_NumberSourcesStrm_cap_bc];
 auto* sNumberSourcesStrm = createStream((hls::stream<int>*)__xlx_apatb_param_NumberSourcesStrm);
   // DUT call
-  top(__xlx_apatb_param_args_Delta, __xlx_apatb_param_args_frequency, __xlx_apatb_param_args_c, svectorXStrm->data<long long>(), svectorDoAsStrm->data<float>(), sNumberSourcesStrm->data<int>());
+  top(__xlx_apatb_param_args_Delta, __xlx_apatb_param_args_frequency, __xlx_apatb_param_args_c, __xlx_apatb_param_args_num_snapshots, __xlx_apatb_param_args_vec_iters, __xlx_apatb_param_args_val_iters, svectorXStrm->data<long long>(), svectorDoAsStrm->data<float>(), sNumberSourcesStrm->data<int>());
 svectorXStrm->transfer((hls::stream<long long>*)__xlx_apatb_param_vectorXStrm);
 svectorDoAsStrm->transfer((hls::stream<float>*)__xlx_apatb_param_vectorDoAsStrm);
 sNumberSourcesStrm->transfer((hls::stream<int>*)__xlx_apatb_param_NumberSourcesStrm);

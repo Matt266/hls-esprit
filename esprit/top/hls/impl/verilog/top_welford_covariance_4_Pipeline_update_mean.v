@@ -13,30 +13,30 @@ module top_welford_covariance_4_Pipeline_update_mean (
         ap_done,
         ap_idle,
         ap_ready,
-        mux_case_0208465_reload,
-        mux_case_1209470_reload,
-        mux_case_2210477_reload,
-        mux_case_3211484_reload,
-        mux_case_0212491_reload,
-        mux_case_1213496_reload,
-        mux_case_2214503_reload,
-        mux_case_3215510_reload,
-        mux_case_3183435_out,
-        mux_case_3183435_out_ap_vld,
-        mux_case_2182429_out,
-        mux_case_2182429_out_ap_vld,
-        mux_case_1181423_out,
-        mux_case_1181423_out_ap_vld,
-        mux_case_0180419_out,
-        mux_case_0180419_out_ap_vld,
-        mux_case_3179413_out,
-        mux_case_3179413_out_ap_vld,
-        mux_case_2178407_out,
-        mux_case_2178407_out_ap_vld,
-        mux_case_1177401_out,
-        mux_case_1177401_out_ap_vld,
-        mux_case_0176397_out,
-        mux_case_0176397_out_ap_vld
+        mux_case_0208465_i_reload,
+        mux_case_1209470_i_reload,
+        mux_case_2210477_i_reload,
+        mux_case_3211484_i_reload,
+        mux_case_0212491_i_reload,
+        mux_case_1213496_i_reload,
+        mux_case_2214503_i_reload,
+        mux_case_3215510_i_reload,
+        mux_case_3183435_i_out,
+        mux_case_3183435_i_out_ap_vld,
+        mux_case_2182429_i_out,
+        mux_case_2182429_i_out_ap_vld,
+        mux_case_1181423_i_out,
+        mux_case_1181423_i_out_ap_vld,
+        mux_case_0180419_i_out,
+        mux_case_0180419_i_out_ap_vld,
+        mux_case_3179413_i_out,
+        mux_case_3179413_i_out_ap_vld,
+        mux_case_2178407_i_out,
+        mux_case_2178407_i_out_ap_vld,
+        mux_case_1177401_i_out,
+        mux_case_1177401_i_out_ap_vld,
+        mux_case_0176397_i_out,
+        mux_case_0176397_i_out_ap_vld
 );
 
 parameter    ap_ST_fsm_state1 = 1'd1;
@@ -47,40 +47,40 @@ input   ap_start;
 output   ap_done;
 output   ap_idle;
 output   ap_ready;
-input  [31:0] mux_case_0208465_reload;
-input  [31:0] mux_case_1209470_reload;
-input  [31:0] mux_case_2210477_reload;
-input  [31:0] mux_case_3211484_reload;
-input  [31:0] mux_case_0212491_reload;
-input  [31:0] mux_case_1213496_reload;
-input  [31:0] mux_case_2214503_reload;
-input  [31:0] mux_case_3215510_reload;
-output  [31:0] mux_case_3183435_out;
-output   mux_case_3183435_out_ap_vld;
-output  [31:0] mux_case_2182429_out;
-output   mux_case_2182429_out_ap_vld;
-output  [31:0] mux_case_1181423_out;
-output   mux_case_1181423_out_ap_vld;
-output  [31:0] mux_case_0180419_out;
-output   mux_case_0180419_out_ap_vld;
-output  [31:0] mux_case_3179413_out;
-output   mux_case_3179413_out_ap_vld;
-output  [31:0] mux_case_2178407_out;
-output   mux_case_2178407_out_ap_vld;
-output  [31:0] mux_case_1177401_out;
-output   mux_case_1177401_out_ap_vld;
-output  [31:0] mux_case_0176397_out;
-output   mux_case_0176397_out_ap_vld;
+input  [31:0] mux_case_0208465_i_reload;
+input  [31:0] mux_case_1209470_i_reload;
+input  [31:0] mux_case_2210477_i_reload;
+input  [31:0] mux_case_3211484_i_reload;
+input  [31:0] mux_case_0212491_i_reload;
+input  [31:0] mux_case_1213496_i_reload;
+input  [31:0] mux_case_2214503_i_reload;
+input  [31:0] mux_case_3215510_i_reload;
+output  [31:0] mux_case_3183435_i_out;
+output   mux_case_3183435_i_out_ap_vld;
+output  [31:0] mux_case_2182429_i_out;
+output   mux_case_2182429_i_out_ap_vld;
+output  [31:0] mux_case_1181423_i_out;
+output   mux_case_1181423_i_out_ap_vld;
+output  [31:0] mux_case_0180419_i_out;
+output   mux_case_0180419_i_out_ap_vld;
+output  [31:0] mux_case_3179413_i_out;
+output   mux_case_3179413_i_out_ap_vld;
+output  [31:0] mux_case_2178407_i_out;
+output   mux_case_2178407_i_out_ap_vld;
+output  [31:0] mux_case_1177401_i_out;
+output   mux_case_1177401_i_out_ap_vld;
+output  [31:0] mux_case_0176397_i_out;
+output   mux_case_0176397_i_out_ap_vld;
 
 reg ap_idle;
-reg mux_case_3183435_out_ap_vld;
-reg mux_case_2182429_out_ap_vld;
-reg mux_case_1181423_out_ap_vld;
-reg mux_case_0180419_out_ap_vld;
-reg mux_case_3179413_out_ap_vld;
-reg mux_case_2178407_out_ap_vld;
-reg mux_case_1177401_out_ap_vld;
-reg mux_case_0176397_out_ap_vld;
+reg mux_case_3183435_i_out_ap_vld;
+reg mux_case_2182429_i_out_ap_vld;
+reg mux_case_1181423_i_out_ap_vld;
+reg mux_case_0180419_i_out_ap_vld;
+reg mux_case_3179413_i_out_ap_vld;
+reg mux_case_2178407_i_out_ap_vld;
+reg mux_case_1177401_i_out_ap_vld;
+reg mux_case_0176397_i_out_ap_vld;
 
 (* fsm_encoding = "none" *) reg   [0:0] ap_CS_fsm;
 wire    ap_CS_fsm_state1;
@@ -137,11 +137,11 @@ end
     .def_WIDTH( 32 ),
     .sel_WIDTH( 2 ),
     .dout_WIDTH( 32 ))
-sparsemux_9_2_32_1_1_U159(
-    .din0(mux_case_0208465_reload),
-    .din1(mux_case_1209470_reload),
-    .din2(mux_case_2210477_reload),
-    .din3(mux_case_3211484_reload),
+sparsemux_9_2_32_1_1_U166(
+    .din0(mux_case_0208465_i_reload),
+    .din1(mux_case_1209470_i_reload),
+    .din2(mux_case_2210477_i_reload),
+    .din3(mux_case_3211484_i_reload),
     .def(mean_re_fu_146_p9),
     .sel(trunc_ln36_fu_142_p1),
     .dout(mean_re_fu_146_p11)
@@ -161,11 +161,11 @@ sparsemux_9_2_32_1_1_U159(
     .def_WIDTH( 32 ),
     .sel_WIDTH( 2 ),
     .dout_WIDTH( 32 ))
-sparsemux_9_2_32_1_1_U160(
-    .din0(mux_case_0212491_reload),
-    .din1(mux_case_1213496_reload),
-    .din2(mux_case_2214503_reload),
-    .din3(mux_case_3215510_reload),
+sparsemux_9_2_32_1_1_U167(
+    .din0(mux_case_0212491_i_reload),
+    .din1(mux_case_1213496_i_reload),
+    .din2(mux_case_2214503_i_reload),
+    .din3(mux_case_3215510_i_reload),
     .def(mean_im_fu_170_p9),
     .sel(trunc_ln36_fu_142_p1),
     .dout(mean_im_fu_170_p11)
@@ -266,65 +266,65 @@ end
 
 always @ (*) begin
     if (((trunc_ln36_fu_142_p1 == 2'd0) & (icmp_ln36_fu_130_p2 == 1'd0) & (1'b0 == ap_block_state1_pp0_stage0_iter0) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_0176397_out_ap_vld = 1'b1;
+        mux_case_0176397_i_out_ap_vld = 1'b1;
     end else begin
-        mux_case_0176397_out_ap_vld = 1'b0;
+        mux_case_0176397_i_out_ap_vld = 1'b0;
     end
 end
 
 always @ (*) begin
     if (((trunc_ln36_fu_142_p1 == 2'd0) & (icmp_ln36_fu_130_p2 == 1'd0) & (1'b0 == ap_block_state1_pp0_stage0_iter0) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_0180419_out_ap_vld = 1'b1;
+        mux_case_0180419_i_out_ap_vld = 1'b1;
     end else begin
-        mux_case_0180419_out_ap_vld = 1'b0;
+        mux_case_0180419_i_out_ap_vld = 1'b0;
     end
 end
 
 always @ (*) begin
     if (((trunc_ln36_fu_142_p1 == 2'd1) & (icmp_ln36_fu_130_p2 == 1'd0) & (1'b0 == ap_block_state1_pp0_stage0_iter0) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_1177401_out_ap_vld = 1'b1;
+        mux_case_1177401_i_out_ap_vld = 1'b1;
     end else begin
-        mux_case_1177401_out_ap_vld = 1'b0;
+        mux_case_1177401_i_out_ap_vld = 1'b0;
     end
 end
 
 always @ (*) begin
     if (((trunc_ln36_fu_142_p1 == 2'd1) & (icmp_ln36_fu_130_p2 == 1'd0) & (1'b0 == ap_block_state1_pp0_stage0_iter0) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_1181423_out_ap_vld = 1'b1;
+        mux_case_1181423_i_out_ap_vld = 1'b1;
     end else begin
-        mux_case_1181423_out_ap_vld = 1'b0;
+        mux_case_1181423_i_out_ap_vld = 1'b0;
     end
 end
 
 always @ (*) begin
     if (((trunc_ln36_fu_142_p1 == 2'd2) & (icmp_ln36_fu_130_p2 == 1'd0) & (1'b0 == ap_block_state1_pp0_stage0_iter0) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_2178407_out_ap_vld = 1'b1;
+        mux_case_2178407_i_out_ap_vld = 1'b1;
     end else begin
-        mux_case_2178407_out_ap_vld = 1'b0;
+        mux_case_2178407_i_out_ap_vld = 1'b0;
     end
 end
 
 always @ (*) begin
     if (((trunc_ln36_fu_142_p1 == 2'd2) & (icmp_ln36_fu_130_p2 == 1'd0) & (1'b0 == ap_block_state1_pp0_stage0_iter0) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_2182429_out_ap_vld = 1'b1;
+        mux_case_2182429_i_out_ap_vld = 1'b1;
     end else begin
-        mux_case_2182429_out_ap_vld = 1'b0;
+        mux_case_2182429_i_out_ap_vld = 1'b0;
     end
 end
 
 always @ (*) begin
     if (((trunc_ln36_fu_142_p1 == 2'd3) & (icmp_ln36_fu_130_p2 == 1'd0) & (1'b0 == ap_block_state1_pp0_stage0_iter0) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_3179413_out_ap_vld = 1'b1;
+        mux_case_3179413_i_out_ap_vld = 1'b1;
     end else begin
-        mux_case_3179413_out_ap_vld = 1'b0;
+        mux_case_3179413_i_out_ap_vld = 1'b0;
     end
 end
 
 always @ (*) begin
     if (((trunc_ln36_fu_142_p1 == 2'd3) & (icmp_ln36_fu_130_p2 == 1'd0) & (1'b0 == ap_block_state1_pp0_stage0_iter0) & (1'b1 == ap_CS_fsm_state1))) begin
-        mux_case_3183435_out_ap_vld = 1'b1;
+        mux_case_3183435_i_out_ap_vld = 1'b1;
     end else begin
-        mux_case_3183435_out_ap_vld = 1'b0;
+        mux_case_3183435_i_out_ap_vld = 1'b0;
     end
 end
 
@@ -359,21 +359,21 @@ assign mean_im_fu_170_p9 = 'bx;
 
 assign mean_re_fu_146_p9 = 'bx;
 
-assign mux_case_0176397_out = mean_re_fu_146_p11;
+assign mux_case_0176397_i_out = mean_re_fu_146_p11;
 
-assign mux_case_0180419_out = mean_im_fu_170_p11;
+assign mux_case_0180419_i_out = mean_im_fu_170_p11;
 
-assign mux_case_1177401_out = mean_re_fu_146_p11;
+assign mux_case_1177401_i_out = mean_re_fu_146_p11;
 
-assign mux_case_1181423_out = mean_im_fu_170_p11;
+assign mux_case_1181423_i_out = mean_im_fu_170_p11;
 
-assign mux_case_2178407_out = mean_re_fu_146_p11;
+assign mux_case_2178407_i_out = mean_re_fu_146_p11;
 
-assign mux_case_2182429_out = mean_im_fu_170_p11;
+assign mux_case_2182429_i_out = mean_im_fu_170_p11;
 
-assign mux_case_3179413_out = mean_re_fu_146_p11;
+assign mux_case_3179413_i_out = mean_re_fu_146_p11;
 
-assign mux_case_3183435_out = mean_im_fu_170_p11;
+assign mux_case_3183435_i_out = mean_im_fu_170_p11;
 
 assign trunc_ln36_fu_142_p1 = ap_sig_allocacmp_n_1[1:0];
 

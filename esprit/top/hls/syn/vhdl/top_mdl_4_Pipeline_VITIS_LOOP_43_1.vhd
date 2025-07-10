@@ -77,12 +77,12 @@ attribute shreg_extract : string;
     signal eigvals_ce0_local : STD_LOGIC;
     signal eigval_fu_109_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal trunc_ln45_fu_105_p1 : STD_LOGIC_VECTOR (31 downto 0);
-    signal tmp_s_fu_114_p4 : STD_LOGIC_VECTOR (7 downto 0);
+    signal tmp_fu_114_p4 : STD_LOGIC_VECTOR (7 downto 0);
     signal trunc_ln46_fu_124_p1 : STD_LOGIC_VECTOR (22 downto 0);
     signal icmp_ln46_1_fu_134_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal icmp_ln46_fu_128_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal or_ln46_fu_140_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal tmp_78_fu_71_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal tmp_s_fu_71_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal and_ln46_fu_146_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal ap_block_pp0_stage0_00001 : BOOLEAN;
     signal ap_done_reg : STD_LOGIC := '0';
@@ -129,7 +129,7 @@ attribute shreg_extract : string;
 
 
 begin
-    fcmp_32ns_32ns_1_1_no_dsp_1_U486 : component top_fcmp_32ns_32ns_1_1_no_dsp_1
+    fcmp_32ns_32ns_1_1_no_dsp_1_U497 : component top_fcmp_32ns_32ns_1_1_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -140,7 +140,7 @@ begin
         din0 => eigval_fu_109_p1,
         din1 => ap_const_lv32_358637BD,
         opcode => ap_const_lv5_2,
-        dout => tmp_78_fu_71_p2);
+        dout => tmp_s_fu_71_p2);
 
     flow_control_loop_pipe_sequential_init_U : component top_flow_control_loop_pipe_sequential_init
     port map (
@@ -236,7 +236,7 @@ begin
         end case;
     end process;
     add_ln43_fu_90_p2 <= std_logic_vector(unsigned(ap_sig_allocacmp_i_7) + unsigned(ap_const_lv3_1));
-    and_ln46_fu_146_p2 <= (tmp_78_fu_71_p2 and or_ln46_fu_140_p2);
+    and_ln46_fu_146_p2 <= (tmp_s_fu_71_p2 and or_ln46_fu_140_p2);
     ap_CS_fsm_pp0_stage0 <= ap_CS_fsm(0);
         ap_block_pp0_stage0 <= not((ap_const_boolean_1 = ap_const_boolean_1));
 
@@ -355,12 +355,12 @@ begin
 
     icmp_ln43_fu_84_p2 <= "1" when (ap_sig_allocacmp_i_7 = ap_const_lv3_4) else "0";
     icmp_ln46_1_fu_134_p2 <= "1" when (trunc_ln46_fu_124_p1 = ap_const_lv23_0) else "0";
-    icmp_ln46_fu_128_p2 <= "0" when (tmp_s_fu_114_p4 = ap_const_lv8_FF) else "1";
+    icmp_ln46_fu_128_p2 <= "0" when (tmp_fu_114_p4 = ap_const_lv8_FF) else "1";
     or_ln46_fu_140_p2 <= (icmp_ln46_fu_128_p2 or icmp_ln46_1_fu_134_p2);
     select_ln46_fu_152_p3 <= 
         eigval_fu_109_p1 when (and_ln46_fu_146_p2(0) = '1') else 
         ap_const_lv32_358637BD;
-    tmp_s_fu_114_p4 <= vectorCovarianceEigvalsStrm_dout(30 downto 23);
+    tmp_fu_114_p4 <= vectorCovarianceEigvalsStrm_dout(30 downto 23);
     trunc_ln45_fu_105_p1 <= vectorCovarianceEigvalsStrm_dout(32 - 1 downto 0);
     trunc_ln46_fu_124_p1 <= vectorCovarianceEigvalsStrm_dout(23 - 1 downto 0);
 

@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'welford_covariance_4_Pipeline_update_variance_row_update_variance_col'" level="0">
-<item name = "Date">Thu Jul 10 09:53:22 2025
+<item name = "Date">Thu Jul 10 10:29:39 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -62,21 +62,14 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="fadd_32ns_32ns_32_2_full_dsp_1_U76">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
-<column name="fadd_32ns_32ns_32_2_full_dsp_1_U77">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
-<column name="fadd_32ns_32ns_32_2_full_dsp_1_U78">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U79">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U80">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U81">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U82">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fsub_32ns_32ns_32_2_full_dsp_1_U75">fsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
-<column name="sparsemux_9_2_32_1_1_U83">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
-<column name="sparsemux_9_2_32_1_1_U84">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
-<column name="sparsemux_9_2_32_1_1_U85">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
-<column name="sparsemux_9_2_32_1_1_U86">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
-<column name="sparsemux_9_2_32_1_1_U87">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
-<column name="sparsemux_9_2_32_1_1_U88">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
-<column name="sparsemux_9_2_32_1_1_U89">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="fadd_32ns_32ns_32_2_full_dsp_1_U83">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="fadd_32ns_32ns_32_2_full_dsp_1_U84">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="fadd_32ns_32ns_32_2_full_dsp_1_U85">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="fmul_32ns_32ns_32_2_max_dsp_1_U86">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fmul_32ns_32ns_32_2_max_dsp_1_U87">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fmul_32ns_32ns_32_2_max_dsp_1_U88">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fmul_32ns_32ns_32_2_max_dsp_1_U89">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fsub_32ns_32ns_32_2_full_dsp_1_U82">fsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
 <column name="sparsemux_9_2_32_1_1_U90">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
 <column name="sparsemux_9_2_32_1_1_U91">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
 <column name="sparsemux_9_2_32_1_1_U92">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
@@ -88,6 +81,13 @@
 <column name="sparsemux_9_2_32_1_1_U98">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
 <column name="sparsemux_9_2_32_1_1_U99">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
 <column name="sparsemux_9_2_32_1_1_U100">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U101">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U102">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U103">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U104">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U105">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U106">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U107">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -196,48 +196,48 @@
 <column name="ap_done">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
 <column name="ap_idle">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
 <column name="ap_ready">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2013_p_din0">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2013_p_din1">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2013_p_opcode">out, 2, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2013_p_dout0">in, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2013_p_ce">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2017_p_din0">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2017_p_din1">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2017_p_opcode">out, 2, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2017_p_dout0">in, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2017_p_ce">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2021_p_din0">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2021_p_din1">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2021_p_opcode">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2021_p_dout0">in, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2021_p_ce">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2025_p_din0">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2025_p_din1">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2025_p_opcode">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2025_p_dout0">in, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_2025_p_ce">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1987_p_din0">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1987_p_din1">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1987_p_opcode">out, 2, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1987_p_dout0">in, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1987_p_ce">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1991_p_din0">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1991_p_din1">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1991_p_opcode">out, 2, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1991_p_dout0">in, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1991_p_ce">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1995_p_din0">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1995_p_din1">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1995_p_opcode">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1995_p_dout0">in, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1995_p_ce">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1999_p_din0">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1999_p_din1">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1999_p_opcode">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1999_p_dout0">in, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1999_p_ce">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
 <column name="R_re_i">in, 32, ap_ovld, R_re, pointer</column>
 <column name="R_re_o">out, 32, ap_ovld, R_re, pointer</column>
 <column name="R_re_o_ap_vld">out, 1, ap_ovld, R_re, pointer</column>
 <column name="R_im_i">in, 32, ap_ovld, R_im, pointer</column>
 <column name="R_im_o">out, 32, ap_ovld, R_im, pointer</column>
 <column name="R_im_o_ap_vld">out, 1, ap_ovld, R_im, pointer</column>
-<column name="mux_case_0352_reload">in, 32, ap_none, mux_case_0352_reload, scalar</column>
-<column name="mux_case_1356_reload">in, 32, ap_none, mux_case_1356_reload, scalar</column>
-<column name="mux_case_2362_reload">in, 32, ap_none, mux_case_2362_reload, scalar</column>
-<column name="mux_case_3368_reload">in, 32, ap_none, mux_case_3368_reload, scalar</column>
-<column name="mux_case_0172374_reload">in, 32, ap_none, mux_case_0172374_reload, scalar</column>
-<column name="mux_case_1173378_reload">in, 32, ap_none, mux_case_1173378_reload, scalar</column>
-<column name="mux_case_2174384_reload">in, 32, ap_none, mux_case_2174384_reload, scalar</column>
-<column name="mux_case_3175390_reload">in, 32, ap_none, mux_case_3175390_reload, scalar</column>
-<column name="mux_case_0176396">in, 32, ap_none, mux_case_0176396, scalar</column>
-<column name="mux_case_1177400">in, 32, ap_none, mux_case_1177400, scalar</column>
-<column name="mux_case_2178406">in, 32, ap_none, mux_case_2178406, scalar</column>
-<column name="mux_case_3179412">in, 32, ap_none, mux_case_3179412, scalar</column>
-<column name="mux_case_0180418">in, 32, ap_none, mux_case_0180418, scalar</column>
-<column name="mux_case_1181422">in, 32, ap_none, mux_case_1181422, scalar</column>
-<column name="mux_case_2182428">in, 32, ap_none, mux_case_2182428, scalar</column>
-<column name="mux_case_3183434">in, 32, ap_none, mux_case_3183434, scalar</column>
+<column name="mux_case_0352_i_reload">in, 32, ap_none, mux_case_0352_i_reload, scalar</column>
+<column name="mux_case_1356_i_reload">in, 32, ap_none, mux_case_1356_i_reload, scalar</column>
+<column name="mux_case_2362_i_reload">in, 32, ap_none, mux_case_2362_i_reload, scalar</column>
+<column name="mux_case_3368_i_reload">in, 32, ap_none, mux_case_3368_i_reload, scalar</column>
+<column name="mux_case_0172374_i_reload">in, 32, ap_none, mux_case_0172374_i_reload, scalar</column>
+<column name="mux_case_1173378_i_reload">in, 32, ap_none, mux_case_1173378_i_reload, scalar</column>
+<column name="mux_case_2174384_i_reload">in, 32, ap_none, mux_case_2174384_i_reload, scalar</column>
+<column name="mux_case_3175390_i_reload">in, 32, ap_none, mux_case_3175390_i_reload, scalar</column>
+<column name="mux_case_0176396_i">in, 32, ap_none, mux_case_0176396_i, scalar</column>
+<column name="mux_case_1177400_i">in, 32, ap_none, mux_case_1177400_i, scalar</column>
+<column name="mux_case_2178406_i">in, 32, ap_none, mux_case_2178406_i, scalar</column>
+<column name="mux_case_3179412_i">in, 32, ap_none, mux_case_3179412_i, scalar</column>
+<column name="mux_case_0180418_i">in, 32, ap_none, mux_case_0180418_i, scalar</column>
+<column name="mux_case_1181422_i">in, 32, ap_none, mux_case_1181422_i, scalar</column>
+<column name="mux_case_2182428_i">in, 32, ap_none, mux_case_2182428_i, scalar</column>
+<column name="mux_case_3183434_i">in, 32, ap_none, mux_case_3183434_i, scalar</column>
 <column name="R_im_15_i">in, 32, ap_ovld, R_im_15, pointer</column>
 <column name="R_im_15_o">out, 32, ap_ovld, R_im_15, pointer</column>
 <column name="R_im_15_o_ap_vld">out, 1, ap_ovld, R_im_15, pointer</column>
@@ -328,14 +328,14 @@
 <column name="R_re_1_i">in, 32, ap_ovld, R_re_1, pointer</column>
 <column name="R_re_1_o">out, 32, ap_ovld, R_re_1, pointer</column>
 <column name="R_re_1_o_ap_vld">out, 1, ap_ovld, R_re_1, pointer</column>
-<column name="mux_case_0208465_reload">in, 32, ap_none, mux_case_0208465_reload, scalar</column>
-<column name="mux_case_1209470_reload">in, 32, ap_none, mux_case_1209470_reload, scalar</column>
-<column name="mux_case_2210477_reload">in, 32, ap_none, mux_case_2210477_reload, scalar</column>
-<column name="mux_case_3211484_reload">in, 32, ap_none, mux_case_3211484_reload, scalar</column>
-<column name="mux_case_0212491_reload">in, 32, ap_none, mux_case_0212491_reload, scalar</column>
-<column name="mux_case_1213496_reload">in, 32, ap_none, mux_case_1213496_reload, scalar</column>
-<column name="mux_case_2214503_reload">in, 32, ap_none, mux_case_2214503_reload, scalar</column>
-<column name="mux_case_3215510_reload">in, 32, ap_none, mux_case_3215510_reload, scalar</column>
+<column name="mux_case_0208465_i_reload">in, 32, ap_none, mux_case_0208465_i_reload, scalar</column>
+<column name="mux_case_1209470_i_reload">in, 32, ap_none, mux_case_1209470_i_reload, scalar</column>
+<column name="mux_case_2210477_i_reload">in, 32, ap_none, mux_case_2210477_i_reload, scalar</column>
+<column name="mux_case_3211484_i_reload">in, 32, ap_none, mux_case_3211484_i_reload, scalar</column>
+<column name="mux_case_0212491_i_reload">in, 32, ap_none, mux_case_0212491_i_reload, scalar</column>
+<column name="mux_case_1213496_i_reload">in, 32, ap_none, mux_case_1213496_i_reload, scalar</column>
+<column name="mux_case_2214503_i_reload">in, 32, ap_none, mux_case_2214503_i_reload, scalar</column>
+<column name="mux_case_3215510_i_reload">in, 32, ap_none, mux_case_3215510_i_reload, scalar</column>
 </table>
 </item>
 </section>

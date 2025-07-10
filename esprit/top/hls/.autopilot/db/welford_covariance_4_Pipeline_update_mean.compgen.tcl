@@ -10,120 +10,15 @@ if {${::AESL::PGuard_autoexp_gen}} {
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 161 \
-    name mux_case_0208465_reload \
-    type other \
-    dir I \
-    reset_level 1 \
-    sync_rst true \
-    corename dc_mux_case_0208465_reload \
-    op interface \
-    ports { mux_case_0208465_reload { I 32 vector } } \
-} "
-}
-
-# Direct connection:
-if {${::AESL::PGuard_autoexp_gen}} {
-eval "cg_default_interface_gen_dc { \
-    id 162 \
-    name mux_case_1209470_reload \
-    type other \
-    dir I \
-    reset_level 1 \
-    sync_rst true \
-    corename dc_mux_case_1209470_reload \
-    op interface \
-    ports { mux_case_1209470_reload { I 32 vector } } \
-} "
-}
-
-# Direct connection:
-if {${::AESL::PGuard_autoexp_gen}} {
-eval "cg_default_interface_gen_dc { \
-    id 163 \
-    name mux_case_2210477_reload \
-    type other \
-    dir I \
-    reset_level 1 \
-    sync_rst true \
-    corename dc_mux_case_2210477_reload \
-    op interface \
-    ports { mux_case_2210477_reload { I 32 vector } } \
-} "
-}
-
-# Direct connection:
-if {${::AESL::PGuard_autoexp_gen}} {
-eval "cg_default_interface_gen_dc { \
-    id 164 \
-    name mux_case_3211484_reload \
-    type other \
-    dir I \
-    reset_level 1 \
-    sync_rst true \
-    corename dc_mux_case_3211484_reload \
-    op interface \
-    ports { mux_case_3211484_reload { I 32 vector } } \
-} "
-}
-
-# Direct connection:
-if {${::AESL::PGuard_autoexp_gen}} {
-eval "cg_default_interface_gen_dc { \
-    id 165 \
-    name mux_case_0212491_reload \
-    type other \
-    dir I \
-    reset_level 1 \
-    sync_rst true \
-    corename dc_mux_case_0212491_reload \
-    op interface \
-    ports { mux_case_0212491_reload { I 32 vector } } \
-} "
-}
-
-# Direct connection:
-if {${::AESL::PGuard_autoexp_gen}} {
-eval "cg_default_interface_gen_dc { \
-    id 166 \
-    name mux_case_1213496_reload \
-    type other \
-    dir I \
-    reset_level 1 \
-    sync_rst true \
-    corename dc_mux_case_1213496_reload \
-    op interface \
-    ports { mux_case_1213496_reload { I 32 vector } } \
-} "
-}
-
-# Direct connection:
-if {${::AESL::PGuard_autoexp_gen}} {
-eval "cg_default_interface_gen_dc { \
-    id 167 \
-    name mux_case_2214503_reload \
-    type other \
-    dir I \
-    reset_level 1 \
-    sync_rst true \
-    corename dc_mux_case_2214503_reload \
-    op interface \
-    ports { mux_case_2214503_reload { I 32 vector } } \
-} "
-}
-
-# Direct connection:
-if {${::AESL::PGuard_autoexp_gen}} {
-eval "cg_default_interface_gen_dc { \
     id 168 \
-    name mux_case_3215510_reload \
+    name mux_case_0208465_i_reload \
     type other \
     dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_mux_case_3215510_reload \
+    corename dc_mux_case_0208465_i_reload \
     op interface \
-    ports { mux_case_3215510_reload { I 32 vector } } \
+    ports { mux_case_0208465_i_reload { I 32 vector } } \
 } "
 }
 
@@ -131,14 +26,14 @@ eval "cg_default_interface_gen_dc { \
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
     id 169 \
-    name mux_case_3183435_out \
+    name mux_case_1209470_i_reload \
     type other \
-    dir O \
+    dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_mux_case_3183435_out \
+    corename dc_mux_case_1209470_i_reload \
     op interface \
-    ports { mux_case_3183435_out { O 32 vector } mux_case_3183435_out_ap_vld { O 1 bit } } \
+    ports { mux_case_1209470_i_reload { I 32 vector } } \
 } "
 }
 
@@ -146,14 +41,14 @@ eval "cg_default_interface_gen_dc { \
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
     id 170 \
-    name mux_case_2182429_out \
+    name mux_case_2210477_i_reload \
     type other \
-    dir O \
+    dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_mux_case_2182429_out \
+    corename dc_mux_case_2210477_i_reload \
     op interface \
-    ports { mux_case_2182429_out { O 32 vector } mux_case_2182429_out_ap_vld { O 1 bit } } \
+    ports { mux_case_2210477_i_reload { I 32 vector } } \
 } "
 }
 
@@ -161,14 +56,14 @@ eval "cg_default_interface_gen_dc { \
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
     id 171 \
-    name mux_case_1181423_out \
+    name mux_case_3211484_i_reload \
     type other \
-    dir O \
+    dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_mux_case_1181423_out \
+    corename dc_mux_case_3211484_i_reload \
     op interface \
-    ports { mux_case_1181423_out { O 32 vector } mux_case_1181423_out_ap_vld { O 1 bit } } \
+    ports { mux_case_3211484_i_reload { I 32 vector } } \
 } "
 }
 
@@ -176,14 +71,14 @@ eval "cg_default_interface_gen_dc { \
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
     id 172 \
-    name mux_case_0180419_out \
+    name mux_case_0212491_i_reload \
     type other \
-    dir O \
+    dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_mux_case_0180419_out \
+    corename dc_mux_case_0212491_i_reload \
     op interface \
-    ports { mux_case_0180419_out { O 32 vector } mux_case_0180419_out_ap_vld { O 1 bit } } \
+    ports { mux_case_0212491_i_reload { I 32 vector } } \
 } "
 }
 
@@ -191,14 +86,14 @@ eval "cg_default_interface_gen_dc { \
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
     id 173 \
-    name mux_case_3179413_out \
+    name mux_case_1213496_i_reload \
     type other \
-    dir O \
+    dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_mux_case_3179413_out \
+    corename dc_mux_case_1213496_i_reload \
     op interface \
-    ports { mux_case_3179413_out { O 32 vector } mux_case_3179413_out_ap_vld { O 1 bit } } \
+    ports { mux_case_1213496_i_reload { I 32 vector } } \
 } "
 }
 
@@ -206,14 +101,14 @@ eval "cg_default_interface_gen_dc { \
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
     id 174 \
-    name mux_case_2178407_out \
+    name mux_case_2214503_i_reload \
     type other \
-    dir O \
+    dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_mux_case_2178407_out \
+    corename dc_mux_case_2214503_i_reload \
     op interface \
-    ports { mux_case_2178407_out { O 32 vector } mux_case_2178407_out_ap_vld { O 1 bit } } \
+    ports { mux_case_2214503_i_reload { I 32 vector } } \
 } "
 }
 
@@ -221,14 +116,14 @@ eval "cg_default_interface_gen_dc { \
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
     id 175 \
-    name mux_case_1177401_out \
+    name mux_case_3215510_i_reload \
     type other \
-    dir O \
+    dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_mux_case_1177401_out \
+    corename dc_mux_case_3215510_i_reload \
     op interface \
-    ports { mux_case_1177401_out { O 32 vector } mux_case_1177401_out_ap_vld { O 1 bit } } \
+    ports { mux_case_3215510_i_reload { I 32 vector } } \
 } "
 }
 
@@ -236,14 +131,119 @@ eval "cg_default_interface_gen_dc { \
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
     id 176 \
-    name mux_case_0176397_out \
+    name mux_case_3183435_i_out \
     type other \
     dir O \
     reset_level 1 \
     sync_rst true \
-    corename dc_mux_case_0176397_out \
+    corename dc_mux_case_3183435_i_out \
     op interface \
-    ports { mux_case_0176397_out { O 32 vector } mux_case_0176397_out_ap_vld { O 1 bit } } \
+    ports { mux_case_3183435_i_out { O 32 vector } mux_case_3183435_i_out_ap_vld { O 1 bit } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 177 \
+    name mux_case_2182429_i_out \
+    type other \
+    dir O \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_2182429_i_out \
+    op interface \
+    ports { mux_case_2182429_i_out { O 32 vector } mux_case_2182429_i_out_ap_vld { O 1 bit } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 178 \
+    name mux_case_1181423_i_out \
+    type other \
+    dir O \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_1181423_i_out \
+    op interface \
+    ports { mux_case_1181423_i_out { O 32 vector } mux_case_1181423_i_out_ap_vld { O 1 bit } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 179 \
+    name mux_case_0180419_i_out \
+    type other \
+    dir O \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_0180419_i_out \
+    op interface \
+    ports { mux_case_0180419_i_out { O 32 vector } mux_case_0180419_i_out_ap_vld { O 1 bit } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 180 \
+    name mux_case_3179413_i_out \
+    type other \
+    dir O \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_3179413_i_out \
+    op interface \
+    ports { mux_case_3179413_i_out { O 32 vector } mux_case_3179413_i_out_ap_vld { O 1 bit } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 181 \
+    name mux_case_2178407_i_out \
+    type other \
+    dir O \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_2178407_i_out \
+    op interface \
+    ports { mux_case_2178407_i_out { O 32 vector } mux_case_2178407_i_out_ap_vld { O 1 bit } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 182 \
+    name mux_case_1177401_i_out \
+    type other \
+    dir O \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_1177401_i_out \
+    op interface \
+    ports { mux_case_1177401_i_out { O 32 vector } mux_case_1177401_i_out_ap_vld { O 1 bit } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 183 \
+    name mux_case_0176397_i_out \
+    type other \
+    dir O \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mux_case_0176397_i_out \
+    op interface \
+    ports { mux_case_0176397_i_out { O 32 vector } mux_case_0176397_i_out_ap_vld { O 1 bit } } \
 } "
 }
 

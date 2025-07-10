@@ -136,9 +136,9 @@ wire   [0:0] xor_val_fu_236_p2;
 wire   [0:0] empty_fu_242_p1;
 wire   [1:0] indvars_iv_next48_i99_fu_254_p2;
 wire   [1:0] indvars_iv_next48_i_mid1_fu_246_p3;
-wire   [3:0] tmp_27_fu_276_p3;
+wire   [3:0] tmp_34_fu_276_p3;
 wire   [1:0] select_ln41_2_fu_268_p3;
-wire   [3:0] tmp_28_fu_290_p3;
+wire   [3:0] tmp_35_fu_290_p3;
 wire   [31:0] zext_ln42_2_fu_304_p1;
 wire   [3:0] p_shl_fu_338_p3;
 wire   [3:0] zext_ln55_fu_335_p1;
@@ -517,9 +517,9 @@ assign select_ln41_fu_220_p3 = ((icmp_ln42_fu_214_p2[0:0] == 1'b1) ? 2'd0 : ap_s
 
 assign sub_ln55_fu_345_p2 = (p_shl_fu_338_p3 - zext_ln55_fu_335_p1);
 
-assign tmp_27_fu_276_p3 = {{select_ln41_1_fu_260_p3}, {select_ln41_fu_220_p3}};
+assign tmp_34_fu_276_p3 = {{select_ln41_1_fu_260_p3}, {select_ln41_fu_220_p3}};
 
-assign tmp_28_fu_290_p3 = {{select_ln41_2_fu_268_p3}, {select_ln41_fu_220_p3}};
+assign tmp_35_fu_290_p3 = {{select_ln41_2_fu_268_p3}, {select_ln41_fu_220_p3}};
 
 assign valA_im_1_fu_376_p3 = ((icmp_ln47_reg_455[0:0] == 1'b1) ? matrixEigvecs_im_q1 : 32'd0);
 
@@ -535,9 +535,9 @@ assign zext_ln42_2_fu_304_p1 = select_ln41_fu_220_p3;
 
 assign zext_ln48_1_fu_351_p1 = select_ln41_reg_424;
 
-assign zext_ln48_fu_284_p1 = tmp_27_fu_276_p3;
+assign zext_ln48_fu_284_p1 = tmp_34_fu_276_p3;
 
-assign zext_ln49_fu_298_p1 = tmp_28_fu_290_p3;
+assign zext_ln49_fu_298_p1 = tmp_35_fu_290_p3;
 
 assign zext_ln55_1_fu_360_p1 = add_ln55_fu_354_p2;
 

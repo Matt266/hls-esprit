@@ -26,6 +26,30 @@ args_c {
 	offset 36
 	offset_end 43
 }
+args_num_snapshots { 
+	dir I
+	width 32
+	depth 1
+	mode ap_none
+	offset 44
+	offset_end 51
+}
+args_vec_iters { 
+	dir I
+	width 32
+	depth 1
+	mode ap_none
+	offset 52
+	offset_end 59
+}
+args_val_iters { 
+	dir I
+	width 32
+	depth 1
+	mode ap_none
+	offset 60
+	offset_end 67
+}
 ap_start { }
 ap_done { }
 ap_ready { }

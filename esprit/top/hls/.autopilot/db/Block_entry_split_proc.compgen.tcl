@@ -55,6 +55,51 @@ eval "cg_default_interface_gen_dc { \
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
+    id 4 \
+    name args_num_snapshots \
+    type other \
+    dir I \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_args_num_snapshots \
+    op interface \
+    ports { args_num_snapshots { I 32 vector } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 5 \
+    name args_vec_iters \
+    type other \
+    dir I \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_args_vec_iters \
+    op interface \
+    ports { args_vec_iters { I 32 vector } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 6 \
+    name args_val_iters \
+    type other \
+    dir I \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_args_val_iters \
+    op interface \
+    ports { args_val_iters { I 32 vector } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
     id -1 \
     name ap_ctrl \
     type ap_ctrl \

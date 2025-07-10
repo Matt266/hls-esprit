@@ -13,11 +13,14 @@ void top(top_axil_args *args,
     #pragma HLS interface s_axilite port = args->Delta
     #pragma HLS interface s_axilite port = args->frequency
     #pragma HLS interface s_axilite port = args->c
+    #pragma HLS interface s_axilite port = args->num_snapshots
+    #pragma HLS interface s_axilite port = args->vec_iters
+    #pragma HLS interface s_axilite port = args->val_iters
 
     #pragma HLS DATAFLOW
 
     int numberSources;
-    esprit_args internal_args = {.Delta = args->Delta, .frequency = args->frequency, .c=args->c, .num_snapshots = num_snapshots};
-    esprit<N, 50, 100>(internal_args, vectorXStrm, vectorDoAsStrm, numberSources);
+    esprit_args internal_args = {.Delta=args->Delta, .frequency=args->frequency, .c=args->c, .num_snapshots = args->num_snapshots, .vec_iters=args->vec_iters, .val_iters=args->val_iters};
+    esprit<4>(internal_args, vectorXStrm, vectorDoAsStrm, numberSources);
     NumberSourcesStrm.write(numberSources);
 }

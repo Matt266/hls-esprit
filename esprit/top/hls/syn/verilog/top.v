@@ -6,7 +6,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=40.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=28.391000,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=37,HLS_SYN_DSP=0,HLS_SYN_FF=73718,HLS_SYN_LUT=91900,HLS_VERSION=2024_1}" *)
+(* CORE_GENERATION_INFO="top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=40.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=28.391000,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=37,HLS_SYN_DSP=0,HLS_SYN_FF=76747,HLS_SYN_LUT=94734,HLS_VERSION=2024_1}" *)
 
 module top (
         s_axi_control_AWVALID,
@@ -41,7 +41,7 @@ module top (
 );
 
 parameter    C_S_AXI_CONTROL_DATA_WIDTH = 32;
-parameter    C_S_AXI_CONTROL_ADDR_WIDTH = 6;
+parameter    C_S_AXI_CONTROL_ADDR_WIDTH = 7;
 parameter    C_S_AXI_DATA_WIDTH = 32;
 
 parameter C_S_AXI_CONTROL_WSTRB_WIDTH = (32 / 8);
@@ -83,6 +83,9 @@ wire    ap_rst_n_inv;
 wire   [31:0] args_Delta;
 wire   [31:0] args_frequency;
 wire   [31:0] args_c;
+wire   [31:0] args_num_snapshots;
+wire   [31:0] args_vec_iters;
+wire   [31:0] args_val_iters;
 wire    ap_start;
 wire    ap_ready;
 wire    ap_done;
@@ -95,6 +98,21 @@ wire    Block_entry_split_proc_U0_ap_ready;
 wire   [31:0] Block_entry_split_proc_U0_ap_return_0;
 wire   [31:0] Block_entry_split_proc_U0_ap_return_1;
 wire   [31:0] Block_entry_split_proc_U0_ap_return_2;
+wire   [31:0] Block_entry_split_proc_U0_ap_return_3;
+wire   [31:0] Block_entry_split_proc_U0_ap_return_4;
+wire   [31:0] Block_entry_split_proc_U0_ap_return_5;
+wire    ap_channel_done_internal_args_val_iters_channel;
+wire    internal_args_val_iters_channel_full_n;
+reg    ap_sync_reg_channel_write_internal_args_val_iters_channel;
+wire    ap_sync_channel_write_internal_args_val_iters_channel;
+wire    ap_channel_done_internal_args_vec_iters_channel;
+wire    internal_args_vec_iters_channel_full_n;
+reg    ap_sync_reg_channel_write_internal_args_vec_iters_channel;
+wire    ap_sync_channel_write_internal_args_vec_iters_channel;
+wire    ap_channel_done_internal_args_num_snapshots_channel;
+wire    internal_args_num_snapshots_channel_full_n;
+reg    ap_sync_reg_channel_write_internal_args_num_snapshots_channel;
+wire    ap_sync_channel_write_internal_args_num_snapshots_channel;
 wire    ap_channel_done_internal_args_c_channel;
 wire    internal_args_c_channel_full_n;
 reg    ap_sync_reg_channel_write_internal_args_c_channel;
@@ -107,16 +125,16 @@ wire    ap_channel_done_internal_args_Delta_channel;
 wire    internal_args_Delta_channel_full_n;
 reg    ap_sync_reg_channel_write_internal_args_Delta_channel;
 wire    ap_sync_channel_write_internal_args_Delta_channel;
-wire    esprit_4_50_100_U0_vectorXStrm_read;
-wire   [31:0] esprit_4_50_100_U0_vectorDoAsStrm_din;
-wire    esprit_4_50_100_U0_vectorDoAsStrm_write;
-wire   [31:0] esprit_4_50_100_U0_numberSources;
-wire    esprit_4_50_100_U0_ap_start;
-wire    esprit_4_50_100_U0_ap_done;
-wire    esprit_4_50_100_U0_numberSources_ap_vld;
-wire    esprit_4_50_100_U0_ap_ready;
-wire    esprit_4_50_100_U0_ap_idle;
-wire    esprit_4_50_100_U0_ap_continue;
+wire    esprit_4_U0_vectorXStrm_read;
+wire   [31:0] esprit_4_U0_vectorDoAsStrm_din;
+wire    esprit_4_U0_vectorDoAsStrm_write;
+wire   [31:0] esprit_4_U0_numberSources;
+wire    esprit_4_U0_ap_start;
+wire    esprit_4_U0_ap_done;
+wire    esprit_4_U0_numberSources_ap_vld;
+wire    esprit_4_U0_ap_ready;
+wire    esprit_4_U0_ap_idle;
+wire    esprit_4_U0_ap_continue;
 wire    numberSources_full_n;
 wire    Block_entry_split_split_split_proc9_U0_ap_start;
 wire    Block_entry_split_split_split_proc9_U0_ap_done;
@@ -137,6 +155,18 @@ wire   [31:0] internal_args_c_channel_dout;
 wire   [2:0] internal_args_c_channel_num_data_valid;
 wire   [2:0] internal_args_c_channel_fifo_cap;
 wire    internal_args_c_channel_empty_n;
+wire   [31:0] internal_args_num_snapshots_channel_dout;
+wire   [2:0] internal_args_num_snapshots_channel_num_data_valid;
+wire   [2:0] internal_args_num_snapshots_channel_fifo_cap;
+wire    internal_args_num_snapshots_channel_empty_n;
+wire   [31:0] internal_args_vec_iters_channel_dout;
+wire   [2:0] internal_args_vec_iters_channel_num_data_valid;
+wire   [2:0] internal_args_vec_iters_channel_fifo_cap;
+wire    internal_args_vec_iters_channel_empty_n;
+wire   [31:0] internal_args_val_iters_channel_dout;
+wire   [2:0] internal_args_val_iters_channel_num_data_valid;
+wire   [2:0] internal_args_val_iters_channel_fifo_cap;
+wire    internal_args_val_iters_channel_empty_n;
 wire   [31:0] numberSources_dout;
 wire   [2:0] numberSources_num_data_valid;
 wire   [2:0] numberSources_fifo_cap;
@@ -145,6 +175,9 @@ wire    ap_ce_reg;
 
 // power-on initialization
 initial begin
+#0 ap_sync_reg_channel_write_internal_args_val_iters_channel = 1'b0;
+#0 ap_sync_reg_channel_write_internal_args_vec_iters_channel = 1'b0;
+#0 ap_sync_reg_channel_write_internal_args_num_snapshots_channel = 1'b0;
 #0 ap_sync_reg_channel_write_internal_args_c_channel = 1'b0;
 #0 ap_sync_reg_channel_write_internal_args_frequency_channel = 1'b0;
 #0 ap_sync_reg_channel_write_internal_args_Delta_channel = 1'b0;
@@ -178,6 +211,9 @@ control_s_axi_U(
     .args_Delta(args_Delta),
     .args_frequency(args_frequency),
     .args_c(args_c),
+    .args_num_snapshots(args_num_snapshots),
+    .args_vec_iters(args_vec_iters),
+    .args_val_iters(args_val_iters),
     .ap_start(ap_start),
     .interrupt(interrupt),
     .ap_ready(ap_ready),
@@ -196,33 +232,45 @@ top_Block_entry_split_proc Block_entry_split_proc_U0(
     .args_Delta(args_Delta),
     .args_frequency(args_frequency),
     .args_c(args_c),
+    .args_num_snapshots(args_num_snapshots),
+    .args_vec_iters(args_vec_iters),
+    .args_val_iters(args_val_iters),
     .ap_return_0(Block_entry_split_proc_U0_ap_return_0),
     .ap_return_1(Block_entry_split_proc_U0_ap_return_1),
-    .ap_return_2(Block_entry_split_proc_U0_ap_return_2)
+    .ap_return_2(Block_entry_split_proc_U0_ap_return_2),
+    .ap_return_3(Block_entry_split_proc_U0_ap_return_3),
+    .ap_return_4(Block_entry_split_proc_U0_ap_return_4),
+    .ap_return_5(Block_entry_split_proc_U0_ap_return_5)
 );
 
-top_esprit_4_50_100_s esprit_4_50_100_U0(
+top_esprit_4_s esprit_4_U0(
     .p_read(internal_args_Delta_channel_dout),
     .p_read1(internal_args_frequency_channel_dout),
     .p_read2(internal_args_c_channel_dout),
+    .p_read3(internal_args_num_snapshots_channel_dout),
+    .p_read4(internal_args_vec_iters_channel_dout),
+    .p_read5(internal_args_val_iters_channel_dout),
     .vectorXStrm_dout(vectorXStrm_dout),
     .vectorXStrm_empty_n(vectorXStrm_empty_n),
-    .vectorXStrm_read(esprit_4_50_100_U0_vectorXStrm_read),
-    .vectorDoAsStrm_din(esprit_4_50_100_U0_vectorDoAsStrm_din),
+    .vectorXStrm_read(esprit_4_U0_vectorXStrm_read),
+    .vectorDoAsStrm_din(esprit_4_U0_vectorDoAsStrm_din),
     .vectorDoAsStrm_full_n(vectorDoAsStrm_full_n),
-    .vectorDoAsStrm_write(esprit_4_50_100_U0_vectorDoAsStrm_write),
-    .numberSources(esprit_4_50_100_U0_numberSources),
+    .vectorDoAsStrm_write(esprit_4_U0_vectorDoAsStrm_write),
+    .numberSources(esprit_4_U0_numberSources),
     .ap_clk(ap_clk),
     .ap_rst(ap_rst_int),
     .p_read_ap_vld(1'b0),
     .p_read1_ap_vld(1'b0),
     .p_read2_ap_vld(1'b0),
-    .ap_start(esprit_4_50_100_U0_ap_start),
-    .ap_done(esprit_4_50_100_U0_ap_done),
-    .numberSources_ap_vld(esprit_4_50_100_U0_numberSources_ap_vld),
-    .ap_ready(esprit_4_50_100_U0_ap_ready),
-    .ap_idle(esprit_4_50_100_U0_ap_idle),
-    .ap_continue(esprit_4_50_100_U0_ap_continue)
+    .p_read4_ap_vld(1'b0),
+    .p_read5_ap_vld(1'b0),
+    .ap_start(esprit_4_U0_ap_start),
+    .p_read3_ap_vld(1'b0),
+    .ap_done(esprit_4_U0_ap_done),
+    .numberSources_ap_vld(esprit_4_U0_numberSources_ap_vld),
+    .ap_ready(esprit_4_U0_ap_ready),
+    .ap_idle(esprit_4_U0_ap_idle),
+    .ap_continue(esprit_4_U0_ap_continue)
 );
 
 top_Block_entry_split_split_split_proc9 Block_entry_split_split_split_proc9_U0(
@@ -251,7 +299,7 @@ top_fifo_w32_d2_S_x0 internal_args_Delta_channel_U(
     .if_num_data_valid(internal_args_Delta_channel_num_data_valid),
     .if_fifo_cap(internal_args_Delta_channel_fifo_cap),
     .if_empty_n(internal_args_Delta_channel_empty_n),
-    .if_read(esprit_4_50_100_U0_ap_ready)
+    .if_read(esprit_4_U0_ap_ready)
 );
 
 top_fifo_w32_d2_S_x0 internal_args_frequency_channel_U(
@@ -266,7 +314,7 @@ top_fifo_w32_d2_S_x0 internal_args_frequency_channel_U(
     .if_num_data_valid(internal_args_frequency_channel_num_data_valid),
     .if_fifo_cap(internal_args_frequency_channel_fifo_cap),
     .if_empty_n(internal_args_frequency_channel_empty_n),
-    .if_read(esprit_4_50_100_U0_ap_ready)
+    .if_read(esprit_4_U0_ap_ready)
 );
 
 top_fifo_w32_d2_S_x0 internal_args_c_channel_U(
@@ -281,7 +329,52 @@ top_fifo_w32_d2_S_x0 internal_args_c_channel_U(
     .if_num_data_valid(internal_args_c_channel_num_data_valid),
     .if_fifo_cap(internal_args_c_channel_fifo_cap),
     .if_empty_n(internal_args_c_channel_empty_n),
-    .if_read(esprit_4_50_100_U0_ap_ready)
+    .if_read(esprit_4_U0_ap_ready)
+);
+
+top_fifo_w32_d2_S_x0 internal_args_num_snapshots_channel_U(
+    .clk(ap_clk),
+    .reset(ap_rst_int),
+    .if_read_ce(1'b1),
+    .if_write_ce(1'b1),
+    .if_din(Block_entry_split_proc_U0_ap_return_3),
+    .if_full_n(internal_args_num_snapshots_channel_full_n),
+    .if_write(ap_channel_done_internal_args_num_snapshots_channel),
+    .if_dout(internal_args_num_snapshots_channel_dout),
+    .if_num_data_valid(internal_args_num_snapshots_channel_num_data_valid),
+    .if_fifo_cap(internal_args_num_snapshots_channel_fifo_cap),
+    .if_empty_n(internal_args_num_snapshots_channel_empty_n),
+    .if_read(esprit_4_U0_ap_ready)
+);
+
+top_fifo_w32_d2_S_x0 internal_args_vec_iters_channel_U(
+    .clk(ap_clk),
+    .reset(ap_rst_int),
+    .if_read_ce(1'b1),
+    .if_write_ce(1'b1),
+    .if_din(Block_entry_split_proc_U0_ap_return_4),
+    .if_full_n(internal_args_vec_iters_channel_full_n),
+    .if_write(ap_channel_done_internal_args_vec_iters_channel),
+    .if_dout(internal_args_vec_iters_channel_dout),
+    .if_num_data_valid(internal_args_vec_iters_channel_num_data_valid),
+    .if_fifo_cap(internal_args_vec_iters_channel_fifo_cap),
+    .if_empty_n(internal_args_vec_iters_channel_empty_n),
+    .if_read(esprit_4_U0_ap_ready)
+);
+
+top_fifo_w32_d2_S_x0 internal_args_val_iters_channel_U(
+    .clk(ap_clk),
+    .reset(ap_rst_int),
+    .if_read_ce(1'b1),
+    .if_write_ce(1'b1),
+    .if_din(Block_entry_split_proc_U0_ap_return_5),
+    .if_full_n(internal_args_val_iters_channel_full_n),
+    .if_write(ap_channel_done_internal_args_val_iters_channel),
+    .if_dout(internal_args_val_iters_channel_dout),
+    .if_num_data_valid(internal_args_val_iters_channel_num_data_valid),
+    .if_fifo_cap(internal_args_val_iters_channel_fifo_cap),
+    .if_empty_n(internal_args_val_iters_channel_empty_n),
+    .if_read(esprit_4_U0_ap_ready)
 );
 
 top_fifo_w32_d2_S_x0 numberSources_U(
@@ -289,9 +382,9 @@ top_fifo_w32_d2_S_x0 numberSources_U(
     .reset(ap_rst_int),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(esprit_4_50_100_U0_numberSources),
+    .if_din(esprit_4_U0_numberSources),
     .if_full_n(numberSources_full_n),
-    .if_write(esprit_4_50_100_U0_ap_done),
+    .if_write(esprit_4_U0_ap_done),
     .if_dout(numberSources_dout),
     .if_num_data_valid(numberSources_num_data_valid),
     .if_fifo_cap(numberSources_fifo_cap),
@@ -335,7 +428,43 @@ always @ (posedge ap_clk) begin
     end
 end
 
-assign Block_entry_split_proc_U0_ap_continue = (ap_sync_channel_write_internal_args_frequency_channel & ap_sync_channel_write_internal_args_c_channel & ap_sync_channel_write_internal_args_Delta_channel);
+always @ (posedge ap_clk) begin
+    if (ap_rst_n_inv == 1'b1) begin
+        ap_sync_reg_channel_write_internal_args_num_snapshots_channel <= 1'b0;
+    end else begin
+        if (((Block_entry_split_proc_U0_ap_done & Block_entry_split_proc_U0_ap_continue) == 1'b1)) begin
+            ap_sync_reg_channel_write_internal_args_num_snapshots_channel <= 1'b0;
+        end else begin
+            ap_sync_reg_channel_write_internal_args_num_snapshots_channel <= ap_sync_channel_write_internal_args_num_snapshots_channel;
+        end
+    end
+end
+
+always @ (posedge ap_clk) begin
+    if (ap_rst_n_inv == 1'b1) begin
+        ap_sync_reg_channel_write_internal_args_val_iters_channel <= 1'b0;
+    end else begin
+        if (((Block_entry_split_proc_U0_ap_done & Block_entry_split_proc_U0_ap_continue) == 1'b1)) begin
+            ap_sync_reg_channel_write_internal_args_val_iters_channel <= 1'b0;
+        end else begin
+            ap_sync_reg_channel_write_internal_args_val_iters_channel <= ap_sync_channel_write_internal_args_val_iters_channel;
+        end
+    end
+end
+
+always @ (posedge ap_clk) begin
+    if (ap_rst_n_inv == 1'b1) begin
+        ap_sync_reg_channel_write_internal_args_vec_iters_channel <= 1'b0;
+    end else begin
+        if (((Block_entry_split_proc_U0_ap_done & Block_entry_split_proc_U0_ap_continue) == 1'b1)) begin
+            ap_sync_reg_channel_write_internal_args_vec_iters_channel <= 1'b0;
+        end else begin
+            ap_sync_reg_channel_write_internal_args_vec_iters_channel <= ap_sync_channel_write_internal_args_vec_iters_channel;
+        end
+    end
+end
+
+assign Block_entry_split_proc_U0_ap_continue = (ap_sync_channel_write_internal_args_vec_iters_channel & ap_sync_channel_write_internal_args_val_iters_channel & ap_sync_channel_write_internal_args_num_snapshots_channel & ap_sync_channel_write_internal_args_frequency_channel & ap_sync_channel_write_internal_args_c_channel & ap_sync_channel_write_internal_args_Delta_channel);
 
 assign Block_entry_split_proc_U0_ap_start = ap_start;
 
@@ -353,9 +482,15 @@ assign ap_channel_done_internal_args_c_channel = ((ap_sync_reg_channel_write_int
 
 assign ap_channel_done_internal_args_frequency_channel = ((ap_sync_reg_channel_write_internal_args_frequency_channel ^ 1'b1) & Block_entry_split_proc_U0_ap_done);
 
+assign ap_channel_done_internal_args_num_snapshots_channel = ((ap_sync_reg_channel_write_internal_args_num_snapshots_channel ^ 1'b1) & Block_entry_split_proc_U0_ap_done);
+
+assign ap_channel_done_internal_args_val_iters_channel = ((ap_sync_reg_channel_write_internal_args_val_iters_channel ^ 1'b1) & Block_entry_split_proc_U0_ap_done);
+
+assign ap_channel_done_internal_args_vec_iters_channel = ((ap_sync_reg_channel_write_internal_args_vec_iters_channel ^ 1'b1) & Block_entry_split_proc_U0_ap_done);
+
 assign ap_done = Block_entry_split_split_split_proc9_U0_ap_done;
 
-assign ap_idle = ((numberSources_empty_n ^ 1'b1) & (internal_args_c_channel_empty_n ^ 1'b1) & (internal_args_frequency_channel_empty_n ^ 1'b1) & (internal_args_Delta_channel_empty_n ^ 1'b1) & esprit_4_50_100_U0_ap_idle & Block_entry_split_split_split_proc9_U0_ap_idle & Block_entry_split_proc_U0_ap_idle);
+assign ap_idle = ((numberSources_empty_n ^ 1'b1) & (internal_args_val_iters_channel_empty_n ^ 1'b1) & (internal_args_vec_iters_channel_empty_n ^ 1'b1) & (internal_args_num_snapshots_channel_empty_n ^ 1'b1) & (internal_args_c_channel_empty_n ^ 1'b1) & (internal_args_frequency_channel_empty_n ^ 1'b1) & (internal_args_Delta_channel_empty_n ^ 1'b1) & esprit_4_U0_ap_idle & Block_entry_split_split_split_proc9_U0_ap_idle & Block_entry_split_proc_U0_ap_idle);
 
 assign ap_ready = Block_entry_split_proc_U0_ap_ready;
 
@@ -371,14 +506,20 @@ assign ap_sync_channel_write_internal_args_c_channel = ((internal_args_c_channel
 
 assign ap_sync_channel_write_internal_args_frequency_channel = ((internal_args_frequency_channel_full_n & ap_channel_done_internal_args_frequency_channel) | ap_sync_reg_channel_write_internal_args_frequency_channel);
 
-assign esprit_4_50_100_U0_ap_continue = numberSources_full_n;
+assign ap_sync_channel_write_internal_args_num_snapshots_channel = ((internal_args_num_snapshots_channel_full_n & ap_channel_done_internal_args_num_snapshots_channel) | ap_sync_reg_channel_write_internal_args_num_snapshots_channel);
 
-assign esprit_4_50_100_U0_ap_start = (internal_args_frequency_channel_empty_n & internal_args_c_channel_empty_n & internal_args_Delta_channel_empty_n);
+assign ap_sync_channel_write_internal_args_val_iters_channel = ((internal_args_val_iters_channel_full_n & ap_channel_done_internal_args_val_iters_channel) | ap_sync_reg_channel_write_internal_args_val_iters_channel);
 
-assign vectorDoAsStrm_din = esprit_4_50_100_U0_vectorDoAsStrm_din;
+assign ap_sync_channel_write_internal_args_vec_iters_channel = ((internal_args_vec_iters_channel_full_n & ap_channel_done_internal_args_vec_iters_channel) | ap_sync_reg_channel_write_internal_args_vec_iters_channel);
 
-assign vectorDoAsStrm_write = esprit_4_50_100_U0_vectorDoAsStrm_write;
+assign esprit_4_U0_ap_continue = numberSources_full_n;
 
-assign vectorXStrm_read = esprit_4_50_100_U0_vectorXStrm_read;
+assign esprit_4_U0_ap_start = (internal_args_vec_iters_channel_empty_n & internal_args_val_iters_channel_empty_n & internal_args_num_snapshots_channel_empty_n & internal_args_frequency_channel_empty_n & internal_args_c_channel_empty_n & internal_args_Delta_channel_empty_n);
+
+assign vectorDoAsStrm_din = esprit_4_U0_vectorDoAsStrm_din;
+
+assign vectorDoAsStrm_write = esprit_4_U0_vectorDoAsStrm_write;
+
+assign vectorXStrm_read = esprit_4_U0_vectorXStrm_read;
 
 endmodule //top

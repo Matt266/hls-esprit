@@ -1574,10 +1574,10 @@ for.inc67:62 %tmp2_im = fadd i32 %tmp5_im, i32 %tmp5_im_22
 
 <Node id="91" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.inc67:63 %tmp2_re_42 = fadd i32 %tmp2_re, i32 %tmp5_re_23
+for.inc67:63 %tmp2_re_41 = fadd i32 %tmp2_re, i32 %tmp5_re_23
 
 ]]></Node>
-<StgValue><ssdm name="tmp2_re_42"/></StgValue>
+<StgValue><ssdm name="tmp2_re_41"/></StgValue>
 </operation>
 
 <operation id="109" st_id="5" stage="2" lat="2">
@@ -1589,10 +1589,10 @@ for.inc67:63 %tmp2_re_42 = fadd i32 %tmp2_re, i32 %tmp5_re_23
 
 <Node id="92" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.inc67:64 %tmp2_im_42 = fadd i32 %tmp2_im, i32 %tmp5_im_23
+for.inc67:64 %tmp2_im_41 = fadd i32 %tmp2_im, i32 %tmp5_im_23
 
 ]]></Node>
-<StgValue><ssdm name="tmp2_im_42"/></StgValue>
+<StgValue><ssdm name="tmp2_im_41"/></StgValue>
 </operation>
 
 <operation id="126" st_id="5" stage="1" lat="1">
@@ -1788,10 +1788,10 @@ for.inc67:30 %specpipeline_ln436 = specpipeline void @_ssdm_op_SpecPipeline, i32
 
 <Node id="91" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.inc67:63 %tmp2_re_42 = fadd i32 %tmp2_re, i32 %tmp5_re_23
+for.inc67:63 %tmp2_re_41 = fadd i32 %tmp2_re, i32 %tmp5_re_23
 
 ]]></Node>
-<StgValue><ssdm name="tmp2_re_42"/></StgValue>
+<StgValue><ssdm name="tmp2_re_41"/></StgValue>
 </operation>
 
 <operation id="122" st_id="6" stage="1" lat="2">
@@ -1803,10 +1803,10 @@ for.inc67:63 %tmp2_re_42 = fadd i32 %tmp2_re, i32 %tmp5_re_23
 
 <Node id="92" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.inc67:64 %tmp2_im_42 = fadd i32 %tmp2_im, i32 %tmp5_im_23
+for.inc67:64 %tmp2_im_41 = fadd i32 %tmp2_im, i32 %tmp5_im_23
 
 ]]></Node>
-<StgValue><ssdm name="tmp2_im_42"/></StgValue>
+<StgValue><ssdm name="tmp2_im_41"/></StgValue>
 </operation>
 
 <operation id="123" st_id="6" stage="1" lat="1">
@@ -1818,7 +1818,7 @@ for.inc67:64 %tmp2_im_42 = fadd i32 %tmp2_im, i32 %tmp5_im_23
 
 <Node id="93" bw="0" op_0_bw="32" op_1_bw="4">
 <![CDATA[
-for.inc67:65 %store_ln467 = store i32 %tmp2_re_42, i4 %C_re_addr
+for.inc67:65 %store_ln467 = store i32 %tmp2_re_41, i4 %C_re_addr
 
 ]]></Node>
 <StgValue><ssdm name="store_ln467"/></StgValue>
@@ -1833,7 +1833,7 @@ for.inc67:65 %store_ln467 = store i32 %tmp2_re_42, i4 %C_re_addr
 
 <Node id="94" bw="0" op_0_bw="32" op_1_bw="4">
 <![CDATA[
-for.inc67:66 %store_ln467 = store i32 %tmp2_im_42, i4 %C_im_addr
+for.inc67:66 %store_ln467 = store i32 %tmp2_im_41, i4 %C_im_addr
 
 ]]></Node>
 <StgValue><ssdm name="store_ln467"/></StgValue>

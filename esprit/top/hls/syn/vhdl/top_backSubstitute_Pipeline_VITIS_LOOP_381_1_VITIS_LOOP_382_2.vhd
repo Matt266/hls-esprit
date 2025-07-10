@@ -82,7 +82,7 @@ attribute shreg_extract : string;
     signal empty_fu_213_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal A_re_ce0_local : STD_LOGIC;
     signal A_im_we0_local : STD_LOGIC;
-    signal empty_209_fu_218_p1 : STD_LOGIC_VECTOR (31 downto 0);
+    signal empty_216_fu_218_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal A_im_ce0_local : STD_LOGIC;
     signal icmp_ln382_fu_143_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal add_ln381_fu_137_p2 : STD_LOGIC_VECTOR (1 downto 0);
@@ -246,7 +246,7 @@ begin
         end if; 
     end process;
 
-    A_im_d0 <= empty_209_fu_218_p1;
+    A_im_d0 <= empty_216_fu_218_p1;
     A_im_we0 <= A_im_we0_local;
 
     A_im_we0_local_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, ap_block_pp0_stage0_11001)
@@ -371,7 +371,7 @@ begin
         end if; 
     end process;
 
-    empty_209_fu_218_p1 <= trunc_ln384_1_fu_203_p4;
+    empty_216_fu_218_p1 <= trunc_ln384_1_fu_203_p4;
     empty_fu_213_p1 <= trunc_ln384_fu_199_p1;
     icmp_ln381_fu_114_p2 <= "1" when (ap_sig_allocacmp_indvar_flatten_load = ap_const_lv4_9) else "0";
     icmp_ln382_fu_143_p2 <= "1" when (c_fu_52 = ap_const_lv2_3) else "0";

@@ -104,10 +104,17 @@
                 <item class_id="10" tracking_level="0" version="0">
                   <first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
                   <second class_id="11" tracking_level="0" version="0">
-                    <count>2</count>
+                    <count>3</count>
                     <item_version>0</item_version>
                     <item class_id="12" tracking_level="0" version="0">
                       <first class_id="13" tracking_level="0" version="0">
+                        <first>./esprit.hpp</first>
+                        <second>esprit&amp;lt;4&amp;gt;</second>
+                      </first>
+                      <second>53</second>
+                    </item>
+                    <item>
+                      <first>
                         <first>./mdl.hpp</first>
                         <second>arithmetic_mean</second>
                       </first>
@@ -167,8 +174,15 @@
                 <item>
                   <first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
                   <second>
-                    <count>2</count>
+                    <count>3</count>
                     <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>./esprit.hpp</first>
+                        <second>esprit&amp;lt;4&amp;gt;</second>
+                      </first>
+                      <second>53</second>
+                    </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
@@ -230,8 +244,15 @@
                 <item>
                   <first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
                   <second>
-                    <count>2</count>
+                    <count>3</count>
                     <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>./esprit.hpp</first>
+                        <second>esprit&amp;lt;4&amp;gt;</second>
+                      </first>
+                      <second>53</second>
+                    </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
@@ -294,8 +315,15 @@
                 <item>
                   <first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
                   <second>
-                    <count>2</count>
+                    <count>3</count>
                     <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>./esprit.hpp</first>
+                        <second>esprit&amp;lt;4&amp;gt;</second>
+                      </first>
+                      <second>53</second>
+                    </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
@@ -400,8 +428,15 @@
                 <item>
                   <first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
                   <second>
-                    <count>2</count>
+                    <count>3</count>
                     <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>./esprit.hpp</first>
+                        <second>esprit&amp;lt;4&amp;gt;</second>
+                      </first>
+                      <second>53</second>
+                    </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
@@ -464,8 +499,15 @@
                 <item>
                   <first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
                   <second>
-                    <count>2</count>
+                    <count>3</count>
                     <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>./esprit.hpp</first>
+                        <second>esprit&amp;lt;4&amp;gt;</second>
+                      </first>
+                      <second>53</second>
+                    </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
@@ -528,8 +570,15 @@
                 <item>
                   <first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
                   <second>
-                    <count>2</count>
+                    <count>3</count>
                     <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>./esprit.hpp</first>
+                        <second>esprit&amp;lt;4&amp;gt;</second>
+                      </first>
+                      <second>53</second>
+                    </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
@@ -592,8 +641,15 @@
                 <item>
                   <first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
                   <second>
-                    <count>2</count>
+                    <count>3</count>
                     <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>./esprit.hpp</first>
+                        <second>esprit&amp;lt;4&amp;gt;</second>
+                      </first>
+                      <second>53</second>
+                    </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
@@ -657,8 +713,15 @@
                 <item>
                   <first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
                   <second>
-                    <count>2</count>
+                    <count>3</count>
                     <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>./esprit.hpp</first>
+                        <second>esprit&amp;lt;4&amp;gt;</second>
+                      </first>
+                      <second>53</second>
+                    </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
@@ -721,8 +784,15 @@
                 <item>
                   <first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
                   <second>
-                    <count>2</count>
+                    <count>3</count>
                     <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>./esprit.hpp</first>
+                        <second>esprit&amp;lt;4&amp;gt;</second>
+                      </first>
+                      <second>53</second>
+                    </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
@@ -784,8 +854,15 @@
                 <item>
                   <first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
                   <second>
-                    <count>2</count>
+                    <count>3</count>
                     <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>./esprit.hpp</first>
+                        <second>esprit&amp;lt;4&amp;gt;</second>
+                      </first>
+                      <second>53</second>
+                    </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
@@ -849,8 +926,15 @@
                 <item>
                   <first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
                   <second>
-                    <count>2</count>
+                    <count>3</count>
                     <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>./esprit.hpp</first>
+                        <second>esprit&amp;lt;4&amp;gt;</second>
+                      </first>
+                      <second>53</second>
+                    </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
@@ -912,8 +996,15 @@
                 <item>
                   <first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
                   <second>
-                    <count>2</count>
+                    <count>3</count>
                     <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>./esprit.hpp</first>
+                        <second>esprit&amp;lt;4&amp;gt;</second>
+                      </first>
+                      <second>53</second>
+                    </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
@@ -932,7 +1023,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>sum</originalName>
-              <rtlName/>
+              <rtlName>fadd_32ns_32ns_32_2_full_dsp_1_U547</rtlName>
               <control>auto</control>
               <opType>fadd</opType>
               <implIndex>fulldsp</implIndex>
@@ -976,8 +1067,15 @@
                 <item>
                   <first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
                   <second>
-                    <count>2</count>
+                    <count>3</count>
                     <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>./esprit.hpp</first>
+                        <second>esprit&amp;lt;4&amp;gt;</second>
+                      </first>
+                      <second>53</second>
+                    </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
@@ -1042,8 +1140,15 @@
                 <item>
                   <first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
                   <second>
-                    <count>2</count>
+                    <count>3</count>
                     <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>./esprit.hpp</first>
+                        <second>esprit&amp;lt;4&amp;gt;</second>
+                      </first>
+                      <second>53</second>
+                    </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
@@ -1108,8 +1213,15 @@
                 <item>
                   <first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
                   <second>
-                    <count>2</count>
+                    <count>3</count>
                     <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>./esprit.hpp</first>
+                        <second>esprit&amp;lt;4&amp;gt;</second>
+                      </first>
+                      <second>53</second>
+                    </item>
                     <item>
                       <first>
                         <first>./mdl.hpp</first>
@@ -1515,7 +1627,7 @@
           <Obj>
             <type>3</type>
             <id>14</id>
-            <name>for.inc.i50</name>
+            <name>for.inc.i50.i</name>
             <fileName/>
             <fileDirectory/>
             <lineNumber>0</lineNumber>
@@ -1549,7 +1661,7 @@
           <Obj>
             <type>3</type>
             <id>25</id>
-            <name>for.inc.i50.split</name>
+            <name>for.inc.i50.split.i</name>
             <fileName/>
             <fileDirectory/>
             <lineNumber>0</lineNumber>
@@ -1587,7 +1699,7 @@
           <Obj>
             <type>3</type>
             <id>29</id>
-            <name>for.inc.i59.preheader.exitStub</name>
+            <name>for.inc.i59.i.preheader.exitStub</name>
             <fileName/>
             <fileDirectory/>
             <lineNumber>0</lineNumber>
@@ -2203,11 +2315,30 @@
     </fsm>
     <res class_id="34" tracking_level="1" version="0" object_id="_110">
       <dp_component_resource class_id="35" tracking_level="0" version="0">
-        <count>1</count>
+        <count>2</count>
         <item_version>0</item_version>
         <item class_id="36" tracking_level="0" version="0">
-          <first>flow_control_loop_pipe_sequential_init_U (top_flow_control_loop_pipe_sequential_init)</first>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U547 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
           <second class_id="37" tracking_level="0" version="0">
+            <count>3</count>
+            <item_version>0</item_version>
+            <item class_id="38" tracking_level="0" version="0">
+              <first>DSP</first>
+              <second>2</second>
+            </item>
+            <item>
+              <first>FF</first>
+              <second>177</second>
+            </item>
+            <item>
+              <first>LUT</first>
+              <second>194</second>
+            </item>
+          </second>
+        </item>
+        <item>
+          <first>flow_control_loop_pipe_sequential_init_U (top_flow_control_loop_pipe_sequential_init)</first>
+          <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
@@ -2221,7 +2352,7 @@
           <second>
             <count>4</count>
             <item_version>0</item_version>
-            <item class_id="38" tracking_level="0" version="0">
+            <item>
               <first>(0P0)</first>
               <second>2</second>
             </item>
@@ -2617,8 +2748,15 @@
         </item>
       </dp_register_resource>
       <dp_dsp_resource>
-        <count>1</count>
+        <count>2</count>
         <item_version>0</item_version>
+        <item>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U547</first>
+          <second>
+            <count>0</count>
+            <item_version>0</item_version>
+          </second>
+        </item>
         <item>
           <first>flow_control_loop_pipe_sequential_init_U</first>
           <second>
@@ -2628,13 +2766,21 @@
         </item>
       </dp_dsp_resource>
       <dp_component_map class_id="39" tracking_level="0" version="0">
-        <count>0</count>
+        <count>1</count>
         <item_version>0</item_version>
+        <item class_id="40" tracking_level="0" version="0">
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U547 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
+          <second>
+            <count>1</count>
+            <item_version>0</item_version>
+            <item>21</item>
+          </second>
+        </item>
       </dp_component_map>
       <dp_expression_map>
         <count>2</count>
         <item_version>0</item_version>
-        <item class_id="40" tracking_level="0" version="0">
+        <item>
           <first>add_ln10_fu_86_p2 ( + ) </first>
           <second>
             <count>1</count>

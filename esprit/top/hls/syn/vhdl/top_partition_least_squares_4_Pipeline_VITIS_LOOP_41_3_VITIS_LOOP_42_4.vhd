@@ -120,9 +120,9 @@ attribute shreg_extract : string;
     signal empty_fu_242_p1 : STD_LOGIC_VECTOR (0 downto 0);
     signal indvars_iv_next48_i99_fu_254_p2 : STD_LOGIC_VECTOR (1 downto 0);
     signal indvars_iv_next48_i_mid1_fu_246_p3 : STD_LOGIC_VECTOR (1 downto 0);
-    signal tmp_27_fu_276_p3 : STD_LOGIC_VECTOR (3 downto 0);
+    signal tmp_34_fu_276_p3 : STD_LOGIC_VECTOR (3 downto 0);
     signal select_ln41_2_fu_268_p3 : STD_LOGIC_VECTOR (1 downto 0);
-    signal tmp_28_fu_290_p3 : STD_LOGIC_VECTOR (3 downto 0);
+    signal tmp_35_fu_290_p3 : STD_LOGIC_VECTOR (3 downto 0);
     signal zext_ln42_2_fu_304_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal p_shl_fu_338_p3 : STD_LOGIC_VECTOR (3 downto 0);
     signal zext_ln55_fu_335_p1 : STD_LOGIC_VECTOR (3 downto 0);
@@ -533,8 +533,8 @@ begin
         ap_const_lv2_0 when (icmp_ln42_fu_214_p2(0) = '1') else 
         ap_sig_allocacmp_c_load;
     sub_ln55_fu_345_p2 <= std_logic_vector(unsigned(p_shl_fu_338_p3) - unsigned(zext_ln55_fu_335_p1));
-    tmp_27_fu_276_p3 <= (select_ln41_1_fu_260_p3 & select_ln41_fu_220_p3);
-    tmp_28_fu_290_p3 <= (select_ln41_2_fu_268_p3 & select_ln41_fu_220_p3);
+    tmp_34_fu_276_p3 <= (select_ln41_1_fu_260_p3 & select_ln41_fu_220_p3);
+    tmp_35_fu_290_p3 <= (select_ln41_2_fu_268_p3 & select_ln41_fu_220_p3);
     valA_im_1_fu_376_p3 <= 
         matrixEigvecs_im_q1 when (icmp_ln47_reg_455(0) = '1') else 
         ap_const_lv32_0;
@@ -550,8 +550,8 @@ begin
     xor_val_fu_236_p2 <= (bit_sel_fu_228_p3 xor ap_const_lv1_1);
     zext_ln42_2_fu_304_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(select_ln41_fu_220_p3),32));
     zext_ln48_1_fu_351_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(select_ln41_reg_424),4));
-    zext_ln48_fu_284_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(tmp_27_fu_276_p3),64));
-    zext_ln49_fu_298_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(tmp_28_fu_290_p3),64));
+    zext_ln48_fu_284_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(tmp_34_fu_276_p3),64));
+    zext_ln49_fu_298_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(tmp_35_fu_290_p3),64));
     zext_ln55_1_fu_360_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(add_ln55_fu_354_p2),64));
     zext_ln55_fu_335_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(select_ln41_1_reg_429),4));
 end behav;

@@ -319,10 +319,10 @@ entry:15 %k = fdiv i32 %mul_i, i32 %c
 
 <Node id="21" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-entry:13 %empty_90 = wait i32 @_ssdm_op_Wait
+entry:13 %empty_93 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_90"/></StgValue>
+<StgValue><ssdm name="empty_93"/></StgValue>
 </operation>
 
 <operation id="32" st_id="4" stage="3" lat="5">
@@ -1018,10 +1018,10 @@ entry:23 %tmp_i = call i32 @generic_asin<float>, i32 %x_assign_s, i126 %cordic_a
 
 <Node id="41" bw="32" op_0_bw="32" op_1_bw="32" op_2_bw="126" op_3_bw="0">
 <![CDATA[
-entry:33 %tmp_i_91 = call i32 @generic_asin<float>, i32 %x_assign_1, i126 %cordic_apfixed_circ_table_arctan_128
+entry:33 %tmp_i_94 = call i32 @generic_asin<float>, i32 %x_assign_1, i126 %cordic_apfixed_circ_table_arctan_128
 
 ]]></Node>
-<StgValue><ssdm name="tmp_i_91"/></StgValue>
+<StgValue><ssdm name="tmp_i_94"/></StgValue>
 </operation>
 
 <operation id="77" st_id="12" stage="1" lat="5">
@@ -1081,10 +1081,10 @@ entry:24 %mul2_i = fmul i32 %tmp_i, i32 57.2958
 
 <Node id="41" bw="32" op_0_bw="32" op_1_bw="32" op_2_bw="126" op_3_bw="0">
 <![CDATA[
-entry:33 %tmp_i_91 = call i32 @generic_asin<float>, i32 %x_assign_1, i126 %cordic_apfixed_circ_table_arctan_128
+entry:33 %tmp_i_94 = call i32 @generic_asin<float>, i32 %x_assign_1, i126 %cordic_apfixed_circ_table_arctan_128
 
 ]]></Node>
-<StgValue><ssdm name="tmp_i_91"/></StgValue>
+<StgValue><ssdm name="tmp_i_94"/></StgValue>
 </operation>
 
 <operation id="81" st_id="13" stage="2" lat="2">
@@ -1096,7 +1096,7 @@ entry:33 %tmp_i_91 = call i32 @generic_asin<float>, i32 %x_assign_1, i126 %cordi
 
 <Node id="42" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:34 %mul15_1_i = fmul i32 %tmp_i_91, i32 57.2958
+entry:34 %mul15_1_i = fmul i32 %tmp_i_94, i32 57.2958
 
 ]]></Node>
 <StgValue><ssdm name="mul15_1_i"/></StgValue>
@@ -1174,7 +1174,7 @@ entry:26 %store_ln28 = store i32 %mul2_i, i2 %DoAs_addr
 
 <Node id="42" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:34 %mul15_1_i = fmul i32 %tmp_i_91, i32 57.2958
+entry:34 %mul15_1_i = fmul i32 %tmp_i_94, i32 57.2958
 
 ]]></Node>
 <StgValue><ssdm name="mul15_1_i"/></StgValue>
@@ -1300,10 +1300,10 @@ entry:46 %store_ln28 = store i32 %mul15_2_i, i2 %DoAs_addr_2
 
 <Node id="55" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="0" op_3_bw="0" op_4_bw="0" op_5_bw="0" op_6_bw="0" op_7_bw="0">
 <![CDATA[
-entry:47 %empty_92 = wait i32 @_ssdm_op_Wait
+entry:47 %empty_95 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_92"/></StgValue>
+<StgValue><ssdm name="empty_95"/></StgValue>
 </operation>
 
 <operation id="95" st_id="16" stage="2" lat="2">
@@ -1378,7 +1378,7 @@ entry:4 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %ar
 
 <Node id="17" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:9 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPhiStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:9 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPhiStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -1393,7 +1393,7 @@ entry:9 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %ma
 
 <Node id="18" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:10 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:10 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -1423,10 +1423,10 @@ entry:48 %call_ln0 = call void @retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3, i32 %
 
 <Node id="57" bw="0">
 <![CDATA[
-entry:49 %ret_ln57 = ret
+entry:49 %ret_ln59 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln57"/></StgValue>
+<StgValue><ssdm name="ret_ln59"/></StgValue>
 </operation>
 </state>
 </state_list>

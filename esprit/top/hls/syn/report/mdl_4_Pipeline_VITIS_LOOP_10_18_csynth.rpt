@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'mdl_4_Pipeline_VITIS_LOOP_10_18'
 ================================================================
-* Date:           Thu Jul 10 09:53:53 2025
+* Date:           Thu Jul 10 10:30:16 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -56,21 +56,27 @@
 |DSP              |        -|     -|       -|       -|    -|
 |Expression       |        -|     -|       0|      21|    -|
 |FIFO             |        -|     -|       -|       -|    -|
-|Instance         |        -|     -|       -|       -|    -|
+|Instance         |        -|     2|     177|     194|    -|
 |Memory           |        -|     -|       -|       -|    -|
 |Multiplexer      |        -|     -|       0|      54|    -|
 |Register         |        -|     -|      40|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|     0|      40|      75|    0|
+|Total            |        0|     2|     217|     269|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
-|Utilization (%)  |        0|     0|      ~0|      ~0|    0|
+|Utilization (%)  |        0|    ~0|      ~0|      ~0|    0|
 +-----------------+---------+------+--------+--------+-----+
 
 + Detail: 
     * Instance: 
-    N/A
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+    |               Instance              |             Module             | BRAM_18K| DSP|  FF | LUT | URAM|
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+    |fadd_32ns_32ns_32_2_full_dsp_1_U547  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+    |Total                                |                                |        0|   2|  177|  194|    0|
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
 
     * DSP: 
     N/A
@@ -137,11 +143,6 @@
 |ap_done                   |  out|    1|  ap_ctrl_hs|  mdl<4>_Pipeline_VITIS_LOOP_10_18|  return value|
 |ap_idle                   |  out|    1|  ap_ctrl_hs|  mdl<4>_Pipeline_VITIS_LOOP_10_18|  return value|
 |ap_ready                  |  out|    1|  ap_ctrl_hs|  mdl<4>_Pipeline_VITIS_LOOP_10_18|  return value|
-|grp_fu_445_p_din0         |  out|   32|  ap_ctrl_hs|  mdl<4>_Pipeline_VITIS_LOOP_10_18|  return value|
-|grp_fu_445_p_din1         |  out|   32|  ap_ctrl_hs|  mdl<4>_Pipeline_VITIS_LOOP_10_18|  return value|
-|grp_fu_445_p_opcode       |  out|    2|  ap_ctrl_hs|  mdl<4>_Pipeline_VITIS_LOOP_10_18|  return value|
-|grp_fu_445_p_dout0        |   in|   32|  ap_ctrl_hs|  mdl<4>_Pipeline_VITIS_LOOP_10_18|  return value|
-|grp_fu_445_p_ce           |  out|    1|  ap_ctrl_hs|  mdl<4>_Pipeline_VITIS_LOOP_10_18|  return value|
 |noise_eigvals_2_address0  |  out|    2|   ap_memory|                   noise_eigvals_2|         array|
 |noise_eigvals_2_ce0       |  out|    1|   ap_memory|                   noise_eigvals_2|         array|
 |noise_eigvals_2_q0        |   in|   32|   ap_memory|                   noise_eigvals_2|         array|

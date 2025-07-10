@@ -34,7 +34,19 @@ module top_entry_proc (
         args_c_c_num_data_valid,
         args_c_c_fifo_cap,
         args_c_c_full_n,
-        args_c_c_write
+        args_c_c_write,
+        p_read3,
+        args_vec_iters_c_din,
+        args_vec_iters_c_num_data_valid,
+        args_vec_iters_c_fifo_cap,
+        args_vec_iters_c_full_n,
+        args_vec_iters_c_write,
+        p_read4,
+        args_val_iters_c_din,
+        args_val_iters_c_num_data_valid,
+        args_val_iters_c_fifo_cap,
+        args_val_iters_c_full_n,
+        args_val_iters_c_write
 );
 
 parameter    ap_ST_fsm_state1 = 1'd1;
@@ -67,6 +79,18 @@ input  [4:0] args_c_c_num_data_valid;
 input  [4:0] args_c_c_fifo_cap;
 input   args_c_c_full_n;
 output   args_c_c_write;
+input  [31:0] p_read3;
+output  [31:0] args_vec_iters_c_din;
+input  [2:0] args_vec_iters_c_num_data_valid;
+input  [2:0] args_vec_iters_c_fifo_cap;
+input   args_vec_iters_c_full_n;
+output   args_vec_iters_c_write;
+input  [31:0] p_read4;
+output  [31:0] args_val_iters_c_din;
+input  [3:0] args_val_iters_c_num_data_valid;
+input  [3:0] args_val_iters_c_fifo_cap;
+input   args_val_iters_c_full_n;
+output   args_val_iters_c_write;
 
 reg ap_done;
 reg ap_idle;
@@ -81,7 +105,11 @@ reg    internal_ap_ready;
 reg    args_Delta_c_blk_n;
 reg    args_frequency_c_blk_n;
 reg    args_c_c_blk_n;
+reg    args_vec_iters_c_blk_n;
+reg    args_val_iters_c_blk_n;
 reg    ap_block_state1;
+reg    args_val_iters_c_write_local;
+reg    args_vec_iters_c_write_local;
 reg    args_c_c_write_local;
 reg    args_frequency_c_write_local;
 reg    args_Delta_c_write_local;
@@ -201,6 +229,38 @@ always @ (*) begin
 end
 
 always @ (*) begin
+    if ((~((real_start == 1'b0) | (ap_done_reg == 1'b1)) & (1'b1 == ap_CS_fsm_state1))) begin
+        args_val_iters_c_blk_n = args_val_iters_c_full_n;
+    end else begin
+        args_val_iters_c_blk_n = 1'b1;
+    end
+end
+
+always @ (*) begin
+    if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
+        args_val_iters_c_write_local = 1'b1;
+    end else begin
+        args_val_iters_c_write_local = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if ((~((real_start == 1'b0) | (ap_done_reg == 1'b1)) & (1'b1 == ap_CS_fsm_state1))) begin
+        args_vec_iters_c_blk_n = args_vec_iters_c_full_n;
+    end else begin
+        args_vec_iters_c_blk_n = 1'b1;
+    end
+end
+
+always @ (*) begin
+    if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
+        args_vec_iters_c_write_local = 1'b1;
+    end else begin
+        args_vec_iters_c_write_local = 1'b0;
+    end
+end
+
+always @ (*) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         internal_ap_ready = 1'b1;
     end else begin
@@ -238,7 +298,7 @@ end
 assign ap_CS_fsm_state1 = ap_CS_fsm[32'd0];
 
 always @ (*) begin
-    ap_block_state1 = ((real_start == 1'b0) | (args_c_c_full_n == 1'b0) | (args_frequency_c_full_n == 1'b0) | (args_Delta_c_full_n == 1'b0) | (ap_done_reg == 1'b1));
+    ap_block_state1 = ((real_start == 1'b0) | (args_val_iters_c_full_n == 1'b0) | (args_vec_iters_c_full_n == 1'b0) | (args_c_c_full_n == 1'b0) | (args_frequency_c_full_n == 1'b0) | (args_Delta_c_full_n == 1'b0) | (ap_done_reg == 1'b1));
 end
 
 assign ap_ready = internal_ap_ready;
@@ -254,6 +314,14 @@ assign args_c_c_write = args_c_c_write_local;
 assign args_frequency_c_din = p_read1;
 
 assign args_frequency_c_write = args_frequency_c_write_local;
+
+assign args_val_iters_c_din = p_read4;
+
+assign args_val_iters_c_write = args_val_iters_c_write_local;
+
+assign args_vec_iters_c_din = p_read3;
+
+assign args_vec_iters_c_write = args_vec_iters_c_write_local;
 
 assign start_out = real_start;
 

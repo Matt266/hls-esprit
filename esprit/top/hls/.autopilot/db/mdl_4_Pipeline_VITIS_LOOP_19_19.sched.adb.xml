@@ -91,7 +91,7 @@ newFuncRoot:3 %store_ln18 = store i32 1, i32 %product
 
 <Node id="7" bw="0" op_0_bw="0">
 <![CDATA[
-newFuncRoot:4 %br_ln0 = br void %for.inc.i59
+newFuncRoot:4 %br_ln0 = br void %for.inc.i59.i
 
 ]]></Node>
 <StgValue><ssdm name="br_ln0"/></StgValue>
@@ -106,7 +106,7 @@ newFuncRoot:4 %br_ln0 = br void %for.inc.i59
 
 <Node id="9" bw="2" op_0_bw="2" op_1_bw="0">
 <![CDATA[
-for.inc.i59:0 %i_8 = load i2 %i
+for.inc.i59.i:0 %i_8 = load i2 %i
 
 ]]></Node>
 <StgValue><ssdm name="i_8"/></StgValue>
@@ -121,7 +121,7 @@ for.inc.i59:0 %i_8 = load i2 %i
 
 <Node id="10" bw="1" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-for.inc.i59:1 %icmp_ln19 = icmp_eq  i2 %i_8, i2 2
+for.inc.i59.i:1 %icmp_ln19 = icmp_eq  i2 %i_8, i2 2
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln19"/></StgValue>
@@ -136,7 +136,7 @@ for.inc.i59:1 %icmp_ln19 = icmp_eq  i2 %i_8, i2 2
 
 <Node id="11" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64">
 <![CDATA[
-for.inc.i59:2 %speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 2, i64 2, i64 2
+for.inc.i59.i:2 %speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 2, i64 2, i64 2
 
 ]]></Node>
 <StgValue><ssdm name="speclooptripcount_ln0"/></StgValue>
@@ -151,7 +151,7 @@ for.inc.i59:2 %speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoop
 
 <Node id="12" bw="2" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-for.inc.i59:3 %add_ln19 = add i2 %i_8, i2 1
+for.inc.i59.i:3 %add_ln19 = add i2 %i_8, i2 1
 
 ]]></Node>
 <StgValue><ssdm name="add_ln19"/></StgValue>
@@ -166,7 +166,7 @@ for.inc.i59:3 %add_ln19 = add i2 %i_8, i2 1
 
 <Node id="13" bw="0" op_0_bw="1" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-for.inc.i59:4 %br_ln19 = br i1 %icmp_ln19, void %for.inc.i59.split, void %_Z14geometric_meaniPf.exit78.exitStub
+for.inc.i59.i:4 %br_ln19 = br i1 %icmp_ln19, void %for.inc.i59.split.i, void %_Z14geometric_meaniPf.exit78.i.exitStub
 
 ]]></Node>
 <StgValue><ssdm name="br_ln19"/></StgValue>
@@ -182,7 +182,7 @@ for.inc.i59:4 %br_ln19 = br i1 %icmp_ln19, void %for.inc.i59.split, void %_Z14ge
 
 <Node id="16" bw="64" op_0_bw="2">
 <![CDATA[
-for.inc.i59.split:1 %zext_ln19 = zext i2 %i_8
+for.inc.i59.split.i:1 %zext_ln19 = zext i2 %i_8
 
 ]]></Node>
 <StgValue><ssdm name="zext_ln19"/></StgValue>
@@ -198,7 +198,7 @@ for.inc.i59.split:1 %zext_ln19 = zext i2 %i_8
 
 <Node id="19" bw="2" op_0_bw="32" op_1_bw="64" op_2_bw="64">
 <![CDATA[
-for.inc.i59.split:4 %noise_eigvals_2_addr = getelementptr i32 %noise_eigvals_2, i64 0, i64 %zext_ln19
+for.inc.i59.split.i:4 %noise_eigvals_2_addr = getelementptr i32 %noise_eigvals_2, i64 0, i64 %zext_ln19
 
 ]]></Node>
 <StgValue><ssdm name="noise_eigvals_2_addr"/></StgValue>
@@ -214,7 +214,7 @@ for.inc.i59.split:4 %noise_eigvals_2_addr = getelementptr i32 %noise_eigvals_2, 
 
 <Node id="20" bw="32" op_0_bw="2">
 <![CDATA[
-for.inc.i59.split:5 %noise_eigvals_2_load = load i2 %noise_eigvals_2_addr
+for.inc.i59.split.i:5 %noise_eigvals_2_load = load i2 %noise_eigvals_2_addr
 
 ]]></Node>
 <StgValue><ssdm name="noise_eigvals_2_load"/></StgValue>
@@ -230,7 +230,7 @@ for.inc.i59.split:5 %noise_eigvals_2_load = load i2 %noise_eigvals_2_addr
 
 <Node id="22" bw="0" op_0_bw="2" op_1_bw="2" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-for.inc.i59.split:7 %store_ln19 = store i2 %add_ln19, i2 %i
+for.inc.i59.split.i:7 %store_ln19 = store i2 %add_ln19, i2 %i
 
 ]]></Node>
 <StgValue><ssdm name="store_ln19"/></StgValue>
@@ -248,7 +248,7 @@ for.inc.i59.split:7 %store_ln19 = store i2 %add_ln19, i2 %i
 
 <Node id="15" bw="32" op_0_bw="32" op_1_bw="0">
 <![CDATA[
-for.inc.i59.split:0 %product_load_1 = load i32 %product
+for.inc.i59.split.i:0 %product_load_1 = load i32 %product
 
 ]]></Node>
 <StgValue><ssdm name="product_load_1"/></StgValue>
@@ -263,7 +263,7 @@ for.inc.i59.split:0 %product_load_1 = load i32 %product
 
 <Node id="20" bw="32" op_0_bw="2">
 <![CDATA[
-for.inc.i59.split:5 %noise_eigvals_2_load = load i2 %noise_eigvals_2_addr
+for.inc.i59.split.i:5 %noise_eigvals_2_load = load i2 %noise_eigvals_2_addr
 
 ]]></Node>
 <StgValue><ssdm name="noise_eigvals_2_load"/></StgValue>
@@ -278,7 +278,7 @@ for.inc.i59.split:5 %noise_eigvals_2_load = load i2 %noise_eigvals_2_addr
 
 <Node id="21" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.inc.i59.split:6 %product_1 = fmul i32 %product_load_1, i32 %noise_eigvals_2_load
+for.inc.i59.split.i:6 %product_1 = fmul i32 %product_load_1, i32 %noise_eigvals_2_load
 
 ]]></Node>
 <StgValue><ssdm name="product_1"/></StgValue>
@@ -294,7 +294,7 @@ for.inc.i59.split:6 %product_1 = fmul i32 %product_load_1, i32 %noise_eigvals_2_
 
 <Node id="26" bw="32" op_0_bw="32" op_1_bw="0">
 <![CDATA[
-_Z14geometric_meaniPf.exit78.exitStub:0 %product_load = load i32 %product
+_Z14geometric_meaniPf.exit78.i.exitStub:0 %product_load = load i32 %product
 
 ]]></Node>
 <StgValue><ssdm name="product_load"/></StgValue>
@@ -310,7 +310,7 @@ _Z14geometric_meaniPf.exit78.exitStub:0 %product_load = load i32 %product
 
 <Node id="27" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32">
 <![CDATA[
-_Z14geometric_meaniPf.exit78.exitStub:1 %write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %product_5_out, i32 %product_load
+_Z14geometric_meaniPf.exit78.i.exitStub:1 %write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %product_5_out, i32 %product_load
 
 ]]></Node>
 <StgValue><ssdm name="write_ln0"/></StgValue>
@@ -326,7 +326,7 @@ _Z14geometric_meaniPf.exit78.exitStub:1 %write_ln0 = write void @_ssdm_op_Write.
 
 <Node id="28" bw="0">
 <![CDATA[
-_Z14geometric_meaniPf.exit78.exitStub:2 %ret_ln0 = ret
+_Z14geometric_meaniPf.exit78.i.exitStub:2 %ret_ln0 = ret
 
 ]]></Node>
 <StgValue><ssdm name="ret_ln0"/></StgValue>
@@ -344,7 +344,7 @@ _Z14geometric_meaniPf.exit78.exitStub:2 %ret_ln0 = ret
 
 <Node id="17" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc.i59.split:2 %specpipeline_ln20 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6
+for.inc.i59.split.i:2 %specpipeline_ln20 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln20"/></StgValue>
@@ -359,7 +359,7 @@ for.inc.i59.split:2 %specpipeline_ln20 = specpipeline void @_ssdm_op_SpecPipelin
 
 <Node id="18" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.inc.i59.split:3 %specloopname_ln19 = specloopname void @_ssdm_op_SpecLoopName, void @empty_36
+for.inc.i59.split.i:3 %specloopname_ln19 = specloopname void @_ssdm_op_SpecLoopName, void @empty_32
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln19"/></StgValue>
@@ -374,7 +374,7 @@ for.inc.i59.split:3 %specloopname_ln19 = specloopname void @_ssdm_op_SpecLoopNam
 
 <Node id="21" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.inc.i59.split:6 %product_1 = fmul i32 %product_load_1, i32 %noise_eigvals_2_load
+for.inc.i59.split.i:6 %product_1 = fmul i32 %product_load_1, i32 %noise_eigvals_2_load
 
 ]]></Node>
 <StgValue><ssdm name="product_1"/></StgValue>
@@ -389,7 +389,7 @@ for.inc.i59.split:6 %product_1 = fmul i32 %product_load_1, i32 %noise_eigvals_2_
 
 <Node id="23" bw="0" op_0_bw="32" op_1_bw="32" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-for.inc.i59.split:8 %store_ln18 = store i32 %product_1, i32 %product
+for.inc.i59.split.i:8 %store_ln18 = store i32 %product_1, i32 %product
 
 ]]></Node>
 <StgValue><ssdm name="store_ln18"/></StgValue>
@@ -404,7 +404,7 @@ for.inc.i59.split:8 %store_ln18 = store i32 %product_1, i32 %product
 
 <Node id="24" bw="0" op_0_bw="0">
 <![CDATA[
-for.inc.i59.split:9 %br_ln19 = br void %for.inc.i59
+for.inc.i59.split.i:9 %br_ln19 = br void %for.inc.i59.i
 
 ]]></Node>
 <StgValue><ssdm name="br_ln19"/></StgValue>

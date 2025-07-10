@@ -220,7 +220,7 @@ newFuncRoot:4 %sext_ln785_cast = sext i32 %sext_ln785_read
 
 <Node id="22" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:5 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_4, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:5 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_4, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -235,7 +235,7 @@ newFuncRoot:5 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i
 
 <Node id="23" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_3, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_3, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -250,7 +250,7 @@ newFuncRoot:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i
 
 <Node id="24" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:7 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_2, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:7 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_2, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -265,7 +265,7 @@ newFuncRoot:7 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i
 
 <Node id="25" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:8 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_1, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:8 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_1, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -280,7 +280,7 @@ newFuncRoot:8 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i
 
 <Node id="26" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:9 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_0, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:9 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_0, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -295,7 +295,7 @@ newFuncRoot:9 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i
 
 <Node id="27" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:10 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_2, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:10 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_2, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -310,7 +310,7 @@ newFuncRoot:10 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, 
 
 <Node id="28" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:11 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_1, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:11 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_1, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -325,7 +325,7 @@ newFuncRoot:11 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, 
 
 <Node id="29" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:12 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:12 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -1348,10 +1348,10 @@ if.then.i_ifconv:9 %v_14 = bitcast i32 %t_10
 
 <Node id="92" bw="8" op_0_bw="8" op_1_bw="32" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-if.then.i_ifconv:10 %tmp_60 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %data_8, i32 23, i32 30
+if.then.i_ifconv:10 %tmp_53 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %data_8, i32 23, i32 30
 
 ]]></Node>
-<StgValue><ssdm name="tmp_60"/></StgValue>
+<StgValue><ssdm name="tmp_53"/></StgValue>
 </operation>
 
 <operation id="100" st_id="4" stage="1" lat="1">
@@ -1365,10 +1365,10 @@ if.then.i_ifconv:10 %tmp_60 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32,
 
 <Node id="93" bw="8" op_0_bw="8" op_1_bw="32" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-if.then.i_ifconv:11 %tmp_61 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %data_9, i32 23, i32 30
+if.then.i_ifconv:11 %tmp_54 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %data_9, i32 23, i32 30
 
 ]]></Node>
-<StgValue><ssdm name="tmp_61"/></StgValue>
+<StgValue><ssdm name="tmp_54"/></StgValue>
 </operation>
 
 <operation id="101" st_id="4" stage="1" lat="1">
@@ -1382,7 +1382,7 @@ if.then.i_ifconv:11 %tmp_61 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32,
 
 <Node id="94" bw="1" op_0_bw="8" op_1_bw="8">
 <![CDATA[
-if.then.i_ifconv:12 %icmp_ln221 = icmp_ne  i8 %tmp_60, i8 255
+if.then.i_ifconv:12 %icmp_ln221 = icmp_ne  i8 %tmp_53, i8 255
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln221"/></StgValue>
@@ -1433,7 +1433,7 @@ if.then.i_ifconv:14 %or_ln221 = or i1 %icmp_ln221_15, i1 %icmp_ln221
 
 <Node id="97" bw="1" op_0_bw="8" op_1_bw="8">
 <![CDATA[
-if.then.i_ifconv:15 %icmp_ln221_16 = icmp_ne  i8 %tmp_61, i8 255
+if.then.i_ifconv:15 %icmp_ln221_16 = icmp_ne  i8 %tmp_54, i8 255
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln221_16"/></StgValue>
@@ -1501,10 +1501,10 @@ if.then.i_ifconv:18 %and_ln221 = and i1 %or_ln221, i1 %or_ln221_7
 
 <Node id="101" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-if.then.i_ifconv:19 %tmp_62 = fcmp_ogt  i32 %v, i32 %v_14
+if.then.i_ifconv:19 %tmp_55 = fcmp_ogt  i32 %v, i32 %v_14
 
 ]]></Node>
-<StgValue><ssdm name="tmp_62"/></StgValue>
+<StgValue><ssdm name="tmp_55"/></StgValue>
 </operation>
 
 <operation id="109" st_id="4" stage="1" lat="1">
@@ -1518,7 +1518,7 @@ if.then.i_ifconv:19 %tmp_62 = fcmp_ogt  i32 %v, i32 %v_14
 
 <Node id="102" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-if.then.i_ifconv:20 %and_ln221_14 = and i1 %and_ln221, i1 %tmp_62
+if.then.i_ifconv:20 %and_ln221_14 = and i1 %and_ln221, i1 %tmp_55
 
 ]]></Node>
 <StgValue><ssdm name="and_ln221_14"/></StgValue>
@@ -1535,10 +1535,10 @@ if.then.i_ifconv:20 %and_ln221_14 = and i1 %and_ln221, i1 %tmp_62
 
 <Node id="103" bw="8" op_0_bw="8" op_1_bw="32" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-if.then.i_ifconv:21 %tmp_63 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %data, i32 23, i32 30
+if.then.i_ifconv:21 %tmp_56 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %data, i32 23, i32 30
 
 ]]></Node>
-<StgValue><ssdm name="tmp_63"/></StgValue>
+<StgValue><ssdm name="tmp_56"/></StgValue>
 </operation>
 
 <operation id="111" st_id="4" stage="1" lat="1">
@@ -1552,7 +1552,7 @@ if.then.i_ifconv:21 %tmp_63 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32,
 
 <Node id="104" bw="1" op_0_bw="8" op_1_bw="8">
 <![CDATA[
-if.then.i_ifconv:22 %icmp_ln221_18 = icmp_ne  i8 %tmp_63, i8 255
+if.then.i_ifconv:22 %icmp_ln221_18 = icmp_ne  i8 %tmp_56, i8 255
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln221_18"/></StgValue>
@@ -1620,10 +1620,10 @@ if.then.i_ifconv:25 %and_ln221_15 = and i1 %or_ln221, i1 %or_ln221_8
 
 <Node id="108" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-if.then.i_ifconv:26 %tmp_64 = fcmp_ogt  i32 %v, i32 %v_15
+if.then.i_ifconv:26 %tmp_57 = fcmp_ogt  i32 %v, i32 %v_15
 
 ]]></Node>
-<StgValue><ssdm name="tmp_64"/></StgValue>
+<StgValue><ssdm name="tmp_57"/></StgValue>
 </operation>
 
 <operation id="116" st_id="4" stage="1" lat="1">
@@ -1637,7 +1637,7 @@ if.then.i_ifconv:26 %tmp_64 = fcmp_ogt  i32 %v, i32 %v_15
 
 <Node id="109" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-if.then.i_ifconv:27 %and_ln221_16 = and i1 %and_ln221_15, i1 %tmp_64
+if.then.i_ifconv:27 %and_ln221_16 = and i1 %and_ln221_15, i1 %tmp_57
 
 ]]></Node>
 <StgValue><ssdm name="and_ln221_16"/></StgValue>
@@ -1654,10 +1654,10 @@ if.then.i_ifconv:27 %and_ln221_16 = and i1 %and_ln221_15, i1 %tmp_64
 
 <Node id="110" bw="8" op_0_bw="8" op_1_bw="32" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-if.then.i_ifconv:28 %tmp_65 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %data_7, i32 23, i32 30
+if.then.i_ifconv:28 %tmp_58 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %data_7, i32 23, i32 30
 
 ]]></Node>
-<StgValue><ssdm name="tmp_65"/></StgValue>
+<StgValue><ssdm name="tmp_58"/></StgValue>
 </operation>
 
 <operation id="118" st_id="4" stage="1" lat="1">
@@ -1671,7 +1671,7 @@ if.then.i_ifconv:28 %tmp_65 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32,
 
 <Node id="111" bw="1" op_0_bw="8" op_1_bw="8">
 <![CDATA[
-if.then.i_ifconv:29 %icmp_ln221_20 = icmp_ne  i8 %tmp_65, i8 255
+if.then.i_ifconv:29 %icmp_ln221_20 = icmp_ne  i8 %tmp_58, i8 255
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln221_20"/></StgValue>
@@ -1739,10 +1739,10 @@ if.then.i_ifconv:32 %and_ln221_17 = and i1 %or_ln221, i1 %or_ln221_9
 
 <Node id="115" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-if.then.i_ifconv:33 %tmp_66 = fcmp_ogt  i32 %v, i32 %v_16
+if.then.i_ifconv:33 %tmp_59 = fcmp_ogt  i32 %v, i32 %v_16
 
 ]]></Node>
-<StgValue><ssdm name="tmp_66"/></StgValue>
+<StgValue><ssdm name="tmp_59"/></StgValue>
 </operation>
 
 <operation id="123" st_id="4" stage="1" lat="1">
@@ -1756,7 +1756,7 @@ if.then.i_ifconv:33 %tmp_66 = fcmp_ogt  i32 %v, i32 %v_16
 
 <Node id="116" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-if.then.i_ifconv:34 %and_ln221_18 = and i1 %and_ln221_17, i1 %tmp_66
+if.then.i_ifconv:34 %and_ln221_18 = and i1 %and_ln221_17, i1 %tmp_59
 
 ]]></Node>
 <StgValue><ssdm name="and_ln221_18"/></StgValue>
@@ -1807,10 +1807,10 @@ if.then.i_ifconv:36 %and_ln221_3 = and i1 %and_ln221_19, i1 %and_ln221_14
 
 <Node id="119" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-if.then.i_ifconv:37 %tmp_67 = fcmp_ogt  i32 %v_14, i32 %v
+if.then.i_ifconv:37 %tmp_60 = fcmp_ogt  i32 %v_14, i32 %v
 
 ]]></Node>
-<StgValue><ssdm name="tmp_67"/></StgValue>
+<StgValue><ssdm name="tmp_60"/></StgValue>
 </operation>
 
 <operation id="127" st_id="4" stage="1" lat="1">
@@ -1824,7 +1824,7 @@ if.then.i_ifconv:37 %tmp_67 = fcmp_ogt  i32 %v_14, i32 %v
 
 <Node id="120" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-if.then.i_ifconv:38 %and_ln226 = and i1 %and_ln221, i1 %tmp_67
+if.then.i_ifconv:38 %and_ln226 = and i1 %and_ln221, i1 %tmp_60
 
 ]]></Node>
 <StgValue><ssdm name="and_ln226"/></StgValue>
@@ -1858,10 +1858,10 @@ if.then.i_ifconv:39 %and_ln226_14 = and i1 %or_ln221_7, i1 %or_ln221_8
 
 <Node id="122" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-if.then.i_ifconv:40 %tmp_68 = fcmp_ogt  i32 %v_14, i32 %v_15
+if.then.i_ifconv:40 %tmp_61 = fcmp_ogt  i32 %v_14, i32 %v_15
 
 ]]></Node>
-<StgValue><ssdm name="tmp_68"/></StgValue>
+<StgValue><ssdm name="tmp_61"/></StgValue>
 </operation>
 
 <operation id="130" st_id="4" stage="1" lat="1">
@@ -1875,7 +1875,7 @@ if.then.i_ifconv:40 %tmp_68 = fcmp_ogt  i32 %v_14, i32 %v_15
 
 <Node id="123" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-if.then.i_ifconv:41 %and_ln226_15 = and i1 %and_ln226_14, i1 %tmp_68
+if.then.i_ifconv:41 %and_ln226_15 = and i1 %and_ln226_14, i1 %tmp_61
 
 ]]></Node>
 <StgValue><ssdm name="and_ln226_15"/></StgValue>
@@ -1909,10 +1909,10 @@ if.then.i_ifconv:42 %and_ln226_16 = and i1 %or_ln221_7, i1 %or_ln221_9
 
 <Node id="125" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-if.then.i_ifconv:43 %tmp_69 = fcmp_ogt  i32 %v_14, i32 %v_16
+if.then.i_ifconv:43 %tmp_62 = fcmp_ogt  i32 %v_14, i32 %v_16
 
 ]]></Node>
-<StgValue><ssdm name="tmp_69"/></StgValue>
+<StgValue><ssdm name="tmp_62"/></StgValue>
 </operation>
 
 <operation id="133" st_id="4" stage="1" lat="1">
@@ -1926,7 +1926,7 @@ if.then.i_ifconv:43 %tmp_69 = fcmp_ogt  i32 %v_14, i32 %v_16
 
 <Node id="126" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-if.then.i_ifconv:44 %and_ln226_17 = and i1 %and_ln226_16, i1 %tmp_69
+if.then.i_ifconv:44 %and_ln226_17 = and i1 %and_ln226_16, i1 %tmp_62
 
 ]]></Node>
 <StgValue><ssdm name="and_ln226_17"/></StgValue>
@@ -1977,10 +1977,10 @@ if.then.i_ifconv:46 %and_ln226_3 = and i1 %and_ln226_18, i1 %and_ln226
 
 <Node id="129" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-if.then.i_ifconv:47 %tmp_70 = fcmp_ogt  i32 %v_15, i32 %v
+if.then.i_ifconv:47 %tmp_63 = fcmp_ogt  i32 %v_15, i32 %v
 
 ]]></Node>
-<StgValue><ssdm name="tmp_70"/></StgValue>
+<StgValue><ssdm name="tmp_63"/></StgValue>
 </operation>
 
 <operation id="137" st_id="4" stage="1" lat="1">
@@ -1994,7 +1994,7 @@ if.then.i_ifconv:47 %tmp_70 = fcmp_ogt  i32 %v_15, i32 %v
 
 <Node id="130" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-if.then.i_ifconv:48 %and_ln231_18 = and i1 %and_ln221_15, i1 %tmp_70
+if.then.i_ifconv:48 %and_ln231_18 = and i1 %and_ln221_15, i1 %tmp_63
 
 ]]></Node>
 <StgValue><ssdm name="and_ln231_18"/></StgValue>
@@ -2011,10 +2011,10 @@ if.then.i_ifconv:48 %and_ln231_18 = and i1 %and_ln221_15, i1 %tmp_70
 
 <Node id="131" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-if.then.i_ifconv:49 %tmp_71 = fcmp_ogt  i32 %v_15, i32 %v_14
+if.then.i_ifconv:49 %tmp_64 = fcmp_ogt  i32 %v_15, i32 %v_14
 
 ]]></Node>
-<StgValue><ssdm name="tmp_71"/></StgValue>
+<StgValue><ssdm name="tmp_64"/></StgValue>
 </operation>
 
 <operation id="139" st_id="4" stage="1" lat="1">
@@ -2028,7 +2028,7 @@ if.then.i_ifconv:49 %tmp_71 = fcmp_ogt  i32 %v_15, i32 %v_14
 
 <Node id="132" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-if.then.i_ifconv:50 %and_ln231_19 = and i1 %and_ln226_14, i1 %tmp_71
+if.then.i_ifconv:50 %and_ln231_19 = and i1 %and_ln226_14, i1 %tmp_64
 
 ]]></Node>
 <StgValue><ssdm name="and_ln231_19"/></StgValue>
@@ -2062,10 +2062,10 @@ if.then.i_ifconv:51 %and_ln231_20 = and i1 %or_ln221_8, i1 %or_ln221_9
 
 <Node id="134" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-if.then.i_ifconv:52 %tmp_72 = fcmp_ogt  i32 %v_15, i32 %v_16
+if.then.i_ifconv:52 %tmp_65 = fcmp_ogt  i32 %v_15, i32 %v_16
 
 ]]></Node>
-<StgValue><ssdm name="tmp_72"/></StgValue>
+<StgValue><ssdm name="tmp_65"/></StgValue>
 </operation>
 
 <operation id="142" st_id="4" stage="1" lat="1">
@@ -2079,7 +2079,7 @@ if.then.i_ifconv:52 %tmp_72 = fcmp_ogt  i32 %v_15, i32 %v_16
 
 <Node id="135" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-if.then.i_ifconv:53 %and_ln231_21 = and i1 %and_ln231_20, i1 %tmp_72
+if.then.i_ifconv:53 %and_ln231_21 = and i1 %and_ln231_20, i1 %tmp_65
 
 ]]></Node>
 <StgValue><ssdm name="and_ln231_21"/></StgValue>
@@ -2317,10 +2317,10 @@ if.then.i_ifconv:66 %bitcast_ln243_3 = bitcast i32 %largest_9
 
 <Node id="149" bw="8" op_0_bw="8" op_1_bw="32" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-if.then.i_ifconv:67 %tmp_73 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %bitcast_ln243_3, i32 23, i32 30
+if.then.i_ifconv:67 %tmp_66 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %bitcast_ln243_3, i32 23, i32 30
 
 ]]></Node>
-<StgValue><ssdm name="tmp_73"/></StgValue>
+<StgValue><ssdm name="tmp_66"/></StgValue>
 </operation>
 
 <operation id="157" st_id="4" stage="1" lat="1">
@@ -2351,7 +2351,7 @@ if.then.i_ifconv:68 %trunc_ln243_3 = trunc i32 %bitcast_ln243_3
 
 <Node id="151" bw="1" op_0_bw="8" op_1_bw="8">
 <![CDATA[
-if.then.i_ifconv:69 %icmp_ln243_8 = icmp_ne  i8 %tmp_73, i8 255
+if.then.i_ifconv:69 %icmp_ln243_8 = icmp_ne  i8 %tmp_66, i8 255
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln243_8"/></StgValue>
@@ -2402,10 +2402,10 @@ if.then.i_ifconv:71 %or_ln243_3 = or i1 %icmp_ln243_9, i1 %icmp_ln243_8
 
 <Node id="154" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-if.then.i_ifconv:72 %tmp_74 = fcmp_oeq  i32 %largest_9, i32 0
+if.then.i_ifconv:72 %tmp_67 = fcmp_oeq  i32 %largest_9, i32 0
 
 ]]></Node>
-<StgValue><ssdm name="tmp_74"/></StgValue>
+<StgValue><ssdm name="tmp_67"/></StgValue>
 </operation>
 
 <operation id="162" st_id="4" stage="1" lat="1">
@@ -2419,7 +2419,7 @@ if.then.i_ifconv:72 %tmp_74 = fcmp_oeq  i32 %largest_9, i32 0
 
 <Node id="155" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-if.then.i_ifconv:73 %and_ln243_3 = and i1 %or_ln243_3, i1 %tmp_74
+if.then.i_ifconv:73 %and_ln243_3 = and i1 %or_ln243_3, i1 %tmp_67
 
 ]]></Node>
 <StgValue><ssdm name="and_ln243_3"/></StgValue>
@@ -2619,10 +2619,10 @@ if.else27.i:3 %or_ln231 = or i1 %icmp_ln231_7, i1 %icmp_ln231
 
 <Node id="217" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-if.else27.i:4 %tmp_55 = fcmp_ogt  i32 %v_15, i32 0
+if.else27.i:4 %tmp_48 = fcmp_ogt  i32 %v_15, i32 0
 
 ]]></Node>
-<StgValue><ssdm name="tmp_55"/></StgValue>
+<StgValue><ssdm name="tmp_48"/></StgValue>
 </operation>
 
 <operation id="175" st_id="4" stage="1" lat="1">
@@ -2636,10 +2636,10 @@ if.else27.i:4 %tmp_55 = fcmp_ogt  i32 %v_15, i32 0
 
 <Node id="218" bw="8" op_0_bw="8" op_1_bw="32" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-if.else27.i:5 %tmp_56 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %data_7, i32 23, i32 30
+if.else27.i:5 %tmp_49 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %data_7, i32 23, i32 30
 
 ]]></Node>
-<StgValue><ssdm name="tmp_56"/></StgValue>
+<StgValue><ssdm name="tmp_49"/></StgValue>
 </operation>
 
 <operation id="176" st_id="4" stage="1" lat="1">
@@ -2653,7 +2653,7 @@ if.else27.i:5 %tmp_56 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %
 
 <Node id="219" bw="1" op_0_bw="8" op_1_bw="8">
 <![CDATA[
-if.else27.i:6 %icmp_ln231_8 = icmp_ne  i8 %tmp_56, i8 255
+if.else27.i:6 %icmp_ln231_8 = icmp_ne  i8 %tmp_49, i8 255
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln231_8"/></StgValue>
@@ -2721,10 +2721,10 @@ if.else27.i:9 %and_ln231_16 = and i1 %or_ln231, i1 %or_ln231_3
 
 <Node id="223" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-if.else27.i:10 %tmp_57 = fcmp_ogt  i32 %v_15, i32 %v_16
+if.else27.i:10 %tmp_50 = fcmp_ogt  i32 %v_15, i32 %v_16
 
 ]]></Node>
-<StgValue><ssdm name="tmp_57"/></StgValue>
+<StgValue><ssdm name="tmp_50"/></StgValue>
 </operation>
 
 <operation id="181" st_id="4" stage="1" lat="1">
@@ -2738,7 +2738,7 @@ if.else27.i:10 %tmp_57 = fcmp_ogt  i32 %v_15, i32 %v_16
 
 <Node id="224" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-if.else27.i:11 %and_ln231_17 = and i1 %and_ln231_16, i1 %tmp_57
+if.else27.i:11 %and_ln231_17 = and i1 %and_ln231_16, i1 %tmp_50
 
 ]]></Node>
 <StgValue><ssdm name="and_ln231_17"/></StgValue>
@@ -2755,7 +2755,7 @@ if.else27.i:11 %and_ln231_17 = and i1 %and_ln231_16, i1 %tmp_57
 
 <Node id="225" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-if.else27.i:12 %and_ln231 = and i1 %and_ln231_17, i1 %tmp_55
+if.else27.i:12 %and_ln231 = and i1 %and_ln231_17, i1 %tmp_48
 
 ]]></Node>
 <StgValue><ssdm name="and_ln231"/></StgValue>
@@ -2823,10 +2823,10 @@ if.else27.i:15 %bitcast_ln243 = bitcast i32 %largest_7
 
 <Node id="229" bw="8" op_0_bw="8" op_1_bw="32" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-if.else27.i:16 %tmp_58 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %bitcast_ln243, i32 23, i32 30
+if.else27.i:16 %tmp_51 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %bitcast_ln243, i32 23, i32 30
 
 ]]></Node>
-<StgValue><ssdm name="tmp_58"/></StgValue>
+<StgValue><ssdm name="tmp_51"/></StgValue>
 </operation>
 
 <operation id="187" st_id="4" stage="1" lat="1">
@@ -2857,7 +2857,7 @@ if.else27.i:17 %trunc_ln243 = trunc i32 %bitcast_ln243
 
 <Node id="231" bw="1" op_0_bw="8" op_1_bw="8">
 <![CDATA[
-if.else27.i:18 %icmp_ln243 = icmp_ne  i8 %tmp_58, i8 255
+if.else27.i:18 %icmp_ln243 = icmp_ne  i8 %tmp_51, i8 255
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln243"/></StgValue>
@@ -2908,10 +2908,10 @@ if.else27.i:20 %or_ln243 = or i1 %icmp_ln243_7, i1 %icmp_ln243
 
 <Node id="234" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-if.else27.i:21 %tmp_59 = fcmp_oeq  i32 %largest_7, i32 0
+if.else27.i:21 %tmp_52 = fcmp_oeq  i32 %largest_7, i32 0
 
 ]]></Node>
-<StgValue><ssdm name="tmp_59"/></StgValue>
+<StgValue><ssdm name="tmp_52"/></StgValue>
 </operation>
 
 <operation id="192" st_id="4" stage="1" lat="1">
@@ -2925,7 +2925,7 @@ if.else27.i:21 %tmp_59 = fcmp_oeq  i32 %largest_7, i32 0
 
 <Node id="235" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-if.else27.i:22 %and_ln243 = and i1 %or_ln243, i1 %tmp_59
+if.else27.i:22 %and_ln243 = and i1 %or_ln243, i1 %tmp_52
 
 ]]></Node>
 <StgValue><ssdm name="and_ln243"/></StgValue>
@@ -2959,10 +2959,10 @@ if.else27.i:23 %br_ln243 = br i1 %and_ln243, void %if.else29.i73.i, void %_ZN2xf
 
 <Node id="250" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-_ZN2xf6solver13qrf_magnitudeIfEET_N3hls9x_complexIS2_EES5_.exit75.i:1 %tmp_75 = fcmp_oeq  i32 %v_15, i32 0
+_ZN2xf6solver13qrf_magnitudeIfEET_N3hls9x_complexIS2_EES5_.exit75.i:1 %tmp_68 = fcmp_oeq  i32 %v_15, i32 0
 
 ]]></Node>
-<StgValue><ssdm name="tmp_75"/></StgValue>
+<StgValue><ssdm name="tmp_68"/></StgValue>
 </operation>
 
 <operation id="195" st_id="4" stage="1" lat="1">
@@ -2976,7 +2976,7 @@ _ZN2xf6solver13qrf_magnitudeIfEET_N3hls9x_complexIS2_EES5_.exit75.i:1 %tmp_75 = 
 
 <Node id="251" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-_ZN2xf6solver13qrf_magnitudeIfEET_N3hls9x_complexIS2_EES5_.exit75.i:2 %and_ln414_3 = and i1 %or_ln231, i1 %tmp_75
+_ZN2xf6solver13qrf_magnitudeIfEET_N3hls9x_complexIS2_EES5_.exit75.i:2 %and_ln414_3 = and i1 %or_ln231, i1 %tmp_68
 
 ]]></Node>
 <StgValue><ssdm name="and_ln414_3"/></StgValue>
@@ -2993,10 +2993,10 @@ _ZN2xf6solver13qrf_magnitudeIfEET_N3hls9x_complexIS2_EES5_.exit75.i:2 %and_ln414
 
 <Node id="252" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-_ZN2xf6solver13qrf_magnitudeIfEET_N3hls9x_complexIS2_EES5_.exit75.i:3 %tmp_76 = fcmp_oeq  i32 %v_16, i32 0
+_ZN2xf6solver13qrf_magnitudeIfEET_N3hls9x_complexIS2_EES5_.exit75.i:3 %tmp_69 = fcmp_oeq  i32 %v_16, i32 0
 
 ]]></Node>
-<StgValue><ssdm name="tmp_76"/></StgValue>
+<StgValue><ssdm name="tmp_69"/></StgValue>
 </operation>
 
 <operation id="197" st_id="4" stage="1" lat="1">
@@ -3010,7 +3010,7 @@ _ZN2xf6solver13qrf_magnitudeIfEET_N3hls9x_complexIS2_EES5_.exit75.i:3 %tmp_76 = 
 
 <Node id="253" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-_ZN2xf6solver13qrf_magnitudeIfEET_N3hls9x_complexIS2_EES5_.exit75.i:4 %and_ln415 = and i1 %or_ln231_3, i1 %tmp_76
+_ZN2xf6solver13qrf_magnitudeIfEET_N3hls9x_complexIS2_EES5_.exit75.i:4 %and_ln415 = and i1 %or_ln231_3, i1 %tmp_69
 
 ]]></Node>
 <StgValue><ssdm name="and_ln415"/></StgValue>
@@ -4779,7 +4779,7 @@ for.body49.split:3 %speclooptripcount_ln786 = speclooptripcount void @_ssdm_op_S
 
 <Node id="41" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body49.split:4 %specloopname_ln785 = specloopname void @_ssdm_op_SpecLoopName, void @empty_0
+for.body49.split:4 %specloopname_ln785 = specloopname void @_ssdm_op_SpecLoopName, void @empty_1
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln785"/></StgValue>

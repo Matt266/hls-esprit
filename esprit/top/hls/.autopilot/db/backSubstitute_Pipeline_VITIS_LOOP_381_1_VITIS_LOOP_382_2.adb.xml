@@ -70,7 +70,7 @@ newFuncRoot:2 %indvar_flatten = alloca i32 1
 
 <Node id="7" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -555,10 +555,10 @@ for.inc7:20 %empty = bitcast i32 %trunc_ln384
 
 <Node id="39" bw="32" op_0_bw="32">
 <![CDATA[
-for.inc7:21 %empty_209 = bitcast i32 %trunc_ln384_1
+for.inc7:21 %empty_216 = bitcast i32 %trunc_ln384_1
 
 ]]></Node>
-<StgValue><ssdm name="empty_209"/></StgValue>
+<StgValue><ssdm name="empty_216"/></StgValue>
 </operation>
 
 <operation id="40" st_id="2" stage="1" lat="1">
@@ -585,7 +585,7 @@ for.inc7:22 %store_ln384 = store i32 %empty, i4 %A_re_addr
 
 <Node id="41" bw="0" op_0_bw="32" op_1_bw="4">
 <![CDATA[
-for.inc7:23 %store_ln384 = store i32 %empty_209, i4 %A_im_addr
+for.inc7:23 %store_ln384 = store i32 %empty_216, i4 %A_im_addr
 
 ]]></Node>
 <StgValue><ssdm name="store_ln384"/></StgValue>
@@ -680,7 +680,7 @@ for.inc7:28 %br_ln382 = br void %for.inc
 </dataflow>
 <dataflow id="65" from="matrixRStrm" to="specinterface_ln0" fromId="58" toId="8">
 </dataflow>
-<dataflow id="67" from="empty_13" to="specinterface_ln0" fromId="66" toId="8">
+<dataflow id="67" from="empty_16" to="specinterface_ln0" fromId="66" toId="8">
 </dataflow>
 <dataflow id="69" from="StgValue_68" to="specinterface_ln0" fromId="68" toId="8">
 </dataflow>
@@ -840,13 +840,13 @@ for.inc7:28 %br_ln382 = br void %for.inc
 </dataflow>
 <dataflow id="166" from="trunc_ln384" to="empty" fromId="36" toId="38">
 </dataflow>
-<dataflow id="167" from="trunc_ln384_1" to="empty_209" fromId="37" toId="39">
+<dataflow id="167" from="trunc_ln384_1" to="empty_216" fromId="37" toId="39">
 </dataflow>
 <dataflow id="168" from="empty" to="store_ln384" fromId="38" toId="40">
 </dataflow>
 <dataflow id="169" from="A_re_addr" to="store_ln384" fromId="32" toId="40">
 </dataflow>
-<dataflow id="170" from="empty_209" to="store_ln384" fromId="39" toId="41">
+<dataflow id="170" from="empty_216" to="store_ln384" fromId="39" toId="41">
 </dataflow>
 <dataflow id="171" from="A_im_addr" to="store_ln384" fromId="33" toId="41">
 </dataflow>

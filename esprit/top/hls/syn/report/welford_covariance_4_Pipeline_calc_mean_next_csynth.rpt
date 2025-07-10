@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_4_Pipeline_calc_mean_next'
 ================================================================
-* Date:           Thu Jul 10 09:53:20 2025
+* Date:           Thu Jul 10 10:29:38 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -73,10 +73,10 @@
     +--------------------------+----------------------+---------+----+---+----+-----+
     |         Instance         |        Module        | BRAM_18K| DSP| FF| LUT| URAM|
     +--------------------------+----------------------+---------+----+---+----+-----+
-    |sparsemux_9_2_32_1_1_U33  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
-    |sparsemux_9_2_32_1_1_U34  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
-    |sparsemux_9_2_32_1_1_U35  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
-    |sparsemux_9_2_32_1_1_U36  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
+    |sparsemux_9_2_32_1_1_U40  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
+    |sparsemux_9_2_32_1_1_U41  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
+    |sparsemux_9_2_32_1_1_U42  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
+    |sparsemux_9_2_32_1_1_U43  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
     +--------------------------+----------------------+---------+----+---+----+-----+
     |Total                     |                      |        0|   0|  0|  80|    0|
     +--------------------------+----------------------+---------+----+---+----+-----+
@@ -102,24 +102,24 @@
     +---------------------+----------+----+---+----+------------+------------+
 
     * Multiplexer: 
-    +-------------------------+----+-----------+-----+-----------+
-    |           Name          | LUT| Input Size| Bits| Total Bits|
-    +-------------------------+----+-----------+-----+-----------+
-    |ap_done_int              |   9|          2|    1|          2|
-    |ap_enable_reg_pp0_iter1  |   9|          2|    1|          2|
-    |ap_sig_allocacmp_n       |   9|          2|    3|          6|
-    |mux_case_0208465_fu_110  |   9|          2|   32|         64|
-    |mux_case_0212491_fu_126  |   9|          2|   32|         64|
-    |mux_case_1209470_fu_114  |   9|          2|   32|         64|
-    |mux_case_1213496_fu_130  |   9|          2|   32|         64|
-    |mux_case_2210477_fu_118  |   9|          2|   32|         64|
-    |mux_case_2214503_fu_134  |   9|          2|   32|         64|
-    |mux_case_3211484_fu_122  |   9|          2|   32|         64|
-    |mux_case_3215510_fu_138  |   9|          2|   32|         64|
-    |n_1_fu_106               |   9|          2|    3|          6|
-    +-------------------------+----+-----------+-----+-----------+
-    |Total                    | 108|         24|  264|        528|
-    +-------------------------+----+-----------+-----+-----------+
+    +---------------------------+----+-----------+-----+-----------+
+    |            Name           | LUT| Input Size| Bits| Total Bits|
+    +---------------------------+----+-----------+-----+-----------+
+    |ap_done_int                |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1    |   9|          2|    1|          2|
+    |ap_sig_allocacmp_n         |   9|          2|    3|          6|
+    |mux_case_0208465_i_fu_110  |   9|          2|   32|         64|
+    |mux_case_0212491_i_fu_126  |   9|          2|   32|         64|
+    |mux_case_1209470_i_fu_114  |   9|          2|   32|         64|
+    |mux_case_1213496_i_fu_130  |   9|          2|   32|         64|
+    |mux_case_2210477_i_fu_118  |   9|          2|   32|         64|
+    |mux_case_2214503_i_fu_134  |   9|          2|   32|         64|
+    |mux_case_3211484_i_fu_122  |   9|          2|   32|         64|
+    |mux_case_3215510_i_fu_138  |   9|          2|   32|         64|
+    |n_1_fu_106                 |   9|          2|    3|          6|
+    +---------------------------+----+-----------+-----+-----------+
+    |Total                      | 108|         24|  264|        528|
+    +---------------------------+----+-----------+-----+-----------+
 
     * Register: 
     +----------------------------------+----+----+-----+-----------+
@@ -143,20 +143,20 @@
     |ap_loop_exit_ready_pp0_iter6_reg  |   1|   0|    1|          0|
     |ap_loop_exit_ready_pp0_iter7_reg  |   1|   0|    1|          0|
     |icmp_ln24_reg_682                 |   1|   0|    1|          0|
-    |mux_case_0208465_fu_110           |  32|   0|   32|          0|
-    |mux_case_0212491_fu_126           |  32|   0|   32|          0|
-    |mux_case_1209470_fu_114           |  32|   0|   32|          0|
-    |mux_case_1213496_fu_130           |  32|   0|   32|          0|
-    |mux_case_2210477_fu_118           |  32|   0|   32|          0|
-    |mux_case_2214503_fu_134           |  32|   0|   32|          0|
-    |mux_case_3211484_fu_122           |  32|   0|   32|          0|
-    |mux_case_3215510_fu_138           |  32|   0|   32|          0|
+    |mux_case_0208465_i_fu_110         |  32|   0|   32|          0|
+    |mux_case_0212491_i_fu_126         |  32|   0|   32|          0|
+    |mux_case_1209470_i_fu_114         |  32|   0|   32|          0|
+    |mux_case_1213496_i_fu_130         |  32|   0|   32|          0|
+    |mux_case_2210477_i_fu_118         |  32|   0|   32|          0|
+    |mux_case_2214503_i_fu_134         |  32|   0|   32|          0|
+    |mux_case_3211484_i_fu_122         |  32|   0|   32|          0|
+    |mux_case_3215510_i_fu_138         |  32|   0|   32|          0|
     |n_1_fu_106                        |   3|   0|    3|          0|
-    |tmp2_im_9_reg_717                 |  32|   0|   32|          0|
-    |tmp2_re_9_reg_712                 |  32|   0|   32|          0|
-    |tmp_im_1_reg_727                  |  32|   0|   32|          0|
+    |tmp2_im_reg_717                   |  32|   0|   32|          0|
+    |tmp2_re_reg_712                   |  32|   0|   32|          0|
+    |tmp_im_3_reg_727                  |  32|   0|   32|          0|
     |tmp_im_reg_706                    |  32|   0|   32|          0|
-    |tmp_re_1_reg_722                  |  32|   0|   32|          0|
+    |tmp_re_3_reg_722                  |  32|   0|   32|          0|
     |tmp_re_reg_700                    |  32|   0|   32|          0|
     |trunc_ln24_reg_686                |   2|   0|    2|          0|
     |icmp_ln24_reg_682                 |  64|  32|    1|          0|
@@ -173,83 +173,83 @@
 == Interface
 ================================================================
 * Summary: 
-+-----------------------------+-----+-----+------------+-----------------------------------------------+--------------+
-|          RTL Ports          | Dir | Bits|  Protocol  |                 Source Object                 |    C Type    |
-+-----------------------------+-----+-----+------------+-----------------------------------------------+--------------+
-|ap_clk                       |   in|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|ap_rst                       |   in|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|ap_start                     |   in|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|ap_done                      |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|ap_idle                      |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|ap_ready                     |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2013_p_din0           |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2013_p_din1           |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2013_p_opcode         |  out|    2|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2013_p_dout0          |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2013_p_ce             |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2017_p_din0           |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2017_p_din1           |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2017_p_opcode         |  out|    2|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2017_p_dout0          |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2017_p_ce             |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2021_p_din0           |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2021_p_din1           |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2021_p_opcode         |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2021_p_dout0          |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2021_p_ce             |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2025_p_din0           |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2025_p_din1           |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2025_p_opcode         |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2025_p_dout0          |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2025_p_ce             |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2029_p_din0           |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2029_p_din1           |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2029_p_dout0          |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2029_p_ce             |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2033_p_din0           |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2033_p_din1           |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2033_p_dout0          |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|grp_fu_2033_p_ce             |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
-|mux_case_3215512             |   in|   32|     ap_none|                               mux_case_3215512|        scalar|
-|mux_case_2214505             |   in|   32|     ap_none|                               mux_case_2214505|        scalar|
-|mux_case_1213498             |   in|   32|     ap_none|                               mux_case_1213498|        scalar|
-|mux_case_0212493             |   in|   32|     ap_none|                               mux_case_0212493|        scalar|
-|mux_case_3211486             |   in|   32|     ap_none|                               mux_case_3211486|        scalar|
-|mux_case_2210479             |   in|   32|     ap_none|                               mux_case_2210479|        scalar|
-|mux_case_1209472             |   in|   32|     ap_none|                               mux_case_1209472|        scalar|
-|mux_case_0208467             |   in|   32|     ap_none|                               mux_case_0208467|        scalar|
-|mux_case_0352_reload         |   in|   32|     ap_none|                           mux_case_0352_reload|        scalar|
-|mux_case_1356_reload         |   in|   32|     ap_none|                           mux_case_1356_reload|        scalar|
-|mux_case_2362_reload         |   in|   32|     ap_none|                           mux_case_2362_reload|        scalar|
-|mux_case_3368_reload         |   in|   32|     ap_none|                           mux_case_3368_reload|        scalar|
-|mux_case_0172374_reload      |   in|   32|     ap_none|                        mux_case_0172374_reload|        scalar|
-|mux_case_1173378_reload      |   in|   32|     ap_none|                        mux_case_1173378_reload|        scalar|
-|mux_case_2174384_reload      |   in|   32|     ap_none|                        mux_case_2174384_reload|        scalar|
-|mux_case_3175390_reload      |   in|   32|     ap_none|                        mux_case_3175390_reload|        scalar|
-|mux_case_0176396             |   in|   32|     ap_none|                               mux_case_0176396|        scalar|
-|mux_case_1177400             |   in|   32|     ap_none|                               mux_case_1177400|        scalar|
-|mux_case_2178406             |   in|   32|     ap_none|                               mux_case_2178406|        scalar|
-|mux_case_3179412             |   in|   32|     ap_none|                               mux_case_3179412|        scalar|
-|mux_case_0180418             |   in|   32|     ap_none|                               mux_case_0180418|        scalar|
-|mux_case_1181422             |   in|   32|     ap_none|                               mux_case_1181422|        scalar|
-|mux_case_2182428             |   in|   32|     ap_none|                               mux_case_2182428|        scalar|
-|mux_case_3183434             |   in|   32|     ap_none|                               mux_case_3183434|        scalar|
-|conv                         |   in|   32|     ap_none|                                           conv|        scalar|
-|mux_case_3215510_out         |  out|   32|      ap_vld|                           mux_case_3215510_out|       pointer|
-|mux_case_3215510_out_ap_vld  |  out|    1|      ap_vld|                           mux_case_3215510_out|       pointer|
-|mux_case_2214503_out         |  out|   32|      ap_vld|                           mux_case_2214503_out|       pointer|
-|mux_case_2214503_out_ap_vld  |  out|    1|      ap_vld|                           mux_case_2214503_out|       pointer|
-|mux_case_1213496_out         |  out|   32|      ap_vld|                           mux_case_1213496_out|       pointer|
-|mux_case_1213496_out_ap_vld  |  out|    1|      ap_vld|                           mux_case_1213496_out|       pointer|
-|mux_case_0212491_out         |  out|   32|      ap_vld|                           mux_case_0212491_out|       pointer|
-|mux_case_0212491_out_ap_vld  |  out|    1|      ap_vld|                           mux_case_0212491_out|       pointer|
-|mux_case_3211484_out         |  out|   32|      ap_vld|                           mux_case_3211484_out|       pointer|
-|mux_case_3211484_out_ap_vld  |  out|    1|      ap_vld|                           mux_case_3211484_out|       pointer|
-|mux_case_2210477_out         |  out|   32|      ap_vld|                           mux_case_2210477_out|       pointer|
-|mux_case_2210477_out_ap_vld  |  out|    1|      ap_vld|                           mux_case_2210477_out|       pointer|
-|mux_case_1209470_out         |  out|   32|      ap_vld|                           mux_case_1209470_out|       pointer|
-|mux_case_1209470_out_ap_vld  |  out|    1|      ap_vld|                           mux_case_1209470_out|       pointer|
-|mux_case_0208465_out         |  out|   32|      ap_vld|                           mux_case_0208465_out|       pointer|
-|mux_case_0208465_out_ap_vld  |  out|    1|      ap_vld|                           mux_case_0208465_out|       pointer|
-+-----------------------------+-----+-----+------------+-----------------------------------------------+--------------+
++-------------------------------+-----+-----+------------+-----------------------------------------------+--------------+
+|           RTL Ports           | Dir | Bits|  Protocol  |                 Source Object                 |    C Type    |
++-------------------------------+-----+-----+------------+-----------------------------------------------+--------------+
+|ap_clk                         |   in|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|ap_rst                         |   in|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|ap_start                       |   in|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|ap_done                        |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|ap_idle                        |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|ap_ready                       |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1987_p_din0             |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1987_p_din1             |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1987_p_opcode           |  out|    2|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1987_p_dout0            |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1987_p_ce               |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1991_p_din0             |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1991_p_din1             |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1991_p_opcode           |  out|    2|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1991_p_dout0            |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1991_p_ce               |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1995_p_din0             |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1995_p_din1             |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1995_p_opcode           |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1995_p_dout0            |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1995_p_ce               |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1999_p_din0             |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1999_p_din1             |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1999_p_opcode           |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1999_p_dout0            |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_1999_p_ce               |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_2003_p_din0             |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_2003_p_din1             |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_2003_p_dout0            |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_2003_p_ce               |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_2007_p_din0             |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_2007_p_din1             |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_2007_p_dout0            |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|grp_fu_2007_p_ce               |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_calc_mean_next|  return value|
+|mux_case_3215512_i             |   in|   32|     ap_none|                             mux_case_3215512_i|        scalar|
+|mux_case_2214505_i             |   in|   32|     ap_none|                             mux_case_2214505_i|        scalar|
+|mux_case_1213498_i             |   in|   32|     ap_none|                             mux_case_1213498_i|        scalar|
+|mux_case_0212493_i             |   in|   32|     ap_none|                             mux_case_0212493_i|        scalar|
+|mux_case_3211486_i             |   in|   32|     ap_none|                             mux_case_3211486_i|        scalar|
+|mux_case_2210479_i             |   in|   32|     ap_none|                             mux_case_2210479_i|        scalar|
+|mux_case_1209472_i             |   in|   32|     ap_none|                             mux_case_1209472_i|        scalar|
+|mux_case_0208467_i             |   in|   32|     ap_none|                             mux_case_0208467_i|        scalar|
+|mux_case_0352_i_reload         |   in|   32|     ap_none|                         mux_case_0352_i_reload|        scalar|
+|mux_case_1356_i_reload         |   in|   32|     ap_none|                         mux_case_1356_i_reload|        scalar|
+|mux_case_2362_i_reload         |   in|   32|     ap_none|                         mux_case_2362_i_reload|        scalar|
+|mux_case_3368_i_reload         |   in|   32|     ap_none|                         mux_case_3368_i_reload|        scalar|
+|mux_case_0172374_i_reload      |   in|   32|     ap_none|                      mux_case_0172374_i_reload|        scalar|
+|mux_case_1173378_i_reload      |   in|   32|     ap_none|                      mux_case_1173378_i_reload|        scalar|
+|mux_case_2174384_i_reload      |   in|   32|     ap_none|                      mux_case_2174384_i_reload|        scalar|
+|mux_case_3175390_i_reload      |   in|   32|     ap_none|                      mux_case_3175390_i_reload|        scalar|
+|mux_case_0176396_i             |   in|   32|     ap_none|                             mux_case_0176396_i|        scalar|
+|mux_case_1177400_i             |   in|   32|     ap_none|                             mux_case_1177400_i|        scalar|
+|mux_case_2178406_i             |   in|   32|     ap_none|                             mux_case_2178406_i|        scalar|
+|mux_case_3179412_i             |   in|   32|     ap_none|                             mux_case_3179412_i|        scalar|
+|mux_case_0180418_i             |   in|   32|     ap_none|                             mux_case_0180418_i|        scalar|
+|mux_case_1181422_i             |   in|   32|     ap_none|                             mux_case_1181422_i|        scalar|
+|mux_case_2182428_i             |   in|   32|     ap_none|                             mux_case_2182428_i|        scalar|
+|mux_case_3183434_i             |   in|   32|     ap_none|                             mux_case_3183434_i|        scalar|
+|conv_i                         |   in|   32|     ap_none|                                         conv_i|        scalar|
+|mux_case_3215510_i_out         |  out|   32|      ap_vld|                         mux_case_3215510_i_out|       pointer|
+|mux_case_3215510_i_out_ap_vld  |  out|    1|      ap_vld|                         mux_case_3215510_i_out|       pointer|
+|mux_case_2214503_i_out         |  out|   32|      ap_vld|                         mux_case_2214503_i_out|       pointer|
+|mux_case_2214503_i_out_ap_vld  |  out|    1|      ap_vld|                         mux_case_2214503_i_out|       pointer|
+|mux_case_1213496_i_out         |  out|   32|      ap_vld|                         mux_case_1213496_i_out|       pointer|
+|mux_case_1213496_i_out_ap_vld  |  out|    1|      ap_vld|                         mux_case_1213496_i_out|       pointer|
+|mux_case_0212491_i_out         |  out|   32|      ap_vld|                         mux_case_0212491_i_out|       pointer|
+|mux_case_0212491_i_out_ap_vld  |  out|    1|      ap_vld|                         mux_case_0212491_i_out|       pointer|
+|mux_case_3211484_i_out         |  out|   32|      ap_vld|                         mux_case_3211484_i_out|       pointer|
+|mux_case_3211484_i_out_ap_vld  |  out|    1|      ap_vld|                         mux_case_3211484_i_out|       pointer|
+|mux_case_2210477_i_out         |  out|   32|      ap_vld|                         mux_case_2210477_i_out|       pointer|
+|mux_case_2210477_i_out_ap_vld  |  out|    1|      ap_vld|                         mux_case_2210477_i_out|       pointer|
+|mux_case_1209470_i_out         |  out|   32|      ap_vld|                         mux_case_1209470_i_out|       pointer|
+|mux_case_1209470_i_out_ap_vld  |  out|    1|      ap_vld|                         mux_case_1209470_i_out|       pointer|
+|mux_case_0208465_i_out         |  out|   32|      ap_vld|                         mux_case_0208465_i_out|       pointer|
+|mux_case_0208465_i_out_ap_vld  |  out|    1|      ap_vld|                         mux_case_0208465_i_out|       pointer|
++-------------------------------+-----+-----+------------+-----------------------------------------------+--------------+
 

@@ -3714,7 +3714,7 @@
 					<Obj>
 						<type>0</type>
 						<id>73</id>
-						<name>tmp_61</name>
+						<name>tmp_35</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>102</lineNumber>
@@ -3773,7 +3773,7 @@
 					<Obj>
 						<type>0</type>
 						<id>74</id>
-						<name>tmp_62</name>
+						<name>tmp_36</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>102</lineNumber>
@@ -3887,7 +3887,7 @@
 					<Obj>
 						<type>0</type>
 						<id>76</id>
-						<name>tmp_63</name>
+						<name>tmp_37</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>102</lineNumber>

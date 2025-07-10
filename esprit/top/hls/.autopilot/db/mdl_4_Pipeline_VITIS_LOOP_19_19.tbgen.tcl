@@ -40,10 +40,10 @@ set portList {
 	{ noise_eigvals_2_q0 sc_in sc_lv 32 signal 0 } 
 	{ product_5_out sc_out sc_lv 32 signal 1 } 
 	{ product_5_out_ap_vld sc_out sc_logic 1 outvld 1 } 
-	{ grp_fu_456_p_din0 sc_out sc_lv 32 signal -1 } 
-	{ grp_fu_456_p_din1 sc_out sc_lv 32 signal -1 } 
-	{ grp_fu_456_p_dout0 sc_in sc_lv 32 signal -1 } 
-	{ grp_fu_456_p_ce sc_out sc_logic 1 signal -1 } 
+	{ grp_fu_459_p_din0 sc_out sc_lv 32 signal -1 } 
+	{ grp_fu_459_p_din1 sc_out sc_lv 32 signal -1 } 
+	{ grp_fu_459_p_dout0 sc_in sc_lv 32 signal -1 } 
+	{ grp_fu_459_p_ce sc_out sc_logic 1 signal -1 } 
 }
 set NewPortList {[ 
 	{ "name": "ap_clk", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "clock", "bundle":{"name": "ap_clk", "role": "default" }} , 
@@ -57,10 +57,10 @@ set NewPortList {[
  	{ "name": "noise_eigvals_2_q0", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "noise_eigvals_2", "role": "q0" }} , 
  	{ "name": "product_5_out", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "product_5_out", "role": "default" }} , 
  	{ "name": "product_5_out_ap_vld", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "outvld", "bundle":{"name": "product_5_out", "role": "ap_vld" }} , 
- 	{ "name": "grp_fu_456_p_din0", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_456_p_din0", "role": "default" }} , 
- 	{ "name": "grp_fu_456_p_din1", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_456_p_din1", "role": "default" }} , 
- 	{ "name": "grp_fu_456_p_dout0", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_456_p_dout0", "role": "default" }} , 
- 	{ "name": "grp_fu_456_p_ce", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "grp_fu_456_p_ce", "role": "default" }}  ]}
+ 	{ "name": "grp_fu_459_p_din0", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_459_p_din0", "role": "default" }} , 
+ 	{ "name": "grp_fu_459_p_din1", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_459_p_din1", "role": "default" }} , 
+ 	{ "name": "grp_fu_459_p_dout0", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_459_p_dout0", "role": "default" }} , 
+ 	{ "name": "grp_fu_459_p_ce", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "grp_fu_459_p_ce", "role": "default" }}  ]}
 
 set RtlHierarchyInfo {[
 	{"ID" : "0", "Level" : "0", "Path" : "`AUTOTB_DUT_INST", "Parent" : "", "Child" : ["1"],

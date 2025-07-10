@@ -9,6 +9,8 @@ esprit_args args = {
     .frequency = frequency, 
     .c=c0, 
     .num_snapshots = numberSnapshots,
+    .vec_iters = vec_iters,
+    .val_iters = val_iters,
 };
 
 int test_esprit_single(float tol, const float X_real[N][numberSnapshots], const float X_imag[N][numberSnapshots], int test_case){
@@ -24,7 +26,7 @@ int test_esprit_single(float tol, const float X_real[N][numberSnapshots], const 
         }
     }
     printf("ESPRIT Debug Test %d\n", test_case);
-    esprit<N, vec_iters, val_iters>(args, vectorXStrm, vectorDoAsStrm, numberSources);
+    esprit<N>(args, vectorXStrm, vectorDoAsStrm, numberSources);
 
     printf("DoAs Vector: \n");
     for(int r = 0; r < (N-1); r++){

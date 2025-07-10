@@ -46,13 +46,13 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>./welford_covariance.hpp:43</SourceLocation>
+<SourceLocation>./welford_covariance.hpp:43~./esprit.hpp:51</SourceLocation>
 <SummaryOfLoopViolations>
 <output_row_output_col>
 <Name>output_row_output_col</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>./welford_covariance.hpp:42</SourceLocation>
+<SourceLocation>./welford_covariance.hpp:42~./esprit.hpp:51</SourceLocation>
 </output_row_output_col>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
@@ -143,7 +143,7 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2029_p_din0</name>
+<name>grp_fu_2003_p_din0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -154,7 +154,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2029_p_din1</name>
+<name>grp_fu_2003_p_din1</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -165,7 +165,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2029_p_dout0</name>
+<name>grp_fu_2003_p_dout0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -176,7 +176,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2029_p_ce</name>
+<name>grp_fu_2003_p_ce</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -187,7 +187,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2033_p_din0</name>
+<name>grp_fu_2007_p_din0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -198,7 +198,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2033_p_din1</name>
+<name>grp_fu_2007_p_din1</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -209,7 +209,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2033_p_dout0</name>
+<name>grp_fu_2007_p_dout0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -220,7 +220,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2033_p_ce</name>
+<name>grp_fu_2007_p_ce</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -629,6 +629,17 @@
 <RtlPorts>
 <name>R_im_15_load</name>
 <Object>R_im_15_load</Object>
+<Type>scalar</Type>
+<Scope></Scope>
+<IOProtocol>ap_none</IOProtocol>
+<IOConfig></IOConfig>
+<Dir>in</Dir>
+<Bits>32</Bits>
+<Attribute>data</Attribute>
+</RtlPorts>
+<RtlPorts>
+<name>conv1_i</name>
+<Object>conv1_i</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>

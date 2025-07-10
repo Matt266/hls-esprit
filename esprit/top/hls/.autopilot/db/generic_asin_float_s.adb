@@ -1171,7 +1171,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>pf</originalName>
-              <rtlName>fpext_32ns_64_1_no_dsp_1_U1043</rtlName>
+              <rtlName>fpext_32ns_64_1_no_dsp_1_U1068</rtlName>
               <control>auto</control>
               <opType>fpext</opType>
               <implIndex>auto</implIndex>
@@ -3281,7 +3281,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>sparsemux_11_4_55_1_1_U1044</rtlName>
+              <rtlName>sparsemux_11_4_55_1_1_U1069</rtlName>
               <control>auto</control>
               <opType>sparsemux</opType>
               <implIndex>auto</implIndex>
@@ -3714,7 +3714,7 @@
             <Obj>
               <type>0</type>
               <id>73</id>
-              <name>tmp_61</name>
+              <name>tmp_35</name>
               <fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h</fileName>
               <fileDirectory>../../../../../../../../../scratch/2024.1/hls_product/545/2024.1/src/shared/hls/clib/hlsmath</fileDirectory>
               <lineNumber>102</lineNumber>
@@ -3739,7 +3739,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>tmp_61_fu_543_p4</rtlName>
+              <rtlName>tmp_35_fu_543_p4</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -3773,7 +3773,7 @@
             <Obj>
               <type>0</type>
               <id>74</id>
-              <name>tmp_62</name>
+              <name>tmp_36</name>
               <fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h</fileName>
               <fileDirectory>../../../../../../../../../scratch/2024.1/hls_product/545/2024.1/src/shared/hls/clib/hlsmath</fileDirectory>
               <lineNumber>102</lineNumber>
@@ -3798,7 +3798,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>tmp_62_fu_553_p3</rtlName>
+              <rtlName>tmp_36_fu_553_p3</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -3887,7 +3887,7 @@
             <Obj>
               <type>0</type>
               <id>76</id>
-              <name>tmp_63</name>
+              <name>tmp_37</name>
               <fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h</fileName>
               <fileDirectory>../../../../../../../../../scratch/2024.1/hls_product/545/2024.1/src/shared/hls/clib/hlsmath</fileDirectory>
               <lineNumber>102</lineNumber>
@@ -3912,7 +3912,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>tmp_63_fu_565_p3</rtlName>
+              <rtlName>tmp_37_fu_565_p3</rtlName>
               <control>auto</control>
               <opType>cttz</opType>
               <implIndex>auto</implIndex>
@@ -11530,7 +11530,7 @@
         <count>3</count>
         <item_version>0</item_version>
         <item class_id="38" tracking_level="0" version="0">
-          <first>fpext_32ns_64_1_no_dsp_1_U1043 (fpext_32ns_64_1_no_dsp_1)</first>
+          <first>fpext_32ns_64_1_no_dsp_1_U1068 (fpext_32ns_64_1_no_dsp_1)</first>
           <second class_id="39" tracking_level="0" version="0">
             <count>0</count>
             <item_version>0</item_version>
@@ -11556,7 +11556,7 @@
           </second>
         </item>
         <item>
-          <first>sparsemux_11_4_55_1_1_U1044 (sparsemux_11_4_55_1_1)</first>
+          <first>sparsemux_11_4_55_1_1_U1069 (sparsemux_11_4_55_1_1)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -12719,7 +12719,7 @@
           </second>
         </item>
         <item>
-          <first>tmp_63_fu_565_p3 ( cttz ) </first>
+          <first>tmp_37_fu_565_p3 ( cttz ) </first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -13213,7 +13213,7 @@
         <count>3</count>
         <item_version>0</item_version>
         <item>
-          <first>fpext_32ns_64_1_no_dsp_1_U1043</first>
+          <first>fpext_32ns_64_1_no_dsp_1_U1068</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -13227,7 +13227,7 @@
           </second>
         </item>
         <item>
-          <first>sparsemux_11_4_55_1_1_U1044</first>
+          <first>sparsemux_11_4_55_1_1_U1069</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -13238,7 +13238,7 @@
         <count>3</count>
         <item_version>0</item_version>
         <item class_id="42" tracking_level="0" version="0">
-          <first>fpext_32ns_64_1_no_dsp_1_U1043 (fpext_32ns_64_1_no_dsp_1)</first>
+          <first>fpext_32ns_64_1_no_dsp_1_U1068 (fpext_32ns_64_1_no_dsp_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -13254,7 +13254,7 @@
           </second>
         </item>
         <item>
-          <first>sparsemux_11_4_55_1_1_U1044 (sparsemux_11_4_55_1_1)</first>
+          <first>sparsemux_11_4_55_1_1_U1069 (sparsemux_11_4_55_1_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -13642,7 +13642,7 @@
           </second>
         </item>
         <item>
-          <first>tmp_63_fu_565_p3 ( cttz ) </first>
+          <first>tmp_37_fu_565_p3 ( cttz ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -16142,7 +16142,7 @@
         </second>
       </item>
       <item>
-        <first>tmp_61_fu_543</first>
+        <first>tmp_35_fu_543</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -16150,7 +16150,7 @@
         </second>
       </item>
       <item>
-        <first>tmp_62_fu_553</first>
+        <first>tmp_36_fu_553</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -16158,7 +16158,7 @@
         </second>
       </item>
       <item>
-        <first>tmp_63_fu_565</first>
+        <first>tmp_37_fu_565</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>

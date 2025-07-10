@@ -37,16 +37,31 @@
 // 0x24 : Data signal of args_c
 //        bit 31~0 - args_c[31:0] (Read/Write)
 // 0x28 : reserved
+// 0x2c : Data signal of args_num_snapshots
+//        bit 31~0 - args_num_snapshots[31:0] (Read/Write)
+// 0x30 : reserved
+// 0x34 : Data signal of args_vec_iters
+//        bit 31~0 - args_vec_iters[31:0] (Read/Write)
+// 0x38 : reserved
+// 0x3c : Data signal of args_val_iters
+//        bit 31~0 - args_val_iters[31:0] (Read/Write)
+// 0x40 : reserved
 // (SC = Self Clear, COR = Clear on Read, TOW = Toggle on Write, COH = Clear on Handshake)
 
-#define XTOP_CONTROL_ADDR_AP_CTRL             0x00
-#define XTOP_CONTROL_ADDR_GIE                 0x04
-#define XTOP_CONTROL_ADDR_IER                 0x08
-#define XTOP_CONTROL_ADDR_ISR                 0x0c
-#define XTOP_CONTROL_ADDR_ARGS_DELTA_DATA     0x14
-#define XTOP_CONTROL_BITS_ARGS_DELTA_DATA     32
-#define XTOP_CONTROL_ADDR_ARGS_FREQUENCY_DATA 0x1c
-#define XTOP_CONTROL_BITS_ARGS_FREQUENCY_DATA 32
-#define XTOP_CONTROL_ADDR_ARGS_C_DATA         0x24
-#define XTOP_CONTROL_BITS_ARGS_C_DATA         32
+#define XTOP_CONTROL_ADDR_AP_CTRL                 0x00
+#define XTOP_CONTROL_ADDR_GIE                     0x04
+#define XTOP_CONTROL_ADDR_IER                     0x08
+#define XTOP_CONTROL_ADDR_ISR                     0x0c
+#define XTOP_CONTROL_ADDR_ARGS_DELTA_DATA         0x14
+#define XTOP_CONTROL_BITS_ARGS_DELTA_DATA         32
+#define XTOP_CONTROL_ADDR_ARGS_FREQUENCY_DATA     0x1c
+#define XTOP_CONTROL_BITS_ARGS_FREQUENCY_DATA     32
+#define XTOP_CONTROL_ADDR_ARGS_C_DATA             0x24
+#define XTOP_CONTROL_BITS_ARGS_C_DATA             32
+#define XTOP_CONTROL_ADDR_ARGS_NUM_SNAPSHOTS_DATA 0x2c
+#define XTOP_CONTROL_BITS_ARGS_NUM_SNAPSHOTS_DATA 32
+#define XTOP_CONTROL_ADDR_ARGS_VEC_ITERS_DATA     0x34
+#define XTOP_CONTROL_BITS_ARGS_VEC_ITERS_DATA     32
+#define XTOP_CONTROL_ADDR_ARGS_VAL_ITERS_DATA     0x3c
+#define XTOP_CONTROL_BITS_ARGS_VAL_ITERS_DATA     32
 

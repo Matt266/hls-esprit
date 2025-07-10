@@ -46,13 +46,13 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>./welford_covariance.hpp:30</SourceLocation>
+<SourceLocation>./welford_covariance.hpp:30~./esprit.hpp:51</SourceLocation>
 <SummaryOfLoopViolations>
 <update_variance_row_update_variance_col>
 <Name>update_variance_row_update_variance_col</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>./welford_covariance.hpp:29</SourceLocation>
+<SourceLocation>./welford_covariance.hpp:29~./esprit.hpp:51</SourceLocation>
 </update_variance_row_update_variance_col>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
@@ -143,7 +143,7 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2013_p_din0</name>
+<name>grp_fu_1987_p_din0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -154,7 +154,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2013_p_din1</name>
+<name>grp_fu_1987_p_din1</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -165,7 +165,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2013_p_opcode</name>
+<name>grp_fu_1987_p_opcode</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -176,7 +176,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2013_p_dout0</name>
+<name>grp_fu_1987_p_dout0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -187,7 +187,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2013_p_ce</name>
+<name>grp_fu_1987_p_ce</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -198,7 +198,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2017_p_din0</name>
+<name>grp_fu_1991_p_din0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -209,7 +209,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2017_p_din1</name>
+<name>grp_fu_1991_p_din1</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -220,7 +220,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2017_p_opcode</name>
+<name>grp_fu_1991_p_opcode</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -231,7 +231,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2017_p_dout0</name>
+<name>grp_fu_1991_p_dout0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -242,7 +242,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2017_p_ce</name>
+<name>grp_fu_1991_p_ce</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -253,7 +253,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2021_p_din0</name>
+<name>grp_fu_1995_p_din0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -264,7 +264,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2021_p_din1</name>
+<name>grp_fu_1995_p_din1</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -275,7 +275,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2021_p_opcode</name>
+<name>grp_fu_1995_p_opcode</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -286,7 +286,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2021_p_dout0</name>
+<name>grp_fu_1995_p_dout0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -297,7 +297,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2021_p_ce</name>
+<name>grp_fu_1995_p_ce</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -308,7 +308,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2025_p_din0</name>
+<name>grp_fu_1999_p_din0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -319,7 +319,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2025_p_din1</name>
+<name>grp_fu_1999_p_din1</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -330,7 +330,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2025_p_opcode</name>
+<name>grp_fu_1999_p_opcode</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -341,7 +341,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2025_p_dout0</name>
+<name>grp_fu_1999_p_dout0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -352,7 +352,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2025_p_ce</name>
+<name>grp_fu_1999_p_ce</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -429,8 +429,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_0352_reload</name>
-<Object>mux_case_0352_reload</Object>
+<name>mux_case_0352_i_reload</name>
+<Object>mux_case_0352_i_reload</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -440,8 +440,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_1356_reload</name>
-<Object>mux_case_1356_reload</Object>
+<name>mux_case_1356_i_reload</name>
+<Object>mux_case_1356_i_reload</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -451,8 +451,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_2362_reload</name>
-<Object>mux_case_2362_reload</Object>
+<name>mux_case_2362_i_reload</name>
+<Object>mux_case_2362_i_reload</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -462,8 +462,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_3368_reload</name>
-<Object>mux_case_3368_reload</Object>
+<name>mux_case_3368_i_reload</name>
+<Object>mux_case_3368_i_reload</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -473,8 +473,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_0172374_reload</name>
-<Object>mux_case_0172374_reload</Object>
+<name>mux_case_0172374_i_reload</name>
+<Object>mux_case_0172374_i_reload</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -484,8 +484,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_1173378_reload</name>
-<Object>mux_case_1173378_reload</Object>
+<name>mux_case_1173378_i_reload</name>
+<Object>mux_case_1173378_i_reload</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -495,8 +495,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_2174384_reload</name>
-<Object>mux_case_2174384_reload</Object>
+<name>mux_case_2174384_i_reload</name>
+<Object>mux_case_2174384_i_reload</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -506,8 +506,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_3175390_reload</name>
-<Object>mux_case_3175390_reload</Object>
+<name>mux_case_3175390_i_reload</name>
+<Object>mux_case_3175390_i_reload</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -517,8 +517,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_0176396</name>
-<Object>mux_case_0176396</Object>
+<name>mux_case_0176396_i</name>
+<Object>mux_case_0176396_i</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -528,8 +528,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_1177400</name>
-<Object>mux_case_1177400</Object>
+<name>mux_case_1177400_i</name>
+<Object>mux_case_1177400_i</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -539,8 +539,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_2178406</name>
-<Object>mux_case_2178406</Object>
+<name>mux_case_2178406_i</name>
+<Object>mux_case_2178406_i</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -550,8 +550,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_3179412</name>
-<Object>mux_case_3179412</Object>
+<name>mux_case_3179412_i</name>
+<Object>mux_case_3179412_i</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -561,8 +561,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_0180418</name>
-<Object>mux_case_0180418</Object>
+<name>mux_case_0180418_i</name>
+<Object>mux_case_0180418_i</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -572,8 +572,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_1181422</name>
-<Object>mux_case_1181422</Object>
+<name>mux_case_1181422_i</name>
+<Object>mux_case_1181422_i</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -583,8 +583,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_2182428</name>
-<Object>mux_case_2182428</Object>
+<name>mux_case_2182428_i</name>
+<Object>mux_case_2182428_i</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -594,8 +594,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_3183434</name>
-<Object>mux_case_3183434</Object>
+<name>mux_case_3183434_i</name>
+<Object>mux_case_3183434_i</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -1595,8 +1595,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_0208465_reload</name>
-<Object>mux_case_0208465_reload</Object>
+<name>mux_case_0208465_i_reload</name>
+<Object>mux_case_0208465_i_reload</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -1606,8 +1606,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_1209470_reload</name>
-<Object>mux_case_1209470_reload</Object>
+<name>mux_case_1209470_i_reload</name>
+<Object>mux_case_1209470_i_reload</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -1617,8 +1617,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_2210477_reload</name>
-<Object>mux_case_2210477_reload</Object>
+<name>mux_case_2210477_i_reload</name>
+<Object>mux_case_2210477_i_reload</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -1628,8 +1628,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_3211484_reload</name>
-<Object>mux_case_3211484_reload</Object>
+<name>mux_case_3211484_i_reload</name>
+<Object>mux_case_3211484_i_reload</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -1639,8 +1639,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_0212491_reload</name>
-<Object>mux_case_0212491_reload</Object>
+<name>mux_case_0212491_i_reload</name>
+<Object>mux_case_0212491_i_reload</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -1650,8 +1650,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_1213496_reload</name>
-<Object>mux_case_1213496_reload</Object>
+<name>mux_case_1213496_i_reload</name>
+<Object>mux_case_1213496_i_reload</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -1661,8 +1661,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_2214503_reload</name>
-<Object>mux_case_2214503_reload</Object>
+<name>mux_case_2214503_i_reload</name>
+<Object>mux_case_2214503_i_reload</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -1672,8 +1672,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mux_case_3215510_reload</name>
-<Object>mux_case_3215510_reload</Object>
+<name>mux_case_3215510_i_reload</name>
+<Object>mux_case_3215510_i_reload</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>

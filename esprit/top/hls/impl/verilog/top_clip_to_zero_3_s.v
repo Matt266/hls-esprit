@@ -65,24 +65,24 @@ reg   [1:0] ap_sig_allocacmp_r_031_load;
 reg    matrixTempPhiStrm_read_local;
 wire   [63:0] tmp_s_fu_257_p3;
 reg    matrixPhiStrm_write_local;
-wire   [31:0] tmp_82_fu_87_p0;
-wire   [31:0] tmp_85_fu_92_p0;
+wire   [31:0] tmp_74_fu_87_p0;
+wire   [31:0] tmp_77_fu_92_p0;
 wire   [30:0] trunc_ln313_fu_119_p1;
 wire   [31:0] t_fu_127_p3;
-wire   [7:0] tmp_81_fu_140_p4;
+wire   [7:0] tmp_73_fu_140_p4;
 wire   [22:0] trunc_ln75_fu_123_p1;
 wire   [0:0] icmp_ln75_1_fu_156_p2;
 wire   [0:0] icmp_ln75_fu_150_p2;
 wire   [0:0] or_ln75_fu_162_p2;
-wire   [0:0] tmp_82_fu_87_p2;
+wire   [0:0] tmp_74_fu_87_p2;
 wire   [30:0] tmp_11_fu_174_p4;
 wire   [31:0] t_18_fu_194_p3;
-wire   [7:0] tmp_84_fu_207_p4;
-wire   [22:0] tmp_83_fu_184_p4;
+wire   [7:0] tmp_76_fu_207_p4;
+wire   [22:0] tmp_75_fu_184_p4;
 wire   [0:0] icmp_ln78_1_fu_223_p2;
 wire   [0:0] icmp_ln78_fu_217_p2;
 wire   [0:0] or_ln78_fu_229_p2;
-wire   [0:0] tmp_85_fu_92_p2;
+wire   [0:0] tmp_77_fu_92_p2;
 wire   [0:0] and_ln75_fu_168_p2;
 wire   [31:0] val_re_fu_105_p1;
 wire   [0:0] and_ln78_fu_235_p2;
@@ -111,11 +111,11 @@ top_fcmp_32ns_32ns_1_1_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 1 ))
-fcmp_32ns_32ns_1_1_no_dsp_1_U1023(
-    .din0(tmp_82_fu_87_p0),
+fcmp_32ns_32ns_1_1_no_dsp_1_U1048(
+    .din0(tmp_74_fu_87_p0),
     .din1(32'd897988541),
     .opcode(5'd5),
-    .dout(tmp_82_fu_87_p2)
+    .dout(tmp_74_fu_87_p2)
 );
 
 top_fcmp_32ns_32ns_1_1_no_dsp_1 #(
@@ -124,11 +124,11 @@ top_fcmp_32ns_32ns_1_1_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 1 ))
-fcmp_32ns_32ns_1_1_no_dsp_1_U1024(
-    .din0(tmp_85_fu_92_p0),
+fcmp_32ns_32ns_1_1_no_dsp_1_U1049(
+    .din0(tmp_77_fu_92_p0),
     .din1(32'd897988541),
     .opcode(5'd5),
-    .dout(tmp_85_fu_92_p2)
+    .dout(tmp_77_fu_92_p2)
 );
 
 top_flow_control_loop_pipe flow_control_loop_pipe_U(
@@ -264,9 +264,9 @@ always @ (*) begin
     endcase
 end
 
-assign and_ln75_fu_168_p2 = (tmp_82_fu_87_p2 & or_ln75_fu_162_p2);
+assign and_ln75_fu_168_p2 = (tmp_74_fu_87_p2 & or_ln75_fu_162_p2);
 
-assign and_ln78_fu_235_p2 = (tmp_85_fu_92_p2 & or_ln78_fu_229_p2);
+assign and_ln78_fu_235_p2 = (tmp_77_fu_92_p2 & or_ln78_fu_229_p2);
 
 assign ap_CS_fsm_state1 = ap_CS_fsm[32'd0];
 
@@ -284,11 +284,11 @@ assign icmp_ln72_fu_272_p2 = ((ap_sig_allocacmp_r_031_load == 2'd2) ? 1'b1 : 1'b
 
 assign icmp_ln75_1_fu_156_p2 = ((trunc_ln75_fu_123_p1 == 23'd0) ? 1'b1 : 1'b0);
 
-assign icmp_ln75_fu_150_p2 = ((tmp_81_fu_140_p4 != 8'd255) ? 1'b1 : 1'b0);
+assign icmp_ln75_fu_150_p2 = ((tmp_73_fu_140_p4 != 8'd255) ? 1'b1 : 1'b0);
 
-assign icmp_ln78_1_fu_223_p2 = ((tmp_83_fu_184_p4 == 23'd0) ? 1'b1 : 1'b0);
+assign icmp_ln78_1_fu_223_p2 = ((tmp_75_fu_184_p4 == 23'd0) ? 1'b1 : 1'b0);
 
-assign icmp_ln78_fu_217_p2 = ((tmp_84_fu_207_p4 != 8'd255) ? 1'b1 : 1'b0);
+assign icmp_ln78_fu_217_p2 = ((tmp_76_fu_207_p4 != 8'd255) ? 1'b1 : 1'b0);
 
 assign matrixPhiStrm_din = tmp_s_fu_257_p3;
 
@@ -312,15 +312,15 @@ assign t_fu_127_p3 = {{1'd0}, {trunc_ln313_fu_119_p1}};
 
 assign tmp_11_fu_174_p4 = {{matrixTempPhiStrm_dout[62:32]}};
 
-assign tmp_81_fu_140_p4 = {{matrixTempPhiStrm_dout[30:23]}};
+assign tmp_73_fu_140_p4 = {{matrixTempPhiStrm_dout[30:23]}};
 
-assign tmp_82_fu_87_p0 = t_fu_127_p3;
+assign tmp_74_fu_87_p0 = t_fu_127_p3;
 
-assign tmp_83_fu_184_p4 = {{matrixTempPhiStrm_dout[54:32]}};
+assign tmp_75_fu_184_p4 = {{matrixTempPhiStrm_dout[54:32]}};
 
-assign tmp_84_fu_207_p4 = {{matrixTempPhiStrm_dout[62:55]}};
+assign tmp_76_fu_207_p4 = {{matrixTempPhiStrm_dout[62:55]}};
 
-assign tmp_85_fu_92_p0 = t_18_fu_194_p3;
+assign tmp_77_fu_92_p0 = t_18_fu_194_p3;
 
 assign tmp_s_fu_257_p3 = {{select_ln81_1_fu_249_p3}, {select_ln81_fu_241_p3}};
 

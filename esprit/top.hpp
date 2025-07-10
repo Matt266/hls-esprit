@@ -4,17 +4,13 @@
 #include "hls_stream.h"
 #include "hls_x_complex.h"
 
-// due to template specialization in "qrf.hpp" (is_zero) I have to use a fixed N. 
-constexpr int N = 4;
-
-constexpr int num_snapshots = 500;
-
-constexpr float c0 = 299792458.000000;
-
 struct top_axil_args{
     float Delta;
     float frequency;
     float c;
+    int num_snapshots;
+    int vec_iters;
+    int val_iters;
 };
 
 void top(top_axil_args *args, 

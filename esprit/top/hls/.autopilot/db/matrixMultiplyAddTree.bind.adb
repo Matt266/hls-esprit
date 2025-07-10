@@ -6083,7 +6083,7 @@
 					<Obj>
 						<type>0</type>
 						<id>109</id>
-						<name>tmp2_re_48</name>
+						<name>tmp2_re_47</name>
 						<fileName>C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>180</lineNumber>
@@ -6154,7 +6154,7 @@
 					<Obj>
 						<type>0</type>
 						<id>110</id>
-						<name>tmp2_im_48</name>
+						<name>tmp2_im_47</name>
 						<fileName>C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>181</lineNumber>
@@ -6225,7 +6225,7 @@
 					<Obj>
 						<type>0</type>
 						<id>111</id>
-						<name>tmp2_re_49</name>
+						<name>tmp2_re_48</name>
 						<fileName>C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>180</lineNumber>
@@ -6296,7 +6296,7 @@
 					<Obj>
 						<type>0</type>
 						<id>112</id>
-						<name>tmp2_im_49</name>
+						<name>tmp2_im_48</name>
 						<fileName>C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>181</lineNumber>
@@ -12874,7 +12874,7 @@
 			</second>
 		</item>
 		<item>
-			<first>tmp2_im_48_reg_979</first>
+			<first>tmp2_im_47_reg_979</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -12890,7 +12890,7 @@
 			</second>
 		</item>
 		<item>
-			<first>tmp2_re_48_reg_974</first>
+			<first>tmp2_re_47_reg_974</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>

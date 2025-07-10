@@ -34,7 +34,7 @@ entry:0 %r_031 = alloca i32 1
 
 <Node id="4" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPhiStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPhiStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -49,7 +49,7 @@ entry:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %ma
 
 <Node id="5" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:2 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTempPhiStrm, void @empty_13, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:2 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTempPhiStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -139,7 +139,7 @@ for.body.split:2 %speclooptripcount_ln72 = speclooptripcount void @_ssdm_op_Spec
 
 <Node id="12" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body.split:3 %specloopname_ln72 = specloopname void @_ssdm_op_SpecLoopName, void @empty_3
+for.body.split:3 %specloopname_ln72 = specloopname void @_ssdm_op_SpecLoopName, void @empty_4
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln72"/></StgValue>
@@ -259,10 +259,10 @@ for.body.split:10 %bitcast_ln327 = bitcast i32 %t
 
 <Node id="20" bw="8" op_0_bw="8" op_1_bw="64" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-for.body.split:11 %tmp_81 = partselect i8 @_ssdm_op_PartSelect.i8.i64.i32.i32, i64 %matrixTempPhiStrm_read, i32 23, i32 30
+for.body.split:11 %tmp_73 = partselect i8 @_ssdm_op_PartSelect.i8.i64.i32.i32, i64 %matrixTempPhiStrm_read, i32 23, i32 30
 
 ]]></Node>
-<StgValue><ssdm name="tmp_81"/></StgValue>
+<StgValue><ssdm name="tmp_73"/></StgValue>
 </operation>
 
 <operation id="21" st_id="1" stage="1" lat="1">
@@ -274,7 +274,7 @@ for.body.split:11 %tmp_81 = partselect i8 @_ssdm_op_PartSelect.i8.i64.i32.i32, i
 
 <Node id="21" bw="1" op_0_bw="8" op_1_bw="8">
 <![CDATA[
-for.body.split:12 %icmp_ln75 = icmp_ne  i8 %tmp_81, i8 255
+for.body.split:12 %icmp_ln75 = icmp_ne  i8 %tmp_73, i8 255
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln75"/></StgValue>
@@ -319,10 +319,10 @@ for.body.split:14 %or_ln75 = or i1 %icmp_ln75_1, i1 %icmp_ln75
 
 <Node id="24" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.body.split:15 %tmp_82 = fcmp_ole  i32 %bitcast_ln327, i32 1e-06
+for.body.split:15 %tmp_74 = fcmp_ole  i32 %bitcast_ln327, i32 1e-06
 
 ]]></Node>
-<StgValue><ssdm name="tmp_82"/></StgValue>
+<StgValue><ssdm name="tmp_74"/></StgValue>
 </operation>
 
 <operation id="25" st_id="1" stage="1" lat="1">
@@ -334,7 +334,7 @@ for.body.split:15 %tmp_82 = fcmp_ole  i32 %bitcast_ln327, i32 1e-06
 
 <Node id="25" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-for.body.split:16 %and_ln75 = and i1 %or_ln75, i1 %tmp_82
+for.body.split:16 %and_ln75 = and i1 %or_ln75, i1 %tmp_74
 
 ]]></Node>
 <StgValue><ssdm name="and_ln75"/></StgValue>
@@ -364,10 +364,10 @@ for.body.split:17 %tmp_11 = partselect i31 @_ssdm_op_PartSelect.i31.i64.i32.i32,
 
 <Node id="27" bw="23" op_0_bw="23" op_1_bw="64" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-for.body.split:18 %tmp_83 = partselect i23 @_ssdm_op_PartSelect.i23.i64.i32.i32, i64 %matrixTempPhiStrm_read, i32 32, i32 54
+for.body.split:18 %tmp_75 = partselect i23 @_ssdm_op_PartSelect.i23.i64.i32.i32, i64 %matrixTempPhiStrm_read, i32 32, i32 54
 
 ]]></Node>
-<StgValue><ssdm name="tmp_83"/></StgValue>
+<StgValue><ssdm name="tmp_75"/></StgValue>
 </operation>
 
 <operation id="28" st_id="1" stage="1" lat="1">
@@ -409,10 +409,10 @@ for.body.split:20 %bitcast_ln327_1 = bitcast i32 %t_18
 
 <Node id="30" bw="8" op_0_bw="8" op_1_bw="64" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-for.body.split:21 %tmp_84 = partselect i8 @_ssdm_op_PartSelect.i8.i64.i32.i32, i64 %matrixTempPhiStrm_read, i32 55, i32 62
+for.body.split:21 %tmp_76 = partselect i8 @_ssdm_op_PartSelect.i8.i64.i32.i32, i64 %matrixTempPhiStrm_read, i32 55, i32 62
 
 ]]></Node>
-<StgValue><ssdm name="tmp_84"/></StgValue>
+<StgValue><ssdm name="tmp_76"/></StgValue>
 </operation>
 
 <operation id="31" st_id="1" stage="1" lat="1">
@@ -424,7 +424,7 @@ for.body.split:21 %tmp_84 = partselect i8 @_ssdm_op_PartSelect.i8.i64.i32.i32, i
 
 <Node id="31" bw="1" op_0_bw="8" op_1_bw="8">
 <![CDATA[
-for.body.split:22 %icmp_ln78 = icmp_ne  i8 %tmp_84, i8 255
+for.body.split:22 %icmp_ln78 = icmp_ne  i8 %tmp_76, i8 255
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln78"/></StgValue>
@@ -439,7 +439,7 @@ for.body.split:22 %icmp_ln78 = icmp_ne  i8 %tmp_84, i8 255
 
 <Node id="32" bw="1" op_0_bw="23" op_1_bw="23">
 <![CDATA[
-for.body.split:23 %icmp_ln78_1 = icmp_eq  i23 %tmp_83, i23 0
+for.body.split:23 %icmp_ln78_1 = icmp_eq  i23 %tmp_75, i23 0
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln78_1"/></StgValue>
@@ -469,10 +469,10 @@ for.body.split:24 %or_ln78 = or i1 %icmp_ln78_1, i1 %icmp_ln78
 
 <Node id="34" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.body.split:25 %tmp_85 = fcmp_ole  i32 %bitcast_ln327_1, i32 1e-06
+for.body.split:25 %tmp_77 = fcmp_ole  i32 %bitcast_ln327_1, i32 1e-06
 
 ]]></Node>
-<StgValue><ssdm name="tmp_85"/></StgValue>
+<StgValue><ssdm name="tmp_77"/></StgValue>
 </operation>
 
 <operation id="35" st_id="1" stage="1" lat="1">
@@ -484,7 +484,7 @@ for.body.split:25 %tmp_85 = fcmp_ole  i32 %bitcast_ln327_1, i32 1e-06
 
 <Node id="35" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-for.body.split:26 %and_ln78 = and i1 %or_ln78, i1 %tmp_85
+for.body.split:26 %and_ln78 = and i1 %or_ln78, i1 %tmp_77
 
 ]]></Node>
 <StgValue><ssdm name="and_ln78"/></StgValue>
@@ -646,7 +646,7 @@ for.end:0 %ret_ln83 = ret
 </dataflow>
 <dataflow id="57" from="matrixPhiStrm" to="specinterface_ln0" fromId="52" toId="5">
 </dataflow>
-<dataflow id="59" from="empty_13" to="specinterface_ln0" fromId="58" toId="5">
+<dataflow id="59" from="empty_16" to="specinterface_ln0" fromId="58" toId="5">
 </dataflow>
 <dataflow id="61" from="StgValue_60" to="specinterface_ln0" fromId="60" toId="5">
 </dataflow>
@@ -686,7 +686,7 @@ for.end:0 %ret_ln83 = ret
 </dataflow>
 <dataflow id="81" from="matrixTempPhiStrm" to="specinterface_ln0" fromId="51" toId="6">
 </dataflow>
-<dataflow id="82" from="empty_13" to="specinterface_ln0" fromId="58" toId="6">
+<dataflow id="82" from="empty_16" to="specinterface_ln0" fromId="58" toId="6">
 </dataflow>
 <dataflow id="83" from="StgValue_60" to="specinterface_ln0" fromId="60" toId="6">
 </dataflow>
@@ -750,7 +750,7 @@ for.end:0 %ret_ln83 = ret
 </dataflow>
 <dataflow id="118" from="_ssdm_op_SpecLoopName" to="specloopname_ln72" fromId="117" toId="12">
 </dataflow>
-<dataflow id="120" from="empty_3" to="specloopname_ln72" fromId="119" toId="12">
+<dataflow id="120" from="empty_4" to="specloopname_ln72" fromId="119" toId="12">
 </dataflow>
 <dataflow id="122" from="_ssdm_op_Read.ap_fifo.volatile.i64P0A" to="matrixTempPhiStrm_read" fromId="121" toId="13">
 </dataflow>
@@ -778,15 +778,15 @@ for.end:0 %ret_ln83 = ret
 </dataflow>
 <dataflow id="139" from="t" to="bitcast_ln327" fromId="18" toId="19">
 </dataflow>
-<dataflow id="141" from="_ssdm_op_PartSelect.i8.i64.i32.i32" to="tmp_81" fromId="140" toId="20">
+<dataflow id="141" from="_ssdm_op_PartSelect.i8.i64.i32.i32" to="tmp_73" fromId="140" toId="20">
 </dataflow>
-<dataflow id="142" from="matrixTempPhiStrm_read" to="tmp_81" fromId="13" toId="20">
+<dataflow id="142" from="matrixTempPhiStrm_read" to="tmp_73" fromId="13" toId="20">
 </dataflow>
-<dataflow id="144" from="StgValue_143" to="tmp_81" fromId="143" toId="20">
+<dataflow id="144" from="StgValue_143" to="tmp_73" fromId="143" toId="20">
 </dataflow>
-<dataflow id="146" from="StgValue_145" to="tmp_81" fromId="145" toId="20">
+<dataflow id="146" from="StgValue_145" to="tmp_73" fromId="145" toId="20">
 </dataflow>
-<dataflow id="147" from="tmp_81" to="icmp_ln75" fromId="20" toId="21">
+<dataflow id="147" from="tmp_73" to="icmp_ln75" fromId="20" toId="21">
 </dataflow>
 <dataflow id="149" from="StgValue_148" to="icmp_ln75" fromId="148" toId="21">
 </dataflow>
@@ -798,13 +798,13 @@ for.end:0 %ret_ln83 = ret
 </dataflow>
 <dataflow id="154" from="icmp_ln75" to="or_ln75" fromId="21" toId="23">
 </dataflow>
-<dataflow id="155" from="bitcast_ln327" to="tmp_82" fromId="19" toId="24">
+<dataflow id="155" from="bitcast_ln327" to="tmp_74" fromId="19" toId="24">
 </dataflow>
-<dataflow id="157" from="StgValue_156" to="tmp_82" fromId="156" toId="24">
+<dataflow id="157" from="StgValue_156" to="tmp_74" fromId="156" toId="24">
 </dataflow>
 <dataflow id="158" from="or_ln75" to="and_ln75" fromId="23" toId="25">
 </dataflow>
-<dataflow id="159" from="tmp_82" to="and_ln75" fromId="24" toId="25">
+<dataflow id="159" from="tmp_74" to="and_ln75" fromId="24" toId="25">
 </dataflow>
 <dataflow id="161" from="_ssdm_op_PartSelect.i31.i64.i32.i32" to="tmp_11" fromId="160" toId="26">
 </dataflow>
@@ -814,13 +814,13 @@ for.end:0 %ret_ln83 = ret
 </dataflow>
 <dataflow id="165" from="StgValue_164" to="tmp_11" fromId="164" toId="26">
 </dataflow>
-<dataflow id="167" from="_ssdm_op_PartSelect.i23.i64.i32.i32" to="tmp_83" fromId="166" toId="27">
+<dataflow id="167" from="_ssdm_op_PartSelect.i23.i64.i32.i32" to="tmp_75" fromId="166" toId="27">
 </dataflow>
-<dataflow id="168" from="matrixTempPhiStrm_read" to="tmp_83" fromId="13" toId="27">
+<dataflow id="168" from="matrixTempPhiStrm_read" to="tmp_75" fromId="13" toId="27">
 </dataflow>
-<dataflow id="169" from="StgValue_128" to="tmp_83" fromId="128" toId="27">
+<dataflow id="169" from="StgValue_128" to="tmp_75" fromId="128" toId="27">
 </dataflow>
-<dataflow id="171" from="StgValue_170" to="tmp_83" fromId="170" toId="27">
+<dataflow id="171" from="StgValue_170" to="tmp_75" fromId="170" toId="27">
 </dataflow>
 <dataflow id="172" from="_ssdm_op_BitConcatenate.i32.i1.i31" to="t_18" fromId="134" toId="28">
 </dataflow>
@@ -830,19 +830,19 @@ for.end:0 %ret_ln83 = ret
 </dataflow>
 <dataflow id="175" from="t_18" to="bitcast_ln327_1" fromId="28" toId="29">
 </dataflow>
-<dataflow id="176" from="_ssdm_op_PartSelect.i8.i64.i32.i32" to="tmp_84" fromId="140" toId="30">
+<dataflow id="176" from="_ssdm_op_PartSelect.i8.i64.i32.i32" to="tmp_76" fromId="140" toId="30">
 </dataflow>
-<dataflow id="177" from="matrixTempPhiStrm_read" to="tmp_84" fromId="13" toId="30">
+<dataflow id="177" from="matrixTempPhiStrm_read" to="tmp_76" fromId="13" toId="30">
 </dataflow>
-<dataflow id="179" from="StgValue_178" to="tmp_84" fromId="178" toId="30">
+<dataflow id="179" from="StgValue_178" to="tmp_76" fromId="178" toId="30">
 </dataflow>
-<dataflow id="180" from="StgValue_164" to="tmp_84" fromId="164" toId="30">
+<dataflow id="180" from="StgValue_164" to="tmp_76" fromId="164" toId="30">
 </dataflow>
-<dataflow id="181" from="tmp_84" to="icmp_ln78" fromId="30" toId="31">
+<dataflow id="181" from="tmp_76" to="icmp_ln78" fromId="30" toId="31">
 </dataflow>
 <dataflow id="182" from="StgValue_148" to="icmp_ln78" fromId="148" toId="31">
 </dataflow>
-<dataflow id="183" from="tmp_83" to="icmp_ln78_1" fromId="27" toId="32">
+<dataflow id="183" from="tmp_75" to="icmp_ln78_1" fromId="27" toId="32">
 </dataflow>
 <dataflow id="184" from="StgValue_151" to="icmp_ln78_1" fromId="151" toId="32">
 </dataflow>
@@ -850,13 +850,13 @@ for.end:0 %ret_ln83 = ret
 </dataflow>
 <dataflow id="186" from="icmp_ln78" to="or_ln78" fromId="31" toId="33">
 </dataflow>
-<dataflow id="187" from="bitcast_ln327_1" to="tmp_85" fromId="29" toId="34">
+<dataflow id="187" from="bitcast_ln327_1" to="tmp_77" fromId="29" toId="34">
 </dataflow>
-<dataflow id="188" from="StgValue_156" to="tmp_85" fromId="156" toId="34">
+<dataflow id="188" from="StgValue_156" to="tmp_77" fromId="156" toId="34">
 </dataflow>
 <dataflow id="189" from="or_ln78" to="and_ln78" fromId="33" toId="35">
 </dataflow>
-<dataflow id="190" from="tmp_85" to="and_ln78" fromId="34" toId="35">
+<dataflow id="190" from="tmp_77" to="and_ln78" fromId="34" toId="35">
 </dataflow>
 <dataflow id="191" from="and_ln75" to="select_ln81" fromId="25" toId="36">
 </dataflow>

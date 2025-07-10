@@ -10,10 +10,6 @@ use IEEE.numeric_std.all;
 
 entity top_least_squares_3_s is
 port (
-    ap_start : IN STD_LOGIC;
-    start_full_n : IN STD_LOGIC;
-    start_out : OUT STD_LOGIC;
-    start_write : OUT STD_LOGIC;
     matrixLeastSquaresAStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
     matrixLeastSquaresAStrm_empty_n : IN STD_LOGIC;
     matrixLeastSquaresAStrm_read : OUT STD_LOGIC;
@@ -25,6 +21,7 @@ port (
     matrixPsiStrm_write : OUT STD_LOGIC;
     ap_clk : IN STD_LOGIC;
     ap_rst : IN STD_LOGIC;
+    ap_start : IN STD_LOGIC;
     ap_done : OUT STD_LOGIC;
     ap_ready : OUT STD_LOGIC;
     ap_idle : OUT STD_LOGIC;
@@ -33,15 +30,11 @@ end;
 
 
 architecture behav of top_least_squares_3_s is 
-    constant ap_const_logic_0 : STD_LOGIC := '0';
     constant ap_const_logic_1 : STD_LOGIC := '1';
     constant ap_const_lv5_0 : STD_LOGIC_VECTOR (4 downto 0) := "00000";
-    constant ap_const_boolean_1 : BOOLEAN := true;
+    constant ap_const_logic_0 : STD_LOGIC := '0';
 
 attribute shreg_extract : string;
-    signal real_start : STD_LOGIC;
-    signal start_once_reg : STD_LOGIC := '0';
-    signal internal_ap_ready : STD_LOGIC;
     signal qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_ap_start : STD_LOGIC;
     signal qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_start_out : STD_LOGIC;
     signal qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_start_write : STD_LOGIC;
@@ -66,12 +59,10 @@ attribute shreg_extract : string;
     signal matrixInverseAStrm_num_data_valid : STD_LOGIC_VECTOR (4 downto 0);
     signal matrixInverseAStrm_fifo_cap : STD_LOGIC_VECTOR (4 downto 0);
     signal matrixInverseAStrm_empty_n : STD_LOGIC;
-    signal ap_sync_ready : STD_LOGIC;
     signal start_for_matrixMultiply_4_U0_din : STD_LOGIC_VECTOR (0 downto 0);
     signal start_for_matrixMultiply_4_U0_full_n : STD_LOGIC;
     signal start_for_matrixMultiply_4_U0_dout : STD_LOGIC_VECTOR (0 downto 0);
     signal start_for_matrixMultiply_4_U0_empty_n : STD_LOGIC;
-    signal ap_ce_reg : STD_LOGIC;
 
     component top_qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_s IS
     port (
@@ -230,27 +221,9 @@ begin
 
 
 
-
-    start_once_reg_assign_proc : process(ap_clk)
-    begin
-        if (ap_clk'event and ap_clk =  '1') then
-            if (ap_rst = '1') then
-                start_once_reg <= ap_const_logic_0;
-            else
-                if (((real_start = ap_const_logic_1) and (internal_ap_ready = ap_const_logic_0))) then 
-                    start_once_reg <= ap_const_logic_1;
-                elsif ((internal_ap_ready = ap_const_logic_1)) then 
-                    start_once_reg <= ap_const_logic_0;
-                end if; 
-            end if;
-        end if;
-    end process;
-
     ap_done <= matrixMultiply_4_U0_ap_done;
     ap_idle <= (qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_ap_idle and matrixMultiply_4_U0_ap_idle);
     ap_ready <= qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_ap_ready;
-    ap_sync_ready <= qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_ap_ready;
-    internal_ap_ready <= ap_sync_ready;
     matrixLeastSquaresAStrm_read <= qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_matrixLeastSquaresAStrm_read;
     matrixLeastSquaresBStrm_read <= matrixMultiply_4_U0_matrixLeastSquaresBStrm_read;
     matrixMultiply_4_U0_ap_continue <= ap_continue;
@@ -258,27 +231,6 @@ begin
     matrixPsiStrm_din <= matrixMultiply_4_U0_matrixPsiStrm_din;
     matrixPsiStrm_write <= matrixMultiply_4_U0_matrixPsiStrm_write;
     qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_ap_continue <= ap_const_logic_1;
-    qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_ap_start <= real_start;
-
-    real_start_assign_proc : process(ap_start, start_full_n, start_once_reg)
-    begin
-        if (((start_once_reg = ap_const_logic_0) and (start_full_n = ap_const_logic_0))) then 
-            real_start <= ap_const_logic_0;
-        else 
-            real_start <= ap_start;
-        end if; 
-    end process;
-
+    qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0_ap_start <= ap_start;
     start_for_matrixMultiply_4_U0_din <= (0=>ap_const_logic_1, others=>'-');
-    start_out <= real_start;
-
-    start_write_assign_proc : process(real_start, start_once_reg)
-    begin
-        if (((start_once_reg = ap_const_logic_0) and (real_start = ap_const_logic_1))) then 
-            start_write <= ap_const_logic_1;
-        else 
-            start_write <= ap_const_logic_0;
-        end if; 
-    end process;
-
 end behav;

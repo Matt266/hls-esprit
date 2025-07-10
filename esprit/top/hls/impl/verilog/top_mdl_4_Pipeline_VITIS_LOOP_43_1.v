@@ -70,12 +70,12 @@ wire   [31:0] select_ln46_fu_152_p3;
 reg    eigvals_ce0_local;
 wire   [31:0] eigval_fu_109_p1;
 wire   [31:0] trunc_ln45_fu_105_p1;
-wire   [7:0] tmp_s_fu_114_p4;
+wire   [7:0] tmp_fu_114_p4;
 wire   [22:0] trunc_ln46_fu_124_p1;
 wire   [0:0] icmp_ln46_1_fu_134_p2;
 wire   [0:0] icmp_ln46_fu_128_p2;
 wire   [0:0] or_ln46_fu_140_p2;
-wire   [0:0] tmp_78_fu_71_p2;
+wire   [0:0] tmp_s_fu_71_p2;
 wire   [0:0] and_ln46_fu_146_p2;
 reg    ap_block_pp0_stage0_00001;
 reg    ap_done_reg;
@@ -102,11 +102,11 @@ top_fcmp_32ns_32ns_1_1_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 1 ))
-fcmp_32ns_32ns_1_1_no_dsp_1_U486(
+fcmp_32ns_32ns_1_1_no_dsp_1_U497(
     .din0(eigval_fu_109_p1),
     .din1(32'd897988541),
     .opcode(5'd2),
-    .dout(tmp_78_fu_71_p2)
+    .dout(tmp_s_fu_71_p2)
 );
 
 top_flow_control_loop_pipe_sequential_init flow_control_loop_pipe_sequential_init_U(
@@ -265,7 +265,7 @@ end
 
 assign add_ln43_fu_90_p2 = (ap_sig_allocacmp_i_7 + 3'd1);
 
-assign and_ln46_fu_146_p2 = (tmp_78_fu_71_p2 & or_ln46_fu_140_p2);
+assign and_ln46_fu_146_p2 = (tmp_s_fu_71_p2 & or_ln46_fu_140_p2);
 
 assign ap_CS_fsm_pp0_stage0 = ap_CS_fsm[32'd0];
 
@@ -311,13 +311,13 @@ assign icmp_ln43_fu_84_p2 = ((ap_sig_allocacmp_i_7 == 3'd4) ? 1'b1 : 1'b0);
 
 assign icmp_ln46_1_fu_134_p2 = ((trunc_ln46_fu_124_p1 == 23'd0) ? 1'b1 : 1'b0);
 
-assign icmp_ln46_fu_128_p2 = ((tmp_s_fu_114_p4 != 8'd255) ? 1'b1 : 1'b0);
+assign icmp_ln46_fu_128_p2 = ((tmp_fu_114_p4 != 8'd255) ? 1'b1 : 1'b0);
 
 assign or_ln46_fu_140_p2 = (icmp_ln46_fu_128_p2 | icmp_ln46_1_fu_134_p2);
 
 assign select_ln46_fu_152_p3 = ((and_ln46_fu_146_p2[0:0] == 1'b1) ? eigval_fu_109_p1 : 32'd897988541);
 
-assign tmp_s_fu_114_p4 = {{vectorCovarianceEigvalsStrm_dout[30:23]}};
+assign tmp_fu_114_p4 = {{vectorCovarianceEigvalsStrm_dout[30:23]}};
 
 assign trunc_ln45_fu_105_p1 = vectorCovarianceEigvalsStrm_dout[31:0];
 

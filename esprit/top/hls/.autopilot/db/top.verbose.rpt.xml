@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'top'" level="0">
-<item name = "Date">Thu Jul 10 09:54:59 2025
+<item name = "Date">Thu Jul 10 10:31:33 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">23024, 24552, 0.921 ms, 0.982 ms, 23024, 24527, dataflow</column>
+<column name="">?, ?, ?, ?, ?, ?, dataflow</column>
 </table>
 </item>
 <item name = "Detail">
@@ -32,7 +32,7 @@
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
 <column name="Block_entry_split_proc_U0">Block_entry_split_proc, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
-<column name="esprit_4_50_100_U0">esprit_4_50_100_s, 23023, 24551, 0.921 ms, 0.982 ms, 23024, 24527, dataflow</column>
+<column name="esprit_4_U0">esprit_4_s, ?, ?, ?, ?, ?, ?, dataflow</column>
 <column name="Block_entry_split_split_split_proc9_U0">Block_entry_split_split_split_proc9, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
 </table>
 </item>
@@ -50,24 +50,24 @@
 <item name = "Summary"><table name="" hasTotal="1">
 <keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
 <column name="DSP">-, -, -, -, -</column>
-<column name="Expression">-, -, 0, 20, -</column>
-<column name="FIFO">-, -, 396, 268, -</column>
-<column name="Instance">37, 560, 73319, 91585, 0</column>
+<column name="Expression">-, -, 0, 32, -</column>
+<column name="FIFO">-, -, 693, 469, -</column>
+<column name="Instance">37, 599, 76048, 94179, 0</column>
 <column name="Memory">-, -, -, -, -</column>
-<column name="Multiplexer">-, -, 0, 27, -</column>
-<column name="Register">-, -, 3, -, -</column>
+<column name="Multiplexer">-, -, 0, 54, -</column>
+<column name="Register">-, -, 6, -, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
-<specialColumn name="Utilization (%)">1, 13, 8, 21, 0</specialColumn>
+<specialColumn name="Utilization (%)">1, 14, 9, 22, 0</specialColumn>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="Block_entry_split_proc_U0">Block_entry_split_proc, 0, 0, 98, 38, 0</column>
+<column name="Block_entry_split_proc_U0">Block_entry_split_proc, 0, 0, 194, 65, 0</column>
 <column name="Block_entry_split_split_split_proc9_U0">Block_entry_split_split_split_proc9, 0, 0, 2, 20, 0</column>
-<column name="control_s_axi_U">control_s_axi, 0, 0, 150, 232, 0</column>
-<column name="esprit_4_50_100_U0">esprit_4_50_100_s, 37, 560, 73069, 91295, 0</column>
+<column name="control_s_axi_U">control_s_axi, 0, 0, 264, 424, 0</column>
+<column name="esprit_4_U0">esprit_4_s, 37, 599, 75588, 93670, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -83,6 +83,9 @@
 <column name="internal_args_Delta_channel_U">0, 99, 0, -, 2, 32, 64</column>
 <column name="internal_args_c_channel_U">0, 99, 0, -, 2, 32, 64</column>
 <column name="internal_args_frequency_channel_U">0, 99, 0, -, 2, 32, 64</column>
+<column name="internal_args_num_snapshots_channel_U">0, 99, 0, -, 2, 32, 64</column>
+<column name="internal_args_val_iters_channel_U">0, 99, 0, -, 2, 32, 64</column>
+<column name="internal_args_vec_iters_channel_U">0, 99, 0, -, 2, 32, 64</column>
 <column name="numberSources_U">0, 99, 0, -, 2, 32, 64</column>
 </table>
 </item>
@@ -92,12 +95,18 @@
 <column name="ap_channel_done_internal_args_Delta_channel">and, 0, 0, 2, 1, 1</column>
 <column name="ap_channel_done_internal_args_c_channel">and, 0, 0, 2, 1, 1</column>
 <column name="ap_channel_done_internal_args_frequency_channel">and, 0, 0, 2, 1, 1</column>
+<column name="ap_channel_done_internal_args_num_snapshots_channel">and, 0, 0, 2, 1, 1</column>
+<column name="ap_channel_done_internal_args_val_iters_channel">and, 0, 0, 2, 1, 1</column>
+<column name="ap_channel_done_internal_args_vec_iters_channel">and, 0, 0, 2, 1, 1</column>
 <column name="ap_idle">and, 0, 0, 2, 1, 1</column>
-<column name="esprit_4_50_100_U0_ap_start">and, 0, 0, 2, 1, 1</column>
+<column name="esprit_4_U0_ap_start">and, 0, 0, 2, 1, 1</column>
 <column name="ap_rst_int">or, 0, 0, 2, 1, 1</column>
 <column name="ap_sync_channel_write_internal_args_Delta_channel">or, 0, 0, 2, 1, 1</column>
 <column name="ap_sync_channel_write_internal_args_c_channel">or, 0, 0, 2, 1, 1</column>
 <column name="ap_sync_channel_write_internal_args_frequency_channel">or, 0, 0, 2, 1, 1</column>
+<column name="ap_sync_channel_write_internal_args_num_snapshots_channel">or, 0, 0, 2, 1, 1</column>
+<column name="ap_sync_channel_write_internal_args_val_iters_channel">or, 0, 0, 2, 1, 1</column>
+<column name="ap_sync_channel_write_internal_args_vec_iters_channel">or, 0, 0, 2, 1, 1</column>
 </table>
 </item>
 <item name = "Multiplexer"><table name="" hasTotal="1">
@@ -105,6 +114,9 @@
 <column name="ap_sync_reg_channel_write_internal_args_Delta_channel">9, 2, 1, 2</column>
 <column name="ap_sync_reg_channel_write_internal_args_c_channel">9, 2, 1, 2</column>
 <column name="ap_sync_reg_channel_write_internal_args_frequency_channel">9, 2, 1, 2</column>
+<column name="ap_sync_reg_channel_write_internal_args_num_snapshots_channel">9, 2, 1, 2</column>
+<column name="ap_sync_reg_channel_write_internal_args_val_iters_channel">9, 2, 1, 2</column>
+<column name="ap_sync_reg_channel_write_internal_args_vec_iters_channel">9, 2, 1, 2</column>
 </table>
 </item>
 <item name = "Register"><table name="" hasTotal="1">
@@ -112,6 +124,9 @@
 <column name="ap_sync_reg_channel_write_internal_args_Delta_channel">1, 0, 1, 0</column>
 <column name="ap_sync_reg_channel_write_internal_args_c_channel">1, 0, 1, 0</column>
 <column name="ap_sync_reg_channel_write_internal_args_frequency_channel">1, 0, 1, 0</column>
+<column name="ap_sync_reg_channel_write_internal_args_num_snapshots_channel">1, 0, 1, 0</column>
+<column name="ap_sync_reg_channel_write_internal_args_val_iters_channel">1, 0, 1, 0</column>
+<column name="ap_sync_reg_channel_write_internal_args_vec_iters_channel">1, 0, 1, 0</column>
 </table>
 </item>
 </section>
@@ -123,14 +138,14 @@
 <keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
 <column name="s_axi_control_AWVALID">in, 1, s_axi, control, pointer</column>
 <column name="s_axi_control_AWREADY">out, 1, s_axi, control, pointer</column>
-<column name="s_axi_control_AWADDR">in, 6, s_axi, control, pointer</column>
+<column name="s_axi_control_AWADDR">in, 7, s_axi, control, pointer</column>
 <column name="s_axi_control_WVALID">in, 1, s_axi, control, pointer</column>
 <column name="s_axi_control_WREADY">out, 1, s_axi, control, pointer</column>
 <column name="s_axi_control_WDATA">in, 32, s_axi, control, pointer</column>
 <column name="s_axi_control_WSTRB">in, 4, s_axi, control, pointer</column>
 <column name="s_axi_control_ARVALID">in, 1, s_axi, control, pointer</column>
 <column name="s_axi_control_ARREADY">out, 1, s_axi, control, pointer</column>
-<column name="s_axi_control_ARADDR">in, 6, s_axi, control, pointer</column>
+<column name="s_axi_control_ARADDR">in, 7, s_axi, control, pointer</column>
 <column name="s_axi_control_RVALID">out, 1, s_axi, control, pointer</column>
 <column name="s_axi_control_RREADY">in, 1, s_axi, control, pointer</column>
 <column name="s_axi_control_RDATA">out, 32, s_axi, control, pointer</column>

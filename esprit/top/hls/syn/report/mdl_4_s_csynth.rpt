@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'mdl_4_s'
 ================================================================
-* Date:           Thu Jul 10 09:53:56 2025
+* Date:           Thu Jul 10 10:30:20 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -29,7 +29,7 @@
     |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
     |   min   |   max   |    min   |    max   | min | max |   Type  |
     +---------+---------+----------+----------+-----+-----+---------+
-    |       56|       56|  2.240 us|  2.240 us|   56|   56|       no|
+    |       58|       58|  2.320 us|  2.320 us|   58|   58|       no|
     +---------+---------+----------+----------+-----+-----+---------+
 
     + Detail: 
@@ -38,17 +38,17 @@
         |                                            |                                 |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
         |                  Instance                  |              Module             |   min   |   max   |    min   |    max   | min | max |                      Type                     |
         +--------------------------------------------+---------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-        |grp_mdl_4_Pipeline_VITIS_LOOP_43_1_fu_321   |mdl_4_Pipeline_VITIS_LOOP_43_1   |        6|        6|  0.240 us|  0.240 us|    5|    5|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_pow_generic_float_s_fu_329              |pow_generic_float_s              |        6|        6|  0.240 us|  0.240 us|    1|    1|                                            yes|
-        |grp_pow_generic_float_s_fu_352              |pow_generic_float_s              |        6|        6|  0.240 us|  0.240 us|    1|    1|                                            yes|
-        |grp_pow_generic_float_s_fu_373              |pow_generic_float_s              |        6|        6|  0.240 us|  0.240 us|    1|    1|                                            yes|
-        |grp_mdl_4_Pipeline_VITIS_LOOP_10_1_fu_394   |mdl_4_Pipeline_VITIS_LOOP_10_1   |        7|        7|  0.280 us|  0.280 us|    5|    5|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_mdl_4_Pipeline_VITIS_LOOP_10_16_fu_400  |mdl_4_Pipeline_VITIS_LOOP_10_16  |        6|        6|  0.240 us|  0.240 us|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_mdl_4_Pipeline_VITIS_LOOP_10_18_fu_406  |mdl_4_Pipeline_VITIS_LOOP_10_18  |        5|        5|  0.200 us|  0.200 us|    3|    3|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_mdl_4_Pipeline_VITIS_LOOP_19_1_fu_412   |mdl_4_Pipeline_VITIS_LOOP_19_1   |        7|        7|  0.280 us|  0.280 us|    5|    5|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_mdl_4_Pipeline_VITIS_LOOP_19_17_fu_418  |mdl_4_Pipeline_VITIS_LOOP_19_17  |        6|        6|  0.240 us|  0.240 us|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_mdl_4_Pipeline_VITIS_LOOP_19_19_fu_424  |mdl_4_Pipeline_VITIS_LOOP_19_19  |        5|        5|  0.200 us|  0.200 us|    3|    3|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_mdl_4_Pipeline_VITIS_LOOP_28_1_fu_430   |mdl_4_Pipeline_VITIS_LOOP_28_1   |        5|        5|  0.200 us|  0.200 us|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_mdl_4_Pipeline_VITIS_LOOP_43_1_fu_335   |mdl_4_Pipeline_VITIS_LOOP_43_1   |        6|        6|  0.240 us|  0.240 us|    5|    5|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_pow_generic_float_s_fu_342              |pow_generic_float_s              |        6|        6|  0.240 us|  0.240 us|    1|    1|                                            yes|
+        |grp_pow_generic_float_s_fu_365              |pow_generic_float_s              |        6|        6|  0.240 us|  0.240 us|    1|    1|                                            yes|
+        |grp_pow_generic_float_s_fu_386              |pow_generic_float_s              |        6|        6|  0.240 us|  0.240 us|    1|    1|                                            yes|
+        |grp_mdl_4_Pipeline_VITIS_LOOP_10_1_fu_407   |mdl_4_Pipeline_VITIS_LOOP_10_1   |        7|        7|  0.280 us|  0.280 us|    5|    5|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_mdl_4_Pipeline_VITIS_LOOP_10_16_fu_413  |mdl_4_Pipeline_VITIS_LOOP_10_16  |        6|        6|  0.240 us|  0.240 us|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_mdl_4_Pipeline_VITIS_LOOP_10_18_fu_419  |mdl_4_Pipeline_VITIS_LOOP_10_18  |        5|        5|  0.200 us|  0.200 us|    3|    3|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_mdl_4_Pipeline_VITIS_LOOP_19_1_fu_425   |mdl_4_Pipeline_VITIS_LOOP_19_1   |        7|        7|  0.280 us|  0.280 us|    5|    5|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_mdl_4_Pipeline_VITIS_LOOP_19_17_fu_431  |mdl_4_Pipeline_VITIS_LOOP_19_17  |        6|        6|  0.240 us|  0.240 us|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_mdl_4_Pipeline_VITIS_LOOP_19_19_fu_437  |mdl_4_Pipeline_VITIS_LOOP_19_19  |        5|        5|  0.200 us|  0.200 us|    3|    3|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_mdl_4_Pipeline_VITIS_LOOP_28_1_fu_443   |mdl_4_Pipeline_VITIS_LOOP_28_1   |        5|        5|  0.200 us|  0.200 us|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
         +--------------------------------------------+---------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
 
         * Loop: 
@@ -64,18 +64,18 @@
 |       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
 +-----------------+---------+------+--------+--------+-----+
 |DSP              |        -|     -|       -|       -|    -|
-|Expression       |        -|     -|       0|       6|    -|
+|Expression       |        -|     -|       0|      45|    -|
 |FIFO             |        -|     -|       -|       -|    -|
-|Instance         |       21|   108|    5089|   16034|    -|
+|Instance         |       21|   147|    6541|   17947|    -|
 |Memory           |        0|     -|     320|      10|    0|
-|Multiplexer      |        -|     -|       0|     774|    -|
-|Register         |        -|     -|     393|       -|    -|
+|Multiplexer      |        -|     -|       0|     797|    -|
+|Register         |        -|     -|    1003|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |       21|   108|    5802|   16824|    0|
+|Total            |       21|   147|    7864|   18799|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
-|Utilization (%)  |       ~0|     2|      ~0|       3|    0|
+|Utilization (%)  |       ~0|     3|      ~0|       4|    0|
 +-----------------+---------+------+--------+--------+-----+
 
 + Detail: 
@@ -83,33 +83,44 @@
     +--------------------------------------------+---------------------------------+---------+----+------+------+-----+
     |                  Instance                  |              Module             | BRAM_18K| DSP|  FF  |  LUT | URAM|
     +--------------------------------------------+---------------------------------+---------+----+------+------+-----+
-    |dadd_64ns_64ns_64_2_full_dsp_1_U558         |dadd_64ns_64ns_64_2_full_dsp_1   |        0|   3|   342|   688|    0|
-    |fadd_32ns_32ns_32_2_full_dsp_1_U545         |fadd_32ns_32ns_32_2_full_dsp_1   |        0|   2|   177|   194|    0|
-    |fadd_32ns_32ns_32_2_full_dsp_1_U546         |fadd_32ns_32ns_32_2_full_dsp_1   |        0|   2|   177|   194|    0|
-    |fdiv_32ns_32ns_32_5_no_dsp_1_U550           |fdiv_32ns_32ns_32_5_no_dsp_1     |        0|   0|     0|     0|    0|
-    |fdiv_32ns_32ns_32_5_no_dsp_1_U551           |fdiv_32ns_32ns_32_5_no_dsp_1     |        0|   0|     0|     0|    0|
-    |fdiv_32ns_32ns_32_5_no_dsp_1_U552           |fdiv_32ns_32ns_32_5_no_dsp_1     |        0|   0|     0|     0|    0|
-    |flog_32ns_32ns_32_3_full_dsp_1_U555         |flog_32ns_32ns_32_3_full_dsp_1   |        0|  13|    96|   528|    0|
-    |flog_32ns_32ns_32_3_full_dsp_1_U556         |flog_32ns_32ns_32_3_full_dsp_1   |        0|  13|    96|   528|    0|
-    |flog_32ns_32ns_32_3_full_dsp_1_U557         |flog_32ns_32ns_32_3_full_dsp_1   |        0|  13|    96|   528|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U547          |fmul_32ns_32ns_32_2_max_dsp_1    |        0|   3|   128|   135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U548          |fmul_32ns_32ns_32_2_max_dsp_1    |        0|   3|   128|   135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U549          |fmul_32ns_32ns_32_2_max_dsp_1    |        0|   3|   128|   135|    0|
-    |fpext_32ns_64_1_no_dsp_1_U554               |fpext_32ns_64_1_no_dsp_1         |        0|   0|     0|     0|    0|
-    |fptrunc_64ns_32_1_no_dsp_1_U553             |fptrunc_64ns_32_1_no_dsp_1       |        0|   0|     0|     0|    0|
-    |grp_mdl_4_Pipeline_VITIS_LOOP_10_1_fu_394   |mdl_4_Pipeline_VITIS_LOOP_10_1   |        0|   2|   218|   272|    0|
-    |grp_mdl_4_Pipeline_VITIS_LOOP_10_16_fu_400  |mdl_4_Pipeline_VITIS_LOOP_10_16  |        0|   0|    40|    74|    0|
-    |grp_mdl_4_Pipeline_VITIS_LOOP_10_18_fu_406  |mdl_4_Pipeline_VITIS_LOOP_10_18  |        0|   0|    40|    75|    0|
-    |grp_mdl_4_Pipeline_VITIS_LOOP_19_1_fu_412   |mdl_4_Pipeline_VITIS_LOOP_19_1   |        0|   0|    41|    78|    0|
-    |grp_mdl_4_Pipeline_VITIS_LOOP_19_17_fu_418  |mdl_4_Pipeline_VITIS_LOOP_19_17  |        0|   0|    40|    74|    0|
-    |grp_mdl_4_Pipeline_VITIS_LOOP_19_19_fu_424  |mdl_4_Pipeline_VITIS_LOOP_19_19  |        0|   0|    40|    75|    0|
-    |grp_mdl_4_Pipeline_VITIS_LOOP_28_1_fu_430   |mdl_4_Pipeline_VITIS_LOOP_28_1   |        0|   0|    74|   208|    0|
-    |grp_mdl_4_Pipeline_VITIS_LOOP_43_1_fu_321   |mdl_4_Pipeline_VITIS_LOOP_43_1   |        0|   0|     9|   152|    0|
-    |grp_pow_generic_float_s_fu_329              |pow_generic_float_s              |        7|  17|  1073|  3987|    0|
-    |grp_pow_generic_float_s_fu_352              |pow_generic_float_s              |        7|  17|  1073|  3987|    0|
-    |grp_pow_generic_float_s_fu_373              |pow_generic_float_s              |        7|  17|  1073|  3987|    0|
+    |dadd_64ns_64ns_64_2_full_dsp_1_U575         |dadd_64ns_64ns_64_2_full_dsp_1   |        0|   3|   342|   688|    0|
+    |dadd_64ns_64ns_64_2_full_dsp_1_U576         |dadd_64ns_64ns_64_2_full_dsp_1   |        0|   3|   342|   688|    0|
+    |dadd_64ns_64ns_64_2_full_dsp_1_U577         |dadd_64ns_64ns_64_2_full_dsp_1   |        0|   3|   342|   688|    0|
+    |dmul_64ns_64ns_64_2_max_dsp_1_U578          |dmul_64ns_64ns_64_2_max_dsp_1    |        0|  11|   256|   179|    0|
+    |dmul_64ns_64ns_64_2_max_dsp_1_U579          |dmul_64ns_64ns_64_2_max_dsp_1    |        0|  11|   256|   179|    0|
+    |dmul_64ns_64ns_64_2_max_dsp_1_U580          |dmul_64ns_64ns_64_2_max_dsp_1    |        0|  11|   256|   179|    0|
+    |fadd_32ns_32ns_32_2_full_dsp_1_U556         |fadd_32ns_32ns_32_2_full_dsp_1   |        0|   2|   177|   194|    0|
+    |fdiv_32ns_32ns_32_5_no_dsp_1_U560           |fdiv_32ns_32ns_32_5_no_dsp_1     |        0|   0|     0|     0|    0|
+    |fdiv_32ns_32ns_32_5_no_dsp_1_U561           |fdiv_32ns_32ns_32_5_no_dsp_1     |        0|   0|     0|     0|    0|
+    |fdiv_32ns_32ns_32_5_no_dsp_1_U562           |fdiv_32ns_32ns_32_5_no_dsp_1     |        0|   0|     0|     0|    0|
+    |flog_32ns_32ns_32_3_full_dsp_1_U572         |flog_32ns_32ns_32_3_full_dsp_1   |        0|  13|    96|   528|    0|
+    |flog_32ns_32ns_32_3_full_dsp_1_U573         |flog_32ns_32ns_32_3_full_dsp_1   |        0|  13|    96|   528|    0|
+    |flog_32ns_32ns_32_3_full_dsp_1_U574         |flog_32ns_32ns_32_3_full_dsp_1   |        0|  13|    96|   528|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U557          |fmul_32ns_32ns_32_2_max_dsp_1    |        0|   3|   128|   135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U558          |fmul_32ns_32ns_32_2_max_dsp_1    |        0|   3|   128|   135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U559          |fmul_32ns_32ns_32_2_max_dsp_1    |        0|   3|   128|   135|    0|
+    |fpext_32ns_64_1_no_dsp_1_U569               |fpext_32ns_64_1_no_dsp_1         |        0|   0|     0|     0|    0|
+    |fpext_32ns_64_1_no_dsp_1_U570               |fpext_32ns_64_1_no_dsp_1         |        0|   0|     0|     0|    0|
+    |fpext_32ns_64_1_no_dsp_1_U571               |fpext_32ns_64_1_no_dsp_1         |        0|   0|     0|     0|    0|
+    |fptrunc_64ns_32_1_no_dsp_1_U566             |fptrunc_64ns_32_1_no_dsp_1       |        0|   0|     0|     0|    0|
+    |fptrunc_64ns_32_1_no_dsp_1_U567             |fptrunc_64ns_32_1_no_dsp_1       |        0|   0|     0|     0|    0|
+    |fptrunc_64ns_32_1_no_dsp_1_U568             |fptrunc_64ns_32_1_no_dsp_1       |        0|   0|     0|     0|    0|
+    |grp_mdl_4_Pipeline_VITIS_LOOP_10_1_fu_407   |mdl_4_Pipeline_VITIS_LOOP_10_1   |        0|   2|   218|   272|    0|
+    |grp_mdl_4_Pipeline_VITIS_LOOP_10_16_fu_413  |mdl_4_Pipeline_VITIS_LOOP_10_16  |        0|   0|    40|    74|    0|
+    |grp_mdl_4_Pipeline_VITIS_LOOP_10_18_fu_419  |mdl_4_Pipeline_VITIS_LOOP_10_18  |        0|   2|   217|   269|    0|
+    |grp_mdl_4_Pipeline_VITIS_LOOP_19_1_fu_425   |mdl_4_Pipeline_VITIS_LOOP_19_1   |        0|   0|    41|    78|    0|
+    |grp_mdl_4_Pipeline_VITIS_LOOP_19_17_fu_431  |mdl_4_Pipeline_VITIS_LOOP_19_17  |        0|   0|    40|    74|    0|
+    |grp_mdl_4_Pipeline_VITIS_LOOP_19_19_fu_437  |mdl_4_Pipeline_VITIS_LOOP_19_19  |        0|   0|    40|    75|    0|
+    |grp_mdl_4_Pipeline_VITIS_LOOP_28_1_fu_443   |mdl_4_Pipeline_VITIS_LOOP_28_1   |        0|   0|    74|   208|    0|
+    |grp_mdl_4_Pipeline_VITIS_LOOP_43_1_fu_335   |mdl_4_Pipeline_VITIS_LOOP_43_1   |        0|   0|     9|   152|    0|
+    |grp_pow_generic_float_s_fu_342              |pow_generic_float_s              |        7|  17|  1073|  3987|    0|
+    |grp_pow_generic_float_s_fu_365              |pow_generic_float_s              |        7|  17|  1073|  3987|    0|
+    |grp_pow_generic_float_s_fu_386              |pow_generic_float_s              |        7|  17|  1073|  3987|    0|
+    |sitofp_32ns_32_2_no_dsp_1_U563              |sitofp_32ns_32_2_no_dsp_1        |        0|   0|     0|     0|    0|
+    |sitofp_32ns_32_2_no_dsp_1_U564              |sitofp_32ns_32_2_no_dsp_1        |        0|   0|     0|     0|    0|
+    |sitofp_32ns_32_2_no_dsp_1_U565              |sitofp_32ns_32_2_no_dsp_1        |        0|   0|     0|     0|    0|
     +--------------------------------------------+---------------------------------+---------+----+------+------+-----+
-    |Total                                       |                                 |       21| 108|  5089| 16034|    0|
+    |Total                                       |                                 |       21| 147|  6541| 17947|    0|
     +--------------------------------------------+---------------------------------+---------+----+------+------+-----+
 
     * DSP: 
@@ -132,49 +143,52 @@
     N/A
 
     * Expression: 
-    +---------------------------------+----------+----+---+----+------------+------------+
-    |          Variable Name          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
-    +---------------------------------+----------+----+---+----+------------+------------+
-    |ap_block_state1                  |        or|   0|  0|   2|           1|           1|
-    |ap_block_state7_on_subcall_done  |        or|   0|  0|   2|           1|           1|
-    |ap_block_state9_on_subcall_done  |        or|   0|  0|   2|           1|           1|
-    +---------------------------------+----------+----+---+----+------------+------------+
-    |Total                            |          |   0|  0|   6|           3|           3|
-    +---------------------------------+----------+----+---+----+------------+------------+
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |           Variable Name          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |grp_fu_491_p0                     |         -|   0|  0|  39|          32|          32|
+    |ap_block_state1                   |        or|   0|  0|   2|           1|           1|
+    |ap_block_state10_on_subcall_done  |        or|   0|  0|   2|           1|           1|
+    |ap_block_state8_on_subcall_done   |        or|   0|  0|   2|           1|           1|
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |Total                             |          |   0|  0|  45|          35|          35|
+    +----------------------------------+----------+----+---+----+------------+------------+
 
     * Multiplexer: 
     +---------------------------------------+-----+-----------+-----+-----------+
     |                  Name                 | LUT | Input Size| Bits| Total Bits|
     +---------------------------------------+-----+-----------+-----+-----------+
-    |ap_NS_fsm                              |  152|         33|    1|         33|
+    |ap_NS_fsm                              |  159|         35|    1|         35|
     |ap_done                                |    9|          2|    1|          2|
+    |args_num_snapshots_blk_n               |    9|          2|    1|          2|
     |eigvals_address0                       |    9|          2|    2|          4|
     |eigvals_address0_local                 |   14|          3|    2|          6|
     |eigvals_address1_local                 |   14|          3|    2|          6|
     |eigvals_ce0                            |    9|          2|    1|          2|
     |eigvals_we0                            |    9|          2|    1|          2|
-    |grp_fu_436_ce                          |    9|          2|    1|          2|
-    |grp_fu_436_p0                          |   20|          4|   32|        128|
-    |grp_fu_436_p1                          |   26|          5|   32|        160|
-    |grp_fu_445_ce                          |    9|          2|    1|          2|
-    |grp_fu_445_p0                          |   14|          3|   32|         96|
-    |grp_fu_445_p1                          |   14|          3|   32|         96|
-    |grp_fu_451_ce                          |    9|          2|    1|          2|
-    |grp_fu_451_p0                          |   20|          4|   32|        128|
-    |grp_fu_451_p1                          |   26|          5|   32|        160|
-    |grp_fu_456_ce                          |    9|          2|    1|          2|
-    |grp_fu_456_p0                          |   20|          4|   32|        128|
-    |grp_fu_456_p1                          |   20|          4|   32|        128|
-    |grp_fu_466_ce                          |    9|          2|    1|          2|
-    |grp_fu_466_p0                          |   14|          3|   32|         96|
-    |grp_fu_466_p1                          |   14|          3|   32|         96|
-    |grp_fu_471_p0                          |   14|          3|   32|         96|
-    |grp_fu_471_p1                          |   14|          3|   32|         96|
-    |grp_fu_476_p0                          |   14|          3|   32|         96|
-    |grp_fu_476_p1                          |   14|          3|   32|         96|
-    |grp_fu_497_p1                          |   14|          3|   32|         96|
-    |grp_pow_generic_float_s_fu_329_base_r  |   14|          3|   32|         96|
-    |grp_pow_generic_float_s_fu_329_exp     |   14|          3|   32|         96|
+    |grp_fu_449_ce                          |    9|          2|    1|          2|
+    |grp_fu_449_p0                          |   14|          3|   32|         96|
+    |grp_fu_449_p1                          |   14|          3|   32|         96|
+    |grp_fu_454_ce                          |    9|          2|    1|          2|
+    |grp_fu_454_p0                          |   26|          5|   32|        160|
+    |grp_fu_454_p1                          |   20|          4|   32|        128|
+    |grp_fu_459_ce                          |    9|          2|    1|          2|
+    |grp_fu_459_p0                          |   20|          4|   32|        128|
+    |grp_fu_459_p1                          |   20|          4|   32|        128|
+    |grp_fu_464_ce                          |    9|          2|    1|          2|
+    |grp_fu_464_p0                          |   14|          3|   32|         96|
+    |grp_fu_464_p1                          |   14|          3|   32|         96|
+    |grp_fu_468_p0                          |   14|          3|   32|         96|
+    |grp_fu_468_p1                          |   14|          3|   32|         96|
+    |grp_fu_473_p0                          |   14|          3|   32|         96|
+    |grp_fu_473_p1                          |   14|          3|   32|         96|
+    |grp_fu_487_p0                          |   14|          3|   32|         96|
+    |grp_fu_511_p0                          |   14|          3|   32|         96|
+    |grp_fu_520_p1                          |   20|          4|   32|        128|
+    |grp_fu_535_p1                          |   14|          3|   64|        192|
+    |grp_fu_550_p1                          |   14|          3|   64|        192|
+    |grp_pow_generic_float_s_fu_342_base_r  |   14|          3|   32|         96|
+    |grp_pow_generic_float_s_fu_342_exp     |   14|          3|   32|         96|
     |mdl_costs_address0                     |    9|          2|    2|          4|
     |mdl_costs_address0_local               |   14|          3|    2|          6|
     |mdl_costs_address1                     |    9|          2|    2|          4|
@@ -194,35 +208,47 @@
     |noise_eigvals_2_ce0                    |   14|          3|    1|          3|
     |vectorCovarianceEigvalsStrm_read       |    9|          2|    1|          2|
     +---------------------------------------+-----+-----------+-----+-----------+
-    |Total                                  |  774|        165|  649|       2216|
+    |Total                                  |  797|        171|  777|       2538|
     +---------------------------------------+-----+-----------+-----+-----------+
 
     * Register: 
     +---------------------------------------------------------+----+----+-----+-----------+
     |                           Name                          | FF | LUT| Bits| Const Bits|
     +---------------------------------------------------------+----+----+-----+-----------+
-    |L_2_reg_708                                              |  32|   0|   32|          0|
-    |add42_2_reg_718                                          |  64|   0|   64|          0|
-    |ap_CS_fsm                                                |  32|   0|   32|          0|
+    |L_2_reg_842                                              |  32|   0|   32|          0|
+    |add42_1_i_reg_862                                        |  64|   0|   64|          0|
+    |add42_2_i_reg_867                                        |  64|   0|   64|          0|
+    |ap_CS_fsm                                                |  34|   0|   34|          0|
     |ap_done_reg                                              |   1|   0|    1|          0|
-    |grp_mdl_4_Pipeline_VITIS_LOOP_10_16_fu_400_ap_start_reg  |   1|   0|    1|          0|
-    |grp_mdl_4_Pipeline_VITIS_LOOP_10_18_fu_406_ap_start_reg  |   1|   0|    1|          0|
-    |grp_mdl_4_Pipeline_VITIS_LOOP_10_1_fu_394_ap_start_reg   |   1|   0|    1|          0|
-    |grp_mdl_4_Pipeline_VITIS_LOOP_19_17_fu_418_ap_start_reg  |   1|   0|    1|          0|
-    |grp_mdl_4_Pipeline_VITIS_LOOP_19_19_fu_424_ap_start_reg  |   1|   0|    1|          0|
-    |grp_mdl_4_Pipeline_VITIS_LOOP_19_1_fu_412_ap_start_reg   |   1|   0|    1|          0|
-    |grp_mdl_4_Pipeline_VITIS_LOOP_28_1_fu_430_ap_start_reg   |   1|   0|    1|          0|
-    |grp_mdl_4_Pipeline_VITIS_LOOP_43_1_fu_321_ap_start_reg   |   1|   0|    1|          0|
-    |product_reg_654                                          |  32|   0|   32|          0|
-    |reg_524                                                  |  32|   0|   32|          0|
-    |reg_530                                                  |  32|   0|   32|          0|
-    |reg_548                                                  |  32|   0|   32|          0|
-    |sum_reg_669                                              |  32|   0|   32|          0|
-    |tmp_47_reg_703                                           |  32|   0|   32|          0|
-    |tmp_s_reg_698                                            |  32|   0|   32|          0|
-    |x_assign_3_reg_693                                       |  32|   0|   32|          0|
+    |args_num_snapshots_read_reg_720                          |  32|   0|   32|          0|
+    |conv43_2_i_reg_872                                       |  32|   0|   32|          0|
+    |grp_mdl_4_Pipeline_VITIS_LOOP_10_16_fu_413_ap_start_reg  |   1|   0|    1|          0|
+    |grp_mdl_4_Pipeline_VITIS_LOOP_10_18_fu_419_ap_start_reg  |   1|   0|    1|          0|
+    |grp_mdl_4_Pipeline_VITIS_LOOP_10_1_fu_407_ap_start_reg   |   1|   0|    1|          0|
+    |grp_mdl_4_Pipeline_VITIS_LOOP_19_17_fu_431_ap_start_reg  |   1|   0|    1|          0|
+    |grp_mdl_4_Pipeline_VITIS_LOOP_19_19_fu_437_ap_start_reg  |   1|   0|    1|          0|
+    |grp_mdl_4_Pipeline_VITIS_LOOP_19_1_fu_425_ap_start_reg   |   1|   0|    1|          0|
+    |grp_mdl_4_Pipeline_VITIS_LOOP_28_1_fu_443_ap_start_reg   |   1|   0|    1|          0|
+    |grp_mdl_4_Pipeline_VITIS_LOOP_43_1_fu_335_ap_start_reg   |   1|   0|    1|          0|
+    |mul41_1_i_reg_837                                        |  64|   0|   64|          0|
+    |mul41_2_i_reg_847                                        |  64|   0|   64|          0|
+    |mul41_3_i_reg_827                                        |  64|   0|   64|          0|
+    |mul_i_reg_832                                            |  64|   0|   64|          0|
+    |product_reg_748                                          |  32|   0|   32|          0|
+    |reg_572                                                  |  32|   0|   32|          0|
+    |reg_578                                                  |  32|   0|   32|          0|
+    |reg_584                                                  |  32|   0|   32|          0|
+    |reg_590                                                  |  32|   0|   32|          0|
+    |reg_596                                                  |  32|   0|   32|          0|
+    |reg_602                                                  |  32|   0|   32|          0|
+    |reg_608                                                  |  64|   0|   64|          0|
+    |reg_616                                                  |  64|   0|   64|          0|
+    |sum_reg_763                                              |  32|   0|   32|          0|
+    |tmp_77_i_reg_802                                         |  32|   0|   32|          0|
+    |tmp_78_i_reg_812                                         |  32|   0|   32|          0|
+    |x_assign_4_reg_787                                       |  32|   0|   32|          0|
     +---------------------------------------------------------+----+----+-----+-----------+
-    |Total                                                    | 393|   0|  393|          0|
+    |Total                                                    |1003|   0| 1003|          0|
     +---------------------------------------------------------+----+----+-----+-----------+
 
 
@@ -243,6 +269,11 @@
 |ap_ready                                    |  out|    1|  ap_ctrl_hs|                       mdl<4>|  return value|
 |ap_return_0                                 |  out|   32|  ap_ctrl_hs|                       mdl<4>|  return value|
 |ap_return_1                                 |  out|   32|  ap_ctrl_hs|                       mdl<4>|  return value|
+|args_num_snapshots_dout                     |   in|   32|     ap_fifo|           args_num_snapshots|       pointer|
+|args_num_snapshots_num_data_valid           |   in|    3|     ap_fifo|           args_num_snapshots|       pointer|
+|args_num_snapshots_fifo_cap                 |   in|    3|     ap_fifo|           args_num_snapshots|       pointer|
+|args_num_snapshots_empty_n                  |   in|    1|     ap_fifo|           args_num_snapshots|       pointer|
+|args_num_snapshots_read                     |  out|    1|     ap_fifo|           args_num_snapshots|       pointer|
 |vectorCovarianceEigvalsStrm_dout            |   in|   64|     ap_fifo|  vectorCovarianceEigvalsStrm|       pointer|
 |vectorCovarianceEigvalsStrm_num_data_valid  |   in|    3|     ap_fifo|  vectorCovarianceEigvalsStrm|       pointer|
 |vectorCovarianceEigvalsStrm_fifo_cap        |   in|    3|     ap_fifo|  vectorCovarianceEigvalsStrm|       pointer|

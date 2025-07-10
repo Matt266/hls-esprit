@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_4_Pipeline_output_row_output_col'
 ================================================================
-* Date:           Thu Jul 10 09:53:23 2025
+* Date:           Thu Jul 10 10:29:42 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -73,16 +73,16 @@
     +---------------------------+----------------------+---------+----+---+----+-----+
     |          Instance         |        Module        | BRAM_18K| DSP| FF| LUT| URAM|
     +---------------------------+----------------------+---------+----+---+----+-----+
-    |sparsemux_9_2_32_1_1_U179  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
-    |sparsemux_9_2_32_1_1_U180  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
-    |sparsemux_9_2_32_1_1_U181  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
-    |sparsemux_9_2_32_1_1_U182  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
-    |sparsemux_9_2_32_1_1_U183  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
-    |sparsemux_9_2_32_1_1_U184  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
-    |sparsemux_9_2_32_1_1_U185  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
     |sparsemux_9_2_32_1_1_U186  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
     |sparsemux_9_2_32_1_1_U187  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
     |sparsemux_9_2_32_1_1_U188  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
+    |sparsemux_9_2_32_1_1_U189  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
+    |sparsemux_9_2_32_1_1_U190  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
+    |sparsemux_9_2_32_1_1_U191  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
+    |sparsemux_9_2_32_1_1_U192  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
+    |sparsemux_9_2_32_1_1_U193  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
+    |sparsemux_9_2_32_1_1_U194  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
+    |sparsemux_9_2_32_1_1_U195  |sparsemux_9_2_32_1_1  |        0|   0|  0|  20|    0|
     +---------------------------+----------------------+---------+----+---+----+-----+
     |Total                      |                      |        0|   0|  0| 200|    0|
     +---------------------------+----------------------+---------+----+---+----+-----+
@@ -100,14 +100,14 @@
     +---------------------------+----------+----+---+----+------------+------------+
     |       Variable Name       | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
     +---------------------------+----------+----+---+----+------------+------------+
-    |add_ln42_1_fu_365_p2       |         +|   0|  0|  12|           5|           1|
-    |add_ln42_fu_377_p2         |         +|   0|  0|  10|           3|           1|
-    |add_ln43_fu_655_p2         |         +|   0|  0|  10|           3|           1|
+    |add_ln42_1_fu_371_p2       |         +|   0|  0|  12|           5|           1|
+    |add_ln42_fu_383_p2         |         +|   0|  0|  10|           3|           1|
+    |add_ln43_fu_661_p2         |         +|   0|  0|  10|           3|           1|
     |ap_block_pp0_stage0_01001  |       and|   0|  0|   2|           1|           1|
-    |icmp_ln42_fu_359_p2        |      icmp|   0|  0|  13|           5|           6|
-    |icmp_ln43_fu_383_p2        |      icmp|   0|  0|  12|           3|           4|
-    |select_ln42_1_fu_397_p3    |    select|   0|  0|   3|           1|           3|
-    |select_ln42_fu_389_p3      |    select|   0|  0|   3|           1|           1|
+    |icmp_ln42_fu_365_p2        |      icmp|   0|  0|  13|           5|           6|
+    |icmp_ln43_fu_389_p2        |      icmp|   0|  0|  12|           3|           4|
+    |select_ln42_1_fu_403_p3    |    select|   0|  0|   3|           1|           3|
+    |select_ln42_fu_395_p3      |    select|   0|  0|   3|           1|           1|
     |ap_enable_pp0              |       xor|   0|  0|   2|           1|           2|
     +---------------------------+----------+----+---+----+------------+------------+
     |Total                      |          |   0|  0|  67|          23|          20|
@@ -165,14 +165,14 @@
 |ap_done                              |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_output_row_output_col|  return value|
 |ap_idle                              |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_output_row_output_col|  return value|
 |ap_ready                             |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_output_row_output_col|  return value|
-|grp_fu_2029_p_din0                   |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_output_row_output_col|  return value|
-|grp_fu_2029_p_din1                   |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_output_row_output_col|  return value|
-|grp_fu_2029_p_dout0                  |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_output_row_output_col|  return value|
-|grp_fu_2029_p_ce                     |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_output_row_output_col|  return value|
-|grp_fu_2033_p_din0                   |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_output_row_output_col|  return value|
-|grp_fu_2033_p_din1                   |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_output_row_output_col|  return value|
-|grp_fu_2033_p_dout0                  |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_output_row_output_col|  return value|
-|grp_fu_2033_p_ce                     |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_output_row_output_col|  return value|
+|grp_fu_2003_p_din0                   |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_output_row_output_col|  return value|
+|grp_fu_2003_p_din1                   |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_output_row_output_col|  return value|
+|grp_fu_2003_p_dout0                  |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_output_row_output_col|  return value|
+|grp_fu_2003_p_ce                     |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_output_row_output_col|  return value|
+|grp_fu_2007_p_din0                   |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_output_row_output_col|  return value|
+|grp_fu_2007_p_din1                   |  out|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_output_row_output_col|  return value|
+|grp_fu_2007_p_dout0                  |   in|   32|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_output_row_output_col|  return value|
+|grp_fu_2007_p_ce                     |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_output_row_output_col|  return value|
 |matrixCovarianceStrm_din             |  out|   64|     ap_fifo|                                  matrixCovarianceStrm|       pointer|
 |matrixCovarianceStrm_num_data_valid  |   in|    5|     ap_fifo|                                  matrixCovarianceStrm|       pointer|
 |matrixCovarianceStrm_fifo_cap        |   in|    5|     ap_fifo|                                  matrixCovarianceStrm|       pointer|
@@ -210,5 +210,6 @@
 |R_im_13_load                         |   in|   32|     ap_none|                                          R_im_13_load|        scalar|
 |R_im_14_load                         |   in|   32|     ap_none|                                          R_im_14_load|        scalar|
 |R_im_15_load                         |   in|   32|     ap_none|                                          R_im_15_load|        scalar|
+|conv1_i                              |   in|   32|     ap_none|                                               conv1_i|        scalar|
 +-------------------------------------+-----+-----+------------+------------------------------------------------------+--------------+
 

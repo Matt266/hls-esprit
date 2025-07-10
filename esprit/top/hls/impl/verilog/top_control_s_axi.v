@@ -8,7 +8,7 @@
 `timescale 1ns/1ps
 module top_control_s_axi
 #(parameter
-    C_S_AXI_ADDR_WIDTH = 6,
+    C_S_AXI_ADDR_WIDTH = 7,
     C_S_AXI_DATA_WIDTH = 32
 )(
     input  wire                          ACLK,
@@ -35,6 +35,9 @@ module top_control_s_axi
     output wire [31:0]                   args_Delta,
     output wire [31:0]                   args_frequency,
     output wire [31:0]                   args_c,
+    output wire [31:0]                   args_num_snapshots,
+    output wire [31:0]                   args_vec_iters,
+    output wire [31:0]                   args_val_iters,
     output wire                          ap_start,
     input  wire                          ap_done,
     input  wire                          ap_ready,
@@ -75,29 +78,44 @@ module top_control_s_axi
 // 0x24 : Data signal of args_c
 //        bit 31~0 - args_c[31:0] (Read/Write)
 // 0x28 : reserved
+// 0x2c : Data signal of args_num_snapshots
+//        bit 31~0 - args_num_snapshots[31:0] (Read/Write)
+// 0x30 : reserved
+// 0x34 : Data signal of args_vec_iters
+//        bit 31~0 - args_vec_iters[31:0] (Read/Write)
+// 0x38 : reserved
+// 0x3c : Data signal of args_val_iters
+//        bit 31~0 - args_val_iters[31:0] (Read/Write)
+// 0x40 : reserved
 // (SC = Self Clear, COR = Clear on Read, TOW = Toggle on Write, COH = Clear on Handshake)
 
 //------------------------Parameter----------------------
 localparam
-    ADDR_AP_CTRL                = 6'h00,
-    ADDR_GIE                    = 6'h04,
-    ADDR_IER                    = 6'h08,
-    ADDR_ISR                    = 6'h0c,
-    ADDR_AUTO_RESTART_COUNTER_0 = 6'h10,
-    ADDR_ARGS_DELTA_DATA_0      = 6'h14,
-    ADDR_ARGS_DELTA_CTRL        = 6'h18,
-    ADDR_ARGS_FREQUENCY_DATA_0  = 6'h1c,
-    ADDR_ARGS_FREQUENCY_CTRL    = 6'h20,
-    ADDR_ARGS_C_DATA_0          = 6'h24,
-    ADDR_ARGS_C_CTRL            = 6'h28,
-    WRIDLE                      = 2'd0,
-    WRDATA                      = 2'd1,
-    WRRESP                      = 2'd2,
-    WRRESET                     = 2'd3,
-    RDIDLE                      = 2'd0,
-    RDDATA                      = 2'd1,
-    RDRESET                     = 2'd2,
-    ADDR_BITS                = 6;
+    ADDR_AP_CTRL                   = 7'h00,
+    ADDR_GIE                       = 7'h04,
+    ADDR_IER                       = 7'h08,
+    ADDR_ISR                       = 7'h0c,
+    ADDR_AUTO_RESTART_COUNTER_0    = 7'h10,
+    ADDR_ARGS_DELTA_DATA_0         = 7'h14,
+    ADDR_ARGS_DELTA_CTRL           = 7'h18,
+    ADDR_ARGS_FREQUENCY_DATA_0     = 7'h1c,
+    ADDR_ARGS_FREQUENCY_CTRL       = 7'h20,
+    ADDR_ARGS_C_DATA_0             = 7'h24,
+    ADDR_ARGS_C_CTRL               = 7'h28,
+    ADDR_ARGS_NUM_SNAPSHOTS_DATA_0 = 7'h2c,
+    ADDR_ARGS_NUM_SNAPSHOTS_CTRL   = 7'h30,
+    ADDR_ARGS_VEC_ITERS_DATA_0     = 7'h34,
+    ADDR_ARGS_VEC_ITERS_CTRL       = 7'h38,
+    ADDR_ARGS_VAL_ITERS_DATA_0     = 7'h3c,
+    ADDR_ARGS_VAL_ITERS_CTRL       = 7'h40,
+    WRIDLE                         = 2'd0,
+    WRDATA                         = 2'd1,
+    WRRESP                         = 2'd2,
+    WRRESET                        = 2'd3,
+    RDIDLE                         = 2'd0,
+    RDDATA                         = 2'd1,
+    RDRESET                        = 2'd2,
+    ADDR_BITS                = 7;
 
 //------------------------Local signal-------------------
     reg  [1:0]                    wstate = WRRESET;
@@ -134,6 +152,9 @@ localparam
     reg  [31:0]                   int_args_Delta = 'b0;
     reg  [31:0]                   int_args_frequency = 'b0;
     reg  [31:0]                   int_args_c = 'b0;
+    reg  [31:0]                   int_args_num_snapshots = 'b0;
+    reg  [31:0]                   int_args_vec_iters = 'b0;
+    reg  [31:0]                   int_args_val_iters = 'b0;
 
 //------------------------Instantiation------------------
 
@@ -256,6 +277,15 @@ always @(posedge ACLK) begin
                 ADDR_ARGS_C_DATA_0: begin
                     rdata <= int_args_c[31:0];
                 end
+                ADDR_ARGS_NUM_SNAPSHOTS_DATA_0: begin
+                    rdata <= int_args_num_snapshots[31:0];
+                end
+                ADDR_ARGS_VEC_ITERS_DATA_0: begin
+                    rdata <= int_args_vec_iters[31:0];
+                end
+                ADDR_ARGS_VAL_ITERS_DATA_0: begin
+                    rdata <= int_args_val_iters[31:0];
+                end
             endcase
         end
     end
@@ -274,6 +304,9 @@ assign auto_restart_enable = infnt_auto_restart || (auto_restart_counter < int_a
 assign args_Delta          = int_args_Delta;
 assign args_frequency      = int_args_frequency;
 assign args_c              = int_args_c;
+assign args_num_snapshots  = int_args_num_snapshots;
+assign args_vec_iters      = int_args_vec_iters;
+assign args_val_iters      = int_args_val_iters;
 // int_interrupt
 always @(posedge ACLK) begin
     if (ARESET)
@@ -467,6 +500,36 @@ always @(posedge ACLK) begin
     else if (ACLK_EN) begin
         if (w_hs && waddr == ADDR_ARGS_C_DATA_0)
             int_args_c[31:0] <= (WDATA[31:0] & wmask) | (int_args_c[31:0] & ~wmask);
+    end
+end
+
+// int_args_num_snapshots[31:0]
+always @(posedge ACLK) begin
+    if (ARESET)
+        int_args_num_snapshots[31:0] <= 0;
+    else if (ACLK_EN) begin
+        if (w_hs && waddr == ADDR_ARGS_NUM_SNAPSHOTS_DATA_0)
+            int_args_num_snapshots[31:0] <= (WDATA[31:0] & wmask) | (int_args_num_snapshots[31:0] & ~wmask);
+    end
+end
+
+// int_args_vec_iters[31:0]
+always @(posedge ACLK) begin
+    if (ARESET)
+        int_args_vec_iters[31:0] <= 0;
+    else if (ACLK_EN) begin
+        if (w_hs && waddr == ADDR_ARGS_VEC_ITERS_DATA_0)
+            int_args_vec_iters[31:0] <= (WDATA[31:0] & wmask) | (int_args_vec_iters[31:0] & ~wmask);
+    end
+end
+
+// int_args_val_iters[31:0]
+always @(posedge ACLK) begin
+    if (ARESET)
+        int_args_val_iters[31:0] <= 0;
+    else if (ACLK_EN) begin
+        if (w_hs && waddr == ADDR_ARGS_VAL_ITERS_DATA_0)
+            int_args_val_iters[31:0] <= (WDATA[31:0] & wmask) | (int_args_val_iters[31:0] & ~wmask);
     end
 end
 

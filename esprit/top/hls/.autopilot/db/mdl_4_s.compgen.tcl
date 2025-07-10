@@ -24,6 +24,12 @@ if {${::AESL::PGuard_rtl_comp_handler}} {
 }
 
 
+set name top_dmul_64ns_64ns_64_2_max_dsp_1
+if {${::AESL::PGuard_rtl_comp_handler}} {
+	::AP::rtl_comp_handler $name BINDTYPE {op} TYPE {dmul} IMPL {maxdsp} LATENCY 1 ALLOW_PRAGMA 1
+}
+
+
 if {${::AESL::PGuard_rtl_comp_handler}} {
 	::AP::rtl_comp_handler top_mdl_4_s_eigvals_RAM_AUTO_1R1W BINDTYPE {storage} TYPE {ram} IMPL {auto} LATENCY 2 ALLOW_PRAGMA 1
 }
@@ -49,7 +55,22 @@ if {${::AESL::PGuard_autoexp_gen}} {
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 566 \
+    id 589 \
+    name args_num_snapshots \
+    type fifo \
+    dir I \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_args_num_snapshots \
+    op interface \
+    ports { args_num_snapshots_dout { I 32 vector } args_num_snapshots_num_data_valid { I 3 vector } args_num_snapshots_fifo_cap { I 3 vector } args_num_snapshots_empty_n { I 1 bit } args_num_snapshots_read { O 1 bit } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 590 \
     name vectorCovarianceEigvalsStrm \
     type fifo \
     dir I \

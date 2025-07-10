@@ -3060,7 +3060,7 @@
 					<Obj>
 						<type>0</type>
 						<id>59</id>
-						<name>tmp_88</name>
+						<name>tmp_80</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>787</lineNumber>
@@ -3232,7 +3232,7 @@
 					<Obj>
 						<type>0</type>
 						<id>63</id>
-						<name>tmp_57</name>
+						<name>tmp_31</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>787</lineNumber>

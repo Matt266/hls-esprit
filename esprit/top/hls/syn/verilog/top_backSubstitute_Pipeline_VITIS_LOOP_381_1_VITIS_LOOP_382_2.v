@@ -80,7 +80,7 @@ reg    A_re_we0_local;
 wire   [31:0] empty_fu_213_p1;
 reg    A_re_ce0_local;
 reg    A_im_we0_local;
-wire   [31:0] empty_209_fu_218_p1;
+wire   [31:0] empty_216_fu_218_p1;
 reg    A_im_ce0_local;
 wire   [0:0] icmp_ln382_fu_143_p2;
 wire   [1:0] add_ln381_fu_137_p2;
@@ -300,7 +300,7 @@ assign A_im_address0 = zext_ln384_2_fu_193_p1;
 
 assign A_im_ce0 = A_im_ce0_local;
 
-assign A_im_d0 = empty_209_fu_218_p1;
+assign A_im_d0 = empty_216_fu_218_p1;
 
 assign A_im_we0 = A_im_we0_local;
 
@@ -346,7 +346,7 @@ assign ap_loop_exit_ready = ap_condition_exit_pp0_iter0_stage0;
 
 assign ap_ready = ap_ready_sig;
 
-assign empty_209_fu_218_p1 = trunc_ln384_1_fu_203_p4;
+assign empty_216_fu_218_p1 = trunc_ln384_1_fu_203_p4;
 
 assign empty_fu_213_p1 = trunc_ln384_fu_199_p1;
 
