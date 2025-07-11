@@ -36,7 +36,7 @@ int main () {
     printf("MDL Return Value: %d\n", ret);
     if (ret != 0) return ret+50;
 
-    ret = test_esprit(5.0);
+    ret = test_esprit(5);
     printf("ESPRIT Return Value: %d\n", ret);
     if (ret != 0) return ret+60;
 

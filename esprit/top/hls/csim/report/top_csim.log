@@ -16,53 +16,36 @@ EVD Return Value: 0
 Least Squares Return Value: 0
 DoA Retrieval Return Value: 0
 MDL Return Value: 0
-ESPRIT Debug Test 0
-DoAs Vector: 
-    0.000000000000
-    0.000000000000
-    0.000000000000
-Number Sources: 0
-...
-...
-ESPRIT Debug End
-ESPRIT Debug Test 1
-DoAs Vector: 
-    -20.295684814453
-    0.000000000000
-    0.000000000000
-Number Sources: 1
-...
-...
-ESPRIT Debug End
-ESPRIT Debug Test 2
-DoAs Vector: 
-    -34.033817291260
-    -20.567369461060
-    0.000000000000
-Number Sources: 2
-...
-...
-ESPRIT Debug End
-ESPRIT Debug Test 3
-DoAs Vector: 
-    0.000000000000
-    0.000000000000
-    0.000000000000
-Number Sources: 0
-...
-...
-ESPRIT Debug End
-ESPRIT Debug Test 4
-DoAs Vector: 
-    -34.576702117920
-    -20.935529708862
-    4.131176471710
-Number Sources: 3
-...
-...
-ESPRIT Debug End
-ESPRIT Return Value: 0
-Finished All Test Cases!
+ESPRIT Test '0' Debug
+Expected Values
+           0           0           0
+Got Values
+           0           0           0
+ESPRIT Test '1' Debug
+Expected Values
+ -20.2934685           0           0
+Got Values
+ -20.2956848           0           0
+ESPRIT Test '2' Debug
+Expected Values
+ -34.0218887  -20.571228           0
+Got Values
+ -34.0338173 -20.5673695           0
+ESPRIT Test '3' Failed!
+Expected: -34.5127525
+Got:      0
+ESPRIT Test '3' Failed!
+Expected: -10.5030212
+Got:      0
+ESPRIT Test '3' Failed!
+Expected: 9.80630207
+Got:      0
+ESPRIT Test '3' Debug
+Expected Values
+ -34.5127525 -10.5030212  9.80630207
+Got Values
+           0           0           0
+ESPRIT Return Value: 4
 INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 2000
-INFO: [SIM 1] CSim done with 0 errors.
+ERR: [SIM 100] 'csim_design' failed: nonzero return value.
 INFO: [SIM 3] *************** CSIM finish ***************

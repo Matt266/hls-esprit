@@ -2,9 +2,7 @@ obj/main.o: ../../../../main.cpp ../../../../test_covariance.hpp \
   ../../../../test_evd.hpp ../../../../test_ls.hpp \
   ../../../../test_doa_retrieval.hpp ../../../../test_mdl.hpp \
   ../../../../test_esprit.hpp ../../../../top.hpp \
-  C:/Xilinx/Vitis_HLS/2024.1/include/hls_stream.h \
-  C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h \
-  C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h \
+  C:/Xilinx/Vitis_HLS/2024.1/include/ap_int.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_decl.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h \
@@ -15,10 +13,13 @@ obj/main.o: ../../../../main.cpp ../../../../test_covariance.hpp \
   C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/mpfr.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_x_utils.h \
-  C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h \
-  C:/Xilinx/Vitis_HLS/2024.1/include/ap_int.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_special.h \
+  C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h \
+  C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_ref.h \
-  C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_special.h
+  C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_special.h \
+  C:/Xilinx/Vitis_HLS/2024.1/include/hls_stream.h \
+  C:/Xilinx/Vitis_HLS/2024.1/include/ap_axi_sdata.h \
+  C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h
