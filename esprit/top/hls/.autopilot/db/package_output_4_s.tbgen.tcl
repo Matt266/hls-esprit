@@ -17,7 +17,7 @@ set C_modelType { void 0 }
 set ap_memory_interface_dict [dict create]
 set C_modelArgList {
 	{ args_axis_packet_size int 32 regular {fifo 0}  }
-	{ numberSources int 32 regular {pointer 0}  }
+	{ numberSources int 2 regular {pointer 0}  }
 	{ vectorDoAsStrm int 32 regular {fifo 0 volatile }  }
 	{ outStrm_V_data_V int 32 regular {axi_s 1 volatile  { outStrm Data } }  }
 	{ outStrm_V_last_V int 1 regular {axi_s 1 volatile  { outStrm Last } }  }
@@ -27,7 +27,7 @@ set hasAXIML2Cache 0
 set AXIMCacheInstDict [dict create]
 set C_modelArgMapList {[ 
 	{ "Name" : "args_axis_packet_size", "interface" : "fifo", "bitwidth" : 32, "direction" : "READONLY"} , 
- 	{ "Name" : "numberSources", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
+ 	{ "Name" : "numberSources", "interface" : "wire", "bitwidth" : 2, "direction" : "READONLY"} , 
  	{ "Name" : "vectorDoAsStrm", "interface" : "fifo", "bitwidth" : 32, "direction" : "READONLY"} , 
  	{ "Name" : "outStrm_V_data_V", "interface" : "axis", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
  	{ "Name" : "outStrm_V_last_V", "interface" : "axis", "bitwidth" : 1, "direction" : "WRITEONLY"} ]}
@@ -46,7 +46,7 @@ set portList {
 	{ args_axis_packet_size_fifo_cap sc_in sc_lv 4 signal 0 } 
 	{ args_axis_packet_size_empty_n sc_in sc_logic 1 signal 0 } 
 	{ args_axis_packet_size_read sc_out sc_logic 1 signal 0 } 
-	{ numberSources sc_in sc_lv 32 signal 1 } 
+	{ numberSources sc_in sc_lv 2 signal 1 } 
 	{ vectorDoAsStrm_dout sc_in sc_lv 32 signal 2 } 
 	{ vectorDoAsStrm_num_data_valid sc_in sc_lv 3 signal 2 } 
 	{ vectorDoAsStrm_fifo_cap sc_in sc_lv 3 signal 2 } 
@@ -70,7 +70,7 @@ set NewPortList {[
  	{ "name": "args_axis_packet_size_fifo_cap", "direction": "in", "datatype": "sc_lv", "bitwidth":4, "type": "signal", "bundle":{"name": "args_axis_packet_size", "role": "fifo_cap" }} , 
  	{ "name": "args_axis_packet_size_empty_n", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "args_axis_packet_size", "role": "empty_n" }} , 
  	{ "name": "args_axis_packet_size_read", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "args_axis_packet_size", "role": "read" }} , 
- 	{ "name": "numberSources", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "numberSources", "role": "default" }} , 
+ 	{ "name": "numberSources", "direction": "in", "datatype": "sc_lv", "bitwidth":2, "type": "signal", "bundle":{"name": "numberSources", "role": "default" }} , 
  	{ "name": "vectorDoAsStrm_dout", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "vectorDoAsStrm", "role": "dout" }} , 
  	{ "name": "vectorDoAsStrm_num_data_valid", "direction": "in", "datatype": "sc_lv", "bitwidth":3, "type": "signal", "bundle":{"name": "vectorDoAsStrm", "role": "num_data_valid" }} , 
  	{ "name": "vectorDoAsStrm_fifo_cap", "direction": "in", "datatype": "sc_lv", "bitwidth":3, "type": "signal", "bundle":{"name": "vectorDoAsStrm", "role": "fifo_cap" }} , 
@@ -103,17 +103,17 @@ set RtlHierarchyInfo {[
 			{"Name" : "numberSources", "Type" : "None", "Direction" : "I", "DependentProc" : ["0","-1"], "DependentChan" : "0", "DependentChanDepth" : "2", "DependentChanType" : "1"},
 			{"Name" : "vectorDoAsStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["0","-1"], "DependentChan" : "0", "DependentChanDepth" : "3", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "3", "SubInstance" : "grp_package_output_4_Pipeline_VITIS_LOOP_25_1_fu_123", "Port" : "vectorDoAsStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
+					{"ID" : "3", "SubInstance" : "grp_package_output_4_Pipeline_VITIS_LOOP_25_1_fu_122", "Port" : "vectorDoAsStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
 			{"Name" : "outStrm_V_data_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "outStrm",
 				"SubConnect" : [
-					{"ID" : "5", "SubInstance" : "grp_package_output_4_Pipeline_VITIS_LOOP_47_2_fu_131", "Port" : "outStrm_V_data_V", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
+					{"ID" : "5", "SubInstance" : "grp_package_output_4_Pipeline_VITIS_LOOP_47_2_fu_130", "Port" : "outStrm_V_data_V", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
 			{"Name" : "outStrm_V_last_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "outStrm",
 				"SubConnect" : [
-					{"ID" : "5", "SubInstance" : "grp_package_output_4_Pipeline_VITIS_LOOP_47_2_fu_131", "Port" : "outStrm_V_last_V", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
+					{"ID" : "5", "SubInstance" : "grp_package_output_4_Pipeline_VITIS_LOOP_47_2_fu_130", "Port" : "outStrm_V_last_V", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
 			{"Name" : "count", "Type" : "OVld", "Direction" : "IO"}]},
 	{"ID" : "1", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.packet_data_U", "Parent" : "0"},
 	{"ID" : "2", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.packet_last_U", "Parent" : "0"},
-	{"ID" : "3", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_package_output_4_Pipeline_VITIS_LOOP_25_1_fu_123", "Parent" : "0", "Child" : ["4"],
+	{"ID" : "3", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_package_output_4_Pipeline_VITIS_LOOP_25_1_fu_122", "Parent" : "0", "Child" : ["4"],
 		"CDFG" : "package_output_4_Pipeline_VITIS_LOOP_25_1",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -136,8 +136,8 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_25_1", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "4", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_package_output_4_Pipeline_VITIS_LOOP_25_1_fu_123.flow_control_loop_pipe_sequential_init_U", "Parent" : "3"},
-	{"ID" : "5", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_package_output_4_Pipeline_VITIS_LOOP_47_2_fu_131", "Parent" : "0", "Child" : ["6"],
+	{"ID" : "4", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_package_output_4_Pipeline_VITIS_LOOP_25_1_fu_122.flow_control_loop_pipe_sequential_init_U", "Parent" : "3"},
+	{"ID" : "5", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_package_output_4_Pipeline_VITIS_LOOP_47_2_fu_130", "Parent" : "0", "Child" : ["6"],
 		"CDFG" : "package_output_4_Pipeline_VITIS_LOOP_47_2",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -161,7 +161,7 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_47_2", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "6", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_package_output_4_Pipeline_VITIS_LOOP_47_2_fu_131.flow_control_loop_pipe_sequential_init_U", "Parent" : "5"},
+	{"ID" : "6", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_package_output_4_Pipeline_VITIS_LOOP_47_2_fu_130.flow_control_loop_pipe_sequential_init_U", "Parent" : "5"},
 	{"ID" : "7", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_outStrm_V_data_V_U", "Parent" : "0"},
 	{"ID" : "8", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_outStrm_V_last_V_U", "Parent" : "0"}]}
 
@@ -196,7 +196,7 @@ set PipelineEnableSignalInfo {[
 
 set Spec2ImplPortList { 
 	args_axis_packet_size { ap_fifo {  { args_axis_packet_size_dout fifo_data_in 0 32 }  { args_axis_packet_size_num_data_valid fifo_status_num_data_valid 0 4 }  { args_axis_packet_size_fifo_cap fifo_update 0 4 }  { args_axis_packet_size_empty_n fifo_status 0 1 }  { args_axis_packet_size_read fifo_port_we 1 1 } } }
-	numberSources { ap_none {  { numberSources in_data 0 32 } } }
+	numberSources { ap_none {  { numberSources in_data 0 2 } } }
 	vectorDoAsStrm { ap_fifo {  { vectorDoAsStrm_dout fifo_data_in 0 32 }  { vectorDoAsStrm_num_data_valid fifo_status_num_data_valid 0 3 }  { vectorDoAsStrm_fifo_cap fifo_update 0 3 }  { vectorDoAsStrm_empty_n fifo_status 0 1 }  { vectorDoAsStrm_read fifo_port_we 1 1 } } }
 	outStrm_V_data_V { axis {  { outStrm_TDATA out_data 1 32 } } }
 	outStrm_V_last_V { axis {  { outStrm_TVALID out_vld 1 1 }  { outStrm_TREADY out_acc 0 1 }  { outStrm_TLAST out_data 1 1 } } }

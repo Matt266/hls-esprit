@@ -6,7 +6,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=10.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=7.232000,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=37,HLS_SYN_DSP=0,HLS_SYN_FF=122626,HLS_SYN_LUT=117865,HLS_VERSION=2024_1}" *)
+(* CORE_GENERATION_INFO="top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=20.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=14.598125,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=37,HLS_SYN_DSP=0,HLS_SYN_FF=94541,HLS_SYN_LUT=113378,HLS_VERSION=2024_1}" *)
 
 module top (
         s_axi_control_AWVALID,
@@ -195,7 +195,7 @@ wire    receive_input_U0_vectorXStrm_write;
 wire    esprit_4_U0_vectorXStrm_read;
 wire   [31:0] esprit_4_U0_vectorDoAsStrm_din;
 wire    esprit_4_U0_vectorDoAsStrm_write;
-wire   [31:0] esprit_4_U0_numberSources;
+wire   [1:0] esprit_4_U0_numberSources;
 wire    esprit_4_U0_ap_start;
 wire    esprit_4_U0_ap_done;
 wire    esprit_4_U0_numberSources_ap_vld;
@@ -256,7 +256,7 @@ wire   [31:0] vectorDoAsStrm_dout;
 wire   [2:0] vectorDoAsStrm_num_data_valid;
 wire   [2:0] vectorDoAsStrm_fifo_cap;
 wire    vectorDoAsStrm_empty_n;
-wire   [31:0] numberSources_dout;
+wire   [1:0] numberSources_dout;
 wire   [2:0] numberSources_num_data_valid;
 wire   [2:0] numberSources_fifo_cap;
 wire    numberSources_empty_n;
@@ -605,7 +605,7 @@ top_fifo_w32_d3_S_x vectorDoAsStrm_U(
     .if_read(package_output_4_U0_vectorDoAsStrm_read)
 );
 
-top_fifo_w32_d2_S_x0 numberSources_U(
+top_fifo_w2_d2_S_x numberSources_U(
     .clk(ap_clk),
     .reset(ap_rst_int),
     .if_read_ce(1'b1),

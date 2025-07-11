@@ -40,7 +40,7 @@ newFuncRoot:0 %i = alloca i32 1
 
 <Node id="5" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+newFuncRoot:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -85,10 +85,10 @@ newFuncRoot:3 %br_ln25 = br void %for.inc.i
 
 <Node id="9" bw="2" op_0_bw="2" op_1_bw="0">
 <![CDATA[
-for.inc.i:0 %i_14 = load i2 %i
+for.inc.i:0 %i_9 = load i2 %i
 
 ]]></Node>
-<StgValue><ssdm name="i_14"/></StgValue>
+<StgValue><ssdm name="i_9"/></StgValue>
 </operation>
 
 <operation id="10" st_id="1" stage="1" lat="1">
@@ -100,7 +100,7 @@ for.inc.i:0 %i_14 = load i2 %i
 
 <Node id="10" bw="1" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-for.inc.i:1 %icmp_ln25 = icmp_eq  i2 %i_14, i2 3
+for.inc.i:1 %icmp_ln25 = icmp_eq  i2 %i_9, i2 3
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln25"/></StgValue>
@@ -115,7 +115,7 @@ for.inc.i:1 %icmp_ln25 = icmp_eq  i2 %i_14, i2 3
 
 <Node id="11" bw="2" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-for.inc.i:2 %add_ln28 = add i2 %i_14, i2 1
+for.inc.i:2 %add_ln28 = add i2 %i_9, i2 1
 
 ]]></Node>
 <StgValue><ssdm name="add_ln28"/></StgValue>
@@ -228,7 +228,7 @@ for.end.i.exitStub:0 %ret_ln0 = ret
 
 <Node id="14" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc.split.i:0 %specpipeline_ln26 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14
+for.inc.split.i:0 %specpipeline_ln26 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_10
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln26"/></StgValue>
@@ -258,7 +258,7 @@ for.inc.split.i:1 %speclooptripcount_ln25 = speclooptripcount void @_ssdm_op_Spe
 
 <Node id="16" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.inc.split.i:2 %specloopname_ln25 = specloopname void @_ssdm_op_SpecLoopName, void @empty_30
+for.inc.split.i:2 %specloopname_ln25 = specloopname void @_ssdm_op_SpecLoopName, void @empty_41
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln25"/></StgValue>
@@ -349,23 +349,23 @@ for.inc.split.i:10 %br_ln25 = br void %for.inc.i
 </dataflow>
 <dataflow id="41" from="vectorDoAsStrm" to="specinterface_ln0" fromId="34" toId="6">
 </dataflow>
-<dataflow id="43" from="empty_38" to="specinterface_ln0" fromId="42" toId="6">
+<dataflow id="43" from="empty_24" to="specinterface_ln0" fromId="42" toId="6">
 </dataflow>
 <dataflow id="45" from="StgValue_44" to="specinterface_ln0" fromId="44" toId="6">
 </dataflow>
 <dataflow id="46" from="StgValue_44" to="specinterface_ln0" fromId="44" toId="6">
 </dataflow>
-<dataflow id="48" from="empty_14" to="specinterface_ln0" fromId="47" toId="6">
+<dataflow id="48" from="empty_10" to="specinterface_ln0" fromId="47" toId="6">
 </dataflow>
 <dataflow id="49" from="StgValue_44" to="specinterface_ln0" fromId="44" toId="6">
 </dataflow>
 <dataflow id="50" from="StgValue_44" to="specinterface_ln0" fromId="44" toId="6">
 </dataflow>
-<dataflow id="51" from="empty_14" to="specinterface_ln0" fromId="47" toId="6">
+<dataflow id="51" from="empty_10" to="specinterface_ln0" fromId="47" toId="6">
 </dataflow>
-<dataflow id="52" from="empty_14" to="specinterface_ln0" fromId="47" toId="6">
+<dataflow id="52" from="empty_10" to="specinterface_ln0" fromId="47" toId="6">
 </dataflow>
-<dataflow id="53" from="empty_14" to="specinterface_ln0" fromId="47" toId="6">
+<dataflow id="53" from="empty_10" to="specinterface_ln0" fromId="47" toId="6">
 </dataflow>
 <dataflow id="54" from="StgValue_44" to="specinterface_ln0" fromId="44" toId="6">
 </dataflow>
@@ -375,9 +375,9 @@ for.inc.split.i:10 %br_ln25 = br void %for.inc.i
 </dataflow>
 <dataflow id="57" from="StgValue_44" to="specinterface_ln0" fromId="44" toId="6">
 </dataflow>
-<dataflow id="58" from="empty_14" to="specinterface_ln0" fromId="47" toId="6">
+<dataflow id="58" from="empty_10" to="specinterface_ln0" fromId="47" toId="6">
 </dataflow>
-<dataflow id="59" from="empty_14" to="specinterface_ln0" fromId="47" toId="6">
+<dataflow id="59" from="empty_10" to="specinterface_ln0" fromId="47" toId="6">
 </dataflow>
 <dataflow id="61" from="StgValue_60" to="specinterface_ln0" fromId="60" toId="6">
 </dataflow>
@@ -389,13 +389,13 @@ for.inc.split.i:10 %br_ln25 = br void %for.inc.i
 </dataflow>
 <dataflow id="66" from="i" to="store_ln25" fromId="5" toId="7">
 </dataflow>
-<dataflow id="67" from="i" to="i_14" fromId="5" toId="9">
+<dataflow id="67" from="i" to="i_9" fromId="5" toId="9">
 </dataflow>
-<dataflow id="68" from="i_14" to="icmp_ln25" fromId="9" toId="10">
+<dataflow id="68" from="i_9" to="icmp_ln25" fromId="9" toId="10">
 </dataflow>
 <dataflow id="70" from="StgValue_69" to="icmp_ln25" fromId="69" toId="10">
 </dataflow>
-<dataflow id="71" from="i_14" to="add_ln28" fromId="9" toId="11">
+<dataflow id="71" from="i_9" to="add_ln28" fromId="9" toId="11">
 </dataflow>
 <dataflow id="73" from="StgValue_72" to="add_ln28" fromId="72" toId="11">
 </dataflow>
@@ -427,7 +427,7 @@ for.inc.split.i:10 %br_ln25 = br void %for.inc.i
 </dataflow>
 <dataflow id="90" from="StgValue_44" to="specpipeline_ln26" fromId="44" toId="17">
 </dataflow>
-<dataflow id="91" from="empty_14" to="specpipeline_ln26" fromId="47" toId="17">
+<dataflow id="91" from="empty_10" to="specpipeline_ln26" fromId="47" toId="17">
 </dataflow>
 <dataflow id="93" from="_ssdm_op_SpecLoopTripCount" to="speclooptripcount_ln25" fromId="92" toId="18">
 </dataflow>
@@ -439,7 +439,7 @@ for.inc.split.i:10 %br_ln25 = br void %for.inc.i
 </dataflow>
 <dataflow id="99" from="_ssdm_op_SpecLoopName" to="specloopname_ln25" fromId="98" toId="19">
 </dataflow>
-<dataflow id="101" from="empty_30" to="specloopname_ln25" fromId="100" toId="19">
+<dataflow id="101" from="empty_41" to="specloopname_ln25" fromId="100" toId="19">
 </dataflow>
 <dataflow id="103" from="_ssdm_op_Read.ap_fifo.volatile.i32P0A" to="DoA" fromId="102" toId="20">
 </dataflow>

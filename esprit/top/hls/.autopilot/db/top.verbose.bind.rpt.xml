@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'top'" level="0">
-<item name = "Date">Fri Jul 11 19:02:03 2025
+<item name = "Date">Fri Jul 11 20:47:12 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">10.00 ns, 7.232 ns, 2.70 ns</column>
+<column name="ap_clk">20.00 ns, 14.598 ns, 5.40 ns</column>
 </table>
 </item>
 </section>
@@ -32,10 +32,10 @@
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
 <column name="call_ret_Block_entry_split_proc_fu_184">Block_entry_split_proc, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
-<column name="grp_receive_input_fu_202">receive_input, 16, 16, 0.160 us, 0.160 us, 16, 16, no</column>
+<column name="grp_receive_input_fu_202">receive_input, 9, 9, 0.180 us, 0.180 us, 9, 9, no</column>
 <column name="grp_esprit_4_s_fu_224">esprit_4_s, ?, ?, ?, ?, ?, ?, dataflow</column>
 <column name="call_ln117_entry_proc20_fu_279">entry_proc20, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
-<column name="grp_package_output_4_s_fu_286">package_output_4_s, 17, 17, 0.170 us, 0.170 us, 17, 17, no</column>
+<column name="grp_package_output_4_s_fu_286">package_output_4_s, 17, 17, 0.340 us, 0.340 us, 17, 17, no</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">

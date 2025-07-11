@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'matrixMultiply_2'
 ================================================================
-* Date:           Fri Jul 11 19:01:31 2025
+* Date:           Fri Jul 11 20:46:37 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -17,11 +17,11 @@
 ================================================================
 + Timing: 
     * Summary: 
-    +--------+----------+----------+------------+
-    |  Clock |  Target  | Estimated| Uncertainty|
-    +--------+----------+----------+------------+
-    |ap_clk  |  10.00 ns|  7.114 ns|     2.70 ns|
-    +--------+----------+----------+------------+
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  20.00 ns|  13.330 ns|     5.40 ns|
+    +--------+----------+-----------+------------+
 
 + Latency: 
     * Summary: 
@@ -29,7 +29,7 @@
     |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
     |   min   |   max   |    min   |    max   | min | max |   Type  |
     +---------+---------+----------+----------+-----+-----+---------+
-    |       81|       81|  0.810 us|  0.810 us|   81|   81|       no|
+    |       75|       75|  1.500 us|  1.500 us|   75|   75|       no|
     +---------+---------+----------+----------+-----+-----+---------+
 
     + Detail: 
@@ -38,10 +38,10 @@
         |                                                                       |                                                             |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
         |                                Instance                               |                            Module                           |   min   |   max   |    min   |    max   | min | max |                      Type                     |
         +-----------------------------------------------------------------------+-------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-        |grp_matrixMultiply_2_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_52  |matrixMultiply_2_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2  |       11|       11|  0.110 us|  0.110 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_matrixMultiply_2_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_62  |matrixMultiply_2_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4  |       11|       11|  0.110 us|  0.110 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_matrixMultiplyAlt2_fu_70                                           |matrixMultiplyAlt2                                           |       40|       40|  0.400 us|  0.400 us|   28|   28|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_matrixMultiply_2_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_80  |matrixMultiply_2_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6  |       11|       11|  0.110 us|  0.110 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_matrixMultiply_2_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_52  |matrixMultiply_2_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2  |       11|       11|  0.220 us|  0.220 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_matrixMultiply_2_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_62  |matrixMultiply_2_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4  |       11|       11|  0.220 us|  0.220 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_matrixMultiplyAlt2_fu_70                                           |matrixMultiplyAlt2                                           |       34|       34|  0.680 us|  0.680 us|   28|   28|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_matrixMultiply_2_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_80  |matrixMultiply_2_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6  |       11|       11|  0.220 us|  0.220 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
         +-----------------------------------------------------------------------+-------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
 
         * Loop: 
@@ -104,30 +104,30 @@ State 2 <SV = 1> <Delay = 1.65>
 ST_2 : Operation 18 [1/2] (1.65ns)   --->   "%call_ln0 = call void @matrixMultiply.2_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2, i32 %A_re, i32 %A_im, i64 %matrixInverseRStrm"   --->   Operation 18 'call' 'call_ln0' <Predicate = true> <Delay = 1.65> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 3 <SV = 2> <Delay = 0.00>
-ST_3 : Operation 19 [1/1] (0.00ns)   --->   "%empty_204 = wait i32 @_ssdm_op_Wait"   --->   Operation 19 'wait' 'empty_204' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 19 [1/1] (0.00ns)   --->   "%empty_201 = wait i32 @_ssdm_op_Wait"   --->   Operation 19 'wait' 'empty_201' <Predicate = true> <Delay = 0.00>
 
 State 4 <SV = 3> <Delay = 0.00>
-ST_4 : Operation 20 [1/1] (0.00ns)   --->   "%empty_205 = wait i32 @_ssdm_op_Wait"   --->   Operation 20 'wait' 'empty_205' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 20 [1/1] (0.00ns)   --->   "%empty_202 = wait i32 @_ssdm_op_Wait"   --->   Operation 20 'wait' 'empty_202' <Predicate = true> <Delay = 0.00>
 ST_4 : Operation 21 [2/2] (0.00ns)   --->   "%call_ln0 = call void @matrixMultiply.2_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4, i32 %B_re, i32 %B_im, i64 %matrixQStrm"   --->   Operation 21 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 5 <SV = 4> <Delay = 1.65>
 ST_5 : Operation 22 [1/2] (1.65ns)   --->   "%call_ln0 = call void @matrixMultiply.2_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4, i32 %B_re, i32 %B_im, i64 %matrixQStrm"   --->   Operation 22 'call' 'call_ln0' <Predicate = true> <Delay = 1.65> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 6 <SV = 5> <Delay = 0.00>
-ST_6 : Operation 23 [1/1] (0.00ns)   --->   "%empty_206 = wait i32 @_ssdm_op_Wait"   --->   Operation 23 'wait' 'empty_206' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 23 [1/1] (0.00ns)   --->   "%empty_203 = wait i32 @_ssdm_op_Wait"   --->   Operation 23 'wait' 'empty_203' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 24 [2/2] (0.00ns)   --->   "%call_ln554 = call void @matrixMultiplyAlt2, i32 %A_re, i32 %A_im, i32 %B_re, i32 %B_im, i32 %C_re, i32 %C_im" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:554->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:671]   --->   Operation 24 'call' 'call_ln554' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 7 <SV = 6> <Delay = 0.00>
 ST_7 : Operation 25 [1/2] (0.00ns)   --->   "%call_ln554 = call void @matrixMultiplyAlt2, i32 %A_re, i32 %A_im, i32 %B_re, i32 %B_im, i32 %C_re, i32 %C_im" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:554->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:671]   --->   Operation 25 'call' 'call_ln554' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 8 <SV = 7> <Delay = 0.00>
-ST_8 : Operation 26 [1/1] (0.00ns)   --->   "%empty_207 = wait i32 @_ssdm_op_Wait"   --->   Operation 26 'wait' 'empty_207' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 26 [1/1] (0.00ns)   --->   "%empty_204 = wait i32 @_ssdm_op_Wait"   --->   Operation 26 'wait' 'empty_204' <Predicate = true> <Delay = 0.00>
 ST_8 : Operation 27 [2/2] (0.00ns)   --->   "%call_ln0 = call void @matrixMultiply.2_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6, i32 %C_re, i32 %C_im, i64 %matrixInverseAStrm"   --->   Operation 27 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 9 <SV = 8> <Delay = 1.65>
-ST_9 : Operation 28 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseRStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 28 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_9 : Operation 29 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 29 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_9 : Operation 30 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseAStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 30 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 28 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseRStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 28 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 29 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 29 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 30 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseAStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 30 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_9 : Operation 31 [1/2] (1.65ns)   --->   "%call_ln0 = call void @matrixMultiply.2_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6, i32 %C_re, i32 %C_im, i64 %matrixInverseAStrm"   --->   Operation 31 'call' 'call_ln0' <Predicate = true> <Delay = 1.65> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 ST_9 : Operation 32 [1/1] (0.00ns)   --->   "%ret_ln679 = ret" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:679]   --->   Operation 32 'ret' 'ret_ln679' <Predicate = true> <Delay = 0.00>
 
@@ -160,12 +160,12 @@ C_re              (alloca       ) [ 0011111111]
 C_im              (alloca       ) [ 0011111111]
 empty             (wait         ) [ 0000000000]
 call_ln0          (call         ) [ 0000000000]
-empty_204         (wait         ) [ 0000000000]
-empty_205         (wait         ) [ 0000000000]
+empty_201         (wait         ) [ 0000000000]
+empty_202         (wait         ) [ 0000000000]
 call_ln0          (call         ) [ 0000000000]
-empty_206         (wait         ) [ 0000000000]
+empty_203         (wait         ) [ 0000000000]
 call_ln554        (call         ) [ 0000000000]
-empty_207         (wait         ) [ 0000000000]
+empty_204         (wait         ) [ 0000000000]
 specinterface_ln0 (specinterface) [ 0000000000]
 specinterface_ln0 (specinterface) [ 0000000000]
 specinterface_ln0 (specinterface) [ 0000000000]
@@ -271,7 +271,7 @@ ret_ln679         (ret          ) [ 0000000000]
 <pin id="21" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_38"/></StgValue>
+<StgValue><ssdm name="empty_24"/></StgValue>
 </bind>
 </comp>
 
@@ -289,7 +289,7 @@ ret_ln679         (ret          ) [ 0000000000]
 <pin id="25" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_14"/></StgValue>
+<StgValue><ssdm name="empty_10"/></StgValue>
 </bind>
 </comp>
 
@@ -494,10 +494,10 @@ ret_ln679         (ret          ) [ 0000000000]
 |----------|-----------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
 |          | grp_matrixMultiply_2_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_52 |    0    |    0    |    0    |    8    |    69   |    0    |
 |   call   | grp_matrixMultiply_2_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_62 |    0    |    0    |    0    |    8    |    69   |    0    |
-|          |                      grp_matrixMultiplyAlt2_fu_70                     |    0    |    20   |  3.416  |   1986  |   1630  |    0    |
+|          |                      grp_matrixMultiplyAlt2_fu_70                     |    0    |    20   |  6.832  |   1786  |   1622  |    0    |
 |          | grp_matrixMultiply_2_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_80 |    0    |    0    |  0.854  |    16   |    87   |    0    |
 |----------|-----------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
-|   Total  |                                                                       |    0    |    20   |   4.27  |   2018  |   1855  |    0    |
+|   Total  |                                                                       |    0    |    20   |  7.686  |   1818  |   1847  |    0    |
 |----------|-----------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
 
 Memories:
@@ -530,10 +530,10 @@ N/A
 +-----------+--------+--------+--------+--------+--------+--------+
 |           |  BRAM  |   DSP  |  Delay |   FF   |   LUT  |  URAM  |
 +-----------+--------+--------+--------+--------+--------+--------+
-|  Function |    0   |   20   |    4   |  2018  |  1855  |    0   |
+|  Function |    0   |   20   |    7   |  1818  |  1847  |    0   |
 |   Memory  |    0   |    -   |    -   |   192  |   30   |    0   |
 |Multiplexer|    -   |    -   |    -   |    -   |    -   |    -   |
 |  Register |    -   |    -   |    -   |    -   |    -   |    -   |
 +-----------+--------+--------+--------+--------+--------+--------+
-|   Total   |    0   |   20   |    4   |  2210  |  1885  |    0   |
+|   Total   |    0   |   20   |    7   |  2010  |  1877  |    0   |
 +-----------+--------+--------+--------+--------+--------+--------+

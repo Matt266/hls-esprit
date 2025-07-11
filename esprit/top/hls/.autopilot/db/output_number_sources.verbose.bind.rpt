@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'output_number_sources'
 ================================================================
-* Date:           Fri Jul 11 19:01:58 2025
+* Date:           Fri Jul 11 20:47:07 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+----------+------------+
     |  Clock |  Target  | Estimated| Uncertainty|
     +--------+----------+----------+------------+
-    |ap_clk  |  10.00 ns|  3.676 ns|     2.70 ns|
+    |ap_clk  |  20.00 ns|  3.676 ns|     5.40 ns|
     +--------+----------+----------+------------+
 
 + Latency: 
@@ -75,8 +75,8 @@ IsGatedGlobalClock: 0
 * FSM state operations: 
 
 State 1 <SV = 0> <Delay = 3.67>
-ST_1 : Operation 2 [1/1] (1.83ns)   --->   "%numberSourceIn_read = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %numberSourceIn" [./esprit.hpp:23->./esprit.hpp:60]   --->   Operation 2 'read' 'numberSourceIn_read' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
-ST_1 : Operation 3 [1/1] (1.83ns)   --->   "%write_ln24 = write void @_ssdm_op_Write.ap_auto.i32P0A, i32 %numberSourcesOut, i32 %numberSourceIn_read" [./esprit.hpp:24->./esprit.hpp:60]   --->   Operation 3 'write' 'write_ln24' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_1 : Operation 2 [1/1] (1.83ns)   --->   "%numberSourceIn_read = read i2 @_ssdm_op_Read.ap_auto.i2, i2 %numberSourceIn" [./esprit.hpp:23->./esprit.hpp:60]   --->   Operation 2 'read' 'numberSourceIn_read' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_1 : Operation 3 [1/1] (1.83ns)   --->   "%write_ln24 = write void @_ssdm_op_Write.ap_auto.i2P0A, i2 %numberSourcesOut, i2 %numberSourceIn_read" [./esprit.hpp:24->./esprit.hpp:60]   --->   Operation 3 'write' 'write_ln24' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
 ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%ret_ln60 = ret" [./esprit.hpp:60]   --->   Operation 4 'ret' 'ret_ln60' <Predicate = true> <Delay = 0.00>
 
 
@@ -130,7 +130,7 @@ ret_ln60            (ret  ) [ 00]
 <pin id="5" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="_ssdm_op_Read.ap_auto.i32"/></StgValue>
+<StgValue><ssdm name="_ssdm_op_Read.ap_auto.i2"/></StgValue>
 </bind>
 </comp>
 
@@ -139,15 +139,15 @@ ret_ln60            (ret  ) [ 00]
 <pin id="7" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="_ssdm_op_Write.ap_auto.i32P0A"/></StgValue>
+<StgValue><ssdm name="_ssdm_op_Write.ap_auto.i2P0A"/></StgValue>
 </bind>
 </comp>
 
 <comp id="8" class="1004" name="numberSourceIn_read_read_fu_8">
 <pin_list>
-<pin id="9" dir="0" index="0" bw="32" slack="0"/>
-<pin id="10" dir="0" index="1" bw="32" slack="0"/>
-<pin id="11" dir="1" index="2" bw="32" slack="0"/>
+<pin id="9" dir="0" index="0" bw="2" slack="0"/>
+<pin id="10" dir="0" index="1" bw="2" slack="0"/>
+<pin id="11" dir="1" index="2" bw="2" slack="0"/>
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
@@ -158,8 +158,8 @@ ret_ln60            (ret  ) [ 00]
 <comp id="14" class="1004" name="write_ln24_write_fu_14">
 <pin_list>
 <pin id="15" dir="0" index="0" bw="0" slack="0"/>
-<pin id="16" dir="0" index="1" bw="32" slack="0"/>
-<pin id="17" dir="0" index="2" bw="32" slack="0"/>
+<pin id="16" dir="0" index="1" bw="2" slack="0"/>
+<pin id="17" dir="0" index="2" bw="2" slack="0"/>
 <pin id="18" dir="1" index="3" bw="0" slack="2147483647"/>
 </pin_list>
 <bind>

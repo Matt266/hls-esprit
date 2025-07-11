@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'output_number_sources'
 ================================================================
-* Date:           Fri Jul 11 19:03:30 2025
+* Date:           Fri Jul 11 20:48:38 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+----------+------------+
     |  Clock |  Target  | Estimated| Uncertainty|
     +--------+----------+----------+------------+
-    |ap_clk  |  10.00 ns|  3.676 ns|     2.70 ns|
+    |ap_clk  |  20.00 ns|  3.676 ns|     5.40 ns|
     +--------+----------+----------+------------+
 
 + Latency: 
@@ -54,9 +54,9 @@
 |Instance         |        -|     -|       -|       -|    -|
 |Memory           |        -|     -|       -|       -|    -|
 |Multiplexer      |        -|     -|       0|      18|    -|
-|Register         |        -|     -|      34|       -|    -|
+|Register         |        -|     -|       4|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|     0|      34|      20|    0|
+|Total            |        0|     0|       4|      20|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
@@ -90,21 +90,21 @@
     |       Name       | LUT| Input Size| Bits| Total Bits|
     +------------------+----+-----------+-----+-----------+
     |ap_done           |   9|          2|    1|          2|
-    |numberSourcesOut  |   9|          2|   32|         64|
+    |numberSourcesOut  |   9|          2|    2|          4|
     +------------------+----+-----------+-----+-----------+
-    |Total             |  18|          4|   33|         66|
+    |Total             |  18|          4|    3|          6|
     +------------------+----+-----------+-----+-----------+
 
     * Register: 
-    +-----------------------+----+----+-----+-----------+
-    |          Name         | FF | LUT| Bits| Const Bits|
-    +-----------------------+----+----+-----+-----------+
-    |ap_CS_fsm              |   1|   0|    1|          0|
-    |ap_done_reg            |   1|   0|    1|          0|
-    |numberSourcesOut_preg  |  32|   0|   32|          0|
-    +-----------------------+----+----+-----+-----------+
-    |Total                  |  34|   0|   34|          0|
-    +-----------------------+----+----+-----+-----------+
+    +-----------------------+---+----+-----+-----------+
+    |          Name         | FF| LUT| Bits| Const Bits|
+    +-----------------------+---+----+-----+-----------+
+    |ap_CS_fsm              |  1|   0|    1|          0|
+    |ap_done_reg            |  1|   0|    1|          0|
+    |numberSourcesOut_preg  |  2|   0|    2|          0|
+    +-----------------------+---+----+-----+-----------+
+    |Total                  |  4|   0|    4|          0|
+    +-----------------------+---+----+-----+-----------+
 
 
 
@@ -122,7 +122,7 @@
 |ap_continue       |   in|    1|  ap_ctrl_hs|  output_number_sources|  return value|
 |ap_idle           |  out|    1|  ap_ctrl_hs|  output_number_sources|  return value|
 |ap_ready          |  out|    1|  ap_ctrl_hs|  output_number_sources|  return value|
-|numberSourceIn    |   in|   32|     ap_none|         numberSourceIn|        scalar|
-|numberSourcesOut  |  out|   32|     ap_none|       numberSourcesOut|       pointer|
+|numberSourceIn    |   in|    2|     ap_none|         numberSourceIn|        scalar|
+|numberSourcesOut  |  out|    2|     ap_none|       numberSourcesOut|       pointer|
 +------------------+-----+-----+------------+-----------------------+--------------+
 

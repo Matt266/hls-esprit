@@ -66,7 +66,7 @@ wire   [63:0] zext_ln76_fu_97_p1;
 reg   [2:0] i_fu_40;
 wire   [2:0] add_ln76_fu_91_p2;
 wire    ap_loop_init;
-reg   [2:0] ap_sig_allocacmp_i_8;
+reg   [2:0] ap_sig_allocacmp_i_3;
 wire   [63:0] p_0_fu_116_p3;
 reg    ap_block_pp0_stage0_01001;
 reg    vectorXStrm_write_local;
@@ -191,9 +191,9 @@ end
 
 always @ (*) begin
     if (((ap_loop_init == 1'b1) & (1'b0 == ap_block_pp0_stage0) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        ap_sig_allocacmp_i_8 = 3'd0;
+        ap_sig_allocacmp_i_3 = 3'd0;
     end else begin
-        ap_sig_allocacmp_i_8 = i_fu_40;
+        ap_sig_allocacmp_i_3 = i_fu_40;
     end
 end
 
@@ -240,7 +240,7 @@ always @ (*) begin
     endcase
 end
 
-assign add_ln76_fu_91_p2 = (ap_sig_allocacmp_i_8 + 3'd1);
+assign add_ln76_fu_91_p2 = (ap_sig_allocacmp_i_3 + 3'd1);
 
 assign ap_CS_fsm_pp0_stage0 = ap_CS_fsm[32'd0];
 
@@ -276,7 +276,7 @@ assign bitcast_ln78_1_fu_112_p1 = in_imag_q0;
 
 assign bitcast_ln78_fu_108_p1 = in_real_q0;
 
-assign icmp_ln76_fu_85_p2 = ((ap_sig_allocacmp_i_8 == 3'd4) ? 1'b1 : 1'b0);
+assign icmp_ln76_fu_85_p2 = ((ap_sig_allocacmp_i_3 == 3'd4) ? 1'b1 : 1'b0);
 
 assign in_imag_address0 = zext_ln76_fu_97_p1;
 
@@ -292,6 +292,6 @@ assign vectorXStrm_din = p_0_fu_116_p3;
 
 assign vectorXStrm_write = vectorXStrm_write_local;
 
-assign zext_ln76_fu_97_p1 = ap_sig_allocacmp_i_8;
+assign zext_ln76_fu_97_p1 = ap_sig_allocacmp_i_3;
 
 endmodule //top_receive_input_Pipeline_VITIS_LOOP_76_1

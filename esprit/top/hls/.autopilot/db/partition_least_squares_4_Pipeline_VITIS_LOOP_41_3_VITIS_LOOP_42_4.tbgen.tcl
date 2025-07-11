@@ -28,7 +28,7 @@ set C_modelArgList {
 	{ matrixA_im float 32 regular {array 9 { 0 3 } 0 1 }  }
 	{ matrixB_re float 32 regular {array 9 { 0 3 } 0 1 }  }
 	{ matrixB_im float 32 regular {array 9 { 0 3 } 0 1 }  }
-	{ p_read int 32 regular  }
+	{ p_read int 2 regular  }
 }
 set hasAXIMCache 0
 set hasAXIML2Cache 0
@@ -40,7 +40,7 @@ set C_modelArgMapList {[
  	{ "Name" : "matrixA_im", "interface" : "memory", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
  	{ "Name" : "matrixB_re", "interface" : "memory", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
  	{ "Name" : "matrixB_im", "interface" : "memory", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
- 	{ "Name" : "p_read", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} ]}
+ 	{ "Name" : "p_read", "interface" : "wire", "bitwidth" : 2, "direction" : "READONLY"} ]}
 # RTL Port declarations: 
 set portNum 35
 set portList { 
@@ -78,7 +78,7 @@ set portList {
 	{ matrixB_im_ce0 sc_out sc_logic 1 signal 5 } 
 	{ matrixB_im_we0 sc_out sc_logic 1 signal 5 } 
 	{ matrixB_im_d0 sc_out sc_lv 32 signal 5 } 
-	{ p_read sc_in sc_lv 32 signal 6 } 
+	{ p_read sc_in sc_lv 2 signal 6 } 
 }
 set NewPortList {[ 
 	{ "name": "ap_clk", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "clock", "bundle":{"name": "ap_clk", "role": "default" }} , 
@@ -115,7 +115,7 @@ set NewPortList {[
  	{ "name": "matrixB_im_ce0", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "matrixB_im", "role": "ce0" }} , 
  	{ "name": "matrixB_im_we0", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "matrixB_im", "role": "we0" }} , 
  	{ "name": "matrixB_im_d0", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "matrixB_im", "role": "d0" }} , 
- 	{ "name": "p_read", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "p_read", "role": "default" }}  ]}
+ 	{ "name": "p_read", "direction": "in", "datatype": "sc_lv", "bitwidth":2, "type": "signal", "bundle":{"name": "p_read", "role": "default" }}  ]}
 
 set RtlHierarchyInfo {[
 	{"ID" : "0", "Level" : "0", "Path" : "`AUTOTB_DUT_INST", "Parent" : "", "Child" : ["1"],
@@ -174,5 +174,5 @@ set Spec2ImplPortList {
 	matrixA_im { ap_memory {  { matrixA_im_address0 mem_address 1 4 }  { matrixA_im_ce0 mem_ce 1 1 }  { matrixA_im_we0 mem_we 1 1 }  { matrixA_im_d0 mem_din 1 32 } } }
 	matrixB_re { ap_memory {  { matrixB_re_address0 mem_address 1 4 }  { matrixB_re_ce0 mem_ce 1 1 }  { matrixB_re_we0 mem_we 1 1 }  { matrixB_re_d0 mem_din 1 32 } } }
 	matrixB_im { ap_memory {  { matrixB_im_address0 mem_address 1 4 }  { matrixB_im_ce0 mem_ce 1 1 }  { matrixB_im_we0 mem_we 1 1 }  { matrixB_im_d0 mem_din 1 32 } } }
-	p_read { ap_none {  { p_read in_data 0 32 } } }
+	p_read { ap_none {  { p_read in_data 0 2 } } }
 }

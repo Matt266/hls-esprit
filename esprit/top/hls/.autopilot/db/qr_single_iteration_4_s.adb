@@ -1059,8 +1059,8 @@
         <mDepth>-1</mDepth>
         <mMinTripCount>-1</mMinTripCount>
         <mMaxTripCount>-1</mMaxTripCount>
-        <mMinLatency>328</mMinLatency>
-        <mMaxLatency>663</mMaxLatency>
+        <mMinLatency>248</mMinLatency>
+        <mMaxLatency>503</mMaxLatency>
         <mIsDfPipe>1</mIsDfPipe>
         <mDfPipe class_id="23" tracking_level="1" version="0" object_id="_50">
           <port_list class_id="24" tracking_level="0" version="0">
@@ -1685,11 +1685,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>7378</second>
+              <second>6150</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>6563</second>
+              <second>6283</second>
             </item>
             <item>
               <first>URAM</first>
@@ -1712,11 +1712,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>7378</second>
+              <second>6150</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>6563</second>
+              <second>6283</second>
             </item>
             <item>
               <first>URAM</first>
@@ -1739,11 +1739,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>19845</second>
+              <second>14391</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>7661</second>
+              <second>7317</second>
             </item>
             <item>
               <first>URAM</first>

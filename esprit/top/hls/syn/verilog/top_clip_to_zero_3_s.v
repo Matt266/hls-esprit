@@ -57,54 +57,49 @@ reg    ap_done_reg;
 reg    ap_block_state1_pp0_stage0_iter0;
 reg    ap_block_state2_pp0_stage0_iter1;
 reg    ap_block_pp0_stage0_subdone;
-wire   [0:0] icmp_ln72_fu_209_p2;
+wire   [0:0] icmp_ln72_fu_263_p2;
 reg    ap_condition_exit_pp0_iter0_stage0;
 wire    ap_loop_exit_ready;
 reg    ap_ready_int;
 reg    matrixTempPhiStrm_blk_n;
 wire    ap_block_pp0_stage0;
 reg    matrixPhiStrm_blk_n;
-reg   [63:0] matrixTempPhiStrm_read_reg_284;
+wire   [31:0] select_ln81_fu_241_p3;
+reg   [31:0] select_ln81_reg_288;
 reg    ap_block_pp0_stage0_11001;
-wire   [0:0] icmp_ln75_fu_136_p2;
-reg   [0:0] icmp_ln75_reg_295;
-wire   [0:0] icmp_ln75_1_fu_142_p2;
-reg   [0:0] icmp_ln75_1_reg_300;
-wire   [0:0] icmp_ln78_fu_191_p2;
-reg   [0:0] icmp_ln78_reg_310;
-wire   [0:0] icmp_ln78_1_fu_197_p2;
-reg   [0:0] icmp_ln78_1_reg_315;
+wire   [31:0] select_ln81_1_fu_249_p3;
+reg   [31:0] select_ln81_1_reg_293;
 reg   [1:0] r_031_fu_70;
-wire   [1:0] r_fu_203_p2;
+wire   [1:0] r_fu_257_p2;
 wire    ap_loop_init;
 reg   [1:0] ap_sig_allocacmp_r_031_load;
 reg    matrixTempPhiStrm_read_local;
-wire   [63:0] tmp_s_fu_268_p3;
+wire   [63:0] tmp_s_fu_274_p3;
 reg    ap_block_pp0_stage0_01001;
 reg    matrixPhiStrm_write_local;
-wire   [31:0] grp_fu_87_p0;
-wire   [31:0] grp_fu_92_p0;
-wire   [30:0] trunc_ln313_fu_105_p1;
-wire   [31:0] t_fu_113_p3;
-wire   [7:0] tmp_73_fu_126_p4;
-wire   [22:0] trunc_ln75_fu_109_p1;
-wire   [30:0] tmp_43_fu_148_p4;
-wire   [31:0] t_18_fu_168_p3;
-wire   [7:0] tmp_76_fu_181_p4;
-wire   [22:0] tmp_75_fu_158_p4;
-wire   [0:0] or_ln75_fu_232_p2;
-wire   [0:0] grp_fu_87_p2;
-wire   [0:0] or_ln78_fu_242_p2;
-wire   [0:0] grp_fu_92_p2;
-wire   [0:0] and_ln75_fu_236_p2;
-wire   [31:0] val_re_fu_220_p1;
-wire   [0:0] and_ln78_fu_246_p2;
-wire   [31:0] val_im_fu_223_p4;
-wire   [31:0] select_ln81_1_fu_260_p3;
-wire   [31:0] select_ln81_fu_252_p3;
-reg    grp_fu_87_ce;
+wire   [31:0] tmp_80_fu_87_p0;
+wire   [31:0] tmp_83_fu_92_p0;
+wire   [30:0] trunc_ln313_fu_119_p1;
+wire   [31:0] t_fu_127_p3;
+wire   [7:0] tmp_79_fu_140_p4;
+wire   [22:0] trunc_ln75_fu_123_p1;
+wire   [0:0] icmp_ln75_1_fu_156_p2;
+wire   [0:0] icmp_ln75_fu_150_p2;
+wire   [0:0] or_ln75_fu_162_p2;
+wire   [0:0] tmp_80_fu_87_p2;
+wire   [30:0] tmp_37_fu_174_p4;
+wire   [31:0] t_18_fu_194_p3;
+wire   [7:0] tmp_82_fu_207_p4;
+wire   [22:0] tmp_81_fu_184_p4;
+wire   [0:0] icmp_ln78_1_fu_223_p2;
+wire   [0:0] icmp_ln78_fu_217_p2;
+wire   [0:0] or_ln78_fu_229_p2;
+wire   [0:0] tmp_83_fu_92_p2;
+wire   [0:0] and_ln75_fu_168_p2;
+wire   [31:0] val_re_fu_105_p1;
+wire   [0:0] and_ln78_fu_235_p2;
+wire   [31:0] val_im_fu_109_p4;
 reg    ap_block_pp0_stage0_00001;
-reg    grp_fu_92_ce;
 wire    ap_continue_int;
 reg    ap_done_int;
 reg    ap_loop_exit_ready_pp0_iter1_reg;
@@ -113,7 +108,7 @@ wire    ap_enable_pp0;
 wire    ap_start_int;
 wire    ap_ready_sig;
 wire    ap_done_sig;
-reg    ap_condition_107;
+reg    ap_condition_97;
 wire    ap_ce_reg;
 
 // power-on initialization
@@ -124,36 +119,30 @@ initial begin
 #0 r_031_fu_70 = 2'd0;
 end
 
-top_fcmp_32ns_32ns_1_2_no_dsp_1 #(
+top_fcmp_32ns_32ns_1_1_no_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 1 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 1 ))
-fcmp_32ns_32ns_1_2_no_dsp_1_U1104(
-    .clk(ap_clk),
-    .reset(ap_rst),
-    .din0(grp_fu_87_p0),
+fcmp_32ns_32ns_1_1_no_dsp_1_U1061(
+    .din0(tmp_80_fu_87_p0),
     .din1(32'd897988541),
-    .ce(grp_fu_87_ce),
     .opcode(5'd5),
-    .dout(grp_fu_87_p2)
+    .dout(tmp_80_fu_87_p2)
 );
 
-top_fcmp_32ns_32ns_1_2_no_dsp_1 #(
+top_fcmp_32ns_32ns_1_1_no_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 1 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 1 ))
-fcmp_32ns_32ns_1_2_no_dsp_1_U1105(
-    .clk(ap_clk),
-    .reset(ap_rst),
-    .din0(grp_fu_92_p0),
+fcmp_32ns_32ns_1_1_no_dsp_1_U1062(
+    .din0(tmp_83_fu_92_p0),
     .din1(32'd897988541),
-    .ce(grp_fu_92_ce),
     .opcode(5'd5),
-    .dout(grp_fu_92_p2)
+    .dout(tmp_83_fu_92_p2)
 );
 
 top_flow_control_loop_pipe flow_control_loop_pipe_U(
@@ -213,23 +202,20 @@ always @ (posedge ap_clk) begin
 end
 
 always @ (posedge ap_clk) begin
-    if ((1'b1 == ap_condition_107)) begin
-        r_031_fu_70 <= r_fu_203_p2;
+    if ((1'b1 == ap_condition_97)) begin
+        r_031_fu_70 <= r_fu_257_p2;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        icmp_ln75_1_reg_300 <= icmp_ln75_1_fu_142_p2;
-        icmp_ln75_reg_295 <= icmp_ln75_fu_136_p2;
-        icmp_ln78_1_reg_315 <= icmp_ln78_1_fu_197_p2;
-        icmp_ln78_reg_310 <= icmp_ln78_fu_191_p2;
-        matrixTempPhiStrm_read_reg_284 <= matrixTempPhiStrm_dout;
+        select_ln81_1_reg_293 <= select_ln81_1_fu_249_p3;
+        select_ln81_reg_288 <= select_ln81_fu_241_p3;
     end
 end
 
 always @ (*) begin
-    if (((icmp_ln72_fu_209_p2 == 1'd1) & (1'b0 == ap_block_pp0_stage0_subdone) & (ap_start_int == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+    if (((icmp_ln72_fu_263_p2 == 1'd1) & (1'b0 == ap_block_pp0_stage0_subdone) & (ap_start_int == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         ap_condition_exit_pp0_iter0_stage0 = 1'b1;
     end else begin
         ap_condition_exit_pp0_iter0_stage0 = 1'b0;
@@ -245,7 +231,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((ap_start_int == 1'b0) & (ap_idle_pp0 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+    if (((ap_idle_pp0 == 1'b1) & (ap_start_int == 1'b0) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         ap_idle = 1'b1;
     end else begin
         ap_idle = 1'b0;
@@ -269,26 +255,10 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0) & (ap_start_int == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0) & (ap_loop_init == 1'b1))) begin
+    if (((ap_loop_init == 1'b1) & (1'b0 == ap_block_pp0_stage0) & (ap_start_int == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         ap_sig_allocacmp_r_031_load = 2'd0;
     end else begin
         ap_sig_allocacmp_r_031_load = r_031_fu_70;
-    end
-end
-
-always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        grp_fu_87_ce = 1'b1;
-    end else begin
-        grp_fu_87_ce = 1'b0;
-    end
-end
-
-always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        grp_fu_92_ce = 1'b1;
-    end else begin
-        grp_fu_92_ce = 1'b0;
     end
 end
 
@@ -335,9 +305,9 @@ always @ (*) begin
     endcase
 end
 
-assign and_ln75_fu_236_p2 = (or_ln75_fu_232_p2 & grp_fu_87_p2);
+assign and_ln75_fu_168_p2 = (tmp_80_fu_87_p2 & or_ln75_fu_162_p2);
 
-assign and_ln78_fu_246_p2 = (or_ln78_fu_242_p2 & grp_fu_92_p2);
+assign and_ln78_fu_235_p2 = (tmp_83_fu_92_p2 & or_ln78_fu_229_p2);
 
 assign ap_CS_fsm_pp0_stage0 = ap_CS_fsm[32'd0];
 
@@ -368,7 +338,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    ap_condition_107 = ((1'b0 == ap_block_pp0_stage0_11001) & (ap_start_int == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0));
+    ap_condition_97 = ((1'b0 == ap_block_pp0_stage0_11001) & (ap_start_int == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0));
 end
 
 assign ap_done = ap_done_sig;
@@ -381,56 +351,56 @@ assign ap_loop_exit_ready = ap_condition_exit_pp0_iter0_stage0;
 
 assign ap_ready = ap_ready_sig;
 
-assign grp_fu_87_p0 = t_fu_113_p3;
+assign icmp_ln72_fu_263_p2 = ((ap_sig_allocacmp_r_031_load == 2'd2) ? 1'b1 : 1'b0);
 
-assign grp_fu_92_p0 = t_18_fu_168_p3;
+assign icmp_ln75_1_fu_156_p2 = ((trunc_ln75_fu_123_p1 == 23'd0) ? 1'b1 : 1'b0);
 
-assign icmp_ln72_fu_209_p2 = ((ap_sig_allocacmp_r_031_load == 2'd2) ? 1'b1 : 1'b0);
+assign icmp_ln75_fu_150_p2 = ((tmp_79_fu_140_p4 != 8'd255) ? 1'b1 : 1'b0);
 
-assign icmp_ln75_1_fu_142_p2 = ((trunc_ln75_fu_109_p1 == 23'd0) ? 1'b1 : 1'b0);
+assign icmp_ln78_1_fu_223_p2 = ((tmp_81_fu_184_p4 == 23'd0) ? 1'b1 : 1'b0);
 
-assign icmp_ln75_fu_136_p2 = ((tmp_73_fu_126_p4 != 8'd255) ? 1'b1 : 1'b0);
+assign icmp_ln78_fu_217_p2 = ((tmp_82_fu_207_p4 != 8'd255) ? 1'b1 : 1'b0);
 
-assign icmp_ln78_1_fu_197_p2 = ((tmp_75_fu_158_p4 == 23'd0) ? 1'b1 : 1'b0);
-
-assign icmp_ln78_fu_191_p2 = ((tmp_76_fu_181_p4 != 8'd255) ? 1'b1 : 1'b0);
-
-assign matrixPhiStrm_din = tmp_s_fu_268_p3;
+assign matrixPhiStrm_din = tmp_s_fu_274_p3;
 
 assign matrixPhiStrm_write = matrixPhiStrm_write_local;
 
 assign matrixTempPhiStrm_read = matrixTempPhiStrm_read_local;
 
-assign or_ln75_fu_232_p2 = (icmp_ln75_reg_295 | icmp_ln75_1_reg_300);
+assign or_ln75_fu_162_p2 = (icmp_ln75_fu_150_p2 | icmp_ln75_1_fu_156_p2);
 
-assign or_ln78_fu_242_p2 = (icmp_ln78_reg_310 | icmp_ln78_1_reg_315);
+assign or_ln78_fu_229_p2 = (icmp_ln78_fu_217_p2 | icmp_ln78_1_fu_223_p2);
 
-assign r_fu_203_p2 = (ap_sig_allocacmp_r_031_load + 2'd1);
+assign r_fu_257_p2 = (ap_sig_allocacmp_r_031_load + 2'd1);
 
-assign select_ln81_1_fu_260_p3 = ((and_ln78_fu_246_p2[0:0] == 1'b1) ? 32'd0 : val_im_fu_223_p4);
+assign select_ln81_1_fu_249_p3 = ((and_ln78_fu_235_p2[0:0] == 1'b1) ? 32'd0 : val_im_fu_109_p4);
 
-assign select_ln81_fu_252_p3 = ((and_ln75_fu_236_p2[0:0] == 1'b1) ? 32'd0 : val_re_fu_220_p1);
+assign select_ln81_fu_241_p3 = ((and_ln75_fu_168_p2[0:0] == 1'b1) ? 32'd0 : val_re_fu_105_p1);
 
-assign t_18_fu_168_p3 = {{1'd0}, {tmp_43_fu_148_p4}};
+assign t_18_fu_194_p3 = {{1'd0}, {tmp_37_fu_174_p4}};
 
-assign t_fu_113_p3 = {{1'd0}, {trunc_ln313_fu_105_p1}};
+assign t_fu_127_p3 = {{1'd0}, {trunc_ln313_fu_119_p1}};
 
-assign tmp_43_fu_148_p4 = {{matrixTempPhiStrm_dout[62:32]}};
+assign tmp_37_fu_174_p4 = {{matrixTempPhiStrm_dout[62:32]}};
 
-assign tmp_73_fu_126_p4 = {{matrixTempPhiStrm_dout[30:23]}};
+assign tmp_79_fu_140_p4 = {{matrixTempPhiStrm_dout[30:23]}};
 
-assign tmp_75_fu_158_p4 = {{matrixTempPhiStrm_dout[54:32]}};
+assign tmp_80_fu_87_p0 = t_fu_127_p3;
 
-assign tmp_76_fu_181_p4 = {{matrixTempPhiStrm_dout[62:55]}};
+assign tmp_81_fu_184_p4 = {{matrixTempPhiStrm_dout[54:32]}};
 
-assign tmp_s_fu_268_p3 = {{select_ln81_1_fu_260_p3}, {select_ln81_fu_252_p3}};
+assign tmp_82_fu_207_p4 = {{matrixTempPhiStrm_dout[62:55]}};
 
-assign trunc_ln313_fu_105_p1 = matrixTempPhiStrm_dout[30:0];
+assign tmp_83_fu_92_p0 = t_18_fu_194_p3;
 
-assign trunc_ln75_fu_109_p1 = matrixTempPhiStrm_dout[22:0];
+assign tmp_s_fu_274_p3 = {{select_ln81_1_reg_293}, {select_ln81_reg_288}};
 
-assign val_im_fu_223_p4 = {{matrixTempPhiStrm_read_reg_284[63:32]}};
+assign trunc_ln313_fu_119_p1 = matrixTempPhiStrm_dout[30:0];
 
-assign val_re_fu_220_p1 = matrixTempPhiStrm_read_reg_284[31:0];
+assign trunc_ln75_fu_123_p1 = matrixTempPhiStrm_dout[22:0];
+
+assign val_im_fu_109_p4 = {{matrixTempPhiStrm_dout[63:32]}};
+
+assign val_re_fu_105_p1 = matrixTempPhiStrm_dout[31:0];
 
 endmodule //top_clip_to_zero_3_s

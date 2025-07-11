@@ -55972,29 +55972,30 @@ void retrieve_doas(float Delta, float f, float c, hls::stream<hls::x_complex<flo
 
 
 template<int N>
-inline float arithmetic_mean(float array[N]){
+inline float arithmetic_mean(const float array[N]){
     float sum = 0;
     VITIS_LOOP_11_1: for(int i = 0; i < N; i++){
-#pragma HLS PIPELINE
+#pragma HLS UNROLL
  sum += array[i];
     }
     return sum/N;
 }
 
 template<int N>
-inline float geometric_mean(float array[N]){
+inline float geometric_mean(const float array[N]){
     float product = 1;
     VITIS_LOOP_21_1: for(int i = 0; i < N; i++){
-#pragma HLS PIPELINE
+#pragma HLS UNROLL
  product *= array[i];
     }
     return hls::powf(product, 1.0/N);
 }
 
-inline int minimum_index(int N, float array[N]){
+template<int N>
+inline int minimum_index(const float array[N]){
     int min_idx = 0;
-    VITIS_LOOP_30_1: for(int i = 1; i < N; i++){
-#pragma HLS PIPELINE
+    VITIS_LOOP_31_1: for(int i = 1; i < N; i++){
+#pragma HLS UNROLL
  if(array[i] < array[min_idx]){
             min_idx = i;
         }
@@ -56003,11 +56004,11 @@ inline int minimum_index(int N, float array[N]){
 }
 
 template <int N, int d>
-float mdl_cost(int numberSnapshots, float eigvals[N]){
+float mdl_cost(int numberSnapshots, const float eigvals[N]){
     float noise_eigvals[N-d];
 #pragma HLS ARRAY_PARTITION variable=noise_eigvals dim=0 type=complete
 
- VITIS_LOOP_44_1: for(int i = 0; i < (N-d); i++){
+ VITIS_LOOP_45_1: for(int i = 0; i < (N-d); i++){
 #pragma HLS UNROLL
  noise_eigvals[i] = eigvals[d+i];
     }
@@ -56034,12 +56035,12 @@ template<int N>
 using create_index_range = typename create_index_range_impl<N>::type;
 
 template<int N, int... Is>
-void unrolled_mdl_cost_impl(float res[N], int numberSnapshots, float eigvals[N], index_range<Is...>) {
+void unrolled_mdl_cost_impl(float res[N], int numberSnapshots, const float eigvals[N], index_range<Is...>) {
     (void)std::initializer_list<int>{ (res[Is] = mdl_cost<N, Is>(numberSnapshots, eigvals), 0)... };
 }
 
 template<int N>
-void unrolled_mdl_cost(int numberSnapshots, float eigvals[N], float res[N]) {
+void unrolled_mdl_cost(int numberSnapshots, const float eigvals[N], float res[N]) {
     unrolled_mdl_cost_impl<N>(res, numberSnapshots, eigvals, create_index_range<N>{});
 }
 
@@ -56050,15 +56051,14 @@ void mdl(int numberSnapshots, hls::stream<hls::x_complex<float>> &vectorEigvalsS
  float costs[N];
 #pragma HLS ARRAY_PARTITION variable=costs dim=0 type=complete
 
- VITIS_LOOP_87_1: for(int i = 0; i < N; i++){
+ VITIS_LOOP_88_1: for(int i = 0; i < N; i++){
 #pragma HLS PIPELINE
  float eigval = vectorEigvalsStrm.read().real();
         eigvals[i] = eigval > tol ? eigval : tol;
     }
 
     unrolled_mdl_cost<N>(numberSnapshots, eigvals, costs);
-
-    numberSources = minimum_index(N, costs);
+    numberSources = minimum_index<N>(costs);
 }
 # 12 "./esprit.hpp" 2
 # 1 "./esprit_utils.hpp" 1

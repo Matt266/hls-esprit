@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'matrixMultiply'" level="0">
-<item name = "Date">Fri Jul 11 19:00:57 2025
+<item name = "Date">Fri Jul 11 20:46:09 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">10.00 ns, 7.114 ns, 2.70 ns</column>
+<column name="ap_clk">20.00 ns, 13.330 ns, 5.40 ns</column>
 </table>
 </item>
 </section>
@@ -24,17 +24,17 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">95, 95, 0.950 us, 0.950 us, 95, 95, no</column>
+<column name="">87, 87, 1.740 us, 1.740 us, 87, 87, no</column>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100">matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2, 18, 18, 0.180 us, 0.180 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122">matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4, 18, 18, 0.180 us, 0.180 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_matrixMultiplyAddTree_fu_136">matrixMultiplyAddTree, 33, 33, 0.330 us, 0.330 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158">matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6, 18, 18, 0.180 us, 0.180 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100">matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2, 18, 18, 0.360 us, 0.360 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122">matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4, 18, 18, 0.360 us, 0.360 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_matrixMultiplyAddTree_fu_136">matrixMultiplyAddTree, 25, 25, 0.500 us, 0.500 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158">matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6, 18, 18, 0.360 us, 0.360 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">

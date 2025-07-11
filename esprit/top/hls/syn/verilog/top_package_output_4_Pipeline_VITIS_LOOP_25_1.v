@@ -71,7 +71,7 @@ reg    ap_block_pp0_stage0_11001;
 reg   [1:0] i_fu_40;
 wire   [1:0] add_ln28_fu_92_p2;
 wire    ap_loop_init;
-reg   [1:0] ap_sig_allocacmp_i_14;
+reg   [1:0] ap_sig_allocacmp_i_9;
 reg    vectorDoAsStrm_read_local;
 reg    packet_last_we0_local;
 reg    packet_last_ce0_local;
@@ -200,9 +200,9 @@ end
 
 always @ (*) begin
     if (((ap_loop_init == 1'b1) & (1'b0 == ap_block_pp0_stage0) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        ap_sig_allocacmp_i_14 = 2'd0;
+        ap_sig_allocacmp_i_9 = 2'd0;
     end else begin
-        ap_sig_allocacmp_i_14 = i_fu_40;
+        ap_sig_allocacmp_i_9 = i_fu_40;
     end
 end
 
@@ -265,7 +265,7 @@ always @ (*) begin
     endcase
 end
 
-assign add_ln28_fu_92_p2 = (ap_sig_allocacmp_i_14 + 2'd1);
+assign add_ln28_fu_92_p2 = (ap_sig_allocacmp_i_9 + 2'd1);
 
 assign ap_CS_fsm_pp0_stage0 = ap_CS_fsm[32'd0];
 
@@ -293,7 +293,7 @@ assign ap_loop_exit_ready = ap_condition_exit_pp0_iter0_stage0;
 
 assign ap_ready = ap_ready_sig;
 
-assign icmp_ln25_fu_86_p2 = ((ap_sig_allocacmp_i_14 == 2'd3) ? 1'b1 : 1'b0);
+assign icmp_ln25_fu_86_p2 = ((ap_sig_allocacmp_i_9 == 2'd3) ? 1'b1 : 1'b0);
 
 assign packet_data_address0 = zext_ln28_reg_118;
 

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_s'
 ================================================================
-* Date:           Fri Jul 11 19:03:02 2025
+* Date:           Fri Jul 11 20:48:09 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -17,11 +17,11 @@
 ================================================================
 + Timing: 
     * Summary: 
-    +--------+----------+----------+------------+
-    |  Clock |  Target  | Estimated| Uncertainty|
-    +--------+----------+----------+------------+
-    |ap_clk  |  10.00 ns|  7.114 ns|     2.70 ns|
-    +--------+----------+----------+------------+
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  20.00 ns|  13.754 ns|     5.40 ns|
+    +--------+----------+-----------+------------+
 
 + Latency: 
     * Summary: 
@@ -29,7 +29,7 @@
     |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline |
     |   min   |   max   |    min   |    max   | min | max |   Type   |
     +---------+---------+----------+----------+-----+-----+----------+
-    |      254|      370|  2.540 us|  3.700 us|  255|  371|  dataflow|
+    |      190|      274|  3.800 us|  5.480 us|  191|  275|  dataflow|
     +---------+---------+----------+----------+-----+-----+----------+
 
     + Detail: 
@@ -38,9 +38,9 @@
         |                                                              |                                                             |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
         |                           Instance                           |                            Module                           |   min   |   max   |    min   |    max   | min | max |   Type  |
         +--------------------------------------------------------------+-------------------------------------------------------------+---------+---------+----------+----------+-----+-----+---------+
-        |qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0     |qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_s     |      254|      370|  2.540 us|  3.700 us|  254|  370|       no|
-        |backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0  |backSubstitute_3_x_complex_x_complex_backSubstituteTraits_s  |       71|      233|  0.710 us|  2.330 us|   71|  233|       no|
-        |matrixMultiply_2_U0                                           |matrixMultiply_2                                             |       81|       81|  0.810 us|  0.810 us|   81|   81|       no|
+        |qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0     |qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_s     |      190|      274|  3.800 us|  5.480 us|  190|  274|       no|
+        |backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0  |backSubstitute_3_x_complex_x_complex_backSubstituteTraits_s  |       66|      165|  1.320 us|  3.300 us|   66|  165|       no|
+        |matrixMultiply_2_U0                                           |matrixMultiply_2                                             |       75|       75|  1.500 us|  1.500 us|   75|   75|       no|
         +--------------------------------------------------------------+-------------------------------------------------------------+---------+---------+----------+----------+-----+-----+---------+
 
         * Loop: 
@@ -58,16 +58,16 @@
 |DSP              |        -|     -|       -|       -|    -|
 |Expression       |        -|     -|       0|       4|    -|
 |FIFO             |        -|     -|     297|     201|    -|
-|Instance         |        0|    76|   25990|   13292|    0|
+|Instance         |        0|    76|   19348|   12596|    0|
 |Memory           |        -|     -|       -|       -|    -|
 |Multiplexer      |        -|     -|       0|       9|    -|
 |Register         |        -|     -|       1|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|    76|   26288|   13506|    0|
+|Total            |        0|    76|   19646|   12810|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
-|Utilization (%)  |        0|     1|       3|       3|    0|
+|Utilization (%)  |        0|     1|       2|       3|    0|
 +-----------------+---------+------+--------+--------+-----+
 
 + Detail: 
@@ -75,11 +75,11 @@
     +--------------------------------------------------------------+-------------------------------------------------------------+---------+----+-------+------+-----+
     |                           Instance                           |                            Module                           | BRAM_18K| DSP|   FF  |  LUT | URAM|
     +--------------------------------------------------------------+-------------------------------------------------------------+---------+----+-------+------+-----+
-    |backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0  |backSubstitute_3_x_complex_x_complex_backSubstituteTraits_s  |        0|  20|   3601|  3013|    0|
-    |matrixMultiply_2_U0                                           |matrixMultiply_2                                             |        0|  20|   2553|  2630|    0|
-    |qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0     |qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_s     |        0|  36|  19836|  7649|    0|
+    |backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0  |backSubstitute_3_x_complex_x_complex_backSubstituteTraits_s  |        0|  20|   2993|  2869|    0|
+    |matrixMultiply_2_U0                                           |matrixMultiply_2                                             |        0|  20|   1973|  2422|    0|
+    |qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0     |qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_s     |        0|  36|  14382|  7305|    0|
     +--------------------------------------------------------------+-------------------------------------------------------------+---------+----+-------+------+-----+
-    |Total                                                         |                                                             |        0|  76|  25990| 13292|    0|
+    |Total                                                         |                                                             |        0|  76|  19348| 12596|    0|
     +--------------------------------------------------------------+-------------------------------------------------------------+---------+----+-------+------+-----+
 
     * DSP: 
@@ -214,15 +214,15 @@ State 5 <SV = 4> <Delay = 0.00>
 ST_5 : Operation 14 [2/2] (0.00ns)   --->   "%call_ln125 = call void @matrixMultiply.2, i64 %matrixInverseRStrm, i64 %matrixQStrm, i64 %matrixInverseAStrm" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qr_inverse.hpp:125]   --->   Operation 14 'call' 'call_ln125' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 6 <SV = 5> <Delay = 0.00>
-ST_6 : Operation 15 [1/1] (0.00ns)   --->   "%specdataflowpipeline_ln105 = specdataflowpipeline void @_ssdm_op_SpecDataflowPipeline, i32 4294967295, i32 0, void @empty_14" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qr_inverse.hpp:105]   --->   Operation 15 'specdataflowpipeline' 'specdataflowpipeline_ln105' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 16 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseAStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 16 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 17 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixLeastSquaresAStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 17 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 15 [1/1] (0.00ns)   --->   "%specdataflowpipeline_ln105 = specdataflowpipeline void @_ssdm_op_SpecDataflowPipeline, i32 4294967295, i32 0, void @empty_10" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qr_inverse.hpp:105]   --->   Operation 15 'specdataflowpipeline' 'specdataflowpipeline_ln105' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 16 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseAStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 16 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 17 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixLeastSquaresAStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 17 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 18 [1/1] (0.00ns)   --->   "%empty = specchannel i32 @_ssdm_op_SpecChannel, void @matrixQStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixQStrm, i64 %matrixQStrm"   --->   Operation 18 'specchannel' 'empty' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 19 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 19 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 20 [1/1] (0.00ns)   --->   "%empty_175 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixRStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixRStrm, i64 %matrixRStrm"   --->   Operation 20 'specchannel' 'empty_175' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 21 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 21 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 22 [1/1] (0.00ns)   --->   "%empty_176 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixInverseRStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixInverseRStrm, i64 %matrixInverseRStrm"   --->   Operation 22 'specchannel' 'empty_176' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 23 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseRStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 23 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 19 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 19 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 20 [1/1] (0.00ns)   --->   "%empty_172 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixRStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixRStrm, i64 %matrixRStrm"   --->   Operation 20 'specchannel' 'empty_172' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 21 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 21 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 22 [1/1] (0.00ns)   --->   "%empty_173 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixInverseRStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixInverseRStrm, i64 %matrixInverseRStrm"   --->   Operation 22 'specchannel' 'empty_173' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 23 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseRStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 23 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 24 [1/2] (0.00ns)   --->   "%call_ln125 = call void @matrixMultiply.2, i64 %matrixInverseRStrm, i64 %matrixQStrm, i64 %matrixInverseAStrm" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qr_inverse.hpp:125]   --->   Operation 24 'call' 'call_ln125' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 ST_6 : Operation 25 [1/1] (0.00ns)   --->   "%ret_ln128 = ret" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qr_inverse.hpp:128]   --->   Operation 25 'ret' 'ret_ln128' <Predicate = true> <Delay = 0.00>
 
@@ -260,9 +260,9 @@ specinterface_ln0          (specinterface       ) [ 0000000]
 specinterface_ln0          (specinterface       ) [ 0000000]
 empty                      (specchannel         ) [ 0000000]
 specinterface_ln0          (specinterface       ) [ 0000000]
-empty_175                  (specchannel         ) [ 0000000]
+empty_172                  (specchannel         ) [ 0000000]
 specinterface_ln0          (specinterface       ) [ 0000000]
-empty_176                  (specchannel         ) [ 0000000]
+empty_173                  (specchannel         ) [ 0000000]
 specinterface_ln0          (specinterface       ) [ 0000000]
 call_ln125                 (call                ) [ 0000000]
 ret_ln128                  (ret                 ) [ 0000000]
@@ -397,7 +397,7 @@ ret_ln128                  (ret                 ) [ 0000000]
 <pin id="27" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_14"/></StgValue>
+<StgValue><ssdm name="empty_10"/></StgValue>
 </bind>
 </comp>
 
@@ -415,7 +415,7 @@ ret_ln128                  (ret                 ) [ 0000000]
 <pin id="31" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_38"/></StgValue>
+<StgValue><ssdm name="empty_24"/></StgValue>
 </bind>
 </comp>
 
@@ -672,11 +672,11 @@ ret_ln128                  (ret                 ) [ 0000000]
 |----------|-----------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
 | Operation|                            Functional Unit                            |   BRAM  |   DSP   |  Delay  |    FF   |   LUT   |   URAM  |
 |----------|-----------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
-|          |   grp_qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_s_fu_58  |    0    |    72   |  47.397 |   9716  |   7119  |    0    |
-|   call   | grp_backSubstitute_3_x_complex_x_complex_backSubstituteTraits_s_fu_74 |    0    |    20   |  10.213 |   3177  |   2121  |    0    |
-|          |                       grp_matrixMultiply_2_fu_80                      |    0    |    20   |   4.27  |   2210  |   1885  |    0    |
+|          |   grp_qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_s_fu_58  |    0    |    72   |  43.001 |   8410  |   6702  |    0    |
+|   call   | grp_backSubstitute_3_x_complex_x_complex_backSubstituteTraits_s_fu_74 |    0    |    20   |  10.836 |   2753  |   2074  |    0    |
+|          |                       grp_matrixMultiply_2_fu_80                      |    0    |    20   |  7.686  |   2010  |   1877  |    0    |
 |----------|-----------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
-|   Total  |                                                                       |    0    |   112   |  61.88  |  15103  |  11125  |    0    |
+|   Total  |                                                                       |    0    |   112   |  61.523 |  13173  |  10653  |    0    |
 |----------|-----------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
 
 Memories:
@@ -706,10 +706,10 @@ N/A
 +-----------+--------+--------+--------+--------+--------+--------+
 |           |  BRAM  |   DSP  |  Delay |   FF   |   LUT  |  URAM  |
 +-----------+--------+--------+--------+--------+--------+--------+
-|  Function |    0   |   112  |   61   |  15103 |  11125 |    0   |
+|  Function |    0   |   112  |   61   |  13173 |  10653 |    0   |
 |   Memory  |    -   |    -   |    -   |    -   |    -   |    -   |
 |Multiplexer|    -   |    -   |    -   |    -   |    -   |    -   |
 |  Register |    -   |    -   |    -   |   192  |    -   |    -   |
 +-----------+--------+--------+--------+--------+--------+--------+
-|   Total   |    0   |   112  |   61   |  15295 |  11125 |    0   |
+|   Total   |    0   |   112  |   61   |  13365 |  10653 |    0   |
 +-----------+--------+--------+--------+--------+--------+--------+

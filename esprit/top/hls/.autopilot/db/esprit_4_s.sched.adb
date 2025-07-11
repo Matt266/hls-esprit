@@ -325,7 +325,7 @@
 						<coreId>4294967295</coreId>
 						<rtlModuleName></rtlModuleName>
 					</Obj>
-					<bitwidth>32</bitwidth>
+					<bitwidth>2</bitwidth>
 				</Value>
 				<direction>1</direction>
 				<if_type>0</if_type>
@@ -1446,7 +1446,7 @@
 						<coreId>4294967295</coreId>
 						<rtlModuleName></rtlModuleName>
 					</Obj>
-					<bitwidth>64</bitwidth>
+					<bitwidth>4</bitwidth>
 				</Value>
 				<oprand_edges>
 					<count>13</count>
@@ -1514,7 +1514,7 @@
 						<coreId>4294967295</coreId>
 						<rtlModuleName></rtlModuleName>
 					</Obj>
-					<bitwidth>32</bitwidth>
+					<bitwidth>2</bitwidth>
 				</Value>
 				<oprand_edges>
 					<count>1</count>
@@ -1570,7 +1570,7 @@
 						<coreId>4294967295</coreId>
 						<rtlModuleName></rtlModuleName>
 					</Obj>
-					<bitwidth>32</bitwidth>
+					<bitwidth>2</bitwidth>
 				</Value>
 				<oprand_edges>
 					<count>1</count>
@@ -2225,7 +2225,7 @@
 						<coreId>4294967295</coreId>
 						<rtlModuleName></rtlModuleName>
 					</Obj>
-					<bitwidth>64</bitwidth>
+					<bitwidth>4</bitwidth>
 				</Value>
 				<const_type>6</const_type>
 				<content>&lt;constant:mdl&lt;4&gt;&gt;</content>
@@ -4049,7 +4049,7 @@
 						<ssdmobj_id>89</ssdmobj_id>
 						<ctype>0</ctype>
 						<depth>2</depth>
-						<bitwidth>32</bitwidth>
+						<bitwidth>2</bitwidth>
 						<suggested_type>1</suggested_type>
 						<suggested_depth>2</suggested_depth>
 						<source_list>
@@ -4084,7 +4084,7 @@
 						</sink_list>
 						<bram_cost>0</bram_cost>
 						<uram_cost>0</uram_cost>
-						<storage_size>32 2 1</storage_size>
+						<storage_size>2 2 1</storage_size>
 					</item>
 					<item class_id_reference="26" object_id="_265">
 						<type>1</type>
@@ -4092,7 +4092,7 @@
 						<ssdmobj_id>90</ssdmobj_id>
 						<ctype>0</ctype>
 						<depth>2</depth>
-						<bitwidth>32</bitwidth>
+						<bitwidth>2</bitwidth>
 						<suggested_type>1</suggested_type>
 						<suggested_depth>2</suggested_depth>
 						<source_list>
@@ -4127,7 +4127,7 @@
 						</sink_list>
 						<bram_cost>0</bram_cost>
 						<uram_cost>0</uram_cost>
-						<storage_size>32 2 1</storage_size>
+						<storage_size>2 2 1</storage_size>
 					</item>
 					<item class_id_reference="26" object_id="_270">
 						<type>1</type>
@@ -4646,7 +4646,7 @@
 		<item>
 			<first>97</first>
 			<second>
-				<first>5</first>
+				<first>6</first>
 				<second>0</second>
 			</second>
 		</item>

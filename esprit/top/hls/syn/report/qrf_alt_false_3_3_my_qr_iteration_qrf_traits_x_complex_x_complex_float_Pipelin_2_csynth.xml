@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu48dr-ffvg1517-2-e</Part>
 <TopModelName>qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2</TopModelName>
-<TargetClockPeriod>10.00</TargetClockPeriod>
-<ClockUncertainty>2.70</ClockUncertainty>
+<TargetClockPeriod>20.00</TargetClockPeriod>
+<ClockUncertainty>5.40</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -25,18 +25,18 @@
 <Best-caseLatency>5</Best-caseLatency>
 <Average-caseLatency>5</Average-caseLatency>
 <Worst-caseLatency>5</Worst-caseLatency>
-<Best-caseRealTimeLatency>50.000 ns</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>50.000 ns</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>50.000 ns</Worst-caseRealTimeLatency>
+<Best-caseRealTimeLatency>0.100 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.100 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.100 us</Worst-caseRealTimeLatency>
 <Interval-min>4</Interval-min>
 <Interval-max>4</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
 <col_assign_loop>
-<Slack>7.30</Slack>
+<Slack>14.60</Slack>
 <TripCount>3</TripCount>
 <Latency>3</Latency>
-<AbsoluteTimeLatency>30</AbsoluteTimeLatency>
+<AbsoluteTimeLatency>60</AbsoluteTimeLatency>
 <PipelineII>1</PipelineII>
 <PipelineDepth>2</PipelineDepth>
 <InstanceList>

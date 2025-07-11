@@ -16,7 +16,7 @@ set C_modelName {partition_least_squares<4>}
 set C_modelType { void 0 }
 set ap_memory_interface_dict [dict create]
 set C_modelArgList {
-	{ p_read int 32 regular  }
+	{ p_read int 2 regular  }
 	{ matrixCovarianceEigvecsStrm int 64 regular {fifo 0 volatile }  }
 	{ matrixTempLeastSquaresAStrm int 64 regular {fifo 1 volatile }  }
 	{ matrixLeastSquaresBStrm int 64 regular {fifo 1 volatile }  }
@@ -25,7 +25,7 @@ set hasAXIMCache 0
 set hasAXIML2Cache 0
 set AXIMCacheInstDict [dict create]
 set C_modelArgMapList {[ 
-	{ "Name" : "p_read", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
+	{ "Name" : "p_read", "interface" : "wire", "bitwidth" : 2, "direction" : "READONLY"} , 
  	{ "Name" : "matrixCovarianceEigvecsStrm", "interface" : "fifo", "bitwidth" : 64, "direction" : "READONLY"} , 
  	{ "Name" : "matrixTempLeastSquaresAStrm", "interface" : "fifo", "bitwidth" : 64, "direction" : "WRITEONLY"} , 
  	{ "Name" : "matrixLeastSquaresBStrm", "interface" : "fifo", "bitwidth" : 64, "direction" : "WRITEONLY"} ]}
@@ -42,7 +42,7 @@ set portList {
 	{ ap_ready sc_out sc_logic 1 ready -1 } 
 	{ start_out sc_out sc_logic 1 signal -1 } 
 	{ start_write sc_out sc_logic 1 signal -1 } 
-	{ p_read sc_in sc_lv 32 signal 0 } 
+	{ p_read sc_in sc_lv 2 signal 0 } 
 	{ matrixCovarianceEigvecsStrm_dout sc_in sc_lv 64 signal 1 } 
 	{ matrixCovarianceEigvecsStrm_num_data_valid sc_in sc_lv 5 signal 1 } 
 	{ matrixCovarianceEigvecsStrm_fifo_cap sc_in sc_lv 5 signal 1 } 
@@ -70,7 +70,7 @@ set NewPortList {[
  	{ "name": "ap_ready", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "ready", "bundle":{"name": "ap_ready", "role": "default" }} , 
  	{ "name": "start_out", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "start_out", "role": "default" }} , 
  	{ "name": "start_write", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "start_write", "role": "default" }} , 
- 	{ "name": "p_read", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "p_read", "role": "default" }} , 
+ 	{ "name": "p_read", "direction": "in", "datatype": "sc_lv", "bitwidth":2, "type": "signal", "bundle":{"name": "p_read", "role": "default" }} , 
  	{ "name": "matrixCovarianceEigvecsStrm_dout", "direction": "in", "datatype": "sc_lv", "bitwidth":64, "type": "signal", "bundle":{"name": "matrixCovarianceEigvecsStrm", "role": "dout" }} , 
  	{ "name": "matrixCovarianceEigvecsStrm_num_data_valid", "direction": "in", "datatype": "sc_lv", "bitwidth":5, "type": "signal", "bundle":{"name": "matrixCovarianceEigvecsStrm", "role": "num_data_valid" }} , 
  	{ "name": "matrixCovarianceEigvecsStrm_fifo_cap", "direction": "in", "datatype": "sc_lv", "bitwidth":5, "type": "signal", "bundle":{"name": "matrixCovarianceEigvecsStrm", "role": "fifo_cap" }} , 
@@ -237,7 +237,7 @@ set PipelineEnableSignalInfo {[
 ]}
 
 set Spec2ImplPortList { 
-	p_read { ap_none {  { p_read in_data 0 32 } } }
+	p_read { ap_none {  { p_read in_data 0 2 } } }
 	matrixCovarianceEigvecsStrm { ap_fifo {  { matrixCovarianceEigvecsStrm_dout fifo_data_in 0 64 }  { matrixCovarianceEigvecsStrm_num_data_valid fifo_status_num_data_valid 0 5 }  { matrixCovarianceEigvecsStrm_fifo_cap fifo_update 0 5 }  { matrixCovarianceEigvecsStrm_empty_n fifo_status 0 1 }  { matrixCovarianceEigvecsStrm_read fifo_port_we 1 1 } } }
 	matrixTempLeastSquaresAStrm { ap_fifo {  { matrixTempLeastSquaresAStrm_din fifo_data_in 1 64 }  { matrixTempLeastSquaresAStrm_num_data_valid fifo_status_num_data_valid 0 5 }  { matrixTempLeastSquaresAStrm_fifo_cap fifo_update 0 5 }  { matrixTempLeastSquaresAStrm_full_n fifo_status 0 1 }  { matrixTempLeastSquaresAStrm_write fifo_port_we 1 1 } } }
 	matrixLeastSquaresBStrm { ap_fifo {  { matrixLeastSquaresBStrm_din fifo_data_in 1 64 }  { matrixLeastSquaresBStrm_num_data_valid fifo_status_num_data_valid 0 5 }  { matrixLeastSquaresBStrm_fifo_cap fifo_update 0 5 }  { matrixLeastSquaresBStrm_full_n fifo_status 0 1 }  { matrixLeastSquaresBStrm_write fifo_port_we 1 1 } } }

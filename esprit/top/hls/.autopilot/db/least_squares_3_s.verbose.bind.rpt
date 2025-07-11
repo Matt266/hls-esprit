@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'least_squares_3_s'
 ================================================================
-* Date:           Fri Jul 11 19:01:37 2025
+* Date:           Fri Jul 11 20:46:43 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -17,11 +17,11 @@
 ================================================================
 + Timing: 
     * Summary: 
-    +--------+----------+----------+------------+
-    |  Clock |  Target  | Estimated| Uncertainty|
-    +--------+----------+----------+------------+
-    |ap_clk  |  10.00 ns|  7.114 ns|     2.70 ns|
-    +--------+----------+----------+------------+
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  20.00 ns|  13.754 ns|     5.40 ns|
+    +--------+----------+-----------+------------+
 
 + Latency: 
     * Summary: 
@@ -29,7 +29,7 @@
     |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline |
     |   min   |   max   |    min   |    max   | min | max |   Type   |
     +---------+---------+----------+----------+-----+-----+----------+
-    |      254|      370|  2.540 us|  3.700 us|  255|  371|  dataflow|
+    |      190|      274|  3.800 us|  5.480 us|  191|  275|  dataflow|
     +---------+---------+----------+----------+-----+-----+----------+
 
     + Detail: 
@@ -38,8 +38,8 @@
         |                                                                                   |                                                                         |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline |
         |                                      Instance                                     |                                  Module                                 |   min   |   max   |    min   |    max   | min | max |   Type   |
         +-----------------------------------------------------------------------------------+-------------------------------------------------------------------------+---------+---------+----------+----------+-----+-----+----------+
-        |grp_qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_s_fu_46  |qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_s  |      254|      370|  2.540 us|  3.700 us|  255|  371|  dataflow|
-        |grp_matrixMultiply_4_fu_61                                                         |matrixMultiply_4                                                         |       67|       67|  0.670 us|  0.670 us|   67|   67|        no|
+        |grp_qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_s_fu_46  |qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_s  |      190|      274|  3.800 us|  5.480 us|  191|  275|  dataflow|
+        |grp_matrixMultiply_4_fu_61                                                         |matrixMultiply_4                                                         |       59|       59|  1.180 us|  1.180 us|   59|   59|        no|
         +-----------------------------------------------------------------------------------+-------------------------------------------------------------------------+---------+---------+----------+----------+-----+-----+----------+
 
         * Loop: 
@@ -95,12 +95,12 @@ State 3 <SV = 2> <Delay = 0.00>
 ST_3 : Operation 8 [2/2] (0.00ns)   --->   "%call_ln68 = call void @matrixMultiply.4, i64 %matrixInverseAStrm, i64 %matrixLeastSquaresBStrm, i64 %matrixPsiStrm" [./least_squares.hpp:68]   --->   Operation 8 'call' 'call_ln68' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 4 <SV = 3> <Delay = 0.00>
-ST_4 : Operation 9 [1/1] (0.00ns)   --->   "%specdataflowpipeline_ln57 = specdataflowpipeline void @_ssdm_op_SpecDataflowPipeline, i32 4294967295, i32 0, void @empty_14" [./least_squares.hpp:57]   --->   Operation 9 'specdataflowpipeline' 'specdataflowpipeline_ln57' <Predicate = true> <Delay = 0.00>
-ST_4 : Operation 10 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPsiStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 10 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_4 : Operation 11 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixLeastSquaresAStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 11 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_4 : Operation 12 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixLeastSquaresBStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 12 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 9 [1/1] (0.00ns)   --->   "%specdataflowpipeline_ln57 = specdataflowpipeline void @_ssdm_op_SpecDataflowPipeline, i32 4294967295, i32 0, void @empty_10" [./least_squares.hpp:57]   --->   Operation 9 'specdataflowpipeline' 'specdataflowpipeline_ln57' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 10 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPsiStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 10 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 11 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixLeastSquaresAStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 11 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 12 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixLeastSquaresBStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 12 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_4 : Operation 13 [1/1] (0.00ns)   --->   "%empty = specchannel i32 @_ssdm_op_SpecChannel, void @matrixInverseAStrm_str, i32 1, void @p_str, void @p_str, i32 9, i32 9, i64 %matrixInverseAStrm, i64 %matrixInverseAStrm"   --->   Operation 13 'specchannel' 'empty' <Predicate = true> <Delay = 0.00>
-ST_4 : Operation 14 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseAStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 14 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 14 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseAStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 14 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_4 : Operation 15 [1/2] (0.00ns)   --->   "%call_ln68 = call void @matrixMultiply.4, i64 %matrixInverseAStrm, i64 %matrixLeastSquaresBStrm, i64 %matrixPsiStrm" [./least_squares.hpp:68]   --->   Operation 15 'call' 'call_ln68' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 ST_4 : Operation 16 [1/1] (0.00ns)   --->   "%ret_ln71 = ret" [./least_squares.hpp:71]   --->   Operation 16 'ret' 'ret_ln71' <Predicate = true> <Delay = 0.00>
 
@@ -270,7 +270,7 @@ ret_ln71                  (ret                 ) [ 00000]
 <pin id="27" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_14"/></StgValue>
+<StgValue><ssdm name="empty_10"/></StgValue>
 </bind>
 </comp>
 
@@ -288,7 +288,7 @@ ret_ln71                  (ret                 ) [ 00000]
 <pin id="31" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_38"/></StgValue>
+<StgValue><ssdm name="empty_24"/></StgValue>
 </bind>
 </comp>
 
@@ -449,10 +449,10 @@ ret_ln71                  (ret                 ) [ 00000]
 |----------|-----------------------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
 | Operation|                                  Functional Unit                                  |   BRAM  |   DSP   |  Delay  |    FF   |   LUT   |   URAM  |
 |----------|-----------------------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
-|   call   | grp_qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_s_fu_46 |    0    |    94   |  61.88  |  14102  |   9943  |    0    |
-|          |                             grp_matrixMultiply_4_fu_61                            |    0    |    56   |  5.978  |   5475  |   4168  |    0    |
+|   call   | grp_qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_s_fu_46 |    0    |    94   |  61.523 |  12322  |   9531  |    0    |
+|          |                             grp_matrixMultiply_4_fu_61                            |    0    |    56   |  16.226 |   4975  |   4184  |    0    |
 |----------|-----------------------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
-|   Total  |                                                                                   |    0    |   150   |  67.858 |  19577  |  14111  |    0    |
+|   Total  |                                                                                   |    0    |   150   |  77.749 |  17297  |  13715  |    0    |
 |----------|-----------------------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
 
 Memories:
@@ -480,10 +480,10 @@ N/A
 +-----------+--------+--------+--------+--------+--------+--------+
 |           |  BRAM  |   DSP  |  Delay |   FF   |   LUT  |  URAM  |
 +-----------+--------+--------+--------+--------+--------+--------+
-|  Function |    0   |   150  |   67   |  19577 |  14111 |    0   |
+|  Function |    0   |   150  |   77   |  17297 |  13715 |    0   |
 |   Memory  |    -   |    -   |    -   |    -   |    -   |    -   |
 |Multiplexer|    -   |    -   |    -   |    -   |    -   |    -   |
 |  Register |    -   |    -   |    -   |   64   |    -   |    -   |
 +-----------+--------+--------+--------+--------+--------+--------+
-|   Total   |    0   |   150  |   67   |  19641 |  14111 |    0   |
+|   Total   |    0   |   150  |   77   |  17361 |  13715 |    0   |
 +-----------+--------+--------+--------+--------+--------+--------+

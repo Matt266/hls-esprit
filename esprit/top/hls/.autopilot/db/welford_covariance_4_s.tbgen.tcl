@@ -109,13 +109,13 @@ set RtlHierarchyInfo {[
 					{"ID" : "1", "SubInstance" : "grp_welford_covariance_4_Pipeline_read_data_vector_fu_364", "Port" : "vectorXStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
 			{"Name" : "matrixCovarianceStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "16", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "41", "SubInstance" : "grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503", "Port" : "matrixCovarianceStrm", "Inst_start_state" : "11", "Inst_end_state" : "12"}]},
+					{"ID" : "41", "SubInstance" : "grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503", "Port" : "matrixCovarianceStrm", "Inst_start_state" : "9", "Inst_end_state" : "10"}]},
 			{"Name" : "args_num_snapshots_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "3", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_num_snapshots_c_blk_n", "Type" : "RtlSignal"}]}],
 		"Loop" : [
 			{"Name" : "accumulate_variance", "PipelineType" : "no",
-				"LoopDec" : {"FSMBitwidth" : "12", "FirstState" : "ap_ST_fsm_state2", "LastState" : ["ap_ST_fsm_state8"], "QuitState" : ["ap_ST_fsm_state2"], "PreState" : ["ap_ST_fsm_state1"], "PostState" : ["ap_ST_fsm_state9"], "OneDepthLoop" : "0", "OneStateBlock": ""}}]},
+				"LoopDec" : {"FSMBitwidth" : "10", "FirstState" : "ap_ST_fsm_state2", "LastState" : ["ap_ST_fsm_state7"], "QuitState" : ["ap_ST_fsm_state2"], "PreState" : ["ap_ST_fsm_state1"], "PostState" : ["ap_ST_fsm_state8"], "OneDepthLoop" : "0", "OneStateBlock": ""}}]},
 	{"ID" : "1", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_read_data_vector_fu_364", "Parent" : "0", "Child" : ["2"],
 		"CDFG" : "welford_covariance_4_Pipeline_read_data_vector",
 		"Protocol" : "ap_ctrl_hs",
@@ -160,7 +160,7 @@ set RtlHierarchyInfo {[
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "22", "EstimateLatencyMax" : "22",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "14", "EstimateLatencyMax" : "14",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -204,7 +204,7 @@ set RtlHierarchyInfo {[
 			{"Name" : "mux_case_0208465_i_out", "Type" : "Vld", "Direction" : "O"}],
 		"Loop" : [
 			{"Name" : "calc_mean_next", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter17", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter17", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter9", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter9", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
 	{"ID" : "4", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386.sparsemux_9_2_32_1_1_U65", "Parent" : "3"},
 	{"ID" : "5", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386.sparsemux_9_2_32_1_1_U66", "Parent" : "3"},
 	{"ID" : "6", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386.sparsemux_9_2_32_1_1_U67", "Parent" : "3"},
@@ -216,7 +216,7 @@ set RtlHierarchyInfo {[
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "32", "EstimateLatencyMax" : "32",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "24", "EstimateLatencyMax" : "24",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -283,15 +283,15 @@ set RtlHierarchyInfo {[
 			{"Name" : "mux_case_3215510_i_reload", "Type" : "None", "Direction" : "I"}],
 		"Loop" : [
 			{"Name" : "update_variance_row_update_variance_col", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter15", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter15", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "10", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fsub_32ns_32ns_32_4_full_dsp_1_U107", "Parent" : "9"},
-	{"ID" : "11", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fadd_32ns_32ns_32_4_full_dsp_1_U108", "Parent" : "9"},
-	{"ID" : "12", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fadd_32ns_32ns_32_4_full_dsp_1_U109", "Parent" : "9"},
-	{"ID" : "13", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fadd_32ns_32ns_32_4_full_dsp_1_U110", "Parent" : "9"},
-	{"ID" : "14", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_3_max_dsp_1_U111", "Parent" : "9"},
-	{"ID" : "15", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_3_max_dsp_1_U112", "Parent" : "9"},
-	{"ID" : "16", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_3_max_dsp_1_U113", "Parent" : "9"},
-	{"ID" : "17", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_3_max_dsp_1_U114", "Parent" : "9"},
+				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter7", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter7", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+	{"ID" : "10", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fsub_32ns_32ns_32_2_full_dsp_1_U107", "Parent" : "9"},
+	{"ID" : "11", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fadd_32ns_32ns_32_2_full_dsp_1_U108", "Parent" : "9"},
+	{"ID" : "12", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fadd_32ns_32ns_32_2_full_dsp_1_U109", "Parent" : "9"},
+	{"ID" : "13", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fadd_32ns_32ns_32_2_full_dsp_1_U110", "Parent" : "9"},
+	{"ID" : "14", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_2_max_dsp_1_U111", "Parent" : "9"},
+	{"ID" : "15", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_2_max_dsp_1_U112", "Parent" : "9"},
+	{"ID" : "16", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_2_max_dsp_1_U113", "Parent" : "9"},
+	{"ID" : "17", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_2_max_dsp_1_U114", "Parent" : "9"},
 	{"ID" : "18", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U115", "Parent" : "9"},
 	{"ID" : "19", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U116", "Parent" : "9"},
 	{"ID" : "20", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U117", "Parent" : "9"},
@@ -354,7 +354,7 @@ set RtlHierarchyInfo {[
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "27", "EstimateLatencyMax" : "27",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "22", "EstimateLatencyMax" : "22",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -401,7 +401,7 @@ set RtlHierarchyInfo {[
 					{"Name" : "matrixCovarianceStrm_blk_n", "Type" : "RtlSignal"}]}],
 		"Loop" : [
 			{"Name" : "output_row_output_col", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter10", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter10", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter5", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter5", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
 	{"ID" : "42", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U211", "Parent" : "41"},
 	{"ID" : "43", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U212", "Parent" : "41"},
 	{"ID" : "44", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U213", "Parent" : "41"},
@@ -413,20 +413,20 @@ set RtlHierarchyInfo {[
 	{"ID" : "50", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U219", "Parent" : "41"},
 	{"ID" : "51", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U220", "Parent" : "41"},
 	{"ID" : "52", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.flow_control_loop_pipe_sequential_init_U", "Parent" : "41"},
-	{"ID" : "53", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sitofp_32ns_32_4_no_dsp_1_U255", "Parent" : "0"},
-	{"ID" : "54", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fsub_32ns_32ns_32_4_full_dsp_1_U256", "Parent" : "0"},
-	{"ID" : "55", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fsub_32ns_32ns_32_4_full_dsp_1_U257", "Parent" : "0"},
-	{"ID" : "56", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.faddfsub_32ns_32ns_32_4_full_dsp_1_U258", "Parent" : "0"},
-	{"ID" : "57", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.faddfsub_32ns_32ns_32_4_full_dsp_1_U259", "Parent" : "0"},
-	{"ID" : "58", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fdiv_32ns_32ns_32_9_no_dsp_1_U260", "Parent" : "0"},
-	{"ID" : "59", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fdiv_32ns_32ns_32_9_no_dsp_1_U261", "Parent" : "0"}]}
+	{"ID" : "53", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sitofp_32ns_32_2_no_dsp_1_U255", "Parent" : "0"},
+	{"ID" : "54", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fsub_32ns_32ns_32_2_full_dsp_1_U256", "Parent" : "0"},
+	{"ID" : "55", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fsub_32ns_32ns_32_2_full_dsp_1_U257", "Parent" : "0"},
+	{"ID" : "56", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.faddfsub_32ns_32ns_32_2_full_dsp_1_U258", "Parent" : "0"},
+	{"ID" : "57", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.faddfsub_32ns_32ns_32_2_full_dsp_1_U259", "Parent" : "0"},
+	{"ID" : "58", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fdiv_32ns_32ns_32_6_no_dsp_1_U260", "Parent" : "0"},
+	{"ID" : "59", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fdiv_32ns_32ns_32_6_no_dsp_1_U261", "Parent" : "0"}]}
 
 
 set ArgLastReadFirstWriteLatency {
 	welford_covariance_4_s {
 		p_read {Type I LastRead 0 FirstWrite -1}
 		vectorXStrm {Type I LastRead 1 FirstWrite -1}
-		matrixCovarianceStrm {Type O LastRead -1 FirstWrite 10}
+		matrixCovarianceStrm {Type O LastRead -1 FirstWrite 5}
 		args_num_snapshots_c {Type O LastRead -1 FirstWrite 0}}
 	welford_covariance_4_Pipeline_read_data_vector {
 		mux_case_3175392_i {Type I LastRead 0 FirstWrite -1}
@@ -472,17 +472,17 @@ set ArgLastReadFirstWriteLatency {
 		mux_case_2182428_i {Type I LastRead 0 FirstWrite -1}
 		mux_case_3183434_i {Type I LastRead 0 FirstWrite -1}
 		conv_i {Type I LastRead 0 FirstWrite -1}
-		mux_case_3215510_i_out {Type O LastRead -1 FirstWrite 16}
-		mux_case_2214503_i_out {Type O LastRead -1 FirstWrite 16}
-		mux_case_1213496_i_out {Type O LastRead -1 FirstWrite 16}
-		mux_case_0212491_i_out {Type O LastRead -1 FirstWrite 16}
-		mux_case_3211484_i_out {Type O LastRead -1 FirstWrite 16}
-		mux_case_2210477_i_out {Type O LastRead -1 FirstWrite 16}
-		mux_case_1209470_i_out {Type O LastRead -1 FirstWrite 16}
-		mux_case_0208465_i_out {Type O LastRead -1 FirstWrite 16}}
+		mux_case_3215510_i_out {Type O LastRead -1 FirstWrite 8}
+		mux_case_2214503_i_out {Type O LastRead -1 FirstWrite 8}
+		mux_case_1213496_i_out {Type O LastRead -1 FirstWrite 8}
+		mux_case_0212491_i_out {Type O LastRead -1 FirstWrite 8}
+		mux_case_3211484_i_out {Type O LastRead -1 FirstWrite 8}
+		mux_case_2210477_i_out {Type O LastRead -1 FirstWrite 8}
+		mux_case_1209470_i_out {Type O LastRead -1 FirstWrite 8}
+		mux_case_0208465_i_out {Type O LastRead -1 FirstWrite 8}}
 	welford_covariance_4_Pipeline_update_variance_row_update_variance_col {
-		R_re {Type IO LastRead 0 FirstWrite 15}
-		R_im {Type IO LastRead 0 FirstWrite 15}
+		R_re {Type IO LastRead 0 FirstWrite 7}
+		R_im {Type IO LastRead 0 FirstWrite 7}
 		mux_case_0352_i_reload {Type I LastRead 0 FirstWrite -1}
 		mux_case_1356_i_reload {Type I LastRead 0 FirstWrite -1}
 		mux_case_2362_i_reload {Type I LastRead 0 FirstWrite -1}
@@ -499,36 +499,36 @@ set ArgLastReadFirstWriteLatency {
 		mux_case_1181422_i {Type I LastRead 0 FirstWrite -1}
 		mux_case_2182428_i {Type I LastRead 0 FirstWrite -1}
 		mux_case_3183434_i {Type I LastRead 0 FirstWrite -1}
-		R_im_15 {Type IO LastRead 0 FirstWrite 15}
-		R_im_14 {Type IO LastRead 0 FirstWrite 15}
-		R_im_13 {Type IO LastRead 0 FirstWrite 15}
-		R_im_12 {Type IO LastRead 0 FirstWrite 15}
-		R_im_11 {Type IO LastRead 0 FirstWrite 15}
-		R_im_10 {Type IO LastRead 0 FirstWrite 15}
-		R_im_9 {Type IO LastRead 0 FirstWrite 15}
-		R_im_8 {Type IO LastRead 0 FirstWrite 15}
-		R_im_7 {Type IO LastRead 0 FirstWrite 15}
-		R_im_6 {Type IO LastRead 0 FirstWrite 15}
-		R_im_5 {Type IO LastRead 0 FirstWrite 15}
-		R_im_4 {Type IO LastRead 0 FirstWrite 15}
-		R_im_3 {Type IO LastRead 0 FirstWrite 15}
-		R_im_2 {Type IO LastRead 0 FirstWrite 15}
-		R_im_1 {Type IO LastRead 0 FirstWrite 15}
-		R_re_15 {Type IO LastRead 0 FirstWrite 15}
-		R_re_14 {Type IO LastRead 0 FirstWrite 15}
-		R_re_13 {Type IO LastRead 0 FirstWrite 15}
-		R_re_12 {Type IO LastRead 0 FirstWrite 15}
-		R_re_11 {Type IO LastRead 0 FirstWrite 15}
-		R_re_10 {Type IO LastRead 0 FirstWrite 15}
-		R_re_9 {Type IO LastRead 0 FirstWrite 15}
-		R_re_8 {Type IO LastRead 0 FirstWrite 15}
-		R_re_7 {Type IO LastRead 0 FirstWrite 15}
-		R_re_6 {Type IO LastRead 0 FirstWrite 15}
-		R_re_5 {Type IO LastRead 0 FirstWrite 15}
-		R_re_4 {Type IO LastRead 0 FirstWrite 15}
-		R_re_3 {Type IO LastRead 0 FirstWrite 15}
-		R_re_2 {Type IO LastRead 0 FirstWrite 15}
-		R_re_1 {Type IO LastRead 0 FirstWrite 15}
+		R_im_15 {Type IO LastRead 0 FirstWrite 7}
+		R_im_14 {Type IO LastRead 0 FirstWrite 7}
+		R_im_13 {Type IO LastRead 0 FirstWrite 7}
+		R_im_12 {Type IO LastRead 0 FirstWrite 7}
+		R_im_11 {Type IO LastRead 0 FirstWrite 7}
+		R_im_10 {Type IO LastRead 0 FirstWrite 7}
+		R_im_9 {Type IO LastRead 0 FirstWrite 7}
+		R_im_8 {Type IO LastRead 0 FirstWrite 7}
+		R_im_7 {Type IO LastRead 0 FirstWrite 7}
+		R_im_6 {Type IO LastRead 0 FirstWrite 7}
+		R_im_5 {Type IO LastRead 0 FirstWrite 7}
+		R_im_4 {Type IO LastRead 0 FirstWrite 7}
+		R_im_3 {Type IO LastRead 0 FirstWrite 7}
+		R_im_2 {Type IO LastRead 0 FirstWrite 7}
+		R_im_1 {Type IO LastRead 0 FirstWrite 7}
+		R_re_15 {Type IO LastRead 0 FirstWrite 7}
+		R_re_14 {Type IO LastRead 0 FirstWrite 7}
+		R_re_13 {Type IO LastRead 0 FirstWrite 7}
+		R_re_12 {Type IO LastRead 0 FirstWrite 7}
+		R_re_11 {Type IO LastRead 0 FirstWrite 7}
+		R_re_10 {Type IO LastRead 0 FirstWrite 7}
+		R_re_9 {Type IO LastRead 0 FirstWrite 7}
+		R_re_8 {Type IO LastRead 0 FirstWrite 7}
+		R_re_7 {Type IO LastRead 0 FirstWrite 7}
+		R_re_6 {Type IO LastRead 0 FirstWrite 7}
+		R_re_5 {Type IO LastRead 0 FirstWrite 7}
+		R_re_4 {Type IO LastRead 0 FirstWrite 7}
+		R_re_3 {Type IO LastRead 0 FirstWrite 7}
+		R_re_2 {Type IO LastRead 0 FirstWrite 7}
+		R_re_1 {Type IO LastRead 0 FirstWrite 7}
 		mux_case_0208465_i_reload {Type I LastRead 0 FirstWrite -1}
 		mux_case_1209470_i_reload {Type I LastRead 0 FirstWrite -1}
 		mux_case_2210477_i_reload {Type I LastRead 0 FirstWrite -1}
@@ -588,7 +588,7 @@ set ArgLastReadFirstWriteLatency {
 		R_im_14_load {Type I LastRead 0 FirstWrite -1}
 		R_im_15_load {Type I LastRead 0 FirstWrite -1}
 		conv1_i {Type I LastRead 0 FirstWrite -1}
-		matrixCovarianceStrm {Type O LastRead -1 FirstWrite 10}}}
+		matrixCovarianceStrm {Type O LastRead -1 FirstWrite 5}}}
 
 set hasDtUnsupportedChannel 0
 

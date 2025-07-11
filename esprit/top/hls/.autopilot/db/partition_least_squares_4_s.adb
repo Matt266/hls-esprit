@@ -37,7 +37,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName/>
             </Obj>
-            <bitwidth>32</bitwidth>
+            <bitwidth>2</bitwidth>
           </Value>
           <direction>0</direction>
           <if_type>0</if_type>
@@ -185,7 +185,7 @@
               <coreId>80</coreId>
               <rtlModuleName/>
             </Obj>
-            <bitwidth>32</bitwidth>
+            <bitwidth>2</bitwidth>
           </Value>
           <oprand_edges>
             <count>2</count>
@@ -674,7 +674,7 @@
             <Obj>
               <type>0</type>
               <id>17</id>
-              <name>empty_178</name>
+              <name>empty_175</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -761,7 +761,7 @@
           <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>1.01</m_delay>
+          <m_delay>0.00</m_delay>
           <m_topoIndex>11</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -770,7 +770,7 @@
             <Obj>
               <type>0</type>
               <id>19</id>
-              <name>empty_179</name>
+              <name>empty_176</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -1665,11 +1665,11 @@
             <item_version>0</item_version>
             <item>
               <first>FF</first>
-              <second>16</second>
+              <second>15</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>314</second>
+              <second>284</second>
             </item>
           </second>
         </item>

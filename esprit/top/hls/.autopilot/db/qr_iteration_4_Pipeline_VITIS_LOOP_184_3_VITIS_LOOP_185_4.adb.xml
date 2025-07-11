@@ -40,7 +40,7 @@ newFuncRoot:0 %indvar_flatten6 = alloca i32 1
 
 <Node id="4" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm_i, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+newFuncRoot:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm_i, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -55,7 +55,7 @@ newFuncRoot:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i
 
 <Node id="5" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:2 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+newFuncRoot:2 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -225,7 +225,7 @@ for.inc26.i:1 %speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoop
 
 <Node id="16" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc26.i:2 %specpipeline_ln186 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14
+for.inc26.i:2 %specpipeline_ln186 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_10
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln186"/></StgValue>
@@ -296,23 +296,23 @@ for.inc26.i:6 %br_ln185 = br void %for.inc23.i
 </dataflow>
 <dataflow id="37" from="matrixTinStrm_i" to="specinterface_ln0" fromId="32" toId="6">
 </dataflow>
-<dataflow id="39" from="empty_38" to="specinterface_ln0" fromId="38" toId="6">
+<dataflow id="39" from="empty_24" to="specinterface_ln0" fromId="38" toId="6">
 </dataflow>
 <dataflow id="41" from="StgValue_40" to="specinterface_ln0" fromId="40" toId="6">
 </dataflow>
 <dataflow id="42" from="StgValue_40" to="specinterface_ln0" fromId="40" toId="6">
 </dataflow>
-<dataflow id="44" from="empty_14" to="specinterface_ln0" fromId="43" toId="6">
+<dataflow id="44" from="empty_10" to="specinterface_ln0" fromId="43" toId="6">
 </dataflow>
 <dataflow id="45" from="StgValue_40" to="specinterface_ln0" fromId="40" toId="6">
 </dataflow>
 <dataflow id="46" from="StgValue_40" to="specinterface_ln0" fromId="40" toId="6">
 </dataflow>
-<dataflow id="47" from="empty_14" to="specinterface_ln0" fromId="43" toId="6">
+<dataflow id="47" from="empty_10" to="specinterface_ln0" fromId="43" toId="6">
 </dataflow>
-<dataflow id="48" from="empty_14" to="specinterface_ln0" fromId="43" toId="6">
+<dataflow id="48" from="empty_10" to="specinterface_ln0" fromId="43" toId="6">
 </dataflow>
-<dataflow id="49" from="empty_14" to="specinterface_ln0" fromId="43" toId="6">
+<dataflow id="49" from="empty_10" to="specinterface_ln0" fromId="43" toId="6">
 </dataflow>
 <dataflow id="50" from="StgValue_40" to="specinterface_ln0" fromId="40" toId="6">
 </dataflow>
@@ -322,9 +322,9 @@ for.inc26.i:6 %br_ln185 = br void %for.inc23.i
 </dataflow>
 <dataflow id="53" from="StgValue_40" to="specinterface_ln0" fromId="40" toId="6">
 </dataflow>
-<dataflow id="54" from="empty_14" to="specinterface_ln0" fromId="43" toId="6">
+<dataflow id="54" from="empty_10" to="specinterface_ln0" fromId="43" toId="6">
 </dataflow>
-<dataflow id="55" from="empty_14" to="specinterface_ln0" fromId="43" toId="6">
+<dataflow id="55" from="empty_10" to="specinterface_ln0" fromId="43" toId="6">
 </dataflow>
 <dataflow id="57" from="StgValue_56" to="specinterface_ln0" fromId="56" toId="6">
 </dataflow>
@@ -336,23 +336,23 @@ for.inc26.i:6 %br_ln185 = br void %for.inc23.i
 </dataflow>
 <dataflow id="61" from="matrixCovarianceStrm" to="specinterface_ln0" fromId="31" toId="7">
 </dataflow>
-<dataflow id="62" from="empty_38" to="specinterface_ln0" fromId="38" toId="7">
+<dataflow id="62" from="empty_24" to="specinterface_ln0" fromId="38" toId="7">
 </dataflow>
 <dataflow id="63" from="StgValue_40" to="specinterface_ln0" fromId="40" toId="7">
 </dataflow>
 <dataflow id="64" from="StgValue_40" to="specinterface_ln0" fromId="40" toId="7">
 </dataflow>
-<dataflow id="65" from="empty_14" to="specinterface_ln0" fromId="43" toId="7">
+<dataflow id="65" from="empty_10" to="specinterface_ln0" fromId="43" toId="7">
 </dataflow>
 <dataflow id="66" from="StgValue_40" to="specinterface_ln0" fromId="40" toId="7">
 </dataflow>
 <dataflow id="67" from="StgValue_40" to="specinterface_ln0" fromId="40" toId="7">
 </dataflow>
-<dataflow id="68" from="empty_14" to="specinterface_ln0" fromId="43" toId="7">
+<dataflow id="68" from="empty_10" to="specinterface_ln0" fromId="43" toId="7">
 </dataflow>
-<dataflow id="69" from="empty_14" to="specinterface_ln0" fromId="43" toId="7">
+<dataflow id="69" from="empty_10" to="specinterface_ln0" fromId="43" toId="7">
 </dataflow>
-<dataflow id="70" from="empty_14" to="specinterface_ln0" fromId="43" toId="7">
+<dataflow id="70" from="empty_10" to="specinterface_ln0" fromId="43" toId="7">
 </dataflow>
 <dataflow id="71" from="StgValue_40" to="specinterface_ln0" fromId="40" toId="7">
 </dataflow>
@@ -362,9 +362,9 @@ for.inc26.i:6 %br_ln185 = br void %for.inc23.i
 </dataflow>
 <dataflow id="74" from="StgValue_40" to="specinterface_ln0" fromId="40" toId="7">
 </dataflow>
-<dataflow id="75" from="empty_14" to="specinterface_ln0" fromId="43" toId="7">
+<dataflow id="75" from="empty_10" to="specinterface_ln0" fromId="43" toId="7">
 </dataflow>
-<dataflow id="76" from="empty_14" to="specinterface_ln0" fromId="43" toId="7">
+<dataflow id="76" from="empty_10" to="specinterface_ln0" fromId="43" toId="7">
 </dataflow>
 <dataflow id="77" from="StgValue_56" to="specinterface_ln0" fromId="56" toId="7">
 </dataflow>
@@ -414,7 +414,7 @@ for.inc26.i:6 %br_ln185 = br void %for.inc23.i
 </dataflow>
 <dataflow id="108" from="StgValue_40" to="specpipeline_ln186" fromId="40" toId="17">
 </dataflow>
-<dataflow id="109" from="empty_14" to="specpipeline_ln186" fromId="43" toId="17">
+<dataflow id="109" from="empty_10" to="specpipeline_ln186" fromId="43" toId="17">
 </dataflow>
 <dataflow id="111" from="_ssdm_op_Read.ap_fifo.volatile.i64P0A" to="matrixCovarianceStrm_read" fromId="110" toId="18">
 </dataflow>

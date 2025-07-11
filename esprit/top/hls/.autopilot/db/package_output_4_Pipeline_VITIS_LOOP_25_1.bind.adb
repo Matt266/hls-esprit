@@ -318,7 +318,7 @@
 					<Obj>
 						<type>0</type>
 						<id>9</id>
-						<name>i_14</name>
+						<name>i_9</name>
 						<fileName>top.cpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>28</lineNumber>
@@ -2279,7 +2279,7 @@
 			</second>
 		</item>
 		<item>
-			<first>i_14_load_fu_83</first>
+			<first>i_9_load_fu_83</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>

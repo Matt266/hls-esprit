@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'backSubstitute_3_x_complex_x_complex_backSubstituteTraits_s'" level="0">
-<item name = "Date">Fri Jul 11 19:01:28 2025
+<item name = "Date">Fri Jul 11 20:46:32 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">10.00 ns, 7.057 ns, 2.70 ns</column>
+<column name="ap_clk">20.00 ns, 13.754 ns, 5.40 ns</column>
 </table>
 </item>
 </section>
@@ -24,16 +24,16 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">71, 233, 0.710 us, 2.330 us, 71, 233, no</column>
+<column name="">66, 165, 1.320 us, 3.300 us, 66, 165, no</column>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="grp_backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2_fu_40">backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2, 11, 11, 0.110 us, 0.110 us, 10, 10, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50">backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s, 44, 206, 0.440 us, 2.060 us, 44, 206, no</column>
-<column name="grp_backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4_fu_58">backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4, 11, 11, 0.110 us, 0.110 us, 10, 10, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2_fu_40">backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2, 11, 11, 0.220 us, 0.220 us, 10, 10, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50">backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s, 39, 138, 0.780 us, 2.760 us, 39, 138, no</column>
+<column name="grp_backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4_fu_58">backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4, 11, 11, 0.220 us, 0.220 us, 10, 10, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">

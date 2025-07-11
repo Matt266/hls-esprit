@@ -49,7 +49,7 @@ output   vectorXStrm_read;
 output  [31:0] vectorDoAsStrm_din;
 input   vectorDoAsStrm_full_n;
 output   vectorDoAsStrm_write;
-output  [31:0] numberSources;
+output  [1:0] numberSources;
 input   ap_clk;
 input   ap_rst;
 input   p_read_ap_vld;
@@ -113,8 +113,8 @@ wire    mdl_4_U0_ap_idle;
 wire    mdl_4_U0_ap_ready;
 wire    mdl_4_U0_args_num_snapshots_read;
 wire    mdl_4_U0_vectorCovarianceEigvalsStrm_read;
-wire   [31:0] mdl_4_U0_ap_return_0;
-wire   [31:0] mdl_4_U0_ap_return_1;
+wire   [1:0] mdl_4_U0_ap_return_0;
+wire   [1:0] mdl_4_U0_ap_return_1;
 wire    ap_channel_done_number_sources_c1_channel;
 wire    number_sources_c1_channel_full_n;
 reg    ap_sync_reg_channel_write_number_sources_c1_channel;
@@ -189,7 +189,7 @@ wire    output_number_sources_U0_ap_done;
 wire    output_number_sources_U0_ap_continue;
 wire    output_number_sources_U0_ap_idle;
 wire    output_number_sources_U0_ap_ready;
-wire   [31:0] output_number_sources_U0_numberSourcesOut;
+wire   [1:0] output_number_sources_U0_numberSourcesOut;
 wire    args_Delta_c_full_n;
 wire   [31:0] args_Delta_c_dout;
 wire   [4:0] args_Delta_c_num_data_valid;
@@ -235,11 +235,11 @@ wire   [63:0] matrixCovarianceEigvecsStrm_dout;
 wire   [4:0] matrixCovarianceEigvecsStrm_num_data_valid;
 wire   [4:0] matrixCovarianceEigvecsStrm_fifo_cap;
 wire    matrixCovarianceEigvecsStrm_empty_n;
-wire   [31:0] number_sources_c_channel_dout;
+wire   [1:0] number_sources_c_channel_dout;
 wire   [2:0] number_sources_c_channel_num_data_valid;
 wire   [2:0] number_sources_c_channel_fifo_cap;
 wire    number_sources_c_channel_empty_n;
-wire   [31:0] number_sources_c1_channel_dout;
+wire   [1:0] number_sources_c1_channel_dout;
 wire   [2:0] number_sources_c1_channel_num_data_valid;
 wire   [2:0] number_sources_c1_channel_fifo_cap;
 wire    number_sources_c1_channel_empty_n;
@@ -739,7 +739,7 @@ top_fifo_w64_d16_S_x1 matrixCovarianceEigvecsStrm_U(
     .if_read(partition_least_squares_4_U0_matrixCovarianceEigvecsStrm_read)
 );
 
-top_fifo_w32_d2_S_x number_sources_c_channel_U(
+top_fifo_w2_d2_S number_sources_c_channel_U(
     .clk(ap_clk),
     .reset(ap_rst),
     .if_read_ce(1'b1),
@@ -754,7 +754,7 @@ top_fifo_w32_d2_S_x number_sources_c_channel_U(
     .if_read(output_number_sources_U0_ap_ready)
 );
 
-top_fifo_w32_d2_S_x number_sources_c1_channel_U(
+top_fifo_w2_d2_S number_sources_c1_channel_U(
     .clk(ap_clk),
     .reset(ap_rst),
     .if_read_ce(1'b1),

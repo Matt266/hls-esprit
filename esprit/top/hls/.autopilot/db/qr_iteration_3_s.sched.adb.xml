@@ -153,10 +153,10 @@ entry:14 %store_ln84 = store i32 0, i32 %i
 
 <Node id="19" bw="32" op_0_bw="32" op_1_bw="0">
 <![CDATA[
-entry:11 %empty_171 = wait i32 @_ssdm_op_Wait
+entry:11 %empty_168 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_171"/></StgValue>
+<StgValue><ssdm name="empty_168"/></StgValue>
 </operation>
 
 <operation id="16" st_id="2" stage="2" lat="2">
@@ -219,7 +219,7 @@ entry:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %ar
 
 <Node id="13" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:5 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTempPhiStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+entry:5 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTempPhiStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -234,7 +234,7 @@ entry:5 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %ma
 
 <Node id="14" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPsiStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+entry:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPsiStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -264,7 +264,7 @@ entry:7 %empty = specchannel i32 @_ssdm_op_SpecChannel, void @matrixTinStrm_str,
 
 <Node id="16" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:8 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm_i, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+entry:8 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm_i, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -279,10 +279,10 @@ entry:8 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %ma
 
 <Node id="17" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="32" op_6_bw="32" op_7_bw="64" op_8_bw="64">
 <![CDATA[
-entry:9 %empty_170 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixToutStrm_str, i32 1, void @p_str, void @p_str, i32 9, i32 9, i64 %matrixToutStrm_i, i64 %matrixToutStrm_i
+entry:9 %empty_167 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixToutStrm_str, i32 1, void @p_str, void @p_str, i32 9, i32 9, i64 %matrixToutStrm_i, i64 %matrixToutStrm_i
 
 ]]></Node>
-<StgValue><ssdm name="empty_170"/></StgValue>
+<StgValue><ssdm name="empty_167"/></StgValue>
 </operation>
 
 <operation id="24" st_id="4" stage="1" lat="1">
@@ -294,7 +294,7 @@ entry:9 %empty_170 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixToutStrm
 
 <Node id="18" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:10 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixToutStrm_i, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+entry:10 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixToutStrm_i, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -309,10 +309,10 @@ entry:10 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %m
 
 <Node id="21" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-entry:13 %empty_172 = wait i32 @_ssdm_op_Wait
+entry:13 %empty_169 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_172"/></StgValue>
+<StgValue><ssdm name="empty_169"/></StgValue>
 </operation>
 
 <operation id="26" st_id="4" stage="1" lat="1">
@@ -342,10 +342,10 @@ entry:15 %br_ln84 = br void %VITIS_LOOP_87_3.i
 
 <Node id="25" bw="32" op_0_bw="32" op_1_bw="0">
 <![CDATA[
-VITIS_LOOP_87_3.i:0 %i_12 = load i32 %i
+VITIS_LOOP_87_3.i:0 %i_7 = load i32 %i
 
 ]]></Node>
-<StgValue><ssdm name="i_12"/></StgValue>
+<StgValue><ssdm name="i_7"/></StgValue>
 </operation>
 
 <operation id="28" st_id="5" stage="1" lat="1">
@@ -357,7 +357,7 @@ VITIS_LOOP_87_3.i:0 %i_12 = load i32 %i
 
 <Node id="26" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-VITIS_LOOP_87_3.i:1 %icmp_ln84 = icmp_eq  i32 %i_12, i32 %iters
+VITIS_LOOP_87_3.i:1 %icmp_ln84 = icmp_eq  i32 %i_7, i32 %iters
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln84"/></StgValue>
@@ -372,10 +372,10 @@ VITIS_LOOP_87_3.i:1 %icmp_ln84 = icmp_eq  i32 %i_12, i32 %iters
 
 <Node id="27" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-VITIS_LOOP_87_3.i:2 %i_13 = add i32 %i_12, i32 1
+VITIS_LOOP_87_3.i:2 %i_8 = add i32 %i_7, i32 1
 
 ]]></Node>
-<StgValue><ssdm name="i_13"/></StgValue>
+<StgValue><ssdm name="i_8"/></StgValue>
 </operation>
 
 <operation id="30" st_id="5" stage="1" lat="1">
@@ -419,7 +419,7 @@ VITIS_LOOP_87_3.split.i:1 %call_ln85 = call void @qr_single_iteration<3>, i64 %m
 
 <Node id="34" bw="0" op_0_bw="32" op_1_bw="32" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-VITIS_LOOP_87_3.split.i:4 %store_ln84 = store i32 %i_13, i32 %i
+VITIS_LOOP_87_3.split.i:4 %store_ln84 = store i32 %i_8, i32 %i
 
 ]]></Node>
 <StgValue><ssdm name="store_ln84"/></StgValue>
@@ -435,10 +435,10 @@ VITIS_LOOP_87_3.split.i:4 %store_ln84 = store i32 %i_13, i32 %i
 
 <Node id="37" bw="32" op_0_bw="32" op_1_bw="0">
 <![CDATA[
-for.body41.i.preheader:0 %empty_173 = wait i32 @_ssdm_op_Wait
+for.body41.i.preheader:0 %empty_170 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_173"/></StgValue>
+<StgValue><ssdm name="empty_170"/></StgValue>
 </operation>
 
 <operation id="34" st_id="5" stage="2" lat="2">
@@ -487,10 +487,10 @@ VITIS_LOOP_87_3.split.i:1 %call_ln85 = call void @qr_single_iteration<3>, i64 %m
 
 <Node id="32" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-VITIS_LOOP_87_3.split.i:2 %empty_174 = wait i32 @_ssdm_op_Wait
+VITIS_LOOP_87_3.split.i:2 %empty_171 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_174"/></StgValue>
+<StgValue><ssdm name="empty_171"/></StgValue>
 </operation>
 
 <operation id="37" st_id="7" stage="2" lat="2">
@@ -520,7 +520,7 @@ VITIS_LOOP_87_3.split.i:3 %call_ln0 = call void @qr_iteration<3>_Pipeline_VITIS_
 
 <Node id="30" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-VITIS_LOOP_87_3.split.i:0 %specloopname_ln84 = specloopname void @_ssdm_op_SpecLoopName, void @empty_37
+VITIS_LOOP_87_3.split.i:0 %specloopname_ln84 = specloopname void @_ssdm_op_SpecLoopName, void @empty_33
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln84"/></StgValue>

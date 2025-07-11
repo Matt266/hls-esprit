@@ -18,121 +18,121 @@ Args:
 --- !Passed
 Pass:            inline
 Name:            AlwaysInline
-DebugLoc:        { File: ./mdl.hpp, Line: 51, Column: 41 }
-Function:        _Z8mdl_costILi4ELi0EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 52, Column: 41 }
+Function:        _Z8mdl_costILi4ELi0EEfiPKf
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::logf(float)'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp', 
                        Line: 28, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float mdl_cost<4, 0>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Caller:          'float mdl_cost<4, 0>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            inline
 Name:            AlwaysInline
-DebugLoc:        { File: ./mdl.hpp, Line: 52, Column: 34 }
-Function:        _Z8mdl_costILi4ELi0EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 53, Column: 34 }
+Function:        _Z8mdl_costILi4ELi0EEfiPKf
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::logf(float)'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp', 
                        Line: 28, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float mdl_cost<4, 0>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Caller:          'float mdl_cost<4, 0>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            inline
 Name:            AlwaysInline
-DebugLoc:        { File: ./mdl.hpp, Line: 51, Column: 41 }
-Function:        _Z8mdl_costILi4ELi1EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 52, Column: 41 }
+Function:        _Z8mdl_costILi4ELi1EEfiPKf
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::logf(float)'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp', 
                        Line: 28, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float mdl_cost<4, 1>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Caller:          'float mdl_cost<4, 1>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            inline
 Name:            AlwaysInline
-DebugLoc:        { File: ./mdl.hpp, Line: 52, Column: 34 }
-Function:        _Z8mdl_costILi4ELi1EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 53, Column: 34 }
+Function:        _Z8mdl_costILi4ELi1EEfiPKf
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::logf(float)'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp', 
                        Line: 28, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float mdl_cost<4, 1>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Caller:          'float mdl_cost<4, 1>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            inline
 Name:            AlwaysInline
-DebugLoc:        { File: ./mdl.hpp, Line: 51, Column: 41 }
-Function:        _Z8mdl_costILi4ELi2EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 52, Column: 41 }
+Function:        _Z8mdl_costILi4ELi2EEfiPKf
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::logf(float)'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp', 
                        Line: 28, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float mdl_cost<4, 2>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Caller:          'float mdl_cost<4, 2>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            inline
 Name:            AlwaysInline
-DebugLoc:        { File: ./mdl.hpp, Line: 52, Column: 34 }
-Function:        _Z8mdl_costILi4ELi2EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 53, Column: 34 }
+Function:        _Z8mdl_costILi4ELi2EEfiPKf
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::logf(float)'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp', 
                        Line: 28, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float mdl_cost<4, 2>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Caller:          'float mdl_cost<4, 2>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            inline
 Name:            AlwaysInline
-DebugLoc:        { File: ./mdl.hpp, Line: 51, Column: 41 }
-Function:        _Z8mdl_costILi4ELi3EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 52, Column: 41 }
+Function:        _Z8mdl_costILi4ELi3EEfiPKf
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::logf(float)'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp', 
                        Line: 28, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float mdl_cost<4, 3>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Caller:          'float mdl_cost<4, 3>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            inline
 Name:            AlwaysInline
-DebugLoc:        { File: ./mdl.hpp, Line: 52, Column: 34 }
-Function:        _Z8mdl_costILi4ELi3EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 53, Column: 34 }
+Function:        _Z8mdl_costILi4ELi3EEfiPKf
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::logf(float)'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\logfloat.cpp', 
                        Line: 28, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float mdl_cost<4, 3>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Caller:          'float mdl_cost<4, 3>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
@@ -450,13 +450,29 @@ Args:
 --- !Passed
 Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
-DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
-Function:        _Z8mdl_costILi4ELi3EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 29, Column: 0 }
+Function:        _Z13minimum_indexILi4EEiPKf
 Args:            
   - String:          'Unrolling loop '''
-  - LoopName:        VITIS_LOOP_44_1
+  - LoopName:        VITIS_LOOP_31_1
   - String:          ''' ('
-  - LoopLoc:         './mdl.hpp:44:19'
+  - LoopLoc:         './mdl.hpp:31:22'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'minimum_index<4>'
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
+Function:        _Z8mdl_costILi4ELi3EEfiPKf
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_45_1
+  - String:          ''' ('
+  - LoopLoc:         './mdl.hpp:45:19'
   - String:          ') '
   - String:          'in function '''
   - String:          'mdl_cost<4, 3>'
@@ -466,13 +482,45 @@ Args:
 --- !Passed
 Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
-DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
-Function:        _Z8mdl_costILi4ELi2EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 19, Column: 0 }
+Function:        _Z14geometric_meanILi1EEfPKf
 Args:            
   - String:          'Unrolling loop '''
-  - LoopName:        VITIS_LOOP_44_1
+  - LoopName:        VITIS_LOOP_21_1
   - String:          ''' ('
-  - LoopLoc:         './mdl.hpp:44:19'
+  - LoopLoc:         './mdl.hpp:21:22'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'geometric_mean<1>'
+  - String:          ''' completely with a factor of '
+  - Factor:          '1'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: ./mdl.hpp, Line: 9, Column: 0 }
+Function:        _Z15arithmetic_meanILi1EEfPKf
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_11_1
+  - String:          ''' ('
+  - LoopLoc:         './mdl.hpp:11:22'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'arithmetic_mean<1>'
+  - String:          ''' completely with a factor of '
+  - Factor:          '1'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
+Function:        _Z8mdl_costILi4ELi2EEfiPKf
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_45_1
+  - String:          ''' ('
+  - LoopLoc:         './mdl.hpp:45:19'
   - String:          ') '
   - String:          'in function '''
   - String:          'mdl_cost<4, 2>'
@@ -482,13 +530,45 @@ Args:
 --- !Passed
 Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
-DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
-Function:        _Z8mdl_costILi4ELi1EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 19, Column: 0 }
+Function:        _Z14geometric_meanILi2EEfPKf
 Args:            
   - String:          'Unrolling loop '''
-  - LoopName:        VITIS_LOOP_44_1
+  - LoopName:        VITIS_LOOP_21_1
   - String:          ''' ('
-  - LoopLoc:         './mdl.hpp:44:19'
+  - LoopLoc:         './mdl.hpp:21:22'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'geometric_mean<2>'
+  - String:          ''' completely with a factor of '
+  - Factor:          '2'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: ./mdl.hpp, Line: 9, Column: 0 }
+Function:        _Z15arithmetic_meanILi2EEfPKf
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_11_1
+  - String:          ''' ('
+  - LoopLoc:         './mdl.hpp:11:22'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'arithmetic_mean<2>'
+  - String:          ''' completely with a factor of '
+  - Factor:          '2'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
+Function:        _Z8mdl_costILi4ELi1EEfiPKf
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_45_1
+  - String:          ''' ('
+  - LoopLoc:         './mdl.hpp:45:19'
   - String:          ') '
   - String:          'in function '''
   - String:          'mdl_cost<4, 1>'
@@ -498,16 +578,80 @@ Args:
 --- !Passed
 Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
-DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
-Function:        _Z8mdl_costILi4ELi0EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 19, Column: 0 }
+Function:        _Z14geometric_meanILi3EEfPKf
 Args:            
   - String:          'Unrolling loop '''
-  - LoopName:        VITIS_LOOP_44_1
+  - LoopName:        VITIS_LOOP_21_1
   - String:          ''' ('
-  - LoopLoc:         './mdl.hpp:44:19'
+  - LoopLoc:         './mdl.hpp:21:22'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'geometric_mean<3>'
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: ./mdl.hpp, Line: 9, Column: 0 }
+Function:        _Z15arithmetic_meanILi3EEfPKf
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_11_1
+  - String:          ''' ('
+  - LoopLoc:         './mdl.hpp:11:22'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'arithmetic_mean<3>'
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
+Function:        _Z8mdl_costILi4ELi0EEfiPKf
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_45_1
+  - String:          ''' ('
+  - LoopLoc:         './mdl.hpp:45:19'
   - String:          ') '
   - String:          'in function '''
   - String:          'mdl_cost<4, 0>'
+  - String:          ''' completely with a factor of '
+  - Factor:          '4'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: ./mdl.hpp, Line: 19, Column: 0 }
+Function:        _Z14geometric_meanILi4EEfPKf
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_21_1
+  - String:          ''' ('
+  - LoopLoc:         './mdl.hpp:21:22'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'geometric_mean<4>'
+  - String:          ''' completely with a factor of '
+  - Factor:          '4'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: ./mdl.hpp, Line: 9, Column: 0 }
+Function:        _Z15arithmetic_meanILi4EEfPKf
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_11_1
+  - String:          ''' ('
+  - LoopLoc:         './mdl.hpp:11:22'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'arithmetic_mean<4>'
   - String:          ''' completely with a factor of '
   - Factor:          '4'
 ...
@@ -2107,256 +2251,256 @@ Args:
 Pass:            reflow-inliner
 Name:            Inline
 DebugLoc:        { File: ./mdl.hpp, Line: 19, Column: 0 }
-Function:        _Z14geometric_meanILi4EEfPf
+Function:        _Z14geometric_meanILi4EEfPKf
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::powf(float, float)'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp', 
                        Line: 10, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float geometric_mean<4>(float*)'
+  - Caller:          'float geometric_mean<4>(float const*)'
     DebugLoc:        { File: ./mdl.hpp, Line: 19, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
-Function:        _Z8mdl_costILi4ELi0EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
+Function:        _Z8mdl_costILi4ELi0EEfiPKf
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'float arithmetic_mean<4>(float*)'
+  - Callee:          'float arithmetic_mean<4>(float const*)'
     DebugLoc:        { File: ./mdl.hpp, Line: 9, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float mdl_cost<4, 0>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Caller:          'float mdl_cost<4, 0>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
-Function:        _Z8mdl_costILi4ELi0EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
+Function:        _Z8mdl_costILi4ELi0EEfiPKf
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'float geometric_mean<4>(float*)'
+  - Callee:          'float geometric_mean<4>(float const*)'
     DebugLoc:        { File: ./mdl.hpp, Line: 19, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float mdl_cost<4, 0>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Caller:          'float mdl_cost<4, 0>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
 DebugLoc:        { File: ./mdl.hpp, Line: 19, Column: 0 }
-Function:        _Z14geometric_meanILi3EEfPf
+Function:        _Z14geometric_meanILi3EEfPKf
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::powf(float, float)'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp', 
                        Line: 10, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float geometric_mean<3>(float*)'
+  - Caller:          'float geometric_mean<3>(float const*)'
     DebugLoc:        { File: ./mdl.hpp, Line: 19, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
-Function:        _Z8mdl_costILi4ELi1EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
+Function:        _Z8mdl_costILi4ELi1EEfiPKf
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'float arithmetic_mean<3>(float*)'
+  - Callee:          'float arithmetic_mean<3>(float const*)'
     DebugLoc:        { File: ./mdl.hpp, Line: 9, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float mdl_cost<4, 1>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Caller:          'float mdl_cost<4, 1>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
-Function:        _Z8mdl_costILi4ELi1EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
+Function:        _Z8mdl_costILi4ELi1EEfiPKf
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'float geometric_mean<3>(float*)'
+  - Callee:          'float geometric_mean<3>(float const*)'
     DebugLoc:        { File: ./mdl.hpp, Line: 19, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float mdl_cost<4, 1>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Caller:          'float mdl_cost<4, 1>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
 DebugLoc:        { File: ./mdl.hpp, Line: 19, Column: 0 }
-Function:        _Z14geometric_meanILi2EEfPf
+Function:        _Z14geometric_meanILi2EEfPKf
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::powf(float, float)'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp', 
                        Line: 10, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float geometric_mean<2>(float*)'
+  - Caller:          'float geometric_mean<2>(float const*)'
     DebugLoc:        { File: ./mdl.hpp, Line: 19, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
-Function:        _Z8mdl_costILi4ELi2EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
+Function:        _Z8mdl_costILi4ELi2EEfiPKf
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'float arithmetic_mean<2>(float*)'
+  - Callee:          'float arithmetic_mean<2>(float const*)'
     DebugLoc:        { File: ./mdl.hpp, Line: 9, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float mdl_cost<4, 2>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Caller:          'float mdl_cost<4, 2>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
-Function:        _Z8mdl_costILi4ELi2EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
+Function:        _Z8mdl_costILi4ELi2EEfiPKf
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'float geometric_mean<2>(float*)'
+  - Callee:          'float geometric_mean<2>(float const*)'
     DebugLoc:        { File: ./mdl.hpp, Line: 19, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float mdl_cost<4, 2>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Caller:          'float mdl_cost<4, 2>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
 DebugLoc:        { File: ./mdl.hpp, Line: 19, Column: 0 }
-Function:        _Z14geometric_meanILi1EEfPf
+Function:        _Z14geometric_meanILi1EEfPKf
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::powf(float, float)'
     DebugLoc:        { File: 'C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\powfloat.cpp', 
                        Line: 10, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float geometric_mean<1>(float*)'
+  - Caller:          'float geometric_mean<1>(float const*)'
     DebugLoc:        { File: ./mdl.hpp, Line: 19, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
-Function:        _Z8mdl_costILi4ELi3EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
+Function:        _Z8mdl_costILi4ELi3EEfiPKf
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'float arithmetic_mean<1>(float*)'
+  - Callee:          'float arithmetic_mean<1>(float const*)'
     DebugLoc:        { File: ./mdl.hpp, Line: 9, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float mdl_cost<4, 3>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Caller:          'float mdl_cost<4, 3>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
-Function:        _Z8mdl_costILi4ELi3EEfiPf
+DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
+Function:        _Z8mdl_costILi4ELi3EEfiPKf
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'float geometric_mean<1>(float*)'
+  - Callee:          'float geometric_mean<1>(float const*)'
     DebugLoc:        { File: ./mdl.hpp, Line: 19, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'float mdl_cost<4, 3>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Caller:          'float mdl_cost<4, 3>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: ./mdl.hpp, Line: 71, Column: 0 }
-Function:        _Z22unrolled_mdl_cost_implILi4EJLi0ELi1ELi2ELi3EEEvPfiS0_11index_rangeIJXspT0_EEE
+DebugLoc:        { File: ./mdl.hpp, Line: 72, Column: 0 }
+Function:        _Z22unrolled_mdl_cost_implILi4EJLi0ELi1ELi2ELi3EEEvPfiPKf11index_rangeIJXspT0_EEE
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'float mdl_cost<4, 0>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Callee:          'float mdl_cost<4, 0>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'void unrolled_mdl_cost_impl<4, 0, 1, 2, 3>(float*, int, float*, index_range<0, 1, 2, 3>)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 71, Column: 0 }
+  - Caller:          'void unrolled_mdl_cost_impl<4, 0, 1, 2, 3>(float*, int, float const*, index_range<0, 1, 2, 3>)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 72, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: ./mdl.hpp, Line: 71, Column: 0 }
-Function:        _Z22unrolled_mdl_cost_implILi4EJLi0ELi1ELi2ELi3EEEvPfiS0_11index_rangeIJXspT0_EEE
+DebugLoc:        { File: ./mdl.hpp, Line: 72, Column: 0 }
+Function:        _Z22unrolled_mdl_cost_implILi4EJLi0ELi1ELi2ELi3EEEvPfiPKf11index_rangeIJXspT0_EEE
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'float mdl_cost<4, 1>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Callee:          'float mdl_cost<4, 1>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'void unrolled_mdl_cost_impl<4, 0, 1, 2, 3>(float*, int, float*, index_range<0, 1, 2, 3>)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 71, Column: 0 }
+  - Caller:          'void unrolled_mdl_cost_impl<4, 0, 1, 2, 3>(float*, int, float const*, index_range<0, 1, 2, 3>)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 72, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: ./mdl.hpp, Line: 71, Column: 0 }
-Function:        _Z22unrolled_mdl_cost_implILi4EJLi0ELi1ELi2ELi3EEEvPfiS0_11index_rangeIJXspT0_EEE
+DebugLoc:        { File: ./mdl.hpp, Line: 72, Column: 0 }
+Function:        _Z22unrolled_mdl_cost_implILi4EJLi0ELi1ELi2ELi3EEEvPfiPKf11index_rangeIJXspT0_EEE
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'float mdl_cost<4, 2>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Callee:          'float mdl_cost<4, 2>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'void unrolled_mdl_cost_impl<4, 0, 1, 2, 3>(float*, int, float*, index_range<0, 1, 2, 3>)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 71, Column: 0 }
+  - Caller:          'void unrolled_mdl_cost_impl<4, 0, 1, 2, 3>(float*, int, float const*, index_range<0, 1, 2, 3>)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 72, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: ./mdl.hpp, Line: 71, Column: 0 }
-Function:        _Z22unrolled_mdl_cost_implILi4EJLi0ELi1ELi2ELi3EEEvPfiS0_11index_rangeIJXspT0_EEE
+DebugLoc:        { File: ./mdl.hpp, Line: 72, Column: 0 }
+Function:        _Z22unrolled_mdl_cost_implILi4EJLi0ELi1ELi2ELi3EEEvPfiPKf11index_rangeIJXspT0_EEE
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'float mdl_cost<4, 3>(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 40, Column: 0 }
+  - Callee:          'float mdl_cost<4, 3>(int, float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'void unrolled_mdl_cost_impl<4, 0, 1, 2, 3>(float*, int, float*, index_range<0, 1, 2, 3>)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 71, Column: 0 }
+  - Caller:          'void unrolled_mdl_cost_impl<4, 0, 1, 2, 3>(float*, int, float const*, index_range<0, 1, 2, 3>)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 72, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: ./mdl.hpp, Line: 81, Column: 0 }
+DebugLoc:        { File: ./mdl.hpp, Line: 82, Column: 0 }
 Function:        _Z3mdlILi4EEviRN3hls6streamINS0_9x_complexIfEELi0EEERif
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'void unrolled_mdl_cost<4>(int, float*, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 76, Column: 0 }
+  - Callee:          'void unrolled_mdl_cost<4>(int, float const*, float*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 77, Column: 0 }
   - String:          ''' into '''
   - Caller:          'void mdl<4>(int, hls::stream<hls::x_complex<float>, 0>&, int&, float)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 81, Column: 0 }
+    DebugLoc:        { File: ./mdl.hpp, Line: 82, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: ./mdl.hpp, Line: 81, Column: 0 }
+DebugLoc:        { File: ./mdl.hpp, Line: 82, Column: 0 }
 Function:        _Z3mdlILi4EEviRN3hls6streamINS0_9x_complexIfEELi0EEERif
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'minimum_index(int, float*)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 28, Column: 0 }
+  - Callee:          'int minimum_index<4>(float const*)'
+    DebugLoc:        { File: ./mdl.hpp, Line: 29, Column: 0 }
   - String:          ''' into '''
   - Caller:          'void mdl<4>(int, hls::stream<hls::x_complex<float>, 0>&, int&, float)'
-    DebugLoc:        { File: ./mdl.hpp, Line: 81, Column: 0 }
+    DebugLoc:        { File: ./mdl.hpp, Line: 82, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
@@ -3778,61 +3922,7 @@ Args:
 --- !Passed
 Pass:            reflow-array-partition
 Name:            ArrayXform
-DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 11 }
-Function:        _Z22unrolled_mdl_cost_implILi4EJLi0ELi1ELi2ELi3EEEvPfiS0_11index_rangeIJXspT0_EEE
-Args:            
-  - String:          'Applying '
-  - String:          array_partition
-  - String:          ' to '''
-  - UOName:          noise_eigvals.i33
-  - String:          ''':'
-  - String:          ' '
-  - Mode:            Complete
-  - String:          ' partitioning'
-  - String:          ' on dimension '
-  - Dim:             '1'
-  - String:          .
-...
---- !Passed
-Pass:            reflow-array-partition
-Name:            ArrayXform
-DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 11 }
-Function:        _Z22unrolled_mdl_cost_implILi4EJLi0ELi1ELi2ELi3EEEvPfiS0_11index_rangeIJXspT0_EEE
-Args:            
-  - String:          'Applying '
-  - String:          array_partition
-  - String:          ' to '''
-  - UOName:          noise_eigvals.i1
-  - String:          ''':'
-  - String:          ' '
-  - Mode:            Complete
-  - String:          ' partitioning'
-  - String:          ' on dimension '
-  - Dim:             '1'
-  - String:          .
-...
---- !Passed
-Pass:            reflow-array-partition
-Name:            ArrayXform
-DebugLoc:        { File: ./mdl.hpp, Line: 41, Column: 11 }
-Function:        _Z22unrolled_mdl_cost_implILi4EJLi0ELi1ELi2ELi3EEEvPfiS0_11index_rangeIJXspT0_EEE
-Args:            
-  - String:          'Applying '
-  - String:          array_partition
-  - String:          ' to '''
-  - UOName:          noise_eigvals.i
-  - String:          ''':'
-  - String:          ' '
-  - Mode:            Complete
-  - String:          ' partitioning'
-  - String:          ' on dimension '
-  - Dim:             '1'
-  - String:          .
-...
---- !Passed
-Pass:            reflow-array-partition
-Name:            ArrayXform
-DebugLoc:        { File: ./mdl.hpp, Line: 82, Column: 11 }
+DebugLoc:        { File: ./mdl.hpp, Line: 83, Column: 11 }
 Function:        _Z3mdlILi4EEviRN3hls6streamINS0_9x_complexIfEELi0EEERif
 Args:            
   - String:          'Applying '
@@ -3850,7 +3940,7 @@ Args:
 --- !Passed
 Pass:            reflow-array-partition
 Name:            ArrayXform
-DebugLoc:        { File: ./mdl.hpp, Line: 84, Column: 8 }
+DebugLoc:        { File: ./mdl.hpp, Line: 85, Column: 8 }
 Function:        _Z3mdlILi4EEviRN3hls6streamINS0_9x_complexIfEELi0EEERif
 Args:            
   - String:          'Applying '

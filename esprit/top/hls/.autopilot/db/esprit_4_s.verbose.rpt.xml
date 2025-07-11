@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'esprit_4_s'" level="0">
-<item name = "Date">Fri Jul 11 19:03:33 2025
+<item name = "Date">Fri Jul 11 20:48:40 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">10.00 ns, 7.232 ns, 2.70 ns</column>
+<column name="ap_clk">20.00 ns, 14.598 ns, 5.40 ns</column>
 </table>
 </item>
 </section>
@@ -34,14 +34,14 @@
 <column name="entry_proc_U0">entry_proc, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
 <column name="welford_covariance_4_U0">welford_covariance_4_s, ?, ?, ?, ?, ?, ?, no</column>
 <column name="qr_iteration_4_U0">qr_iteration_4_s, ?, ?, ?, ?, ?, ?, no</column>
-<column name="mdl_4_U0">mdl_4_s, 80, 80, 0.800 us, 0.800 us, 80, 80, no</column>
-<column name="partition_least_squares_4_U0">partition_least_squares_4_s, 46, 46, 0.460 us, 0.460 us, 46, 46, no</column>
+<column name="mdl_4_U0">mdl_4_s, 43, 43, 0.860 us, 0.860 us, 43, 43, no</column>
+<column name="partition_least_squares_4_U0">partition_least_squares_4_s, 46, 46, 0.920 us, 0.920 us, 46, 46, no</column>
 <column name="output_number_sources_U0">output_number_sources, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
-<column name="diagonal_loading_3_U0">diagonal_loading_3_s, 15, 15, 0.150 us, 0.150 us, 9, 9, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="least_squares_3_U0">least_squares_3_s, 254, 370, 2.540 us, 3.700 us, 255, 371, dataflow</column>
+<column name="diagonal_loading_3_U0">diagonal_loading_3_s, 12, 12, 0.240 us, 0.240 us, 9, 9, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="least_squares_3_U0">least_squares_3_s, 190, 274, 3.800 us, 5.480 us, 191, 275, dataflow</column>
 <column name="qr_iteration_3_U0">qr_iteration_3_s, ?, ?, ?, ?, ?, ?, no</column>
-<column name="clip_to_zero_3_U0">clip_to_zero_3_s, 5, 5, 50.000 ns, 50.000 ns, 3, 3, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="retrieve_doas_3_U0">retrieve_doas_3_s, 51, 293, 0.510 us, 2.930 us, 51, 293, no</column>
+<column name="clip_to_zero_3_U0">clip_to_zero_3_s, 5, 5, 0.100 us, 0.100 us, 3, 3, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="retrieve_doas_3_U0">retrieve_doas_3_s, 39, 261, 0.780 us, 5.220 us, 39, 261, no</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
@@ -60,29 +60,29 @@
 <column name="DSP">-, -, -, -, -</column>
 <column name="Expression">-, -, 0, 30, -</column>
 <column name="FIFO">-, -, 1683, 1129, -</column>
-<column name="Instance">37, 613, 118030, 98762, 0</column>
+<column name="Instance">37, 613, 90944, 94374, 0</column>
 <column name="Memory">-, -, -, -, -</column>
 <column name="Multiplexer">-, -, 0, 36, -</column>
 <column name="Register">-, -, 4, -, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
-<specialColumn name="Utilization (%)">1, 14, 14, 23, 0</specialColumn>
+<specialColumn name="Utilization (%)">1, 14, 10, 22, 0</specialColumn>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="clip_to_zero_3_U0">clip_to_zero_3_s, 0, 0, 74, 245, 0</column>
-<column name="diagonal_loading_3_U0">diagonal_loading_3_s, 0, 2, 570, 515, 0</column>
+<column name="clip_to_zero_3_U0">clip_to_zero_3_s, 0, 0, 70, 245, 0</column>
+<column name="diagonal_loading_3_U0">diagonal_loading_3_s, 0, 2, 322, 399, 0</column>
 <column name="entry_proc_U0">entry_proc, 0, 0, 3, 65, 0</column>
-<column name="least_squares_3_U0">least_squares_3_s, 0, 132, 32017, 18647, 0</column>
-<column name="mdl_4_U0">mdl_4_s, 21, 161, 13567, 21148, 0</column>
-<column name="output_number_sources_U0">output_number_sources, 0, 0, 34, 20, 0</column>
-<column name="partition_least_squares_4_U0">partition_least_squares_4_s, 0, 0, 309, 987, 0</column>
-<column name="qr_iteration_3_U0">qr_iteration_3_s, 0, 92, 25971, 13577, 0</column>
-<column name="qr_iteration_4_U0">qr_iteration_4_s, 0, 188, 35532, 22298, 0</column>
-<column name="retrieve_doas_3_U0">retrieve_doas_3_s, 16, 10, 3635, 16175, 0</column>
-<column name="welford_covariance_4_U0">welford_covariance_4_s, 0, 28, 6318, 5085, 0</column>
+<column name="least_squares_3_U0">least_squares_3_s, 0, 132, 24351, 17687, 0</column>
+<column name="mdl_4_U0">mdl_4_s, 21, 161, 9904, 19749, 0</column>
+<column name="output_number_sources_U0">output_number_sources, 0, 0, 4, 20, 0</column>
+<column name="partition_least_squares_4_U0">partition_least_squares_4_s, 0, 0, 308, 957, 0</column>
+<column name="qr_iteration_3_U0">qr_iteration_3_s, 0, 92, 19493, 12969, 0</column>
+<column name="qr_iteration_4_U0">qr_iteration_4_s, 0, 188, 27622, 21394, 0</column>
+<column name="retrieve_doas_3_U0">retrieve_doas_3_s, 16, 10, 3121, 15970, 0</column>
+<column name="welford_covariance_4_U0">welford_covariance_4_s, 0, 28, 5746, 4919, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -109,8 +109,8 @@
 <column name="matrixPsiStrm_U">0, 99, 0, -, 9, 64, 576</column>
 <column name="matrixTempLeastSquaresAStrm_U">0, 99, 0, -, 9, 64, 576</column>
 <column name="matrixTempPhiStrm_U">0, 99, 0, -, 9, 64, 576</column>
-<column name="number_sources_c1_channel_U">0, 99, 0, -, 2, 32, 64</column>
-<column name="number_sources_c_channel_U">0, 99, 0, -, 2, 32, 64</column>
+<column name="number_sources_c1_channel_U">0, 99, 0, -, 2, 2, 4</column>
+<column name="number_sources_c_channel_U">0, 99, 0, -, 2, 2, 4</column>
 <column name="vectorCovarianceEigvalsStrm_U">0, 99, 0, -, 4, 64, 256</column>
 </table>
 </item>
@@ -174,7 +174,7 @@
 <column name="vectorDoAsStrm_din">out, 32, ap_fifo, vectorDoAsStrm, pointer</column>
 <column name="vectorDoAsStrm_full_n">in, 1, ap_fifo, vectorDoAsStrm, pointer</column>
 <column name="vectorDoAsStrm_write">out, 1, ap_fifo, vectorDoAsStrm, pointer</column>
-<column name="numberSources">out, 32, ap_none, numberSources, pointer</column>
+<column name="numberSources">out, 2, ap_none, numberSources, pointer</column>
 <column name="numberSources_ap_vld">out, 1, ap_none, numberSources, pointer</column>
 <column name="ap_clk">in, 1, ap_ctrl_hs, esprit&lt;4&gt;, return value</column>
 <column name="ap_rst">in, 1, ap_ctrl_hs, esprit&lt;4&gt;, return value</column>

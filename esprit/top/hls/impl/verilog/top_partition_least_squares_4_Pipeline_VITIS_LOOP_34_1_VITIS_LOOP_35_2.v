@@ -80,7 +80,7 @@ reg    matrixEigvecs_re_we0_local;
 wire   [31:0] empty_fu_209_p1;
 reg    matrixEigvecs_re_ce0_local;
 reg    matrixEigvecs_im_we0_local;
-wire   [31:0] empty_177_fu_214_p1;
+wire   [31:0] empty_174_fu_214_p1;
 reg    matrixEigvecs_im_ce0_local;
 wire   [0:0] icmp_ln35_fu_145_p2;
 wire   [2:0] add_ln34_fu_139_p2;
@@ -329,7 +329,7 @@ assign ap_loop_exit_ready = ap_condition_exit_pp0_iter0_stage0;
 
 assign ap_ready = ap_ready_sig;
 
-assign empty_177_fu_214_p1 = trunc_ln37_1_fu_199_p4;
+assign empty_174_fu_214_p1 = trunc_ln37_1_fu_199_p4;
 
 assign empty_fu_209_p1 = trunc_ln37_2_fu_195_p1;
 
@@ -343,7 +343,7 @@ assign matrixEigvecs_im_address0 = zext_ln37_1_fu_189_p1;
 
 assign matrixEigvecs_im_ce0 = matrixEigvecs_im_ce0_local;
 
-assign matrixEigvecs_im_d0 = empty_177_fu_214_p1;
+assign matrixEigvecs_im_d0 = empty_174_fu_214_p1;
 
 assign matrixEigvecs_im_we0 = matrixEigvecs_im_we0_local;
 

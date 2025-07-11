@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'backSubstitute_3_x_complex_x_complex_backSubstituteTraits_s'
 ================================================================
-* Date:           Fri Jul 11 19:01:27 2025
+* Date:           Fri Jul 11 20:46:32 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -17,11 +17,11 @@
 ================================================================
 + Timing: 
     * Summary: 
-    +--------+----------+----------+------------+
-    |  Clock |  Target  | Estimated| Uncertainty|
-    +--------+----------+----------+------------+
-    |ap_clk  |  10.00 ns|  7.057 ns|     2.70 ns|
-    +--------+----------+----------+------------+
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  20.00 ns|  13.754 ns|     5.40 ns|
+    +--------+----------+-----------+------------+
 
 + Latency: 
     * Summary: 
@@ -29,7 +29,7 @@
     |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
     |   min   |   max   |    min   |    max   | min | max |   Type  |
     +---------+---------+----------+----------+-----+-----+---------+
-    |       71|      233|  0.710 us|  2.330 us|   71|  233|       no|
+    |       66|      165|  1.320 us|  3.300 us|   66|  165|       no|
     +---------+---------+----------+----------+-----+-----+---------+
 
     + Detail: 
@@ -91,19 +91,19 @@ State 2 <SV = 1> <Delay = 1.65>
 ST_2 : Operation 13 [1/2] (1.65ns)   --->   "%call_ln0 = call void @backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2, i32 %A_re, i32 %A_im, i64 %matrixRStrm"   --->   Operation 13 'call' 'call_ln0' <Predicate = true> <Delay = 1.65> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 3 <SV = 2> <Delay = 0.00>
-ST_3 : Operation 14 [1/1] (0.00ns)   --->   "%empty_235 = wait i32 @_ssdm_op_Wait"   --->   Operation 14 'wait' 'empty_235' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 14 [1/1] (0.00ns)   --->   "%empty_232 = wait i32 @_ssdm_op_Wait"   --->   Operation 14 'wait' 'empty_232' <Predicate = true> <Delay = 0.00>
 ST_3 : Operation 15 [2/2] (0.00ns)   --->   "%call_ln353 = call void @backSubstituteAlt<3,backSubstituteTraits,x_complex<float>,x_complex<float>>, i32 %A_re, i32 %A_im, i32 %B_re, i32 %B_im" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:353->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:388]   --->   Operation 15 'call' 'call_ln353' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 4 <SV = 3> <Delay = 0.54>
 ST_4 : Operation 16 [1/2] (0.54ns)   --->   "%call_ln353 = call void @backSubstituteAlt<3,backSubstituteTraits,x_complex<float>,x_complex<float>>, i32 %A_re, i32 %A_im, i32 %B_re, i32 %B_im" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:353->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:388]   --->   Operation 16 'call' 'call_ln353' <Predicate = true> <Delay = 0.54> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 5 <SV = 4> <Delay = 0.00>
-ST_5 : Operation 17 [1/1] (0.00ns)   --->   "%empty_236 = wait i32 @_ssdm_op_Wait"   --->   Operation 17 'wait' 'empty_236' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 17 [1/1] (0.00ns)   --->   "%empty_233 = wait i32 @_ssdm_op_Wait"   --->   Operation 17 'wait' 'empty_233' <Predicate = true> <Delay = 0.00>
 ST_5 : Operation 18 [2/2] (0.00ns)   --->   "%call_ln0 = call void @backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4, i32 %B_re, i32 %B_im, i64 %matrixInverseRStrm"   --->   Operation 18 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 6 <SV = 5> <Delay = 1.65>
-ST_6 : Operation 19 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseRStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 19 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 20 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 20 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 19 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseRStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 19 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 20 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 20 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 21 [1/2] (1.65ns)   --->   "%call_ln0 = call void @backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4, i32 %B_re, i32 %B_im, i64 %matrixInverseRStrm"   --->   Operation 21 'call' 'call_ln0' <Predicate = true> <Delay = 1.65> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 ST_6 : Operation 22 [1/1] (0.00ns)   --->   "%ret_ln396 = ret" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:396]   --->   Operation 22 'ret' 'ret_ln396' <Predicate = true> <Delay = 0.00>
 
@@ -111,7 +111,7 @@ ST_6 : Operation 22 [1/1] (0.00ns)   --->   "%ret_ln396 = ret" [C:/Users/matt/On
 ============================================================
 + Verbose Summary: Timing violations
 ============================================================
-Target clock period: 10.000ns, clock uncertainty: 2.700ns.
+Target clock period: 20.000ns, clock uncertainty: 5.400ns.
 
  <State 1>: 0.000ns
 The critical path consists of the following:

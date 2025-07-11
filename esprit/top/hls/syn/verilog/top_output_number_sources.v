@@ -27,19 +27,19 @@ output   ap_done;
 input   ap_continue;
 output   ap_idle;
 output   ap_ready;
-input  [31:0] numberSourceIn;
-output  [31:0] numberSourcesOut;
+input  [1:0] numberSourceIn;
+output  [1:0] numberSourcesOut;
 
 reg ap_done;
 reg ap_idle;
 reg ap_ready;
-reg[31:0] numberSourcesOut;
+reg[1:0] numberSourcesOut;
 
 reg    ap_done_reg;
 (* fsm_encoding = "none" *) reg   [0:0] ap_CS_fsm;
 wire    ap_CS_fsm_state1;
 reg    ap_block_state1;
-reg   [31:0] numberSourcesOut_preg;
+reg   [1:0] numberSourcesOut_preg;
 reg   [0:0] ap_NS_fsm;
 reg    ap_ST_fsm_state1_blk;
 wire    ap_ce_reg;
@@ -48,7 +48,7 @@ wire    ap_ce_reg;
 initial begin
 #0 ap_done_reg = 1'b0;
 #0 ap_CS_fsm = 1'd1;
-#0 numberSourcesOut_preg = 32'd0;
+#0 numberSourcesOut_preg = 2'd0;
 end
 
 always @ (posedge ap_clk) begin
@@ -73,7 +73,7 @@ end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        numberSourcesOut_preg <= 32'd0;
+        numberSourcesOut_preg <= 2'd0;
     end else begin
         if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
             numberSourcesOut_preg <= numberSourceIn;

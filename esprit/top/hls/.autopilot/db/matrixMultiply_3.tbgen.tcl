@@ -80,7 +80,7 @@ set RtlHierarchyInfo {[
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "67", "EstimateLatencyMax" : "67",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "59", "EstimateLatencyMax" : "59",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -174,7 +174,7 @@ set RtlHierarchyInfo {[
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "26", "EstimateLatencyMax" : "26",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "18", "EstimateLatencyMax" : "18",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -199,29 +199,29 @@ set RtlHierarchyInfo {[
 			{"Name" : "C_im", "Type" : "Memory", "Direction" : "O"}],
 		"Loop" : [
 			{"Name" : "a_row_loop_b_col_loop", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter16", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter16", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "20", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fsub_32ns_32ns_32_4_full_dsp_1_U1047", "Parent" : "19"},
-	{"ID" : "21", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U1048", "Parent" : "19"},
-	{"ID" : "22", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fsub_32ns_32ns_32_4_full_dsp_1_U1049", "Parent" : "19"},
-	{"ID" : "23", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U1050", "Parent" : "19"},
-	{"ID" : "24", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fsub_32ns_32ns_32_4_full_dsp_1_U1051", "Parent" : "19"},
-	{"ID" : "25", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U1052", "Parent" : "19"},
-	{"ID" : "26", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U1053", "Parent" : "19"},
-	{"ID" : "27", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U1054", "Parent" : "19"},
-	{"ID" : "28", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U1055", "Parent" : "19"},
-	{"ID" : "29", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U1056", "Parent" : "19"},
-	{"ID" : "30", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1057", "Parent" : "19"},
-	{"ID" : "31", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1058", "Parent" : "19"},
-	{"ID" : "32", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1059", "Parent" : "19"},
-	{"ID" : "33", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1060", "Parent" : "19"},
-	{"ID" : "34", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1061", "Parent" : "19"},
-	{"ID" : "35", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1062", "Parent" : "19"},
-	{"ID" : "36", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1063", "Parent" : "19"},
-	{"ID" : "37", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1064", "Parent" : "19"},
-	{"ID" : "38", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1065", "Parent" : "19"},
-	{"ID" : "39", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1066", "Parent" : "19"},
-	{"ID" : "40", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1067", "Parent" : "19"},
-	{"ID" : "41", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1068", "Parent" : "19"},
+				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter8", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter8", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+	{"ID" : "20", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fsub_32ns_32ns_32_2_full_dsp_1_U1004", "Parent" : "19"},
+	{"ID" : "21", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U1005", "Parent" : "19"},
+	{"ID" : "22", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fsub_32ns_32ns_32_2_full_dsp_1_U1006", "Parent" : "19"},
+	{"ID" : "23", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U1007", "Parent" : "19"},
+	{"ID" : "24", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fsub_32ns_32ns_32_2_full_dsp_1_U1008", "Parent" : "19"},
+	{"ID" : "25", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U1009", "Parent" : "19"},
+	{"ID" : "26", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U1010", "Parent" : "19"},
+	{"ID" : "27", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U1011", "Parent" : "19"},
+	{"ID" : "28", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U1012", "Parent" : "19"},
+	{"ID" : "29", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U1013", "Parent" : "19"},
+	{"ID" : "30", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1014", "Parent" : "19"},
+	{"ID" : "31", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1015", "Parent" : "19"},
+	{"ID" : "32", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1016", "Parent" : "19"},
+	{"ID" : "33", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1017", "Parent" : "19"},
+	{"ID" : "34", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1018", "Parent" : "19"},
+	{"ID" : "35", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1019", "Parent" : "19"},
+	{"ID" : "36", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1020", "Parent" : "19"},
+	{"ID" : "37", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1021", "Parent" : "19"},
+	{"ID" : "38", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1022", "Parent" : "19"},
+	{"ID" : "39", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1023", "Parent" : "19"},
+	{"ID" : "40", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1024", "Parent" : "19"},
+	{"ID" : "41", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1025", "Parent" : "19"},
 	{"ID" : "42", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiplyAddTree_1_fu_114.flow_control_loop_pipe_sequential_init_U", "Parent" : "19"},
 	{"ID" : "43", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_matrixMultiply_3_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_132", "Parent" : "0", "Child" : ["44"],
 		"CDFG" : "matrixMultiply_3_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6",
@@ -273,18 +273,18 @@ set ArgLastReadFirstWriteLatency {
 	matrixMultiplyAddTree_1 {
 		A_re_0 {Type I LastRead 0 FirstWrite -1}
 		A_re_1 {Type I LastRead 0 FirstWrite -1}
-		A_re_2 {Type I LastRead 4 FirstWrite -1}
+		A_re_2 {Type I LastRead 2 FirstWrite -1}
 		A_im_0 {Type I LastRead 0 FirstWrite -1}
 		A_im_1 {Type I LastRead 0 FirstWrite -1}
-		A_im_2 {Type I LastRead 4 FirstWrite -1}
+		A_im_2 {Type I LastRead 2 FirstWrite -1}
 		B_re_0 {Type I LastRead 0 FirstWrite -1}
 		B_re_1 {Type I LastRead 0 FirstWrite -1}
-		B_re_2 {Type I LastRead 4 FirstWrite -1}
+		B_re_2 {Type I LastRead 2 FirstWrite -1}
 		B_im_0 {Type I LastRead 0 FirstWrite -1}
 		B_im_1 {Type I LastRead 0 FirstWrite -1}
-		B_im_2 {Type I LastRead 4 FirstWrite -1}
-		C_re {Type O LastRead -1 FirstWrite 16}
-		C_im {Type O LastRead -1 FirstWrite 16}}
+		B_im_2 {Type I LastRead 2 FirstWrite -1}
+		C_re {Type O LastRead -1 FirstWrite 8}
+		C_im {Type O LastRead -1 FirstWrite 8}}
 	matrixMultiply_3_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6 {
 		C_re {Type I LastRead 0 FirstWrite -1}
 		C_im {Type I LastRead 0 FirstWrite -1}
@@ -293,8 +293,8 @@ set ArgLastReadFirstWriteLatency {
 set hasDtUnsupportedChannel 0
 
 set PerformanceInfo {[
-	{"Name" : "Latency", "Min" : "67", "Max" : "67"}
-	, {"Name" : "Interval", "Min" : "67", "Max" : "67"}
+	{"Name" : "Latency", "Min" : "59", "Max" : "59"}
+	, {"Name" : "Interval", "Min" : "59", "Max" : "59"}
 ]}
 
 set PipelineEnableSignalInfo {[

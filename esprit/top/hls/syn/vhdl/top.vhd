@@ -67,7 +67,7 @@ end;
 architecture behav of top is 
     attribute CORE_GENERATION_INFO : STRING;
     attribute CORE_GENERATION_INFO of behav : architecture is
-    "top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=10.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=7.232000,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=37,HLS_SYN_DSP=0,HLS_SYN_FF=122626,HLS_SYN_LUT=117865,HLS_VERSION=2024_1}";
+    "top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=20.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=14.598125,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=37,HLS_SYN_DSP=0,HLS_SYN_FF=94541,HLS_SYN_LUT=113378,HLS_VERSION=2024_1}";
     constant C_S_AXI_DATA_WIDTH : INTEGER := 32;
     constant ap_const_logic_1 : STD_LOGIC := '1';
     constant ap_const_logic_0 : STD_LOGIC := '0';
@@ -153,7 +153,7 @@ architecture behav of top is
     signal esprit_4_U0_vectorXStrm_read : STD_LOGIC;
     signal esprit_4_U0_vectorDoAsStrm_din : STD_LOGIC_VECTOR (31 downto 0);
     signal esprit_4_U0_vectorDoAsStrm_write : STD_LOGIC;
-    signal esprit_4_U0_numberSources : STD_LOGIC_VECTOR (31 downto 0);
+    signal esprit_4_U0_numberSources : STD_LOGIC_VECTOR (1 downto 0);
     signal esprit_4_U0_ap_start : STD_LOGIC;
     signal esprit_4_U0_ap_done : STD_LOGIC;
     signal esprit_4_U0_numberSources_ap_vld : STD_LOGIC;
@@ -214,7 +214,7 @@ architecture behav of top is
     signal vectorDoAsStrm_num_data_valid : STD_LOGIC_VECTOR (2 downto 0);
     signal vectorDoAsStrm_fifo_cap : STD_LOGIC_VECTOR (2 downto 0);
     signal vectorDoAsStrm_empty_n : STD_LOGIC;
-    signal numberSources_dout : STD_LOGIC_VECTOR (31 downto 0);
+    signal numberSources_dout : STD_LOGIC_VECTOR (1 downto 0);
     signal numberSources_num_data_valid : STD_LOGIC_VECTOR (2 downto 0);
     signal numberSources_fifo_cap : STD_LOGIC_VECTOR (2 downto 0);
     signal numberSources_empty_n : STD_LOGIC;
@@ -325,7 +325,7 @@ architecture behav of top is
         vectorDoAsStrm_din : OUT STD_LOGIC_VECTOR (31 downto 0);
         vectorDoAsStrm_full_n : IN STD_LOGIC;
         vectorDoAsStrm_write : OUT STD_LOGIC;
-        numberSources : OUT STD_LOGIC_VECTOR (31 downto 0);
+        numberSources : OUT STD_LOGIC_VECTOR (1 downto 0);
         ap_clk : IN STD_LOGIC;
         ap_rst : IN STD_LOGIC;
         p_read_ap_vld : IN STD_LOGIC;
@@ -357,7 +357,7 @@ architecture behav of top is
         args_axis_packet_size_fifo_cap : IN STD_LOGIC_VECTOR (3 downto 0);
         args_axis_packet_size_empty_n : IN STD_LOGIC;
         args_axis_packet_size_read : OUT STD_LOGIC;
-        numberSources : IN STD_LOGIC_VECTOR (31 downto 0);
+        numberSources : IN STD_LOGIC_VECTOR (1 downto 0);
         vectorDoAsStrm_dout : IN STD_LOGIC_VECTOR (31 downto 0);
         vectorDoAsStrm_num_data_valid : IN STD_LOGIC_VECTOR (2 downto 0);
         vectorDoAsStrm_fifo_cap : IN STD_LOGIC_VECTOR (2 downto 0);
@@ -438,16 +438,16 @@ architecture behav of top is
     end component;
 
 
-    component top_fifo_w32_d2_S_x0 IS
+    component top_fifo_w2_d2_S_x IS
     port (
         clk : IN STD_LOGIC;
         reset : IN STD_LOGIC;
         if_read_ce : IN STD_LOGIC;
         if_write_ce : IN STD_LOGIC;
-        if_din : IN STD_LOGIC_VECTOR (31 downto 0);
+        if_din : IN STD_LOGIC_VECTOR (1 downto 0);
         if_full_n : OUT STD_LOGIC;
         if_write : IN STD_LOGIC;
-        if_dout : OUT STD_LOGIC_VECTOR (31 downto 0);
+        if_dout : OUT STD_LOGIC_VECTOR (1 downto 0);
         if_num_data_valid : OUT STD_LOGIC_VECTOR (2 downto 0);
         if_fifo_cap : OUT STD_LOGIC_VECTOR (2 downto 0);
         if_empty_n : OUT STD_LOGIC;
@@ -824,7 +824,7 @@ begin
         if_empty_n => vectorDoAsStrm_empty_n,
         if_read => package_output_4_U0_vectorDoAsStrm_read);
 
-    numberSources_U : component top_fifo_w32_d2_S_x0
+    numberSources_U : component top_fifo_w2_d2_S_x
     port map (
         clk => ap_clk,
         reset => ap_rst_int,

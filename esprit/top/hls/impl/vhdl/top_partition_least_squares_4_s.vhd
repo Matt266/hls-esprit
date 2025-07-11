@@ -20,7 +20,7 @@ port (
     ap_ready : OUT STD_LOGIC;
     start_out : OUT STD_LOGIC;
     start_write : OUT STD_LOGIC;
-    p_read : IN STD_LOGIC_VECTOR (31 downto 0);
+    p_read : IN STD_LOGIC_VECTOR (1 downto 0);
     matrixCovarianceEigvecsStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
     matrixCovarianceEigvecsStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
     matrixCovarianceEigvecsStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
@@ -241,7 +241,7 @@ attribute shreg_extract : string;
         matrixB_im_ce0 : OUT STD_LOGIC;
         matrixB_im_we0 : OUT STD_LOGIC;
         matrixB_im_d0 : OUT STD_LOGIC_VECTOR (31 downto 0);
-        p_read : IN STD_LOGIC_VECTOR (31 downto 0) );
+        p_read : IN STD_LOGIC_VECTOR (1 downto 0) );
     end component;
 
 

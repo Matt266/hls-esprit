@@ -17,9 +17,9 @@
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="3" bw="32" op_0_bw="32" op_1_bw="32">
+<Node id="3" bw="2" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-entry:0 %numberSourceIn_read = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %numberSourceIn
+entry:0 %numberSourceIn_read = read i2 @_ssdm_op_Read.ap_auto.i2, i2 %numberSourceIn
 
 ]]></Node>
 <StgValue><ssdm name="numberSourceIn_read"/></StgValue>
@@ -32,9 +32,9 @@ entry:0 %numberSourceIn_read = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %numberS
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="4" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32">
+<Node id="4" bw="0" op_0_bw="0" op_1_bw="2" op_2_bw="2">
 <![CDATA[
-entry:1 %write_ln24 = write void @_ssdm_op_Write.ap_auto.i32P0A, i32 %numberSourcesOut, i32 %numberSourceIn_read
+entry:1 %write_ln24 = write void @_ssdm_op_Write.ap_auto.i2P0A, i2 %numberSourcesOut, i2 %numberSourceIn_read
 
 ]]></Node>
 <StgValue><ssdm name="write_ln24"/></StgValue>

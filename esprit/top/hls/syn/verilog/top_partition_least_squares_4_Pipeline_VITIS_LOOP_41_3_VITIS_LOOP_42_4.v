@@ -80,7 +80,7 @@ output  [3:0] matrixB_im_address0;
 output   matrixB_im_ce0;
 output   matrixB_im_we0;
 output  [31:0] matrixB_im_d0;
-input  [31:0] p_read;
+input  [1:0] p_read;
 
 reg ap_idle;
 
@@ -94,19 +94,17 @@ wire   [0:0] icmp_ln41_fu_196_p2;
 reg    ap_condition_exit_pp0_iter0_stage0;
 wire    ap_loop_exit_ready;
 reg    ap_ready_int;
-wire   [1:0] select_ln41_fu_220_p3;
-reg   [1:0] select_ln41_reg_424;
 wire    ap_block_pp0_stage0_11001;
+wire   [1:0] select_ln41_fu_220_p3;
+reg   [1:0] select_ln41_reg_427;
 wire   [1:0] select_ln41_1_fu_260_p3;
-reg   [1:0] select_ln41_1_reg_429;
-wire   [0:0] icmp_ln47_fu_308_p2;
-reg   [0:0] icmp_ln47_reg_455;
+reg   [1:0] select_ln41_1_reg_433;
 wire   [63:0] zext_ln48_fu_284_p1;
 wire    ap_block_pp0_stage0;
 wire   [63:0] zext_ln49_fu_298_p1;
-wire   [63:0] zext_ln55_1_fu_360_p1;
+wire   [63:0] zext_ln55_1_fu_350_p1;
 reg   [1:0] c_fu_58;
-wire   [1:0] add_ln42_fu_314_p2;
+wire   [1:0] add_ln42_fu_304_p2;
 wire    ap_loop_init;
 reg   [1:0] ap_sig_allocacmp_c_load;
 reg   [1:0] r_fu_62;
@@ -119,16 +117,16 @@ reg    matrixEigvecs_re_ce0_local;
 reg    matrixEigvecs_im_ce1_local;
 reg    matrixEigvecs_im_ce0_local;
 reg    matrixA_re_we0_local;
-wire   [31:0] valA_re_1_fu_368_p3;
+wire   [31:0] valA_re_1_fu_362_p3;
 reg    matrixA_re_ce0_local;
 reg    matrixA_im_we0_local;
-wire   [31:0] valA_im_1_fu_376_p3;
+wire   [31:0] valA_im_1_fu_371_p3;
 reg    matrixA_im_ce0_local;
 reg    matrixB_re_we0_local;
-wire   [31:0] valB_re_1_fu_384_p3;
+wire   [31:0] valB_re_1_fu_380_p3;
 reg    matrixB_re_ce0_local;
 reg    matrixB_im_we0_local;
-wire   [31:0] valB_im_1_fu_392_p3;
+wire   [31:0] valB_im_1_fu_389_p3;
 reg    matrixB_im_ce0_local;
 wire   [0:0] icmp_ln42_fu_214_p2;
 wire   [0:0] bit_sel_fu_228_p3;
@@ -136,15 +134,15 @@ wire   [0:0] xor_val_fu_236_p2;
 wire   [0:0] empty_fu_242_p1;
 wire   [1:0] indvars_iv_next48_i99_fu_254_p2;
 wire   [1:0] indvars_iv_next48_i_mid1_fu_246_p3;
-wire   [3:0] tmp_37_fu_276_p3;
+wire   [3:0] tmp_34_fu_276_p3;
 wire   [1:0] select_ln41_2_fu_268_p3;
-wire   [3:0] tmp_38_fu_290_p3;
-wire   [31:0] zext_ln42_2_fu_304_p1;
-wire   [3:0] p_shl_fu_338_p3;
-wire   [3:0] zext_ln55_fu_335_p1;
-wire   [3:0] sub_ln55_fu_345_p2;
-wire   [3:0] zext_ln48_1_fu_351_p1;
-wire   [3:0] add_ln55_fu_354_p2;
+wire   [3:0] tmp_35_fu_290_p3;
+wire   [3:0] p_shl_fu_328_p3;
+wire   [3:0] zext_ln55_fu_325_p1;
+wire   [3:0] sub_ln55_fu_335_p2;
+wire   [3:0] zext_ln48_1_fu_341_p1;
+wire   [3:0] add_ln55_fu_344_p2;
+wire   [0:0] icmp_ln47_fu_358_p2;
 reg    ap_done_reg;
 wire    ap_continue_int;
 reg    ap_done_int;
@@ -215,7 +213,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         if (((icmp_ln41_fu_196_p2 == 1'd0) & (ap_enable_reg_pp0_iter0 == 1'b1))) begin
-            c_fu_58 <= add_ln42_fu_314_p2;
+            c_fu_58 <= add_ln42_fu_304_p2;
         end else if ((ap_loop_init == 1'b1)) begin
             c_fu_58 <= 2'd0;
         end
@@ -244,9 +242,8 @@ end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        icmp_ln47_reg_455 <= icmp_ln47_fu_308_p2;
-        select_ln41_1_reg_429 <= select_ln41_1_fu_260_p3;
-        select_ln41_reg_424 <= select_ln41_fu_220_p3;
+        select_ln41_1_reg_433 <= select_ln41_1_fu_260_p3;
+        select_ln41_reg_427 <= select_ln41_fu_220_p3;
     end
 end
 
@@ -423,9 +420,9 @@ end
 
 assign add_ln41_fu_202_p2 = (ap_sig_allocacmp_indvar_flatten6_load + 4'd1);
 
-assign add_ln42_fu_314_p2 = (select_ln41_fu_220_p3 + 2'd1);
+assign add_ln42_fu_304_p2 = (select_ln41_fu_220_p3 + 2'd1);
 
-assign add_ln55_fu_354_p2 = (sub_ln55_fu_345_p2 + zext_ln48_1_fu_351_p1);
+assign add_ln55_fu_344_p2 = (sub_ln55_fu_335_p2 + zext_ln48_1_fu_341_p1);
 
 assign ap_CS_fsm_pp0_stage0 = ap_CS_fsm[32'd0];
 
@@ -453,41 +450,41 @@ assign icmp_ln41_fu_196_p2 = ((ap_sig_allocacmp_indvar_flatten6_load == 4'd9) ? 
 
 assign icmp_ln42_fu_214_p2 = ((ap_sig_allocacmp_c_load == 2'd3) ? 1'b1 : 1'b0);
 
-assign icmp_ln47_fu_308_p2 = (($signed(zext_ln42_2_fu_304_p1) < $signed(p_read)) ? 1'b1 : 1'b0);
+assign icmp_ln47_fu_358_p2 = ((select_ln41_reg_427 < p_read) ? 1'b1 : 1'b0);
 
 assign indvars_iv_next48_i99_fu_254_p2 = (ap_sig_allocacmp_r_load + 2'd1);
 
 assign indvars_iv_next48_i_mid1_fu_246_p3 = {{xor_val_fu_236_p2}, {empty_fu_242_p1}};
 
-assign matrixA_im_address0 = zext_ln55_1_fu_360_p1;
+assign matrixA_im_address0 = zext_ln55_1_fu_350_p1;
 
 assign matrixA_im_ce0 = matrixA_im_ce0_local;
 
-assign matrixA_im_d0 = valA_im_1_fu_376_p3;
+assign matrixA_im_d0 = valA_im_1_fu_371_p3;
 
 assign matrixA_im_we0 = matrixA_im_we0_local;
 
-assign matrixA_re_address0 = zext_ln55_1_fu_360_p1;
+assign matrixA_re_address0 = zext_ln55_1_fu_350_p1;
 
 assign matrixA_re_ce0 = matrixA_re_ce0_local;
 
-assign matrixA_re_d0 = valA_re_1_fu_368_p3;
+assign matrixA_re_d0 = valA_re_1_fu_362_p3;
 
 assign matrixA_re_we0 = matrixA_re_we0_local;
 
-assign matrixB_im_address0 = zext_ln55_1_fu_360_p1;
+assign matrixB_im_address0 = zext_ln55_1_fu_350_p1;
 
 assign matrixB_im_ce0 = matrixB_im_ce0_local;
 
-assign matrixB_im_d0 = valB_im_1_fu_392_p3;
+assign matrixB_im_d0 = valB_im_1_fu_389_p3;
 
 assign matrixB_im_we0 = matrixB_im_we0_local;
 
-assign matrixB_re_address0 = zext_ln55_1_fu_360_p1;
+assign matrixB_re_address0 = zext_ln55_1_fu_350_p1;
 
 assign matrixB_re_ce0 = matrixB_re_ce0_local;
 
-assign matrixB_re_d0 = valB_re_1_fu_384_p3;
+assign matrixB_re_d0 = valB_re_1_fu_380_p3;
 
 assign matrixB_re_we0 = matrixB_re_we0_local;
 
@@ -507,7 +504,7 @@ assign matrixEigvecs_re_ce0 = matrixEigvecs_re_ce0_local;
 
 assign matrixEigvecs_re_ce1 = matrixEigvecs_re_ce1_local;
 
-assign p_shl_fu_338_p3 = {{select_ln41_1_reg_429}, {2'd0}};
+assign p_shl_fu_328_p3 = {{select_ln41_1_reg_433}, {2'd0}};
 
 assign select_ln41_1_fu_260_p3 = ((icmp_ln42_fu_214_p2[0:0] == 1'b1) ? indvars_iv_next48_i99_fu_254_p2 : ap_sig_allocacmp_r_load);
 
@@ -515,32 +512,30 @@ assign select_ln41_2_fu_268_p3 = ((icmp_ln42_fu_214_p2[0:0] == 1'b1) ? indvars_i
 
 assign select_ln41_fu_220_p3 = ((icmp_ln42_fu_214_p2[0:0] == 1'b1) ? 2'd0 : ap_sig_allocacmp_c_load);
 
-assign sub_ln55_fu_345_p2 = (p_shl_fu_338_p3 - zext_ln55_fu_335_p1);
+assign sub_ln55_fu_335_p2 = (p_shl_fu_328_p3 - zext_ln55_fu_325_p1);
 
-assign tmp_37_fu_276_p3 = {{select_ln41_1_fu_260_p3}, {select_ln41_fu_220_p3}};
+assign tmp_34_fu_276_p3 = {{select_ln41_1_fu_260_p3}, {select_ln41_fu_220_p3}};
 
-assign tmp_38_fu_290_p3 = {{select_ln41_2_fu_268_p3}, {select_ln41_fu_220_p3}};
+assign tmp_35_fu_290_p3 = {{select_ln41_2_fu_268_p3}, {select_ln41_fu_220_p3}};
 
-assign valA_im_1_fu_376_p3 = ((icmp_ln47_reg_455[0:0] == 1'b1) ? matrixEigvecs_im_q1 : 32'd0);
+assign valA_im_1_fu_371_p3 = ((icmp_ln47_fu_358_p2[0:0] == 1'b1) ? matrixEigvecs_im_q1 : 32'd0);
 
-assign valA_re_1_fu_368_p3 = ((icmp_ln47_reg_455[0:0] == 1'b1) ? matrixEigvecs_re_q1 : 32'd0);
+assign valA_re_1_fu_362_p3 = ((icmp_ln47_fu_358_p2[0:0] == 1'b1) ? matrixEigvecs_re_q1 : 32'd0);
 
-assign valB_im_1_fu_392_p3 = ((icmp_ln47_reg_455[0:0] == 1'b1) ? matrixEigvecs_im_q0 : 32'd0);
+assign valB_im_1_fu_389_p3 = ((icmp_ln47_fu_358_p2[0:0] == 1'b1) ? matrixEigvecs_im_q0 : 32'd0);
 
-assign valB_re_1_fu_384_p3 = ((icmp_ln47_reg_455[0:0] == 1'b1) ? matrixEigvecs_re_q0 : 32'd0);
+assign valB_re_1_fu_380_p3 = ((icmp_ln47_fu_358_p2[0:0] == 1'b1) ? matrixEigvecs_re_q0 : 32'd0);
 
 assign xor_val_fu_236_p2 = (bit_sel_fu_228_p3 ^ 1'd1);
 
-assign zext_ln42_2_fu_304_p1 = select_ln41_fu_220_p3;
+assign zext_ln48_1_fu_341_p1 = select_ln41_reg_427;
 
-assign zext_ln48_1_fu_351_p1 = select_ln41_reg_424;
+assign zext_ln48_fu_284_p1 = tmp_34_fu_276_p3;
 
-assign zext_ln48_fu_284_p1 = tmp_37_fu_276_p3;
+assign zext_ln49_fu_298_p1 = tmp_35_fu_290_p3;
 
-assign zext_ln49_fu_298_p1 = tmp_38_fu_290_p3;
+assign zext_ln55_1_fu_350_p1 = add_ln55_fu_344_p2;
 
-assign zext_ln55_1_fu_360_p1 = add_ln55_fu_354_p2;
-
-assign zext_ln55_fu_335_p1 = select_ln41_1_reg_429;
+assign zext_ln55_fu_325_p1 = select_ln41_1_reg_433;
 
 endmodule //top_partition_least_squares_4_Pipeline_VITIS_LOOP_41_3_VITIS_LOOP_42_4

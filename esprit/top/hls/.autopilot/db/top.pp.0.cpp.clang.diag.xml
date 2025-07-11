@@ -4909,7 +4909,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=arithmetic_mean_XLX_SEP_ PragmaOptions=_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=arithmetic_mean_XLX_SEP_ PragmaOptions=_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4925,7 +4925,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=geometric_mean_XLX_SEP_ PragmaOptions=_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=geometric_mean_XLX_SEP_ PragmaOptions=_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4937,11 +4937,11 @@
       <key>filename</key>
       <string>./mdl.hpp</string>
       <key>line</key>
-      <integer>31</integer>
+      <integer>32</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=minimum_index_XLX_SEP_ PragmaOptions=_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=minimum_index_XLX_SEP_ PragmaOptions=_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4953,7 +4953,7 @@
       <key>filename</key>
       <string>./mdl.hpp</string>
       <key>line</key>
-      <integer>42</integer>
+      <integer>43</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4969,7 +4969,7 @@
       <key>filename</key>
       <string>./mdl.hpp</string>
       <key>line</key>
-      <integer>45</integer>
+      <integer>46</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4985,7 +4985,7 @@
       <key>filename</key>
       <string>./mdl.hpp</string>
       <key>line</key>
-      <integer>83</integer>
+      <integer>84</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -5001,7 +5001,7 @@
       <key>filename</key>
       <string>./mdl.hpp</string>
       <key>line</key>
-      <integer>85</integer>
+      <integer>86</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -5017,7 +5017,7 @@
       <key>filename</key>
       <string>./mdl.hpp</string>
       <key>line</key>
-      <integer>88</integer>
+      <integer>89</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>

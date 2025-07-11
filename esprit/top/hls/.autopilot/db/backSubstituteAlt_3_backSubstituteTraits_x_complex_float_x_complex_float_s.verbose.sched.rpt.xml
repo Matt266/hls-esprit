@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s'" level="0">
-<item name = "Date">Fri Jul 11 19:01:26 2025
+<item name = "Date">Fri Jul 11 20:46:30 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">10.00 ns, 7.057 ns, 2.70 ns</column>
+<column name="ap_clk">20.00 ns, 13.754 ns, 5.40 ns</column>
 </table>
 </item>
 </section>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">44, 206, 0.440 us, 2.060 us, 44, 206, no</column>
+<column name="">39, 138, 0.780 us, 2.760 us, 39, 138, no</column>
 </table>
 </item>
 <item name = "Detail">
@@ -35,8 +35,8 @@
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- a_col_b_row_loop">27, 189, 9 ~ 63, -, -, 3, no</column>
-<column name=" + a_row_loop">6, 60, 2 ~ 20, -, -, 3, no</column>
+<column name="- a_col_b_row_loop">27, 126, 9 ~ 42, -, -, 3, no</column>
+<column name=" + a_row_loop">6, 39, 2 ~ 13, -, -, 3, no</column>
 </table>
 </item>
 </section>

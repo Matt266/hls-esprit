@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'least_squares_3_s'" level="0">
-<item name = "Date">Fri Jul 11 19:01:37 2025
+<item name = "Date">Fri Jul 11 20:46:43 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">10.00 ns, 7.114 ns, 2.70 ns</column>
+<column name="ap_clk">20.00 ns, 13.754 ns, 5.40 ns</column>
 </table>
 </item>
 </section>
@@ -24,15 +24,15 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">254, 370, 2.540 us, 3.700 us, 255, 371, dataflow</column>
+<column name="">190, 274, 3.800 us, 5.480 us, 191, 275, dataflow</column>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="grp_qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_s_fu_46">qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_s, 254, 370, 2.540 us, 3.700 us, 255, 371, dataflow</column>
-<column name="grp_matrixMultiply_4_fu_61">matrixMultiply_4, 67, 67, 0.670 us, 0.670 us, 67, 67, no</column>
+<column name="grp_qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_s_fu_46">qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_s, 190, 274, 3.800 us, 5.480 us, 191, 275, dataflow</column>
+<column name="grp_matrixMultiply_4_fu_61">matrixMultiply_4, 59, 59, 1.180 us, 1.180 us, 59, 59, no</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">

@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu48dr-ffvg1517-2-e</Part>
 <TopModelName>matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6</TopModelName>
-<TargetClockPeriod>10.00</TargetClockPeriod>
-<ClockUncertainty>2.70</ClockUncertainty>
+<TargetClockPeriod>20.00</TargetClockPeriod>
+<ClockUncertainty>5.40</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -25,18 +25,18 @@
 <Best-caseLatency>18</Best-caseLatency>
 <Average-caseLatency>18</Average-caseLatency>
 <Worst-caseLatency>18</Worst-caseLatency>
-<Best-caseRealTimeLatency>0.180 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>0.180 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>0.180 us</Worst-caseRealTimeLatency>
+<Best-caseRealTimeLatency>0.360 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.360 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.360 us</Worst-caseRealTimeLatency>
 <Interval-min>17</Interval-min>
 <Interval-max>17</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
 <VITIS_LOOP_673_5_VITIS_LOOP_674_6>
-<Slack>7.30</Slack>
+<Slack>14.60</Slack>
 <TripCount>16</TripCount>
 <Latency>16</Latency>
-<AbsoluteTimeLatency>160</AbsoluteTimeLatency>
+<AbsoluteTimeLatency>320</AbsoluteTimeLatency>
 <PipelineII>1</PipelineII>
 <PipelineDepth>2</PipelineDepth>
 <InstanceList>

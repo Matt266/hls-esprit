@@ -70,7 +70,7 @@ newFuncRoot:2 %indvar_flatten = alloca i32 1
 
 <Node id="7" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -480,7 +480,7 @@ for.inc7:15 %A_im_addr = getelementptr i32 %A_im, i64 0, i64 %zext_ln384_2
 
 <Node id="34" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc7:16 %specpipeline_ln383 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14
+for.inc7:16 %specpipeline_ln383 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_10
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln383"/></StgValue>
@@ -555,10 +555,10 @@ for.inc7:20 %empty = bitcast i32 %trunc_ln384
 
 <Node id="39" bw="32" op_0_bw="32">
 <![CDATA[
-for.inc7:21 %empty_233 = bitcast i32 %trunc_ln384_1
+for.inc7:21 %empty_230 = bitcast i32 %trunc_ln384_1
 
 ]]></Node>
-<StgValue><ssdm name="empty_233"/></StgValue>
+<StgValue><ssdm name="empty_230"/></StgValue>
 </operation>
 
 <operation id="40" st_id="2" stage="1" lat="1">
@@ -585,7 +585,7 @@ for.inc7:22 %store_ln384 = store i32 %empty, i4 %A_re_addr
 
 <Node id="41" bw="0" op_0_bw="32" op_1_bw="4">
 <![CDATA[
-for.inc7:23 %store_ln384 = store i32 %empty_233, i4 %A_im_addr
+for.inc7:23 %store_ln384 = store i32 %empty_230, i4 %A_im_addr
 
 ]]></Node>
 <StgValue><ssdm name="store_ln384"/></StgValue>

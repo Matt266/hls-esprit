@@ -24,7 +24,7 @@ set C_modelArgList {
 	{ p_read5 int 32 regular  }
 	{ vectorXStrm int 64 regular {fifo 0 volatile }  }
 	{ vectorDoAsStrm int 32 regular {fifo 1 volatile }  }
-	{ numberSources int 32 regular {pointer 1}  }
+	{ numberSources int 2 regular {pointer 1}  }
 }
 set hasAXIMCache 0
 set hasAXIML2Cache 0
@@ -38,7 +38,7 @@ set C_modelArgMapList {[
  	{ "Name" : "p_read5", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
  	{ "Name" : "vectorXStrm", "interface" : "fifo", "bitwidth" : 64, "direction" : "READONLY"} , 
  	{ "Name" : "vectorDoAsStrm", "interface" : "fifo", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
- 	{ "Name" : "numberSources", "interface" : "wire", "bitwidth" : 32, "direction" : "WRITEONLY"} ]}
+ 	{ "Name" : "numberSources", "interface" : "wire", "bitwidth" : 2, "direction" : "WRITEONLY"} ]}
 # RTL Port declarations: 
 set portNum 27
 set portList { 
@@ -54,7 +54,7 @@ set portList {
 	{ vectorDoAsStrm_din sc_out sc_lv 32 signal 7 } 
 	{ vectorDoAsStrm_full_n sc_in sc_logic 1 signal 7 } 
 	{ vectorDoAsStrm_write sc_out sc_logic 1 signal 7 } 
-	{ numberSources sc_out sc_lv 32 signal 8 } 
+	{ numberSources sc_out sc_lv 2 signal 8 } 
 	{ ap_clk sc_in sc_logic 1 clock -1 } 
 	{ ap_rst sc_in sc_logic 1 reset -1 active_high_sync } 
 	{ p_read_ap_vld sc_in sc_logic 1 invld 0 } 
@@ -83,7 +83,7 @@ set NewPortList {[
  	{ "name": "vectorDoAsStrm_din", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "vectorDoAsStrm", "role": "din" }} , 
  	{ "name": "vectorDoAsStrm_full_n", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "vectorDoAsStrm", "role": "full_n" }} , 
  	{ "name": "vectorDoAsStrm_write", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "vectorDoAsStrm", "role": "write" }} , 
- 	{ "name": "numberSources", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "numberSources", "role": "default" }} , 
+ 	{ "name": "numberSources", "direction": "out", "datatype": "sc_lv", "bitwidth":2, "type": "signal", "bundle":{"name": "numberSources", "role": "default" }} , 
  	{ "name": "ap_clk", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "clock", "bundle":{"name": "ap_clk", "role": "default" }} , 
  	{ "name": "ap_rst", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "reset", "bundle":{"name": "ap_rst", "role": "default" }} , 
  	{ "name": "p_read_ap_vld", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "invld", "bundle":{"name": "p_read", "role": "ap_vld" }} , 
@@ -100,7 +100,7 @@ set NewPortList {[
  	{ "name": "ap_continue", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "continue", "bundle":{"name": "ap_continue", "role": "default" }}  ]}
 
 set RtlHierarchyInfo {[
-	{"ID" : "0", "Level" : "0", "Path" : "`AUTOTB_DUT_INST", "Parent" : "", "Child" : ["1", "2", "62", "267", "386", "399", "402", "578", "704", "708", "748", "749", "750", "751", "752", "753", "754", "755", "756", "757", "758", "759", "760", "761", "762", "763", "764", "765", "766", "767", "768", "769", "770", "771", "772"],
+	{"ID" : "0", "Level" : "0", "Path" : "`AUTOTB_DUT_INST", "Parent" : "", "Child" : ["1", "2", "62", "267", "367", "380", "383", "559", "685", "689", "729", "730", "731", "732", "733", "734", "735", "736", "737", "738", "739", "740", "741", "742", "743", "744", "745", "746", "747", "748", "749", "750", "751", "752", "753"],
 		"CDFG" : "esprit_4_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
@@ -118,8 +118,8 @@ set RtlHierarchyInfo {[
 			{"ID" : "1", "Name" : "entry_proc_U0"},
 			{"ID" : "2", "Name" : "welford_covariance_4_U0"}],
 		"OutputProcess" : [
-			{"ID" : "708", "Name" : "retrieve_doas_3_U0"},
-			{"ID" : "748", "Name" : "output_number_sources_U0"}],
+			{"ID" : "689", "Name" : "retrieve_doas_3_U0"},
+			{"ID" : "729", "Name" : "output_number_sources_U0"}],
 		"Port" : [
 			{"Name" : "p_read", "Type" : "None", "Direction" : "I", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "3", "DependentChanType" : "1"},
 			{"Name" : "p_read1", "Type" : "None", "Direction" : "I", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "3", "DependentChanType" : "1"},
@@ -132,10 +132,10 @@ set RtlHierarchyInfo {[
 					{"ID" : "2", "SubInstance" : "welford_covariance_4_U0", "Port" : "vectorXStrm"}]},
 			{"Name" : "vectorDoAsStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "3", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "708", "SubInstance" : "retrieve_doas_3_U0", "Port" : "vectorDoAsStrm"}]},
+					{"ID" : "689", "SubInstance" : "retrieve_doas_3_U0", "Port" : "vectorDoAsStrm"}]},
 			{"Name" : "numberSources", "Type" : "None", "Direction" : "O", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "2", "DependentChanType" : "1",
 				"SubConnect" : [
-					{"ID" : "748", "SubInstance" : "output_number_sources_U0", "Port" : "numberSourcesOut"}]},
+					{"ID" : "729", "SubInstance" : "output_number_sources_U0", "Port" : "numberSourcesOut"}]},
 			{"Name" : "CONFIG_BATCH_CNTS_1", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
 					{"ID" : "62", "SubInstance" : "qr_iteration_4_U0", "Port" : "CONFIG_BATCH_CNTS_1"}]},
@@ -171,34 +171,34 @@ set RtlHierarchyInfo {[
 					{"ID" : "267", "SubInstance" : "mdl_4_U0", "Port" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array"}]},
 			{"Name" : "CONFIG_BATCH_CNTS", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "402", "SubInstance" : "least_squares_3_U0", "Port" : "CONFIG_BATCH_CNTS"}]},
+					{"ID" : "383", "SubInstance" : "least_squares_3_U0", "Port" : "CONFIG_BATCH_CNTS"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "402", "SubInstance" : "least_squares_3_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0"}]},
+					{"ID" : "383", "SubInstance" : "least_squares_3_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "402", "SubInstance" : "least_squares_3_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1"}]},
+					{"ID" : "383", "SubInstance" : "least_squares_3_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "402", "SubInstance" : "least_squares_3_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2"}]},
+					{"ID" : "383", "SubInstance" : "least_squares_3_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2"}]},
 			{"Name" : "CONFIG_BATCH_CNTS_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "578", "SubInstance" : "qr_iteration_3_U0", "Port" : "CONFIG_BATCH_CNTS_2"}]},
+					{"ID" : "559", "SubInstance" : "qr_iteration_3_U0", "Port" : "CONFIG_BATCH_CNTS_2"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "578", "SubInstance" : "qr_iteration_3_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2"}]},
+					{"ID" : "559", "SubInstance" : "qr_iteration_3_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "578", "SubInstance" : "qr_iteration_3_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2"}]},
+					{"ID" : "559", "SubInstance" : "qr_iteration_3_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "578", "SubInstance" : "qr_iteration_3_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2"}]},
+					{"ID" : "559", "SubInstance" : "qr_iteration_3_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2"}]},
 			{"Name" : "cordic_ctab_table_128", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "708", "SubInstance" : "retrieve_doas_3_U0", "Port" : "cordic_ctab_table_128"}]},
+					{"ID" : "689", "SubInstance" : "retrieve_doas_3_U0", "Port" : "cordic_ctab_table_128"}]},
 			{"Name" : "cordic_apfixed_circ_table_arctan_128", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "708", "SubInstance" : "retrieve_doas_3_U0", "Port" : "cordic_apfixed_circ_table_arctan_128"}]}]},
+					{"ID" : "689", "SubInstance" : "retrieve_doas_3_U0", "Port" : "cordic_apfixed_circ_table_arctan_128"}]}]},
 	{"ID" : "1", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.entry_proc_U0", "Parent" : "0",
 		"CDFG" : "entry_proc",
 		"Protocol" : "ap_ctrl_hs",
@@ -215,23 +215,23 @@ set RtlHierarchyInfo {[
 		"IsBlackBox" : "0",
 		"Port" : [
 			{"Name" : "p_read", "Type" : "None", "Direction" : "I", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "3", "DependentChanType" : "1"},
-			{"Name" : "args_Delta_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["708"], "DependentChan" : "749", "DependentChanDepth" : "10", "DependentChanType" : "2",
+			{"Name" : "args_Delta_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["689"], "DependentChan" : "730", "DependentChanDepth" : "10", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_Delta_c_blk_n", "Type" : "RtlSignal"}]},
 			{"Name" : "p_read1", "Type" : "None", "Direction" : "I", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "3", "DependentChanType" : "1"},
-			{"Name" : "args_frequency_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["708"], "DependentChan" : "750", "DependentChanDepth" : "10", "DependentChanType" : "2",
+			{"Name" : "args_frequency_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["689"], "DependentChan" : "731", "DependentChanDepth" : "10", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_frequency_c_blk_n", "Type" : "RtlSignal"}]},
 			{"Name" : "p_read2", "Type" : "None", "Direction" : "I", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "3", "DependentChanType" : "1"},
-			{"Name" : "args_c_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["708"], "DependentChan" : "751", "DependentChanDepth" : "10", "DependentChanType" : "2",
+			{"Name" : "args_c_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["689"], "DependentChan" : "732", "DependentChanDepth" : "10", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_c_c_blk_n", "Type" : "RtlSignal"}]},
 			{"Name" : "p_read3", "Type" : "None", "Direction" : "I", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "3", "DependentChanType" : "1"},
-			{"Name" : "args_vec_iters_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["62"], "DependentChan" : "752", "DependentChanDepth" : "3", "DependentChanType" : "2",
+			{"Name" : "args_vec_iters_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["62"], "DependentChan" : "733", "DependentChanDepth" : "3", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_vec_iters_c_blk_n", "Type" : "RtlSignal"}]},
 			{"Name" : "p_read4", "Type" : "None", "Direction" : "I", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "3", "DependentChanType" : "1"},
-			{"Name" : "args_val_iters_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["578"], "DependentChan" : "753", "DependentChanDepth" : "8", "DependentChanType" : "2",
+			{"Name" : "args_val_iters_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["559"], "DependentChan" : "734", "DependentChanDepth" : "8", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_val_iters_c_blk_n", "Type" : "RtlSignal"}]}]},
 	{"ID" : "2", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0", "Parent" : "0", "Child" : ["3", "5", "11", "39", "43", "55", "56", "57", "58", "59", "60", "61"],
@@ -253,15 +253,15 @@ set RtlHierarchyInfo {[
 			{"Name" : "vectorXStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "4", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "3", "SubInstance" : "grp_welford_covariance_4_Pipeline_read_data_vector_fu_364", "Port" : "vectorXStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
-			{"Name" : "matrixCovarianceStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["62"], "DependentChan" : "754", "DependentChanDepth" : "16", "DependentChanType" : "0",
+			{"Name" : "matrixCovarianceStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["62"], "DependentChan" : "735", "DependentChanDepth" : "16", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "43", "SubInstance" : "grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503", "Port" : "matrixCovarianceStrm", "Inst_start_state" : "11", "Inst_end_state" : "12"}]},
-			{"Name" : "args_num_snapshots_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["267"], "DependentChan" : "755", "DependentChanDepth" : "3", "DependentChanType" : "2",
+					{"ID" : "43", "SubInstance" : "grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503", "Port" : "matrixCovarianceStrm", "Inst_start_state" : "9", "Inst_end_state" : "10"}]},
+			{"Name" : "args_num_snapshots_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["267"], "DependentChan" : "736", "DependentChanDepth" : "3", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_num_snapshots_c_blk_n", "Type" : "RtlSignal"}]}],
 		"Loop" : [
 			{"Name" : "accumulate_variance", "PipelineType" : "no",
-				"LoopDec" : {"FSMBitwidth" : "12", "FirstState" : "ap_ST_fsm_state2", "LastState" : ["ap_ST_fsm_state8"], "QuitState" : ["ap_ST_fsm_state2"], "PreState" : ["ap_ST_fsm_state1"], "PostState" : ["ap_ST_fsm_state9"], "OneDepthLoop" : "0", "OneStateBlock": ""}}]},
+				"LoopDec" : {"FSMBitwidth" : "10", "FirstState" : "ap_ST_fsm_state2", "LastState" : ["ap_ST_fsm_state7"], "QuitState" : ["ap_ST_fsm_state2"], "PreState" : ["ap_ST_fsm_state1"], "PostState" : ["ap_ST_fsm_state8"], "OneDepthLoop" : "0", "OneStateBlock": ""}}]},
 	{"ID" : "3", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_read_data_vector_fu_364", "Parent" : "2", "Child" : ["4"],
 		"CDFG" : "welford_covariance_4_Pipeline_read_data_vector",
 		"Protocol" : "ap_ctrl_hs",
@@ -306,7 +306,7 @@ set RtlHierarchyInfo {[
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "22", "EstimateLatencyMax" : "22",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "14", "EstimateLatencyMax" : "14",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -350,7 +350,7 @@ set RtlHierarchyInfo {[
 			{"Name" : "mux_case_0208465_i_out", "Type" : "Vld", "Direction" : "O"}],
 		"Loop" : [
 			{"Name" : "calc_mean_next", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter17", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter17", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter9", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter9", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
 	{"ID" : "6", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386.sparsemux_9_2_32_1_1_U65", "Parent" : "5"},
 	{"ID" : "7", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386.sparsemux_9_2_32_1_1_U66", "Parent" : "5"},
 	{"ID" : "8", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386.sparsemux_9_2_32_1_1_U67", "Parent" : "5"},
@@ -362,7 +362,7 @@ set RtlHierarchyInfo {[
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "32", "EstimateLatencyMax" : "32",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "24", "EstimateLatencyMax" : "24",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -429,15 +429,15 @@ set RtlHierarchyInfo {[
 			{"Name" : "mux_case_3215510_i_reload", "Type" : "None", "Direction" : "I"}],
 		"Loop" : [
 			{"Name" : "update_variance_row_update_variance_col", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter15", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter15", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "12", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fsub_32ns_32ns_32_4_full_dsp_1_U107", "Parent" : "11"},
-	{"ID" : "13", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fadd_32ns_32ns_32_4_full_dsp_1_U108", "Parent" : "11"},
-	{"ID" : "14", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fadd_32ns_32ns_32_4_full_dsp_1_U109", "Parent" : "11"},
-	{"ID" : "15", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fadd_32ns_32ns_32_4_full_dsp_1_U110", "Parent" : "11"},
-	{"ID" : "16", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_3_max_dsp_1_U111", "Parent" : "11"},
-	{"ID" : "17", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_3_max_dsp_1_U112", "Parent" : "11"},
-	{"ID" : "18", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_3_max_dsp_1_U113", "Parent" : "11"},
-	{"ID" : "19", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_3_max_dsp_1_U114", "Parent" : "11"},
+				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter7", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter7", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+	{"ID" : "12", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fsub_32ns_32ns_32_2_full_dsp_1_U107", "Parent" : "11"},
+	{"ID" : "13", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fadd_32ns_32ns_32_2_full_dsp_1_U108", "Parent" : "11"},
+	{"ID" : "14", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fadd_32ns_32ns_32_2_full_dsp_1_U109", "Parent" : "11"},
+	{"ID" : "15", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fadd_32ns_32ns_32_2_full_dsp_1_U110", "Parent" : "11"},
+	{"ID" : "16", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_2_max_dsp_1_U111", "Parent" : "11"},
+	{"ID" : "17", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_2_max_dsp_1_U112", "Parent" : "11"},
+	{"ID" : "18", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_2_max_dsp_1_U113", "Parent" : "11"},
+	{"ID" : "19", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_2_max_dsp_1_U114", "Parent" : "11"},
 	{"ID" : "20", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U115", "Parent" : "11"},
 	{"ID" : "21", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U116", "Parent" : "11"},
 	{"ID" : "22", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U117", "Parent" : "11"},
@@ -500,7 +500,7 @@ set RtlHierarchyInfo {[
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "27", "EstimateLatencyMax" : "27",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "22", "EstimateLatencyMax" : "22",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -547,7 +547,7 @@ set RtlHierarchyInfo {[
 					{"Name" : "matrixCovarianceStrm_blk_n", "Type" : "RtlSignal"}]}],
 		"Loop" : [
 			{"Name" : "output_row_output_col", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter10", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter10", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter5", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter5", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
 	{"ID" : "44", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U211", "Parent" : "43"},
 	{"ID" : "45", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U212", "Parent" : "43"},
 	{"ID" : "46", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U213", "Parent" : "43"},
@@ -559,13 +559,13 @@ set RtlHierarchyInfo {[
 	{"ID" : "52", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U219", "Parent" : "43"},
 	{"ID" : "53", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U220", "Parent" : "43"},
 	{"ID" : "54", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.flow_control_loop_pipe_sequential_init_U", "Parent" : "43"},
-	{"ID" : "55", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.sitofp_32ns_32_4_no_dsp_1_U255", "Parent" : "2"},
-	{"ID" : "56", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.fsub_32ns_32ns_32_4_full_dsp_1_U256", "Parent" : "2"},
-	{"ID" : "57", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.fsub_32ns_32ns_32_4_full_dsp_1_U257", "Parent" : "2"},
-	{"ID" : "58", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.faddfsub_32ns_32ns_32_4_full_dsp_1_U258", "Parent" : "2"},
-	{"ID" : "59", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.faddfsub_32ns_32ns_32_4_full_dsp_1_U259", "Parent" : "2"},
-	{"ID" : "60", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.fdiv_32ns_32ns_32_9_no_dsp_1_U260", "Parent" : "2"},
-	{"ID" : "61", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.fdiv_32ns_32ns_32_9_no_dsp_1_U261", "Parent" : "2"},
+	{"ID" : "55", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.sitofp_32ns_32_2_no_dsp_1_U255", "Parent" : "2"},
+	{"ID" : "56", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.fsub_32ns_32ns_32_2_full_dsp_1_U256", "Parent" : "2"},
+	{"ID" : "57", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.fsub_32ns_32ns_32_2_full_dsp_1_U257", "Parent" : "2"},
+	{"ID" : "58", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.faddfsub_32ns_32ns_32_2_full_dsp_1_U258", "Parent" : "2"},
+	{"ID" : "59", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.faddfsub_32ns_32ns_32_2_full_dsp_1_U259", "Parent" : "2"},
+	{"ID" : "60", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.fdiv_32ns_32ns_32_6_no_dsp_1_U260", "Parent" : "2"},
+	{"ID" : "61", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.welford_covariance_4_U0.fdiv_32ns_32ns_32_6_no_dsp_1_U261", "Parent" : "2"},
 	{"ID" : "62", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0", "Parent" : "0", "Child" : ["63", "65", "67", "259", "261", "263", "264", "265", "266"],
 		"CDFG" : "qr_iteration_4_s",
 		"Protocol" : "ap_ctrl_hs",
@@ -583,16 +583,16 @@ set RtlHierarchyInfo {[
 		"StartSource" : "1",
 		"StartFifo" : "start_for_qr_iteration_4_U0_U",
 		"Port" : [
-			{"Name" : "matrixCovarianceStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["2"], "DependentChan" : "754", "DependentChanDepth" : "16", "DependentChanType" : "0",
+			{"Name" : "matrixCovarianceStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["2"], "DependentChan" : "735", "DependentChanDepth" : "16", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "65", "SubInstance" : "grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_99", "Port" : "matrixCovarianceStrm", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
-			{"Name" : "vectorCovarianceEigvalsStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["267"], "DependentChan" : "756", "DependentChanDepth" : "4", "DependentChanType" : "0",
+			{"Name" : "vectorCovarianceEigvalsStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["267"], "DependentChan" : "737", "DependentChanDepth" : "4", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "259", "SubInstance" : "grp_qr_iteration_4_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8_fu_122", "Port" : "vectorCovarianceEigvalsStrm", "Inst_start_state" : "8", "Inst_end_state" : "12"}]},
-			{"Name" : "matrixCovarianceEigvecsStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["386"], "DependentChan" : "757", "DependentChanDepth" : "16", "DependentChanType" : "0",
+			{"Name" : "matrixCovarianceEigvecsStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["367"], "DependentChan" : "738", "DependentChanDepth" : "16", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "259", "SubInstance" : "grp_qr_iteration_4_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8_fu_122", "Port" : "matrixCovarianceEigvecsStrm", "Inst_start_state" : "8", "Inst_end_state" : "12"}]},
-			{"Name" : "args_vec_iters", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["1"], "DependentChan" : "752", "DependentChanDepth" : "3", "DependentChanType" : "2",
+			{"Name" : "args_vec_iters", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["1"], "DependentChan" : "733", "DependentChanDepth" : "3", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_vec_iters_blk_n", "Type" : "RtlSignal"}]},
 			{"Name" : "CONFIG_BATCH_CNTS_1", "Type" : "Memory", "Direction" : "I",
@@ -663,7 +663,7 @@ set RtlHierarchyInfo {[
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "Dataflow", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "1",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "328", "EstimateLatencyMax" : "663",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "248", "EstimateLatencyMax" : "503",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -707,7 +707,7 @@ set RtlHierarchyInfo {[
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "1",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "328", "EstimateLatencyMax" : "663",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "248", "EstimateLatencyMax" : "503",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -743,7 +743,7 @@ set RtlHierarchyInfo {[
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "327", "EstimateLatencyMax" : "662",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "247", "EstimateLatencyMax" : "502",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -800,7 +800,7 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "empty_50", "Type" : "None", "Direction" : "I"},
+			{"Name" : "empty_47", "Type" : "None", "Direction" : "I"},
 			{"Name" : "r_i_re", "Type" : "Memory", "Direction" : "O"},
 			{"Name" : "r_i_im", "Type" : "Memory", "Direction" : "O"},
 			{"Name" : "matrixTinStrm", "Type" : "Fifo", "Direction" : "I",
@@ -820,7 +820,7 @@ set RtlHierarchyInfo {[
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "47", "EstimateLatencyMax" : "48",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "31", "EstimateLatencyMax" : "32",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -866,24 +866,24 @@ set RtlHierarchyInfo {[
 	{"ID" : "78", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_1_U", "Parent" : "77"},
 	{"ID" : "79", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1_U", "Parent" : "77"},
 	{"ID" : "80", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1_U", "Parent" : "77"},
-	{"ID" : "81", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fdiv_32ns_32ns_32_9_no_dsp_1_U291", "Parent" : "77"},
-	{"ID" : "82", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fdiv_32ns_32ns_32_9_no_dsp_1_U292", "Parent" : "77"},
-	{"ID" : "83", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fdiv_32ns_32ns_32_9_no_dsp_1_U293", "Parent" : "77"},
-	{"ID" : "84", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fdiv_32ns_32ns_32_9_no_dsp_1_U294", "Parent" : "77"},
-	{"ID" : "85", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fdiv_32ns_32ns_32_9_no_dsp_1_U295", "Parent" : "77"},
-	{"ID" : "86", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fdiv_32ns_32ns_32_9_no_dsp_1_U296", "Parent" : "77"},
-	{"ID" : "87", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fdiv_32ns_32ns_32_9_no_dsp_1_U297", "Parent" : "77"},
-	{"ID" : "88", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_2_no_dsp_1_U298", "Parent" : "77"},
-	{"ID" : "89", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_2_no_dsp_1_U299", "Parent" : "77"},
-	{"ID" : "90", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_2_no_dsp_1_U300", "Parent" : "77"},
-	{"ID" : "91", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_2_no_dsp_1_U301", "Parent" : "77"},
-	{"ID" : "92", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_2_no_dsp_1_U302", "Parent" : "77"},
-	{"ID" : "93", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_2_no_dsp_1_U303", "Parent" : "77"},
-	{"ID" : "94", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_2_no_dsp_1_U304", "Parent" : "77"},
-	{"ID" : "95", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_2_no_dsp_1_U305", "Parent" : "77"},
-	{"ID" : "96", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_2_no_dsp_1_U306", "Parent" : "77"},
-	{"ID" : "97", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_2_no_dsp_1_U307", "Parent" : "77"},
-	{"ID" : "98", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fsqrt_32ns_32ns_32_8_no_dsp_1_U308", "Parent" : "77"},
+	{"ID" : "81", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fdiv_32ns_32ns_32_6_no_dsp_1_U291", "Parent" : "77"},
+	{"ID" : "82", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fdiv_32ns_32ns_32_6_no_dsp_1_U292", "Parent" : "77"},
+	{"ID" : "83", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fdiv_32ns_32ns_32_6_no_dsp_1_U293", "Parent" : "77"},
+	{"ID" : "84", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fdiv_32ns_32ns_32_6_no_dsp_1_U294", "Parent" : "77"},
+	{"ID" : "85", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fdiv_32ns_32ns_32_6_no_dsp_1_U295", "Parent" : "77"},
+	{"ID" : "86", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fdiv_32ns_32ns_32_6_no_dsp_1_U296", "Parent" : "77"},
+	{"ID" : "87", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fdiv_32ns_32ns_32_6_no_dsp_1_U297", "Parent" : "77"},
+	{"ID" : "88", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_1_no_dsp_1_U298", "Parent" : "77"},
+	{"ID" : "89", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_1_no_dsp_1_U299", "Parent" : "77"},
+	{"ID" : "90", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_1_no_dsp_1_U300", "Parent" : "77"},
+	{"ID" : "91", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_1_no_dsp_1_U301", "Parent" : "77"},
+	{"ID" : "92", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_1_no_dsp_1_U302", "Parent" : "77"},
+	{"ID" : "93", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_1_no_dsp_1_U303", "Parent" : "77"},
+	{"ID" : "94", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_1_no_dsp_1_U304", "Parent" : "77"},
+	{"ID" : "95", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_1_no_dsp_1_U305", "Parent" : "77"},
+	{"ID" : "96", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_1_no_dsp_1_U306", "Parent" : "77"},
+	{"ID" : "97", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fcmp_32ns_32ns_1_1_no_dsp_1_U307", "Parent" : "77"},
+	{"ID" : "98", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.fsqrt_32ns_32ns_32_6_no_dsp_1_U308", "Parent" : "77"},
 	{"ID" : "99", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.sparsemux_7_2_32_1_1_U309", "Parent" : "77"},
 	{"ID" : "100", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.flow_control_loop_pipe_sequential_init_U", "Parent" : "77"},
 	{"ID" : "101", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245.frp_pipeline_valid_U", "Parent" : "77"},
@@ -901,7 +901,7 @@ set RtlHierarchyInfo {[
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "31", "EstimateLatencyMax" : "31",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "23", "EstimateLatencyMax" : "23",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -929,14 +929,14 @@ set RtlHierarchyInfo {[
 			{"Name" : "cmp60", "Type" : "None", "Direction" : "I"}],
 		"Loop" : [
 			{"Name" : "update_r", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "4", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage1", "LastStateIter" : "ap_enable_reg_pp0_iter4", "LastStateBlock" : "ap_block_pp0_stage1_subdone", "QuitState" : "ap_ST_fsm_pp0_stage1", "QuitStateIter" : "ap_enable_reg_pp0_iter4", "QuitStateBlock" : "ap_block_pp0_stage1_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "111", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268.fadd_32ns_32ns_32_4_full_dsp_1_U333", "Parent" : "110"},
-	{"ID" : "112", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268.fadd_32ns_32ns_32_4_full_dsp_1_U334", "Parent" : "110"},
-	{"ID" : "113", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268.fadd_32ns_32ns_32_4_full_dsp_1_U335", "Parent" : "110"},
-	{"ID" : "114", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268.fmul_32ns_32ns_32_3_max_dsp_1_U340", "Parent" : "110"},
-	{"ID" : "115", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268.fmul_32ns_32ns_32_3_max_dsp_1_U341", "Parent" : "110"},
-	{"ID" : "116", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268.fmul_32ns_32ns_32_3_max_dsp_1_U342", "Parent" : "110"},
-	{"ID" : "117", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268.fmul_32ns_32ns_32_3_max_dsp_1_U343", "Parent" : "110"},
+				"LoopDec" : {"FSMBitwidth" : "4", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage1", "LastStateIter" : "ap_enable_reg_pp0_iter2", "LastStateBlock" : "ap_block_pp0_stage1_subdone", "QuitState" : "ap_ST_fsm_pp0_stage1", "QuitStateIter" : "ap_enable_reg_pp0_iter2", "QuitStateBlock" : "ap_block_pp0_stage1_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+	{"ID" : "111", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268.fadd_32ns_32ns_32_2_full_dsp_1_U333", "Parent" : "110"},
+	{"ID" : "112", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268.faddfsub_32ns_32ns_32_2_full_dsp_1_U334", "Parent" : "110"},
+	{"ID" : "113", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268.fadd_32ns_32ns_32_2_full_dsp_1_U335", "Parent" : "110"},
+	{"ID" : "114", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268.fmul_32ns_32ns_32_2_max_dsp_1_U340", "Parent" : "110"},
+	{"ID" : "115", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268.fmul_32ns_32ns_32_2_max_dsp_1_U341", "Parent" : "110"},
+	{"ID" : "116", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268.fmul_32ns_32ns_32_2_max_dsp_1_U342", "Parent" : "110"},
+	{"ID" : "117", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268.fmul_32ns_32ns_32_2_max_dsp_1_U343", "Parent" : "110"},
 	{"ID" : "118", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268.flow_control_loop_pipe_sequential_init_U", "Parent" : "110"},
 	{"ID" : "119", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_290", "Parent" : "69", "Child" : ["120"],
 		"CDFG" : "qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2",
@@ -969,13 +969,13 @@ set RtlHierarchyInfo {[
 			{"Name" : "col_assign_loop", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
 	{"ID" : "120", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_290.flow_control_loop_pipe_sequential_init_U", "Parent" : "119"},
-	{"ID" : "121", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.faddfsub_32ns_32ns_32_4_full_dsp_1_U369", "Parent" : "69"},
-	{"ID" : "122", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.faddfsub_32ns_32ns_32_4_full_dsp_1_U370", "Parent" : "69"},
-	{"ID" : "123", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.faddfsub_32ns_32ns_32_4_full_dsp_1_U371", "Parent" : "69"},
-	{"ID" : "124", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.fmul_32ns_32ns_32_3_max_dsp_1_U372", "Parent" : "69"},
-	{"ID" : "125", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.fmul_32ns_32ns_32_3_max_dsp_1_U373", "Parent" : "69"},
-	{"ID" : "126", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.fmul_32ns_32ns_32_3_max_dsp_1_U374", "Parent" : "69"},
-	{"ID" : "127", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.fmul_32ns_32ns_32_3_max_dsp_1_U375", "Parent" : "69"},
+	{"ID" : "121", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.faddfsub_32ns_32ns_32_2_full_dsp_1_U369", "Parent" : "69"},
+	{"ID" : "122", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.fadd_32ns_32ns_32_2_full_dsp_1_U370", "Parent" : "69"},
+	{"ID" : "123", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.faddfsub_32ns_32ns_32_2_full_dsp_1_U371", "Parent" : "69"},
+	{"ID" : "124", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.fmul_32ns_32ns_32_2_max_dsp_1_U372", "Parent" : "69"},
+	{"ID" : "125", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.fmul_32ns_32ns_32_2_max_dsp_1_U373", "Parent" : "69"},
+	{"ID" : "126", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.fmul_32ns_32ns_32_2_max_dsp_1_U374", "Parent" : "69"},
+	{"ID" : "127", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.fmul_32ns_32ns_32_2_max_dsp_1_U375", "Parent" : "69"},
 	{"ID" : "128", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.to_rot_fifo_U", "Parent" : "69"},
 	{"ID" : "129", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.to_rot_1_fifo_U", "Parent" : "69"},
 	{"ID" : "130", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0.grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.to_rot_2_fifo_U", "Parent" : "69"},
@@ -1020,7 +1020,7 @@ set RtlHierarchyInfo {[
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "95", "EstimateLatencyMax" : "95",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "87", "EstimateLatencyMax" : "87",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -1124,7 +1124,7 @@ set RtlHierarchyInfo {[
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "33", "EstimateLatencyMax" : "33",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "25", "EstimateLatencyMax" : "25",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -1153,37 +1153,37 @@ set RtlHierarchyInfo {[
 			{"Name" : "C_im", "Type" : "Memory", "Direction" : "O"}],
 		"Loop" : [
 			{"Name" : "a_row_loop_b_col_loop", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter16", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter16", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "162", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fsub_32ns_32ns_32_4_full_dsp_1_U413", "Parent" : "161"},
-	{"ID" : "163", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U414", "Parent" : "161"},
-	{"ID" : "164", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fsub_32ns_32ns_32_4_full_dsp_1_U415", "Parent" : "161"},
-	{"ID" : "165", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U416", "Parent" : "161"},
-	{"ID" : "166", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fsub_32ns_32ns_32_4_full_dsp_1_U417", "Parent" : "161"},
-	{"ID" : "167", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U418", "Parent" : "161"},
-	{"ID" : "168", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fsub_32ns_32ns_32_4_full_dsp_1_U419", "Parent" : "161"},
-	{"ID" : "169", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U420", "Parent" : "161"},
-	{"ID" : "170", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U421", "Parent" : "161"},
-	{"ID" : "171", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U422", "Parent" : "161"},
-	{"ID" : "172", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U423", "Parent" : "161"},
-	{"ID" : "173", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U424", "Parent" : "161"},
-	{"ID" : "174", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U425", "Parent" : "161"},
-	{"ID" : "175", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U426", "Parent" : "161"},
-	{"ID" : "176", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U427", "Parent" : "161"},
-	{"ID" : "177", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U428", "Parent" : "161"},
-	{"ID" : "178", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U429", "Parent" : "161"},
-	{"ID" : "179", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U430", "Parent" : "161"},
-	{"ID" : "180", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U431", "Parent" : "161"},
-	{"ID" : "181", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U432", "Parent" : "161"},
-	{"ID" : "182", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U433", "Parent" : "161"},
-	{"ID" : "183", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U434", "Parent" : "161"},
-	{"ID" : "184", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U435", "Parent" : "161"},
-	{"ID" : "185", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U436", "Parent" : "161"},
-	{"ID" : "186", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U437", "Parent" : "161"},
-	{"ID" : "187", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U438", "Parent" : "161"},
-	{"ID" : "188", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U439", "Parent" : "161"},
-	{"ID" : "189", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U440", "Parent" : "161"},
-	{"ID" : "190", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U441", "Parent" : "161"},
-	{"ID" : "191", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U442", "Parent" : "161"},
+				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter8", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter8", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+	{"ID" : "162", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fsub_32ns_32ns_32_2_full_dsp_1_U413", "Parent" : "161"},
+	{"ID" : "163", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U414", "Parent" : "161"},
+	{"ID" : "164", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fsub_32ns_32ns_32_2_full_dsp_1_U415", "Parent" : "161"},
+	{"ID" : "165", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U416", "Parent" : "161"},
+	{"ID" : "166", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fsub_32ns_32ns_32_2_full_dsp_1_U417", "Parent" : "161"},
+	{"ID" : "167", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U418", "Parent" : "161"},
+	{"ID" : "168", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fsub_32ns_32ns_32_2_full_dsp_1_U419", "Parent" : "161"},
+	{"ID" : "169", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U420", "Parent" : "161"},
+	{"ID" : "170", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U421", "Parent" : "161"},
+	{"ID" : "171", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U422", "Parent" : "161"},
+	{"ID" : "172", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U423", "Parent" : "161"},
+	{"ID" : "173", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U424", "Parent" : "161"},
+	{"ID" : "174", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U425", "Parent" : "161"},
+	{"ID" : "175", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U426", "Parent" : "161"},
+	{"ID" : "176", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U427", "Parent" : "161"},
+	{"ID" : "177", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U428", "Parent" : "161"},
+	{"ID" : "178", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U429", "Parent" : "161"},
+	{"ID" : "179", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U430", "Parent" : "161"},
+	{"ID" : "180", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U431", "Parent" : "161"},
+	{"ID" : "181", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U432", "Parent" : "161"},
+	{"ID" : "182", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U433", "Parent" : "161"},
+	{"ID" : "183", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U434", "Parent" : "161"},
+	{"ID" : "184", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U435", "Parent" : "161"},
+	{"ID" : "185", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U436", "Parent" : "161"},
+	{"ID" : "186", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U437", "Parent" : "161"},
+	{"ID" : "187", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U438", "Parent" : "161"},
+	{"ID" : "188", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U439", "Parent" : "161"},
+	{"ID" : "189", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U440", "Parent" : "161"},
+	{"ID" : "190", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U441", "Parent" : "161"},
+	{"ID" : "191", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U442", "Parent" : "161"},
 	{"ID" : "192", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiplyAddTree_fu_136.flow_control_loop_pipe_sequential_init_U", "Parent" : "161"},
 	{"ID" : "193", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_U0.grp_matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158", "Parent" : "138", "Child" : ["194"],
 		"CDFG" : "matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6",
@@ -1215,7 +1215,7 @@ set RtlHierarchyInfo {[
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "95", "EstimateLatencyMax" : "95",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "87", "EstimateLatencyMax" : "87",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -1319,7 +1319,7 @@ set RtlHierarchyInfo {[
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "33", "EstimateLatencyMax" : "33",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "25", "EstimateLatencyMax" : "25",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -1348,37 +1348,37 @@ set RtlHierarchyInfo {[
 			{"Name" : "C_im", "Type" : "Memory", "Direction" : "O"}],
 		"Loop" : [
 			{"Name" : "a_row_loop_b_col_loop", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter16", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter16", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "219", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fsub_32ns_32ns_32_4_full_dsp_1_U413", "Parent" : "218"},
-	{"ID" : "220", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U414", "Parent" : "218"},
-	{"ID" : "221", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fsub_32ns_32ns_32_4_full_dsp_1_U415", "Parent" : "218"},
-	{"ID" : "222", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U416", "Parent" : "218"},
-	{"ID" : "223", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fsub_32ns_32ns_32_4_full_dsp_1_U417", "Parent" : "218"},
-	{"ID" : "224", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U418", "Parent" : "218"},
-	{"ID" : "225", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fsub_32ns_32ns_32_4_full_dsp_1_U419", "Parent" : "218"},
-	{"ID" : "226", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U420", "Parent" : "218"},
-	{"ID" : "227", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U421", "Parent" : "218"},
-	{"ID" : "228", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U422", "Parent" : "218"},
-	{"ID" : "229", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U423", "Parent" : "218"},
-	{"ID" : "230", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U424", "Parent" : "218"},
-	{"ID" : "231", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U425", "Parent" : "218"},
-	{"ID" : "232", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_4_full_dsp_1_U426", "Parent" : "218"},
-	{"ID" : "233", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U427", "Parent" : "218"},
-	{"ID" : "234", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U428", "Parent" : "218"},
-	{"ID" : "235", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U429", "Parent" : "218"},
-	{"ID" : "236", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U430", "Parent" : "218"},
-	{"ID" : "237", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U431", "Parent" : "218"},
-	{"ID" : "238", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U432", "Parent" : "218"},
-	{"ID" : "239", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U433", "Parent" : "218"},
-	{"ID" : "240", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U434", "Parent" : "218"},
-	{"ID" : "241", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U435", "Parent" : "218"},
-	{"ID" : "242", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U436", "Parent" : "218"},
-	{"ID" : "243", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U437", "Parent" : "218"},
-	{"ID" : "244", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U438", "Parent" : "218"},
-	{"ID" : "245", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U439", "Parent" : "218"},
-	{"ID" : "246", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U440", "Parent" : "218"},
-	{"ID" : "247", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U441", "Parent" : "218"},
-	{"ID" : "248", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_3_max_dsp_1_U442", "Parent" : "218"},
+				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter8", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter8", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+	{"ID" : "219", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fsub_32ns_32ns_32_2_full_dsp_1_U413", "Parent" : "218"},
+	{"ID" : "220", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U414", "Parent" : "218"},
+	{"ID" : "221", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fsub_32ns_32ns_32_2_full_dsp_1_U415", "Parent" : "218"},
+	{"ID" : "222", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U416", "Parent" : "218"},
+	{"ID" : "223", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fsub_32ns_32ns_32_2_full_dsp_1_U417", "Parent" : "218"},
+	{"ID" : "224", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U418", "Parent" : "218"},
+	{"ID" : "225", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fsub_32ns_32ns_32_2_full_dsp_1_U419", "Parent" : "218"},
+	{"ID" : "226", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U420", "Parent" : "218"},
+	{"ID" : "227", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U421", "Parent" : "218"},
+	{"ID" : "228", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U422", "Parent" : "218"},
+	{"ID" : "229", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U423", "Parent" : "218"},
+	{"ID" : "230", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U424", "Parent" : "218"},
+	{"ID" : "231", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U425", "Parent" : "218"},
+	{"ID" : "232", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fadd_32ns_32ns_32_2_full_dsp_1_U426", "Parent" : "218"},
+	{"ID" : "233", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U427", "Parent" : "218"},
+	{"ID" : "234", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U428", "Parent" : "218"},
+	{"ID" : "235", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U429", "Parent" : "218"},
+	{"ID" : "236", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U430", "Parent" : "218"},
+	{"ID" : "237", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U431", "Parent" : "218"},
+	{"ID" : "238", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U432", "Parent" : "218"},
+	{"ID" : "239", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U433", "Parent" : "218"},
+	{"ID" : "240", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U434", "Parent" : "218"},
+	{"ID" : "241", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U435", "Parent" : "218"},
+	{"ID" : "242", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U436", "Parent" : "218"},
+	{"ID" : "243", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U437", "Parent" : "218"},
+	{"ID" : "244", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U438", "Parent" : "218"},
+	{"ID" : "245", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U439", "Parent" : "218"},
+	{"ID" : "246", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U440", "Parent" : "218"},
+	{"ID" : "247", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U441", "Parent" : "218"},
+	{"ID" : "248", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.fmul_32ns_32ns_32_2_max_dsp_1_U442", "Parent" : "218"},
 	{"ID" : "249", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiplyAddTree_fu_136.flow_control_loop_pipe_sequential_init_U", "Parent" : "218"},
 	{"ID" : "250", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.grp_qr_single_iteration_4_s_fu_106.matrixMultiply_1_U0.grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158", "Parent" : "195", "Child" : ["251"],
 		"CDFG" : "matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6",
@@ -1477,13 +1477,13 @@ set RtlHierarchyInfo {[
 	{"ID" : "264", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.matrixToutStrm_i_fifo_U", "Parent" : "62"},
 	{"ID" : "265", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.matrixUinStrm_i_fifo_U", "Parent" : "62"},
 	{"ID" : "266", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.qr_iteration_4_U0.matrixUoutStrm_i_fifo_U", "Parent" : "62"},
-	{"ID" : "267", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0", "Parent" : "0", "Child" : ["268", "270", "381", "385"],
+	{"ID" : "267", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0", "Parent" : "0", "Child" : ["268", "271", "292", "313", "334", "335", "336", "337", "338", "339", "340", "341", "342", "343", "344", "345", "346", "347", "348", "349", "350", "351", "352", "353", "354", "355", "356", "357", "358", "359", "360", "361", "362", "363", "364", "365", "366"],
 		"CDFG" : "mdl_4_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "80", "EstimateLatencyMax" : "80",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "43", "EstimateLatencyMax" : "43",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -1494,421 +1494,49 @@ set RtlHierarchyInfo {[
 		"StartSource" : "2",
 		"StartFifo" : "start_for_mdl_4_U0_U",
 		"Port" : [
-			{"Name" : "args_num_snapshots", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["2"], "DependentChan" : "755", "DependentChanDepth" : "3", "DependentChanType" : "2",
+			{"Name" : "args_num_snapshots", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["2"], "DependentChan" : "736", "DependentChanDepth" : "3", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_num_snapshots_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "vectorCovarianceEigvalsStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["62"], "DependentChan" : "756", "DependentChanDepth" : "4", "DependentChanType" : "0",
+			{"Name" : "vectorCovarianceEigvalsStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["62"], "DependentChan" : "737", "DependentChanDepth" : "4", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "268", "SubInstance" : "grp_mdl_4_Pipeline_VITIS_LOOP_87_1_fu_78", "Port" : "vectorCovarianceEigvalsStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
+					{"ID" : "268", "SubInstance" : "grp_mdl_4_Pipeline_VITIS_LOOP_88_1_fu_118", "Port" : "vectorCovarianceEigvalsStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
 			{"Name" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "270", "SubInstance" : "grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88", "Port" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Inst_start_state" : "4", "Inst_end_state" : "5"}]},
+					{"ID" : "271", "SubInstance" : "grp_pow_generic_float_s_fu_128", "Port" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Inst_start_state" : "9", "Inst_end_state" : "17"},
+					{"ID" : "292", "SubInstance" : "grp_pow_generic_float_s_fu_150", "Port" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Inst_start_state" : "9", "Inst_end_state" : "17"},
+					{"ID" : "313", "SubInstance" : "grp_pow_generic_float_s_fu_171", "Port" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Inst_start_state" : "9", "Inst_end_state" : "17"}]},
 			{"Name" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "270", "SubInstance" : "grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88", "Port" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Inst_start_state" : "4", "Inst_end_state" : "5"}]},
+					{"ID" : "271", "SubInstance" : "grp_pow_generic_float_s_fu_128", "Port" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Inst_start_state" : "9", "Inst_end_state" : "17"},
+					{"ID" : "292", "SubInstance" : "grp_pow_generic_float_s_fu_150", "Port" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Inst_start_state" : "9", "Inst_end_state" : "17"},
+					{"ID" : "313", "SubInstance" : "grp_pow_generic_float_s_fu_171", "Port" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Inst_start_state" : "9", "Inst_end_state" : "17"}]},
 			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "270", "SubInstance" : "grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Inst_start_state" : "4", "Inst_end_state" : "5"}]},
+					{"ID" : "271", "SubInstance" : "grp_pow_generic_float_s_fu_128", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Inst_start_state" : "9", "Inst_end_state" : "17"},
+					{"ID" : "292", "SubInstance" : "grp_pow_generic_float_s_fu_150", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Inst_start_state" : "9", "Inst_end_state" : "17"},
+					{"ID" : "313", "SubInstance" : "grp_pow_generic_float_s_fu_171", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Inst_start_state" : "9", "Inst_end_state" : "17"}]},
 			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "270", "SubInstance" : "grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Inst_start_state" : "4", "Inst_end_state" : "5"}]},
+					{"ID" : "271", "SubInstance" : "grp_pow_generic_float_s_fu_128", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Inst_start_state" : "9", "Inst_end_state" : "17"},
+					{"ID" : "292", "SubInstance" : "grp_pow_generic_float_s_fu_150", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Inst_start_state" : "9", "Inst_end_state" : "17"},
+					{"ID" : "313", "SubInstance" : "grp_pow_generic_float_s_fu_171", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Inst_start_state" : "9", "Inst_end_state" : "17"}]},
 			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "270", "SubInstance" : "grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Inst_start_state" : "4", "Inst_end_state" : "5"}]},
+					{"ID" : "271", "SubInstance" : "grp_pow_generic_float_s_fu_128", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Inst_start_state" : "9", "Inst_end_state" : "17"},
+					{"ID" : "292", "SubInstance" : "grp_pow_generic_float_s_fu_150", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Inst_start_state" : "9", "Inst_end_state" : "17"},
+					{"ID" : "313", "SubInstance" : "grp_pow_generic_float_s_fu_171", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Inst_start_state" : "9", "Inst_end_state" : "17"}]},
 			{"Name" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "270", "SubInstance" : "grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88", "Port" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Inst_start_state" : "4", "Inst_end_state" : "5"}]},
+					{"ID" : "271", "SubInstance" : "grp_pow_generic_float_s_fu_128", "Port" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Inst_start_state" : "9", "Inst_end_state" : "17"},
+					{"ID" : "292", "SubInstance" : "grp_pow_generic_float_s_fu_150", "Port" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Inst_start_state" : "9", "Inst_end_state" : "17"},
+					{"ID" : "313", "SubInstance" : "grp_pow_generic_float_s_fu_171", "Port" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Inst_start_state" : "9", "Inst_end_state" : "17"}]},
 			{"Name" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "270", "SubInstance" : "grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88", "Port" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Inst_start_state" : "4", "Inst_end_state" : "5"}]}]},
-	{"ID" : "268", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_mdl_4_Pipeline_VITIS_LOOP_87_1_fu_78", "Parent" : "267", "Child" : ["269"],
-		"CDFG" : "mdl_4_Pipeline_VITIS_LOOP_87_1",
-		"Protocol" : "ap_ctrl_hs",
-		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
-		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
-		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "7", "EstimateLatencyMax" : "7",
-		"Combinational" : "0",
-		"Datapath" : "0",
-		"ClockEnable" : "0",
-		"HasSubDataflow" : "0",
-		"InDataflowNetwork" : "0",
-		"HasNonBlockingOperation" : "0",
-		"IsBlackBox" : "0",
-		"Port" : [
-			{"Name" : "vectorCovarianceEigvalsStrm", "Type" : "Fifo", "Direction" : "I",
-				"BlockSignal" : [
-					{"Name" : "vectorCovarianceEigvalsStrm_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "cond9_i_out", "Type" : "Vld", "Direction" : "O"},
-			{"Name" : "cond7_i_out", "Type" : "Vld", "Direction" : "O"},
-			{"Name" : "cond5_i_out", "Type" : "Vld", "Direction" : "O"},
-			{"Name" : "cond3_i_out", "Type" : "Vld", "Direction" : "O"}],
-		"Loop" : [
-			{"Name" : "VITIS_LOOP_87_1", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter2", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter2", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "269", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_mdl_4_Pipeline_VITIS_LOOP_87_1_fu_78.flow_control_loop_pipe_sequential_init_U", "Parent" : "268"},
-	{"ID" : "270", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88", "Parent" : "267", "Child" : ["271", "275", "278", "281", "284", "287", "289", "310", "331", "352", "353", "354", "355", "356", "357", "358", "359", "360", "361", "362", "363", "364", "365", "366", "367", "368", "369", "370", "371", "372", "373", "374", "375", "376", "377", "378", "379", "380"],
-		"CDFG" : "unrolled_mdl_cost_impl_4_0_1_2_3_s",
-		"Protocol" : "ap_ctrl_hs",
-		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
-		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
-		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "62", "EstimateLatencyMax" : "62",
-		"Combinational" : "0",
-		"Datapath" : "0",
-		"ClockEnable" : "0",
-		"HasSubDataflow" : "0",
-		"InDataflowNetwork" : "0",
-		"HasNonBlockingOperation" : "0",
-		"IsBlackBox" : "0",
-		"Port" : [
-			{"Name" : "numberSnapshots", "Type" : "None", "Direction" : "I"},
-			{"Name" : "eigvals_0_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "eigvals_1_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "eigvals_2_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "eigvals_3_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Type" : "Memory", "Direction" : "I",
-				"SubConnect" : [
-					{"ID" : "310", "SubInstance" : "grp_pow_generic_float_s_fu_215", "Port" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "289", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "331", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]},
-			{"Name" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Type" : "Memory", "Direction" : "I",
-				"SubConnect" : [
-					{"ID" : "310", "SubInstance" : "grp_pow_generic_float_s_fu_215", "Port" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "289", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "331", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]},
-			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Type" : "Memory", "Direction" : "I",
-				"SubConnect" : [
-					{"ID" : "310", "SubInstance" : "grp_pow_generic_float_s_fu_215", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "289", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "331", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]},
-			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Type" : "Memory", "Direction" : "I",
-				"SubConnect" : [
-					{"ID" : "310", "SubInstance" : "grp_pow_generic_float_s_fu_215", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "289", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "331", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]},
-			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Type" : "Memory", "Direction" : "I",
-				"SubConnect" : [
-					{"ID" : "310", "SubInstance" : "grp_pow_generic_float_s_fu_215", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "289", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "331", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]},
-			{"Name" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Type" : "Memory", "Direction" : "I",
-				"SubConnect" : [
-					{"ID" : "310", "SubInstance" : "grp_pow_generic_float_s_fu_215", "Port" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "289", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "331", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]},
-			{"Name" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Type" : "Memory", "Direction" : "I",
-				"SubConnect" : [
-					{"ID" : "310", "SubInstance" : "grp_pow_generic_float_s_fu_215", "Port" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "289", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "331", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]}]},
-	{"ID" : "271", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_1_fu_126", "Parent" : "270", "Child" : ["272", "273", "274"],
-		"CDFG" : "unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_1",
-		"Protocol" : "ap_ctrl_hs",
-		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
-		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
-		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "15", "EstimateLatencyMax" : "15",
-		"Combinational" : "0",
-		"Datapath" : "0",
-		"ClockEnable" : "0",
-		"HasSubDataflow" : "0",
-		"InDataflowNetwork" : "0",
-		"HasNonBlockingOperation" : "0",
-		"IsBlackBox" : "0",
-		"Port" : [
-			{"Name" : "eigvals_0_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "eigvals_1_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "eigvals_2_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "eigvals_3_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "sum_out", "Type" : "Vld", "Direction" : "O"}],
-		"Loop" : [
-			{"Name" : "VITIS_LOOP_11_1", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "3", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage1", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage1_subdone", "QuitState" : "ap_ST_fsm_pp0_stage1", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage1_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "272", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_1_fu_126.fadd_32ns_32ns_32_4_full_dsp_1_U526", "Parent" : "271"},
-	{"ID" : "273", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_1_fu_126.sparsemux_9_2_32_1_1_U527", "Parent" : "271"},
-	{"ID" : "274", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_1_fu_126.flow_control_loop_pipe_sequential_init_U", "Parent" : "271"},
-	{"ID" : "275", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_1_fu_139", "Parent" : "270", "Child" : ["276", "277"],
-		"CDFG" : "unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_1",
-		"Protocol" : "ap_ctrl_hs",
-		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
-		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
-		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "18", "EstimateLatencyMax" : "18",
-		"Combinational" : "0",
-		"Datapath" : "0",
-		"ClockEnable" : "0",
-		"HasSubDataflow" : "0",
-		"InDataflowNetwork" : "0",
-		"HasNonBlockingOperation" : "0",
-		"IsBlackBox" : "0",
-		"Port" : [
-			{"Name" : "eigvals_0_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "eigvals_1_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "eigvals_2_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "eigvals_3_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "product_out", "Type" : "Vld", "Direction" : "O"}],
-		"Loop" : [
-			{"Name" : "VITIS_LOOP_21_1", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "4", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "276", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_1_fu_139.sparsemux_9_2_32_1_1_U534", "Parent" : "275"},
-	{"ID" : "277", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_1_fu_139.flow_control_loop_pipe_sequential_init_U", "Parent" : "275"},
-	{"ID" : "278", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_16_fu_152", "Parent" : "270", "Child" : ["279", "280"],
-		"CDFG" : "unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_16",
-		"Protocol" : "ap_ctrl_hs",
-		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
-		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
-		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "11", "EstimateLatencyMax" : "11",
-		"Combinational" : "0",
-		"Datapath" : "0",
-		"ClockEnable" : "0",
-		"HasSubDataflow" : "0",
-		"InDataflowNetwork" : "0",
-		"HasNonBlockingOperation" : "0",
-		"IsBlackBox" : "0",
-		"Port" : [
-			{"Name" : "eigvals_1_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "eigvals_2_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "eigvals_3_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "sum_2_out", "Type" : "Vld", "Direction" : "O"}],
-		"Loop" : [
-			{"Name" : "VITIS_LOOP_11_1", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "3", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage1", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage1_subdone", "QuitState" : "ap_ST_fsm_pp0_stage1", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage1_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "279", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_16_fu_152.sparsemux_7_2_32_1_1_x_U576", "Parent" : "278"},
-	{"ID" : "280", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_16_fu_152.flow_control_loop_pipe_sequential_init_U", "Parent" : "278"},
-	{"ID" : "281", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_17_fu_163", "Parent" : "270", "Child" : ["282", "283"],
-		"CDFG" : "unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_17",
-		"Protocol" : "ap_ctrl_hs",
-		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
-		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
-		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "14", "EstimateLatencyMax" : "14",
-		"Combinational" : "0",
-		"Datapath" : "0",
-		"ClockEnable" : "0",
-		"HasSubDataflow" : "0",
-		"InDataflowNetwork" : "0",
-		"HasNonBlockingOperation" : "0",
-		"IsBlackBox" : "0",
-		"Port" : [
-			{"Name" : "eigvals_1_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "eigvals_2_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "eigvals_3_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "product_2_out", "Type" : "Vld", "Direction" : "O"}],
-		"Loop" : [
-			{"Name" : "VITIS_LOOP_21_1", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "4", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "282", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_17_fu_163.sparsemux_7_2_32_1_1_x_U583", "Parent" : "281"},
-	{"ID" : "283", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_17_fu_163.flow_control_loop_pipe_sequential_init_U", "Parent" : "281"},
-	{"ID" : "284", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_18_fu_174", "Parent" : "270", "Child" : ["285", "286"],
-		"CDFG" : "unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_18",
-		"Protocol" : "ap_ctrl_hs",
-		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
-		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
-		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "9", "EstimateLatencyMax" : "9",
-		"Combinational" : "0",
-		"Datapath" : "0",
-		"ClockEnable" : "0",
-		"HasSubDataflow" : "0",
-		"InDataflowNetwork" : "0",
-		"HasNonBlockingOperation" : "0",
-		"IsBlackBox" : "0",
-		"Port" : [
-			{"Name" : "eigvals_3_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "eigvals_2_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "sum_4_out", "Type" : "Vld", "Direction" : "O"}],
-		"Loop" : [
-			{"Name" : "VITIS_LOOP_11_1", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "3", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage1", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage1_subdone", "QuitState" : "ap_ST_fsm_pp0_stage1", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage1_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "285", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_18_fu_174.fadd_32ns_32ns_32_4_full_dsp_1_U588", "Parent" : "284"},
-	{"ID" : "286", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_18_fu_174.flow_control_loop_pipe_sequential_init_U", "Parent" : "284"},
-	{"ID" : "287", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_19_fu_183", "Parent" : "270", "Child" : ["288"],
-		"CDFG" : "unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_19",
-		"Protocol" : "ap_ctrl_hs",
-		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
-		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
-		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "10", "EstimateLatencyMax" : "10",
-		"Combinational" : "0",
-		"Datapath" : "0",
-		"ClockEnable" : "0",
-		"HasSubDataflow" : "0",
-		"InDataflowNetwork" : "0",
-		"HasNonBlockingOperation" : "0",
-		"IsBlackBox" : "0",
-		"Port" : [
-			{"Name" : "eigvals_3_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "eigvals_2_val", "Type" : "None", "Direction" : "I"},
-			{"Name" : "product_4_out", "Type" : "Vld", "Direction" : "O"}],
-		"Loop" : [
-			{"Name" : "VITIS_LOOP_21_1", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "4", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "288", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_19_fu_183.flow_control_loop_pipe_sequential_init_U", "Parent" : "287"},
-	{"ID" : "289", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192", "Parent" : "270", "Child" : ["290", "291", "292", "293", "294", "295", "296", "297", "298", "299", "300", "301", "302", "303", "304", "305", "306", "307", "308", "309"],
-		"CDFG" : "pow_generic_float_s",
-		"Protocol" : "ap_ctrl_hs",
-		"ControlExist" : "0", "ap_start" : "0", "ap_ready" : "0", "ap_done" : "0", "ap_continue" : "0", "ap_idle" : "0", "real_start" : "0",
-		"Pipeline" : "Aligned", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
-		"II" : "1",
-		"VariableLatency" : "0", "ExactLatency" : "11", "EstimateLatencyMin" : "11", "EstimateLatencyMax" : "11",
-		"Combinational" : "0",
-		"Datapath" : "1",
-		"ClockEnable" : "1",
-		"HasSubDataflow" : "0",
-		"InDataflowNetwork" : "0",
-		"HasNonBlockingOperation" : "0",
-		"IsBlackBox" : "0",
-		"Port" : [
-			{"Name" : "base_r", "Type" : "None", "Direction" : "I"},
-			{"Name" : "exp", "Type" : "None", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Type" : "Memory", "Direction" : "I"}]},
-	{"ID" : "290", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array_U", "Parent" : "289"},
-	{"ID" : "291", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.pow_reduce_anonymous_namespace_log0_lut_table_array_U", "Parent" : "289"},
-	{"ID" : "292", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array_U", "Parent" : "289"},
-	{"ID" : "293", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array_U", "Parent" : "289"},
-	{"ID" : "294", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array_U", "Parent" : "289"},
-	{"ID" : "295", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array_U", "Parent" : "289"},
-	{"ID" : "296", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array_U", "Parent" : "289"},
-	{"ID" : "297", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.mul_6ns_41ns_47_1_0_U540", "Parent" : "289"},
-	{"ID" : "298", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.mul_6ns_44ns_50_1_0_U541", "Parent" : "289"},
-	{"ID" : "299", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.mul_9s_45ns_52_1_0_U542", "Parent" : "289"},
-	{"ID" : "300", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.mul_10s_36s_36_1_0_U543", "Parent" : "289"},
-	{"ID" : "301", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.mul_23ns_23ns_46_1_0_U544", "Parent" : "289"},
-	{"ID" : "302", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.mul_42s_25s_66_1_0_U545", "Parent" : "289"},
-	{"ID" : "303", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.mul_25ns_6ns_31_1_0_U546", "Parent" : "289"},
-	{"ID" : "304", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.mul_39ns_4ns_43_1_0_U547", "Parent" : "289"},
-	{"ID" : "305", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.sparsemux_7_2_1_1_0_U548", "Parent" : "289"},
-	{"ID" : "306", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.sparsemux_7_2_1_1_0_U549", "Parent" : "289"},
-	{"ID" : "307", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.mul_18ns_18ns_36_1_0_U550", "Parent" : "289"},
-	{"ID" : "308", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.sparsemux_19_8_32_1_0_U551", "Parent" : "289"},
-	{"ID" : "309", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_192.mac_muladd_13s_12ns_16s_25_4_0_U552", "Parent" : "289"},
-	{"ID" : "310", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215", "Parent" : "270", "Child" : ["311", "312", "313", "314", "315", "316", "317", "318", "319", "320", "321", "322", "323", "324", "325", "326", "327", "328", "329", "330"],
-		"CDFG" : "pow_generic_float_s",
-		"Protocol" : "ap_ctrl_hs",
-		"ControlExist" : "0", "ap_start" : "0", "ap_ready" : "0", "ap_done" : "0", "ap_continue" : "0", "ap_idle" : "0", "real_start" : "0",
-		"Pipeline" : "Aligned", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
-		"II" : "1",
-		"VariableLatency" : "0", "ExactLatency" : "11", "EstimateLatencyMin" : "11", "EstimateLatencyMax" : "11",
-		"Combinational" : "0",
-		"Datapath" : "1",
-		"ClockEnable" : "1",
-		"HasSubDataflow" : "0",
-		"InDataflowNetwork" : "0",
-		"HasNonBlockingOperation" : "0",
-		"IsBlackBox" : "0",
-		"Port" : [
-			{"Name" : "base_r", "Type" : "None", "Direction" : "I"},
-			{"Name" : "exp", "Type" : "None", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Type" : "Memory", "Direction" : "I"}]},
-	{"ID" : "311", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array_U", "Parent" : "310"},
-	{"ID" : "312", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.pow_reduce_anonymous_namespace_log0_lut_table_array_U", "Parent" : "310"},
-	{"ID" : "313", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array_U", "Parent" : "310"},
-	{"ID" : "314", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array_U", "Parent" : "310"},
-	{"ID" : "315", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array_U", "Parent" : "310"},
-	{"ID" : "316", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array_U", "Parent" : "310"},
-	{"ID" : "317", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array_U", "Parent" : "310"},
-	{"ID" : "318", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.mul_6ns_41ns_47_1_0_U540", "Parent" : "310"},
-	{"ID" : "319", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.mul_6ns_44ns_50_1_0_U541", "Parent" : "310"},
-	{"ID" : "320", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.mul_9s_45ns_52_1_0_U542", "Parent" : "310"},
-	{"ID" : "321", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.mul_10s_36s_36_1_0_U543", "Parent" : "310"},
-	{"ID" : "322", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.mul_23ns_23ns_46_1_0_U544", "Parent" : "310"},
-	{"ID" : "323", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.mul_42s_25s_66_1_0_U545", "Parent" : "310"},
-	{"ID" : "324", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.mul_25ns_6ns_31_1_0_U546", "Parent" : "310"},
-	{"ID" : "325", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.mul_39ns_4ns_43_1_0_U547", "Parent" : "310"},
-	{"ID" : "326", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.sparsemux_7_2_1_1_0_U548", "Parent" : "310"},
-	{"ID" : "327", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.sparsemux_7_2_1_1_0_U549", "Parent" : "310"},
-	{"ID" : "328", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.mul_18ns_18ns_36_1_0_U550", "Parent" : "310"},
-	{"ID" : "329", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.sparsemux_19_8_32_1_0_U551", "Parent" : "310"},
-	{"ID" : "330", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_215.mac_muladd_13s_12ns_16s_25_4_0_U552", "Parent" : "310"},
-	{"ID" : "331", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236", "Parent" : "270", "Child" : ["332", "333", "334", "335", "336", "337", "338", "339", "340", "341", "342", "343", "344", "345", "346", "347", "348", "349", "350", "351"],
-		"CDFG" : "pow_generic_float_s",
-		"Protocol" : "ap_ctrl_hs",
-		"ControlExist" : "0", "ap_start" : "0", "ap_ready" : "0", "ap_done" : "0", "ap_continue" : "0", "ap_idle" : "0", "real_start" : "0",
-		"Pipeline" : "Aligned", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
-		"II" : "1",
-		"VariableLatency" : "0", "ExactLatency" : "11", "EstimateLatencyMin" : "11", "EstimateLatencyMax" : "11",
-		"Combinational" : "0",
-		"Datapath" : "1",
-		"ClockEnable" : "1",
-		"HasSubDataflow" : "0",
-		"InDataflowNetwork" : "0",
-		"HasNonBlockingOperation" : "0",
-		"IsBlackBox" : "0",
-		"Port" : [
-			{"Name" : "base_r", "Type" : "None", "Direction" : "I"},
-			{"Name" : "exp", "Type" : "None", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Type" : "Memory", "Direction" : "I"},
-			{"Name" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Type" : "Memory", "Direction" : "I"}]},
-	{"ID" : "332", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array_U", "Parent" : "331"},
-	{"ID" : "333", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.pow_reduce_anonymous_namespace_log0_lut_table_array_U", "Parent" : "331"},
-	{"ID" : "334", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array_U", "Parent" : "331"},
-	{"ID" : "335", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array_U", "Parent" : "331"},
-	{"ID" : "336", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array_U", "Parent" : "331"},
-	{"ID" : "337", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array_U", "Parent" : "331"},
-	{"ID" : "338", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array_U", "Parent" : "331"},
-	{"ID" : "339", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.mul_6ns_41ns_47_1_0_U540", "Parent" : "331"},
-	{"ID" : "340", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.mul_6ns_44ns_50_1_0_U541", "Parent" : "331"},
-	{"ID" : "341", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.mul_9s_45ns_52_1_0_U542", "Parent" : "331"},
-	{"ID" : "342", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.mul_10s_36s_36_1_0_U543", "Parent" : "331"},
-	{"ID" : "343", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.mul_23ns_23ns_46_1_0_U544", "Parent" : "331"},
-	{"ID" : "344", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.mul_42s_25s_66_1_0_U545", "Parent" : "331"},
-	{"ID" : "345", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.mul_25ns_6ns_31_1_0_U546", "Parent" : "331"},
-	{"ID" : "346", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.mul_39ns_4ns_43_1_0_U547", "Parent" : "331"},
-	{"ID" : "347", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.sparsemux_7_2_1_1_0_U548", "Parent" : "331"},
-	{"ID" : "348", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.sparsemux_7_2_1_1_0_U549", "Parent" : "331"},
-	{"ID" : "349", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.mul_18ns_18ns_36_1_0_U550", "Parent" : "331"},
-	{"ID" : "350", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.sparsemux_19_8_32_1_0_U551", "Parent" : "331"},
-	{"ID" : "351", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.grp_pow_generic_float_s_fu_236.mac_muladd_13s_12ns_16s_25_4_0_U552", "Parent" : "331"},
-	{"ID" : "352", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.fadd_32ns_32ns_32_4_full_dsp_1_U596", "Parent" : "270"},
-	{"ID" : "353", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.fmul_32ns_32ns_32_3_max_dsp_1_U597", "Parent" : "270"},
-	{"ID" : "354", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.fmul_32ns_32ns_32_3_max_dsp_1_U598", "Parent" : "270"},
-	{"ID" : "355", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.fmul_32ns_32ns_32_3_max_dsp_1_U599", "Parent" : "270"},
-	{"ID" : "356", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.fdiv_32ns_32ns_32_9_no_dsp_1_U600", "Parent" : "270"},
-	{"ID" : "357", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.fdiv_32ns_32ns_32_9_no_dsp_1_U601", "Parent" : "270"},
-	{"ID" : "358", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.fdiv_32ns_32ns_32_9_no_dsp_1_U602", "Parent" : "270"},
-	{"ID" : "359", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.sitofp_32ns_32_4_no_dsp_1_U603", "Parent" : "270"},
-	{"ID" : "360", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.sitofp_32ns_32_4_no_dsp_1_U604", "Parent" : "270"},
-	{"ID" : "361", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.sitofp_32ns_32_4_no_dsp_1_U605", "Parent" : "270"},
-	{"ID" : "362", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.fptrunc_64ns_32_2_no_dsp_1_U606", "Parent" : "270"},
-	{"ID" : "363", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.fptrunc_64ns_32_2_no_dsp_1_U607", "Parent" : "270"},
-	{"ID" : "364", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.fptrunc_64ns_32_2_no_dsp_1_U608", "Parent" : "270"},
-	{"ID" : "365", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.fptrunc_64ns_32_2_no_dsp_1_U609", "Parent" : "270"},
-	{"ID" : "366", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.fpext_32ns_64_2_no_dsp_1_U610", "Parent" : "270"},
-	{"ID" : "367", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.fpext_32ns_64_2_no_dsp_1_U611", "Parent" : "270"},
-	{"ID" : "368", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.fpext_32ns_64_2_no_dsp_1_U612", "Parent" : "270"},
-	{"ID" : "369", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.fpext_32ns_64_2_no_dsp_1_U613", "Parent" : "270"},
-	{"ID" : "370", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.flog_32ns_32ns_32_9_full_dsp_1_U614", "Parent" : "270"},
-	{"ID" : "371", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.flog_32ns_32ns_32_9_full_dsp_1_U615", "Parent" : "270"},
-	{"ID" : "372", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.flog_32ns_32ns_32_9_full_dsp_1_U616", "Parent" : "270"},
-	{"ID" : "373", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.dadd_64ns_64ns_64_5_full_dsp_1_U617", "Parent" : "270"},
-	{"ID" : "374", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.dadd_64ns_64ns_64_5_full_dsp_1_U618", "Parent" : "270"},
-	{"ID" : "375", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.dadd_64ns_64ns_64_5_full_dsp_1_U619", "Parent" : "270"},
-	{"ID" : "376", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.dadd_64ns_64ns_64_5_full_dsp_1_U620", "Parent" : "270"},
-	{"ID" : "377", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.dmul_64ns_64ns_64_5_max_dsp_1_U621", "Parent" : "270"},
-	{"ID" : "378", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.dmul_64ns_64ns_64_5_max_dsp_1_U622", "Parent" : "270"},
-	{"ID" : "379", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.dmul_64ns_64ns_64_5_max_dsp_1_U623", "Parent" : "270"},
-	{"ID" : "380", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88.dmul_64ns_64ns_64_5_max_dsp_1_U624", "Parent" : "270"},
-	{"ID" : "381", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_mdl_4_Pipeline_VITIS_LOOP_30_1_fu_111", "Parent" : "267", "Child" : ["382", "383", "384"],
-		"CDFG" : "mdl_4_Pipeline_VITIS_LOOP_30_1",
+					{"ID" : "271", "SubInstance" : "grp_pow_generic_float_s_fu_128", "Port" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Inst_start_state" : "9", "Inst_end_state" : "17"},
+					{"ID" : "292", "SubInstance" : "grp_pow_generic_float_s_fu_150", "Port" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Inst_start_state" : "9", "Inst_end_state" : "17"},
+					{"ID" : "313", "SubInstance" : "grp_pow_generic_float_s_fu_171", "Port" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Inst_start_state" : "9", "Inst_end_state" : "17"}]}]},
+	{"ID" : "268", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_mdl_4_Pipeline_VITIS_LOOP_88_1_fu_118", "Parent" : "267", "Child" : ["269", "270"],
+		"CDFG" : "mdl_4_Pipeline_VITIS_LOOP_88_1",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
@@ -1922,19 +1550,184 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "costs_1", "Type" : "None", "Direction" : "I"},
-			{"Name" : "costs_2", "Type" : "None", "Direction" : "I"},
-			{"Name" : "costs_3", "Type" : "None", "Direction" : "I"},
-			{"Name" : "costs", "Type" : "None", "Direction" : "I"},
-			{"Name" : "min_idx_out", "Type" : "Vld", "Direction" : "O"}],
+			{"Name" : "vectorCovarianceEigvalsStrm", "Type" : "Fifo", "Direction" : "I",
+				"BlockSignal" : [
+					{"Name" : "vectorCovarianceEigvalsStrm_blk_n", "Type" : "RtlSignal"}]},
+			{"Name" : "eigvals_3_out", "Type" : "Vld", "Direction" : "O"},
+			{"Name" : "eigvals_2_out", "Type" : "Vld", "Direction" : "O"},
+			{"Name" : "eigvals_1_out", "Type" : "Vld", "Direction" : "O"},
+			{"Name" : "eigvals_out", "Type" : "Vld", "Direction" : "O"}],
 		"Loop" : [
-			{"Name" : "VITIS_LOOP_30_1", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter2", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter2", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "382", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_mdl_4_Pipeline_VITIS_LOOP_30_1_fu_111.sparsemux_7_2_32_1_1_x0_U636", "Parent" : "381"},
-	{"ID" : "383", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_mdl_4_Pipeline_VITIS_LOOP_30_1_fu_111.sparsemux_9_2_32_1_1_U637", "Parent" : "381"},
-	{"ID" : "384", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_mdl_4_Pipeline_VITIS_LOOP_30_1_fu_111.flow_control_loop_pipe_sequential_init_U", "Parent" : "381"},
-	{"ID" : "385", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.fcmp_32ns_32ns_1_2_no_dsp_1_U644", "Parent" : "267"},
-	{"ID" : "386", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0", "Parent" : "0", "Child" : ["387", "388", "389", "390", "391", "392", "393", "395", "397"],
+			{"Name" : "VITIS_LOOP_88_1", "PipelineType" : "UPC",
+				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_state1", "FirstStateIter" : "", "FirstStateBlock" : "ap_ST_fsm_state1_blk", "LastState" : "ap_ST_fsm_state1", "LastStateIter" : "", "LastStateBlock" : "ap_ST_fsm_state1_blk", "QuitState" : "ap_ST_fsm_state1", "QuitStateIter" : "", "QuitStateBlock" : "ap_ST_fsm_state1_blk", "OneDepthLoop" : "1", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+	{"ID" : "269", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_mdl_4_Pipeline_VITIS_LOOP_88_1_fu_118.fcmp_32ns_32ns_1_1_no_dsp_1_U522", "Parent" : "268"},
+	{"ID" : "270", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_mdl_4_Pipeline_VITIS_LOOP_88_1_fu_118.flow_control_loop_pipe_sequential_init_U", "Parent" : "268"},
+	{"ID" : "271", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128", "Parent" : "267", "Child" : ["272", "273", "274", "275", "276", "277", "278", "279", "280", "281", "282", "283", "284", "285", "286", "287", "288", "289", "290", "291"],
+		"CDFG" : "pow_generic_float_s",
+		"Protocol" : "ap_ctrl_hs",
+		"ControlExist" : "0", "ap_start" : "0", "ap_ready" : "0", "ap_done" : "0", "ap_continue" : "0", "ap_idle" : "0", "real_start" : "0",
+		"Pipeline" : "Aligned", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
+		"II" : "1",
+		"VariableLatency" : "0", "ExactLatency" : "7", "EstimateLatencyMin" : "7", "EstimateLatencyMax" : "7",
+		"Combinational" : "0",
+		"Datapath" : "1",
+		"ClockEnable" : "1",
+		"HasSubDataflow" : "0",
+		"InDataflowNetwork" : "0",
+		"HasNonBlockingOperation" : "0",
+		"IsBlackBox" : "0",
+		"Port" : [
+			{"Name" : "base_r", "Type" : "None", "Direction" : "I"},
+			{"Name" : "exp", "Type" : "None", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Type" : "Memory", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Type" : "Memory", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Type" : "Memory", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Type" : "Memory", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Type" : "Memory", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Type" : "Memory", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Type" : "Memory", "Direction" : "I"}]},
+	{"ID" : "272", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array_U", "Parent" : "271"},
+	{"ID" : "273", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.pow_reduce_anonymous_namespace_log0_lut_table_array_U", "Parent" : "271"},
+	{"ID" : "274", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array_U", "Parent" : "271"},
+	{"ID" : "275", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array_U", "Parent" : "271"},
+	{"ID" : "276", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array_U", "Parent" : "271"},
+	{"ID" : "277", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array_U", "Parent" : "271"},
+	{"ID" : "278", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array_U", "Parent" : "271"},
+	{"ID" : "279", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.mul_6ns_41ns_47_1_0_U528", "Parent" : "271"},
+	{"ID" : "280", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.mul_6ns_44ns_50_1_0_U529", "Parent" : "271"},
+	{"ID" : "281", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.mul_9s_45ns_52_1_0_U530", "Parent" : "271"},
+	{"ID" : "282", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.mul_10s_36s_36_1_0_U531", "Parent" : "271"},
+	{"ID" : "283", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.mul_23ns_23ns_46_1_0_U532", "Parent" : "271"},
+	{"ID" : "284", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.mul_42s_25s_66_1_0_U533", "Parent" : "271"},
+	{"ID" : "285", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.mul_25ns_6ns_31_1_0_U534", "Parent" : "271"},
+	{"ID" : "286", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.mul_39ns_4ns_43_1_0_U535", "Parent" : "271"},
+	{"ID" : "287", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.sparsemux_7_2_1_1_0_U536", "Parent" : "271"},
+	{"ID" : "288", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.sparsemux_7_2_1_1_0_U537", "Parent" : "271"},
+	{"ID" : "289", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.mul_18ns_18ns_36_1_0_U538", "Parent" : "271"},
+	{"ID" : "290", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.sparsemux_19_8_32_1_0_U539", "Parent" : "271"},
+	{"ID" : "291", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_128.mac_muladd_13s_12ns_16s_25_4_0_U540", "Parent" : "271"},
+	{"ID" : "292", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150", "Parent" : "267", "Child" : ["293", "294", "295", "296", "297", "298", "299", "300", "301", "302", "303", "304", "305", "306", "307", "308", "309", "310", "311", "312"],
+		"CDFG" : "pow_generic_float_s",
+		"Protocol" : "ap_ctrl_hs",
+		"ControlExist" : "0", "ap_start" : "0", "ap_ready" : "0", "ap_done" : "0", "ap_continue" : "0", "ap_idle" : "0", "real_start" : "0",
+		"Pipeline" : "Aligned", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
+		"II" : "1",
+		"VariableLatency" : "0", "ExactLatency" : "7", "EstimateLatencyMin" : "7", "EstimateLatencyMax" : "7",
+		"Combinational" : "0",
+		"Datapath" : "1",
+		"ClockEnable" : "1",
+		"HasSubDataflow" : "0",
+		"InDataflowNetwork" : "0",
+		"HasNonBlockingOperation" : "0",
+		"IsBlackBox" : "0",
+		"Port" : [
+			{"Name" : "base_r", "Type" : "None", "Direction" : "I"},
+			{"Name" : "exp", "Type" : "None", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Type" : "Memory", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Type" : "Memory", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Type" : "Memory", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Type" : "Memory", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Type" : "Memory", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Type" : "Memory", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Type" : "Memory", "Direction" : "I"}]},
+	{"ID" : "293", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array_U", "Parent" : "292"},
+	{"ID" : "294", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.pow_reduce_anonymous_namespace_log0_lut_table_array_U", "Parent" : "292"},
+	{"ID" : "295", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array_U", "Parent" : "292"},
+	{"ID" : "296", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array_U", "Parent" : "292"},
+	{"ID" : "297", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array_U", "Parent" : "292"},
+	{"ID" : "298", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array_U", "Parent" : "292"},
+	{"ID" : "299", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array_U", "Parent" : "292"},
+	{"ID" : "300", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.mul_6ns_41ns_47_1_0_U528", "Parent" : "292"},
+	{"ID" : "301", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.mul_6ns_44ns_50_1_0_U529", "Parent" : "292"},
+	{"ID" : "302", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.mul_9s_45ns_52_1_0_U530", "Parent" : "292"},
+	{"ID" : "303", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.mul_10s_36s_36_1_0_U531", "Parent" : "292"},
+	{"ID" : "304", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.mul_23ns_23ns_46_1_0_U532", "Parent" : "292"},
+	{"ID" : "305", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.mul_42s_25s_66_1_0_U533", "Parent" : "292"},
+	{"ID" : "306", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.mul_25ns_6ns_31_1_0_U534", "Parent" : "292"},
+	{"ID" : "307", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.mul_39ns_4ns_43_1_0_U535", "Parent" : "292"},
+	{"ID" : "308", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.sparsemux_7_2_1_1_0_U536", "Parent" : "292"},
+	{"ID" : "309", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.sparsemux_7_2_1_1_0_U537", "Parent" : "292"},
+	{"ID" : "310", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.mul_18ns_18ns_36_1_0_U538", "Parent" : "292"},
+	{"ID" : "311", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.sparsemux_19_8_32_1_0_U539", "Parent" : "292"},
+	{"ID" : "312", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_150.mac_muladd_13s_12ns_16s_25_4_0_U540", "Parent" : "292"},
+	{"ID" : "313", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171", "Parent" : "267", "Child" : ["314", "315", "316", "317", "318", "319", "320", "321", "322", "323", "324", "325", "326", "327", "328", "329", "330", "331", "332", "333"],
+		"CDFG" : "pow_generic_float_s",
+		"Protocol" : "ap_ctrl_hs",
+		"ControlExist" : "0", "ap_start" : "0", "ap_ready" : "0", "ap_done" : "0", "ap_continue" : "0", "ap_idle" : "0", "real_start" : "0",
+		"Pipeline" : "Aligned", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
+		"II" : "1",
+		"VariableLatency" : "0", "ExactLatency" : "7", "EstimateLatencyMin" : "7", "EstimateLatencyMax" : "7",
+		"Combinational" : "0",
+		"Datapath" : "1",
+		"ClockEnable" : "1",
+		"HasSubDataflow" : "0",
+		"InDataflowNetwork" : "0",
+		"HasNonBlockingOperation" : "0",
+		"IsBlackBox" : "0",
+		"Port" : [
+			{"Name" : "base_r", "Type" : "None", "Direction" : "I"},
+			{"Name" : "exp", "Type" : "None", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Type" : "Memory", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Type" : "Memory", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Type" : "Memory", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Type" : "Memory", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Type" : "Memory", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Type" : "Memory", "Direction" : "I"},
+			{"Name" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Type" : "Memory", "Direction" : "I"}]},
+	{"ID" : "314", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array_U", "Parent" : "313"},
+	{"ID" : "315", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.pow_reduce_anonymous_namespace_log0_lut_table_array_U", "Parent" : "313"},
+	{"ID" : "316", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array_U", "Parent" : "313"},
+	{"ID" : "317", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array_U", "Parent" : "313"},
+	{"ID" : "318", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array_U", "Parent" : "313"},
+	{"ID" : "319", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array_U", "Parent" : "313"},
+	{"ID" : "320", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array_U", "Parent" : "313"},
+	{"ID" : "321", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.mul_6ns_41ns_47_1_0_U528", "Parent" : "313"},
+	{"ID" : "322", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.mul_6ns_44ns_50_1_0_U529", "Parent" : "313"},
+	{"ID" : "323", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.mul_9s_45ns_52_1_0_U530", "Parent" : "313"},
+	{"ID" : "324", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.mul_10s_36s_36_1_0_U531", "Parent" : "313"},
+	{"ID" : "325", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.mul_23ns_23ns_46_1_0_U532", "Parent" : "313"},
+	{"ID" : "326", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.mul_42s_25s_66_1_0_U533", "Parent" : "313"},
+	{"ID" : "327", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.mul_25ns_6ns_31_1_0_U534", "Parent" : "313"},
+	{"ID" : "328", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.mul_39ns_4ns_43_1_0_U535", "Parent" : "313"},
+	{"ID" : "329", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.sparsemux_7_2_1_1_0_U536", "Parent" : "313"},
+	{"ID" : "330", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.sparsemux_7_2_1_1_0_U537", "Parent" : "313"},
+	{"ID" : "331", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.mul_18ns_18ns_36_1_0_U538", "Parent" : "313"},
+	{"ID" : "332", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.sparsemux_19_8_32_1_0_U539", "Parent" : "313"},
+	{"ID" : "333", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.grp_pow_generic_float_s_fu_171.mac_muladd_13s_12ns_16s_25_4_0_U540", "Parent" : "313"},
+	{"ID" : "334", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.fadd_32ns_32ns_32_2_full_dsp_1_U563", "Parent" : "267"},
+	{"ID" : "335", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.fadd_32ns_32ns_32_2_full_dsp_1_U564", "Parent" : "267"},
+	{"ID" : "336", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.fadd_32ns_32ns_32_2_full_dsp_1_U565", "Parent" : "267"},
+	{"ID" : "337", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.fmul_32ns_32ns_32_2_max_dsp_1_U566", "Parent" : "267"},
+	{"ID" : "338", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.fmul_32ns_32ns_32_2_max_dsp_1_U567", "Parent" : "267"},
+	{"ID" : "339", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.fmul_32ns_32ns_32_2_max_dsp_1_U568", "Parent" : "267"},
+	{"ID" : "340", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.fdiv_32ns_32ns_32_6_no_dsp_1_U569", "Parent" : "267"},
+	{"ID" : "341", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.fdiv_32ns_32ns_32_6_no_dsp_1_U570", "Parent" : "267"},
+	{"ID" : "342", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.fdiv_32ns_32ns_32_6_no_dsp_1_U571", "Parent" : "267"},
+	{"ID" : "343", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.sitofp_32ns_32_2_no_dsp_1_U572", "Parent" : "267"},
+	{"ID" : "344", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.sitofp_32ns_32_2_no_dsp_1_U573", "Parent" : "267"},
+	{"ID" : "345", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.sitofp_32ns_32_2_no_dsp_1_U574", "Parent" : "267"},
+	{"ID" : "346", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.fptrunc_64ns_32_1_no_dsp_1_U575", "Parent" : "267"},
+	{"ID" : "347", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.fptrunc_64ns_32_1_no_dsp_1_U576", "Parent" : "267"},
+	{"ID" : "348", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.fptrunc_64ns_32_1_no_dsp_1_U577", "Parent" : "267"},
+	{"ID" : "349", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.fptrunc_64ns_32_1_no_dsp_1_U578", "Parent" : "267"},
+	{"ID" : "350", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.fpext_32ns_64_1_no_dsp_1_U579", "Parent" : "267"},
+	{"ID" : "351", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.fpext_32ns_64_1_no_dsp_1_U580", "Parent" : "267"},
+	{"ID" : "352", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.fpext_32ns_64_1_no_dsp_1_U581", "Parent" : "267"},
+	{"ID" : "353", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.fpext_32ns_64_1_no_dsp_1_U582", "Parent" : "267"},
+	{"ID" : "354", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.fcmp_32ns_32ns_1_1_no_dsp_1_U583", "Parent" : "267"},
+	{"ID" : "355", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.flog_32ns_32ns_32_5_full_dsp_1_U584", "Parent" : "267"},
+	{"ID" : "356", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.flog_32ns_32ns_32_5_full_dsp_1_U585", "Parent" : "267"},
+	{"ID" : "357", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.flog_32ns_32ns_32_5_full_dsp_1_U586", "Parent" : "267"},
+	{"ID" : "358", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.dadd_64ns_64ns_64_4_full_dsp_1_U587", "Parent" : "267"},
+	{"ID" : "359", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.dadd_64ns_64ns_64_4_full_dsp_1_U588", "Parent" : "267"},
+	{"ID" : "360", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.dadd_64ns_64ns_64_4_full_dsp_1_U589", "Parent" : "267"},
+	{"ID" : "361", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.dadd_64ns_64ns_64_4_full_dsp_1_U590", "Parent" : "267"},
+	{"ID" : "362", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.dmul_64ns_64ns_64_4_max_dsp_1_U591", "Parent" : "267"},
+	{"ID" : "363", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.dmul_64ns_64ns_64_4_max_dsp_1_U592", "Parent" : "267"},
+	{"ID" : "364", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.dmul_64ns_64ns_64_4_max_dsp_1_U593", "Parent" : "267"},
+	{"ID" : "365", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.dmul_64ns_64ns_64_4_max_dsp_1_U594", "Parent" : "267"},
+	{"ID" : "366", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.mdl_4_U0.sparsemux_7_2_32_1_1_x_U595", "Parent" : "267"},
+	{"ID" : "367", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0", "Parent" : "0", "Child" : ["368", "369", "370", "371", "372", "373", "374", "376", "378"],
 		"CDFG" : "partition_least_squares_4_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "1",
@@ -1949,23 +1742,23 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "p_read", "Type" : "None", "Direction" : "I", "DependentProc" : ["267"], "DependentChan" : "759", "DependentChanDepth" : "2", "DependentChanType" : "1"},
-			{"Name" : "matrixCovarianceEigvecsStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["62"], "DependentChan" : "757", "DependentChanDepth" : "16", "DependentChanType" : "0",
+			{"Name" : "p_read", "Type" : "None", "Direction" : "I", "DependentProc" : ["267"], "DependentChan" : "740", "DependentChanDepth" : "2", "DependentChanType" : "1"},
+			{"Name" : "matrixCovarianceEigvecsStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["62"], "DependentChan" : "738", "DependentChanDepth" : "16", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "393", "SubInstance" : "grp_partition_least_squares_4_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2_fu_60", "Port" : "matrixCovarianceEigvecsStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
-			{"Name" : "matrixTempLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["399"], "DependentChan" : "760", "DependentChanDepth" : "9", "DependentChanType" : "0",
+					{"ID" : "374", "SubInstance" : "grp_partition_least_squares_4_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2_fu_60", "Port" : "matrixCovarianceEigvecsStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
+			{"Name" : "matrixTempLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["380"], "DependentChan" : "741", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "397", "SubInstance" : "grp_partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6_fu_79", "Port" : "matrixTempLeastSquaresAStrm", "Inst_start_state" : "6", "Inst_end_state" : "7"}]},
-			{"Name" : "matrixLeastSquaresBStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["402","531"], "DependentChan" : "761", "DependentChanDepth" : "9", "DependentChanType" : "0",
+					{"ID" : "378", "SubInstance" : "grp_partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6_fu_79", "Port" : "matrixTempLeastSquaresAStrm", "Inst_start_state" : "6", "Inst_end_state" : "7"}]},
+			{"Name" : "matrixLeastSquaresBStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["383","512"], "DependentChan" : "742", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "397", "SubInstance" : "grp_partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6_fu_79", "Port" : "matrixLeastSquaresBStrm", "Inst_start_state" : "6", "Inst_end_state" : "7"}]}]},
-	{"ID" : "387", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.matrixEigvecs_re_U", "Parent" : "386"},
-	{"ID" : "388", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.matrixEigvecs_im_U", "Parent" : "386"},
-	{"ID" : "389", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.matrixA_re_U", "Parent" : "386"},
-	{"ID" : "390", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.matrixA_im_U", "Parent" : "386"},
-	{"ID" : "391", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.matrixB_re_U", "Parent" : "386"},
-	{"ID" : "392", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.matrixB_im_U", "Parent" : "386"},
-	{"ID" : "393", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.grp_partition_least_squares_4_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2_fu_60", "Parent" : "386", "Child" : ["394"],
+					{"ID" : "378", "SubInstance" : "grp_partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6_fu_79", "Port" : "matrixLeastSquaresBStrm", "Inst_start_state" : "6", "Inst_end_state" : "7"}]}]},
+	{"ID" : "368", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.matrixEigvecs_re_U", "Parent" : "367"},
+	{"ID" : "369", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.matrixEigvecs_im_U", "Parent" : "367"},
+	{"ID" : "370", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.matrixA_re_U", "Parent" : "367"},
+	{"ID" : "371", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.matrixA_im_U", "Parent" : "367"},
+	{"ID" : "372", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.matrixB_re_U", "Parent" : "367"},
+	{"ID" : "373", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.matrixB_im_U", "Parent" : "367"},
+	{"ID" : "374", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.grp_partition_least_squares_4_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2_fu_60", "Parent" : "367", "Child" : ["375"],
 		"CDFG" : "partition_least_squares_4_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -1988,8 +1781,8 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_34_1_VITIS_LOOP_35_2", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "394", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.grp_partition_least_squares_4_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2_fu_60.flow_control_loop_pipe_sequential_init_U", "Parent" : "393"},
-	{"ID" : "395", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.grp_partition_least_squares_4_Pipeline_VITIS_LOOP_41_3_VITIS_LOOP_42_4_fu_68", "Parent" : "386", "Child" : ["396"],
+	{"ID" : "375", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.grp_partition_least_squares_4_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2_fu_60.flow_control_loop_pipe_sequential_init_U", "Parent" : "374"},
+	{"ID" : "376", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.grp_partition_least_squares_4_Pipeline_VITIS_LOOP_41_3_VITIS_LOOP_42_4_fu_68", "Parent" : "367", "Child" : ["377"],
 		"CDFG" : "partition_least_squares_4_Pipeline_VITIS_LOOP_41_3_VITIS_LOOP_42_4",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -2014,8 +1807,8 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_41_3_VITIS_LOOP_42_4", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "396", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.grp_partition_least_squares_4_Pipeline_VITIS_LOOP_41_3_VITIS_LOOP_42_4_fu_68.flow_control_loop_pipe_sequential_init_U", "Parent" : "395"},
-	{"ID" : "397", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.grp_partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6_fu_79", "Parent" : "386", "Child" : ["398"],
+	{"ID" : "377", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.grp_partition_least_squares_4_Pipeline_VITIS_LOOP_41_3_VITIS_LOOP_42_4_fu_68.flow_control_loop_pipe_sequential_init_U", "Parent" : "376"},
+	{"ID" : "378", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.grp_partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6_fu_79", "Parent" : "367", "Child" : ["379"],
 		"CDFG" : "partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -2043,14 +1836,14 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_61_5_VITIS_LOOP_62_6", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "398", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.grp_partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6_fu_79.flow_control_loop_pipe_sequential_init_U", "Parent" : "397"},
-	{"ID" : "399", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.diagonal_loading_3_U0", "Parent" : "0", "Child" : ["400", "401"],
+	{"ID" : "379", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.partition_least_squares_4_U0.grp_partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6_fu_79.flow_control_loop_pipe_sequential_init_U", "Parent" : "378"},
+	{"ID" : "380", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.diagonal_loading_3_U0", "Parent" : "0", "Child" : ["381", "382"],
 		"CDFG" : "diagonal_loading_3_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "15", "EstimateLatencyMax" : "15",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "12", "EstimateLatencyMax" : "12",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -2058,27 +1851,27 @@ set RtlHierarchyInfo {[
 		"InDataflowNetwork" : "1",
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
-		"StartSource" : "386",
+		"StartSource" : "367",
 		"StartFifo" : "start_for_diagonal_loading_3_U0_U",
 		"Port" : [
-			{"Name" : "matrixTempLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["386"], "DependentChan" : "760", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixTempLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["367"], "DependentChan" : "741", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"BlockSignal" : [
 					{"Name" : "matrixTempLeastSquaresAStrm_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "matrixLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["402","403","404"], "DependentChan" : "762", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["383","384","385"], "DependentChan" : "743", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"BlockSignal" : [
 					{"Name" : "matrixLeastSquaresAStrm_blk_n", "Type" : "RtlSignal"}]}],
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_10_1_VITIS_LOOP_11_2", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter5", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter5", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "1"}}]},
-	{"ID" : "400", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.diagonal_loading_3_U0.fadd_32ns_32ns_32_4_full_dsp_1_U669", "Parent" : "399"},
-	{"ID" : "401", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.diagonal_loading_3_U0.flow_control_loop_pipe_U", "Parent" : "399"},
-	{"ID" : "402", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0", "Parent" : "0", "Child" : ["403", "531", "576", "577"],
+				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter2", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter2", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "1"}}]},
+	{"ID" : "381", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.diagonal_loading_3_U0.fadd_32ns_32ns_32_2_full_dsp_1_U626", "Parent" : "380"},
+	{"ID" : "382", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.diagonal_loading_3_U0.flow_control_loop_pipe_U", "Parent" : "380"},
+	{"ID" : "383", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0", "Parent" : "0", "Child" : ["384", "512", "557", "558"],
 		"CDFG" : "least_squares_3_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "Dataflow", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "1",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "254", "EstimateLatencyMax" : "370",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "190", "EstimateLatencyMax" : "274",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -2086,41 +1879,41 @@ set RtlHierarchyInfo {[
 		"InDataflowNetwork" : "1",
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
-		"StartSource" : "386",
+		"StartSource" : "367",
 		"StartFifo" : "start_for_least_squares_3_U0_U",
 		"InputProcess" : [
-			{"ID" : "403", "Name" : "qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0"}],
+			{"ID" : "384", "Name" : "qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0"}],
 		"OutputProcess" : [
-			{"ID" : "531", "Name" : "matrixMultiply_4_U0"}],
+			{"ID" : "512", "Name" : "matrixMultiply_4_U0"}],
 		"Port" : [
-			{"Name" : "matrixLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["399"], "DependentChan" : "762", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["380"], "DependentChan" : "743", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "403", "SubInstance" : "qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0", "Port" : "matrixLeastSquaresAStrm"}]},
-			{"Name" : "matrixLeastSquaresBStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["386"], "DependentChan" : "761", "DependentChanDepth" : "9", "DependentChanType" : "0",
+					{"ID" : "384", "SubInstance" : "qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0", "Port" : "matrixLeastSquaresAStrm"}]},
+			{"Name" : "matrixLeastSquaresBStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["367"], "DependentChan" : "742", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "531", "SubInstance" : "matrixMultiply_4_U0", "Port" : "matrixLeastSquaresBStrm"}]},
-			{"Name" : "matrixPsiStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["578"], "DependentChan" : "763", "DependentChanDepth" : "9", "DependentChanType" : "0",
+					{"ID" : "512", "SubInstance" : "matrixMultiply_4_U0", "Port" : "matrixLeastSquaresBStrm"}]},
+			{"Name" : "matrixPsiStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["559"], "DependentChan" : "744", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "531", "SubInstance" : "matrixMultiply_4_U0", "Port" : "matrixPsiStrm"}]},
+					{"ID" : "512", "SubInstance" : "matrixMultiply_4_U0", "Port" : "matrixPsiStrm"}]},
 			{"Name" : "CONFIG_BATCH_CNTS", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "403", "SubInstance" : "qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0", "Port" : "CONFIG_BATCH_CNTS"}]},
+					{"ID" : "384", "SubInstance" : "qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0", "Port" : "CONFIG_BATCH_CNTS"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "403", "SubInstance" : "qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0"}]},
+					{"ID" : "384", "SubInstance" : "qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "403", "SubInstance" : "qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1"}]},
+					{"ID" : "384", "SubInstance" : "qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "403", "SubInstance" : "qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2"}]}]},
-	{"ID" : "403", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0", "Parent" : "402", "Child" : ["404", "472", "501", "526", "527", "528", "529", "530"],
+					{"ID" : "384", "SubInstance" : "qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2"}]}]},
+	{"ID" : "384", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0", "Parent" : "383", "Child" : ["385", "453", "482", "507", "508", "509", "510", "511"],
 		"CDFG" : "qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "1",
 		"Pipeline" : "Dataflow", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "1",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "254", "EstimateLatencyMax" : "370",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "190", "EstimateLatencyMax" : "274",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -2129,35 +1922,35 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"InputProcess" : [
-			{"ID" : "404", "Name" : "qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0"}],
+			{"ID" : "385", "Name" : "qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0"}],
 		"OutputProcess" : [
-			{"ID" : "501", "Name" : "matrixMultiply_2_U0"}],
+			{"ID" : "482", "Name" : "matrixMultiply_2_U0"}],
 		"Port" : [
-			{"Name" : "matrixLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["399"], "DependentChan" : "762", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["380"], "DependentChan" : "743", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "404", "SubInstance" : "qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0", "Port" : "matrixLeastSquaresAStrm"}]},
-			{"Name" : "matrixInverseAStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["531"], "DependentChan" : "576", "DependentChanDepth" : "9", "DependentChanType" : "0",
+					{"ID" : "385", "SubInstance" : "qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0", "Port" : "matrixLeastSquaresAStrm"}]},
+			{"Name" : "matrixInverseAStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["512"], "DependentChan" : "557", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "501", "SubInstance" : "matrixMultiply_2_U0", "Port" : "matrixInverseAStrm"}]},
+					{"ID" : "482", "SubInstance" : "matrixMultiply_2_U0", "Port" : "matrixInverseAStrm"}]},
 			{"Name" : "CONFIG_BATCH_CNTS", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "404", "SubInstance" : "qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0", "Port" : "CONFIG_BATCH_CNTS"}]},
+					{"ID" : "385", "SubInstance" : "qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0", "Port" : "CONFIG_BATCH_CNTS"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "404", "SubInstance" : "qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0"}]},
+					{"ID" : "385", "SubInstance" : "qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "404", "SubInstance" : "qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1"}]},
+					{"ID" : "385", "SubInstance" : "qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "404", "SubInstance" : "qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2"}]}]},
-	{"ID" : "404", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0", "Parent" : "403", "Child" : ["405"],
+					{"ID" : "385", "SubInstance" : "qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2"}]}]},
+	{"ID" : "385", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0", "Parent" : "384", "Child" : ["386"],
 		"CDFG" : "qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "1",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "254", "EstimateLatencyMax" : "370",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "190", "EstimateLatencyMax" : "274",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -2166,34 +1959,34 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "matrixLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["399"], "DependentChan" : "762", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["380"], "DependentChan" : "743", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "405", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26", "Port" : "matrixLeastSquaresAStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
-			{"Name" : "matrixQStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["501"], "DependentChan" : "526", "DependentChanDepth" : "16", "DependentChanType" : "0",
+					{"ID" : "386", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26", "Port" : "matrixLeastSquaresAStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
+			{"Name" : "matrixQStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["482"], "DependentChan" : "507", "DependentChanDepth" : "16", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "405", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26", "Port" : "matrixQStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
-			{"Name" : "matrixRStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["472"], "DependentChan" : "527", "DependentChanDepth" : "16", "DependentChanType" : "0",
+					{"ID" : "386", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26", "Port" : "matrixQStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
+			{"Name" : "matrixRStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["453"], "DependentChan" : "508", "DependentChanDepth" : "16", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "405", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26", "Port" : "matrixRStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
+					{"ID" : "386", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26", "Port" : "matrixRStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
 			{"Name" : "CONFIG_BATCH_CNTS", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "405", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26", "Port" : "CONFIG_BATCH_CNTS", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
+					{"ID" : "386", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26", "Port" : "CONFIG_BATCH_CNTS", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "405", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
+					{"ID" : "386", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "405", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
+					{"ID" : "386", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "405", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2", "Inst_start_state" : "1", "Inst_end_state" : "2"}]}]},
-	{"ID" : "405", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26", "Parent" : "404", "Child" : ["406", "407", "408", "409", "410", "411", "413", "446", "455", "457", "458", "459", "460", "461", "462", "463", "464", "465", "466", "467", "468", "469", "470", "471"],
+					{"ID" : "386", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2", "Inst_start_state" : "1", "Inst_end_state" : "2"}]}]},
+	{"ID" : "386", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26", "Parent" : "385", "Child" : ["387", "388", "389", "390", "391", "392", "394", "427", "436", "438", "439", "440", "441", "442", "443", "444", "445", "446", "447", "448", "449", "450", "451", "452"],
 		"CDFG" : "qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "253", "EstimateLatencyMax" : "369",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "189", "EstimateLatencyMax" : "273",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -2204,23 +1997,23 @@ set RtlHierarchyInfo {[
 		"Port" : [
 			{"Name" : "matrixLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "411", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_236", "Port" : "matrixLeastSquaresAStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
+					{"ID" : "392", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_236", "Port" : "matrixLeastSquaresAStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
 			{"Name" : "matrixQStrm", "Type" : "Fifo", "Direction" : "O",
 				"SubConnect" : [
-					{"ID" : "455", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop_fu_295", "Port" : "matrixQStrm", "Inst_start_state" : "10", "Inst_end_state" : "11"}]},
+					{"ID" : "436", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop_fu_295", "Port" : "matrixQStrm", "Inst_start_state" : "10", "Inst_end_state" : "11"}]},
 			{"Name" : "matrixRStrm", "Type" : "Fifo", "Direction" : "O",
 				"SubConnect" : [
-					{"ID" : "455", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop_fu_295", "Port" : "matrixRStrm", "Inst_start_state" : "10", "Inst_end_state" : "11"}]},
+					{"ID" : "436", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop_fu_295", "Port" : "matrixRStrm", "Inst_start_state" : "10", "Inst_end_state" : "11"}]},
 			{"Name" : "CONFIG_BATCH_CNTS", "Type" : "Memory", "Direction" : "I"},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "413", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
+					{"ID" : "394", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "413", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
+					{"ID" : "394", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "413", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2", "Inst_start_state" : "5", "Inst_end_state" : "6"}]}],
+					{"ID" : "394", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2", "Inst_start_state" : "5", "Inst_end_state" : "6"}]}],
 		"Loop" : [
 			{"Name" : "row_copy", "PipelineType" : "no",
 				"LoopDec" : {"FSMBitwidth" : "11", "FirstState" : "ap_ST_fsm_state2", "LastState" : ["ap_ST_fsm_state3"], "QuitState" : ["ap_ST_fsm_state2"], "PreState" : ["ap_ST_fsm_state1"], "PostState" : ["ap_ST_fsm_state4"], "OneDepthLoop" : "0", "OneStateBlock": ""}},
@@ -2230,12 +2023,12 @@ set RtlHierarchyInfo {[
 				"LoopDec" : {"FSMBitwidth" : "11", "FirstState" : "ap_ST_fsm_state4", "LastState" : ["ap_ST_fsm_state8"], "QuitState" : ["ap_ST_fsm_state4"], "PreState" : ["ap_ST_fsm_state2"], "PostState" : ["ap_ST_fsm_state10"], "OneDepthLoop" : "0", "OneStateBlock": ""}},
 			{"Name" : "row_assign_loop", "PipelineType" : "no",
 				"LoopDec" : {"FSMBitwidth" : "11", "FirstState" : "ap_ST_fsm_state10", "LastState" : ["ap_ST_fsm_state11"], "QuitState" : ["ap_ST_fsm_state10"], "PreState" : ["ap_ST_fsm_state4"], "PostState" : ["ap_ST_fsm_state1"], "OneDepthLoop" : "0", "OneStateBlock": ""}}]},
-	{"ID" : "406", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.CONFIG_BATCH_CNTS_U", "Parent" : "405"},
-	{"ID" : "407", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.q_i_re_U", "Parent" : "405"},
-	{"ID" : "408", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.q_i_im_U", "Parent" : "405"},
-	{"ID" : "409", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.r_i_re_U", "Parent" : "405"},
-	{"ID" : "410", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.r_i_im_U", "Parent" : "405"},
-	{"ID" : "411", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_236", "Parent" : "405", "Child" : ["412"],
+	{"ID" : "387", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.CONFIG_BATCH_CNTS_U", "Parent" : "386"},
+	{"ID" : "388", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.q_i_re_U", "Parent" : "386"},
+	{"ID" : "389", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.q_i_im_U", "Parent" : "386"},
+	{"ID" : "390", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.r_i_re_U", "Parent" : "386"},
+	{"ID" : "391", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.r_i_im_U", "Parent" : "386"},
+	{"ID" : "392", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_236", "Parent" : "386", "Child" : ["393"],
 		"CDFG" : "qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -2250,7 +2043,7 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "empty_49", "Type" : "None", "Direction" : "I"},
+			{"Name" : "empty_46", "Type" : "None", "Direction" : "I"},
 			{"Name" : "r_i_re", "Type" : "Memory", "Direction" : "O"},
 			{"Name" : "r_i_im", "Type" : "Memory", "Direction" : "O"},
 			{"Name" : "matrixLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "I",
@@ -2263,14 +2056,14 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "col_copy_q_i", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "412", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_236.flow_control_loop_pipe_sequential_init_U", "Parent" : "411"},
-	{"ID" : "413", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249", "Parent" : "405", "Child" : ["414", "415", "416", "417", "418", "419", "420", "421", "422", "423", "424", "425", "426", "427", "428", "429", "430", "431", "432", "433", "434", "435", "436", "437", "438", "439", "440", "441", "442", "443", "444", "445"],
+	{"ID" : "393", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_236.flow_control_loop_pipe_sequential_init_U", "Parent" : "392"},
+	{"ID" : "394", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249", "Parent" : "386", "Child" : ["395", "396", "397", "398", "399", "400", "401", "402", "403", "404", "405", "406", "407", "408", "409", "410", "411", "412", "413", "414", "415", "416", "417", "418", "419", "420", "421", "422", "423", "424", "425", "426"],
 		"CDFG" : "qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "47", "EstimateLatencyMax" : "47",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "31", "EstimateLatencyMax" : "31",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -2313,45 +2106,45 @@ set RtlHierarchyInfo {[
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2", "Type" : "Memory", "Direction" : "I"}],
 		"Loop" : [
 			{"Name" : "calc_rotations", "PipelineType" : "NotSupport"}]},
-	{"ID" : "414", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_U", "Parent" : "413"},
-	{"ID" : "415", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_U", "Parent" : "413"},
-	{"ID" : "416", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_U", "Parent" : "413"},
-	{"ID" : "417", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fdiv_32ns_32ns_32_9_no_dsp_1_U687", "Parent" : "413"},
-	{"ID" : "418", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fdiv_32ns_32ns_32_9_no_dsp_1_U688", "Parent" : "413"},
-	{"ID" : "419", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fdiv_32ns_32ns_32_9_no_dsp_1_U689", "Parent" : "413"},
-	{"ID" : "420", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fdiv_32ns_32ns_32_9_no_dsp_1_U690", "Parent" : "413"},
-	{"ID" : "421", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fdiv_32ns_32ns_32_9_no_dsp_1_U691", "Parent" : "413"},
-	{"ID" : "422", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fdiv_32ns_32ns_32_9_no_dsp_1_U692", "Parent" : "413"},
-	{"ID" : "423", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fdiv_32ns_32ns_32_9_no_dsp_1_U693", "Parent" : "413"},
-	{"ID" : "424", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U694", "Parent" : "413"},
-	{"ID" : "425", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U695", "Parent" : "413"},
-	{"ID" : "426", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U696", "Parent" : "413"},
-	{"ID" : "427", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U697", "Parent" : "413"},
-	{"ID" : "428", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U698", "Parent" : "413"},
-	{"ID" : "429", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U699", "Parent" : "413"},
-	{"ID" : "430", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U700", "Parent" : "413"},
-	{"ID" : "431", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U701", "Parent" : "413"},
-	{"ID" : "432", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U702", "Parent" : "413"},
-	{"ID" : "433", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U703", "Parent" : "413"},
-	{"ID" : "434", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fsqrt_32ns_32ns_32_8_no_dsp_1_U704", "Parent" : "413"},
-	{"ID" : "435", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.sparsemux_7_2_32_1_1_U705", "Parent" : "413"},
-	{"ID" : "436", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.flow_control_loop_pipe_sequential_init_U", "Parent" : "413"},
-	{"ID" : "437", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.frp_pipeline_valid_U", "Parent" : "413"},
-	{"ID" : "438", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.pf_rotations_0_U", "Parent" : "413"},
-	{"ID" : "439", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.pf_rotations_1_U", "Parent" : "413"},
-	{"ID" : "440", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.pf_rotations_2_U", "Parent" : "413"},
-	{"ID" : "441", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.pf_rotations_3_U", "Parent" : "413"},
-	{"ID" : "442", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.pf_rotations_4_U", "Parent" : "413"},
-	{"ID" : "443", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.pf_to_rot_1_U", "Parent" : "413"},
-	{"ID" : "444", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.pf_to_rot_2_U", "Parent" : "413"},
-	{"ID" : "445", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.pf_to_rot_U", "Parent" : "413"},
-	{"ID" : "446", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273", "Parent" : "405", "Child" : ["447", "448", "449", "450", "451", "452", "453", "454"],
+	{"ID" : "395", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_U", "Parent" : "394"},
+	{"ID" : "396", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_U", "Parent" : "394"},
+	{"ID" : "397", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_U", "Parent" : "394"},
+	{"ID" : "398", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fdiv_32ns_32ns_32_6_no_dsp_1_U644", "Parent" : "394"},
+	{"ID" : "399", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fdiv_32ns_32ns_32_6_no_dsp_1_U645", "Parent" : "394"},
+	{"ID" : "400", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fdiv_32ns_32ns_32_6_no_dsp_1_U646", "Parent" : "394"},
+	{"ID" : "401", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fdiv_32ns_32ns_32_6_no_dsp_1_U647", "Parent" : "394"},
+	{"ID" : "402", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fdiv_32ns_32ns_32_6_no_dsp_1_U648", "Parent" : "394"},
+	{"ID" : "403", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fdiv_32ns_32ns_32_6_no_dsp_1_U649", "Parent" : "394"},
+	{"ID" : "404", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fdiv_32ns_32ns_32_6_no_dsp_1_U650", "Parent" : "394"},
+	{"ID" : "405", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U651", "Parent" : "394"},
+	{"ID" : "406", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U652", "Parent" : "394"},
+	{"ID" : "407", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U653", "Parent" : "394"},
+	{"ID" : "408", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U654", "Parent" : "394"},
+	{"ID" : "409", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U655", "Parent" : "394"},
+	{"ID" : "410", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U656", "Parent" : "394"},
+	{"ID" : "411", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U657", "Parent" : "394"},
+	{"ID" : "412", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U658", "Parent" : "394"},
+	{"ID" : "413", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U659", "Parent" : "394"},
+	{"ID" : "414", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U660", "Parent" : "394"},
+	{"ID" : "415", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.fsqrt_32ns_32ns_32_6_no_dsp_1_U661", "Parent" : "394"},
+	{"ID" : "416", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.sparsemux_7_2_32_1_1_U662", "Parent" : "394"},
+	{"ID" : "417", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.flow_control_loop_pipe_sequential_init_U", "Parent" : "394"},
+	{"ID" : "418", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.frp_pipeline_valid_U", "Parent" : "394"},
+	{"ID" : "419", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.pf_rotations_0_U", "Parent" : "394"},
+	{"ID" : "420", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.pf_rotations_1_U", "Parent" : "394"},
+	{"ID" : "421", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.pf_rotations_2_U", "Parent" : "394"},
+	{"ID" : "422", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.pf_rotations_3_U", "Parent" : "394"},
+	{"ID" : "423", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.pf_rotations_4_U", "Parent" : "394"},
+	{"ID" : "424", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.pf_to_rot_1_U", "Parent" : "394"},
+	{"ID" : "425", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.pf_to_rot_2_U", "Parent" : "394"},
+	{"ID" : "426", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249.pf_to_rot_U", "Parent" : "394"},
+	{"ID" : "427", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273", "Parent" : "386", "Child" : ["428", "429", "430", "431", "432", "433", "434", "435"],
 		"CDFG" : "qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "27", "EstimateLatencyMax" : "27",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "19", "EstimateLatencyMax" : "19",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -2379,16 +2172,16 @@ set RtlHierarchyInfo {[
 			{"Name" : "cmp60", "Type" : "None", "Direction" : "I"}],
 		"Loop" : [
 			{"Name" : "update_r", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "4", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage1", "LastStateIter" : "ap_enable_reg_pp0_iter4", "LastStateBlock" : "ap_block_pp0_stage1_subdone", "QuitState" : "ap_ST_fsm_pp0_stage1", "QuitStateIter" : "ap_enable_reg_pp0_iter4", "QuitStateBlock" : "ap_block_pp0_stage1_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "447", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273.fadd_32ns_32ns_32_4_full_dsp_1_U726", "Parent" : "446"},
-	{"ID" : "448", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273.fadd_32ns_32ns_32_4_full_dsp_1_U727", "Parent" : "446"},
-	{"ID" : "449", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273.fadd_32ns_32ns_32_4_full_dsp_1_U728", "Parent" : "446"},
-	{"ID" : "450", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273.fmul_32ns_32ns_32_3_max_dsp_1_U733", "Parent" : "446"},
-	{"ID" : "451", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273.fmul_32ns_32ns_32_3_max_dsp_1_U734", "Parent" : "446"},
-	{"ID" : "452", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273.fmul_32ns_32ns_32_3_max_dsp_1_U735", "Parent" : "446"},
-	{"ID" : "453", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273.fmul_32ns_32ns_32_3_max_dsp_1_U736", "Parent" : "446"},
-	{"ID" : "454", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273.flow_control_loop_pipe_sequential_init_U", "Parent" : "446"},
-	{"ID" : "455", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop_fu_295", "Parent" : "405", "Child" : ["456"],
+				"LoopDec" : {"FSMBitwidth" : "4", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage1", "LastStateIter" : "ap_enable_reg_pp0_iter2", "LastStateBlock" : "ap_block_pp0_stage1_subdone", "QuitState" : "ap_ST_fsm_pp0_stage1", "QuitStateIter" : "ap_enable_reg_pp0_iter2", "QuitStateBlock" : "ap_block_pp0_stage1_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+	{"ID" : "428", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273.fadd_32ns_32ns_32_2_full_dsp_1_U683", "Parent" : "427"},
+	{"ID" : "429", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273.faddfsub_32ns_32ns_32_2_full_dsp_1_U684", "Parent" : "427"},
+	{"ID" : "430", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273.fadd_32ns_32ns_32_2_full_dsp_1_U685", "Parent" : "427"},
+	{"ID" : "431", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273.fmul_32ns_32ns_32_2_max_dsp_1_U690", "Parent" : "427"},
+	{"ID" : "432", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273.fmul_32ns_32ns_32_2_max_dsp_1_U691", "Parent" : "427"},
+	{"ID" : "433", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273.fmul_32ns_32ns_32_2_max_dsp_1_U692", "Parent" : "427"},
+	{"ID" : "434", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273.fmul_32ns_32ns_32_2_max_dsp_1_U693", "Parent" : "427"},
+	{"ID" : "435", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273.flow_control_loop_pipe_sequential_init_U", "Parent" : "427"},
+	{"ID" : "436", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop_fu_295", "Parent" : "386", "Child" : ["437"],
 		"CDFG" : "qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -2417,29 +2210,29 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "col_assign_loop", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "456", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop_fu_295.flow_control_loop_pipe_sequential_init_U", "Parent" : "455"},
-	{"ID" : "457", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.faddfsub_32ns_32ns_32_4_full_dsp_1_U761", "Parent" : "405"},
-	{"ID" : "458", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.faddfsub_32ns_32ns_32_4_full_dsp_1_U762", "Parent" : "405"},
-	{"ID" : "459", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.faddfsub_32ns_32ns_32_4_full_dsp_1_U763", "Parent" : "405"},
-	{"ID" : "460", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.fmul_32ns_32ns_32_3_max_dsp_1_U764", "Parent" : "405"},
-	{"ID" : "461", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.fmul_32ns_32ns_32_3_max_dsp_1_U765", "Parent" : "405"},
-	{"ID" : "462", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.fmul_32ns_32ns_32_3_max_dsp_1_U766", "Parent" : "405"},
-	{"ID" : "463", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.fmul_32ns_32ns_32_3_max_dsp_1_U767", "Parent" : "405"},
-	{"ID" : "464", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.to_rot_fifo_U", "Parent" : "405"},
-	{"ID" : "465", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.to_rot_1_fifo_U", "Parent" : "405"},
-	{"ID" : "466", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.to_rot_2_fifo_U", "Parent" : "405"},
-	{"ID" : "467", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.rotations_0_fifo_U", "Parent" : "405"},
-	{"ID" : "468", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.rotations_1_fifo_U", "Parent" : "405"},
-	{"ID" : "469", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.rotations_2_fifo_U", "Parent" : "405"},
-	{"ID" : "470", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.rotations_3_fifo_U", "Parent" : "405"},
-	{"ID" : "471", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.rotations_4_fifo_U", "Parent" : "405"},
-	{"ID" : "472", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0", "Parent" : "403", "Child" : ["473", "474", "475", "476", "477", "479", "499"],
+	{"ID" : "437", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop_fu_295.flow_control_loop_pipe_sequential_init_U", "Parent" : "436"},
+	{"ID" : "438", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.faddfsub_32ns_32ns_32_2_full_dsp_1_U718", "Parent" : "386"},
+	{"ID" : "439", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.fadd_32ns_32ns_32_2_full_dsp_1_U719", "Parent" : "386"},
+	{"ID" : "440", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.faddfsub_32ns_32ns_32_2_full_dsp_1_U720", "Parent" : "386"},
+	{"ID" : "441", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.fmul_32ns_32ns_32_2_max_dsp_1_U721", "Parent" : "386"},
+	{"ID" : "442", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.fmul_32ns_32ns_32_2_max_dsp_1_U722", "Parent" : "386"},
+	{"ID" : "443", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.fmul_32ns_32ns_32_2_max_dsp_1_U723", "Parent" : "386"},
+	{"ID" : "444", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.fmul_32ns_32ns_32_2_max_dsp_1_U724", "Parent" : "386"},
+	{"ID" : "445", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.to_rot_fifo_U", "Parent" : "386"},
+	{"ID" : "446", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.to_rot_1_fifo_U", "Parent" : "386"},
+	{"ID" : "447", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.to_rot_2_fifo_U", "Parent" : "386"},
+	{"ID" : "448", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.rotations_0_fifo_U", "Parent" : "386"},
+	{"ID" : "449", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.rotations_1_fifo_U", "Parent" : "386"},
+	{"ID" : "450", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.rotations_2_fifo_U", "Parent" : "386"},
+	{"ID" : "451", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.rotations_3_fifo_U", "Parent" : "386"},
+	{"ID" : "452", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0.grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26.rotations_4_fifo_U", "Parent" : "386"},
+	{"ID" : "453", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0", "Parent" : "384", "Child" : ["454", "455", "456", "457", "458", "460", "480"],
 		"CDFG" : "backSubstitute_3_x_complex_x_complex_backSubstituteTraits_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "71", "EstimateLatencyMax" : "233",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "66", "EstimateLatencyMax" : "165",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -2447,20 +2240,20 @@ set RtlHierarchyInfo {[
 		"InDataflowNetwork" : "1",
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
-		"StartSource" : "404",
+		"StartSource" : "385",
 		"StartFifo" : "start_for_backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0_U",
 		"Port" : [
-			{"Name" : "matrixRStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["404"], "DependentChan" : "527", "DependentChanDepth" : "16", "DependentChanType" : "0",
+			{"Name" : "matrixRStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["385"], "DependentChan" : "508", "DependentChanDepth" : "16", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "477", "SubInstance" : "grp_backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2_fu_40", "Port" : "matrixRStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
-			{"Name" : "matrixInverseRStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["501"], "DependentChan" : "528", "DependentChanDepth" : "16", "DependentChanType" : "0",
+					{"ID" : "458", "SubInstance" : "grp_backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2_fu_40", "Port" : "matrixRStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
+			{"Name" : "matrixInverseRStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["482"], "DependentChan" : "509", "DependentChanDepth" : "16", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "499", "SubInstance" : "grp_backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4_fu_58", "Port" : "matrixInverseRStrm", "Inst_start_state" : "5", "Inst_end_state" : "6"}]}]},
-	{"ID" : "473", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.A_re_U", "Parent" : "472"},
-	{"ID" : "474", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.A_im_U", "Parent" : "472"},
-	{"ID" : "475", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.B_re_U", "Parent" : "472"},
-	{"ID" : "476", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.B_im_U", "Parent" : "472"},
-	{"ID" : "477", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2_fu_40", "Parent" : "472", "Child" : ["478"],
+					{"ID" : "480", "SubInstance" : "grp_backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4_fu_58", "Port" : "matrixInverseRStrm", "Inst_start_state" : "5", "Inst_end_state" : "6"}]}]},
+	{"ID" : "454", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.A_re_U", "Parent" : "453"},
+	{"ID" : "455", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.A_im_U", "Parent" : "453"},
+	{"ID" : "456", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.B_re_U", "Parent" : "453"},
+	{"ID" : "457", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.B_im_U", "Parent" : "453"},
+	{"ID" : "458", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2_fu_40", "Parent" : "453", "Child" : ["459"],
 		"CDFG" : "backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -2483,14 +2276,14 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_381_1_VITIS_LOOP_382_2", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "478", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2_fu_40.flow_control_loop_pipe_sequential_init_U", "Parent" : "477"},
-	{"ID" : "479", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50", "Parent" : "472", "Child" : ["480", "481", "482", "485"],
+	{"ID" : "459", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2_fu_40.flow_control_loop_pipe_sequential_init_U", "Parent" : "458"},
+	{"ID" : "460", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50", "Parent" : "453", "Child" : ["461", "462", "463", "466"],
 		"CDFG" : "backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "44", "EstimateLatencyMax" : "206",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "39", "EstimateLatencyMax" : "138",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -2501,28 +2294,28 @@ set RtlHierarchyInfo {[
 		"Port" : [
 			{"Name" : "A_re", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "482", "SubInstance" : "grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_di_fu_110", "Port" : "A_re", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
+					{"ID" : "463", "SubInstance" : "grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_di_fu_110", "Port" : "A_re", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
 			{"Name" : "A_im", "Type" : "Memory", "Direction" : "I"},
 			{"Name" : "B_re", "Type" : "Memory", "Direction" : "O",
 				"SubConnect" : [
-					{"ID" : "485", "SubInstance" : "grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120", "Port" : "B_re", "Inst_start_state" : "6", "Inst_end_state" : "7"}]},
+					{"ID" : "466", "SubInstance" : "grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120", "Port" : "B_re", "Inst_start_state" : "6", "Inst_end_state" : "7"}]},
 			{"Name" : "B_im", "Type" : "Memory", "Direction" : "O",
 				"SubConnect" : [
-					{"ID" : "485", "SubInstance" : "grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120", "Port" : "B_im", "Inst_start_state" : "6", "Inst_end_state" : "7"}]}],
+					{"ID" : "466", "SubInstance" : "grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120", "Port" : "B_im", "Inst_start_state" : "6", "Inst_end_state" : "7"}]}],
 		"Loop" : [
 			{"Name" : "a_row_loop", "PipelineType" : "no",
 				"LoopDec" : {"FSMBitwidth" : "7", "FirstState" : "ap_ST_fsm_state5", "LastState" : ["ap_ST_fsm_state7"], "QuitState" : ["ap_ST_fsm_state5"], "PreState" : ["ap_ST_fsm_state4"], "PostState" : ["ap_ST_fsm_state3"], "OneDepthLoop" : "0", "OneStateBlock": ""}},
 			{"Name" : "a_col_b_row_loop", "PipelineType" : "no",
 				"LoopDec" : {"FSMBitwidth" : "7", "FirstState" : "ap_ST_fsm_state3", "LastState" : ["ap_ST_fsm_state5"], "QuitState" : ["ap_ST_fsm_state3"], "PreState" : ["ap_ST_fsm_state2"], "PostState" : ["ap_ST_fsm_state1"], "OneDepthLoop" : "0", "OneStateBlock": ""}}]},
-	{"ID" : "480", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.diag_re_U", "Parent" : "479"},
-	{"ID" : "481", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.diag_im_U", "Parent" : "479"},
-	{"ID" : "482", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_di_fu_110", "Parent" : "479", "Child" : ["483", "484"],
+	{"ID" : "461", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.diag_re_U", "Parent" : "460"},
+	{"ID" : "462", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.diag_im_U", "Parent" : "460"},
+	{"ID" : "463", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_di_fu_110", "Parent" : "460", "Child" : ["464", "465"],
 		"CDFG" : "backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_di",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "15", "EstimateLatencyMax" : "15",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "10", "EstimateLatencyMax" : "10",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -2536,16 +2329,16 @@ set RtlHierarchyInfo {[
 			{"Name" : "diag_im", "Type" : "Memory", "Direction" : "O"}],
 		"Loop" : [
 			{"Name" : "diag_loop", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter11", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter11", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "483", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_di_fu_110.fdiv_32ns_32ns_32_9_no_dsp_1_U787", "Parent" : "482"},
-	{"ID" : "484", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_di_fu_110.flow_control_loop_pipe_sequential_init_U", "Parent" : "482"},
-	{"ID" : "485", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120", "Parent" : "479", "Child" : ["486", "487", "488", "489", "490", "491", "492", "493", "494", "495", "496", "497", "498"],
+				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter6", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter6", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+	{"ID" : "464", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_di_fu_110.fdiv_32ns_32ns_32_6_no_dsp_1_U744", "Parent" : "463"},
+	{"ID" : "465", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_di_fu_110.flow_control_loop_pipe_sequential_init_U", "Parent" : "463"},
+	{"ID" : "466", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120", "Parent" : "460", "Child" : ["467", "468", "469", "470", "471", "472", "473", "474", "475", "476", "477", "478", "479"],
 		"CDFG" : "backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "17", "EstimateLatencyMax" : "17",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "10", "EstimateLatencyMax" : "10",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -2568,21 +2361,21 @@ set RtlHierarchyInfo {[
 			{"Name" : "subst_prod_m1_im", "Type" : "None", "Direction" : "I"}],
 		"Loop" : [
 			{"Name" : "b_col_loop", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter13", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter13", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "486", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.column_multiplier_im_U", "Parent" : "485"},
-	{"ID" : "487", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.column_multiplier_re_U", "Parent" : "485"},
-	{"ID" : "488", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.row_sum_im_U", "Parent" : "485"},
-	{"ID" : "489", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.row_sum_re_U", "Parent" : "485"},
-	{"ID" : "490", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.fsub_32ns_32ns_32_4_full_dsp_1_U791", "Parent" : "485"},
-	{"ID" : "491", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.fadd_32ns_32ns_32_4_full_dsp_1_U792", "Parent" : "485"},
-	{"ID" : "492", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.fadd_32ns_32ns_32_4_full_dsp_1_U793", "Parent" : "485"},
-	{"ID" : "493", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.fadd_32ns_32ns_32_4_full_dsp_1_U794", "Parent" : "485"},
-	{"ID" : "494", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.fmul_32ns_32ns_32_3_max_dsp_1_U795", "Parent" : "485"},
-	{"ID" : "495", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.fmul_32ns_32ns_32_3_max_dsp_1_U796", "Parent" : "485"},
-	{"ID" : "496", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.fmul_32ns_32ns_32_3_max_dsp_1_U797", "Parent" : "485"},
-	{"ID" : "497", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.fmul_32ns_32ns_32_3_max_dsp_1_U798", "Parent" : "485"},
-	{"ID" : "498", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.flow_control_loop_pipe_sequential_init_U", "Parent" : "485"},
-	{"ID" : "499", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4_fu_58", "Parent" : "472", "Child" : ["500"],
+				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter6", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter6", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+	{"ID" : "467", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.column_multiplier_im_U", "Parent" : "466"},
+	{"ID" : "468", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.column_multiplier_re_U", "Parent" : "466"},
+	{"ID" : "469", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.row_sum_im_U", "Parent" : "466"},
+	{"ID" : "470", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.row_sum_re_U", "Parent" : "466"},
+	{"ID" : "471", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.fsub_32ns_32ns_32_2_full_dsp_1_U748", "Parent" : "466"},
+	{"ID" : "472", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.fadd_32ns_32ns_32_2_full_dsp_1_U749", "Parent" : "466"},
+	{"ID" : "473", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.fadd_32ns_32ns_32_2_full_dsp_1_U750", "Parent" : "466"},
+	{"ID" : "474", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.fadd_32ns_32ns_32_2_full_dsp_1_U751", "Parent" : "466"},
+	{"ID" : "475", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.fmul_32ns_32ns_32_2_max_dsp_1_U752", "Parent" : "466"},
+	{"ID" : "476", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.fmul_32ns_32ns_32_2_max_dsp_1_U753", "Parent" : "466"},
+	{"ID" : "477", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.fmul_32ns_32ns_32_2_max_dsp_1_U754", "Parent" : "466"},
+	{"ID" : "478", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.fmul_32ns_32ns_32_2_max_dsp_1_U755", "Parent" : "466"},
+	{"ID" : "479", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50.grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120.flow_control_loop_pipe_sequential_init_U", "Parent" : "466"},
+	{"ID" : "480", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4_fu_58", "Parent" : "453", "Child" : ["481"],
 		"CDFG" : "backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -2605,14 +2398,14 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_390_3_VITIS_LOOP_391_4", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "500", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4_fu_58.flow_control_loop_pipe_sequential_init_U", "Parent" : "499"},
-	{"ID" : "501", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0", "Parent" : "403", "Child" : ["502", "503", "504", "505", "506", "507", "508", "510", "512", "524"],
+	{"ID" : "481", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0.grp_backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4_fu_58.flow_control_loop_pipe_sequential_init_U", "Parent" : "480"},
+	{"ID" : "482", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0", "Parent" : "384", "Child" : ["483", "484", "485", "486", "487", "488", "489", "491", "493", "505"],
 		"CDFG" : "matrixMultiply_2",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "81", "EstimateLatencyMax" : "81",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "75", "EstimateLatencyMax" : "75",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -2620,25 +2413,25 @@ set RtlHierarchyInfo {[
 		"InDataflowNetwork" : "1",
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
-		"StartSource" : "404",
+		"StartSource" : "385",
 		"StartFifo" : "start_for_matrixMultiply_2_U0_U",
 		"Port" : [
-			{"Name" : "matrixInverseRStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["472"], "DependentChan" : "528", "DependentChanDepth" : "16", "DependentChanType" : "0",
+			{"Name" : "matrixInverseRStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["453"], "DependentChan" : "509", "DependentChanDepth" : "16", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "508", "SubInstance" : "grp_matrixMultiply_2_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_52", "Port" : "matrixInverseRStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
-			{"Name" : "matrixQStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["404"], "DependentChan" : "526", "DependentChanDepth" : "16", "DependentChanType" : "0",
+					{"ID" : "489", "SubInstance" : "grp_matrixMultiply_2_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_52", "Port" : "matrixInverseRStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
+			{"Name" : "matrixQStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["385"], "DependentChan" : "507", "DependentChanDepth" : "16", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "510", "SubInstance" : "grp_matrixMultiply_2_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_62", "Port" : "matrixQStrm", "Inst_start_state" : "4", "Inst_end_state" : "5"}]},
-			{"Name" : "matrixInverseAStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["531"], "DependentChan" : "576", "DependentChanDepth" : "9", "DependentChanType" : "0",
+					{"ID" : "491", "SubInstance" : "grp_matrixMultiply_2_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_62", "Port" : "matrixQStrm", "Inst_start_state" : "4", "Inst_end_state" : "5"}]},
+			{"Name" : "matrixInverseAStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["512"], "DependentChan" : "557", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "524", "SubInstance" : "grp_matrixMultiply_2_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_80", "Port" : "matrixInverseAStrm", "Inst_start_state" : "8", "Inst_end_state" : "9"}]}]},
-	{"ID" : "502", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.A_re_U", "Parent" : "501"},
-	{"ID" : "503", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.A_im_U", "Parent" : "501"},
-	{"ID" : "504", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.B_re_U", "Parent" : "501"},
-	{"ID" : "505", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.B_im_U", "Parent" : "501"},
-	{"ID" : "506", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.C_re_U", "Parent" : "501"},
-	{"ID" : "507", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.C_im_U", "Parent" : "501"},
-	{"ID" : "508", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiply_2_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_52", "Parent" : "501", "Child" : ["509"],
+					{"ID" : "505", "SubInstance" : "grp_matrixMultiply_2_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_80", "Port" : "matrixInverseAStrm", "Inst_start_state" : "8", "Inst_end_state" : "9"}]}]},
+	{"ID" : "483", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.A_re_U", "Parent" : "482"},
+	{"ID" : "484", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.A_im_U", "Parent" : "482"},
+	{"ID" : "485", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.B_re_U", "Parent" : "482"},
+	{"ID" : "486", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.B_im_U", "Parent" : "482"},
+	{"ID" : "487", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.C_re_U", "Parent" : "482"},
+	{"ID" : "488", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.C_im_U", "Parent" : "482"},
+	{"ID" : "489", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiply_2_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_52", "Parent" : "482", "Child" : ["490"],
 		"CDFG" : "matrixMultiply_2_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -2661,8 +2454,8 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_659_1_VITIS_LOOP_660_2", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "509", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiply_2_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_52.flow_control_loop_pipe_sequential_init_U", "Parent" : "508"},
-	{"ID" : "510", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiply_2_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_62", "Parent" : "501", "Child" : ["511"],
+	{"ID" : "490", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiply_2_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_52.flow_control_loop_pipe_sequential_init_U", "Parent" : "489"},
+	{"ID" : "491", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiply_2_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_62", "Parent" : "482", "Child" : ["492"],
 		"CDFG" : "matrixMultiply_2_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -2685,14 +2478,14 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_665_3_VITIS_LOOP_666_4", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "511", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiply_2_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_62.flow_control_loop_pipe_sequential_init_U", "Parent" : "510"},
-	{"ID" : "512", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70", "Parent" : "501", "Child" : ["513", "514", "515", "516", "517", "518", "519", "520", "521", "522", "523"],
+	{"ID" : "492", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiply_2_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_62.flow_control_loop_pipe_sequential_init_U", "Parent" : "491"},
+	{"ID" : "493", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70", "Parent" : "482", "Child" : ["494", "495", "496", "497", "498", "499", "500", "501", "502", "503", "504"],
 		"CDFG" : "matrixMultiplyAlt2",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "40", "EstimateLatencyMax" : "40",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "34", "EstimateLatencyMax" : "34",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -2709,19 +2502,19 @@ set RtlHierarchyInfo {[
 			{"Name" : "C_im", "Type" : "Memory", "Direction" : "O"}],
 		"Loop" : [
 			{"Name" : "a_col_loop_a_row_loop_b_col_loop", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter12", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter12", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "513", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.sum_mult_re_U", "Parent" : "512"},
-	{"ID" : "514", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.sum_mult_im_U", "Parent" : "512"},
-	{"ID" : "515", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.fsub_32ns_32ns_32_4_full_dsp_1_U831", "Parent" : "512"},
-	{"ID" : "516", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.fadd_32ns_32ns_32_4_full_dsp_1_U832", "Parent" : "512"},
-	{"ID" : "517", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.fadd_32ns_32ns_32_4_full_dsp_1_U833", "Parent" : "512"},
-	{"ID" : "518", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.fadd_32ns_32ns_32_4_full_dsp_1_U834", "Parent" : "512"},
-	{"ID" : "519", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.fmul_32ns_32ns_32_3_max_dsp_1_U835", "Parent" : "512"},
-	{"ID" : "520", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.fmul_32ns_32ns_32_3_max_dsp_1_U836", "Parent" : "512"},
-	{"ID" : "521", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.fmul_32ns_32ns_32_3_max_dsp_1_U837", "Parent" : "512"},
-	{"ID" : "522", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.fmul_32ns_32ns_32_3_max_dsp_1_U838", "Parent" : "512"},
-	{"ID" : "523", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.flow_control_loop_pipe_sequential_init_U", "Parent" : "512"},
-	{"ID" : "524", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiply_2_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_80", "Parent" : "501", "Child" : ["525"],
+				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter6", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter6", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+	{"ID" : "494", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.sum_mult_re_U", "Parent" : "493"},
+	{"ID" : "495", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.sum_mult_im_U", "Parent" : "493"},
+	{"ID" : "496", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.fsub_32ns_32ns_32_2_full_dsp_1_U788", "Parent" : "493"},
+	{"ID" : "497", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.fadd_32ns_32ns_32_2_full_dsp_1_U789", "Parent" : "493"},
+	{"ID" : "498", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.fadd_32ns_32ns_32_2_full_dsp_1_U790", "Parent" : "493"},
+	{"ID" : "499", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.fadd_32ns_32ns_32_2_full_dsp_1_U791", "Parent" : "493"},
+	{"ID" : "500", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.fmul_32ns_32ns_32_2_max_dsp_1_U792", "Parent" : "493"},
+	{"ID" : "501", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.fmul_32ns_32ns_32_2_max_dsp_1_U793", "Parent" : "493"},
+	{"ID" : "502", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.fmul_32ns_32ns_32_2_max_dsp_1_U794", "Parent" : "493"},
+	{"ID" : "503", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.fmul_32ns_32ns_32_2_max_dsp_1_U795", "Parent" : "493"},
+	{"ID" : "504", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiplyAlt2_fu_70.flow_control_loop_pipe_sequential_init_U", "Parent" : "493"},
+	{"ID" : "505", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiply_2_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_80", "Parent" : "482", "Child" : ["506"],
 		"CDFG" : "matrixMultiply_2_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -2744,19 +2537,19 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_673_5_VITIS_LOOP_674_6", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "525", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiply_2_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_80.flow_control_loop_pipe_sequential_init_U", "Parent" : "524"},
-	{"ID" : "526", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixQStrm_U", "Parent" : "403"},
-	{"ID" : "527", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixRStrm_U", "Parent" : "403"},
-	{"ID" : "528", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixInverseRStrm_U", "Parent" : "403"},
-	{"ID" : "529", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.start_for_backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0_U", "Parent" : "403"},
-	{"ID" : "530", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.start_for_matrixMultiply_2_U0_U", "Parent" : "403"},
-	{"ID" : "531", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0", "Parent" : "402", "Child" : ["532", "533", "534", "535", "536", "537", "538", "539", "540", "541", "542", "543", "544", "545", "546", "548", "550", "574"],
+	{"ID" : "506", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixMultiply_2_U0.grp_matrixMultiply_2_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_80.flow_control_loop_pipe_sequential_init_U", "Parent" : "505"},
+	{"ID" : "507", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixQStrm_U", "Parent" : "384"},
+	{"ID" : "508", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixRStrm_U", "Parent" : "384"},
+	{"ID" : "509", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.matrixInverseRStrm_U", "Parent" : "384"},
+	{"ID" : "510", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.start_for_backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0_U", "Parent" : "384"},
+	{"ID" : "511", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0.start_for_matrixMultiply_2_U0_U", "Parent" : "384"},
+	{"ID" : "512", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0", "Parent" : "383", "Child" : ["513", "514", "515", "516", "517", "518", "519", "520", "521", "522", "523", "524", "525", "526", "527", "529", "531", "555"],
 		"CDFG" : "matrixMultiply_4",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "67", "EstimateLatencyMax" : "67",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "59", "EstimateLatencyMax" : "59",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -2764,33 +2557,33 @@ set RtlHierarchyInfo {[
 		"InDataflowNetwork" : "1",
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
-		"StartSource" : "403",
+		"StartSource" : "384",
 		"StartFifo" : "start_for_matrixMultiply_4_U0_U",
 		"Port" : [
-			{"Name" : "matrixInverseAStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["403","501"], "DependentChan" : "576", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixInverseAStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["384","482"], "DependentChan" : "557", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "546", "SubInstance" : "grp_matrixMultiply_4_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_84", "Port" : "matrixInverseAStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
-			{"Name" : "matrixLeastSquaresBStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["386"], "DependentChan" : "761", "DependentChanDepth" : "9", "DependentChanType" : "0",
+					{"ID" : "527", "SubInstance" : "grp_matrixMultiply_4_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_84", "Port" : "matrixInverseAStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
+			{"Name" : "matrixLeastSquaresBStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["367"], "DependentChan" : "742", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "548", "SubInstance" : "grp_matrixMultiply_4_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_102", "Port" : "matrixLeastSquaresBStrm", "Inst_start_state" : "4", "Inst_end_state" : "5"}]},
-			{"Name" : "matrixPsiStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["578"], "DependentChan" : "763", "DependentChanDepth" : "9", "DependentChanType" : "0",
+					{"ID" : "529", "SubInstance" : "grp_matrixMultiply_4_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_102", "Port" : "matrixLeastSquaresBStrm", "Inst_start_state" : "4", "Inst_end_state" : "5"}]},
+			{"Name" : "matrixPsiStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["559"], "DependentChan" : "744", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "574", "SubInstance" : "grp_matrixMultiply_4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_132", "Port" : "matrixPsiStrm", "Inst_start_state" : "8", "Inst_end_state" : "9"}]}]},
-	{"ID" : "532", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.A_re_U", "Parent" : "531"},
-	{"ID" : "533", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.A_re_1_U", "Parent" : "531"},
-	{"ID" : "534", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.A_re_2_U", "Parent" : "531"},
-	{"ID" : "535", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.A_im_U", "Parent" : "531"},
-	{"ID" : "536", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.A_im_1_U", "Parent" : "531"},
-	{"ID" : "537", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.A_im_2_U", "Parent" : "531"},
-	{"ID" : "538", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.B_re_U", "Parent" : "531"},
-	{"ID" : "539", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.B_re_1_U", "Parent" : "531"},
-	{"ID" : "540", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.B_re_2_U", "Parent" : "531"},
-	{"ID" : "541", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.B_im_U", "Parent" : "531"},
-	{"ID" : "542", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.B_im_1_U", "Parent" : "531"},
-	{"ID" : "543", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.B_im_2_U", "Parent" : "531"},
-	{"ID" : "544", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.C_re_U", "Parent" : "531"},
-	{"ID" : "545", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.C_im_U", "Parent" : "531"},
-	{"ID" : "546", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiply_4_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_84", "Parent" : "531", "Child" : ["547"],
+					{"ID" : "555", "SubInstance" : "grp_matrixMultiply_4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_132", "Port" : "matrixPsiStrm", "Inst_start_state" : "8", "Inst_end_state" : "9"}]}]},
+	{"ID" : "513", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.A_re_U", "Parent" : "512"},
+	{"ID" : "514", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.A_re_1_U", "Parent" : "512"},
+	{"ID" : "515", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.A_re_2_U", "Parent" : "512"},
+	{"ID" : "516", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.A_im_U", "Parent" : "512"},
+	{"ID" : "517", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.A_im_1_U", "Parent" : "512"},
+	{"ID" : "518", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.A_im_2_U", "Parent" : "512"},
+	{"ID" : "519", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.B_re_U", "Parent" : "512"},
+	{"ID" : "520", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.B_re_1_U", "Parent" : "512"},
+	{"ID" : "521", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.B_re_2_U", "Parent" : "512"},
+	{"ID" : "522", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.B_im_U", "Parent" : "512"},
+	{"ID" : "523", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.B_im_1_U", "Parent" : "512"},
+	{"ID" : "524", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.B_im_2_U", "Parent" : "512"},
+	{"ID" : "525", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.C_re_U", "Parent" : "512"},
+	{"ID" : "526", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.C_im_U", "Parent" : "512"},
+	{"ID" : "527", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiply_4_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_84", "Parent" : "512", "Child" : ["528"],
 		"CDFG" : "matrixMultiply_4_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -2817,8 +2610,8 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_659_1_VITIS_LOOP_660_2", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "547", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiply_4_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_84.flow_control_loop_pipe_sequential_init_U", "Parent" : "546"},
-	{"ID" : "548", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiply_4_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_102", "Parent" : "531", "Child" : ["549"],
+	{"ID" : "528", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiply_4_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_84.flow_control_loop_pipe_sequential_init_U", "Parent" : "527"},
+	{"ID" : "529", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiply_4_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_102", "Parent" : "512", "Child" : ["530"],
 		"CDFG" : "matrixMultiply_4_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -2845,14 +2638,14 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_665_3_VITIS_LOOP_666_4", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "549", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiply_4_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_102.flow_control_loop_pipe_sequential_init_U", "Parent" : "548"},
-	{"ID" : "550", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114", "Parent" : "531", "Child" : ["551", "552", "553", "554", "555", "556", "557", "558", "559", "560", "561", "562", "563", "564", "565", "566", "567", "568", "569", "570", "571", "572", "573"],
+	{"ID" : "530", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiply_4_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_102.flow_control_loop_pipe_sequential_init_U", "Parent" : "529"},
+	{"ID" : "531", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114", "Parent" : "512", "Child" : ["532", "533", "534", "535", "536", "537", "538", "539", "540", "541", "542", "543", "544", "545", "546", "547", "548", "549", "550", "551", "552", "553", "554"],
 		"CDFG" : "matrixMultiplyAddTree_2",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "26", "EstimateLatencyMax" : "26",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "18", "EstimateLatencyMax" : "18",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -2877,31 +2670,31 @@ set RtlHierarchyInfo {[
 			{"Name" : "C_im", "Type" : "Memory", "Direction" : "O"}],
 		"Loop" : [
 			{"Name" : "a_row_loop_b_col_loop", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter16", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter16", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "551", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fsub_32ns_32ns_32_4_full_dsp_1_U874", "Parent" : "550"},
-	{"ID" : "552", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U875", "Parent" : "550"},
-	{"ID" : "553", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fsub_32ns_32ns_32_4_full_dsp_1_U876", "Parent" : "550"},
-	{"ID" : "554", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U877", "Parent" : "550"},
-	{"ID" : "555", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fsub_32ns_32ns_32_4_full_dsp_1_U878", "Parent" : "550"},
-	{"ID" : "556", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U879", "Parent" : "550"},
-	{"ID" : "557", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U880", "Parent" : "550"},
-	{"ID" : "558", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U881", "Parent" : "550"},
-	{"ID" : "559", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U882", "Parent" : "550"},
-	{"ID" : "560", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U883", "Parent" : "550"},
-	{"ID" : "561", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U884", "Parent" : "550"},
-	{"ID" : "562", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U885", "Parent" : "550"},
-	{"ID" : "563", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U886", "Parent" : "550"},
-	{"ID" : "564", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U887", "Parent" : "550"},
-	{"ID" : "565", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U888", "Parent" : "550"},
-	{"ID" : "566", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U889", "Parent" : "550"},
-	{"ID" : "567", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U890", "Parent" : "550"},
-	{"ID" : "568", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U891", "Parent" : "550"},
-	{"ID" : "569", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U892", "Parent" : "550"},
-	{"ID" : "570", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U893", "Parent" : "550"},
-	{"ID" : "571", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U894", "Parent" : "550"},
-	{"ID" : "572", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U895", "Parent" : "550"},
-	{"ID" : "573", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.flow_control_loop_pipe_sequential_init_U", "Parent" : "550"},
-	{"ID" : "574", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiply_4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_132", "Parent" : "531", "Child" : ["575"],
+				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter8", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter8", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+	{"ID" : "532", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fsub_32ns_32ns_32_2_full_dsp_1_U831", "Parent" : "531"},
+	{"ID" : "533", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U832", "Parent" : "531"},
+	{"ID" : "534", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fsub_32ns_32ns_32_2_full_dsp_1_U833", "Parent" : "531"},
+	{"ID" : "535", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U834", "Parent" : "531"},
+	{"ID" : "536", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fsub_32ns_32ns_32_2_full_dsp_1_U835", "Parent" : "531"},
+	{"ID" : "537", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U836", "Parent" : "531"},
+	{"ID" : "538", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U837", "Parent" : "531"},
+	{"ID" : "539", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U838", "Parent" : "531"},
+	{"ID" : "540", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U839", "Parent" : "531"},
+	{"ID" : "541", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U840", "Parent" : "531"},
+	{"ID" : "542", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U841", "Parent" : "531"},
+	{"ID" : "543", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U842", "Parent" : "531"},
+	{"ID" : "544", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U843", "Parent" : "531"},
+	{"ID" : "545", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U844", "Parent" : "531"},
+	{"ID" : "546", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U845", "Parent" : "531"},
+	{"ID" : "547", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U846", "Parent" : "531"},
+	{"ID" : "548", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U847", "Parent" : "531"},
+	{"ID" : "549", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U848", "Parent" : "531"},
+	{"ID" : "550", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U849", "Parent" : "531"},
+	{"ID" : "551", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U850", "Parent" : "531"},
+	{"ID" : "552", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U851", "Parent" : "531"},
+	{"ID" : "553", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U852", "Parent" : "531"},
+	{"ID" : "554", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiplyAddTree_2_fu_114.flow_control_loop_pipe_sequential_init_U", "Parent" : "531"},
+	{"ID" : "555", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiply_4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_132", "Parent" : "512", "Child" : ["556"],
 		"CDFG" : "matrixMultiply_4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -2924,10 +2717,10 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_673_5_VITIS_LOOP_674_6", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "575", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiply_4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_132.flow_control_loop_pipe_sequential_init_U", "Parent" : "574"},
-	{"ID" : "576", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixInverseAStrm_U", "Parent" : "402"},
-	{"ID" : "577", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.start_for_matrixMultiply_4_U0_U", "Parent" : "402"},
-	{"ID" : "578", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0", "Parent" : "0", "Child" : ["579", "581", "698", "700", "702", "703"],
+	{"ID" : "556", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixMultiply_4_U0.grp_matrixMultiply_4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_132.flow_control_loop_pipe_sequential_init_U", "Parent" : "555"},
+	{"ID" : "557", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.matrixInverseAStrm_U", "Parent" : "383"},
+	{"ID" : "558", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.least_squares_3_U0.start_for_matrixMultiply_4_U0_U", "Parent" : "383"},
+	{"ID" : "559", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0", "Parent" : "0", "Child" : ["560", "562", "679", "681", "683", "684"],
 		"CDFG" : "qr_iteration_3_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "1",
@@ -2944,31 +2737,31 @@ set RtlHierarchyInfo {[
 		"StartSource" : "1",
 		"StartFifo" : "start_for_qr_iteration_3_U0_U",
 		"Port" : [
-			{"Name" : "matrixPsiStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["402","531"], "DependentChan" : "763", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixPsiStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["383","512"], "DependentChan" : "744", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "579", "SubInstance" : "grp_qr_iteration_3_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_80", "Port" : "matrixPsiStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
-			{"Name" : "matrixTempPhiStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["704"], "DependentChan" : "764", "DependentChanDepth" : "9", "DependentChanType" : "0",
+					{"ID" : "560", "SubInstance" : "grp_qr_iteration_3_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_80", "Port" : "matrixPsiStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
+			{"Name" : "matrixTempPhiStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["685"], "DependentChan" : "745", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "698", "SubInstance" : "grp_qr_iteration_3_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_101", "Port" : "matrixTempPhiStrm", "Inst_start_state" : "5", "Inst_end_state" : "9"}]},
-			{"Name" : "args_val_iters", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["1"], "DependentChan" : "753", "DependentChanDepth" : "8", "DependentChanType" : "2",
+					{"ID" : "679", "SubInstance" : "grp_qr_iteration_3_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_101", "Port" : "matrixTempPhiStrm", "Inst_start_state" : "5", "Inst_end_state" : "9"}]},
+			{"Name" : "args_val_iters", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["1"], "DependentChan" : "734", "DependentChanDepth" : "8", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_val_iters_blk_n", "Type" : "RtlSignal"}]},
 			{"Name" : "CONFIG_BATCH_CNTS_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "581", "SubInstance" : "grp_qr_single_iteration_3_s_fu_87", "Port" : "CONFIG_BATCH_CNTS_2", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
+					{"ID" : "562", "SubInstance" : "grp_qr_single_iteration_3_s_fu_87", "Port" : "CONFIG_BATCH_CNTS_2", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "581", "SubInstance" : "grp_qr_single_iteration_3_s_fu_87", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
+					{"ID" : "562", "SubInstance" : "grp_qr_single_iteration_3_s_fu_87", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "581", "SubInstance" : "grp_qr_single_iteration_3_s_fu_87", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
+					{"ID" : "562", "SubInstance" : "grp_qr_single_iteration_3_s_fu_87", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "581", "SubInstance" : "grp_qr_single_iteration_3_s_fu_87", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2", "Inst_start_state" : "5", "Inst_end_state" : "6"}]}],
+					{"ID" : "562", "SubInstance" : "grp_qr_single_iteration_3_s_fu_87", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2", "Inst_start_state" : "5", "Inst_end_state" : "6"}]}],
 		"Loop" : [
 			{"Name" : "iteration_loop", "PipelineType" : "no",
 				"LoopDec" : {"FSMBitwidth" : "9", "FirstState" : "ap_ST_fsm_state5", "LastState" : ["ap_ST_fsm_state8"], "QuitState" : ["ap_ST_fsm_state5"], "PreState" : ["ap_ST_fsm_state4"], "PostState" : ["ap_ST_fsm_state9"], "OneDepthLoop" : "0", "OneStateBlock": ""}}]},
-	{"ID" : "579", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_iteration_3_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_80", "Parent" : "578", "Child" : ["580"],
+	{"ID" : "560", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_iteration_3_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_80", "Parent" : "559", "Child" : ["561"],
 		"CDFG" : "qr_iteration_3_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -2992,14 +2785,14 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_77_1_VITIS_LOOP_78_2", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "580", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_iteration_3_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_80.flow_control_loop_pipe_sequential_init_U", "Parent" : "579"},
-	{"ID" : "581", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87", "Parent" : "578", "Child" : ["582", "650", "695", "696", "697"],
+	{"ID" : "561", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_iteration_3_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_80.flow_control_loop_pipe_sequential_init_U", "Parent" : "560"},
+	{"ID" : "562", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87", "Parent" : "559", "Child" : ["563", "631", "676", "677", "678"],
 		"CDFG" : "qr_single_iteration_3_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "Dataflow", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "1",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "254", "EstimateLatencyMax" : "370",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "190", "EstimateLatencyMax" : "274",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -3008,35 +2801,35 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"InputProcess" : [
-			{"ID" : "582", "Name" : "qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0"}],
+			{"ID" : "563", "Name" : "qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0"}],
 		"OutputProcess" : [
-			{"ID" : "650", "Name" : "matrixMultiply_3_U0"}],
+			{"ID" : "631", "Name" : "matrixMultiply_3_U0"}],
 		"Port" : [
 			{"Name" : "matrixTinStrm", "Type" : "Fifo", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "582", "SubInstance" : "qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0", "Port" : "matrixTinStrm"}]},
+					{"ID" : "563", "SubInstance" : "qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0", "Port" : "matrixTinStrm"}]},
 			{"Name" : "matrixToutStrm", "Type" : "Fifo", "Direction" : "O",
 				"SubConnect" : [
-					{"ID" : "650", "SubInstance" : "matrixMultiply_3_U0", "Port" : "matrixToutStrm"}]},
+					{"ID" : "631", "SubInstance" : "matrixMultiply_3_U0", "Port" : "matrixToutStrm"}]},
 			{"Name" : "CONFIG_BATCH_CNTS_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "582", "SubInstance" : "qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0", "Port" : "CONFIG_BATCH_CNTS_2"}]},
+					{"ID" : "563", "SubInstance" : "qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0", "Port" : "CONFIG_BATCH_CNTS_2"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "582", "SubInstance" : "qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2"}]},
+					{"ID" : "563", "SubInstance" : "qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "582", "SubInstance" : "qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2"}]},
+					{"ID" : "563", "SubInstance" : "qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "582", "SubInstance" : "qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2"}]}]},
-	{"ID" : "582", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0", "Parent" : "581", "Child" : ["583"],
+					{"ID" : "563", "SubInstance" : "qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2"}]}]},
+	{"ID" : "563", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0", "Parent" : "562", "Child" : ["564"],
 		"CDFG" : "qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "1",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "254", "EstimateLatencyMax" : "370",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "190", "EstimateLatencyMax" : "274",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -3047,32 +2840,32 @@ set RtlHierarchyInfo {[
 		"Port" : [
 			{"Name" : "matrixTinStrm", "Type" : "Fifo", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "583", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26", "Port" : "matrixTinStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
-			{"Name" : "matrixQStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["650"], "DependentChan" : "695", "DependentChanDepth" : "9", "DependentChanType" : "0",
+					{"ID" : "564", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26", "Port" : "matrixTinStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
+			{"Name" : "matrixQStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["631"], "DependentChan" : "676", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "583", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26", "Port" : "matrixQStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
-			{"Name" : "matrixRStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["650"], "DependentChan" : "696", "DependentChanDepth" : "9", "DependentChanType" : "0",
+					{"ID" : "564", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26", "Port" : "matrixQStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
+			{"Name" : "matrixRStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["631"], "DependentChan" : "677", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "583", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26", "Port" : "matrixRStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
+					{"ID" : "564", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26", "Port" : "matrixRStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
 			{"Name" : "CONFIG_BATCH_CNTS_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "583", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26", "Port" : "CONFIG_BATCH_CNTS_2", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
+					{"ID" : "564", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26", "Port" : "CONFIG_BATCH_CNTS_2", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "583", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
+					{"ID" : "564", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "583", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
+					{"ID" : "564", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "583", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2", "Inst_start_state" : "1", "Inst_end_state" : "2"}]}]},
-	{"ID" : "583", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26", "Parent" : "582", "Child" : ["584", "585", "586", "587", "588", "589", "591", "624", "633", "635", "636", "637", "638", "639", "640", "641", "642", "643", "644", "645", "646", "647", "648", "649"],
+					{"ID" : "564", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2", "Inst_start_state" : "1", "Inst_end_state" : "2"}]}]},
+	{"ID" : "564", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26", "Parent" : "563", "Child" : ["565", "566", "567", "568", "569", "570", "572", "605", "614", "616", "617", "618", "619", "620", "621", "622", "623", "624", "625", "626", "627", "628", "629", "630"],
 		"CDFG" : "qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "253", "EstimateLatencyMax" : "369",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "189", "EstimateLatencyMax" : "273",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -3083,23 +2876,23 @@ set RtlHierarchyInfo {[
 		"Port" : [
 			{"Name" : "matrixTinStrm", "Type" : "Fifo", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "589", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236", "Port" : "matrixTinStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
+					{"ID" : "570", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236", "Port" : "matrixTinStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
 			{"Name" : "matrixQStrm", "Type" : "Fifo", "Direction" : "O",
 				"SubConnect" : [
-					{"ID" : "633", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295", "Port" : "matrixQStrm", "Inst_start_state" : "10", "Inst_end_state" : "11"}]},
+					{"ID" : "614", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295", "Port" : "matrixQStrm", "Inst_start_state" : "10", "Inst_end_state" : "11"}]},
 			{"Name" : "matrixRStrm", "Type" : "Fifo", "Direction" : "O",
 				"SubConnect" : [
-					{"ID" : "633", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295", "Port" : "matrixRStrm", "Inst_start_state" : "10", "Inst_end_state" : "11"}]},
+					{"ID" : "614", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295", "Port" : "matrixRStrm", "Inst_start_state" : "10", "Inst_end_state" : "11"}]},
 			{"Name" : "CONFIG_BATCH_CNTS_2", "Type" : "Memory", "Direction" : "I"},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "591", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
+					{"ID" : "572", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "591", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
+					{"ID" : "572", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "591", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2", "Inst_start_state" : "5", "Inst_end_state" : "6"}]}],
+					{"ID" : "572", "SubInstance" : "grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249", "Port" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2", "Inst_start_state" : "5", "Inst_end_state" : "6"}]}],
 		"Loop" : [
 			{"Name" : "row_copy", "PipelineType" : "no",
 				"LoopDec" : {"FSMBitwidth" : "11", "FirstState" : "ap_ST_fsm_state2", "LastState" : ["ap_ST_fsm_state3"], "QuitState" : ["ap_ST_fsm_state2"], "PreState" : ["ap_ST_fsm_state1"], "PostState" : ["ap_ST_fsm_state4"], "OneDepthLoop" : "0", "OneStateBlock": ""}},
@@ -3109,12 +2902,12 @@ set RtlHierarchyInfo {[
 				"LoopDec" : {"FSMBitwidth" : "11", "FirstState" : "ap_ST_fsm_state4", "LastState" : ["ap_ST_fsm_state8"], "QuitState" : ["ap_ST_fsm_state4"], "PreState" : ["ap_ST_fsm_state2"], "PostState" : ["ap_ST_fsm_state10"], "OneDepthLoop" : "0", "OneStateBlock": ""}},
 			{"Name" : "row_assign_loop", "PipelineType" : "no",
 				"LoopDec" : {"FSMBitwidth" : "11", "FirstState" : "ap_ST_fsm_state10", "LastState" : ["ap_ST_fsm_state11"], "QuitState" : ["ap_ST_fsm_state10"], "PreState" : ["ap_ST_fsm_state4"], "PostState" : ["ap_ST_fsm_state1"], "OneDepthLoop" : "0", "OneStateBlock": ""}}]},
-	{"ID" : "584", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.CONFIG_BATCH_CNTS_2_U", "Parent" : "583"},
-	{"ID" : "585", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.q_i_re_U", "Parent" : "583"},
-	{"ID" : "586", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.q_i_im_U", "Parent" : "583"},
-	{"ID" : "587", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.r_i_re_U", "Parent" : "583"},
-	{"ID" : "588", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.r_i_im_U", "Parent" : "583"},
-	{"ID" : "589", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236", "Parent" : "583", "Child" : ["590"],
+	{"ID" : "565", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.CONFIG_BATCH_CNTS_2_U", "Parent" : "564"},
+	{"ID" : "566", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.q_i_re_U", "Parent" : "564"},
+	{"ID" : "567", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.q_i_im_U", "Parent" : "564"},
+	{"ID" : "568", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.r_i_re_U", "Parent" : "564"},
+	{"ID" : "569", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.r_i_im_U", "Parent" : "564"},
+	{"ID" : "570", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236", "Parent" : "564", "Child" : ["571"],
 		"CDFG" : "qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -3129,7 +2922,7 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "empty_51", "Type" : "None", "Direction" : "I"},
+			{"Name" : "empty_48", "Type" : "None", "Direction" : "I"},
 			{"Name" : "r_i_re", "Type" : "Memory", "Direction" : "O"},
 			{"Name" : "r_i_im", "Type" : "Memory", "Direction" : "O"},
 			{"Name" : "matrixTinStrm", "Type" : "Fifo", "Direction" : "I",
@@ -3142,14 +2935,14 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "col_copy_q_i", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "590", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236.flow_control_loop_pipe_sequential_init_U", "Parent" : "589"},
-	{"ID" : "591", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249", "Parent" : "583", "Child" : ["592", "593", "594", "595", "596", "597", "598", "599", "600", "601", "602", "603", "604", "605", "606", "607", "608", "609", "610", "611", "612", "613", "614", "615", "616", "617", "618", "619", "620", "621", "622", "623"],
+	{"ID" : "571", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236.flow_control_loop_pipe_sequential_init_U", "Parent" : "570"},
+	{"ID" : "572", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249", "Parent" : "564", "Child" : ["573", "574", "575", "576", "577", "578", "579", "580", "581", "582", "583", "584", "585", "586", "587", "588", "589", "590", "591", "592", "593", "594", "595", "596", "597", "598", "599", "600", "601", "602", "603", "604"],
 		"CDFG" : "qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "47", "EstimateLatencyMax" : "47",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "31", "EstimateLatencyMax" : "31",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -3192,45 +2985,45 @@ set RtlHierarchyInfo {[
 			{"Name" : "void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2", "Type" : "Memory", "Direction" : "I"}],
 		"Loop" : [
 			{"Name" : "calc_rotations", "PipelineType" : "NotSupport"}]},
-	{"ID" : "592", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2_U", "Parent" : "591"},
-	{"ID" : "593", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2_U", "Parent" : "591"},
-	{"ID" : "594", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2_U", "Parent" : "591"},
-	{"ID" : "595", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fdiv_32ns_32ns_32_9_no_dsp_1_U939", "Parent" : "591"},
-	{"ID" : "596", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fdiv_32ns_32ns_32_9_no_dsp_1_U940", "Parent" : "591"},
-	{"ID" : "597", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fdiv_32ns_32ns_32_9_no_dsp_1_U941", "Parent" : "591"},
-	{"ID" : "598", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fdiv_32ns_32ns_32_9_no_dsp_1_U942", "Parent" : "591"},
-	{"ID" : "599", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fdiv_32ns_32ns_32_9_no_dsp_1_U943", "Parent" : "591"},
-	{"ID" : "600", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fdiv_32ns_32ns_32_9_no_dsp_1_U944", "Parent" : "591"},
-	{"ID" : "601", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fdiv_32ns_32ns_32_9_no_dsp_1_U945", "Parent" : "591"},
-	{"ID" : "602", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U946", "Parent" : "591"},
-	{"ID" : "603", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U947", "Parent" : "591"},
-	{"ID" : "604", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U948", "Parent" : "591"},
-	{"ID" : "605", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U949", "Parent" : "591"},
-	{"ID" : "606", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U950", "Parent" : "591"},
-	{"ID" : "607", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U951", "Parent" : "591"},
-	{"ID" : "608", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U952", "Parent" : "591"},
-	{"ID" : "609", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U953", "Parent" : "591"},
-	{"ID" : "610", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U954", "Parent" : "591"},
-	{"ID" : "611", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_2_no_dsp_1_U955", "Parent" : "591"},
-	{"ID" : "612", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fsqrt_32ns_32ns_32_8_no_dsp_1_U956", "Parent" : "591"},
-	{"ID" : "613", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.sparsemux_7_2_32_1_1_U957", "Parent" : "591"},
-	{"ID" : "614", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.flow_control_loop_pipe_sequential_init_U", "Parent" : "591"},
-	{"ID" : "615", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.frp_pipeline_valid_U", "Parent" : "591"},
-	{"ID" : "616", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.pf_rotations_0_U", "Parent" : "591"},
-	{"ID" : "617", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.pf_rotations_1_U", "Parent" : "591"},
-	{"ID" : "618", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.pf_rotations_2_U", "Parent" : "591"},
-	{"ID" : "619", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.pf_rotations_3_U", "Parent" : "591"},
-	{"ID" : "620", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.pf_rotations_4_U", "Parent" : "591"},
-	{"ID" : "621", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.pf_to_rot_1_U", "Parent" : "591"},
-	{"ID" : "622", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.pf_to_rot_2_U", "Parent" : "591"},
-	{"ID" : "623", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.pf_to_rot_U", "Parent" : "591"},
-	{"ID" : "624", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273", "Parent" : "583", "Child" : ["625", "626", "627", "628", "629", "630", "631", "632"],
+	{"ID" : "573", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2_U", "Parent" : "572"},
+	{"ID" : "574", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2_U", "Parent" : "572"},
+	{"ID" : "575", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2_U", "Parent" : "572"},
+	{"ID" : "576", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fdiv_32ns_32ns_32_6_no_dsp_1_U896", "Parent" : "572"},
+	{"ID" : "577", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fdiv_32ns_32ns_32_6_no_dsp_1_U897", "Parent" : "572"},
+	{"ID" : "578", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fdiv_32ns_32ns_32_6_no_dsp_1_U898", "Parent" : "572"},
+	{"ID" : "579", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fdiv_32ns_32ns_32_6_no_dsp_1_U899", "Parent" : "572"},
+	{"ID" : "580", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fdiv_32ns_32ns_32_6_no_dsp_1_U900", "Parent" : "572"},
+	{"ID" : "581", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fdiv_32ns_32ns_32_6_no_dsp_1_U901", "Parent" : "572"},
+	{"ID" : "582", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fdiv_32ns_32ns_32_6_no_dsp_1_U902", "Parent" : "572"},
+	{"ID" : "583", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U903", "Parent" : "572"},
+	{"ID" : "584", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U904", "Parent" : "572"},
+	{"ID" : "585", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U905", "Parent" : "572"},
+	{"ID" : "586", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U906", "Parent" : "572"},
+	{"ID" : "587", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U907", "Parent" : "572"},
+	{"ID" : "588", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U908", "Parent" : "572"},
+	{"ID" : "589", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U909", "Parent" : "572"},
+	{"ID" : "590", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U910", "Parent" : "572"},
+	{"ID" : "591", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U911", "Parent" : "572"},
+	{"ID" : "592", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fcmp_32ns_32ns_1_1_no_dsp_1_U912", "Parent" : "572"},
+	{"ID" : "593", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.fsqrt_32ns_32ns_32_6_no_dsp_1_U913", "Parent" : "572"},
+	{"ID" : "594", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.sparsemux_7_2_32_1_1_U914", "Parent" : "572"},
+	{"ID" : "595", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.flow_control_loop_pipe_sequential_init_U", "Parent" : "572"},
+	{"ID" : "596", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.frp_pipeline_valid_U", "Parent" : "572"},
+	{"ID" : "597", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.pf_rotations_0_U", "Parent" : "572"},
+	{"ID" : "598", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.pf_rotations_1_U", "Parent" : "572"},
+	{"ID" : "599", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.pf_rotations_2_U", "Parent" : "572"},
+	{"ID" : "600", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.pf_rotations_3_U", "Parent" : "572"},
+	{"ID" : "601", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.pf_rotations_4_U", "Parent" : "572"},
+	{"ID" : "602", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.pf_to_rot_1_U", "Parent" : "572"},
+	{"ID" : "603", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.pf_to_rot_2_U", "Parent" : "572"},
+	{"ID" : "604", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249.pf_to_rot_U", "Parent" : "572"},
+	{"ID" : "605", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273", "Parent" : "564", "Child" : ["606", "607", "608", "609", "610", "611", "612", "613"],
 		"CDFG" : "qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "27", "EstimateLatencyMax" : "27",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "19", "EstimateLatencyMax" : "19",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -3258,16 +3051,16 @@ set RtlHierarchyInfo {[
 			{"Name" : "cmp60", "Type" : "None", "Direction" : "I"}],
 		"Loop" : [
 			{"Name" : "update_r", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "4", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage1", "LastStateIter" : "ap_enable_reg_pp0_iter4", "LastStateBlock" : "ap_block_pp0_stage1_subdone", "QuitState" : "ap_ST_fsm_pp0_stage1", "QuitStateIter" : "ap_enable_reg_pp0_iter4", "QuitStateBlock" : "ap_block_pp0_stage1_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "625", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273.fadd_32ns_32ns_32_4_full_dsp_1_U975", "Parent" : "624"},
-	{"ID" : "626", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273.fadd_32ns_32ns_32_4_full_dsp_1_U976", "Parent" : "624"},
-	{"ID" : "627", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273.fadd_32ns_32ns_32_4_full_dsp_1_U977", "Parent" : "624"},
-	{"ID" : "628", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273.fmul_32ns_32ns_32_3_max_dsp_1_U982", "Parent" : "624"},
-	{"ID" : "629", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273.fmul_32ns_32ns_32_3_max_dsp_1_U983", "Parent" : "624"},
-	{"ID" : "630", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273.fmul_32ns_32ns_32_3_max_dsp_1_U984", "Parent" : "624"},
-	{"ID" : "631", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273.fmul_32ns_32ns_32_3_max_dsp_1_U985", "Parent" : "624"},
-	{"ID" : "632", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273.flow_control_loop_pipe_sequential_init_U", "Parent" : "624"},
-	{"ID" : "633", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295", "Parent" : "583", "Child" : ["634"],
+				"LoopDec" : {"FSMBitwidth" : "4", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage1", "LastStateIter" : "ap_enable_reg_pp0_iter2", "LastStateBlock" : "ap_block_pp0_stage1_subdone", "QuitState" : "ap_ST_fsm_pp0_stage1", "QuitStateIter" : "ap_enable_reg_pp0_iter2", "QuitStateBlock" : "ap_block_pp0_stage1_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+	{"ID" : "606", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273.fadd_32ns_32ns_32_2_full_dsp_1_U932", "Parent" : "605"},
+	{"ID" : "607", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273.faddfsub_32ns_32ns_32_2_full_dsp_1_U933", "Parent" : "605"},
+	{"ID" : "608", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273.fadd_32ns_32ns_32_2_full_dsp_1_U934", "Parent" : "605"},
+	{"ID" : "609", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273.fmul_32ns_32ns_32_2_max_dsp_1_U939", "Parent" : "605"},
+	{"ID" : "610", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273.fmul_32ns_32ns_32_2_max_dsp_1_U940", "Parent" : "605"},
+	{"ID" : "611", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273.fmul_32ns_32ns_32_2_max_dsp_1_U941", "Parent" : "605"},
+	{"ID" : "612", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273.fmul_32ns_32ns_32_2_max_dsp_1_U942", "Parent" : "605"},
+	{"ID" : "613", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273.flow_control_loop_pipe_sequential_init_U", "Parent" : "605"},
+	{"ID" : "614", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295", "Parent" : "564", "Child" : ["615"],
 		"CDFG" : "qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -3297,29 +3090,29 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "col_assign_loop", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "634", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295.flow_control_loop_pipe_sequential_init_U", "Parent" : "633"},
-	{"ID" : "635", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.faddfsub_32ns_32ns_32_4_full_dsp_1_U1011", "Parent" : "583"},
-	{"ID" : "636", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.faddfsub_32ns_32ns_32_4_full_dsp_1_U1012", "Parent" : "583"},
-	{"ID" : "637", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.faddfsub_32ns_32ns_32_4_full_dsp_1_U1013", "Parent" : "583"},
-	{"ID" : "638", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.fmul_32ns_32ns_32_3_max_dsp_1_U1014", "Parent" : "583"},
-	{"ID" : "639", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.fmul_32ns_32ns_32_3_max_dsp_1_U1015", "Parent" : "583"},
-	{"ID" : "640", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.fmul_32ns_32ns_32_3_max_dsp_1_U1016", "Parent" : "583"},
-	{"ID" : "641", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.fmul_32ns_32ns_32_3_max_dsp_1_U1017", "Parent" : "583"},
-	{"ID" : "642", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.to_rot_fifo_U", "Parent" : "583"},
-	{"ID" : "643", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.to_rot_1_fifo_U", "Parent" : "583"},
-	{"ID" : "644", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.to_rot_2_fifo_U", "Parent" : "583"},
-	{"ID" : "645", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.rotations_0_fifo_U", "Parent" : "583"},
-	{"ID" : "646", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.rotations_1_fifo_U", "Parent" : "583"},
-	{"ID" : "647", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.rotations_2_fifo_U", "Parent" : "583"},
-	{"ID" : "648", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.rotations_3_fifo_U", "Parent" : "583"},
-	{"ID" : "649", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.rotations_4_fifo_U", "Parent" : "583"},
-	{"ID" : "650", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0", "Parent" : "581", "Child" : ["651", "652", "653", "654", "655", "656", "657", "658", "659", "660", "661", "662", "663", "664", "665", "667", "669", "693"],
+	{"ID" : "615", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295.flow_control_loop_pipe_sequential_init_U", "Parent" : "614"},
+	{"ID" : "616", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.faddfsub_32ns_32ns_32_2_full_dsp_1_U968", "Parent" : "564"},
+	{"ID" : "617", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.fadd_32ns_32ns_32_2_full_dsp_1_U969", "Parent" : "564"},
+	{"ID" : "618", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.faddfsub_32ns_32ns_32_2_full_dsp_1_U970", "Parent" : "564"},
+	{"ID" : "619", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.fmul_32ns_32ns_32_2_max_dsp_1_U971", "Parent" : "564"},
+	{"ID" : "620", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.fmul_32ns_32ns_32_2_max_dsp_1_U972", "Parent" : "564"},
+	{"ID" : "621", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.fmul_32ns_32ns_32_2_max_dsp_1_U973", "Parent" : "564"},
+	{"ID" : "622", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.fmul_32ns_32ns_32_2_max_dsp_1_U974", "Parent" : "564"},
+	{"ID" : "623", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.to_rot_fifo_U", "Parent" : "564"},
+	{"ID" : "624", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.to_rot_1_fifo_U", "Parent" : "564"},
+	{"ID" : "625", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.to_rot_2_fifo_U", "Parent" : "564"},
+	{"ID" : "626", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.rotations_0_fifo_U", "Parent" : "564"},
+	{"ID" : "627", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.rotations_1_fifo_U", "Parent" : "564"},
+	{"ID" : "628", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.rotations_2_fifo_U", "Parent" : "564"},
+	{"ID" : "629", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.rotations_3_fifo_U", "Parent" : "564"},
+	{"ID" : "630", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.qrf_false_3_3_x_complex_x_complex_float_my_qr_iteration_qrf_traits_3_U0.grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26.rotations_4_fifo_U", "Parent" : "564"},
+	{"ID" : "631", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0", "Parent" : "562", "Child" : ["632", "633", "634", "635", "636", "637", "638", "639", "640", "641", "642", "643", "644", "645", "646", "648", "650", "674"],
 		"CDFG" : "matrixMultiply_3",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "67", "EstimateLatencyMax" : "67",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "59", "EstimateLatencyMax" : "59",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -3327,33 +3120,33 @@ set RtlHierarchyInfo {[
 		"InDataflowNetwork" : "1",
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
-		"StartSource" : "582",
+		"StartSource" : "563",
 		"StartFifo" : "start_for_matrixMultiply_3_U0_U",
 		"Port" : [
-			{"Name" : "matrixRStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["582"], "DependentChan" : "696", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixRStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["563"], "DependentChan" : "677", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "665", "SubInstance" : "grp_matrixMultiply_3_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_84", "Port" : "matrixRStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
-			{"Name" : "matrixQStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["582"], "DependentChan" : "695", "DependentChanDepth" : "9", "DependentChanType" : "0",
+					{"ID" : "646", "SubInstance" : "grp_matrixMultiply_3_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_84", "Port" : "matrixRStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
+			{"Name" : "matrixQStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["563"], "DependentChan" : "676", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "667", "SubInstance" : "grp_matrixMultiply_3_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_102", "Port" : "matrixQStrm", "Inst_start_state" : "4", "Inst_end_state" : "5"}]},
+					{"ID" : "648", "SubInstance" : "grp_matrixMultiply_3_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_102", "Port" : "matrixQStrm", "Inst_start_state" : "4", "Inst_end_state" : "5"}]},
 			{"Name" : "matrixToutStrm", "Type" : "Fifo", "Direction" : "O",
 				"SubConnect" : [
-					{"ID" : "693", "SubInstance" : "grp_matrixMultiply_3_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_132", "Port" : "matrixToutStrm", "Inst_start_state" : "8", "Inst_end_state" : "9"}]}]},
-	{"ID" : "651", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.A_re_U", "Parent" : "650"},
-	{"ID" : "652", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.A_re_1_U", "Parent" : "650"},
-	{"ID" : "653", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.A_re_2_U", "Parent" : "650"},
-	{"ID" : "654", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.A_im_U", "Parent" : "650"},
-	{"ID" : "655", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.A_im_1_U", "Parent" : "650"},
-	{"ID" : "656", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.A_im_2_U", "Parent" : "650"},
-	{"ID" : "657", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.B_re_U", "Parent" : "650"},
-	{"ID" : "658", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.B_re_1_U", "Parent" : "650"},
-	{"ID" : "659", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.B_re_2_U", "Parent" : "650"},
-	{"ID" : "660", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.B_im_U", "Parent" : "650"},
-	{"ID" : "661", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.B_im_1_U", "Parent" : "650"},
-	{"ID" : "662", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.B_im_2_U", "Parent" : "650"},
-	{"ID" : "663", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.C_re_U", "Parent" : "650"},
-	{"ID" : "664", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.C_im_U", "Parent" : "650"},
-	{"ID" : "665", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiply_3_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_84", "Parent" : "650", "Child" : ["666"],
+					{"ID" : "674", "SubInstance" : "grp_matrixMultiply_3_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_132", "Port" : "matrixToutStrm", "Inst_start_state" : "8", "Inst_end_state" : "9"}]}]},
+	{"ID" : "632", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.A_re_U", "Parent" : "631"},
+	{"ID" : "633", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.A_re_1_U", "Parent" : "631"},
+	{"ID" : "634", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.A_re_2_U", "Parent" : "631"},
+	{"ID" : "635", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.A_im_U", "Parent" : "631"},
+	{"ID" : "636", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.A_im_1_U", "Parent" : "631"},
+	{"ID" : "637", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.A_im_2_U", "Parent" : "631"},
+	{"ID" : "638", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.B_re_U", "Parent" : "631"},
+	{"ID" : "639", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.B_re_1_U", "Parent" : "631"},
+	{"ID" : "640", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.B_re_2_U", "Parent" : "631"},
+	{"ID" : "641", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.B_im_U", "Parent" : "631"},
+	{"ID" : "642", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.B_im_1_U", "Parent" : "631"},
+	{"ID" : "643", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.B_im_2_U", "Parent" : "631"},
+	{"ID" : "644", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.C_re_U", "Parent" : "631"},
+	{"ID" : "645", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.C_im_U", "Parent" : "631"},
+	{"ID" : "646", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiply_3_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_84", "Parent" : "631", "Child" : ["647"],
 		"CDFG" : "matrixMultiply_3_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -3380,8 +3173,8 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_659_1_VITIS_LOOP_660_2", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "666", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiply_3_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_84.flow_control_loop_pipe_sequential_init_U", "Parent" : "665"},
-	{"ID" : "667", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiply_3_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_102", "Parent" : "650", "Child" : ["668"],
+	{"ID" : "647", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiply_3_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_84.flow_control_loop_pipe_sequential_init_U", "Parent" : "646"},
+	{"ID" : "648", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiply_3_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_102", "Parent" : "631", "Child" : ["649"],
 		"CDFG" : "matrixMultiply_3_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -3408,14 +3201,14 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_665_3_VITIS_LOOP_666_4", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "668", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiply_3_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_102.flow_control_loop_pipe_sequential_init_U", "Parent" : "667"},
-	{"ID" : "669", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114", "Parent" : "650", "Child" : ["670", "671", "672", "673", "674", "675", "676", "677", "678", "679", "680", "681", "682", "683", "684", "685", "686", "687", "688", "689", "690", "691", "692"],
+	{"ID" : "649", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiply_3_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_102.flow_control_loop_pipe_sequential_init_U", "Parent" : "648"},
+	{"ID" : "650", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114", "Parent" : "631", "Child" : ["651", "652", "653", "654", "655", "656", "657", "658", "659", "660", "661", "662", "663", "664", "665", "666", "667", "668", "669", "670", "671", "672", "673"],
 		"CDFG" : "matrixMultiplyAddTree_1",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "26", "EstimateLatencyMax" : "26",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "18", "EstimateLatencyMax" : "18",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -3440,31 +3233,31 @@ set RtlHierarchyInfo {[
 			{"Name" : "C_im", "Type" : "Memory", "Direction" : "O"}],
 		"Loop" : [
 			{"Name" : "a_row_loop_b_col_loop", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter16", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter16", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "670", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fsub_32ns_32ns_32_4_full_dsp_1_U1047", "Parent" : "669"},
-	{"ID" : "671", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U1048", "Parent" : "669"},
-	{"ID" : "672", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fsub_32ns_32ns_32_4_full_dsp_1_U1049", "Parent" : "669"},
-	{"ID" : "673", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U1050", "Parent" : "669"},
-	{"ID" : "674", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fsub_32ns_32ns_32_4_full_dsp_1_U1051", "Parent" : "669"},
-	{"ID" : "675", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U1052", "Parent" : "669"},
-	{"ID" : "676", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U1053", "Parent" : "669"},
-	{"ID" : "677", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U1054", "Parent" : "669"},
-	{"ID" : "678", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U1055", "Parent" : "669"},
-	{"ID" : "679", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_4_full_dsp_1_U1056", "Parent" : "669"},
-	{"ID" : "680", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1057", "Parent" : "669"},
-	{"ID" : "681", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1058", "Parent" : "669"},
-	{"ID" : "682", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1059", "Parent" : "669"},
-	{"ID" : "683", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1060", "Parent" : "669"},
-	{"ID" : "684", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1061", "Parent" : "669"},
-	{"ID" : "685", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1062", "Parent" : "669"},
-	{"ID" : "686", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1063", "Parent" : "669"},
-	{"ID" : "687", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1064", "Parent" : "669"},
-	{"ID" : "688", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1065", "Parent" : "669"},
-	{"ID" : "689", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1066", "Parent" : "669"},
-	{"ID" : "690", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1067", "Parent" : "669"},
-	{"ID" : "691", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_3_max_dsp_1_U1068", "Parent" : "669"},
-	{"ID" : "692", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.flow_control_loop_pipe_sequential_init_U", "Parent" : "669"},
-	{"ID" : "693", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiply_3_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_132", "Parent" : "650", "Child" : ["694"],
+				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter8", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter8", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+	{"ID" : "651", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fsub_32ns_32ns_32_2_full_dsp_1_U1004", "Parent" : "650"},
+	{"ID" : "652", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U1005", "Parent" : "650"},
+	{"ID" : "653", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fsub_32ns_32ns_32_2_full_dsp_1_U1006", "Parent" : "650"},
+	{"ID" : "654", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U1007", "Parent" : "650"},
+	{"ID" : "655", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fsub_32ns_32ns_32_2_full_dsp_1_U1008", "Parent" : "650"},
+	{"ID" : "656", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U1009", "Parent" : "650"},
+	{"ID" : "657", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U1010", "Parent" : "650"},
+	{"ID" : "658", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U1011", "Parent" : "650"},
+	{"ID" : "659", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U1012", "Parent" : "650"},
+	{"ID" : "660", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fadd_32ns_32ns_32_2_full_dsp_1_U1013", "Parent" : "650"},
+	{"ID" : "661", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1014", "Parent" : "650"},
+	{"ID" : "662", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1015", "Parent" : "650"},
+	{"ID" : "663", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1016", "Parent" : "650"},
+	{"ID" : "664", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1017", "Parent" : "650"},
+	{"ID" : "665", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1018", "Parent" : "650"},
+	{"ID" : "666", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1019", "Parent" : "650"},
+	{"ID" : "667", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1020", "Parent" : "650"},
+	{"ID" : "668", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1021", "Parent" : "650"},
+	{"ID" : "669", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1022", "Parent" : "650"},
+	{"ID" : "670", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1023", "Parent" : "650"},
+	{"ID" : "671", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1024", "Parent" : "650"},
+	{"ID" : "672", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.fmul_32ns_32ns_32_2_max_dsp_1_U1025", "Parent" : "650"},
+	{"ID" : "673", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiplyAddTree_1_fu_114.flow_control_loop_pipe_sequential_init_U", "Parent" : "650"},
+	{"ID" : "674", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiply_3_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_132", "Parent" : "631", "Child" : ["675"],
 		"CDFG" : "matrixMultiply_3_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -3487,11 +3280,11 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_673_5_VITIS_LOOP_674_6", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "694", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiply_3_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_132.flow_control_loop_pipe_sequential_init_U", "Parent" : "693"},
-	{"ID" : "695", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixQStrm_U", "Parent" : "581"},
-	{"ID" : "696", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixRStrm_U", "Parent" : "581"},
-	{"ID" : "697", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.start_for_matrixMultiply_3_U0_U", "Parent" : "581"},
-	{"ID" : "698", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_iteration_3_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_101", "Parent" : "578", "Child" : ["699"],
+	{"ID" : "675", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixMultiply_3_U0.grp_matrixMultiply_3_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_132.flow_control_loop_pipe_sequential_init_U", "Parent" : "674"},
+	{"ID" : "676", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixQStrm_U", "Parent" : "562"},
+	{"ID" : "677", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.matrixRStrm_U", "Parent" : "562"},
+	{"ID" : "678", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_single_iteration_3_s_fu_87.start_for_matrixMultiply_3_U0_U", "Parent" : "562"},
+	{"ID" : "679", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_iteration_3_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_101", "Parent" : "559", "Child" : ["680"],
 		"CDFG" : "qr_iteration_3_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -3515,8 +3308,8 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_95_5_VITIS_LOOP_96_6", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "699", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_iteration_3_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_101.flow_control_loop_pipe_sequential_init_U", "Parent" : "698"},
-	{"ID" : "700", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_iteration_3_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_108", "Parent" : "578", "Child" : ["701"],
+	{"ID" : "680", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_iteration_3_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_101.flow_control_loop_pipe_sequential_init_U", "Parent" : "679"},
+	{"ID" : "681", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_iteration_3_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_108", "Parent" : "559", "Child" : ["682"],
 		"CDFG" : "qr_iteration_3_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -3540,10 +3333,10 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_87_3_VITIS_LOOP_88_4", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "701", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_iteration_3_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_108.flow_control_loop_pipe_sequential_init_U", "Parent" : "700"},
-	{"ID" : "702", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.matrixTinStrm_i_fifo_U", "Parent" : "578"},
-	{"ID" : "703", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.matrixToutStrm_i_fifo_U", "Parent" : "578"},
-	{"ID" : "704", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.clip_to_zero_3_U0", "Parent" : "0", "Child" : ["705", "706", "707"],
+	{"ID" : "682", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.grp_qr_iteration_3_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_108.flow_control_loop_pipe_sequential_init_U", "Parent" : "681"},
+	{"ID" : "683", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.matrixTinStrm_i_fifo_U", "Parent" : "559"},
+	{"ID" : "684", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.qr_iteration_3_U0.matrixToutStrm_i_fifo_U", "Parent" : "559"},
+	{"ID" : "685", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.clip_to_zero_3_U0", "Parent" : "0", "Child" : ["686", "687", "688"],
 		"CDFG" : "clip_to_zero_3_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
@@ -3557,28 +3350,28 @@ set RtlHierarchyInfo {[
 		"InDataflowNetwork" : "1",
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
-		"StartSource" : "578",
+		"StartSource" : "559",
 		"StartFifo" : "start_for_clip_to_zero_3_U0_U",
 		"Port" : [
-			{"Name" : "matrixTempPhiStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["578"], "DependentChan" : "764", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixTempPhiStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["559"], "DependentChan" : "745", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"BlockSignal" : [
 					{"Name" : "matrixTempPhiStrm_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "matrixPhiStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["708"], "DependentChan" : "765", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixPhiStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["689"], "DependentChan" : "746", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"BlockSignal" : [
 					{"Name" : "matrixPhiStrm_blk_n", "Type" : "RtlSignal"}]}],
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_72_1", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "1"}}]},
-	{"ID" : "705", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.clip_to_zero_3_U0.fcmp_32ns_32ns_1_2_no_dsp_1_U1104", "Parent" : "704"},
-	{"ID" : "706", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.clip_to_zero_3_U0.fcmp_32ns_32ns_1_2_no_dsp_1_U1105", "Parent" : "704"},
-	{"ID" : "707", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.clip_to_zero_3_U0.flow_control_loop_pipe_U", "Parent" : "704"},
-	{"ID" : "708", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0", "Parent" : "0", "Child" : ["709", "710", "711", "712", "714", "722", "730", "736", "742", "744", "745", "746", "747"],
+	{"ID" : "686", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.clip_to_zero_3_U0.fcmp_32ns_32ns_1_1_no_dsp_1_U1061", "Parent" : "685"},
+	{"ID" : "687", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.clip_to_zero_3_U0.fcmp_32ns_32ns_1_1_no_dsp_1_U1062", "Parent" : "685"},
+	{"ID" : "688", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.clip_to_zero_3_U0.flow_control_loop_pipe_U", "Parent" : "685"},
+	{"ID" : "689", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0", "Parent" : "0", "Child" : ["690", "691", "692", "693", "695", "703", "711", "717", "723", "725", "726", "727", "728"],
 		"CDFG" : "retrieve_doas_3_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "51", "EstimateLatencyMax" : "293",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "39", "EstimateLatencyMax" : "261",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -3589,33 +3382,33 @@ set RtlHierarchyInfo {[
 		"StartSource" : "1",
 		"StartFifo" : "start_for_retrieve_doas_3_U0_U",
 		"Port" : [
-			{"Name" : "args_Delta", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["1"], "DependentChan" : "749", "DependentChanDepth" : "10", "DependentChanType" : "2",
+			{"Name" : "args_Delta", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["1"], "DependentChan" : "730", "DependentChanDepth" : "10", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_Delta_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "args_frequency", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["1"], "DependentChan" : "750", "DependentChanDepth" : "10", "DependentChanType" : "2",
+			{"Name" : "args_frequency", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["1"], "DependentChan" : "731", "DependentChanDepth" : "10", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_frequency_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "args_c", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["1"], "DependentChan" : "751", "DependentChanDepth" : "10", "DependentChanType" : "2",
+			{"Name" : "args_c", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["1"], "DependentChan" : "732", "DependentChanDepth" : "10", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_c_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "matrixPhiStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["704"], "DependentChan" : "765", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixPhiStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["685"], "DependentChan" : "746", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "712", "SubInstance" : "grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185", "Port" : "matrixPhiStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
+					{"ID" : "693", "SubInstance" : "grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185", "Port" : "matrixPhiStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
 			{"Name" : "vectorDoAsStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "3", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "742", "SubInstance" : "grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229", "Port" : "vectorDoAsStrm", "Inst_start_state" : "33", "Inst_end_state" : "34"}]},
+					{"ID" : "723", "SubInstance" : "grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229", "Port" : "vectorDoAsStrm", "Inst_start_state" : "21", "Inst_end_state" : "22"}]},
 			{"Name" : "cordic_ctab_table_128", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "714", "SubInstance" : "grp_atan2_cordic_float_s_fu_193", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "16", "Inst_end_state" : "17"},
-					{"ID" : "722", "SubInstance" : "grp_atan2_cordic_float_s_fu_203", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "15", "Inst_end_state" : "16"}]},
+					{"ID" : "695", "SubInstance" : "grp_atan2_cordic_float_s_fu_193", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "10", "Inst_end_state" : "11"},
+					{"ID" : "703", "SubInstance" : "grp_atan2_cordic_float_s_fu_203", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "9", "Inst_end_state" : "10"}]},
 			{"Name" : "cordic_apfixed_circ_table_arctan_128", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "736", "SubInstance" : "grp_generic_asin_float_s_fu_222", "Port" : "cordic_apfixed_circ_table_arctan_128", "Inst_start_state" : "26", "Inst_end_state" : "27"},
-					{"ID" : "730", "SubInstance" : "grp_generic_asin_float_s_fu_215", "Port" : "cordic_apfixed_circ_table_arctan_128", "Inst_start_state" : "27", "Inst_end_state" : "28"}]}]},
-	{"ID" : "709", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.Phasors_re_U", "Parent" : "708"},
-	{"ID" : "710", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.Phasors_im_U", "Parent" : "708"},
-	{"ID" : "711", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.DoAs_U", "Parent" : "708"},
-	{"ID" : "712", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185", "Parent" : "708", "Child" : ["713"],
+					{"ID" : "711", "SubInstance" : "grp_generic_asin_float_s_fu_215", "Port" : "cordic_apfixed_circ_table_arctan_128", "Inst_start_state" : "17", "Inst_end_state" : "18"},
+					{"ID" : "717", "SubInstance" : "grp_generic_asin_float_s_fu_222", "Port" : "cordic_apfixed_circ_table_arctan_128", "Inst_start_state" : "16", "Inst_end_state" : "17"}]}]},
+	{"ID" : "690", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.Phasors_re_U", "Parent" : "689"},
+	{"ID" : "691", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.Phasors_im_U", "Parent" : "689"},
+	{"ID" : "692", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.DoAs_U", "Parent" : "689"},
+	{"ID" : "693", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185", "Parent" : "689", "Child" : ["694"],
 		"CDFG" : "retrieve_doas_3_Pipeline_VITIS_LOOP_18_1",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -3638,14 +3431,14 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_18_1", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "713", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185.flow_control_loop_pipe_sequential_init_U", "Parent" : "712"},
-	{"ID" : "714", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193", "Parent" : "708", "Child" : ["715", "720", "721"],
+	{"ID" : "694", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185.flow_control_loop_pipe_sequential_init_U", "Parent" : "693"},
+	{"ID" : "695", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193", "Parent" : "689", "Child" : ["696", "701", "702"],
 		"CDFG" : "atan2_cordic_float_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "2", "EstimateLatencyMax" : "65",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "2", "EstimateLatencyMax" : "56",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -3658,14 +3451,14 @@ set RtlHierarchyInfo {[
 			{"Name" : "x_in", "Type" : "None", "Direction" : "I"},
 			{"Name" : "cordic_ctab_table_128", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "715", "SubInstance" : "grp_atan2_generic_float_s_fu_158", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "5", "Inst_end_state" : "6"}]}]},
-	{"ID" : "715", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.grp_atan2_generic_float_s_fu_158", "Parent" : "714", "Child" : ["716", "719"],
+					{"ID" : "696", "SubInstance" : "grp_atan2_generic_float_s_fu_158", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "4", "Inst_end_state" : "5"}]}]},
+	{"ID" : "696", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.grp_atan2_generic_float_s_fu_158", "Parent" : "695", "Child" : ["697", "700"],
 		"CDFG" : "atan2_generic_float_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "1", "EstimateLatencyMax" : "53",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "1", "EstimateLatencyMax" : "49",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -3678,8 +3471,8 @@ set RtlHierarchyInfo {[
 			{"Name" : "x_in", "Type" : "None", "Direction" : "I"},
 			{"Name" : "cordic_ctab_table_128", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "716", "SubInstance" : "grp_atan2_generic_float_Pipeline_1_fu_120", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "1", "Inst_end_state" : "2"}]}]},
-	{"ID" : "716", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120", "Parent" : "715", "Child" : ["717", "718"],
+					{"ID" : "697", "SubInstance" : "grp_atan2_generic_float_Pipeline_1_fu_120", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "1", "Inst_end_state" : "2"}]}]},
+	{"ID" : "697", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120", "Parent" : "696", "Child" : ["698", "699"],
 		"CDFG" : "atan2_generic_float_Pipeline_1",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -3701,18 +3494,18 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "Loop 1", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter2", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter2", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "717", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120.cordic_ctab_table_128_U", "Parent" : "716"},
-	{"ID" : "718", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120.flow_control_loop_pipe_sequential_init_U", "Parent" : "716"},
-	{"ID" : "719", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.grp_atan2_generic_float_s_fu_158.fdiv_32ns_32ns_32_9_no_dsp_1_U1115", "Parent" : "715"},
-	{"ID" : "720", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.fsub_32ns_32ns_32_4_full_dsp_1_U1118", "Parent" : "714"},
-	{"ID" : "721", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.fcmp_32ns_32ns_1_2_no_dsp_1_U1119", "Parent" : "714"},
-	{"ID" : "722", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203", "Parent" : "708", "Child" : ["723", "728", "729"],
+	{"ID" : "698", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120.cordic_ctab_table_128_U", "Parent" : "697"},
+	{"ID" : "699", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120.flow_control_loop_pipe_sequential_init_U", "Parent" : "697"},
+	{"ID" : "700", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.grp_atan2_generic_float_s_fu_158.fdiv_32ns_32ns_32_6_no_dsp_1_U1072", "Parent" : "696"},
+	{"ID" : "701", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.fsub_32ns_32ns_32_2_full_dsp_1_U1075", "Parent" : "695"},
+	{"ID" : "702", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.fcmp_32ns_32ns_1_1_no_dsp_1_U1076", "Parent" : "695"},
+	{"ID" : "703", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203", "Parent" : "689", "Child" : ["704", "709", "710"],
 		"CDFG" : "atan2_cordic_float_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "2", "EstimateLatencyMax" : "65",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "2", "EstimateLatencyMax" : "56",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -3725,14 +3518,14 @@ set RtlHierarchyInfo {[
 			{"Name" : "x_in", "Type" : "None", "Direction" : "I"},
 			{"Name" : "cordic_ctab_table_128", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "723", "SubInstance" : "grp_atan2_generic_float_s_fu_158", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "5", "Inst_end_state" : "6"}]}]},
-	{"ID" : "723", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.grp_atan2_generic_float_s_fu_158", "Parent" : "722", "Child" : ["724", "727"],
+					{"ID" : "704", "SubInstance" : "grp_atan2_generic_float_s_fu_158", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "4", "Inst_end_state" : "5"}]}]},
+	{"ID" : "704", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.grp_atan2_generic_float_s_fu_158", "Parent" : "703", "Child" : ["705", "708"],
 		"CDFG" : "atan2_generic_float_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "1", "EstimateLatencyMax" : "53",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "1", "EstimateLatencyMax" : "49",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -3745,8 +3538,8 @@ set RtlHierarchyInfo {[
 			{"Name" : "x_in", "Type" : "None", "Direction" : "I"},
 			{"Name" : "cordic_ctab_table_128", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "724", "SubInstance" : "grp_atan2_generic_float_Pipeline_1_fu_120", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "1", "Inst_end_state" : "2"}]}]},
-	{"ID" : "724", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120", "Parent" : "723", "Child" : ["725", "726"],
+					{"ID" : "705", "SubInstance" : "grp_atan2_generic_float_Pipeline_1_fu_120", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "1", "Inst_end_state" : "2"}]}]},
+	{"ID" : "705", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120", "Parent" : "704", "Child" : ["706", "707"],
 		"CDFG" : "atan2_generic_float_Pipeline_1",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -3768,18 +3561,18 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "Loop 1", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter2", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter2", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "725", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120.cordic_ctab_table_128_U", "Parent" : "724"},
-	{"ID" : "726", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120.flow_control_loop_pipe_sequential_init_U", "Parent" : "724"},
-	{"ID" : "727", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.grp_atan2_generic_float_s_fu_158.fdiv_32ns_32ns_32_9_no_dsp_1_U1115", "Parent" : "723"},
-	{"ID" : "728", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.fsub_32ns_32ns_32_4_full_dsp_1_U1118", "Parent" : "722"},
-	{"ID" : "729", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.fcmp_32ns_32ns_1_2_no_dsp_1_U1119", "Parent" : "722"},
-	{"ID" : "730", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_215", "Parent" : "708", "Child" : ["731", "734", "735"],
+	{"ID" : "706", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120.cordic_ctab_table_128_U", "Parent" : "705"},
+	{"ID" : "707", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120.flow_control_loop_pipe_sequential_init_U", "Parent" : "705"},
+	{"ID" : "708", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.grp_atan2_generic_float_s_fu_158.fdiv_32ns_32ns_32_6_no_dsp_1_U1072", "Parent" : "704"},
+	{"ID" : "709", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.fsub_32ns_32ns_32_2_full_dsp_1_U1075", "Parent" : "703"},
+	{"ID" : "710", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.fcmp_32ns_32ns_1_1_no_dsp_1_U1076", "Parent" : "703"},
+	{"ID" : "711", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_215", "Parent" : "689", "Child" : ["712", "715", "716"],
 		"CDFG" : "generic_asin_float_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "2", "EstimateLatencyMax" : "60",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "2", "EstimateLatencyMax" : "59",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -3791,8 +3584,8 @@ set RtlHierarchyInfo {[
 			{"Name" : "in_r", "Type" : "None", "Direction" : "I"},
 			{"Name" : "cordic_apfixed_circ_table_arctan_128", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "731", "SubInstance" : "grp_generic_asin_float_Pipeline_1_fu_169", "Port" : "cordic_apfixed_circ_table_arctan_128", "Inst_start_state" : "2", "Inst_end_state" : "3"}]}]},
-	{"ID" : "731", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_215.grp_generic_asin_float_Pipeline_1_fu_169", "Parent" : "730", "Child" : ["732", "733"],
+					{"ID" : "712", "SubInstance" : "grp_generic_asin_float_Pipeline_1_fu_169", "Port" : "cordic_apfixed_circ_table_arctan_128", "Inst_start_state" : "2", "Inst_end_state" : "3"}]}]},
+	{"ID" : "712", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_215.grp_generic_asin_float_Pipeline_1_fu_169", "Parent" : "711", "Child" : ["713", "714"],
 		"CDFG" : "generic_asin_float_Pipeline_1",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -3812,18 +3605,18 @@ set RtlHierarchyInfo {[
 			{"Name" : "cordic_apfixed_circ_table_arctan_128", "Type" : "Memory", "Direction" : "I"}],
 		"Loop" : [
 			{"Name" : "Loop 1", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "732", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_215.grp_generic_asin_float_Pipeline_1_fu_169.cordic_apfixed_circ_table_arctan_128_U", "Parent" : "731"},
-	{"ID" : "733", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_215.grp_generic_asin_float_Pipeline_1_fu_169.flow_control_loop_pipe_sequential_init_U", "Parent" : "731"},
-	{"ID" : "734", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_215.fpext_32ns_64_2_no_dsp_1_U1124", "Parent" : "730"},
-	{"ID" : "735", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_215.sparsemux_11_4_55_1_1_U1125", "Parent" : "730"},
-	{"ID" : "736", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_222", "Parent" : "708", "Child" : ["737", "740", "741"],
+				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter2", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter2", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+	{"ID" : "713", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_215.grp_generic_asin_float_Pipeline_1_fu_169.cordic_apfixed_circ_table_arctan_128_U", "Parent" : "712"},
+	{"ID" : "714", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_215.grp_generic_asin_float_Pipeline_1_fu_169.flow_control_loop_pipe_sequential_init_U", "Parent" : "712"},
+	{"ID" : "715", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_215.fpext_32ns_64_1_no_dsp_1_U1081", "Parent" : "711"},
+	{"ID" : "716", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_215.sparsemux_11_4_55_1_1_U1082", "Parent" : "711"},
+	{"ID" : "717", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_222", "Parent" : "689", "Child" : ["718", "721", "722"],
 		"CDFG" : "generic_asin_float_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "2", "EstimateLatencyMax" : "60",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "2", "EstimateLatencyMax" : "59",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -3835,8 +3628,8 @@ set RtlHierarchyInfo {[
 			{"Name" : "in_r", "Type" : "None", "Direction" : "I"},
 			{"Name" : "cordic_apfixed_circ_table_arctan_128", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "737", "SubInstance" : "grp_generic_asin_float_Pipeline_1_fu_169", "Port" : "cordic_apfixed_circ_table_arctan_128", "Inst_start_state" : "2", "Inst_end_state" : "3"}]}]},
-	{"ID" : "737", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_222.grp_generic_asin_float_Pipeline_1_fu_169", "Parent" : "736", "Child" : ["738", "739"],
+					{"ID" : "718", "SubInstance" : "grp_generic_asin_float_Pipeline_1_fu_169", "Port" : "cordic_apfixed_circ_table_arctan_128", "Inst_start_state" : "2", "Inst_end_state" : "3"}]}]},
+	{"ID" : "718", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_222.grp_generic_asin_float_Pipeline_1_fu_169", "Parent" : "717", "Child" : ["719", "720"],
 		"CDFG" : "generic_asin_float_Pipeline_1",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -3856,12 +3649,12 @@ set RtlHierarchyInfo {[
 			{"Name" : "cordic_apfixed_circ_table_arctan_128", "Type" : "Memory", "Direction" : "I"}],
 		"Loop" : [
 			{"Name" : "Loop 1", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "738", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_222.grp_generic_asin_float_Pipeline_1_fu_169.cordic_apfixed_circ_table_arctan_128_U", "Parent" : "737"},
-	{"ID" : "739", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_222.grp_generic_asin_float_Pipeline_1_fu_169.flow_control_loop_pipe_sequential_init_U", "Parent" : "737"},
-	{"ID" : "740", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_222.fpext_32ns_64_2_no_dsp_1_U1124", "Parent" : "736"},
-	{"ID" : "741", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_222.sparsemux_11_4_55_1_1_U1125", "Parent" : "736"},
-	{"ID" : "742", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229", "Parent" : "708", "Child" : ["743"],
+				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter2", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter2", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+	{"ID" : "719", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_222.grp_generic_asin_float_Pipeline_1_fu_169.cordic_apfixed_circ_table_arctan_128_U", "Parent" : "718"},
+	{"ID" : "720", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_222.grp_generic_asin_float_Pipeline_1_fu_169.flow_control_loop_pipe_sequential_init_U", "Parent" : "718"},
+	{"ID" : "721", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_222.fpext_32ns_64_1_no_dsp_1_U1081", "Parent" : "717"},
+	{"ID" : "722", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_222.sparsemux_11_4_55_1_1_U1082", "Parent" : "717"},
+	{"ID" : "723", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229", "Parent" : "689", "Child" : ["724"],
 		"CDFG" : "retrieve_doas_3_Pipeline_VITIS_LOOP_31_3",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -3883,12 +3676,12 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_31_3", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "743", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229.flow_control_loop_pipe_sequential_init_U", "Parent" : "742"},
-	{"ID" : "744", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.fmul_32ns_32ns_32_3_max_dsp_1_U1130", "Parent" : "708"},
-	{"ID" : "745", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.fmul_32ns_32ns_32_3_max_dsp_1_U1131", "Parent" : "708"},
-	{"ID" : "746", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.fdiv_32ns_32ns_32_9_no_dsp_1_U1132", "Parent" : "708"},
-	{"ID" : "747", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.fdiv_32ns_32ns_32_9_no_dsp_1_U1133", "Parent" : "708"},
-	{"ID" : "748", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.output_number_sources_U0", "Parent" : "0",
+	{"ID" : "724", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229.flow_control_loop_pipe_sequential_init_U", "Parent" : "723"},
+	{"ID" : "725", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.fmul_32ns_32ns_32_2_max_dsp_1_U1087", "Parent" : "689"},
+	{"ID" : "726", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.fmul_32ns_32ns_32_2_max_dsp_1_U1088", "Parent" : "689"},
+	{"ID" : "727", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.fdiv_32ns_32ns_32_6_no_dsp_1_U1089", "Parent" : "689"},
+	{"ID" : "728", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.retrieve_doas_3_U0.fdiv_32ns_32ns_32_6_no_dsp_1_U1090", "Parent" : "689"},
+	{"ID" : "729", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.output_number_sources_U0", "Parent" : "0",
 		"CDFG" : "output_number_sources",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
@@ -3903,32 +3696,32 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "numberSourceIn", "Type" : "None", "Direction" : "I", "DependentProc" : ["267"], "DependentChan" : "758", "DependentChanDepth" : "2", "DependentChanType" : "1"},
+			{"Name" : "numberSourceIn", "Type" : "None", "Direction" : "I", "DependentProc" : ["267"], "DependentChan" : "739", "DependentChanDepth" : "2", "DependentChanType" : "1"},
 			{"Name" : "numberSourcesOut", "Type" : "None", "Direction" : "O", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "2", "DependentChanType" : "1"}]},
-	{"ID" : "749", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.args_Delta_c_U", "Parent" : "0"},
-	{"ID" : "750", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.args_frequency_c_U", "Parent" : "0"},
-	{"ID" : "751", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.args_c_c_U", "Parent" : "0"},
-	{"ID" : "752", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.args_vec_iters_c_U", "Parent" : "0"},
-	{"ID" : "753", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.args_val_iters_c_U", "Parent" : "0"},
-	{"ID" : "754", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.matrixCovarianceStrm_U", "Parent" : "0"},
-	{"ID" : "755", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.args_num_snapshots_c_U", "Parent" : "0"},
-	{"ID" : "756", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.vectorCovarianceEigvalsStrm_U", "Parent" : "0"},
-	{"ID" : "757", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.matrixCovarianceEigvecsStrm_U", "Parent" : "0"},
-	{"ID" : "758", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.number_sources_c_channel_U", "Parent" : "0"},
-	{"ID" : "759", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.number_sources_c1_channel_U", "Parent" : "0"},
-	{"ID" : "760", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.matrixTempLeastSquaresAStrm_U", "Parent" : "0"},
-	{"ID" : "761", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.matrixLeastSquaresBStrm_U", "Parent" : "0"},
-	{"ID" : "762", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.matrixLeastSquaresAStrm_U", "Parent" : "0"},
-	{"ID" : "763", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.matrixPsiStrm_U", "Parent" : "0"},
-	{"ID" : "764", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.matrixTempPhiStrm_U", "Parent" : "0"},
-	{"ID" : "765", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.matrixPhiStrm_U", "Parent" : "0"},
-	{"ID" : "766", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.start_for_qr_iteration_4_U0_U", "Parent" : "0"},
-	{"ID" : "767", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.start_for_qr_iteration_3_U0_U", "Parent" : "0"},
-	{"ID" : "768", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.start_for_retrieve_doas_3_U0_U", "Parent" : "0"},
-	{"ID" : "769", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.start_for_mdl_4_U0_U", "Parent" : "0"},
-	{"ID" : "770", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.start_for_diagonal_loading_3_U0_U", "Parent" : "0"},
-	{"ID" : "771", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.start_for_least_squares_3_U0_U", "Parent" : "0"},
-	{"ID" : "772", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.start_for_clip_to_zero_3_U0_U", "Parent" : "0"}]}
+	{"ID" : "730", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.args_Delta_c_U", "Parent" : "0"},
+	{"ID" : "731", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.args_frequency_c_U", "Parent" : "0"},
+	{"ID" : "732", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.args_c_c_U", "Parent" : "0"},
+	{"ID" : "733", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.args_vec_iters_c_U", "Parent" : "0"},
+	{"ID" : "734", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.args_val_iters_c_U", "Parent" : "0"},
+	{"ID" : "735", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.matrixCovarianceStrm_U", "Parent" : "0"},
+	{"ID" : "736", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.args_num_snapshots_c_U", "Parent" : "0"},
+	{"ID" : "737", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.vectorCovarianceEigvalsStrm_U", "Parent" : "0"},
+	{"ID" : "738", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.matrixCovarianceEigvecsStrm_U", "Parent" : "0"},
+	{"ID" : "739", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.number_sources_c_channel_U", "Parent" : "0"},
+	{"ID" : "740", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.number_sources_c1_channel_U", "Parent" : "0"},
+	{"ID" : "741", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.matrixTempLeastSquaresAStrm_U", "Parent" : "0"},
+	{"ID" : "742", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.matrixLeastSquaresBStrm_U", "Parent" : "0"},
+	{"ID" : "743", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.matrixLeastSquaresAStrm_U", "Parent" : "0"},
+	{"ID" : "744", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.matrixPsiStrm_U", "Parent" : "0"},
+	{"ID" : "745", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.matrixTempPhiStrm_U", "Parent" : "0"},
+	{"ID" : "746", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.matrixPhiStrm_U", "Parent" : "0"},
+	{"ID" : "747", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.start_for_qr_iteration_4_U0_U", "Parent" : "0"},
+	{"ID" : "748", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.start_for_qr_iteration_3_U0_U", "Parent" : "0"},
+	{"ID" : "749", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.start_for_retrieve_doas_3_U0_U", "Parent" : "0"},
+	{"ID" : "750", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.start_for_mdl_4_U0_U", "Parent" : "0"},
+	{"ID" : "751", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.start_for_diagonal_loading_3_U0_U", "Parent" : "0"},
+	{"ID" : "752", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.start_for_least_squares_3_U0_U", "Parent" : "0"},
+	{"ID" : "753", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.start_for_clip_to_zero_3_U0_U", "Parent" : "0"}]}
 
 
 set ArgLastReadFirstWriteLatency {
@@ -3977,7 +3770,7 @@ set ArgLastReadFirstWriteLatency {
 	welford_covariance_4_s {
 		p_read {Type I LastRead 0 FirstWrite -1}
 		vectorXStrm {Type I LastRead 1 FirstWrite -1}
-		matrixCovarianceStrm {Type O LastRead -1 FirstWrite 10}
+		matrixCovarianceStrm {Type O LastRead -1 FirstWrite 5}
 		args_num_snapshots_c {Type O LastRead -1 FirstWrite 0}}
 	welford_covariance_4_Pipeline_read_data_vector {
 		mux_case_3175392_i {Type I LastRead 0 FirstWrite -1}
@@ -4023,17 +3816,17 @@ set ArgLastReadFirstWriteLatency {
 		mux_case_2182428_i {Type I LastRead 0 FirstWrite -1}
 		mux_case_3183434_i {Type I LastRead 0 FirstWrite -1}
 		conv_i {Type I LastRead 0 FirstWrite -1}
-		mux_case_3215510_i_out {Type O LastRead -1 FirstWrite 16}
-		mux_case_2214503_i_out {Type O LastRead -1 FirstWrite 16}
-		mux_case_1213496_i_out {Type O LastRead -1 FirstWrite 16}
-		mux_case_0212491_i_out {Type O LastRead -1 FirstWrite 16}
-		mux_case_3211484_i_out {Type O LastRead -1 FirstWrite 16}
-		mux_case_2210477_i_out {Type O LastRead -1 FirstWrite 16}
-		mux_case_1209470_i_out {Type O LastRead -1 FirstWrite 16}
-		mux_case_0208465_i_out {Type O LastRead -1 FirstWrite 16}}
+		mux_case_3215510_i_out {Type O LastRead -1 FirstWrite 8}
+		mux_case_2214503_i_out {Type O LastRead -1 FirstWrite 8}
+		mux_case_1213496_i_out {Type O LastRead -1 FirstWrite 8}
+		mux_case_0212491_i_out {Type O LastRead -1 FirstWrite 8}
+		mux_case_3211484_i_out {Type O LastRead -1 FirstWrite 8}
+		mux_case_2210477_i_out {Type O LastRead -1 FirstWrite 8}
+		mux_case_1209470_i_out {Type O LastRead -1 FirstWrite 8}
+		mux_case_0208465_i_out {Type O LastRead -1 FirstWrite 8}}
 	welford_covariance_4_Pipeline_update_variance_row_update_variance_col {
-		R_re {Type IO LastRead 0 FirstWrite 15}
-		R_im {Type IO LastRead 0 FirstWrite 15}
+		R_re {Type IO LastRead 0 FirstWrite 7}
+		R_im {Type IO LastRead 0 FirstWrite 7}
 		mux_case_0352_i_reload {Type I LastRead 0 FirstWrite -1}
 		mux_case_1356_i_reload {Type I LastRead 0 FirstWrite -1}
 		mux_case_2362_i_reload {Type I LastRead 0 FirstWrite -1}
@@ -4050,36 +3843,36 @@ set ArgLastReadFirstWriteLatency {
 		mux_case_1181422_i {Type I LastRead 0 FirstWrite -1}
 		mux_case_2182428_i {Type I LastRead 0 FirstWrite -1}
 		mux_case_3183434_i {Type I LastRead 0 FirstWrite -1}
-		R_im_15 {Type IO LastRead 0 FirstWrite 15}
-		R_im_14 {Type IO LastRead 0 FirstWrite 15}
-		R_im_13 {Type IO LastRead 0 FirstWrite 15}
-		R_im_12 {Type IO LastRead 0 FirstWrite 15}
-		R_im_11 {Type IO LastRead 0 FirstWrite 15}
-		R_im_10 {Type IO LastRead 0 FirstWrite 15}
-		R_im_9 {Type IO LastRead 0 FirstWrite 15}
-		R_im_8 {Type IO LastRead 0 FirstWrite 15}
-		R_im_7 {Type IO LastRead 0 FirstWrite 15}
-		R_im_6 {Type IO LastRead 0 FirstWrite 15}
-		R_im_5 {Type IO LastRead 0 FirstWrite 15}
-		R_im_4 {Type IO LastRead 0 FirstWrite 15}
-		R_im_3 {Type IO LastRead 0 FirstWrite 15}
-		R_im_2 {Type IO LastRead 0 FirstWrite 15}
-		R_im_1 {Type IO LastRead 0 FirstWrite 15}
-		R_re_15 {Type IO LastRead 0 FirstWrite 15}
-		R_re_14 {Type IO LastRead 0 FirstWrite 15}
-		R_re_13 {Type IO LastRead 0 FirstWrite 15}
-		R_re_12 {Type IO LastRead 0 FirstWrite 15}
-		R_re_11 {Type IO LastRead 0 FirstWrite 15}
-		R_re_10 {Type IO LastRead 0 FirstWrite 15}
-		R_re_9 {Type IO LastRead 0 FirstWrite 15}
-		R_re_8 {Type IO LastRead 0 FirstWrite 15}
-		R_re_7 {Type IO LastRead 0 FirstWrite 15}
-		R_re_6 {Type IO LastRead 0 FirstWrite 15}
-		R_re_5 {Type IO LastRead 0 FirstWrite 15}
-		R_re_4 {Type IO LastRead 0 FirstWrite 15}
-		R_re_3 {Type IO LastRead 0 FirstWrite 15}
-		R_re_2 {Type IO LastRead 0 FirstWrite 15}
-		R_re_1 {Type IO LastRead 0 FirstWrite 15}
+		R_im_15 {Type IO LastRead 0 FirstWrite 7}
+		R_im_14 {Type IO LastRead 0 FirstWrite 7}
+		R_im_13 {Type IO LastRead 0 FirstWrite 7}
+		R_im_12 {Type IO LastRead 0 FirstWrite 7}
+		R_im_11 {Type IO LastRead 0 FirstWrite 7}
+		R_im_10 {Type IO LastRead 0 FirstWrite 7}
+		R_im_9 {Type IO LastRead 0 FirstWrite 7}
+		R_im_8 {Type IO LastRead 0 FirstWrite 7}
+		R_im_7 {Type IO LastRead 0 FirstWrite 7}
+		R_im_6 {Type IO LastRead 0 FirstWrite 7}
+		R_im_5 {Type IO LastRead 0 FirstWrite 7}
+		R_im_4 {Type IO LastRead 0 FirstWrite 7}
+		R_im_3 {Type IO LastRead 0 FirstWrite 7}
+		R_im_2 {Type IO LastRead 0 FirstWrite 7}
+		R_im_1 {Type IO LastRead 0 FirstWrite 7}
+		R_re_15 {Type IO LastRead 0 FirstWrite 7}
+		R_re_14 {Type IO LastRead 0 FirstWrite 7}
+		R_re_13 {Type IO LastRead 0 FirstWrite 7}
+		R_re_12 {Type IO LastRead 0 FirstWrite 7}
+		R_re_11 {Type IO LastRead 0 FirstWrite 7}
+		R_re_10 {Type IO LastRead 0 FirstWrite 7}
+		R_re_9 {Type IO LastRead 0 FirstWrite 7}
+		R_re_8 {Type IO LastRead 0 FirstWrite 7}
+		R_re_7 {Type IO LastRead 0 FirstWrite 7}
+		R_re_6 {Type IO LastRead 0 FirstWrite 7}
+		R_re_5 {Type IO LastRead 0 FirstWrite 7}
+		R_re_4 {Type IO LastRead 0 FirstWrite 7}
+		R_re_3 {Type IO LastRead 0 FirstWrite 7}
+		R_re_2 {Type IO LastRead 0 FirstWrite 7}
+		R_re_1 {Type IO LastRead 0 FirstWrite 7}
 		mux_case_0208465_i_reload {Type I LastRead 0 FirstWrite -1}
 		mux_case_1209470_i_reload {Type I LastRead 0 FirstWrite -1}
 		mux_case_2210477_i_reload {Type I LastRead 0 FirstWrite -1}
@@ -4139,7 +3932,7 @@ set ArgLastReadFirstWriteLatency {
 		R_im_14_load {Type I LastRead 0 FirstWrite -1}
 		R_im_15_load {Type I LastRead 0 FirstWrite -1}
 		conv1_i {Type I LastRead 0 FirstWrite -1}
-		matrixCovarianceStrm {Type O LastRead -1 FirstWrite 10}}
+		matrixCovarianceStrm {Type O LastRead -1 FirstWrite 5}}
 	qr_iteration_4_s {
 		matrixCovarianceStrm {Type I LastRead 1 FirstWrite -1}
 		vectorCovarianceEigvalsStrm {Type O LastRead -1 FirstWrite 1}
@@ -4180,7 +3973,7 @@ set ArgLastReadFirstWriteLatency {
 		void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1 {Type I LastRead -1 FirstWrite -1}
 		void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1 {Type I LastRead -1 FirstWrite -1}}
 	qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1 {
-		empty_50 {Type I LastRead 0 FirstWrite -1}
+		empty_47 {Type I LastRead 0 FirstWrite -1}
 		r_i_re {Type O LastRead -1 FirstWrite 1}
 		r_i_im {Type O LastRead -1 FirstWrite 1}
 		matrixTinStrm {Type I LastRead 1 FirstWrite -1}
@@ -4191,14 +3984,14 @@ set ArgLastReadFirstWriteLatency {
 	qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3 {
 		sext_ln785 {Type I LastRead 0 FirstWrite -1}
 		add_ln785 {Type I LastRead 0 FirstWrite -1}
-		rotations_0 {Type O LastRead -1 FirstWrite 46}
-		rotations_1 {Type O LastRead -1 FirstWrite 46}
-		rotations_2 {Type O LastRead -1 FirstWrite 46}
-		rotations_3 {Type O LastRead -1 FirstWrite 46}
-		rotations_4 {Type O LastRead -1 FirstWrite 46}
-		to_rot {Type O LastRead -1 FirstWrite 46}
-		to_rot_1 {Type O LastRead -1 FirstWrite 46}
-		to_rot_2 {Type O LastRead -1 FirstWrite 46}
+		rotations_0 {Type O LastRead -1 FirstWrite 30}
+		rotations_1 {Type O LastRead -1 FirstWrite 30}
+		rotations_2 {Type O LastRead -1 FirstWrite 30}
+		rotations_3 {Type O LastRead -1 FirstWrite 30}
+		rotations_4 {Type O LastRead -1 FirstWrite 30}
+		to_rot {Type O LastRead -1 FirstWrite 30}
+		to_rot_1 {Type O LastRead -1 FirstWrite 30}
+		to_rot_2 {Type O LastRead -1 FirstWrite 30}
 		r_i_re {Type I LastRead 3 FirstWrite -1}
 		r_i_im {Type I LastRead 3 FirstWrite -1}
 		cmp60 {Type I LastRead 0 FirstWrite -1}
@@ -4207,9 +4000,9 @@ set ArgLastReadFirstWriteLatency {
 		void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1 {Type I LastRead -1 FirstWrite -1}}
 	qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin {
 		zext_ln842 {Type I LastRead 0 FirstWrite -1}
-		q_i_re {Type IO LastRead 1 FirstWrite 14}
+		q_i_re {Type IO LastRead 1 FirstWrite 7}
 		zext_ln842_1 {Type I LastRead 0 FirstWrite -1}
-		q_i_im {Type IO LastRead 1 FirstWrite 14}
+		q_i_im {Type IO LastRead 1 FirstWrite 7}
 		G_delay_re {Type I LastRead 0 FirstWrite -1}
 		G_delay_im {Type I LastRead 0 FirstWrite -1}
 		G_delay_re_10 {Type I LastRead 0 FirstWrite -1}
@@ -4277,8 +4070,8 @@ set ArgLastReadFirstWriteLatency {
 		B_im_1 {Type I LastRead 0 FirstWrite -1}
 		B_im_2 {Type I LastRead 0 FirstWrite -1}
 		B_im_3 {Type I LastRead 0 FirstWrite -1}
-		C_re {Type O LastRead -1 FirstWrite 16}
-		C_im {Type O LastRead -1 FirstWrite 16}}
+		C_re {Type O LastRead -1 FirstWrite 8}
+		C_im {Type O LastRead -1 FirstWrite 8}}
 	matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6 {
 		C_re {Type I LastRead 0 FirstWrite -1}
 		C_im {Type I LastRead 0 FirstWrite -1}
@@ -4324,8 +4117,8 @@ set ArgLastReadFirstWriteLatency {
 		B_im_1 {Type I LastRead 0 FirstWrite -1}
 		B_im_2 {Type I LastRead 0 FirstWrite -1}
 		B_im_3 {Type I LastRead 0 FirstWrite -1}
-		C_re {Type O LastRead -1 FirstWrite 16}
-		C_im {Type O LastRead -1 FirstWrite 16}}
+		C_re {Type O LastRead -1 FirstWrite 8}
+		C_im {Type O LastRead -1 FirstWrite 8}}
 	matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6 {
 		C_re {Type I LastRead 0 FirstWrite -1}
 		C_im {Type I LastRead 0 FirstWrite -1}
@@ -4342,7 +4135,7 @@ set ArgLastReadFirstWriteLatency {
 		matrixUinStrm_i {Type O LastRead -1 FirstWrite 1}}
 	mdl_4_s {
 		args_num_snapshots {Type I LastRead 0 FirstWrite -1}
-		vectorCovarianceEigvalsStrm {Type I LastRead 1 FirstWrite -1}
+		vectorCovarianceEigvalsStrm {Type I LastRead 0 FirstWrite -1}
 		pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array {Type I LastRead -1 FirstWrite -1}
 		pow_reduce_anonymous_namespace_log0_lut_table_array {Type I LastRead -1 FirstWrite -1}
 		pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array {Type I LastRead -1 FirstWrite -1}
@@ -4350,55 +4143,12 @@ set ArgLastReadFirstWriteLatency {
 		pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array {Type I LastRead -1 FirstWrite -1}
 		pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array {Type I LastRead -1 FirstWrite -1}
 		pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array {Type I LastRead -1 FirstWrite -1}}
-	mdl_4_Pipeline_VITIS_LOOP_87_1 {
-		vectorCovarianceEigvalsStrm {Type I LastRead 1 FirstWrite -1}
-		cond9_i_out {Type O LastRead -1 FirstWrite 1}
-		cond7_i_out {Type O LastRead -1 FirstWrite 1}
-		cond5_i_out {Type O LastRead -1 FirstWrite 1}
-		cond3_i_out {Type O LastRead -1 FirstWrite 1}}
-	unrolled_mdl_cost_impl_4_0_1_2_3_s {
-		numberSnapshots {Type I LastRead 18 FirstWrite -1}
-		eigvals_0_val {Type I LastRead 0 FirstWrite -1}
-		eigvals_1_val {Type I LastRead 0 FirstWrite -1}
-		eigvals_2_val {Type I LastRead 0 FirstWrite -1}
-		eigvals_3_val {Type I LastRead 0 FirstWrite -1}
-		pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array {Type I LastRead -1 FirstWrite -1}
-		pow_reduce_anonymous_namespace_log0_lut_table_array {Type I LastRead -1 FirstWrite -1}
-		pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array {Type I LastRead -1 FirstWrite -1}
-		pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array {Type I LastRead -1 FirstWrite -1}
-		pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array {Type I LastRead -1 FirstWrite -1}
-		pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array {Type I LastRead -1 FirstWrite -1}
-		pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array {Type I LastRead -1 FirstWrite -1}}
-	unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_1 {
-		eigvals_0_val {Type I LastRead 0 FirstWrite -1}
-		eigvals_1_val {Type I LastRead 0 FirstWrite -1}
-		eigvals_2_val {Type I LastRead 0 FirstWrite -1}
-		eigvals_3_val {Type I LastRead 0 FirstWrite -1}
-		sum_out {Type O LastRead -1 FirstWrite 1}}
-	unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_1 {
-		eigvals_0_val {Type I LastRead 0 FirstWrite -1}
-		eigvals_1_val {Type I LastRead 0 FirstWrite -1}
-		eigvals_2_val {Type I LastRead 0 FirstWrite -1}
-		eigvals_3_val {Type I LastRead 0 FirstWrite -1}
-		product_out {Type O LastRead -1 FirstWrite 0}}
-	unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_16 {
-		eigvals_1_val {Type I LastRead 0 FirstWrite -1}
-		eigvals_2_val {Type I LastRead 0 FirstWrite -1}
-		eigvals_3_val {Type I LastRead 0 FirstWrite -1}
-		sum_2_out {Type O LastRead -1 FirstWrite 1}}
-	unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_17 {
-		eigvals_1_val {Type I LastRead 0 FirstWrite -1}
-		eigvals_2_val {Type I LastRead 0 FirstWrite -1}
-		eigvals_3_val {Type I LastRead 0 FirstWrite -1}
-		product_2_out {Type O LastRead -1 FirstWrite 0}}
-	unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_18 {
-		eigvals_3_val {Type I LastRead 0 FirstWrite -1}
-		eigvals_2_val {Type I LastRead 0 FirstWrite -1}
-		sum_4_out {Type O LastRead -1 FirstWrite 1}}
-	unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_19 {
-		eigvals_3_val {Type I LastRead 0 FirstWrite -1}
-		eigvals_2_val {Type I LastRead 0 FirstWrite -1}
-		product_4_out {Type O LastRead -1 FirstWrite 0}}
+	mdl_4_Pipeline_VITIS_LOOP_88_1 {
+		vectorCovarianceEigvalsStrm {Type I LastRead 0 FirstWrite -1}
+		eigvals_3_out {Type O LastRead -1 FirstWrite 0}
+		eigvals_2_out {Type O LastRead -1 FirstWrite 0}
+		eigvals_1_out {Type O LastRead -1 FirstWrite 0}
+		eigvals_out {Type O LastRead -1 FirstWrite 0}}
 	pow_generic_float_s {
 		base_r {Type I LastRead 0 FirstWrite -1}
 		exp {Type I LastRead 0 FirstWrite -1}
@@ -4429,12 +4179,6 @@ set ArgLastReadFirstWriteLatency {
 		pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array {Type I LastRead -1 FirstWrite -1}
 		pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array {Type I LastRead -1 FirstWrite -1}
 		pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array {Type I LastRead -1 FirstWrite -1}}
-	mdl_4_Pipeline_VITIS_LOOP_30_1 {
-		costs_1 {Type I LastRead 0 FirstWrite -1}
-		costs_2 {Type I LastRead 0 FirstWrite -1}
-		costs_3 {Type I LastRead 0 FirstWrite -1}
-		costs {Type I LastRead 0 FirstWrite -1}
-		min_idx_out {Type O LastRead -1 FirstWrite 1}}
 	partition_least_squares_4_s {
 		p_read {Type I LastRead 0 FirstWrite -1}
 		matrixCovarianceEigvecsStrm {Type I LastRead 1 FirstWrite -1}
@@ -4461,7 +4205,7 @@ set ArgLastReadFirstWriteLatency {
 		matrixLeastSquaresBStrm {Type O LastRead -1 FirstWrite 1}}
 	diagonal_loading_3_s {
 		matrixTempLeastSquaresAStrm {Type I LastRead 0 FirstWrite -1}
-		matrixLeastSquaresAStrm {Type O LastRead -1 FirstWrite 5}}
+		matrixLeastSquaresAStrm {Type O LastRead -1 FirstWrite 2}}
 	least_squares_3_s {
 		matrixLeastSquaresAStrm {Type I LastRead 1 FirstWrite -1}
 		matrixLeastSquaresBStrm {Type I LastRead 1 FirstWrite -1}
@@ -4494,7 +4238,7 @@ set ArgLastReadFirstWriteLatency {
 		void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1 {Type I LastRead -1 FirstWrite -1}
 		void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2 {Type I LastRead -1 FirstWrite -1}}
 	qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i {
-		empty_49 {Type I LastRead 0 FirstWrite -1}
+		empty_46 {Type I LastRead 0 FirstWrite -1}
 		r_i_re {Type O LastRead -1 FirstWrite 1}
 		r_i_im {Type O LastRead -1 FirstWrite 1}
 		matrixLeastSquaresAStrm {Type I LastRead 1 FirstWrite -1}
@@ -4505,14 +4249,14 @@ set ArgLastReadFirstWriteLatency {
 	qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations {
 		sext_ln785 {Type I LastRead 0 FirstWrite -1}
 		CONFIG_BATCH_CNTS_load {Type I LastRead 0 FirstWrite -1}
-		rotations_0 {Type O LastRead -1 FirstWrite 46}
-		rotations_1 {Type O LastRead -1 FirstWrite 46}
-		rotations_2 {Type O LastRead -1 FirstWrite 46}
-		rotations_3 {Type O LastRead -1 FirstWrite 46}
-		rotations_4 {Type O LastRead -1 FirstWrite 46}
-		to_rot {Type O LastRead -1 FirstWrite 46}
-		to_rot_1 {Type O LastRead -1 FirstWrite 46}
-		to_rot_2 {Type O LastRead -1 FirstWrite 46}
+		rotations_0 {Type O LastRead -1 FirstWrite 30}
+		rotations_1 {Type O LastRead -1 FirstWrite 30}
+		rotations_2 {Type O LastRead -1 FirstWrite 30}
+		rotations_3 {Type O LastRead -1 FirstWrite 30}
+		rotations_4 {Type O LastRead -1 FirstWrite 30}
+		to_rot {Type O LastRead -1 FirstWrite 30}
+		to_rot_1 {Type O LastRead -1 FirstWrite 30}
+		to_rot_2 {Type O LastRead -1 FirstWrite 30}
 		r_i_re {Type I LastRead 3 FirstWrite -1}
 		r_i_im {Type I LastRead 3 FirstWrite -1}
 		cmp60 {Type I LastRead 0 FirstWrite -1}
@@ -4521,9 +4265,9 @@ set ArgLastReadFirstWriteLatency {
 		void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2 {Type I LastRead -1 FirstWrite -1}}
 	qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q {
 		mul_ln842 {Type I LastRead 0 FirstWrite -1}
-		q_i_re {Type IO LastRead 1 FirstWrite 14}
+		q_i_re {Type IO LastRead 1 FirstWrite 7}
 		mul_ln842_1 {Type I LastRead 0 FirstWrite -1}
-		q_i_im {Type IO LastRead 1 FirstWrite 14}
+		q_i_im {Type IO LastRead 1 FirstWrite 7}
 		G_delay_re {Type I LastRead 0 FirstWrite -1}
 		G_delay_im {Type I LastRead 0 FirstWrite -1}
 		G_delay_re_4 {Type I LastRead 0 FirstWrite -1}
@@ -4559,7 +4303,7 @@ set ArgLastReadFirstWriteLatency {
 		B_im {Type O LastRead -1 FirstWrite 0}}
 	backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_di {
 		A_re {Type I LastRead 0 FirstWrite -1}
-		diag_re {Type O LastRead -1 FirstWrite 11}
+		diag_re {Type O LastRead -1 FirstWrite 6}
 		diag_im {Type O LastRead -1 FirstWrite 0}}
 	backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s {
 		A_1_cast_i {Type I LastRead 0 FirstWrite -1}
@@ -4595,8 +4339,8 @@ set ArgLastReadFirstWriteLatency {
 		A_im {Type I LastRead 0 FirstWrite -1}
 		B_re {Type I LastRead 0 FirstWrite -1}
 		B_im {Type I LastRead 0 FirstWrite -1}
-		C_re {Type O LastRead -1 FirstWrite 12}
-		C_im {Type O LastRead -1 FirstWrite 12}}
+		C_re {Type O LastRead -1 FirstWrite 6}
+		C_im {Type O LastRead -1 FirstWrite 6}}
 	matrixMultiply_2_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6 {
 		C_re {Type I LastRead 0 FirstWrite -1}
 		C_im {Type I LastRead 0 FirstWrite -1}
@@ -4624,18 +4368,18 @@ set ArgLastReadFirstWriteLatency {
 	matrixMultiplyAddTree_2 {
 		A_re_0 {Type I LastRead 0 FirstWrite -1}
 		A_re_1 {Type I LastRead 0 FirstWrite -1}
-		A_re_2 {Type I LastRead 4 FirstWrite -1}
+		A_re_2 {Type I LastRead 2 FirstWrite -1}
 		A_im_0 {Type I LastRead 0 FirstWrite -1}
 		A_im_1 {Type I LastRead 0 FirstWrite -1}
-		A_im_2 {Type I LastRead 4 FirstWrite -1}
+		A_im_2 {Type I LastRead 2 FirstWrite -1}
 		B_re_0 {Type I LastRead 0 FirstWrite -1}
 		B_re_1 {Type I LastRead 0 FirstWrite -1}
-		B_re_2 {Type I LastRead 4 FirstWrite -1}
+		B_re_2 {Type I LastRead 2 FirstWrite -1}
 		B_im_0 {Type I LastRead 0 FirstWrite -1}
 		B_im_1 {Type I LastRead 0 FirstWrite -1}
-		B_im_2 {Type I LastRead 4 FirstWrite -1}
-		C_re {Type O LastRead -1 FirstWrite 16}
-		C_im {Type O LastRead -1 FirstWrite 16}}
+		B_im_2 {Type I LastRead 2 FirstWrite -1}
+		C_re {Type O LastRead -1 FirstWrite 8}
+		C_im {Type O LastRead -1 FirstWrite 8}}
 	matrixMultiply_4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6 {
 		C_re {Type I LastRead 0 FirstWrite -1}
 		C_im {Type I LastRead 0 FirstWrite -1}
@@ -4675,7 +4419,7 @@ set ArgLastReadFirstWriteLatency {
 		void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2 {Type I LastRead -1 FirstWrite -1}
 		void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2 {Type I LastRead -1 FirstWrite -1}}
 	qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1 {
-		empty_51 {Type I LastRead 0 FirstWrite -1}
+		empty_48 {Type I LastRead 0 FirstWrite -1}
 		r_i_re {Type O LastRead -1 FirstWrite 1}
 		r_i_im {Type O LastRead -1 FirstWrite 1}
 		matrixTinStrm {Type I LastRead 1 FirstWrite -1}
@@ -4686,14 +4430,14 @@ set ArgLastReadFirstWriteLatency {
 	qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3 {
 		sext_ln785 {Type I LastRead 0 FirstWrite -1}
 		CONFIG_BATCH_CNTS_2_load {Type I LastRead 0 FirstWrite -1}
-		rotations_0 {Type O LastRead -1 FirstWrite 46}
-		rotations_1 {Type O LastRead -1 FirstWrite 46}
-		rotations_2 {Type O LastRead -1 FirstWrite 46}
-		rotations_3 {Type O LastRead -1 FirstWrite 46}
-		rotations_4 {Type O LastRead -1 FirstWrite 46}
-		to_rot {Type O LastRead -1 FirstWrite 46}
-		to_rot_1 {Type O LastRead -1 FirstWrite 46}
-		to_rot_2 {Type O LastRead -1 FirstWrite 46}
+		rotations_0 {Type O LastRead -1 FirstWrite 30}
+		rotations_1 {Type O LastRead -1 FirstWrite 30}
+		rotations_2 {Type O LastRead -1 FirstWrite 30}
+		rotations_3 {Type O LastRead -1 FirstWrite 30}
+		rotations_4 {Type O LastRead -1 FirstWrite 30}
+		to_rot {Type O LastRead -1 FirstWrite 30}
+		to_rot_1 {Type O LastRead -1 FirstWrite 30}
+		to_rot_2 {Type O LastRead -1 FirstWrite 30}
 		r_i_re {Type I LastRead 3 FirstWrite -1}
 		r_i_im {Type I LastRead 3 FirstWrite -1}
 		cmp60 {Type I LastRead 0 FirstWrite -1}
@@ -4702,9 +4446,9 @@ set ArgLastReadFirstWriteLatency {
 		void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2 {Type I LastRead -1 FirstWrite -1}}
 	qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin {
 		mul_ln842 {Type I LastRead 0 FirstWrite -1}
-		q_i_re {Type IO LastRead 1 FirstWrite 14}
+		q_i_re {Type IO LastRead 1 FirstWrite 7}
 		mul_ln842_2 {Type I LastRead 0 FirstWrite -1}
-		q_i_im {Type IO LastRead 1 FirstWrite 14}
+		q_i_im {Type IO LastRead 1 FirstWrite 7}
 		G_delay_re {Type I LastRead 0 FirstWrite -1}
 		G_delay_im {Type I LastRead 0 FirstWrite -1}
 		G_delay_re_16 {Type I LastRead 0 FirstWrite -1}
@@ -4750,18 +4494,18 @@ set ArgLastReadFirstWriteLatency {
 	matrixMultiplyAddTree_1 {
 		A_re_0 {Type I LastRead 0 FirstWrite -1}
 		A_re_1 {Type I LastRead 0 FirstWrite -1}
-		A_re_2 {Type I LastRead 4 FirstWrite -1}
+		A_re_2 {Type I LastRead 2 FirstWrite -1}
 		A_im_0 {Type I LastRead 0 FirstWrite -1}
 		A_im_1 {Type I LastRead 0 FirstWrite -1}
-		A_im_2 {Type I LastRead 4 FirstWrite -1}
+		A_im_2 {Type I LastRead 2 FirstWrite -1}
 		B_re_0 {Type I LastRead 0 FirstWrite -1}
 		B_re_1 {Type I LastRead 0 FirstWrite -1}
-		B_re_2 {Type I LastRead 4 FirstWrite -1}
+		B_re_2 {Type I LastRead 2 FirstWrite -1}
 		B_im_0 {Type I LastRead 0 FirstWrite -1}
 		B_im_1 {Type I LastRead 0 FirstWrite -1}
-		B_im_2 {Type I LastRead 4 FirstWrite -1}
-		C_re {Type O LastRead -1 FirstWrite 16}
-		C_im {Type O LastRead -1 FirstWrite 16}}
+		B_im_2 {Type I LastRead 2 FirstWrite -1}
+		C_re {Type O LastRead -1 FirstWrite 8}
+		C_im {Type O LastRead -1 FirstWrite 8}}
 	matrixMultiply_3_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6 {
 		C_re {Type I LastRead 0 FirstWrite -1}
 		C_im {Type I LastRead 0 FirstWrite -1}
@@ -4818,14 +4562,14 @@ set ArgLastReadFirstWriteLatency {
 		cordic_apfixed_circ_table_arctan_128 {Type I LastRead -1 FirstWrite -1}}
 	generic_asin_float_Pipeline_1 {
 		t_ph {Type I LastRead 0 FirstWrite -1}
-		tz_0_0_0_08_i_out {Type O LastRead -1 FirstWrite 0}
+		tz_0_0_0_08_i_out {Type O LastRead -1 FirstWrite 1}
 		cordic_apfixed_circ_table_arctan_128 {Type I LastRead -1 FirstWrite -1}}
 	generic_asin_float_s {
 		in_r {Type I LastRead 0 FirstWrite -1}
 		cordic_apfixed_circ_table_arctan_128 {Type I LastRead -1 FirstWrite -1}}
 	generic_asin_float_Pipeline_1 {
 		t_ph {Type I LastRead 0 FirstWrite -1}
-		tz_0_0_0_08_i_out {Type O LastRead -1 FirstWrite 0}
+		tz_0_0_0_08_i_out {Type O LastRead -1 FirstWrite 1}
 		cordic_apfixed_circ_table_arctan_128 {Type I LastRead -1 FirstWrite -1}}
 	retrieve_doas_3_Pipeline_VITIS_LOOP_31_3 {
 		DoAs {Type I LastRead 0 FirstWrite -1}
@@ -4853,5 +4597,5 @@ set Spec2ImplPortList {
 	p_read5 { ap_none {  { p_read5 in_data 0 32 }  { p_read5_ap_vld in_vld 0 1 } } }
 	vectorXStrm { ap_fifo {  { vectorXStrm_dout fifo_data_in 0 64 }  { vectorXStrm_empty_n fifo_status 0 1 }  { vectorXStrm_read fifo_port_we 1 1 } } }
 	vectorDoAsStrm { ap_fifo {  { vectorDoAsStrm_din fifo_data_in 1 32 }  { vectorDoAsStrm_full_n fifo_status 0 1 }  { vectorDoAsStrm_write fifo_port_we 1 1 } } }
-	numberSources { ap_none {  { numberSources out_data 1 32 }  { numberSources_ap_vld out_vld 1 1 } } }
+	numberSources { ap_none {  { numberSources out_data 1 2 }  { numberSources_ap_vld out_vld 1 1 } } }
 }

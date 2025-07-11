@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'diagonal_loading_3_s'
 ================================================================
-* Date:           Fri Jul 11 19:01:17 2025
+* Date:           Fri Jul 11 20:46:22 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -17,11 +17,11 @@
 ================================================================
 + Timing: 
     * Summary: 
-    +--------+----------+----------+------------+
-    |  Clock |  Target  | Estimated| Uncertainty|
-    +--------+----------+----------+------------+
-    |ap_clk  |  10.00 ns|  6.886 ns|     2.70 ns|
-    +--------+----------+----------+------------+
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  20.00 ns|  14.598 ns|     5.40 ns|
+    +--------+----------+-----------+------------+
 
 + Latency: 
     * Summary: 
@@ -29,7 +29,7 @@
     |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
     |   min   |   max   |    min   |    max   | min | max |                      Type                     |
     +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-    |       15|       15|  0.150 us|  0.150 us|    9|    9|  loop auto-rewind stp(delay=0 clock cycles(s))|
+    |       12|       12|  0.240 us|  0.240 us|    9|    9|  loop auto-rewind stp(delay=0 clock cycles(s))|
     +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
 
     + Detail: 
@@ -41,7 +41,7 @@
         |                                   |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
         |             Loop Name             |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
         +-----------------------------------+---------+---------+----------+-----------+-----------+------+----------+
-        |- VITIS_LOOP_10_1_VITIS_LOOP_11_2  |       13|       13|         6|          1|          1|     9|       yes|
+        |- VITIS_LOOP_10_1_VITIS_LOOP_11_2  |       10|       10|         3|          1|          1|     9|       yes|
         +-----------------------------------+---------+---------+----------+-----------+-----------+------+----------+
 
 ============================================================
@@ -67,108 +67,86 @@ HasImplIP: 0
 IsGatedGlobalClock: 0
 
 + Individual pipeline summary: 
-  * Pipeline-0: initiation interval (II) = 1, depth = 6
+  * Pipeline-0: initiation interval (II) = 1, depth = 3
 
 
 ============================================================
 + Verbose Summary: Schedule
 ============================================================
-* Number of FSM states : 6
+* Number of FSM states : 3
 * Pipeline : 1
-  Pipeline-0 : II = 1, D = 6, States = { 1 2 3 4 5 6 }
+  Pipeline-0 : II = 1, D = 3, States = { 1 2 3 }
 * Dataflow Pipeline: 0
 
 * FSM state transitions: 
 1 --> 2 
 2 --> 3 
-3 --> 4 
-4 --> 5 
-5 --> 6 
-6 --> 
+3 --> 
 
 * FSM state operations: 
 
-State 1 <SV = 0> <Delay = 1.94>
-ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%indvar_flatten2 = alloca i32 1"   --->   Operation 9 'alloca' 'indvar_flatten2' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%r_0123 = alloca i32 1"   --->   Operation 10 'alloca' 'r_0123' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%c_0114 = alloca i32 1"   --->   Operation 11 'alloca' 'c_0114' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixLeastSquaresAStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 12 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTempLeastSquaresAStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 13 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 14 [1/1] (0.42ns)   --->   "%store_ln0 = store i2 0, i2 %c_0114"   --->   Operation 14 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 15 [1/1] (0.42ns)   --->   "%store_ln0 = store i2 0, i2 %r_0123"   --->   Operation 15 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 16 [1/1] (0.42ns)   --->   "%store_ln0 = store i4 0, i4 %indvar_flatten2"   --->   Operation 16 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 17 [1/1] (0.42ns)   --->   "%br_ln0 = br void %for.inc6"   --->   Operation 17 'br' 'br_ln0' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%icmp_ln115 = phi i1 0, void %entry, i1 %icmp_ln11, void %for.inc6" [./esprit_utils.hpp:11]   --->   Operation 18 'phi' 'icmp_ln115' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%indvar_flatten2_load = load i4 %indvar_flatten2" [./esprit_utils.hpp:10]   --->   Operation 19 'load' 'indvar_flatten2_load' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%r_0123_load = load i2 %r_0123" [./esprit_utils.hpp:10]   --->   Operation 20 'load' 'r_0123_load' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%c_0114_load = load i2 %c_0114" [./esprit_utils.hpp:10]   --->   Operation 21 'load' 'c_0114_load' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 22 [1/1] (0.54ns)   --->   "%r = add i2 %r_0123_load, i2 1" [./esprit_utils.hpp:10]   --->   Operation 22 'add' 'r' <Predicate = true> <Delay = 0.54> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 23 [1/1] (0.17ns)   --->   "%select_ln10 = select i1 %icmp_ln115, i2 0, i2 %c_0114_load" [./esprit_utils.hpp:10]   --->   Operation 23 'select' 'select_ln10' <Predicate = true> <Delay = 0.17> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.17> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
-ST_1 : Operation 24 [1/1] (0.17ns)   --->   "%r_12 = select i1 %icmp_ln115, i2 %r, i2 %r_0123_load" [./esprit_utils.hpp:10]   --->   Operation 24 'select' 'r_12' <Predicate = true> <Delay = 0.17> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.17> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
-ST_1 : Operation 25 [1/1] (1.94ns)   --->   "%matrixTempLeastSquaresAStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %matrixTempLeastSquaresAStrm" [./esprit_utils.hpp:13]   --->   Operation 25 'read' 'matrixTempLeastSquaresAStrm_read' <Predicate = true> <Delay = 1.94> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.94> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 9> <FIFO>
-ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%trunc_ln13 = trunc i64 %matrixTempLeastSquaresAStrm_read" [./esprit_utils.hpp:13]   --->   Operation 26 'trunc' 'trunc_ln13' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%trunc_ln13_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %matrixTempLeastSquaresAStrm_read, i32 32, i32 63" [./esprit_utils.hpp:13]   --->   Operation 27 'partselect' 'trunc_ln13_1' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 28 [1/1] (0.54ns)   --->   "%icmp_ln14 = icmp_eq  i2 %r_12, i2 %select_ln10" [./esprit_utils.hpp:14]   --->   Operation 28 'icmp' 'icmp_ln14' <Predicate = true> <Delay = 0.54> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 29 [1/1] (0.54ns)   --->   "%c = add i2 %select_ln10, i2 1" [./esprit_utils.hpp:11]   --->   Operation 29 'add' 'c' <Predicate = true> <Delay = 0.54> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 30 [1/1] (0.79ns)   --->   "%add_ln10 = add i4 %indvar_flatten2_load, i4 1" [./esprit_utils.hpp:10]   --->   Operation 30 'add' 'add_ln10' <Predicate = true> <Delay = 0.79> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.79> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 31 [1/1] (0.54ns)   --->   "%icmp_ln11 = icmp_eq  i2 %c, i2 3" [./esprit_utils.hpp:11]   --->   Operation 31 'icmp' 'icmp_ln11' <Predicate = true> <Delay = 0.54> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 32 [1/1] (0.79ns)   --->   "%icmp_ln10 = icmp_eq  i4 %indvar_flatten2_load, i4 8" [./esprit_utils.hpp:10]   --->   Operation 32 'icmp' 'icmp_ln10' <Predicate = true> <Delay = 0.79> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.79> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 33 [1/1] (0.42ns)   --->   "%store_ln11 = store i2 %c, i2 %c_0114" [./esprit_utils.hpp:11]   --->   Operation 33 'store' 'store_ln11' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 34 [1/1] (0.42ns)   --->   "%store_ln10 = store i2 %r_12, i2 %r_0123" [./esprit_utils.hpp:10]   --->   Operation 34 'store' 'store_ln10' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 35 [1/1] (0.42ns)   --->   "%store_ln10 = store i4 %add_ln10, i4 %indvar_flatten2" [./esprit_utils.hpp:10]   --->   Operation 35 'store' 'store_ln10' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%br_ln10 = br i1 %icmp_ln10, void %for.inc6, void %for.end8" [./esprit_utils.hpp:10]   --->   Operation 36 'br' 'br_ln10' <Predicate = true> <Delay = 0.00>
+State 1 <SV = 0> <Delay = 14.5>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%indvar_flatten2 = alloca i32 1"   --->   Operation 6 'alloca' 'indvar_flatten2' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%r_0123 = alloca i32 1"   --->   Operation 7 'alloca' 'r_0123' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%c_0114 = alloca i32 1"   --->   Operation 8 'alloca' 'c_0114' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixLeastSquaresAStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 9 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTempLeastSquaresAStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 10 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.42ns)   --->   "%store_ln0 = store i2 0, i2 %c_0114"   --->   Operation 11 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 12 [1/1] (0.42ns)   --->   "%store_ln0 = store i2 0, i2 %r_0123"   --->   Operation 12 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 13 [1/1] (0.42ns)   --->   "%store_ln0 = store i4 0, i4 %indvar_flatten2"   --->   Operation 13 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 14 [1/1] (0.42ns)   --->   "%br_ln0 = br void %for.inc6"   --->   Operation 14 'br' 'br_ln0' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%icmp_ln115 = phi i1 0, void %entry, i1 %icmp_ln11, void %for.inc6" [./esprit_utils.hpp:11]   --->   Operation 15 'phi' 'icmp_ln115' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%indvar_flatten2_load = load i4 %indvar_flatten2" [./esprit_utils.hpp:10]   --->   Operation 16 'load' 'indvar_flatten2_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%r_0123_load = load i2 %r_0123" [./esprit_utils.hpp:10]   --->   Operation 17 'load' 'r_0123_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%c_0114_load = load i2 %c_0114" [./esprit_utils.hpp:10]   --->   Operation 18 'load' 'c_0114_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.54ns)   --->   "%r = add i2 %r_0123_load, i2 1" [./esprit_utils.hpp:10]   --->   Operation 19 'add' 'r' <Predicate = true> <Delay = 0.54> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 20 [1/1] (0.17ns)   --->   "%select_ln10 = select i1 %icmp_ln115, i2 0, i2 %c_0114_load" [./esprit_utils.hpp:10]   --->   Operation 20 'select' 'select_ln10' <Predicate = true> <Delay = 0.17> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.17> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_1 : Operation 21 [1/1] (0.17ns)   --->   "%r_12 = select i1 %icmp_ln115, i2 %r, i2 %r_0123_load" [./esprit_utils.hpp:10]   --->   Operation 21 'select' 'r_12' <Predicate = true> <Delay = 0.17> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.17> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_1 : Operation 22 [1/1] (1.94ns)   --->   "%matrixTempLeastSquaresAStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %matrixTempLeastSquaresAStrm" [./esprit_utils.hpp:13]   --->   Operation 22 'read' 'matrixTempLeastSquaresAStrm_read' <Predicate = true> <Delay = 1.94> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.94> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 9> <FIFO>
+ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%trunc_ln13 = trunc i64 %matrixTempLeastSquaresAStrm_read" [./esprit_utils.hpp:13]   --->   Operation 23 'trunc' 'trunc_ln13' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%trunc_ln13_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %matrixTempLeastSquaresAStrm_read, i32 32, i32 63" [./esprit_utils.hpp:13]   --->   Operation 24 'partselect' 'trunc_ln13_1' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 25 [1/1] (0.00ns)   --->   "%val_re = bitcast i32 %trunc_ln13" [./esprit_utils.hpp:13]   --->   Operation 25 'bitcast' 'val_re' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 26 [1/1] (0.54ns)   --->   "%icmp_ln14 = icmp_eq  i2 %r_12, i2 %select_ln10" [./esprit_utils.hpp:14]   --->   Operation 26 'icmp' 'icmp_ln14' <Predicate = true> <Delay = 0.54> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 27 [2/2] (12.6ns)   --->   "%add_i_i = fadd i32 %val_re, i32 1e-06" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:174->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:198->./esprit_utils.hpp:15]   --->   Operation 27 'fadd' 'add_i_i' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 28 [1/1] (0.54ns)   --->   "%c = add i2 %select_ln10, i2 1" [./esprit_utils.hpp:11]   --->   Operation 28 'add' 'c' <Predicate = true> <Delay = 0.54> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 29 [1/1] (0.79ns)   --->   "%add_ln10 = add i4 %indvar_flatten2_load, i4 1" [./esprit_utils.hpp:10]   --->   Operation 29 'add' 'add_ln10' <Predicate = true> <Delay = 0.79> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.79> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 30 [1/1] (0.54ns)   --->   "%icmp_ln11 = icmp_eq  i2 %c, i2 3" [./esprit_utils.hpp:11]   --->   Operation 30 'icmp' 'icmp_ln11' <Predicate = true> <Delay = 0.54> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 31 [1/1] (0.79ns)   --->   "%icmp_ln10 = icmp_eq  i4 %indvar_flatten2_load, i4 8" [./esprit_utils.hpp:10]   --->   Operation 31 'icmp' 'icmp_ln10' <Predicate = true> <Delay = 0.79> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.79> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 32 [1/1] (0.42ns)   --->   "%store_ln11 = store i2 %c, i2 %c_0114" [./esprit_utils.hpp:11]   --->   Operation 32 'store' 'store_ln11' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 33 [1/1] (0.42ns)   --->   "%store_ln10 = store i2 %r_12, i2 %r_0123" [./esprit_utils.hpp:10]   --->   Operation 33 'store' 'store_ln10' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 34 [1/1] (0.42ns)   --->   "%store_ln10 = store i4 %add_ln10, i4 %indvar_flatten2" [./esprit_utils.hpp:10]   --->   Operation 34 'store' 'store_ln10' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%br_ln10 = br i1 %icmp_ln10, void %for.inc6, void %for.end8" [./esprit_utils.hpp:10]   --->   Operation 35 'br' 'br_ln10' <Predicate = true> <Delay = 0.00>
 
-State 2 <SV = 1> <Delay = 6.43>
-ST_2 : Operation 37 [1/1] (0.00ns)   --->   "%val_re = bitcast i32 %trunc_ln13" [./esprit_utils.hpp:13]   --->   Operation 37 'bitcast' 'val_re' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 38 [4/4] (6.43ns)   --->   "%add_i_i = fadd i32 %val_re, i32 1e-06" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:174->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:198->./esprit_utils.hpp:15]   --->   Operation 38 'fadd' 'add_i_i' <Predicate = (icmp_ln14)> <Delay = 6.43> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 3> <II = 1> <Delay = 6.43> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+State 2 <SV = 1> <Delay = 13.1>
+ST_2 : Operation 36 [1/2] (12.6ns)   --->   "%add_i_i = fadd i32 %val_re, i32 1e-06" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:174->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:198->./esprit_utils.hpp:15]   --->   Operation 36 'fadd' 'add_i_i' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 37 [1/1] (0.44ns)   --->   "%select_ln14 = select i1 %icmp_ln14, i32 %add_i_i, i32 %val_re" [./esprit_utils.hpp:14]   --->   Operation 37 'select' 'select_ln14' <Predicate = true> <Delay = 0.44> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.44> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
 
-State 3 <SV = 2> <Delay = 6.43>
-ST_3 : Operation 39 [3/4] (6.43ns)   --->   "%add_i_i = fadd i32 %val_re, i32 1e-06" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:174->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:198->./esprit_utils.hpp:15]   --->   Operation 39 'fadd' 'add_i_i' <Predicate = (icmp_ln14)> <Delay = 6.43> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 3> <II = 1> <Delay = 6.43> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
-
-State 4 <SV = 3> <Delay = 6.43>
-ST_4 : Operation 40 [2/4] (6.43ns)   --->   "%add_i_i = fadd i32 %val_re, i32 1e-06" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:174->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:198->./esprit_utils.hpp:15]   --->   Operation 40 'fadd' 'add_i_i' <Predicate = (icmp_ln14)> <Delay = 6.43> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 3> <II = 1> <Delay = 6.43> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
-
-State 5 <SV = 4> <Delay = 6.88>
-ST_5 : Operation 41 [1/4] (6.43ns)   --->   "%add_i_i = fadd i32 %val_re, i32 1e-06" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:174->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:198->./esprit_utils.hpp:15]   --->   Operation 41 'fadd' 'add_i_i' <Predicate = (icmp_ln14)> <Delay = 6.43> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 3> <II = 1> <Delay = 6.43> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
-ST_5 : Operation 42 [1/1] (0.44ns)   --->   "%select_ln14 = select i1 %icmp_ln14, i32 %add_i_i, i32 %val_re" [./esprit_utils.hpp:14]   --->   Operation 42 'select' 'select_ln14' <Predicate = true> <Delay = 0.44> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.44> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
-
-State 6 <SV = 5> <Delay = 1.94>
-ST_6 : Operation 43 [1/1] (0.00ns)   --->   "%specloopname_ln0 = specloopname void @_ssdm_op_SpecLoopName, void @VITIS_LOOP_10_1_VITIS_LOOP_11_2_str"   --->   Operation 43 'specloopname' 'specloopname_ln0' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 44 [1/1] (0.00ns)   --->   "%speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 9, i64 9, i64 9"   --->   Operation 44 'speclooptripcount' 'speclooptripcount_ln0' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 45 [1/1] (0.00ns)   --->   "%specpipeline_ln12 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14" [./esprit_utils.hpp:12]   --->   Operation 45 'specpipeline' 'specpipeline_ln12' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 46 [1/1] (0.00ns)   --->   "%bitcast_ln17 = bitcast i32 %select_ln14" [./esprit_utils.hpp:17]   --->   Operation 46 'bitcast' 'bitcast_ln17' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 47 [1/1] (0.00ns)   --->   "%tmp_s = bitconcatenate i64 @_ssdm_op_BitConcatenate.i64.i32.i32, i32 %trunc_ln13_1, i32 %bitcast_ln17" [./esprit_utils.hpp:17]   --->   Operation 47 'bitconcatenate' 'tmp_s' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 48 [1/1] (1.94ns)   --->   "%write_ln17 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixLeastSquaresAStrm, i64 %tmp_s" [./esprit_utils.hpp:17]   --->   Operation 48 'write' 'write_ln17' <Predicate = true> <Delay = 1.94> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.94> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 9> <FIFO>
-ST_6 : Operation 49 [1/1] (0.42ns)   --->   "%ret_ln20 = ret" [./esprit_utils.hpp:20]   --->   Operation 49 'ret' 'ret_ln20' <Predicate = (icmp_ln10)> <Delay = 0.42>
+State 3 <SV = 2> <Delay = 1.94>
+ST_3 : Operation 38 [1/1] (0.00ns)   --->   "%specloopname_ln0 = specloopname void @_ssdm_op_SpecLoopName, void @VITIS_LOOP_10_1_VITIS_LOOP_11_2_str"   --->   Operation 38 'specloopname' 'specloopname_ln0' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 39 [1/1] (0.00ns)   --->   "%speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 9, i64 9, i64 9"   --->   Operation 39 'speclooptripcount' 'speclooptripcount_ln0' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 40 [1/1] (0.00ns)   --->   "%specpipeline_ln12 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_10" [./esprit_utils.hpp:12]   --->   Operation 40 'specpipeline' 'specpipeline_ln12' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 41 [1/1] (0.00ns)   --->   "%bitcast_ln17 = bitcast i32 %select_ln14" [./esprit_utils.hpp:17]   --->   Operation 41 'bitcast' 'bitcast_ln17' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 42 [1/1] (0.00ns)   --->   "%tmp_s = bitconcatenate i64 @_ssdm_op_BitConcatenate.i64.i32.i32, i32 %trunc_ln13_1, i32 %bitcast_ln17" [./esprit_utils.hpp:17]   --->   Operation 42 'bitconcatenate' 'tmp_s' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 43 [1/1] (1.94ns)   --->   "%write_ln17 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixLeastSquaresAStrm, i64 %tmp_s" [./esprit_utils.hpp:17]   --->   Operation 43 'write' 'write_ln17' <Predicate = true> <Delay = 1.94> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.94> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 9> <FIFO>
+ST_3 : Operation 44 [1/1] (0.42ns)   --->   "%ret_ln20 = ret" [./esprit_utils.hpp:20]   --->   Operation 44 'ret' 'ret_ln20' <Predicate = (icmp_ln10)> <Delay = 0.42>
 
 
 ============================================================
 + Verbose Summary: Timing violations
 ============================================================
-Target clock period: 10.000ns, clock uncertainty: 2.700ns.
+Target clock period: 20.000ns, clock uncertainty: 5.400ns.
 
- <State 1>: 1.945ns
+ <State 1>: 14.598ns
 The critical path consists of the following:
 	fifo read operation ('matrixTempLeastSquaresAStrm_read', ./esprit_utils.hpp:13) on port 'matrixTempLeastSquaresAStrm' (./esprit_utils.hpp:13) [23]  (1.945 ns)
+	'fadd' operation 32 bit ('add_i_i', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:174->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:198->./esprit_utils.hpp:15) [28]  (12.653 ns)
 
- <State 2>: 6.437ns
+ <State 2>: 13.102ns
 The critical path consists of the following:
-	'fadd' operation 32 bit ('add_i_i', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:174->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:198->./esprit_utils.hpp:15) [28]  (6.437 ns)
-
- <State 3>: 6.437ns
-The critical path consists of the following:
-	'fadd' operation 32 bit ('add_i_i', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:174->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:198->./esprit_utils.hpp:15) [28]  (6.437 ns)
-
- <State 4>: 6.437ns
-The critical path consists of the following:
-	'fadd' operation 32 bit ('add_i_i', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:174->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:198->./esprit_utils.hpp:15) [28]  (6.437 ns)
-
- <State 5>: 6.886ns
-The critical path consists of the following:
-	'fadd' operation 32 bit ('add_i_i', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:174->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:198->./esprit_utils.hpp:15) [28]  (6.437 ns)
+	'fadd' operation 32 bit ('add_i_i', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:174->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:198->./esprit_utils.hpp:15) [28]  (12.653 ns)
 	'select' operation 32 bit ('select_ln14', ./esprit_utils.hpp:14) [29]  (0.449 ns)
 
- <State 6>: 1.945ns
+ <State 3>: 1.945ns
 The critical path consists of the following:
 	fifo write operation ('write_ln17', ./esprit_utils.hpp:17) on port 'matrixLeastSquaresAStrm' (./esprit_utils.hpp:17) [32]  (1.945 ns)
 
@@ -184,9 +162,6 @@ N/A
 	State 1
 	State 2
 	State 3
-	State 4
-	State 5
-	State 6
 
 
 ============================================================

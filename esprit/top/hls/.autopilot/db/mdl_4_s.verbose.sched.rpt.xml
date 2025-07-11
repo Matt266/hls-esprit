@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'mdl_4_s'" level="0">
-<item name = "Date">Fri Jul 11 19:01:14 2025
+<item name = "Date">Fri Jul 11 20:46:18 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">10.00 ns, 7.232 ns, 2.70 ns</column>
+<column name="ap_clk">20.00 ns, 13.964 ns, 5.40 ns</column>
 </table>
 </item>
 </section>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">80, 80, 0.800 us, 0.800 us, 80, 80, no</column>
+<column name="">43, 43, 0.860 us, 0.860 us, 43, 43, no</column>
 </table>
 </item>
 <item name = "Detail">

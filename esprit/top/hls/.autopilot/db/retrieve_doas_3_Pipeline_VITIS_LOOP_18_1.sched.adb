@@ -318,7 +318,7 @@
 					<Obj>
 						<type>0</type>
 						<id>9</id>
-						<name>i_6</name>
+						<name>i_2</name>
 						<fileName>./doa_retrieval.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>18</lineNumber>
@@ -894,7 +894,7 @@
 					<Obj>
 						<type>0</type>
 						<id>22</id>
-						<name>empty_106</name>
+						<name>empty_103</name>
 						<fileName>./doa_retrieval.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>20</lineNumber>

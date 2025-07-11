@@ -3,75 +3,63 @@
 
 <trans_list>
 
-<trans id="267" from="1" to="2">
+<trans id="261" from="1" to="2">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="268" from="2" to="3">
+<trans id="262" from="2" to="3">
 <condition id="-1">
 <or_exp><and_exp><literal name="icmp_ln18" val="1"/>
 </and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="269" from="2" to="9">
+<trans id="263" from="2" to="8">
 <condition id="-1">
 <or_exp><and_exp><literal name="icmp_ln18" val="0"/>
 </and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="271" from="3" to="4">
+<trans id="265" from="3" to="4">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="272" from="4" to="5">
+<trans id="266" from="4" to="5">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="273" from="5" to="6">
+<trans id="267" from="5" to="6">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="274" from="6" to="7">
+<trans id="268" from="6" to="7">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="275" from="7" to="8">
+<trans id="269" from="7" to="2">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="276" from="8" to="2">
+<trans id="271" from="8" to="9">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="278" from="9" to="10">
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-</trans>
-
-<trans id="279" from="10" to="11">
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-</trans>
-
-<trans id="280" from="11" to="12">
+<trans id="272" from="9" to="10">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
@@ -84,7 +72,7 @@
 
 <state id="1" st_id="1">
 
-<operation id="13" st_id="1" stage="1" lat="1">
+<operation id="11" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -99,7 +87,7 @@ entry:0 %m = alloca i32 1
 <StgValue><ssdm name="m"/></StgValue>
 </operation>
 
-<operation id="14" st_id="1" stage="1" lat="1">
+<operation id="12" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -114,7 +102,7 @@ entry:1 %mux_case_0354_i = alloca i32 1
 <StgValue><ssdm name="mux_case_0354_i"/></StgValue>
 </operation>
 
-<operation id="15" st_id="1" stage="1" lat="1">
+<operation id="13" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -129,7 +117,7 @@ entry:2 %mux_case_1358_i = alloca i32 1
 <StgValue><ssdm name="mux_case_1358_i"/></StgValue>
 </operation>
 
-<operation id="16" st_id="1" stage="1" lat="1">
+<operation id="14" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -144,7 +132,7 @@ entry:3 %mux_case_2364_i = alloca i32 1
 <StgValue><ssdm name="mux_case_2364_i"/></StgValue>
 </operation>
 
-<operation id="17" st_id="1" stage="1" lat="1">
+<operation id="15" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -159,7 +147,7 @@ entry:4 %mux_case_3370_i = alloca i32 1
 <StgValue><ssdm name="mux_case_3370_i"/></StgValue>
 </operation>
 
-<operation id="18" st_id="1" stage="1" lat="1">
+<operation id="16" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -174,7 +162,7 @@ entry:5 %mux_case_0172376_i = alloca i32 1
 <StgValue><ssdm name="mux_case_0172376_i"/></StgValue>
 </operation>
 
-<operation id="19" st_id="1" stage="1" lat="1">
+<operation id="17" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -189,7 +177,7 @@ entry:6 %mux_case_1173380_i = alloca i32 1
 <StgValue><ssdm name="mux_case_1173380_i"/></StgValue>
 </operation>
 
-<operation id="20" st_id="1" stage="1" lat="1">
+<operation id="18" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -204,7 +192,7 @@ entry:7 %mux_case_2174386_i = alloca i32 1
 <StgValue><ssdm name="mux_case_2174386_i"/></StgValue>
 </operation>
 
-<operation id="21" st_id="1" stage="1" lat="1">
+<operation id="19" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -219,7 +207,7 @@ entry:8 %mux_case_3175392_i = alloca i32 1
 <StgValue><ssdm name="mux_case_3175392_i"/></StgValue>
 </operation>
 
-<operation id="22" st_id="1" stage="1" lat="1">
+<operation id="20" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -234,7 +222,7 @@ entry:9 %mux_case_0176396_i = alloca i32 1
 <StgValue><ssdm name="mux_case_0176396_i"/></StgValue>
 </operation>
 
-<operation id="23" st_id="1" stage="1" lat="1">
+<operation id="21" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -249,7 +237,7 @@ entry:10 %mux_case_1177400_i = alloca i32 1
 <StgValue><ssdm name="mux_case_1177400_i"/></StgValue>
 </operation>
 
-<operation id="24" st_id="1" stage="1" lat="1">
+<operation id="22" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -264,7 +252,7 @@ entry:11 %mux_case_2178406_i = alloca i32 1
 <StgValue><ssdm name="mux_case_2178406_i"/></StgValue>
 </operation>
 
-<operation id="25" st_id="1" stage="1" lat="1">
+<operation id="23" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -279,7 +267,7 @@ entry:12 %mux_case_3179412_i = alloca i32 1
 <StgValue><ssdm name="mux_case_3179412_i"/></StgValue>
 </operation>
 
-<operation id="26" st_id="1" stage="1" lat="1">
+<operation id="24" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -294,7 +282,7 @@ entry:13 %mux_case_0180418_i = alloca i32 1
 <StgValue><ssdm name="mux_case_0180418_i"/></StgValue>
 </operation>
 
-<operation id="27" st_id="1" stage="1" lat="1">
+<operation id="25" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -309,7 +297,7 @@ entry:14 %mux_case_1181422_i = alloca i32 1
 <StgValue><ssdm name="mux_case_1181422_i"/></StgValue>
 </operation>
 
-<operation id="28" st_id="1" stage="1" lat="1">
+<operation id="26" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -324,7 +312,7 @@ entry:15 %mux_case_2182428_i = alloca i32 1
 <StgValue><ssdm name="mux_case_2182428_i"/></StgValue>
 </operation>
 
-<operation id="29" st_id="1" stage="1" lat="1">
+<operation id="27" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -339,7 +327,7 @@ entry:16 %mux_case_3183434_i = alloca i32 1
 <StgValue><ssdm name="mux_case_3183434_i"/></StgValue>
 </operation>
 
-<operation id="30" st_id="1" stage="1" lat="1">
+<operation id="28" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -354,7 +342,7 @@ entry:17 %mux_case_0208467_i = alloca i32 1
 <StgValue><ssdm name="mux_case_0208467_i"/></StgValue>
 </operation>
 
-<operation id="31" st_id="1" stage="1" lat="1">
+<operation id="29" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -369,7 +357,7 @@ entry:18 %mux_case_1209472_i = alloca i32 1
 <StgValue><ssdm name="mux_case_1209472_i"/></StgValue>
 </operation>
 
-<operation id="32" st_id="1" stage="1" lat="1">
+<operation id="30" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -384,7 +372,7 @@ entry:19 %mux_case_2210479_i = alloca i32 1
 <StgValue><ssdm name="mux_case_2210479_i"/></StgValue>
 </operation>
 
-<operation id="33" st_id="1" stage="1" lat="1">
+<operation id="31" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -399,7 +387,7 @@ entry:20 %mux_case_3211486_i = alloca i32 1
 <StgValue><ssdm name="mux_case_3211486_i"/></StgValue>
 </operation>
 
-<operation id="34" st_id="1" stage="1" lat="1">
+<operation id="32" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -414,7 +402,7 @@ entry:21 %mux_case_0212493_i = alloca i32 1
 <StgValue><ssdm name="mux_case_0212493_i"/></StgValue>
 </operation>
 
-<operation id="35" st_id="1" stage="1" lat="1">
+<operation id="33" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -429,7 +417,7 @@ entry:22 %mux_case_1213498_i = alloca i32 1
 <StgValue><ssdm name="mux_case_1213498_i"/></StgValue>
 </operation>
 
-<operation id="36" st_id="1" stage="1" lat="1">
+<operation id="34" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -444,7 +432,7 @@ entry:23 %mux_case_2214505_i = alloca i32 1
 <StgValue><ssdm name="mux_case_2214505_i"/></StgValue>
 </operation>
 
-<operation id="37" st_id="1" stage="1" lat="1">
+<operation id="35" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -459,7 +447,7 @@ entry:24 %mux_case_3215512_i = alloca i32 1
 <StgValue><ssdm name="mux_case_3215512_i"/></StgValue>
 </operation>
 
-<operation id="38" st_id="1" stage="1" lat="1">
+<operation id="36" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -474,7 +462,7 @@ entry:25 %p_read_1 = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %p_read
 <StgValue><ssdm name="p_read_1"/></StgValue>
 </operation>
 
-<operation id="39" st_id="1" stage="1" lat="1">
+<operation id="37" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -489,7 +477,7 @@ entry:26 %mux_case_0208465_i_loc = alloca i64 1
 <StgValue><ssdm name="mux_case_0208465_i_loc"/></StgValue>
 </operation>
 
-<operation id="40" st_id="1" stage="1" lat="1">
+<operation id="38" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -504,7 +492,7 @@ entry:27 %mux_case_1209470_i_loc = alloca i64 1
 <StgValue><ssdm name="mux_case_1209470_i_loc"/></StgValue>
 </operation>
 
-<operation id="41" st_id="1" stage="1" lat="1">
+<operation id="39" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -519,7 +507,7 @@ entry:28 %mux_case_2210477_i_loc = alloca i64 1
 <StgValue><ssdm name="mux_case_2210477_i_loc"/></StgValue>
 </operation>
 
-<operation id="42" st_id="1" stage="1" lat="1">
+<operation id="40" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -534,7 +522,7 @@ entry:29 %mux_case_3211484_i_loc = alloca i64 1
 <StgValue><ssdm name="mux_case_3211484_i_loc"/></StgValue>
 </operation>
 
-<operation id="43" st_id="1" stage="1" lat="1">
+<operation id="41" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -549,7 +537,7 @@ entry:30 %mux_case_0212491_i_loc = alloca i64 1
 <StgValue><ssdm name="mux_case_0212491_i_loc"/></StgValue>
 </operation>
 
-<operation id="44" st_id="1" stage="1" lat="1">
+<operation id="42" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -564,7 +552,7 @@ entry:31 %mux_case_1213496_i_loc = alloca i64 1
 <StgValue><ssdm name="mux_case_1213496_i_loc"/></StgValue>
 </operation>
 
-<operation id="45" st_id="1" stage="1" lat="1">
+<operation id="43" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -579,7 +567,7 @@ entry:32 %mux_case_2214503_i_loc = alloca i64 1
 <StgValue><ssdm name="mux_case_2214503_i_loc"/></StgValue>
 </operation>
 
-<operation id="46" st_id="1" stage="1" lat="1">
+<operation id="44" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -594,7 +582,7 @@ entry:33 %mux_case_3215510_i_loc = alloca i64 1
 <StgValue><ssdm name="mux_case_3215510_i_loc"/></StgValue>
 </operation>
 
-<operation id="47" st_id="1" stage="1" lat="1">
+<operation id="45" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -609,7 +597,7 @@ entry:34 %mux_case_0352_i_loc = alloca i64 1
 <StgValue><ssdm name="mux_case_0352_i_loc"/></StgValue>
 </operation>
 
-<operation id="48" st_id="1" stage="1" lat="1">
+<operation id="46" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -624,7 +612,7 @@ entry:35 %mux_case_1356_i_loc = alloca i64 1
 <StgValue><ssdm name="mux_case_1356_i_loc"/></StgValue>
 </operation>
 
-<operation id="49" st_id="1" stage="1" lat="1">
+<operation id="47" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -639,7 +627,7 @@ entry:36 %mux_case_2362_i_loc = alloca i64 1
 <StgValue><ssdm name="mux_case_2362_i_loc"/></StgValue>
 </operation>
 
-<operation id="50" st_id="1" stage="1" lat="1">
+<operation id="48" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -654,7 +642,7 @@ entry:37 %mux_case_3368_i_loc = alloca i64 1
 <StgValue><ssdm name="mux_case_3368_i_loc"/></StgValue>
 </operation>
 
-<operation id="51" st_id="1" stage="1" lat="1">
+<operation id="49" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -669,7 +657,7 @@ entry:38 %mux_case_0172374_i_loc = alloca i64 1
 <StgValue><ssdm name="mux_case_0172374_i_loc"/></StgValue>
 </operation>
 
-<operation id="52" st_id="1" stage="1" lat="1">
+<operation id="50" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -684,7 +672,7 @@ entry:39 %mux_case_1173378_i_loc = alloca i64 1
 <StgValue><ssdm name="mux_case_1173378_i_loc"/></StgValue>
 </operation>
 
-<operation id="53" st_id="1" stage="1" lat="1">
+<operation id="51" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -699,7 +687,7 @@ entry:40 %mux_case_2174384_i_loc = alloca i64 1
 <StgValue><ssdm name="mux_case_2174384_i_loc"/></StgValue>
 </operation>
 
-<operation id="54" st_id="1" stage="1" lat="1">
+<operation id="52" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -714,7 +702,7 @@ entry:41 %mux_case_3175390_i_loc = alloca i64 1
 <StgValue><ssdm name="mux_case_3175390_i_loc"/></StgValue>
 </operation>
 
-<operation id="55" st_id="1" stage="1" lat="1">
+<operation id="53" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -729,7 +717,7 @@ entry:42 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %a
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
 </operation>
 
-<operation id="56" st_id="1" stage="1" lat="1">
+<operation id="54" st_id="1" stage="1" lat="1">
 <core>FIFO_SRL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -744,7 +732,7 @@ entry:43 %write_ln0 = write void @_ssdm_op_Write.ap_fifo.i32P0A, i32 %args_num_s
 <StgValue><ssdm name="write_ln0"/></StgValue>
 </operation>
 
-<operation id="57" st_id="1" stage="1" lat="1">
+<operation id="55" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -759,7 +747,7 @@ entry:44 %R_re = alloca i64 1
 <StgValue><ssdm name="R_re"/></StgValue>
 </operation>
 
-<operation id="58" st_id="1" stage="1" lat="1">
+<operation id="56" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -774,7 +762,7 @@ entry:45 %R_re_1 = alloca i64 1
 <StgValue><ssdm name="R_re_1"/></StgValue>
 </operation>
 
-<operation id="59" st_id="1" stage="1" lat="1">
+<operation id="57" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -789,7 +777,7 @@ entry:46 %R_re_2 = alloca i64 1
 <StgValue><ssdm name="R_re_2"/></StgValue>
 </operation>
 
-<operation id="60" st_id="1" stage="1" lat="1">
+<operation id="58" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -804,7 +792,7 @@ entry:47 %R_re_3 = alloca i64 1
 <StgValue><ssdm name="R_re_3"/></StgValue>
 </operation>
 
-<operation id="61" st_id="1" stage="1" lat="1">
+<operation id="59" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -819,7 +807,7 @@ entry:48 %R_re_4 = alloca i64 1
 <StgValue><ssdm name="R_re_4"/></StgValue>
 </operation>
 
-<operation id="62" st_id="1" stage="1" lat="1">
+<operation id="60" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -834,7 +822,7 @@ entry:49 %R_re_5 = alloca i64 1
 <StgValue><ssdm name="R_re_5"/></StgValue>
 </operation>
 
-<operation id="63" st_id="1" stage="1" lat="1">
+<operation id="61" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -849,7 +837,7 @@ entry:50 %R_re_6 = alloca i64 1
 <StgValue><ssdm name="R_re_6"/></StgValue>
 </operation>
 
-<operation id="64" st_id="1" stage="1" lat="1">
+<operation id="62" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -864,7 +852,7 @@ entry:51 %R_re_7 = alloca i64 1
 <StgValue><ssdm name="R_re_7"/></StgValue>
 </operation>
 
-<operation id="65" st_id="1" stage="1" lat="1">
+<operation id="63" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -879,7 +867,7 @@ entry:52 %R_re_8 = alloca i64 1
 <StgValue><ssdm name="R_re_8"/></StgValue>
 </operation>
 
-<operation id="66" st_id="1" stage="1" lat="1">
+<operation id="64" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -894,7 +882,7 @@ entry:53 %R_re_9 = alloca i64 1
 <StgValue><ssdm name="R_re_9"/></StgValue>
 </operation>
 
-<operation id="67" st_id="1" stage="1" lat="1">
+<operation id="65" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -909,7 +897,7 @@ entry:54 %R_re_10 = alloca i64 1
 <StgValue><ssdm name="R_re_10"/></StgValue>
 </operation>
 
-<operation id="68" st_id="1" stage="1" lat="1">
+<operation id="66" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -924,7 +912,7 @@ entry:55 %R_re_11 = alloca i64 1
 <StgValue><ssdm name="R_re_11"/></StgValue>
 </operation>
 
-<operation id="69" st_id="1" stage="1" lat="1">
+<operation id="67" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -939,7 +927,7 @@ entry:56 %R_re_12 = alloca i64 1
 <StgValue><ssdm name="R_re_12"/></StgValue>
 </operation>
 
-<operation id="70" st_id="1" stage="1" lat="1">
+<operation id="68" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -954,7 +942,7 @@ entry:57 %R_re_13 = alloca i64 1
 <StgValue><ssdm name="R_re_13"/></StgValue>
 </operation>
 
-<operation id="71" st_id="1" stage="1" lat="1">
+<operation id="69" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -969,7 +957,7 @@ entry:58 %R_re_14 = alloca i64 1
 <StgValue><ssdm name="R_re_14"/></StgValue>
 </operation>
 
-<operation id="72" st_id="1" stage="1" lat="1">
+<operation id="70" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -984,7 +972,7 @@ entry:59 %R_re_15 = alloca i64 1
 <StgValue><ssdm name="R_re_15"/></StgValue>
 </operation>
 
-<operation id="73" st_id="1" stage="1" lat="1">
+<operation id="71" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -999,7 +987,7 @@ entry:60 %R_im = alloca i64 1
 <StgValue><ssdm name="R_im"/></StgValue>
 </operation>
 
-<operation id="74" st_id="1" stage="1" lat="1">
+<operation id="72" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1014,7 +1002,7 @@ entry:61 %R_im_1 = alloca i64 1
 <StgValue><ssdm name="R_im_1"/></StgValue>
 </operation>
 
-<operation id="75" st_id="1" stage="1" lat="1">
+<operation id="73" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1029,7 +1017,7 @@ entry:62 %R_im_2 = alloca i64 1
 <StgValue><ssdm name="R_im_2"/></StgValue>
 </operation>
 
-<operation id="76" st_id="1" stage="1" lat="1">
+<operation id="74" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1044,7 +1032,7 @@ entry:63 %R_im_3 = alloca i64 1
 <StgValue><ssdm name="R_im_3"/></StgValue>
 </operation>
 
-<operation id="77" st_id="1" stage="1" lat="1">
+<operation id="75" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1059,7 +1047,7 @@ entry:64 %R_im_4 = alloca i64 1
 <StgValue><ssdm name="R_im_4"/></StgValue>
 </operation>
 
-<operation id="78" st_id="1" stage="1" lat="1">
+<operation id="76" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1074,7 +1062,7 @@ entry:65 %R_im_5 = alloca i64 1
 <StgValue><ssdm name="R_im_5"/></StgValue>
 </operation>
 
-<operation id="79" st_id="1" stage="1" lat="1">
+<operation id="77" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1089,7 +1077,7 @@ entry:66 %R_im_6 = alloca i64 1
 <StgValue><ssdm name="R_im_6"/></StgValue>
 </operation>
 
-<operation id="80" st_id="1" stage="1" lat="1">
+<operation id="78" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1104,7 +1092,7 @@ entry:67 %R_im_7 = alloca i64 1
 <StgValue><ssdm name="R_im_7"/></StgValue>
 </operation>
 
-<operation id="81" st_id="1" stage="1" lat="1">
+<operation id="79" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1119,7 +1107,7 @@ entry:68 %R_im_8 = alloca i64 1
 <StgValue><ssdm name="R_im_8"/></StgValue>
 </operation>
 
-<operation id="82" st_id="1" stage="1" lat="1">
+<operation id="80" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1134,7 +1122,7 @@ entry:69 %R_im_9 = alloca i64 1
 <StgValue><ssdm name="R_im_9"/></StgValue>
 </operation>
 
-<operation id="83" st_id="1" stage="1" lat="1">
+<operation id="81" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1149,7 +1137,7 @@ entry:70 %R_im_10 = alloca i64 1
 <StgValue><ssdm name="R_im_10"/></StgValue>
 </operation>
 
-<operation id="84" st_id="1" stage="1" lat="1">
+<operation id="82" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1164,7 +1152,7 @@ entry:71 %R_im_11 = alloca i64 1
 <StgValue><ssdm name="R_im_11"/></StgValue>
 </operation>
 
-<operation id="85" st_id="1" stage="1" lat="1">
+<operation id="83" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1179,7 +1167,7 @@ entry:72 %R_im_12 = alloca i64 1
 <StgValue><ssdm name="R_im_12"/></StgValue>
 </operation>
 
-<operation id="86" st_id="1" stage="1" lat="1">
+<operation id="84" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1194,7 +1182,7 @@ entry:73 %R_im_13 = alloca i64 1
 <StgValue><ssdm name="R_im_13"/></StgValue>
 </operation>
 
-<operation id="87" st_id="1" stage="1" lat="1">
+<operation id="85" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1209,7 +1197,7 @@ entry:74 %R_im_14 = alloca i64 1
 <StgValue><ssdm name="R_im_14"/></StgValue>
 </operation>
 
-<operation id="88" st_id="1" stage="1" lat="1">
+<operation id="86" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1224,7 +1212,7 @@ entry:75 %R_im_15 = alloca i64 1
 <StgValue><ssdm name="R_im_15"/></StgValue>
 </operation>
 
-<operation id="89" st_id="1" stage="1" lat="1">
+<operation id="87" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1233,13 +1221,13 @@ entry:75 %R_im_15 = alloca i64 1
 
 <Node id="81" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:76 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+entry:76 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
 </operation>
 
-<operation id="90" st_id="1" stage="1" lat="1">
+<operation id="88" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1248,13 +1236,13 @@ entry:76 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %m
 
 <Node id="82" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:77 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorXStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+entry:77 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorXStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
 </operation>
 
-<operation id="91" st_id="1" stage="1" lat="1">
+<operation id="89" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1269,7 +1257,7 @@ entry:78 %store_ln50 = store i32 0, i32 %R_re
 <StgValue><ssdm name="store_ln50"/></StgValue>
 </operation>
 
-<operation id="92" st_id="1" stage="1" lat="1">
+<operation id="90" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1284,7 +1272,7 @@ entry:79 %store_ln50 = store i32 0, i32 %R_im
 <StgValue><ssdm name="store_ln50"/></StgValue>
 </operation>
 
-<operation id="93" st_id="1" stage="1" lat="1">
+<operation id="91" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1299,7 +1287,7 @@ entry:80 %store_ln0 = store i32 0, i32 %R_re_2
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="94" st_id="1" stage="1" lat="1">
+<operation id="92" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1314,7 +1302,7 @@ entry:81 %store_ln0 = store i32 0, i32 %R_im_2
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="95" st_id="1" stage="1" lat="1">
+<operation id="93" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1329,7 +1317,7 @@ entry:82 %store_ln0 = store i32 0, i32 %R_re_1
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="96" st_id="1" stage="1" lat="1">
+<operation id="94" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1344,7 +1332,7 @@ entry:83 %store_ln0 = store i32 0, i32 %R_im_1
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="97" st_id="1" stage="1" lat="1">
+<operation id="95" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1359,7 +1347,7 @@ entry:84 %store_ln0 = store i32 0, i32 %R_re_3
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="98" st_id="1" stage="1" lat="1">
+<operation id="96" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1374,7 +1362,7 @@ entry:85 %store_ln0 = store i32 0, i32 %R_im_3
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="99" st_id="1" stage="1" lat="1">
+<operation id="97" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1389,7 +1377,7 @@ entry:86 %store_ln0 = store i32 0, i32 %R_re_10
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="100" st_id="1" stage="1" lat="1">
+<operation id="98" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1404,7 +1392,7 @@ entry:87 %store_ln0 = store i32 0, i32 %R_im_10
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="101" st_id="1" stage="1" lat="1">
+<operation id="99" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1419,7 +1407,7 @@ entry:88 %store_ln0 = store i32 0, i32 %R_re_9
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="102" st_id="1" stage="1" lat="1">
+<operation id="100" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1434,7 +1422,7 @@ entry:89 %store_ln0 = store i32 0, i32 %R_im_9
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="103" st_id="1" stage="1" lat="1">
+<operation id="101" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1449,7 +1437,7 @@ entry:90 %store_ln0 = store i32 0, i32 %R_re_8
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="104" st_id="1" stage="1" lat="1">
+<operation id="102" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1464,7 +1452,7 @@ entry:91 %store_ln0 = store i32 0, i32 %R_im_8
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="105" st_id="1" stage="1" lat="1">
+<operation id="103" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1479,7 +1467,7 @@ entry:92 %store_ln0 = store i32 0, i32 %R_re_11
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="106" st_id="1" stage="1" lat="1">
+<operation id="104" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1494,7 +1482,7 @@ entry:93 %store_ln0 = store i32 0, i32 %R_im_11
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="107" st_id="1" stage="1" lat="1">
+<operation id="105" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1509,7 +1497,7 @@ entry:94 %store_ln0 = store i32 0, i32 %R_re_6
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="108" st_id="1" stage="1" lat="1">
+<operation id="106" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1524,7 +1512,7 @@ entry:95 %store_ln0 = store i32 0, i32 %R_im_6
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="109" st_id="1" stage="1" lat="1">
+<operation id="107" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1539,7 +1527,7 @@ entry:96 %store_ln0 = store i32 0, i32 %R_re_5
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="110" st_id="1" stage="1" lat="1">
+<operation id="108" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1554,7 +1542,7 @@ entry:97 %store_ln0 = store i32 0, i32 %R_im_5
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="111" st_id="1" stage="1" lat="1">
+<operation id="109" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1569,7 +1557,7 @@ entry:98 %store_ln0 = store i32 0, i32 %R_re_4
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="112" st_id="1" stage="1" lat="1">
+<operation id="110" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1584,7 +1572,7 @@ entry:99 %store_ln0 = store i32 0, i32 %R_im_4
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="113" st_id="1" stage="1" lat="1">
+<operation id="111" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1599,7 +1587,7 @@ entry:100 %store_ln0 = store i32 0, i32 %R_re_7
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="114" st_id="1" stage="1" lat="1">
+<operation id="112" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1614,7 +1602,7 @@ entry:101 %store_ln0 = store i32 0, i32 %R_im_7
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="115" st_id="1" stage="1" lat="1">
+<operation id="113" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1629,7 +1617,7 @@ entry:102 %store_ln0 = store i32 0, i32 %R_re_14
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="116" st_id="1" stage="1" lat="1">
+<operation id="114" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1644,7 +1632,7 @@ entry:103 %store_ln0 = store i32 0, i32 %R_im_14
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="117" st_id="1" stage="1" lat="1">
+<operation id="115" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1659,7 +1647,7 @@ entry:104 %store_ln0 = store i32 0, i32 %R_re_13
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="118" st_id="1" stage="1" lat="1">
+<operation id="116" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1674,7 +1662,7 @@ entry:105 %store_ln0 = store i32 0, i32 %R_im_13
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="119" st_id="1" stage="1" lat="1">
+<operation id="117" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1689,7 +1677,7 @@ entry:106 %store_ln0 = store i32 0, i32 %R_re_12
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="120" st_id="1" stage="1" lat="1">
+<operation id="118" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1704,7 +1692,7 @@ entry:107 %store_ln0 = store i32 0, i32 %R_im_12
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="121" st_id="1" stage="1" lat="1">
+<operation id="119" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1719,7 +1707,7 @@ entry:108 %store_ln0 = store i32 0, i32 %R_re_15
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="122" st_id="1" stage="1" lat="1">
+<operation id="120" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1734,7 +1722,7 @@ entry:109 %store_ln0 = store i32 0, i32 %R_im_15
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="123" st_id="1" stage="1" lat="1">
+<operation id="121" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1749,7 +1737,7 @@ entry:110 %store_ln0 = store i32 0, i32 %mux_case_3215512_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="124" st_id="1" stage="1" lat="1">
+<operation id="122" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1764,7 +1752,7 @@ entry:111 %store_ln0 = store i32 0, i32 %mux_case_2214505_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="125" st_id="1" stage="1" lat="1">
+<operation id="123" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1779,7 +1767,7 @@ entry:112 %store_ln0 = store i32 0, i32 %mux_case_1213498_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="126" st_id="1" stage="1" lat="1">
+<operation id="124" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1794,7 +1782,7 @@ entry:113 %store_ln0 = store i32 0, i32 %mux_case_0212493_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="127" st_id="1" stage="1" lat="1">
+<operation id="125" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1809,7 +1797,7 @@ entry:114 %store_ln0 = store i32 0, i32 %mux_case_3211486_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="128" st_id="1" stage="1" lat="1">
+<operation id="126" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1824,7 +1812,7 @@ entry:115 %store_ln0 = store i32 0, i32 %mux_case_2210479_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="129" st_id="1" stage="1" lat="1">
+<operation id="127" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1839,7 +1827,7 @@ entry:116 %store_ln0 = store i32 0, i32 %mux_case_1209472_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="130" st_id="1" stage="1" lat="1">
+<operation id="128" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1854,7 +1842,7 @@ entry:117 %store_ln0 = store i32 0, i32 %mux_case_0208467_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="131" st_id="1" stage="1" lat="1">
+<operation id="129" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1869,7 +1857,7 @@ entry:118 %store_ln0 = store i32 0, i32 %mux_case_3183434_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="132" st_id="1" stage="1" lat="1">
+<operation id="130" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1884,7 +1872,7 @@ entry:119 %store_ln0 = store i32 0, i32 %mux_case_2182428_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="133" st_id="1" stage="1" lat="1">
+<operation id="131" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1899,7 +1887,7 @@ entry:120 %store_ln0 = store i32 0, i32 %mux_case_1181422_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="134" st_id="1" stage="1" lat="1">
+<operation id="132" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1914,7 +1902,7 @@ entry:121 %store_ln0 = store i32 0, i32 %mux_case_0180418_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="135" st_id="1" stage="1" lat="1">
+<operation id="133" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1929,7 +1917,7 @@ entry:122 %store_ln0 = store i32 0, i32 %mux_case_3179412_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="136" st_id="1" stage="1" lat="1">
+<operation id="134" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1944,7 +1932,7 @@ entry:123 %store_ln0 = store i32 0, i32 %mux_case_2178406_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="137" st_id="1" stage="1" lat="1">
+<operation id="135" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1959,7 +1947,7 @@ entry:124 %store_ln0 = store i32 0, i32 %mux_case_1177400_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="138" st_id="1" stage="1" lat="1">
+<operation id="136" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1974,7 +1962,7 @@ entry:125 %store_ln0 = store i32 0, i32 %mux_case_0176396_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="139" st_id="1" stage="1" lat="1">
+<operation id="137" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -1989,7 +1977,7 @@ entry:126 %store_ln0 = store i32 0, i32 %mux_case_3175392_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="140" st_id="1" stage="1" lat="1">
+<operation id="138" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2004,7 +1992,7 @@ entry:127 %store_ln0 = store i32 0, i32 %mux_case_2174386_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="141" st_id="1" stage="1" lat="1">
+<operation id="139" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2019,7 +2007,7 @@ entry:128 %store_ln0 = store i32 0, i32 %mux_case_1173380_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="142" st_id="1" stage="1" lat="1">
+<operation id="140" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2034,7 +2022,7 @@ entry:129 %store_ln0 = store i32 0, i32 %mux_case_0172376_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="143" st_id="1" stage="1" lat="1">
+<operation id="141" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2049,7 +2037,7 @@ entry:130 %store_ln0 = store i32 0, i32 %mux_case_3370_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="144" st_id="1" stage="1" lat="1">
+<operation id="142" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2064,7 +2052,7 @@ entry:131 %store_ln0 = store i32 0, i32 %mux_case_2364_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="145" st_id="1" stage="1" lat="1">
+<operation id="143" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2079,7 +2067,7 @@ entry:132 %store_ln0 = store i32 0, i32 %mux_case_1358_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="146" st_id="1" stage="1" lat="1">
+<operation id="144" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2094,7 +2082,7 @@ entry:133 %store_ln0 = store i32 0, i32 %mux_case_0354_i
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="147" st_id="1" stage="1" lat="1">
+<operation id="145" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2109,7 +2097,7 @@ entry:134 %store_ln18 = store i31 0, i31 %m
 <StgValue><ssdm name="store_ln18"/></StgValue>
 </operation>
 
-<operation id="148" st_id="1" stage="1" lat="1">
+<operation id="146" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2127,7 +2115,7 @@ entry:135 %br_ln18 = br void %read_data_vector.i
 
 <state id="2" st_id="2">
 
-<operation id="149" st_id="2" stage="1" lat="1">
+<operation id="147" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2142,7 +2130,7 @@ read_data_vector.i:0 %m_2 = load i31 %m
 <StgValue><ssdm name="m_2"/></StgValue>
 </operation>
 
-<operation id="150" st_id="2" stage="1" lat="1">
+<operation id="148" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2157,7 +2145,7 @@ read_data_vector.i:1 %zext_ln18 = zext i31 %m_2
 <StgValue><ssdm name="zext_ln18"/></StgValue>
 </operation>
 
-<operation id="151" st_id="2" stage="1" lat="1">
+<operation id="149" st_id="2" stage="1" lat="1">
 <core>Cmp</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2172,7 +2160,7 @@ read_data_vector.i:2 %icmp_ln18 = icmp_slt  i32 %zext_ln18, i32 %p_read_1
 <StgValue><ssdm name="icmp_ln18"/></StgValue>
 </operation>
 
-<operation id="152" st_id="2" stage="1" lat="1">
+<operation id="150" st_id="2" stage="1" lat="1">
 <core>Adder</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2187,7 +2175,7 @@ read_data_vector.i:3 %m_1 = add i31 %m_2, i31 1
 <StgValue><ssdm name="m_1"/></StgValue>
 </operation>
 
-<operation id="153" st_id="2" stage="1" lat="1">
+<operation id="151" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2202,7 +2190,7 @@ read_data_vector.i:4 %br_ln18 = br i1 %icmp_ln18, void %output_row.loopexit.i, v
 <StgValue><ssdm name="br_ln18"/></StgValue>
 </operation>
 
-<operation id="154" st_id="2" stage="1" lat="1">
+<operation id="152" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2218,7 +2206,7 @@ read_data_vector.split.i:0 %mux_case_0354_i_load = load i32 %mux_case_0354_i
 <StgValue><ssdm name="mux_case_0354_i_load"/></StgValue>
 </operation>
 
-<operation id="155" st_id="2" stage="1" lat="1">
+<operation id="153" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2234,7 +2222,7 @@ read_data_vector.split.i:1 %mux_case_1358_i_load = load i32 %mux_case_1358_i
 <StgValue><ssdm name="mux_case_1358_i_load"/></StgValue>
 </operation>
 
-<operation id="156" st_id="2" stage="1" lat="1">
+<operation id="154" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2250,7 +2238,7 @@ read_data_vector.split.i:2 %mux_case_2364_i_load = load i32 %mux_case_2364_i
 <StgValue><ssdm name="mux_case_2364_i_load"/></StgValue>
 </operation>
 
-<operation id="157" st_id="2" stage="1" lat="1">
+<operation id="155" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2266,7 +2254,7 @@ read_data_vector.split.i:3 %mux_case_3370_i_load = load i32 %mux_case_3370_i
 <StgValue><ssdm name="mux_case_3370_i_load"/></StgValue>
 </operation>
 
-<operation id="158" st_id="2" stage="1" lat="1">
+<operation id="156" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2282,7 +2270,7 @@ read_data_vector.split.i:4 %mux_case_0172376_i_load = load i32 %mux_case_0172376
 <StgValue><ssdm name="mux_case_0172376_i_load"/></StgValue>
 </operation>
 
-<operation id="159" st_id="2" stage="1" lat="1">
+<operation id="157" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2298,7 +2286,7 @@ read_data_vector.split.i:5 %mux_case_1173380_i_load = load i32 %mux_case_1173380
 <StgValue><ssdm name="mux_case_1173380_i_load"/></StgValue>
 </operation>
 
-<operation id="160" st_id="2" stage="1" lat="1">
+<operation id="158" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2314,7 +2302,7 @@ read_data_vector.split.i:6 %mux_case_2174386_i_load = load i32 %mux_case_2174386
 <StgValue><ssdm name="mux_case_2174386_i_load"/></StgValue>
 </operation>
 
-<operation id="161" st_id="2" stage="1" lat="1">
+<operation id="159" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2330,7 +2318,7 @@ read_data_vector.split.i:7 %mux_case_3175392_i_load = load i32 %mux_case_3175392
 <StgValue><ssdm name="mux_case_3175392_i_load"/></StgValue>
 </operation>
 
-<operation id="162" st_id="2" stage="1" lat="1">
+<operation id="160" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2346,7 +2334,7 @@ read_data_vector.split.i:25 %empty = wait i32 @_ssdm_op_Wait
 <StgValue><ssdm name="empty"/></StgValue>
 </operation>
 
-<operation id="163" st_id="2" stage="2" lat="2">
+<operation id="161" st_id="2" stage="2" lat="2">
 <core></core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2362,7 +2350,7 @@ read_data_vector.split.i:26 %call_ln0 = call void @welford_covariance<4>_Pipelin
 <StgValue><ssdm name="call_ln0"/></StgValue>
 </operation>
 
-<operation id="164" st_id="2" stage="1" lat="1">
+<operation id="162" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2378,7 +2366,7 @@ read_data_vector.split.i:35 %m_1_cast_i = zext i31 %m_1
 <StgValue><ssdm name="m_1_cast_i"/></StgValue>
 </operation>
 
-<operation id="165" st_id="2" stage="4" lat="4">
+<operation id="163" st_id="2" stage="2" lat="2">
 <core>Int2Float</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2394,7 +2382,7 @@ read_data_vector.split.i:36 %conv_i = sitofp i32 %m_1_cast_i
 <StgValue><ssdm name="conv_i"/></StgValue>
 </operation>
 
-<operation id="166" st_id="2" stage="1" lat="1">
+<operation id="164" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2410,7 +2398,7 @@ read_data_vector.split.i:64 %store_ln18 = store i31 %m_1, i31 %m
 <StgValue><ssdm name="store_ln18"/></StgValue>
 </operation>
 
-<operation id="167" st_id="2" stage="4" lat="4">
+<operation id="165" st_id="2" stage="2" lat="2">
 <core>Int2Float</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2426,7 +2414,7 @@ output_row.loopexit.i:0 %conv1_i = sitofp i32 %p_read_1
 <StgValue><ssdm name="conv1_i"/></StgValue>
 </operation>
 
-<operation id="168" st_id="2" stage="1" lat="1">
+<operation id="166" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2436,16 +2424,16 @@ output_row.loopexit.i:0 %conv1_i = sitofp i32 %p_read_1
 
 <Node id="248" bw="32" op_0_bw="32">
 <![CDATA[
-output_row.loopexit.i:33 %empty_103 = wait i32 @_ssdm_op_Wait
+output_row.loopexit.i:33 %empty_100 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_103"/></StgValue>
+<StgValue><ssdm name="empty_100"/></StgValue>
 </operation>
 </state>
 
 <state id="3" st_id="3">
 
-<operation id="169" st_id="3" stage="1" lat="2">
+<operation id="167" st_id="3" stage="1" lat="2">
 <core></core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2460,7 +2448,7 @@ read_data_vector.split.i:26 %call_ln0 = call void @welford_covariance<4>_Pipelin
 <StgValue><ssdm name="call_ln0"/></StgValue>
 </operation>
 
-<operation id="170" st_id="3" stage="3" lat="4">
+<operation id="168" st_id="3" stage="1" lat="2">
 <core>Int2Float</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2478,25 +2466,7 @@ read_data_vector.split.i:36 %conv_i = sitofp i32 %m_1_cast_i
 
 <state id="4" st_id="4">
 
-<operation id="171" st_id="4" stage="2" lat="4">
-<core>Int2Float</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="184" bw="32" op_0_bw="32">
-<![CDATA[
-read_data_vector.split.i:36 %conv_i = sitofp i32 %m_1_cast_i
-
-]]></Node>
-<StgValue><ssdm name="conv_i"/></StgValue>
-</operation>
-</state>
-
-<state id="5" st_id="5">
-
-<operation id="172" st_id="5" stage="1" lat="1">
+<operation id="169" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2511,7 +2481,7 @@ read_data_vector.split.i:8 %mux_case_0176396_i_load = load i32 %mux_case_0176396
 <StgValue><ssdm name="mux_case_0176396_i_load"/></StgValue>
 </operation>
 
-<operation id="173" st_id="5" stage="1" lat="1">
+<operation id="170" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2526,7 +2496,7 @@ read_data_vector.split.i:9 %mux_case_1177400_i_load = load i32 %mux_case_1177400
 <StgValue><ssdm name="mux_case_1177400_i_load"/></StgValue>
 </operation>
 
-<operation id="174" st_id="5" stage="1" lat="1">
+<operation id="171" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2541,7 +2511,7 @@ read_data_vector.split.i:10 %mux_case_2178406_i_load = load i32 %mux_case_217840
 <StgValue><ssdm name="mux_case_2178406_i_load"/></StgValue>
 </operation>
 
-<operation id="175" st_id="5" stage="1" lat="1">
+<operation id="172" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2556,7 +2526,7 @@ read_data_vector.split.i:11 %mux_case_3179412_i_load = load i32 %mux_case_317941
 <StgValue><ssdm name="mux_case_3179412_i_load"/></StgValue>
 </operation>
 
-<operation id="176" st_id="5" stage="1" lat="1">
+<operation id="173" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2571,7 +2541,7 @@ read_data_vector.split.i:12 %mux_case_0180418_i_load = load i32 %mux_case_018041
 <StgValue><ssdm name="mux_case_0180418_i_load"/></StgValue>
 </operation>
 
-<operation id="177" st_id="5" stage="1" lat="1">
+<operation id="174" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2586,7 +2556,7 @@ read_data_vector.split.i:13 %mux_case_1181422_i_load = load i32 %mux_case_118142
 <StgValue><ssdm name="mux_case_1181422_i_load"/></StgValue>
 </operation>
 
-<operation id="178" st_id="5" stage="1" lat="1">
+<operation id="175" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2601,7 +2571,7 @@ read_data_vector.split.i:14 %mux_case_2182428_i_load = load i32 %mux_case_218242
 <StgValue><ssdm name="mux_case_2182428_i_load"/></StgValue>
 </operation>
 
-<operation id="179" st_id="5" stage="1" lat="1">
+<operation id="176" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2616,7 +2586,7 @@ read_data_vector.split.i:15 %mux_case_3183434_i_load = load i32 %mux_case_318343
 <StgValue><ssdm name="mux_case_3183434_i_load"/></StgValue>
 </operation>
 
-<operation id="180" st_id="5" stage="1" lat="1">
+<operation id="177" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2631,7 +2601,7 @@ read_data_vector.split.i:16 %mux_case_0208467_i_load = load i32 %mux_case_020846
 <StgValue><ssdm name="mux_case_0208467_i_load"/></StgValue>
 </operation>
 
-<operation id="181" st_id="5" stage="1" lat="1">
+<operation id="178" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2646,7 +2616,7 @@ read_data_vector.split.i:17 %mux_case_1209472_i_load = load i32 %mux_case_120947
 <StgValue><ssdm name="mux_case_1209472_i_load"/></StgValue>
 </operation>
 
-<operation id="182" st_id="5" stage="1" lat="1">
+<operation id="179" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2661,7 +2631,7 @@ read_data_vector.split.i:18 %mux_case_2210479_i_load = load i32 %mux_case_221047
 <StgValue><ssdm name="mux_case_2210479_i_load"/></StgValue>
 </operation>
 
-<operation id="183" st_id="5" stage="1" lat="1">
+<operation id="180" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2676,7 +2646,7 @@ read_data_vector.split.i:19 %mux_case_3211486_i_load = load i32 %mux_case_321148
 <StgValue><ssdm name="mux_case_3211486_i_load"/></StgValue>
 </operation>
 
-<operation id="184" st_id="5" stage="1" lat="1">
+<operation id="181" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2691,7 +2661,7 @@ read_data_vector.split.i:20 %mux_case_0212493_i_load = load i32 %mux_case_021249
 <StgValue><ssdm name="mux_case_0212493_i_load"/></StgValue>
 </operation>
 
-<operation id="185" st_id="5" stage="1" lat="1">
+<operation id="182" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2706,7 +2676,7 @@ read_data_vector.split.i:21 %mux_case_1213498_i_load = load i32 %mux_case_121349
 <StgValue><ssdm name="mux_case_1213498_i_load"/></StgValue>
 </operation>
 
-<operation id="186" st_id="5" stage="1" lat="1">
+<operation id="183" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2721,7 +2691,7 @@ read_data_vector.split.i:22 %mux_case_2214505_i_load = load i32 %mux_case_221450
 <StgValue><ssdm name="mux_case_2214505_i_load"/></StgValue>
 </operation>
 
-<operation id="187" st_id="5" stage="1" lat="1">
+<operation id="184" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2736,7 +2706,7 @@ read_data_vector.split.i:23 %mux_case_3215512_i_load = load i32 %mux_case_321551
 <StgValue><ssdm name="mux_case_3215512_i_load"/></StgValue>
 </operation>
 
-<operation id="188" st_id="5" stage="1" lat="1">
+<operation id="185" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2751,7 +2721,7 @@ read_data_vector.split.i:27 %mux_case_3175390_i_loc_load = load i32 %mux_case_31
 <StgValue><ssdm name="mux_case_3175390_i_loc_load"/></StgValue>
 </operation>
 
-<operation id="189" st_id="5" stage="1" lat="1">
+<operation id="186" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2766,7 +2736,7 @@ read_data_vector.split.i:28 %mux_case_2174384_i_loc_load = load i32 %mux_case_21
 <StgValue><ssdm name="mux_case_2174384_i_loc_load"/></StgValue>
 </operation>
 
-<operation id="190" st_id="5" stage="1" lat="1">
+<operation id="187" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2781,7 +2751,7 @@ read_data_vector.split.i:29 %mux_case_1173378_i_loc_load = load i32 %mux_case_11
 <StgValue><ssdm name="mux_case_1173378_i_loc_load"/></StgValue>
 </operation>
 
-<operation id="191" st_id="5" stage="1" lat="1">
+<operation id="188" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2796,7 +2766,7 @@ read_data_vector.split.i:30 %mux_case_0172374_i_loc_load = load i32 %mux_case_01
 <StgValue><ssdm name="mux_case_0172374_i_loc_load"/></StgValue>
 </operation>
 
-<operation id="192" st_id="5" stage="1" lat="1">
+<operation id="189" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2811,7 +2781,7 @@ read_data_vector.split.i:31 %mux_case_3368_i_loc_load = load i32 %mux_case_3368_
 <StgValue><ssdm name="mux_case_3368_i_loc_load"/></StgValue>
 </operation>
 
-<operation id="193" st_id="5" stage="1" lat="1">
+<operation id="190" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2826,7 +2796,7 @@ read_data_vector.split.i:32 %mux_case_2362_i_loc_load = load i32 %mux_case_2362_
 <StgValue><ssdm name="mux_case_2362_i_loc_load"/></StgValue>
 </operation>
 
-<operation id="194" st_id="5" stage="1" lat="1">
+<operation id="191" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2841,7 +2811,7 @@ read_data_vector.split.i:33 %mux_case_1356_i_loc_load = load i32 %mux_case_1356_
 <StgValue><ssdm name="mux_case_1356_i_loc_load"/></StgValue>
 </operation>
 
-<operation id="195" st_id="5" stage="1" lat="1">
+<operation id="192" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2856,22 +2826,7 @@ read_data_vector.split.i:34 %mux_case_0352_i_loc_load = load i32 %mux_case_0352_
 <StgValue><ssdm name="mux_case_0352_i_loc_load"/></StgValue>
 </operation>
 
-<operation id="196" st_id="5" stage="1" lat="4">
-<core>Int2Float</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="184" bw="32" op_0_bw="32">
-<![CDATA[
-read_data_vector.split.i:36 %conv_i = sitofp i32 %m_1_cast_i
-
-]]></Node>
-<StgValue><ssdm name="conv_i"/></StgValue>
-</operation>
-
-<operation id="197" st_id="5" stage="2" lat="2">
+<operation id="193" st_id="4" stage="2" lat="2">
 <core></core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2886,7 +2841,7 @@ read_data_vector.split.i:37 %call_ln0 = call void @welford_covariance<4>_Pipelin
 <StgValue><ssdm name="call_ln0"/></StgValue>
 </operation>
 
-<operation id="198" st_id="5" stage="1" lat="1">
+<operation id="194" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2901,7 +2856,7 @@ read_data_vector.split.i:56 %store_ln0 = store i32 %mux_case_3175390_i_loc_load,
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="199" st_id="5" stage="1" lat="1">
+<operation id="195" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2916,7 +2871,7 @@ read_data_vector.split.i:57 %store_ln0 = store i32 %mux_case_2174384_i_loc_load,
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="200" st_id="5" stage="1" lat="1">
+<operation id="196" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2931,7 +2886,7 @@ read_data_vector.split.i:58 %store_ln0 = store i32 %mux_case_1173378_i_loc_load,
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="201" st_id="5" stage="1" lat="1">
+<operation id="197" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2946,7 +2901,7 @@ read_data_vector.split.i:59 %store_ln0 = store i32 %mux_case_0172374_i_loc_load,
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="202" st_id="5" stage="1" lat="1">
+<operation id="198" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2961,7 +2916,7 @@ read_data_vector.split.i:60 %store_ln0 = store i32 %mux_case_3368_i_loc_load, i3
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="203" st_id="5" stage="1" lat="1">
+<operation id="199" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2976,7 +2931,7 @@ read_data_vector.split.i:61 %store_ln0 = store i32 %mux_case_2362_i_loc_load, i3
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="204" st_id="5" stage="1" lat="1">
+<operation id="200" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -2991,7 +2946,7 @@ read_data_vector.split.i:62 %store_ln0 = store i32 %mux_case_1356_i_loc_load, i3
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="205" st_id="5" stage="1" lat="1">
+<operation id="201" st_id="4" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3007,9 +2962,9 @@ read_data_vector.split.i:63 %store_ln0 = store i32 %mux_case_0352_i_loc_load, i3
 </operation>
 </state>
 
-<state id="6" st_id="6">
+<state id="5" st_id="5">
 
-<operation id="206" st_id="6" stage="1" lat="2">
+<operation id="202" st_id="5" stage="1" lat="2">
 <core></core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3025,9 +2980,9 @@ read_data_vector.split.i:37 %call_ln0 = call void @welford_covariance<4>_Pipelin
 </operation>
 </state>
 
-<state id="7" st_id="7">
+<state id="6" st_id="6">
 
-<operation id="207" st_id="7" stage="1" lat="1">
+<operation id="203" st_id="6" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3042,7 +2997,7 @@ read_data_vector.split.i:38 %mux_case_3215510_i_loc_load = load i32 %mux_case_32
 <StgValue><ssdm name="mux_case_3215510_i_loc_load"/></StgValue>
 </operation>
 
-<operation id="208" st_id="7" stage="1" lat="1">
+<operation id="204" st_id="6" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3057,7 +3012,7 @@ read_data_vector.split.i:39 %mux_case_2214503_i_loc_load = load i32 %mux_case_22
 <StgValue><ssdm name="mux_case_2214503_i_loc_load"/></StgValue>
 </operation>
 
-<operation id="209" st_id="7" stage="1" lat="1">
+<operation id="205" st_id="6" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3072,7 +3027,7 @@ read_data_vector.split.i:40 %mux_case_1213496_i_loc_load = load i32 %mux_case_12
 <StgValue><ssdm name="mux_case_1213496_i_loc_load"/></StgValue>
 </operation>
 
-<operation id="210" st_id="7" stage="1" lat="1">
+<operation id="206" st_id="6" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3087,7 +3042,7 @@ read_data_vector.split.i:41 %mux_case_0212491_i_loc_load = load i32 %mux_case_02
 <StgValue><ssdm name="mux_case_0212491_i_loc_load"/></StgValue>
 </operation>
 
-<operation id="211" st_id="7" stage="1" lat="1">
+<operation id="207" st_id="6" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3102,7 +3057,7 @@ read_data_vector.split.i:42 %mux_case_3211484_i_loc_load = load i32 %mux_case_32
 <StgValue><ssdm name="mux_case_3211484_i_loc_load"/></StgValue>
 </operation>
 
-<operation id="212" st_id="7" stage="1" lat="1">
+<operation id="208" st_id="6" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3117,7 +3072,7 @@ read_data_vector.split.i:43 %mux_case_2210477_i_loc_load = load i32 %mux_case_22
 <StgValue><ssdm name="mux_case_2210477_i_loc_load"/></StgValue>
 </operation>
 
-<operation id="213" st_id="7" stage="1" lat="1">
+<operation id="209" st_id="6" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3132,7 +3087,7 @@ read_data_vector.split.i:44 %mux_case_1209470_i_loc_load = load i32 %mux_case_12
 <StgValue><ssdm name="mux_case_1209470_i_loc_load"/></StgValue>
 </operation>
 
-<operation id="214" st_id="7" stage="1" lat="1">
+<operation id="210" st_id="6" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3147,7 +3102,7 @@ read_data_vector.split.i:45 %mux_case_0208465_i_loc_load = load i32 %mux_case_02
 <StgValue><ssdm name="mux_case_0208465_i_loc_load"/></StgValue>
 </operation>
 
-<operation id="215" st_id="7" stage="2" lat="2">
+<operation id="211" st_id="6" stage="2" lat="2">
 <core></core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3162,7 +3117,7 @@ read_data_vector.split.i:46 %call_ln0 = call void @welford_covariance<4>_Pipelin
 <StgValue><ssdm name="call_ln0"/></StgValue>
 </operation>
 
-<operation id="216" st_id="7" stage="2" lat="2">
+<operation id="212" st_id="6" stage="2" lat="2">
 <core></core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3177,7 +3132,7 @@ read_data_vector.split.i:47 %call_ln0 = call void @welford_covariance<4>_Pipelin
 <StgValue><ssdm name="call_ln0"/></StgValue>
 </operation>
 
-<operation id="217" st_id="7" stage="1" lat="1">
+<operation id="213" st_id="6" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3192,7 +3147,7 @@ read_data_vector.split.i:48 %store_ln0 = store i32 %mux_case_3215510_i_loc_load,
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="218" st_id="7" stage="1" lat="1">
+<operation id="214" st_id="6" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3207,7 +3162,7 @@ read_data_vector.split.i:49 %store_ln0 = store i32 %mux_case_2214503_i_loc_load,
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="219" st_id="7" stage="1" lat="1">
+<operation id="215" st_id="6" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3222,7 +3177,7 @@ read_data_vector.split.i:50 %store_ln0 = store i32 %mux_case_1213496_i_loc_load,
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="220" st_id="7" stage="1" lat="1">
+<operation id="216" st_id="6" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3237,7 +3192,7 @@ read_data_vector.split.i:51 %store_ln0 = store i32 %mux_case_0212491_i_loc_load,
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="221" st_id="7" stage="1" lat="1">
+<operation id="217" st_id="6" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3252,7 +3207,7 @@ read_data_vector.split.i:52 %store_ln0 = store i32 %mux_case_3211484_i_loc_load,
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="222" st_id="7" stage="1" lat="1">
+<operation id="218" st_id="6" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3267,7 +3222,7 @@ read_data_vector.split.i:53 %store_ln0 = store i32 %mux_case_2210477_i_loc_load,
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="223" st_id="7" stage="1" lat="1">
+<operation id="219" st_id="6" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3282,7 +3237,7 @@ read_data_vector.split.i:54 %store_ln0 = store i32 %mux_case_1209470_i_loc_load,
 <StgValue><ssdm name="store_ln0"/></StgValue>
 </operation>
 
-<operation id="224" st_id="7" stage="1" lat="1">
+<operation id="220" st_id="6" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3298,9 +3253,9 @@ read_data_vector.split.i:55 %store_ln0 = store i32 %mux_case_0208465_i_loc_load,
 </operation>
 </state>
 
-<state id="8" st_id="8">
+<state id="7" st_id="7">
 
-<operation id="225" st_id="8" stage="1" lat="1">
+<operation id="221" st_id="7" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3309,13 +3264,13 @@ read_data_vector.split.i:55 %store_ln0 = store i32 %mux_case_0208465_i_loc_load,
 
 <Node id="172" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-read_data_vector.split.i:24 %specloopname_ln18 = specloopname void @_ssdm_op_SpecLoopName, void @empty_2
+read_data_vector.split.i:24 %specloopname_ln18 = specloopname void @_ssdm_op_SpecLoopName, void @empty_32
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln18"/></StgValue>
 </operation>
 
-<operation id="226" st_id="8" stage="1" lat="2">
+<operation id="222" st_id="7" stage="1" lat="2">
 <core></core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3330,7 +3285,7 @@ read_data_vector.split.i:46 %call_ln0 = call void @welford_covariance<4>_Pipelin
 <StgValue><ssdm name="call_ln0"/></StgValue>
 </operation>
 
-<operation id="227" st_id="8" stage="1" lat="2">
+<operation id="223" st_id="7" stage="1" lat="2">
 <core></core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3345,7 +3300,7 @@ read_data_vector.split.i:47 %call_ln0 = call void @welford_covariance<4>_Pipelin
 <StgValue><ssdm name="call_ln0"/></StgValue>
 </operation>
 
-<operation id="228" st_id="8" stage="1" lat="1">
+<operation id="224" st_id="7" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3361,60 +3316,27 @@ read_data_vector.split.i:65 %br_ln18 = br void %read_data_vector.i
 </operation>
 </state>
 
+<state id="8" st_id="8">
+
+<operation id="225" st_id="8" stage="1" lat="2">
+<core>Int2Float</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="215" bw="32" op_0_bw="32">
+<![CDATA[
+output_row.loopexit.i:0 %conv1_i = sitofp i32 %p_read_1
+
+]]></Node>
+<StgValue><ssdm name="conv1_i"/></StgValue>
+</operation>
+</state>
+
 <state id="9" st_id="9">
 
-<operation id="229" st_id="9" stage="3" lat="4">
-<core>Int2Float</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="215" bw="32" op_0_bw="32">
-<![CDATA[
-output_row.loopexit.i:0 %conv1_i = sitofp i32 %p_read_1
-
-]]></Node>
-<StgValue><ssdm name="conv1_i"/></StgValue>
-</operation>
-</state>
-
-<state id="10" st_id="10">
-
-<operation id="230" st_id="10" stage="2" lat="4">
-<core>Int2Float</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="215" bw="32" op_0_bw="32">
-<![CDATA[
-output_row.loopexit.i:0 %conv1_i = sitofp i32 %p_read_1
-
-]]></Node>
-<StgValue><ssdm name="conv1_i"/></StgValue>
-</operation>
-</state>
-
-<state id="11" st_id="11">
-
-<operation id="231" st_id="11" stage="1" lat="4">
-<core>Int2Float</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="215" bw="32" op_0_bw="32">
-<![CDATA[
-output_row.loopexit.i:0 %conv1_i = sitofp i32 %p_read_1
-
-]]></Node>
-<StgValue><ssdm name="conv1_i"/></StgValue>
-</operation>
-
-<operation id="232" st_id="11" stage="1" lat="1">
+<operation id="226" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3429,7 +3351,7 @@ output_row.loopexit.i:1 %R_re_load = load i32 %R_re
 <StgValue><ssdm name="R_re_load"/></StgValue>
 </operation>
 
-<operation id="233" st_id="11" stage="1" lat="1">
+<operation id="227" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3444,7 +3366,7 @@ output_row.loopexit.i:2 %R_re_1_load = load i32 %R_re_1
 <StgValue><ssdm name="R_re_1_load"/></StgValue>
 </operation>
 
-<operation id="234" st_id="11" stage="1" lat="1">
+<operation id="228" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3459,7 +3381,7 @@ output_row.loopexit.i:3 %R_re_2_load = load i32 %R_re_2
 <StgValue><ssdm name="R_re_2_load"/></StgValue>
 </operation>
 
-<operation id="235" st_id="11" stage="1" lat="1">
+<operation id="229" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3474,7 +3396,7 @@ output_row.loopexit.i:4 %R_re_3_load = load i32 %R_re_3
 <StgValue><ssdm name="R_re_3_load"/></StgValue>
 </operation>
 
-<operation id="236" st_id="11" stage="1" lat="1">
+<operation id="230" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3489,7 +3411,7 @@ output_row.loopexit.i:5 %R_re_4_load = load i32 %R_re_4
 <StgValue><ssdm name="R_re_4_load"/></StgValue>
 </operation>
 
-<operation id="237" st_id="11" stage="1" lat="1">
+<operation id="231" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3504,7 +3426,7 @@ output_row.loopexit.i:6 %R_re_5_load = load i32 %R_re_5
 <StgValue><ssdm name="R_re_5_load"/></StgValue>
 </operation>
 
-<operation id="238" st_id="11" stage="1" lat="1">
+<operation id="232" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3519,7 +3441,7 @@ output_row.loopexit.i:7 %R_re_6_load = load i32 %R_re_6
 <StgValue><ssdm name="R_re_6_load"/></StgValue>
 </operation>
 
-<operation id="239" st_id="11" stage="1" lat="1">
+<operation id="233" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3534,7 +3456,7 @@ output_row.loopexit.i:8 %R_re_7_load = load i32 %R_re_7
 <StgValue><ssdm name="R_re_7_load"/></StgValue>
 </operation>
 
-<operation id="240" st_id="11" stage="1" lat="1">
+<operation id="234" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3549,7 +3471,7 @@ output_row.loopexit.i:9 %R_re_8_load = load i32 %R_re_8
 <StgValue><ssdm name="R_re_8_load"/></StgValue>
 </operation>
 
-<operation id="241" st_id="11" stage="1" lat="1">
+<operation id="235" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3564,7 +3486,7 @@ output_row.loopexit.i:10 %R_re_9_load = load i32 %R_re_9
 <StgValue><ssdm name="R_re_9_load"/></StgValue>
 </operation>
 
-<operation id="242" st_id="11" stage="1" lat="1">
+<operation id="236" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3579,7 +3501,7 @@ output_row.loopexit.i:11 %R_re_10_load = load i32 %R_re_10
 <StgValue><ssdm name="R_re_10_load"/></StgValue>
 </operation>
 
-<operation id="243" st_id="11" stage="1" lat="1">
+<operation id="237" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3594,7 +3516,7 @@ output_row.loopexit.i:12 %R_re_11_load = load i32 %R_re_11
 <StgValue><ssdm name="R_re_11_load"/></StgValue>
 </operation>
 
-<operation id="244" st_id="11" stage="1" lat="1">
+<operation id="238" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3609,7 +3531,7 @@ output_row.loopexit.i:13 %R_re_12_load = load i32 %R_re_12
 <StgValue><ssdm name="R_re_12_load"/></StgValue>
 </operation>
 
-<operation id="245" st_id="11" stage="1" lat="1">
+<operation id="239" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3624,7 +3546,7 @@ output_row.loopexit.i:14 %R_re_13_load = load i32 %R_re_13
 <StgValue><ssdm name="R_re_13_load"/></StgValue>
 </operation>
 
-<operation id="246" st_id="11" stage="1" lat="1">
+<operation id="240" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3639,7 +3561,7 @@ output_row.loopexit.i:15 %R_re_14_load = load i32 %R_re_14
 <StgValue><ssdm name="R_re_14_load"/></StgValue>
 </operation>
 
-<operation id="247" st_id="11" stage="1" lat="1">
+<operation id="241" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3654,7 +3576,7 @@ output_row.loopexit.i:16 %R_re_15_load = load i32 %R_re_15
 <StgValue><ssdm name="R_re_15_load"/></StgValue>
 </operation>
 
-<operation id="248" st_id="11" stage="1" lat="1">
+<operation id="242" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3669,7 +3591,7 @@ output_row.loopexit.i:17 %R_im_load = load i32 %R_im
 <StgValue><ssdm name="R_im_load"/></StgValue>
 </operation>
 
-<operation id="249" st_id="11" stage="1" lat="1">
+<operation id="243" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3684,7 +3606,7 @@ output_row.loopexit.i:18 %R_im_1_load = load i32 %R_im_1
 <StgValue><ssdm name="R_im_1_load"/></StgValue>
 </operation>
 
-<operation id="250" st_id="11" stage="1" lat="1">
+<operation id="244" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3699,7 +3621,7 @@ output_row.loopexit.i:19 %R_im_2_load = load i32 %R_im_2
 <StgValue><ssdm name="R_im_2_load"/></StgValue>
 </operation>
 
-<operation id="251" st_id="11" stage="1" lat="1">
+<operation id="245" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3714,7 +3636,7 @@ output_row.loopexit.i:20 %R_im_3_load = load i32 %R_im_3
 <StgValue><ssdm name="R_im_3_load"/></StgValue>
 </operation>
 
-<operation id="252" st_id="11" stage="1" lat="1">
+<operation id="246" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3729,7 +3651,7 @@ output_row.loopexit.i:21 %R_im_4_load = load i32 %R_im_4
 <StgValue><ssdm name="R_im_4_load"/></StgValue>
 </operation>
 
-<operation id="253" st_id="11" stage="1" lat="1">
+<operation id="247" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3744,7 +3666,7 @@ output_row.loopexit.i:22 %R_im_5_load = load i32 %R_im_5
 <StgValue><ssdm name="R_im_5_load"/></StgValue>
 </operation>
 
-<operation id="254" st_id="11" stage="1" lat="1">
+<operation id="248" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3759,7 +3681,7 @@ output_row.loopexit.i:23 %R_im_6_load = load i32 %R_im_6
 <StgValue><ssdm name="R_im_6_load"/></StgValue>
 </operation>
 
-<operation id="255" st_id="11" stage="1" lat="1">
+<operation id="249" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3774,7 +3696,7 @@ output_row.loopexit.i:24 %R_im_7_load = load i32 %R_im_7
 <StgValue><ssdm name="R_im_7_load"/></StgValue>
 </operation>
 
-<operation id="256" st_id="11" stage="1" lat="1">
+<operation id="250" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3789,7 +3711,7 @@ output_row.loopexit.i:25 %R_im_8_load = load i32 %R_im_8
 <StgValue><ssdm name="R_im_8_load"/></StgValue>
 </operation>
 
-<operation id="257" st_id="11" stage="1" lat="1">
+<operation id="251" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3804,7 +3726,7 @@ output_row.loopexit.i:26 %R_im_9_load = load i32 %R_im_9
 <StgValue><ssdm name="R_im_9_load"/></StgValue>
 </operation>
 
-<operation id="258" st_id="11" stage="1" lat="1">
+<operation id="252" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3819,7 +3741,7 @@ output_row.loopexit.i:27 %R_im_10_load = load i32 %R_im_10
 <StgValue><ssdm name="R_im_10_load"/></StgValue>
 </operation>
 
-<operation id="259" st_id="11" stage="1" lat="1">
+<operation id="253" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3834,7 +3756,7 @@ output_row.loopexit.i:28 %R_im_11_load = load i32 %R_im_11
 <StgValue><ssdm name="R_im_11_load"/></StgValue>
 </operation>
 
-<operation id="260" st_id="11" stage="1" lat="1">
+<operation id="254" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3849,7 +3771,7 @@ output_row.loopexit.i:29 %R_im_12_load = load i32 %R_im_12
 <StgValue><ssdm name="R_im_12_load"/></StgValue>
 </operation>
 
-<operation id="261" st_id="11" stage="1" lat="1">
+<operation id="255" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3864,7 +3786,7 @@ output_row.loopexit.i:30 %R_im_13_load = load i32 %R_im_13
 <StgValue><ssdm name="R_im_13_load"/></StgValue>
 </operation>
 
-<operation id="262" st_id="11" stage="1" lat="1">
+<operation id="256" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3879,7 +3801,7 @@ output_row.loopexit.i:31 %R_im_14_load = load i32 %R_im_14
 <StgValue><ssdm name="R_im_14_load"/></StgValue>
 </operation>
 
-<operation id="263" st_id="11" stage="1" lat="1">
+<operation id="257" st_id="9" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3894,7 +3816,7 @@ output_row.loopexit.i:32 %R_im_15_load = load i32 %R_im_15
 <StgValue><ssdm name="R_im_15_load"/></StgValue>
 </operation>
 
-<operation id="264" st_id="11" stage="2" lat="2">
+<operation id="258" st_id="9" stage="2" lat="2">
 <core></core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3910,9 +3832,9 @@ output_row.loopexit.i:34 %call_ln0 = call void @welford_covariance<4>_Pipeline_o
 </operation>
 </state>
 
-<state id="12" st_id="12">
+<state id="10" st_id="10">
 
-<operation id="265" st_id="12" stage="1" lat="2">
+<operation id="259" st_id="10" stage="1" lat="2">
 <core></core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -3927,7 +3849,7 @@ output_row.loopexit.i:34 %call_ln0 = call void @welford_covariance<4>_Pipeline_o
 <StgValue><ssdm name="call_ln0"/></StgValue>
 </operation>
 
-<operation id="266" st_id="12" stage="1" lat="1">
+<operation id="260" st_id="10" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">

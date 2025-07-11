@@ -53,7 +53,7 @@ output   ap_idle;
 output   ap_ready;
 output   start_out;
 output   start_write;
-input  [31:0] p_read;
+input  [1:0] p_read;
 input  [63:0] matrixCovarianceEigvecsStrm_dout;
 input  [4:0] matrixCovarianceEigvecsStrm_num_data_valid;
 input  [4:0] matrixCovarianceEigvecsStrm_fifo_cap;

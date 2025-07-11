@@ -65,19 +65,19 @@ wire    ap_loop_exit_ready;
 reg    ap_ready_int;
 reg    matrixPhiStrm_blk_n;
 wire    ap_block_pp0_stage0;
-reg   [1:0] i_6_reg_141;
+reg   [1:0] i_2_reg_141;
 reg    ap_block_pp0_stage0_11001;
 wire   [63:0] zext_ln18_fu_105_p1;
 reg   [1:0] i_fu_44;
 wire   [1:0] add_ln18_fu_94_p2;
 wire    ap_loop_init;
-reg   [1:0] ap_sig_allocacmp_i_6;
+reg   [1:0] ap_sig_allocacmp_i_2;
 reg    matrixPhiStrm_read_local;
 reg    Phasors_re_we0_local;
 wire   [31:0] empty_fu_124_p1;
 reg    Phasors_re_ce0_local;
 reg    Phasors_im_we0_local;
-wire   [31:0] empty_106_fu_129_p1;
+wire   [31:0] empty_103_fu_129_p1;
 reg    Phasors_im_ce0_local;
 wire   [31:0] trunc_ln20_fu_110_p1;
 wire   [31:0] trunc_ln20_1_fu_114_p4;
@@ -158,7 +158,7 @@ end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        i_6_reg_141 <= ap_sig_allocacmp_i_6;
+        i_2_reg_141 <= ap_sig_allocacmp_i_2;
     end
 end
 
@@ -236,9 +236,9 @@ end
 
 always @ (*) begin
     if (((ap_loop_init == 1'b1) & (1'b0 == ap_block_pp0_stage0) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        ap_sig_allocacmp_i_6 = 2'd0;
+        ap_sig_allocacmp_i_2 = 2'd0;
     end else begin
-        ap_sig_allocacmp_i_6 = i_fu_44;
+        ap_sig_allocacmp_i_2 = i_fu_44;
     end
 end
 
@@ -273,7 +273,7 @@ assign Phasors_im_address0 = zext_ln18_fu_105_p1;
 
 assign Phasors_im_ce0 = Phasors_im_ce0_local;
 
-assign Phasors_im_d0 = empty_106_fu_129_p1;
+assign Phasors_im_d0 = empty_103_fu_129_p1;
 
 assign Phasors_im_we0 = Phasors_im_we0_local;
 
@@ -285,7 +285,7 @@ assign Phasors_re_d0 = empty_fu_124_p1;
 
 assign Phasors_re_we0 = Phasors_re_we0_local;
 
-assign add_ln18_fu_94_p2 = (ap_sig_allocacmp_i_6 + 2'd1);
+assign add_ln18_fu_94_p2 = (ap_sig_allocacmp_i_2 + 2'd1);
 
 assign ap_CS_fsm_pp0_stage0 = ap_CS_fsm[32'd0];
 
@@ -313,11 +313,11 @@ assign ap_loop_exit_ready = ap_condition_exit_pp0_iter0_stage0;
 
 assign ap_ready = ap_ready_sig;
 
-assign empty_106_fu_129_p1 = trunc_ln20_1_fu_114_p4;
+assign empty_103_fu_129_p1 = trunc_ln20_1_fu_114_p4;
 
 assign empty_fu_124_p1 = trunc_ln20_fu_110_p1;
 
-assign icmp_ln18_fu_88_p2 = ((ap_sig_allocacmp_i_6 == 2'd3) ? 1'b1 : 1'b0);
+assign icmp_ln18_fu_88_p2 = ((ap_sig_allocacmp_i_2 == 2'd3) ? 1'b1 : 1'b0);
 
 assign matrixPhiStrm_read = matrixPhiStrm_read_local;
 
@@ -325,6 +325,6 @@ assign trunc_ln20_1_fu_114_p4 = {{matrixPhiStrm_dout[63:32]}};
 
 assign trunc_ln20_fu_110_p1 = matrixPhiStrm_dout[31:0];
 
-assign zext_ln18_fu_105_p1 = i_6_reg_141;
+assign zext_ln18_fu_105_p1 = i_2_reg_141;
 
 endmodule //top_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1

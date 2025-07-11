@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu48dr-ffvg1517-2-e</Part>
 <TopModelName>matrixMultiplyAddTree_2</TopModelName>
-<TargetClockPeriod>10.00</TargetClockPeriod>
-<ClockUncertainty>2.70</ClockUncertainty>
+<TargetClockPeriod>20.00</TargetClockPeriod>
+<ClockUncertainty>5.40</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -18,27 +18,27 @@
 <PipelineType>loop auto-rewind stp(delay=0 clock cycles(s))</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>7.114</EstimatedClockPeriod>
+<EstimatedClockPeriod>13.330</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>26</Best-caseLatency>
-<Average-caseLatency>26</Average-caseLatency>
-<Worst-caseLatency>26</Worst-caseLatency>
-<Best-caseRealTimeLatency>0.260 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>0.260 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>0.260 us</Worst-caseRealTimeLatency>
+<Best-caseLatency>18</Best-caseLatency>
+<Average-caseLatency>18</Average-caseLatency>
+<Worst-caseLatency>18</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.360 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.360 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.360 us</Worst-caseRealTimeLatency>
 <Interval-min>10</Interval-min>
 <Interval-max>10</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
 <a_row_loop_b_col_loop>
-<Slack>7.30</Slack>
+<Slack>14.60</Slack>
 <TripCount>9</TripCount>
-<Latency>24</Latency>
-<AbsoluteTimeLatency>240</AbsoluteTimeLatency>
+<Latency>16</Latency>
+<AbsoluteTimeLatency>320</AbsoluteTimeLatency>
 <PipelineII>1</PipelineII>
-<PipelineDepth>17</PipelineDepth>
+<PipelineDepth>9</PipelineDepth>
 <InstanceList>
 </InstanceList>
 </a_row_loop_b_col_loop>
@@ -61,8 +61,8 @@
 <AreaEstimates>
 <Resources>
 <DSP>56</DSP>
-<FF>5135</FF>
-<LUT>4031</LUT>
+<FF>4111</FF>
+<LUT>3767</LUT>
 <BRAM_18K>0</BRAM_18K>
 <URAM>0</URAM>
 </Resources>

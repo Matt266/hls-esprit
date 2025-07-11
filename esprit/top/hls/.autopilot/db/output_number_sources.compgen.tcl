@@ -10,7 +10,7 @@ if {${::AESL::PGuard_autoexp_gen}} {
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 1141 \
+    id 1098 \
     name numberSourceIn \
     type other \
     dir I \
@@ -18,14 +18,14 @@ eval "cg_default_interface_gen_dc { \
     sync_rst true \
     corename dc_numberSourceIn \
     op interface \
-    ports { numberSourceIn { I 32 vector } } \
+    ports { numberSourceIn { I 2 vector } } \
 } "
 }
 
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 1142 \
+    id 1099 \
     name numberSourcesOut \
     type other \
     dir O \
@@ -33,7 +33,7 @@ eval "cg_default_interface_gen_dc { \
     sync_rst true \
     corename dc_numberSourcesOut \
     op interface \
-    ports { numberSourcesOut { O 32 vector } } \
+    ports { numberSourcesOut { O 2 vector } } \
 } "
 }
 

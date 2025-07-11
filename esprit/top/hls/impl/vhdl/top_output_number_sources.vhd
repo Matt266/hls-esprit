@@ -17,8 +17,8 @@ port (
     ap_continue : IN STD_LOGIC;
     ap_idle : OUT STD_LOGIC;
     ap_ready : OUT STD_LOGIC;
-    numberSourceIn : IN STD_LOGIC_VECTOR (31 downto 0);
-    numberSourcesOut : OUT STD_LOGIC_VECTOR (31 downto 0) );
+    numberSourceIn : IN STD_LOGIC_VECTOR (1 downto 0);
+    numberSourcesOut : OUT STD_LOGIC_VECTOR (1 downto 0) );
 end;
 
 
@@ -29,6 +29,7 @@ architecture behav of top_output_number_sources is
     constant ap_const_lv32_0 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
     constant ap_const_boolean_1 : BOOLEAN := true;
     constant ap_const_boolean_0 : BOOLEAN := false;
+    constant ap_const_lv2_0 : STD_LOGIC_VECTOR (1 downto 0) := "00";
 
 attribute shreg_extract : string;
     signal ap_done_reg : STD_LOGIC := '0';
@@ -38,7 +39,7 @@ attribute shreg_extract : string;
     signal ap_CS_fsm_state1 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state1 : signal is "none";
     signal ap_block_state1 : BOOLEAN;
-    signal numberSourcesOut_preg : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
+    signal numberSourcesOut_preg : STD_LOGIC_VECTOR (1 downto 0) := "00";
     signal ap_NS_fsm : STD_LOGIC_VECTOR (0 downto 0);
     signal ap_ST_fsm_state1_blk : STD_LOGIC;
     signal ap_ce_reg : STD_LOGIC;
@@ -81,7 +82,7 @@ begin
     begin
         if (ap_clk'event and ap_clk =  '1') then
             if (ap_rst = '1') then
-                numberSourcesOut_preg <= ap_const_lv32_0;
+                numberSourcesOut_preg <= ap_const_lv2_0;
             else
                 if (((ap_const_boolean_0 = ap_block_state1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
                     numberSourcesOut_preg <= numberSourceIn;

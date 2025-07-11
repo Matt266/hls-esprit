@@ -1629,7 +1629,7 @@
 					<Obj>
 						<type>0</type>
 						<id>37</id>
-						<name>empty_234</name>
+						<name>empty_231</name>
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>295</lineNumber>
@@ -3734,8 +3734,8 @@
 			<mDepth>-1</mDepth>
 			<mMinTripCount>-1</mMinTripCount>
 			<mMaxTripCount>-1</mMaxTripCount>
-			<mMinLatency>44</mMinLatency>
-			<mMaxLatency>206</mMaxLatency>
+			<mMinLatency>39</mMinLatency>
+			<mMaxLatency>138</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
@@ -3757,8 +3757,8 @@
 			<mDepth>-1</mDepth>
 			<mMinTripCount>-1</mMinTripCount>
 			<mMaxTripCount>-1</mMaxTripCount>
-			<mMinLatency>16</mMinLatency>
-			<mMaxLatency>16</mMaxLatency>
+			<mMinLatency>11</mMinLatency>
+			<mMaxLatency>11</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
@@ -3783,7 +3783,7 @@
 			<mMinTripCount>3</mMinTripCount>
 			<mMaxTripCount>3</mMaxTripCount>
 			<mMinLatency>27</mMinLatency>
-			<mMaxLatency>189</mMaxLatency>
+			<mMaxLatency>126</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
@@ -3833,7 +3833,7 @@
 			<mMinTripCount>3</mMinTripCount>
 			<mMaxTripCount>3</mMaxTripCount>
 			<mMinLatency>6</mMinLatency>
-			<mMaxLatency>60</mMaxLatency>
+			<mMaxLatency>39</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
@@ -5096,7 +5096,7 @@
 			</second>
 		</item>
 		<item>
-			<first>empty_234_fu_207</first>
+			<first>empty_231_fu_207</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>

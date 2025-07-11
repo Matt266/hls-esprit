@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu48dr-ffvg1517-2-e</Part>
 <TopModelName>mdl_4_s</TopModelName>
-<TargetClockPeriod>10.00</TargetClockPeriod>
-<ClockUncertainty>2.70</ClockUncertainty>
+<TargetClockPeriod>20.00</TargetClockPeriod>
+<ClockUncertainty>5.40</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -18,23 +18,23 @@
 <PipelineType>no</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>7.232</EstimatedClockPeriod>
+<EstimatedClockPeriod>13.964</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>80</Best-caseLatency>
-<Average-caseLatency>80</Average-caseLatency>
-<Worst-caseLatency>80</Worst-caseLatency>
-<Best-caseRealTimeLatency>0.800 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>0.800 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>0.800 us</Worst-caseRealTimeLatency>
-<Interval-min>80</Interval-min>
-<Interval-max>80</Interval-max>
+<Best-caseLatency>43</Best-caseLatency>
+<Average-caseLatency>43</Average-caseLatency>
+<Worst-caseLatency>43</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.860 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.860 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.860 us</Worst-caseRealTimeLatency>
+<Interval-min>43</Interval-min>
+<Interval-max>43</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>./mdl.hpp:77~./mdl.hpp:93~./esprit.hpp:53</SourceLocation>
+<SourceLocation>./mdl.hpp:13~./mdl.hpp:50~./mdl.hpp:73~./mdl.hpp:78~./mdl.hpp:94~./esprit.hpp:53</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 
@@ -42,8 +42,8 @@
 <Resources>
 <BRAM_18K>21</BRAM_18K>
 <DSP>161</DSP>
-<FF>13567</FF>
-<LUT>21148</LUT>
+<FF>9904</FF>
+<LUT>19749</LUT>
 <URAM>0</URAM>
 </Resources>
 <AvailableResources>
@@ -141,7 +141,7 @@
 <IOProtocol>ap_ctrl_hs</IOProtocol>
 <IOConfig></IOConfig>
 <Dir>out</Dir>
-<Bits>32</Bits>
+<Bits>2</Bits>
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
@@ -152,7 +152,7 @@
 <IOProtocol>ap_ctrl_hs</IOProtocol>
 <IOConfig></IOConfig>
 <Dir>out</Dir>
-<Bits>32</Bits>
+<Bits>2</Bits>
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>

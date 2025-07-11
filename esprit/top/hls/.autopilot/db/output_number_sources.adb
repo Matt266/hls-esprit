@@ -37,7 +37,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName/>
             </Obj>
-            <bitwidth>32</bitwidth>
+            <bitwidth>2</bitwidth>
           </Value>
           <direction>0</direction>
           <if_type>0</if_type>
@@ -73,7 +73,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName/>
             </Obj>
-            <bitwidth>32</bitwidth>
+            <bitwidth>2</bitwidth>
           </Value>
           <direction>1</direction>
           <if_type>0</if_type>
@@ -134,7 +134,7 @@
               <coreId>80</coreId>
               <rtlModuleName/>
             </Obj>
-            <bitwidth>32</bitwidth>
+            <bitwidth>2</bitwidth>
           </Value>
           <oprand_edges>
             <count>2</count>
@@ -479,11 +479,11 @@
             </item>
             <item>
               <first>(1Bits)</first>
-              <second>32</second>
+              <second>2</second>
             </item>
             <item>
               <first>(2Count)</first>
-              <second>64</second>
+              <second>4</second>
             </item>
             <item>
               <first>FF</first>
@@ -544,7 +544,7 @@
             <item_version>0</item_version>
             <item>
               <first>(Bits)</first>
-              <second>32</second>
+              <second>2</second>
             </item>
             <item>
               <first>(Consts)</first>
@@ -552,7 +552,7 @@
             </item>
             <item>
               <first>FF</first>
-              <second>32</second>
+              <second>2</second>
             </item>
           </second>
         </item>

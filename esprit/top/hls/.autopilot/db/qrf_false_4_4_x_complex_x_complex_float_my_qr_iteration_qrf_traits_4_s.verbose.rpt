@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_s'
 ================================================================
-* Date:           Fri Jul 11 19:02:22 2025
+* Date:           Fri Jul 11 20:47:32 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -17,29 +17,29 @@
 ================================================================
 + Timing: 
     * Summary: 
-    +--------+----------+----------+------------+
-    |  Clock |  Target  | Estimated| Uncertainty|
-    +--------+----------+----------+------------+
-    |ap_clk  |  10.00 ns|  7.114 ns|     2.70 ns|
-    +--------+----------+----------+------------+
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  20.00 ns|  13.330 ns|     5.40 ns|
+    +--------+----------+-----------+------------+
 
 + Latency: 
     * Summary: 
-    +---------+---------+----------+----------+-----+-----+---------+
-    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
-    |   min   |   max   |    min   |    max   | min | max |   Type  |
-    +---------+---------+----------+----------+-----+-----+---------+
-    |      328|      663|  3.280 us|  6.630 us|  328|  663|       no|
-    +---------+---------+----------+----------+-----+-----+---------+
+    +---------+---------+----------+-----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute)  |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max    | min | max |   Type  |
+    +---------+---------+----------+-----------+-----+-----+---------+
+    |      248|      503|  4.960 us|  10.060 us|  248|  503|       no|
+    +---------+---------+----------+-----------+-----+-----+---------+
 
     + Detail: 
         * Instance: 
-        +------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+---------+----------+----------+-----+-----+---------+
-        |                                                                                    |                                                                          |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
-        |                                      Instance                                      |                                  Module                                  |   min   |   max   |    min   |    max   | min | max |   Type  |
-        +------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+---------+----------+----------+-----+-----+---------+
-        |grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26  |qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s  |      327|      662|  3.270 us|  6.620 us|  327|  662|       no|
-        +------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+---------+----------+----------+-----+-----+---------+
+        +------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+---------+----------+-----------+-----+-----+---------+
+        |                                                                                    |                                                                          |  Latency (cycles) |  Latency (absolute)  |  Interval | Pipeline|
+        |                                      Instance                                      |                                  Module                                  |   min   |   max   |    min   |    max    | min | max |   Type  |
+        +------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+---------+----------+-----------+-----+-----+---------+
+        |grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26  |qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s  |      247|      502|  4.940 us|  10.040 us|  247|  502|       no|
+        +------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+---------+----------+-----------+-----+-----+---------+
 
         * Loop: 
         N/A
@@ -56,16 +56,16 @@
 |DSP              |        -|     -|       -|       -|    -|
 |Expression       |        -|     -|       0|       2|    -|
 |FIFO             |        -|     -|       -|       -|    -|
-|Instance         |        0|    36|   19840|    7600|    0|
+|Instance         |        0|    36|   14386|    7256|    0|
 |Memory           |        -|     -|       -|       -|    -|
 |Multiplexer      |        -|     -|       0|      59|    -|
 |Register         |        -|     -|       5|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|    36|   19845|    7661|    0|
+|Total            |        0|    36|   14391|    7317|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
-|Utilization (%)  |        0|    ~0|       2|       1|    0|
+|Utilization (%)  |        0|    ~0|       1|       1|    0|
 +-----------------+---------+------+--------+--------+-----+
 
 + Detail: 
@@ -73,9 +73,9 @@
     +------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+----+-------+------+-----+
     |                                      Instance                                      |                                  Module                                  | BRAM_18K| DSP|   FF  |  LUT | URAM|
     +------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+----+-------+------+-----+
-    |grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26  |qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s  |        0|  36|  19840|  7600|    0|
+    |grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26  |qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s  |        0|  36|  14386|  7256|    0|
     +------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+----+-------+------+-----+
-    |Total                                                                               |                                                                          |        0|  36|  19840|  7600|    0|
+    |Total                                                                               |                                                                          |        0|  36|  14386|  7256|    0|
     +------------------------------------------------------------------------------------+--------------------------------------------------------------------------+---------+----+-------+------+-----+
 
     * DSP: 
@@ -196,9 +196,9 @@ State 1 <SV = 0> <Delay = 0.00>
 ST_1 : Operation 3 [2/2] (0.00ns)   --->   "%call_ln899 = call void @qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>, i64 %matrixTinStrm, i64 %matrixQStrm1, i64 %matrixRStrm, i2 %CONFIG_BATCH_CNTS_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:899]   --->   Operation 3 'call' 'call_ln899' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 2 <SV = 1> <Delay = 0.67>
-ST_2 : Operation 4 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 4 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 5 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm1, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 5 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 6 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 6 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 4 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 4 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 5 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm1, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 5 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 6 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 6 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 7 [1/2] (0.67ns)   --->   "%call_ln899 = call void @qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>, i64 %matrixTinStrm, i64 %matrixQStrm1, i64 %matrixRStrm, i2 %CONFIG_BATCH_CNTS_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:899]   --->   Operation 7 'call' 'call_ln899' <Predicate = true> <Delay = 0.67> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 ST_2 : Operation 8 [1/1] (0.00ns)   --->   "%ret_ln907 = ret" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:907]   --->   Operation 8 'ret' 'ret_ln907' <Predicate = true> <Delay = 0.00>
 
@@ -327,7 +327,7 @@ ret_ln907         (ret          ) [ 000]
 <pin id="19" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_38"/></StgValue>
+<StgValue><ssdm name="empty_24"/></StgValue>
 </bind>
 </comp>
 
@@ -345,7 +345,7 @@ ret_ln907         (ret          ) [ 000]
 <pin id="23" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_14"/></StgValue>
+<StgValue><ssdm name="empty_10"/></StgValue>
 </bind>
 </comp>
 
@@ -428,9 +428,9 @@ ret_ln907         (ret          ) [ 000]
 |----------|------------------------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
 | Operation|                                   Functional Unit                                  |   BRAM  |   DSP   |  Delay  |    FF   |   LUT   |   URAM  |
 |----------|------------------------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
-|   call   | grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26 |    0    |    72   |  47.397 |   9730  |   7131  |    0    |
+|   call   | grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s_fu_26 |    0    |    72   |  43.001 |   8424  |   6714  |    0    |
 |----------|------------------------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
-|   Total  |                                                                                    |    0    |    72   |  47.397 |   9730  |   7131  |    0    |
+|   Total  |                                                                                    |    0    |    72   |  43.001 |   8424  |   6714  |    0    |
 |----------|------------------------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
 
 Memories:
@@ -452,10 +452,10 @@ N/A
 +-----------+--------+--------+--------+--------+--------+--------+
 |           |  BRAM  |   DSP  |  Delay |   FF   |   LUT  |  URAM  |
 +-----------+--------+--------+--------+--------+--------+--------+
-|  Function |    0   |   72   |   47   |  9730  |  7131  |    0   |
+|  Function |    0   |   72   |   43   |  8424  |  6714  |    0   |
 |   Memory  |    -   |    -   |    -   |    -   |    -   |    -   |
 |Multiplexer|    -   |    -   |    -   |    -   |    -   |    -   |
 |  Register |    -   |    -   |    -   |    -   |    -   |    -   |
 +-----------+--------+--------+--------+--------+--------+--------+
-|   Total   |    0   |   72   |   47   |  9730  |  7131  |    0   |
+|   Total   |    0   |   72   |   43   |  8424  |  6714  |    0   |
 +-----------+--------+--------+--------+--------+--------+--------+

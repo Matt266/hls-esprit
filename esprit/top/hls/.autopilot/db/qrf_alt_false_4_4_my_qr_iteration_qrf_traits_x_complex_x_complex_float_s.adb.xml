@@ -125,7 +125,7 @@ entry:0 %r = alloca i32 1
 
 <Node id="9" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+entry:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -140,7 +140,7 @@ entry:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %ma
 
 <Node id="10" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:2 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm1, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+entry:2 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm1, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -155,7 +155,7 @@ entry:2 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %ma
 
 <Node id="11" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+entry:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -200,7 +200,7 @@ entry:5 %empty = specchannel i32 @_ssdm_op_SpecChannel, void @to_rot_str, i32 1,
 
 <Node id="14" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+entry:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -230,10 +230,10 @@ entry:7 %to_rot_1 = alloca i64 1
 
 <Node id="16" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="32" op_6_bw="32" op_7_bw="32" op_8_bw="32">
 <![CDATA[
-entry:8 %empty_128 = specchannel i32 @_ssdm_op_SpecChannel, void @to_rot_1_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i32 %to_rot_1, i32 %to_rot_1
+entry:8 %empty_125 = specchannel i32 @_ssdm_op_SpecChannel, void @to_rot_1_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i32 %to_rot_1, i32 %to_rot_1
 
 ]]></Node>
-<StgValue><ssdm name="empty_128"/></StgValue>
+<StgValue><ssdm name="empty_125"/></StgValue>
 </operation>
 
 <operation id="21" st_id="1" stage="1" lat="1">
@@ -245,7 +245,7 @@ entry:8 %empty_128 = specchannel i32 @_ssdm_op_SpecChannel, void @to_rot_1_str, 
 
 <Node id="17" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:9 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_1, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+entry:9 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_1, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -275,10 +275,10 @@ entry:10 %to_rot_2 = alloca i64 1
 
 <Node id="19" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="32" op_6_bw="32" op_7_bw="32" op_8_bw="32">
 <![CDATA[
-entry:11 %empty_129 = specchannel i32 @_ssdm_op_SpecChannel, void @to_rot_2_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i32 %to_rot_2, i32 %to_rot_2
+entry:11 %empty_126 = specchannel i32 @_ssdm_op_SpecChannel, void @to_rot_2_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i32 %to_rot_2, i32 %to_rot_2
 
 ]]></Node>
-<StgValue><ssdm name="empty_129"/></StgValue>
+<StgValue><ssdm name="empty_126"/></StgValue>
 </operation>
 
 <operation id="24" st_id="1" stage="1" lat="1">
@@ -290,7 +290,7 @@ entry:11 %empty_129 = specchannel i32 @_ssdm_op_SpecChannel, void @to_rot_2_str,
 
 <Node id="20" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:12 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_2, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+entry:12 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_2, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -320,10 +320,10 @@ entry:13 %rotations_0 = alloca i64 1
 
 <Node id="22" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="32" op_6_bw="32" op_7_bw="64" op_8_bw="64">
 <![CDATA[
-entry:14 %empty_130 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_0_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_0, i64 %rotations_0
+entry:14 %empty_127 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_0_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_0, i64 %rotations_0
 
 ]]></Node>
-<StgValue><ssdm name="empty_130"/></StgValue>
+<StgValue><ssdm name="empty_127"/></StgValue>
 </operation>
 
 <operation id="27" st_id="1" stage="1" lat="1">
@@ -335,7 +335,7 @@ entry:14 %empty_130 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_0_s
 
 <Node id="23" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:15 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_0, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+entry:15 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_0, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -365,10 +365,10 @@ entry:16 %rotations_1 = alloca i64 1
 
 <Node id="25" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="32" op_6_bw="32" op_7_bw="64" op_8_bw="64">
 <![CDATA[
-entry:17 %empty_131 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_1_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_1, i64 %rotations_1
+entry:17 %empty_128 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_1_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_1, i64 %rotations_1
 
 ]]></Node>
-<StgValue><ssdm name="empty_131"/></StgValue>
+<StgValue><ssdm name="empty_128"/></StgValue>
 </operation>
 
 <operation id="30" st_id="1" stage="1" lat="1">
@@ -380,7 +380,7 @@ entry:17 %empty_131 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_1_s
 
 <Node id="26" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:18 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_1, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+entry:18 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_1, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -410,10 +410,10 @@ entry:19 %rotations_2 = alloca i64 1
 
 <Node id="28" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="32" op_6_bw="32" op_7_bw="64" op_8_bw="64">
 <![CDATA[
-entry:20 %empty_132 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_2_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_2, i64 %rotations_2
+entry:20 %empty_129 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_2_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_2, i64 %rotations_2
 
 ]]></Node>
-<StgValue><ssdm name="empty_132"/></StgValue>
+<StgValue><ssdm name="empty_129"/></StgValue>
 </operation>
 
 <operation id="33" st_id="1" stage="1" lat="1">
@@ -425,7 +425,7 @@ entry:20 %empty_132 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_2_s
 
 <Node id="29" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:21 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_2, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+entry:21 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_2, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -455,10 +455,10 @@ entry:22 %rotations_3 = alloca i64 1
 
 <Node id="31" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="32" op_6_bw="32" op_7_bw="64" op_8_bw="64">
 <![CDATA[
-entry:23 %empty_133 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_3_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_3, i64 %rotations_3
+entry:23 %empty_130 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_3_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_3, i64 %rotations_3
 
 ]]></Node>
-<StgValue><ssdm name="empty_133"/></StgValue>
+<StgValue><ssdm name="empty_130"/></StgValue>
 </operation>
 
 <operation id="36" st_id="1" stage="1" lat="1">
@@ -470,7 +470,7 @@ entry:23 %empty_133 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_3_s
 
 <Node id="32" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:24 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_3, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+entry:24 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_3, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -500,10 +500,10 @@ entry:25 %rotations_4 = alloca i64 1
 
 <Node id="34" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32" op_3_bw="0" op_4_bw="0" op_5_bw="32" op_6_bw="32" op_7_bw="64" op_8_bw="64">
 <![CDATA[
-entry:26 %empty_134 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_4_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_4, i64 %rotations_4
+entry:26 %empty_131 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_4_str, i32 1, void @p_str, void @p_str, i32 2, i32 2, i64 %rotations_4, i64 %rotations_4
 
 ]]></Node>
-<StgValue><ssdm name="empty_134"/></StgValue>
+<StgValue><ssdm name="empty_131"/></StgValue>
 </operation>
 
 <operation id="39" st_id="1" stage="1" lat="1">
@@ -515,7 +515,7 @@ entry:26 %empty_134 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_4_s
 
 <Node id="35" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:27 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_4, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+entry:27 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_4, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -736,10 +736,10 @@ xlx_merge_loop.col_copy_q_i.11_begin:2 %tmp = bitconcatenate i4 @_ssdm_op_BitCon
 
 <Node id="51" bw="4" op_0_bw="4" op_1_bw="4">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.11_begin:3 %empty_135 = add i4 %tmp, i4 %r_cast173
+xlx_merge_loop.col_copy_q_i.11_begin:3 %empty_132 = add i4 %tmp, i4 %r_cast173
 
 ]]></Node>
-<StgValue><ssdm name="empty_135"/></StgValue>
+<StgValue><ssdm name="empty_132"/></StgValue>
 </operation>
 
 <operation id="54" st_id="2" stage="1" lat="1">
@@ -752,10 +752,10 @@ xlx_merge_loop.col_copy_q_i.11_begin:3 %empty_135 = add i4 %tmp, i4 %r_cast173
 
 <Node id="54" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.11_begin:6 %empty_136 = wait i32 @_ssdm_op_Wait
+xlx_merge_loop.col_copy_q_i.11_begin:6 %empty_133 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_136"/></StgValue>
+<StgValue><ssdm name="empty_133"/></StgValue>
 </operation>
 
 <operation id="55" st_id="2" stage="2" lat="2">
@@ -768,7 +768,7 @@ xlx_merge_loop.col_copy_q_i.11_begin:6 %empty_136 = wait i32 @_ssdm_op_Wait
 
 <Node id="55" bw="0" op_0_bw="0" op_1_bw="4" op_2_bw="32" op_3_bw="32" op_4_bw="64" op_5_bw="32" op_6_bw="32" op_7_bw="2" op_8_bw="4" op_9_bw="0">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.11_begin:7 %call_ln762 = call void @qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.1, i4 %tmp, i32 %r_i_re, i32 %r_i_im, i64 %matrixTinStrm, i32 %q_i_re, i32 %q_i_im, i2 %trunc_ln762, i4 %empty_135
+xlx_merge_loop.col_copy_q_i.11_begin:7 %call_ln762 = call void @qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.1, i4 %tmp, i32 %r_i_re, i32 %r_i_im, i64 %matrixTinStrm, i32 %q_i_re, i32 %q_i_im, i2 %trunc_ln762, i4 %empty_132
 
 ]]></Node>
 <StgValue><ssdm name="call_ln762"/></StgValue>
@@ -897,7 +897,7 @@ xlx_merge_loop.col_copy_q_i.11_begin:4 %speclooptripcount_ln762 = speclooptripco
 
 <Node id="53" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.11_begin:5 %specloopname_ln762 = specloopname void @_ssdm_op_SpecLoopName, void @empty_3
+xlx_merge_loop.col_copy_q_i.11_begin:5 %specloopname_ln762 = specloopname void @_ssdm_op_SpecLoopName, void @empty_29
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln762"/></StgValue>
@@ -912,7 +912,7 @@ xlx_merge_loop.col_copy_q_i.11_begin:5 %specloopname_ln762 = specloopname void @
 
 <Node id="55" bw="0" op_0_bw="0" op_1_bw="4" op_2_bw="32" op_3_bw="32" op_4_bw="64" op_5_bw="32" op_6_bw="32" op_7_bw="2" op_8_bw="4" op_9_bw="0">
 <![CDATA[
-xlx_merge_loop.col_copy_q_i.11_begin:7 %call_ln762 = call void @qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.1, i4 %tmp, i32 %r_i_re, i32 %r_i_im, i64 %matrixTinStrm, i32 %q_i_re, i32 %q_i_im, i2 %trunc_ln762, i4 %empty_135
+xlx_merge_loop.col_copy_q_i.11_begin:7 %call_ln762 = call void @qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.1, i4 %tmp, i32 %r_i_re, i32 %r_i_im, i64 %matrixTinStrm, i32 %q_i_re, i32 %q_i_im, i2 %trunc_ln762, i4 %empty_132
 
 ]]></Node>
 <StgValue><ssdm name="call_ln762"/></StgValue>
@@ -1070,10 +1070,10 @@ calc_rotations.split:7 %cmp60 = icmp_eq  i3 %batch_num_2, i3 4
 
 <Node id="81" bw="32" op_0_bw="32">
 <![CDATA[
-calc_rotations.split:11 %empty_138 = wait i32 @_ssdm_op_Wait
+calc_rotations.split:11 %empty_135 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_138"/></StgValue>
+<StgValue><ssdm name="empty_135"/></StgValue>
 </operation>
 
 <operation id="75" st_id="4" stage="1" lat="1">
@@ -1166,10 +1166,10 @@ calc_rotations.split:5 %CONFIG_BATCH_CNTS_1_load = load i3 %CONFIG_BATCH_CNTS_1_
 
 <Node id="79" bw="2" op_0_bw="32">
 <![CDATA[
-calc_rotations.split:9 %empty_137 = trunc i32 %seq_cnt_load
+calc_rotations.split:9 %empty_134 = trunc i32 %seq_cnt_load
 
 ]]></Node>
-<StgValue><ssdm name="empty_137"/></StgValue>
+<StgValue><ssdm name="empty_134"/></StgValue>
 </operation>
 
 <operation id="81" st_id="5" stage="1" lat="1">
@@ -1181,7 +1181,7 @@ calc_rotations.split:9 %empty_137 = trunc i32 %seq_cnt_load
 
 <Node id="80" bw="2" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-calc_rotations.split:10 %add_ln785 = add i2 %CONFIG_BATCH_CNTS_1_load, i2 %empty_137
+calc_rotations.split:10 %add_ln785 = add i2 %CONFIG_BATCH_CNTS_1_load, i2 %empty_134
 
 ]]></Node>
 <StgValue><ssdm name="add_ln785"/></StgValue>
@@ -1247,7 +1247,7 @@ calc_rotations.split:2 %speclooptripcount_ln783 = speclooptripcount void @_ssdm_
 
 <Node id="73" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-calc_rotations.split:3 %specloopname_ln783 = specloopname void @_ssdm_op_SpecLoopName, void @empty_6
+calc_rotations.split:3 %specloopname_ln783 = specloopname void @_ssdm_op_SpecLoopName, void @empty_2
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln783"/></StgValue>
@@ -1292,10 +1292,10 @@ calc_rotations.split:8 %icmp_ln785 = icmp_ne  i2 %CONFIG_BATCH_CNTS_1_load, i2 0
 
 <Node id="83" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-calc_rotations.split:13 %empty_139 = wait i32 @_ssdm_op_Wait
+calc_rotations.split:13 %empty_136 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_139"/></StgValue>
+<StgValue><ssdm name="empty_136"/></StgValue>
 </operation>
 
 <operation id="89" st_id="7" stage="1" lat="1">
@@ -1783,10 +1783,10 @@ xlx_merge_loop.for.body105.10_begin:22 %trunc_ln815 = trunc i64 %rotations_4_rea
 
 <Node id="117" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.for.body105.10_begin:23 %empty_140 = bitcast i32 %trunc_ln815
+xlx_merge_loop.for.body105.10_begin:23 %empty_137 = bitcast i32 %trunc_ln815
 
 ]]></Node>
-<StgValue><ssdm name="empty_140"/></StgValue>
+<StgValue><ssdm name="empty_137"/></StgValue>
 </operation>
 
 <operation id="120" st_id="8" stage="1" lat="1">
@@ -1911,7 +1911,7 @@ xlx_merge_loop.for.body105.10_begin:30 %tmp_15 = bitconcatenate i4 @_ssdm_op_Bit
 
 <Node id="125" bw="0" op_0_bw="0" op_1_bw="4" op_2_bw="32" op_3_bw="4" op_4_bw="32" op_5_bw="32" op_6_bw="32" op_7_bw="32" op_8_bw="32" op_9_bw="32" op_10_bw="32" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="32" op_16_bw="32" op_17_bw="1" op_18_bw="0" op_19_bw="0">
 <![CDATA[
-xlx_merge_loop.for.body105.10_begin:31 %call_ln842 = call void @qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin, i4 %tmp_14, i32 %q_i_re, i4 %tmp_15, i32 %q_i_im, i32 %G_delay_re, i32 %G_delay_im, i32 %G_delay_re_4, i32 %G_delay_im_4, i32 %G_delay_re_5, i32 %G_delay_im_5, i32 %G_delay_re_6, i32 %G_delay_im_6, i32 %r_i_re, i32 %r_i_im, i32 %rot_col, i32 %empty_140, i1 %cmp60
+xlx_merge_loop.for.body105.10_begin:31 %call_ln842 = call void @qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin, i4 %tmp_14, i32 %q_i_re, i4 %tmp_15, i32 %q_i_im, i32 %G_delay_re, i32 %G_delay_im, i32 %G_delay_re_4, i32 %G_delay_im_4, i32 %G_delay_re_5, i32 %G_delay_im_5, i32 %G_delay_re_6, i32 %G_delay_im_6, i32 %r_i_re, i32 %r_i_im, i32 %rot_col, i32 %empty_137, i1 %cmp60
 
 ]]></Node>
 <StgValue><ssdm name="call_ln842"/></StgValue>
@@ -1977,7 +1977,7 @@ for.inc173.loopexit:2 %br_ln783 = br void %calc_rotations
 
 <Node id="94" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-xlx_merge_loop.for.body105.10_begin:0 %specloopname_ln809 = specloopname void @_ssdm_op_SpecLoopName, void @empty_7
+xlx_merge_loop.for.body105.10_begin:0 %specloopname_ln809 = specloopname void @_ssdm_op_SpecLoopName, void @empty_45
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln809"/></StgValue>
@@ -1992,7 +1992,7 @@ xlx_merge_loop.for.body105.10_begin:0 %specloopname_ln809 = specloopname void @_
 
 <Node id="125" bw="0" op_0_bw="0" op_1_bw="4" op_2_bw="32" op_3_bw="4" op_4_bw="32" op_5_bw="32" op_6_bw="32" op_7_bw="32" op_8_bw="32" op_9_bw="32" op_10_bw="32" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="32" op_16_bw="32" op_17_bw="1" op_18_bw="0" op_19_bw="0">
 <![CDATA[
-xlx_merge_loop.for.body105.10_begin:31 %call_ln842 = call void @qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin, i4 %tmp_14, i32 %q_i_re, i4 %tmp_15, i32 %q_i_im, i32 %G_delay_re, i32 %G_delay_im, i32 %G_delay_re_4, i32 %G_delay_im_4, i32 %G_delay_re_5, i32 %G_delay_im_5, i32 %G_delay_re_6, i32 %G_delay_im_6, i32 %r_i_re, i32 %r_i_im, i32 %rot_col, i32 %empty_140, i1 %cmp60
+xlx_merge_loop.for.body105.10_begin:31 %call_ln842 = call void @qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin, i4 %tmp_14, i32 %q_i_re, i4 %tmp_15, i32 %q_i_im, i32 %G_delay_re, i32 %G_delay_im, i32 %G_delay_re_4, i32 %G_delay_im_4, i32 %G_delay_re_5, i32 %G_delay_im_5, i32 %G_delay_re_6, i32 %G_delay_im_6, i32 %r_i_re, i32 %r_i_im, i32 %rot_col, i32 %empty_137, i1 %cmp60
 
 ]]></Node>
 <StgValue><ssdm name="call_ln842"/></StgValue>
@@ -2118,10 +2118,10 @@ xlx_merge_loop.col_assign_loop.9_begin:1 %tmp_10 = bitconcatenate i4 @_ssdm_op_B
 
 <Node id="145" bw="32" op_0_bw="32">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.9_begin:4 %empty_141 = wait i32 @_ssdm_op_Wait
+xlx_merge_loop.col_assign_loop.9_begin:4 %empty_138 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_141"/></StgValue>
+<StgValue><ssdm name="empty_138"/></StgValue>
 </operation>
 
 <operation id="141" st_id="10" stage="2" lat="2">
@@ -2199,7 +2199,7 @@ xlx_merge_loop.col_assign_loop.9_begin:2 %speclooptripcount_ln849 = speclooptrip
 
 <Node id="144" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-xlx_merge_loop.col_assign_loop.9_begin:3 %specloopname_ln849 = specloopname void @_ssdm_op_SpecLoopName, void @empty_11
+xlx_merge_loop.col_assign_loop.9_begin:3 %specloopname_ln849 = specloopname void @_ssdm_op_SpecLoopName, void @empty_6
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln849"/></StgValue>
@@ -2274,23 +2274,23 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="177" from="matrixTinStrm" to="specinterface_ln0" fromId="166" toId="13">
 </dataflow>
-<dataflow id="179" from="empty_38" to="specinterface_ln0" fromId="178" toId="13">
+<dataflow id="179" from="empty_24" to="specinterface_ln0" fromId="178" toId="13">
 </dataflow>
 <dataflow id="181" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="13">
 </dataflow>
 <dataflow id="182" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="13">
 </dataflow>
-<dataflow id="184" from="empty_14" to="specinterface_ln0" fromId="183" toId="13">
+<dataflow id="184" from="empty_10" to="specinterface_ln0" fromId="183" toId="13">
 </dataflow>
 <dataflow id="185" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="13">
 </dataflow>
 <dataflow id="186" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="13">
 </dataflow>
-<dataflow id="187" from="empty_14" to="specinterface_ln0" fromId="183" toId="13">
+<dataflow id="187" from="empty_10" to="specinterface_ln0" fromId="183" toId="13">
 </dataflow>
-<dataflow id="188" from="empty_14" to="specinterface_ln0" fromId="183" toId="13">
+<dataflow id="188" from="empty_10" to="specinterface_ln0" fromId="183" toId="13">
 </dataflow>
-<dataflow id="189" from="empty_14" to="specinterface_ln0" fromId="183" toId="13">
+<dataflow id="189" from="empty_10" to="specinterface_ln0" fromId="183" toId="13">
 </dataflow>
 <dataflow id="190" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="13">
 </dataflow>
@@ -2300,9 +2300,9 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="193" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="13">
 </dataflow>
-<dataflow id="194" from="empty_14" to="specinterface_ln0" fromId="183" toId="13">
+<dataflow id="194" from="empty_10" to="specinterface_ln0" fromId="183" toId="13">
 </dataflow>
-<dataflow id="195" from="empty_14" to="specinterface_ln0" fromId="183" toId="13">
+<dataflow id="195" from="empty_10" to="specinterface_ln0" fromId="183" toId="13">
 </dataflow>
 <dataflow id="197" from="StgValue_196" to="specinterface_ln0" fromId="196" toId="13">
 </dataflow>
@@ -2314,23 +2314,23 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="201" from="matrixQStrm1" to="specinterface_ln0" fromId="167" toId="14">
 </dataflow>
-<dataflow id="202" from="empty_38" to="specinterface_ln0" fromId="178" toId="14">
+<dataflow id="202" from="empty_24" to="specinterface_ln0" fromId="178" toId="14">
 </dataflow>
 <dataflow id="203" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="14">
 </dataflow>
 <dataflow id="204" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="14">
 </dataflow>
-<dataflow id="205" from="empty_14" to="specinterface_ln0" fromId="183" toId="14">
+<dataflow id="205" from="empty_10" to="specinterface_ln0" fromId="183" toId="14">
 </dataflow>
 <dataflow id="206" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="14">
 </dataflow>
 <dataflow id="207" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="14">
 </dataflow>
-<dataflow id="208" from="empty_14" to="specinterface_ln0" fromId="183" toId="14">
+<dataflow id="208" from="empty_10" to="specinterface_ln0" fromId="183" toId="14">
 </dataflow>
-<dataflow id="209" from="empty_14" to="specinterface_ln0" fromId="183" toId="14">
+<dataflow id="209" from="empty_10" to="specinterface_ln0" fromId="183" toId="14">
 </dataflow>
-<dataflow id="210" from="empty_14" to="specinterface_ln0" fromId="183" toId="14">
+<dataflow id="210" from="empty_10" to="specinterface_ln0" fromId="183" toId="14">
 </dataflow>
 <dataflow id="211" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="14">
 </dataflow>
@@ -2340,9 +2340,9 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="214" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="14">
 </dataflow>
-<dataflow id="215" from="empty_14" to="specinterface_ln0" fromId="183" toId="14">
+<dataflow id="215" from="empty_10" to="specinterface_ln0" fromId="183" toId="14">
 </dataflow>
-<dataflow id="216" from="empty_14" to="specinterface_ln0" fromId="183" toId="14">
+<dataflow id="216" from="empty_10" to="specinterface_ln0" fromId="183" toId="14">
 </dataflow>
 <dataflow id="217" from="StgValue_196" to="specinterface_ln0" fromId="196" toId="14">
 </dataflow>
@@ -2354,23 +2354,23 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="221" from="matrixRStrm" to="specinterface_ln0" fromId="168" toId="15">
 </dataflow>
-<dataflow id="222" from="empty_38" to="specinterface_ln0" fromId="178" toId="15">
+<dataflow id="222" from="empty_24" to="specinterface_ln0" fromId="178" toId="15">
 </dataflow>
 <dataflow id="223" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="15">
 </dataflow>
 <dataflow id="224" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="15">
 </dataflow>
-<dataflow id="225" from="empty_14" to="specinterface_ln0" fromId="183" toId="15">
+<dataflow id="225" from="empty_10" to="specinterface_ln0" fromId="183" toId="15">
 </dataflow>
 <dataflow id="226" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="15">
 </dataflow>
 <dataflow id="227" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="15">
 </dataflow>
-<dataflow id="228" from="empty_14" to="specinterface_ln0" fromId="183" toId="15">
+<dataflow id="228" from="empty_10" to="specinterface_ln0" fromId="183" toId="15">
 </dataflow>
-<dataflow id="229" from="empty_14" to="specinterface_ln0" fromId="183" toId="15">
+<dataflow id="229" from="empty_10" to="specinterface_ln0" fromId="183" toId="15">
 </dataflow>
-<dataflow id="230" from="empty_14" to="specinterface_ln0" fromId="183" toId="15">
+<dataflow id="230" from="empty_10" to="specinterface_ln0" fromId="183" toId="15">
 </dataflow>
 <dataflow id="231" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="15">
 </dataflow>
@@ -2380,9 +2380,9 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="234" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="15">
 </dataflow>
-<dataflow id="235" from="empty_14" to="specinterface_ln0" fromId="183" toId="15">
+<dataflow id="235" from="empty_10" to="specinterface_ln0" fromId="183" toId="15">
 </dataflow>
-<dataflow id="236" from="empty_14" to="specinterface_ln0" fromId="183" toId="15">
+<dataflow id="236" from="empty_10" to="specinterface_ln0" fromId="183" toId="15">
 </dataflow>
 <dataflow id="237" from="StgValue_196" to="specinterface_ln0" fromId="196" toId="15">
 </dataflow>
@@ -2414,23 +2414,23 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="256" from="to_rot" to="specinterface_ln0" fromId="16" toId="18">
 </dataflow>
-<dataflow id="257" from="empty_38" to="specinterface_ln0" fromId="178" toId="18">
+<dataflow id="257" from="empty_24" to="specinterface_ln0" fromId="178" toId="18">
 </dataflow>
 <dataflow id="258" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="18">
 </dataflow>
 <dataflow id="259" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="18">
 </dataflow>
-<dataflow id="260" from="empty_14" to="specinterface_ln0" fromId="183" toId="18">
+<dataflow id="260" from="empty_10" to="specinterface_ln0" fromId="183" toId="18">
 </dataflow>
 <dataflow id="261" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="18">
 </dataflow>
 <dataflow id="262" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="18">
 </dataflow>
-<dataflow id="263" from="empty_14" to="specinterface_ln0" fromId="183" toId="18">
+<dataflow id="263" from="empty_10" to="specinterface_ln0" fromId="183" toId="18">
 </dataflow>
-<dataflow id="264" from="empty_14" to="specinterface_ln0" fromId="183" toId="18">
+<dataflow id="264" from="empty_10" to="specinterface_ln0" fromId="183" toId="18">
 </dataflow>
-<dataflow id="265" from="empty_14" to="specinterface_ln0" fromId="183" toId="18">
+<dataflow id="265" from="empty_10" to="specinterface_ln0" fromId="183" toId="18">
 </dataflow>
 <dataflow id="266" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="18">
 </dataflow>
@@ -2440,9 +2440,9 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="269" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="18">
 </dataflow>
-<dataflow id="270" from="empty_14" to="specinterface_ln0" fromId="183" toId="18">
+<dataflow id="270" from="empty_10" to="specinterface_ln0" fromId="183" toId="18">
 </dataflow>
-<dataflow id="271" from="empty_14" to="specinterface_ln0" fromId="183" toId="18">
+<dataflow id="271" from="empty_10" to="specinterface_ln0" fromId="183" toId="18">
 </dataflow>
 <dataflow id="272" from="StgValue_196" to="specinterface_ln0" fromId="196" toId="18">
 </dataflow>
@@ -2452,45 +2452,45 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="275" from="StgValue_240" to="to_rot_1" fromId="240" toId="19">
 </dataflow>
-<dataflow id="276" from="_ssdm_op_SpecChannel" to="empty_128" fromId="242" toId="20">
+<dataflow id="276" from="_ssdm_op_SpecChannel" to="empty_125" fromId="242" toId="20">
 </dataflow>
-<dataflow id="278" from="to_rot_1_str" to="empty_128" fromId="277" toId="20">
+<dataflow id="278" from="to_rot_1_str" to="empty_125" fromId="277" toId="20">
 </dataflow>
-<dataflow id="279" from="StgValue_173" to="empty_128" fromId="173" toId="20">
+<dataflow id="279" from="StgValue_173" to="empty_125" fromId="173" toId="20">
 </dataflow>
-<dataflow id="280" from="p_str" to="empty_128" fromId="247" toId="20">
+<dataflow id="280" from="p_str" to="empty_125" fromId="247" toId="20">
 </dataflow>
-<dataflow id="281" from="p_str" to="empty_128" fromId="247" toId="20">
+<dataflow id="281" from="p_str" to="empty_125" fromId="247" toId="20">
 </dataflow>
-<dataflow id="282" from="StgValue_250" to="empty_128" fromId="250" toId="20">
+<dataflow id="282" from="StgValue_250" to="empty_125" fromId="250" toId="20">
 </dataflow>
-<dataflow id="283" from="StgValue_250" to="empty_128" fromId="250" toId="20">
+<dataflow id="283" from="StgValue_250" to="empty_125" fromId="250" toId="20">
 </dataflow>
-<dataflow id="284" from="to_rot_1" to="empty_128" fromId="19" toId="20">
+<dataflow id="284" from="to_rot_1" to="empty_125" fromId="19" toId="20">
 </dataflow>
-<dataflow id="285" from="to_rot_1" to="empty_128" fromId="19" toId="20">
+<dataflow id="285" from="to_rot_1" to="empty_125" fromId="19" toId="20">
 </dataflow>
 <dataflow id="286" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="175" toId="21">
 </dataflow>
 <dataflow id="287" from="to_rot_1" to="specinterface_ln0" fromId="19" toId="21">
 </dataflow>
-<dataflow id="288" from="empty_38" to="specinterface_ln0" fromId="178" toId="21">
+<dataflow id="288" from="empty_24" to="specinterface_ln0" fromId="178" toId="21">
 </dataflow>
 <dataflow id="289" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="21">
 </dataflow>
 <dataflow id="290" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="21">
 </dataflow>
-<dataflow id="291" from="empty_14" to="specinterface_ln0" fromId="183" toId="21">
+<dataflow id="291" from="empty_10" to="specinterface_ln0" fromId="183" toId="21">
 </dataflow>
 <dataflow id="292" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="21">
 </dataflow>
 <dataflow id="293" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="21">
 </dataflow>
-<dataflow id="294" from="empty_14" to="specinterface_ln0" fromId="183" toId="21">
+<dataflow id="294" from="empty_10" to="specinterface_ln0" fromId="183" toId="21">
 </dataflow>
-<dataflow id="295" from="empty_14" to="specinterface_ln0" fromId="183" toId="21">
+<dataflow id="295" from="empty_10" to="specinterface_ln0" fromId="183" toId="21">
 </dataflow>
-<dataflow id="296" from="empty_14" to="specinterface_ln0" fromId="183" toId="21">
+<dataflow id="296" from="empty_10" to="specinterface_ln0" fromId="183" toId="21">
 </dataflow>
 <dataflow id="297" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="21">
 </dataflow>
@@ -2500,9 +2500,9 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="300" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="21">
 </dataflow>
-<dataflow id="301" from="empty_14" to="specinterface_ln0" fromId="183" toId="21">
+<dataflow id="301" from="empty_10" to="specinterface_ln0" fromId="183" toId="21">
 </dataflow>
-<dataflow id="302" from="empty_14" to="specinterface_ln0" fromId="183" toId="21">
+<dataflow id="302" from="empty_10" to="specinterface_ln0" fromId="183" toId="21">
 </dataflow>
 <dataflow id="303" from="StgValue_196" to="specinterface_ln0" fromId="196" toId="21">
 </dataflow>
@@ -2512,45 +2512,45 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="306" from="StgValue_240" to="to_rot_2" fromId="240" toId="22">
 </dataflow>
-<dataflow id="307" from="_ssdm_op_SpecChannel" to="empty_129" fromId="242" toId="23">
+<dataflow id="307" from="_ssdm_op_SpecChannel" to="empty_126" fromId="242" toId="23">
 </dataflow>
-<dataflow id="309" from="to_rot_2_str" to="empty_129" fromId="308" toId="23">
+<dataflow id="309" from="to_rot_2_str" to="empty_126" fromId="308" toId="23">
 </dataflow>
-<dataflow id="310" from="StgValue_173" to="empty_129" fromId="173" toId="23">
+<dataflow id="310" from="StgValue_173" to="empty_126" fromId="173" toId="23">
 </dataflow>
-<dataflow id="311" from="p_str" to="empty_129" fromId="247" toId="23">
+<dataflow id="311" from="p_str" to="empty_126" fromId="247" toId="23">
 </dataflow>
-<dataflow id="312" from="p_str" to="empty_129" fromId="247" toId="23">
+<dataflow id="312" from="p_str" to="empty_126" fromId="247" toId="23">
 </dataflow>
-<dataflow id="313" from="StgValue_250" to="empty_129" fromId="250" toId="23">
+<dataflow id="313" from="StgValue_250" to="empty_126" fromId="250" toId="23">
 </dataflow>
-<dataflow id="314" from="StgValue_250" to="empty_129" fromId="250" toId="23">
+<dataflow id="314" from="StgValue_250" to="empty_126" fromId="250" toId="23">
 </dataflow>
-<dataflow id="315" from="to_rot_2" to="empty_129" fromId="22" toId="23">
+<dataflow id="315" from="to_rot_2" to="empty_126" fromId="22" toId="23">
 </dataflow>
-<dataflow id="316" from="to_rot_2" to="empty_129" fromId="22" toId="23">
+<dataflow id="316" from="to_rot_2" to="empty_126" fromId="22" toId="23">
 </dataflow>
 <dataflow id="317" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="175" toId="24">
 </dataflow>
 <dataflow id="318" from="to_rot_2" to="specinterface_ln0" fromId="22" toId="24">
 </dataflow>
-<dataflow id="319" from="empty_38" to="specinterface_ln0" fromId="178" toId="24">
+<dataflow id="319" from="empty_24" to="specinterface_ln0" fromId="178" toId="24">
 </dataflow>
 <dataflow id="320" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="24">
 </dataflow>
 <dataflow id="321" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="24">
 </dataflow>
-<dataflow id="322" from="empty_14" to="specinterface_ln0" fromId="183" toId="24">
+<dataflow id="322" from="empty_10" to="specinterface_ln0" fromId="183" toId="24">
 </dataflow>
 <dataflow id="323" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="24">
 </dataflow>
 <dataflow id="324" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="24">
 </dataflow>
-<dataflow id="325" from="empty_14" to="specinterface_ln0" fromId="183" toId="24">
+<dataflow id="325" from="empty_10" to="specinterface_ln0" fromId="183" toId="24">
 </dataflow>
-<dataflow id="326" from="empty_14" to="specinterface_ln0" fromId="183" toId="24">
+<dataflow id="326" from="empty_10" to="specinterface_ln0" fromId="183" toId="24">
 </dataflow>
-<dataflow id="327" from="empty_14" to="specinterface_ln0" fromId="183" toId="24">
+<dataflow id="327" from="empty_10" to="specinterface_ln0" fromId="183" toId="24">
 </dataflow>
 <dataflow id="328" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="24">
 </dataflow>
@@ -2560,9 +2560,9 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="331" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="24">
 </dataflow>
-<dataflow id="332" from="empty_14" to="specinterface_ln0" fromId="183" toId="24">
+<dataflow id="332" from="empty_10" to="specinterface_ln0" fromId="183" toId="24">
 </dataflow>
-<dataflow id="333" from="empty_14" to="specinterface_ln0" fromId="183" toId="24">
+<dataflow id="333" from="empty_10" to="specinterface_ln0" fromId="183" toId="24">
 </dataflow>
 <dataflow id="334" from="StgValue_196" to="specinterface_ln0" fromId="196" toId="24">
 </dataflow>
@@ -2572,45 +2572,45 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="337" from="StgValue_240" to="rotations_0" fromId="240" toId="25">
 </dataflow>
-<dataflow id="338" from="_ssdm_op_SpecChannel" to="empty_130" fromId="242" toId="26">
+<dataflow id="338" from="_ssdm_op_SpecChannel" to="empty_127" fromId="242" toId="26">
 </dataflow>
-<dataflow id="340" from="rotations_0_str" to="empty_130" fromId="339" toId="26">
+<dataflow id="340" from="rotations_0_str" to="empty_127" fromId="339" toId="26">
 </dataflow>
-<dataflow id="341" from="StgValue_173" to="empty_130" fromId="173" toId="26">
+<dataflow id="341" from="StgValue_173" to="empty_127" fromId="173" toId="26">
 </dataflow>
-<dataflow id="342" from="p_str" to="empty_130" fromId="247" toId="26">
+<dataflow id="342" from="p_str" to="empty_127" fromId="247" toId="26">
 </dataflow>
-<dataflow id="343" from="p_str" to="empty_130" fromId="247" toId="26">
+<dataflow id="343" from="p_str" to="empty_127" fromId="247" toId="26">
 </dataflow>
-<dataflow id="344" from="StgValue_250" to="empty_130" fromId="250" toId="26">
+<dataflow id="344" from="StgValue_250" to="empty_127" fromId="250" toId="26">
 </dataflow>
-<dataflow id="345" from="StgValue_250" to="empty_130" fromId="250" toId="26">
+<dataflow id="345" from="StgValue_250" to="empty_127" fromId="250" toId="26">
 </dataflow>
-<dataflow id="346" from="rotations_0" to="empty_130" fromId="25" toId="26">
+<dataflow id="346" from="rotations_0" to="empty_127" fromId="25" toId="26">
 </dataflow>
-<dataflow id="347" from="rotations_0" to="empty_130" fromId="25" toId="26">
+<dataflow id="347" from="rotations_0" to="empty_127" fromId="25" toId="26">
 </dataflow>
 <dataflow id="348" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="175" toId="27">
 </dataflow>
 <dataflow id="349" from="rotations_0" to="specinterface_ln0" fromId="25" toId="27">
 </dataflow>
-<dataflow id="350" from="empty_38" to="specinterface_ln0" fromId="178" toId="27">
+<dataflow id="350" from="empty_24" to="specinterface_ln0" fromId="178" toId="27">
 </dataflow>
 <dataflow id="351" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="27">
 </dataflow>
 <dataflow id="352" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="27">
 </dataflow>
-<dataflow id="353" from="empty_14" to="specinterface_ln0" fromId="183" toId="27">
+<dataflow id="353" from="empty_10" to="specinterface_ln0" fromId="183" toId="27">
 </dataflow>
 <dataflow id="354" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="27">
 </dataflow>
 <dataflow id="355" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="27">
 </dataflow>
-<dataflow id="356" from="empty_14" to="specinterface_ln0" fromId="183" toId="27">
+<dataflow id="356" from="empty_10" to="specinterface_ln0" fromId="183" toId="27">
 </dataflow>
-<dataflow id="357" from="empty_14" to="specinterface_ln0" fromId="183" toId="27">
+<dataflow id="357" from="empty_10" to="specinterface_ln0" fromId="183" toId="27">
 </dataflow>
-<dataflow id="358" from="empty_14" to="specinterface_ln0" fromId="183" toId="27">
+<dataflow id="358" from="empty_10" to="specinterface_ln0" fromId="183" toId="27">
 </dataflow>
 <dataflow id="359" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="27">
 </dataflow>
@@ -2620,9 +2620,9 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="362" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="27">
 </dataflow>
-<dataflow id="363" from="empty_14" to="specinterface_ln0" fromId="183" toId="27">
+<dataflow id="363" from="empty_10" to="specinterface_ln0" fromId="183" toId="27">
 </dataflow>
-<dataflow id="364" from="empty_14" to="specinterface_ln0" fromId="183" toId="27">
+<dataflow id="364" from="empty_10" to="specinterface_ln0" fromId="183" toId="27">
 </dataflow>
 <dataflow id="365" from="StgValue_196" to="specinterface_ln0" fromId="196" toId="27">
 </dataflow>
@@ -2632,45 +2632,45 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="368" from="StgValue_240" to="rotations_1" fromId="240" toId="28">
 </dataflow>
-<dataflow id="369" from="_ssdm_op_SpecChannel" to="empty_131" fromId="242" toId="29">
+<dataflow id="369" from="_ssdm_op_SpecChannel" to="empty_128" fromId="242" toId="29">
 </dataflow>
-<dataflow id="371" from="rotations_1_str" to="empty_131" fromId="370" toId="29">
+<dataflow id="371" from="rotations_1_str" to="empty_128" fromId="370" toId="29">
 </dataflow>
-<dataflow id="372" from="StgValue_173" to="empty_131" fromId="173" toId="29">
+<dataflow id="372" from="StgValue_173" to="empty_128" fromId="173" toId="29">
 </dataflow>
-<dataflow id="373" from="p_str" to="empty_131" fromId="247" toId="29">
+<dataflow id="373" from="p_str" to="empty_128" fromId="247" toId="29">
 </dataflow>
-<dataflow id="374" from="p_str" to="empty_131" fromId="247" toId="29">
+<dataflow id="374" from="p_str" to="empty_128" fromId="247" toId="29">
 </dataflow>
-<dataflow id="375" from="StgValue_250" to="empty_131" fromId="250" toId="29">
+<dataflow id="375" from="StgValue_250" to="empty_128" fromId="250" toId="29">
 </dataflow>
-<dataflow id="376" from="StgValue_250" to="empty_131" fromId="250" toId="29">
+<dataflow id="376" from="StgValue_250" to="empty_128" fromId="250" toId="29">
 </dataflow>
-<dataflow id="377" from="rotations_1" to="empty_131" fromId="28" toId="29">
+<dataflow id="377" from="rotations_1" to="empty_128" fromId="28" toId="29">
 </dataflow>
-<dataflow id="378" from="rotations_1" to="empty_131" fromId="28" toId="29">
+<dataflow id="378" from="rotations_1" to="empty_128" fromId="28" toId="29">
 </dataflow>
 <dataflow id="379" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="175" toId="30">
 </dataflow>
 <dataflow id="380" from="rotations_1" to="specinterface_ln0" fromId="28" toId="30">
 </dataflow>
-<dataflow id="381" from="empty_38" to="specinterface_ln0" fromId="178" toId="30">
+<dataflow id="381" from="empty_24" to="specinterface_ln0" fromId="178" toId="30">
 </dataflow>
 <dataflow id="382" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="30">
 </dataflow>
 <dataflow id="383" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="30">
 </dataflow>
-<dataflow id="384" from="empty_14" to="specinterface_ln0" fromId="183" toId="30">
+<dataflow id="384" from="empty_10" to="specinterface_ln0" fromId="183" toId="30">
 </dataflow>
 <dataflow id="385" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="30">
 </dataflow>
 <dataflow id="386" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="30">
 </dataflow>
-<dataflow id="387" from="empty_14" to="specinterface_ln0" fromId="183" toId="30">
+<dataflow id="387" from="empty_10" to="specinterface_ln0" fromId="183" toId="30">
 </dataflow>
-<dataflow id="388" from="empty_14" to="specinterface_ln0" fromId="183" toId="30">
+<dataflow id="388" from="empty_10" to="specinterface_ln0" fromId="183" toId="30">
 </dataflow>
-<dataflow id="389" from="empty_14" to="specinterface_ln0" fromId="183" toId="30">
+<dataflow id="389" from="empty_10" to="specinterface_ln0" fromId="183" toId="30">
 </dataflow>
 <dataflow id="390" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="30">
 </dataflow>
@@ -2680,9 +2680,9 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="393" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="30">
 </dataflow>
-<dataflow id="394" from="empty_14" to="specinterface_ln0" fromId="183" toId="30">
+<dataflow id="394" from="empty_10" to="specinterface_ln0" fromId="183" toId="30">
 </dataflow>
-<dataflow id="395" from="empty_14" to="specinterface_ln0" fromId="183" toId="30">
+<dataflow id="395" from="empty_10" to="specinterface_ln0" fromId="183" toId="30">
 </dataflow>
 <dataflow id="396" from="StgValue_196" to="specinterface_ln0" fromId="196" toId="30">
 </dataflow>
@@ -2692,45 +2692,45 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="399" from="StgValue_240" to="rotations_2" fromId="240" toId="31">
 </dataflow>
-<dataflow id="400" from="_ssdm_op_SpecChannel" to="empty_132" fromId="242" toId="32">
+<dataflow id="400" from="_ssdm_op_SpecChannel" to="empty_129" fromId="242" toId="32">
 </dataflow>
-<dataflow id="402" from="rotations_2_str" to="empty_132" fromId="401" toId="32">
+<dataflow id="402" from="rotations_2_str" to="empty_129" fromId="401" toId="32">
 </dataflow>
-<dataflow id="403" from="StgValue_173" to="empty_132" fromId="173" toId="32">
+<dataflow id="403" from="StgValue_173" to="empty_129" fromId="173" toId="32">
 </dataflow>
-<dataflow id="404" from="p_str" to="empty_132" fromId="247" toId="32">
+<dataflow id="404" from="p_str" to="empty_129" fromId="247" toId="32">
 </dataflow>
-<dataflow id="405" from="p_str" to="empty_132" fromId="247" toId="32">
+<dataflow id="405" from="p_str" to="empty_129" fromId="247" toId="32">
 </dataflow>
-<dataflow id="406" from="StgValue_250" to="empty_132" fromId="250" toId="32">
+<dataflow id="406" from="StgValue_250" to="empty_129" fromId="250" toId="32">
 </dataflow>
-<dataflow id="407" from="StgValue_250" to="empty_132" fromId="250" toId="32">
+<dataflow id="407" from="StgValue_250" to="empty_129" fromId="250" toId="32">
 </dataflow>
-<dataflow id="408" from="rotations_2" to="empty_132" fromId="31" toId="32">
+<dataflow id="408" from="rotations_2" to="empty_129" fromId="31" toId="32">
 </dataflow>
-<dataflow id="409" from="rotations_2" to="empty_132" fromId="31" toId="32">
+<dataflow id="409" from="rotations_2" to="empty_129" fromId="31" toId="32">
 </dataflow>
 <dataflow id="410" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="175" toId="33">
 </dataflow>
 <dataflow id="411" from="rotations_2" to="specinterface_ln0" fromId="31" toId="33">
 </dataflow>
-<dataflow id="412" from="empty_38" to="specinterface_ln0" fromId="178" toId="33">
+<dataflow id="412" from="empty_24" to="specinterface_ln0" fromId="178" toId="33">
 </dataflow>
 <dataflow id="413" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="33">
 </dataflow>
 <dataflow id="414" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="33">
 </dataflow>
-<dataflow id="415" from="empty_14" to="specinterface_ln0" fromId="183" toId="33">
+<dataflow id="415" from="empty_10" to="specinterface_ln0" fromId="183" toId="33">
 </dataflow>
 <dataflow id="416" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="33">
 </dataflow>
 <dataflow id="417" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="33">
 </dataflow>
-<dataflow id="418" from="empty_14" to="specinterface_ln0" fromId="183" toId="33">
+<dataflow id="418" from="empty_10" to="specinterface_ln0" fromId="183" toId="33">
 </dataflow>
-<dataflow id="419" from="empty_14" to="specinterface_ln0" fromId="183" toId="33">
+<dataflow id="419" from="empty_10" to="specinterface_ln0" fromId="183" toId="33">
 </dataflow>
-<dataflow id="420" from="empty_14" to="specinterface_ln0" fromId="183" toId="33">
+<dataflow id="420" from="empty_10" to="specinterface_ln0" fromId="183" toId="33">
 </dataflow>
 <dataflow id="421" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="33">
 </dataflow>
@@ -2740,9 +2740,9 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="424" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="33">
 </dataflow>
-<dataflow id="425" from="empty_14" to="specinterface_ln0" fromId="183" toId="33">
+<dataflow id="425" from="empty_10" to="specinterface_ln0" fromId="183" toId="33">
 </dataflow>
-<dataflow id="426" from="empty_14" to="specinterface_ln0" fromId="183" toId="33">
+<dataflow id="426" from="empty_10" to="specinterface_ln0" fromId="183" toId="33">
 </dataflow>
 <dataflow id="427" from="StgValue_196" to="specinterface_ln0" fromId="196" toId="33">
 </dataflow>
@@ -2752,45 +2752,45 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="430" from="StgValue_240" to="rotations_3" fromId="240" toId="34">
 </dataflow>
-<dataflow id="431" from="_ssdm_op_SpecChannel" to="empty_133" fromId="242" toId="35">
+<dataflow id="431" from="_ssdm_op_SpecChannel" to="empty_130" fromId="242" toId="35">
 </dataflow>
-<dataflow id="433" from="rotations_3_str" to="empty_133" fromId="432" toId="35">
+<dataflow id="433" from="rotations_3_str" to="empty_130" fromId="432" toId="35">
 </dataflow>
-<dataflow id="434" from="StgValue_173" to="empty_133" fromId="173" toId="35">
+<dataflow id="434" from="StgValue_173" to="empty_130" fromId="173" toId="35">
 </dataflow>
-<dataflow id="435" from="p_str" to="empty_133" fromId="247" toId="35">
+<dataflow id="435" from="p_str" to="empty_130" fromId="247" toId="35">
 </dataflow>
-<dataflow id="436" from="p_str" to="empty_133" fromId="247" toId="35">
+<dataflow id="436" from="p_str" to="empty_130" fromId="247" toId="35">
 </dataflow>
-<dataflow id="437" from="StgValue_250" to="empty_133" fromId="250" toId="35">
+<dataflow id="437" from="StgValue_250" to="empty_130" fromId="250" toId="35">
 </dataflow>
-<dataflow id="438" from="StgValue_250" to="empty_133" fromId="250" toId="35">
+<dataflow id="438" from="StgValue_250" to="empty_130" fromId="250" toId="35">
 </dataflow>
-<dataflow id="439" from="rotations_3" to="empty_133" fromId="34" toId="35">
+<dataflow id="439" from="rotations_3" to="empty_130" fromId="34" toId="35">
 </dataflow>
-<dataflow id="440" from="rotations_3" to="empty_133" fromId="34" toId="35">
+<dataflow id="440" from="rotations_3" to="empty_130" fromId="34" toId="35">
 </dataflow>
 <dataflow id="441" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="175" toId="36">
 </dataflow>
 <dataflow id="442" from="rotations_3" to="specinterface_ln0" fromId="34" toId="36">
 </dataflow>
-<dataflow id="443" from="empty_38" to="specinterface_ln0" fromId="178" toId="36">
+<dataflow id="443" from="empty_24" to="specinterface_ln0" fromId="178" toId="36">
 </dataflow>
 <dataflow id="444" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="36">
 </dataflow>
 <dataflow id="445" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="36">
 </dataflow>
-<dataflow id="446" from="empty_14" to="specinterface_ln0" fromId="183" toId="36">
+<dataflow id="446" from="empty_10" to="specinterface_ln0" fromId="183" toId="36">
 </dataflow>
 <dataflow id="447" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="36">
 </dataflow>
 <dataflow id="448" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="36">
 </dataflow>
-<dataflow id="449" from="empty_14" to="specinterface_ln0" fromId="183" toId="36">
+<dataflow id="449" from="empty_10" to="specinterface_ln0" fromId="183" toId="36">
 </dataflow>
-<dataflow id="450" from="empty_14" to="specinterface_ln0" fromId="183" toId="36">
+<dataflow id="450" from="empty_10" to="specinterface_ln0" fromId="183" toId="36">
 </dataflow>
-<dataflow id="451" from="empty_14" to="specinterface_ln0" fromId="183" toId="36">
+<dataflow id="451" from="empty_10" to="specinterface_ln0" fromId="183" toId="36">
 </dataflow>
 <dataflow id="452" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="36">
 </dataflow>
@@ -2800,9 +2800,9 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="455" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="36">
 </dataflow>
-<dataflow id="456" from="empty_14" to="specinterface_ln0" fromId="183" toId="36">
+<dataflow id="456" from="empty_10" to="specinterface_ln0" fromId="183" toId="36">
 </dataflow>
-<dataflow id="457" from="empty_14" to="specinterface_ln0" fromId="183" toId="36">
+<dataflow id="457" from="empty_10" to="specinterface_ln0" fromId="183" toId="36">
 </dataflow>
 <dataflow id="458" from="StgValue_196" to="specinterface_ln0" fromId="196" toId="36">
 </dataflow>
@@ -2812,45 +2812,45 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="461" from="StgValue_240" to="rotations_4" fromId="240" toId="37">
 </dataflow>
-<dataflow id="462" from="_ssdm_op_SpecChannel" to="empty_134" fromId="242" toId="38">
+<dataflow id="462" from="_ssdm_op_SpecChannel" to="empty_131" fromId="242" toId="38">
 </dataflow>
-<dataflow id="464" from="rotations_4_str" to="empty_134" fromId="463" toId="38">
+<dataflow id="464" from="rotations_4_str" to="empty_131" fromId="463" toId="38">
 </dataflow>
-<dataflow id="465" from="StgValue_173" to="empty_134" fromId="173" toId="38">
+<dataflow id="465" from="StgValue_173" to="empty_131" fromId="173" toId="38">
 </dataflow>
-<dataflow id="466" from="p_str" to="empty_134" fromId="247" toId="38">
+<dataflow id="466" from="p_str" to="empty_131" fromId="247" toId="38">
 </dataflow>
-<dataflow id="467" from="p_str" to="empty_134" fromId="247" toId="38">
+<dataflow id="467" from="p_str" to="empty_131" fromId="247" toId="38">
 </dataflow>
-<dataflow id="468" from="StgValue_250" to="empty_134" fromId="250" toId="38">
+<dataflow id="468" from="StgValue_250" to="empty_131" fromId="250" toId="38">
 </dataflow>
-<dataflow id="469" from="StgValue_250" to="empty_134" fromId="250" toId="38">
+<dataflow id="469" from="StgValue_250" to="empty_131" fromId="250" toId="38">
 </dataflow>
-<dataflow id="470" from="rotations_4" to="empty_134" fromId="37" toId="38">
+<dataflow id="470" from="rotations_4" to="empty_131" fromId="37" toId="38">
 </dataflow>
-<dataflow id="471" from="rotations_4" to="empty_134" fromId="37" toId="38">
+<dataflow id="471" from="rotations_4" to="empty_131" fromId="37" toId="38">
 </dataflow>
 <dataflow id="472" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="175" toId="39">
 </dataflow>
 <dataflow id="473" from="rotations_4" to="specinterface_ln0" fromId="37" toId="39">
 </dataflow>
-<dataflow id="474" from="empty_38" to="specinterface_ln0" fromId="178" toId="39">
+<dataflow id="474" from="empty_24" to="specinterface_ln0" fromId="178" toId="39">
 </dataflow>
 <dataflow id="475" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="39">
 </dataflow>
 <dataflow id="476" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="39">
 </dataflow>
-<dataflow id="477" from="empty_14" to="specinterface_ln0" fromId="183" toId="39">
+<dataflow id="477" from="empty_10" to="specinterface_ln0" fromId="183" toId="39">
 </dataflow>
 <dataflow id="478" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="39">
 </dataflow>
 <dataflow id="479" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="39">
 </dataflow>
-<dataflow id="480" from="empty_14" to="specinterface_ln0" fromId="183" toId="39">
+<dataflow id="480" from="empty_10" to="specinterface_ln0" fromId="183" toId="39">
 </dataflow>
-<dataflow id="481" from="empty_14" to="specinterface_ln0" fromId="183" toId="39">
+<dataflow id="481" from="empty_10" to="specinterface_ln0" fromId="183" toId="39">
 </dataflow>
-<dataflow id="482" from="empty_14" to="specinterface_ln0" fromId="183" toId="39">
+<dataflow id="482" from="empty_10" to="specinterface_ln0" fromId="183" toId="39">
 </dataflow>
 <dataflow id="483" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="39">
 </dataflow>
@@ -2860,9 +2860,9 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="486" from="StgValue_180" to="specinterface_ln0" fromId="180" toId="39">
 </dataflow>
-<dataflow id="487" from="empty_14" to="specinterface_ln0" fromId="183" toId="39">
+<dataflow id="487" from="empty_10" to="specinterface_ln0" fromId="183" toId="39">
 </dataflow>
-<dataflow id="488" from="empty_14" to="specinterface_ln0" fromId="183" toId="39">
+<dataflow id="488" from="empty_10" to="specinterface_ln0" fromId="183" toId="39">
 </dataflow>
 <dataflow id="489" from="StgValue_196" to="specinterface_ln0" fromId="196" toId="39">
 </dataflow>
@@ -2904,11 +2904,11 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="513" from="StgValue_512" to="tmp" fromId="512" toId="52">
 </dataflow>
-<dataflow id="514" from="tmp" to="empty_135" fromId="52" toId="53">
+<dataflow id="514" from="tmp" to="empty_132" fromId="52" toId="53">
 </dataflow>
-<dataflow id="515" from="r_cast173" to="empty_135" fromId="51" toId="53">
+<dataflow id="515" from="r_cast173" to="empty_132" fromId="51" toId="53">
 </dataflow>
-<dataflow id="517" from="_ssdm_op_Wait" to="empty_136" fromId="516" toId="54">
+<dataflow id="517" from="_ssdm_op_Wait" to="empty_133" fromId="516" toId="54">
 </dataflow>
 <dataflow id="519" from="qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.1" to="call_ln762" fromId="518" toId="55">
 </dataflow>
@@ -2926,7 +2926,7 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="526" from="trunc_ln762" to="call_ln762" fromId="50" toId="55">
 </dataflow>
-<dataflow id="527" from="empty_135" to="call_ln762" fromId="53" toId="55">
+<dataflow id="527" from="empty_132" to="call_ln762" fromId="53" toId="55">
 </dataflow>
 <dataflow id="528" from="add_ln762" to="store_ln762" fromId="48" toId="56">
 </dataflow>
@@ -2954,7 +2954,7 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="543" from="_ssdm_op_SpecLoopName" to="specloopname_ln762" fromId="542" toId="63">
 </dataflow>
-<dataflow id="545" from="empty_3" to="specloopname_ln762" fromId="544" toId="63">
+<dataflow id="545" from="empty_29" to="specloopname_ln762" fromId="544" toId="63">
 </dataflow>
 <dataflow id="546" from="qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.1" to="call_ln762" fromId="518" toId="64">
 </dataflow>
@@ -2972,7 +2972,7 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="553" from="trunc_ln762" to="call_ln762" fromId="50" toId="64">
 </dataflow>
-<dataflow id="554" from="empty_135" to="call_ln762" fromId="53" toId="64">
+<dataflow id="554" from="empty_132" to="call_ln762" fromId="53" toId="64">
 </dataflow>
 <dataflow id="555" from="batch_num" to="batch_num_2" fromId="58" toId="66">
 </dataflow>
@@ -3000,7 +3000,7 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="569" from="StgValue_501" to="cmp60" fromId="501" toId="73">
 </dataflow>
-<dataflow id="570" from="_ssdm_op_Wait" to="empty_138" fromId="516" toId="74">
+<dataflow id="570" from="_ssdm_op_Wait" to="empty_135" fromId="516" toId="74">
 </dataflow>
 <dataflow id="571" from="StgValue_173" to="r_2" fromId="173" toId="75">
 </dataflow>
@@ -3012,11 +3012,11 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="575" from="CONFIG_BATCH_CNTS_1_addr" to="CONFIG_BATCH_CNTS_1_load" fromId="71" toId="79">
 </dataflow>
-<dataflow id="576" from="seq_cnt_load" to="empty_137" fromId="78" toId="80">
+<dataflow id="576" from="seq_cnt_load" to="empty_134" fromId="78" toId="80">
 </dataflow>
 <dataflow id="577" from="CONFIG_BATCH_CNTS_1_load" to="add_ln785" fromId="79" toId="81">
 </dataflow>
-<dataflow id="578" from="empty_137" to="add_ln785" fromId="80" toId="81">
+<dataflow id="578" from="empty_134" to="add_ln785" fromId="80" toId="81">
 </dataflow>
 <dataflow id="580" from="qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.3" to="call_ln785" fromId="579" toId="82">
 </dataflow>
@@ -3096,7 +3096,7 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="619" from="_ssdm_op_SpecLoopName" to="specloopname_ln783" fromId="542" toId="85">
 </dataflow>
-<dataflow id="621" from="empty_6" to="specloopname_ln783" fromId="620" toId="85">
+<dataflow id="621" from="empty_2" to="specloopname_ln783" fromId="620" toId="85">
 </dataflow>
 <dataflow id="622" from="CONFIG_BATCH_CNTS_1_load" to="CONFIG_BATCH_CNTS_1_load_cast16" fromId="79" toId="86">
 </dataflow>
@@ -3104,7 +3104,7 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="624" from="StgValue_512" to="icmp_ln785" fromId="512" toId="87">
 </dataflow>
-<dataflow id="625" from="_ssdm_op_Wait" to="empty_139" fromId="516" toId="88">
+<dataflow id="625" from="_ssdm_op_Wait" to="empty_136" fromId="516" toId="88">
 </dataflow>
 <dataflow id="626" from="seq_cnt_load" to="seq_cnt_3" fromId="78" toId="89">
 </dataflow>
@@ -3228,7 +3228,7 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="688" from="rotations_4_read" to="trunc_ln815" fromId="117" toId="118">
 </dataflow>
-<dataflow id="689" from="trunc_ln815" to="empty_140" fromId="118" toId="119">
+<dataflow id="689" from="trunc_ln815" to="empty_137" fromId="118" toId="119">
 </dataflow>
 <dataflow id="691" from="_ssdm_op_Read.ap_fifo.volatile.i32P0A" to="rot_row1" fromId="690" toId="120">
 </dataflow>
@@ -3290,7 +3290,7 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="721" from="rot_col" to="call_ln842" fromId="124" toId="127">
 </dataflow>
-<dataflow id="722" from="empty_140" to="call_ln842" fromId="119" toId="127">
+<dataflow id="722" from="empty_137" to="call_ln842" fromId="119" toId="127">
 </dataflow>
 <dataflow id="723" from="cmp60" to="call_ln842" fromId="73" toId="127">
 </dataflow>
@@ -3304,7 +3304,7 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="728" from="_ssdm_op_SpecLoopName" to="specloopname_ln809" fromId="542" toId="131">
 </dataflow>
-<dataflow id="730" from="empty_7" to="specloopname_ln809" fromId="729" toId="131">
+<dataflow id="730" from="empty_45" to="specloopname_ln809" fromId="729" toId="131">
 </dataflow>
 <dataflow id="731" from="qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin" to="call_ln842" fromId="705" toId="132">
 </dataflow>
@@ -3338,7 +3338,7 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="746" from="rot_col" to="call_ln842" fromId="124" toId="132">
 </dataflow>
-<dataflow id="747" from="empty_140" to="call_ln842" fromId="119" toId="132">
+<dataflow id="747" from="empty_137" to="call_ln842" fromId="119" toId="132">
 </dataflow>
 <dataflow id="748" from="cmp60" to="call_ln842" fromId="73" toId="132">
 </dataflow>
@@ -3362,7 +3362,7 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="758" from="StgValue_512" to="tmp_10" fromId="512" toId="139">
 </dataflow>
-<dataflow id="759" from="_ssdm_op_Wait" to="empty_141" fromId="516" toId="140">
+<dataflow id="759" from="_ssdm_op_Wait" to="empty_138" fromId="516" toId="140">
 </dataflow>
 <dataflow id="761" from="qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.2" to="call_ln849" fromId="760" toId="141">
 </dataflow>
@@ -3396,7 +3396,7 @@ xlx_merge_loop.col_assign_loop.9_begin:7 %br_ln849 = br void %col_assign_loop
 </dataflow>
 <dataflow id="776" from="_ssdm_op_SpecLoopName" to="specloopname_ln849" fromId="542" toId="145">
 </dataflow>
-<dataflow id="778" from="empty_11" to="specloopname_ln849" fromId="777" toId="145">
+<dataflow id="778" from="empty_6" to="specloopname_ln849" fromId="777" toId="145">
 </dataflow>
 <dataflow id="779" from="qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.2" to="call_ln849" fromId="760" toId="146">
 </dataflow>

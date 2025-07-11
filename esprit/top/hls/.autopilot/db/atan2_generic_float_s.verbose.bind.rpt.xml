@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'atan2_generic_float_s'" level="0">
-<item name = "Date">Fri Jul 11 19:01:54 2025
+<item name = "Date">Fri Jul 11 20:47:00 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">10.00 ns, 7.057 ns, 2.70 ns</column>
+<column name="ap_clk">20.00 ns, 12.480 ns, 5.40 ns</column>
 </table>
 </item>
 </section>
@@ -24,14 +24,14 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">1, 53, 10.000 ns, 0.530 us, 1, 53, no</column>
+<column name="">1, 49, 20.000 ns, 0.980 us, 1, 49, no</column>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="grp_atan2_generic_float_Pipeline_1_fu_120">atan2_generic_float_Pipeline_1, 44, 44, 0.440 us, 0.440 us, 43, 43, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_atan2_generic_float_Pipeline_1_fu_120">atan2_generic_float_Pipeline_1, 44, 44, 0.880 us, 0.880 us, 43, 43, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">

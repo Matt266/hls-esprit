@@ -22,7 +22,7 @@ port (
     vectorDoAsStrm_din : OUT STD_LOGIC_VECTOR (31 downto 0);
     vectorDoAsStrm_full_n : IN STD_LOGIC;
     vectorDoAsStrm_write : OUT STD_LOGIC;
-    numberSources : OUT STD_LOGIC_VECTOR (31 downto 0);
+    numberSources : OUT STD_LOGIC_VECTOR (1 downto 0);
     ap_clk : IN STD_LOGIC;
     ap_rst : IN STD_LOGIC;
     p_read_ap_vld : IN STD_LOGIC;
@@ -95,8 +95,8 @@ attribute shreg_extract : string;
     signal mdl_4_U0_ap_ready : STD_LOGIC;
     signal mdl_4_U0_args_num_snapshots_read : STD_LOGIC;
     signal mdl_4_U0_vectorCovarianceEigvalsStrm_read : STD_LOGIC;
-    signal mdl_4_U0_ap_return_0 : STD_LOGIC_VECTOR (31 downto 0);
-    signal mdl_4_U0_ap_return_1 : STD_LOGIC_VECTOR (31 downto 0);
+    signal mdl_4_U0_ap_return_0 : STD_LOGIC_VECTOR (1 downto 0);
+    signal mdl_4_U0_ap_return_1 : STD_LOGIC_VECTOR (1 downto 0);
     signal ap_channel_done_number_sources_c1_channel : STD_LOGIC;
     signal number_sources_c1_channel_full_n : STD_LOGIC;
     signal ap_sync_reg_channel_write_number_sources_c1_channel : STD_LOGIC := '0';
@@ -171,7 +171,7 @@ attribute shreg_extract : string;
     signal output_number_sources_U0_ap_continue : STD_LOGIC;
     signal output_number_sources_U0_ap_idle : STD_LOGIC;
     signal output_number_sources_U0_ap_ready : STD_LOGIC;
-    signal output_number_sources_U0_numberSourcesOut : STD_LOGIC_VECTOR (31 downto 0);
+    signal output_number_sources_U0_numberSourcesOut : STD_LOGIC_VECTOR (1 downto 0);
     signal args_Delta_c_full_n : STD_LOGIC;
     signal args_Delta_c_dout : STD_LOGIC_VECTOR (31 downto 0);
     signal args_Delta_c_num_data_valid : STD_LOGIC_VECTOR (4 downto 0);
@@ -217,11 +217,11 @@ attribute shreg_extract : string;
     signal matrixCovarianceEigvecsStrm_num_data_valid : STD_LOGIC_VECTOR (4 downto 0);
     signal matrixCovarianceEigvecsStrm_fifo_cap : STD_LOGIC_VECTOR (4 downto 0);
     signal matrixCovarianceEigvecsStrm_empty_n : STD_LOGIC;
-    signal number_sources_c_channel_dout : STD_LOGIC_VECTOR (31 downto 0);
+    signal number_sources_c_channel_dout : STD_LOGIC_VECTOR (1 downto 0);
     signal number_sources_c_channel_num_data_valid : STD_LOGIC_VECTOR (2 downto 0);
     signal number_sources_c_channel_fifo_cap : STD_LOGIC_VECTOR (2 downto 0);
     signal number_sources_c_channel_empty_n : STD_LOGIC;
-    signal number_sources_c1_channel_dout : STD_LOGIC_VECTOR (31 downto 0);
+    signal number_sources_c1_channel_dout : STD_LOGIC_VECTOR (1 downto 0);
     signal number_sources_c1_channel_num_data_valid : STD_LOGIC_VECTOR (2 downto 0);
     signal number_sources_c1_channel_fifo_cap : STD_LOGIC_VECTOR (2 downto 0);
     signal number_sources_c1_channel_empty_n : STD_LOGIC;
@@ -418,8 +418,8 @@ attribute shreg_extract : string;
         vectorCovarianceEigvalsStrm_fifo_cap : IN STD_LOGIC_VECTOR (2 downto 0);
         vectorCovarianceEigvalsStrm_empty_n : IN STD_LOGIC;
         vectorCovarianceEigvalsStrm_read : OUT STD_LOGIC;
-        ap_return_0 : OUT STD_LOGIC_VECTOR (31 downto 0);
-        ap_return_1 : OUT STD_LOGIC_VECTOR (31 downto 0) );
+        ap_return_0 : OUT STD_LOGIC_VECTOR (1 downto 0);
+        ap_return_1 : OUT STD_LOGIC_VECTOR (1 downto 0) );
     end component;
 
 
@@ -435,7 +435,7 @@ attribute shreg_extract : string;
         ap_ready : OUT STD_LOGIC;
         start_out : OUT STD_LOGIC;
         start_write : OUT STD_LOGIC;
-        p_read : IN STD_LOGIC_VECTOR (31 downto 0);
+        p_read : IN STD_LOGIC_VECTOR (1 downto 0);
         matrixCovarianceEigvecsStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
         matrixCovarianceEigvecsStrm_num_data_valid : IN STD_LOGIC_VECTOR (4 downto 0);
         matrixCovarianceEigvecsStrm_fifo_cap : IN STD_LOGIC_VECTOR (4 downto 0);
@@ -595,8 +595,8 @@ attribute shreg_extract : string;
         ap_continue : IN STD_LOGIC;
         ap_idle : OUT STD_LOGIC;
         ap_ready : OUT STD_LOGIC;
-        numberSourceIn : IN STD_LOGIC_VECTOR (31 downto 0);
-        numberSourcesOut : OUT STD_LOGIC_VECTOR (31 downto 0) );
+        numberSourceIn : IN STD_LOGIC_VECTOR (1 downto 0);
+        numberSourcesOut : OUT STD_LOGIC_VECTOR (1 downto 0) );
     end component;
 
 
@@ -685,16 +685,16 @@ attribute shreg_extract : string;
     end component;
 
 
-    component top_fifo_w32_d2_S_x IS
+    component top_fifo_w2_d2_S IS
     port (
         clk : IN STD_LOGIC;
         reset : IN STD_LOGIC;
         if_read_ce : IN STD_LOGIC;
         if_write_ce : IN STD_LOGIC;
-        if_din : IN STD_LOGIC_VECTOR (31 downto 0);
+        if_din : IN STD_LOGIC_VECTOR (1 downto 0);
         if_full_n : OUT STD_LOGIC;
         if_write : IN STD_LOGIC;
-        if_dout : OUT STD_LOGIC_VECTOR (31 downto 0);
+        if_dout : OUT STD_LOGIC_VECTOR (1 downto 0);
         if_num_data_valid : OUT STD_LOGIC_VECTOR (2 downto 0);
         if_fifo_cap : OUT STD_LOGIC_VECTOR (2 downto 0);
         if_empty_n : OUT STD_LOGIC;
@@ -1248,7 +1248,7 @@ begin
         if_empty_n => matrixCovarianceEigvecsStrm_empty_n,
         if_read => partition_least_squares_4_U0_matrixCovarianceEigvecsStrm_read);
 
-    number_sources_c_channel_U : component top_fifo_w32_d2_S_x
+    number_sources_c_channel_U : component top_fifo_w2_d2_S
     port map (
         clk => ap_clk,
         reset => ap_rst,
@@ -1263,7 +1263,7 @@ begin
         if_empty_n => number_sources_c_channel_empty_n,
         if_read => output_number_sources_U0_ap_ready);
 
-    number_sources_c1_channel_U : component top_fifo_w32_d2_S_x
+    number_sources_c1_channel_U : component top_fifo_w2_d2_S
     port map (
         clk => ap_clk,
         reset => ap_rst,

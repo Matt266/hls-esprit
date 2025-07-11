@@ -301,7 +301,7 @@ initial begin
 #0 grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158_ap_start_reg = 1'b0;
 end
 
-top_receive_input_in_real_RAM_AUTO_1R1W #(
+top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -315,7 +315,7 @@ A_re_U(
     .q0(A_re_q0)
 );
 
-top_receive_input_in_real_RAM_AUTO_1R1W #(
+top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -329,7 +329,7 @@ A_re_1_U(
     .q0(A_re_1_q0)
 );
 
-top_receive_input_in_real_RAM_AUTO_1R1W #(
+top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -343,7 +343,7 @@ A_re_2_U(
     .q0(A_re_2_q0)
 );
 
-top_receive_input_in_real_RAM_AUTO_1R1W #(
+top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -357,7 +357,7 @@ A_re_3_U(
     .q0(A_re_3_q0)
 );
 
-top_receive_input_in_real_RAM_AUTO_1R1W #(
+top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -371,7 +371,7 @@ A_im_U(
     .q0(A_im_q0)
 );
 
-top_receive_input_in_real_RAM_AUTO_1R1W #(
+top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -385,7 +385,7 @@ A_im_1_U(
     .q0(A_im_1_q0)
 );
 
-top_receive_input_in_real_RAM_AUTO_1R1W #(
+top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -399,7 +399,7 @@ A_im_2_U(
     .q0(A_im_2_q0)
 );
 
-top_receive_input_in_real_RAM_AUTO_1R1W #(
+top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -413,7 +413,7 @@ A_im_3_U(
     .q0(A_im_3_q0)
 );
 
-top_receive_input_in_real_RAM_AUTO_1R1W #(
+top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -427,7 +427,7 @@ B_re_U(
     .q0(B_re_q0)
 );
 
-top_receive_input_in_real_RAM_AUTO_1R1W #(
+top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -441,7 +441,7 @@ B_re_1_U(
     .q0(B_re_1_q0)
 );
 
-top_receive_input_in_real_RAM_AUTO_1R1W #(
+top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -455,7 +455,7 @@ B_re_2_U(
     .q0(B_re_2_q0)
 );
 
-top_receive_input_in_real_RAM_AUTO_1R1W #(
+top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -469,7 +469,7 @@ B_re_3_U(
     .q0(B_re_3_q0)
 );
 
-top_receive_input_in_real_RAM_AUTO_1R1W #(
+top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -483,7 +483,7 @@ B_im_U(
     .q0(B_im_q0)
 );
 
-top_receive_input_in_real_RAM_AUTO_1R1W #(
+top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -497,7 +497,7 @@ B_im_1_U(
     .q0(B_im_1_q0)
 );
 
-top_receive_input_in_real_RAM_AUTO_1R1W #(
+top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))
@@ -511,7 +511,7 @@ B_im_2_U(
     .q0(B_im_2_q0)
 );
 
-top_receive_input_in_real_RAM_AUTO_1R1W #(
+top_matrixMultiply_1_A_re_RAM_AUTO_1R1W #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))

@@ -16,15 +16,15 @@ set C_modelName {output_number_sources}
 set C_modelType { void 0 }
 set ap_memory_interface_dict [dict create]
 set C_modelArgList {
-	{ numberSourceIn int 32 regular  }
-	{ numberSourcesOut int 32 regular {pointer 1}  }
+	{ numberSourceIn int 2 regular  }
+	{ numberSourcesOut int 2 regular {pointer 1}  }
 }
 set hasAXIMCache 0
 set hasAXIML2Cache 0
 set AXIMCacheInstDict [dict create]
 set C_modelArgMapList {[ 
-	{ "Name" : "numberSourceIn", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
- 	{ "Name" : "numberSourcesOut", "interface" : "wire", "bitwidth" : 32, "direction" : "WRITEONLY"} ]}
+	{ "Name" : "numberSourceIn", "interface" : "wire", "bitwidth" : 2, "direction" : "READONLY"} , 
+ 	{ "Name" : "numberSourcesOut", "interface" : "wire", "bitwidth" : 2, "direction" : "WRITEONLY"} ]}
 # RTL Port declarations: 
 set portNum 9
 set portList { 
@@ -35,8 +35,8 @@ set portList {
 	{ ap_continue sc_in sc_logic 1 continue -1 } 
 	{ ap_idle sc_out sc_logic 1 done -1 } 
 	{ ap_ready sc_out sc_logic 1 ready -1 } 
-	{ numberSourceIn sc_in sc_lv 32 signal 0 } 
-	{ numberSourcesOut sc_out sc_lv 32 signal 1 } 
+	{ numberSourceIn sc_in sc_lv 2 signal 0 } 
+	{ numberSourcesOut sc_out sc_lv 2 signal 1 } 
 }
 set NewPortList {[ 
 	{ "name": "ap_clk", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "clock", "bundle":{"name": "ap_clk", "role": "default" }} , 
@@ -46,8 +46,8 @@ set NewPortList {[
  	{ "name": "ap_continue", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "continue", "bundle":{"name": "ap_continue", "role": "default" }} , 
  	{ "name": "ap_idle", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "done", "bundle":{"name": "ap_idle", "role": "default" }} , 
  	{ "name": "ap_ready", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "ready", "bundle":{"name": "ap_ready", "role": "default" }} , 
- 	{ "name": "numberSourceIn", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "numberSourceIn", "role": "default" }} , 
- 	{ "name": "numberSourcesOut", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "numberSourcesOut", "role": "default" }}  ]}
+ 	{ "name": "numberSourceIn", "direction": "in", "datatype": "sc_lv", "bitwidth":2, "type": "signal", "bundle":{"name": "numberSourceIn", "role": "default" }} , 
+ 	{ "name": "numberSourcesOut", "direction": "out", "datatype": "sc_lv", "bitwidth":2, "type": "signal", "bundle":{"name": "numberSourcesOut", "role": "default" }}  ]}
 
 set RtlHierarchyInfo {[
 	{"ID" : "0", "Level" : "0", "Path" : "`AUTOTB_DUT_INST", "Parent" : "",
@@ -85,6 +85,6 @@ set PipelineEnableSignalInfo {[
 ]}
 
 set Spec2ImplPortList { 
-	numberSourceIn { ap_none {  { numberSourceIn in_data 0 32 } } }
-	numberSourcesOut { ap_none {  { numberSourcesOut out_data 1 32 } } }
+	numberSourceIn { ap_none {  { numberSourceIn in_data 0 2 } } }
+	numberSourcesOut { ap_none {  { numberSourcesOut out_data 1 2 } } }
 }
