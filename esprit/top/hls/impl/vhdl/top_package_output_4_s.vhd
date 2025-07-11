@@ -196,7 +196,7 @@ attribute shreg_extract : string;
     end component;
 
 
-    component top_package_output_4_s_packet_data_RAM_AUTO_1R1W IS
+    component top_receive_input_in_real_RAM_AUTO_1R1W IS
     generic (
         DataWidth : INTEGER;
         AddressRange : INTEGER;
@@ -246,7 +246,7 @@ attribute shreg_extract : string;
 
 
 begin
-    packet_data_U : component top_package_output_4_s_packet_data_RAM_AUTO_1R1W
+    packet_data_U : component top_receive_input_in_real_RAM_AUTO_1R1W
     generic map (
         DataWidth => 32,
         AddressRange => 4,

@@ -1790,7 +1790,7 @@
 					<Obj>
 						<type>0</type>
 						<id>39</id>
-						<name>tmp_34</name>
+						<name>tmp_37</name>
 						<fileName>./esprit_utils.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>48</lineNumber>
@@ -1983,7 +1983,7 @@
 					<Obj>
 						<type>0</type>
 						<id>42</id>
-						<name>tmp_35</name>
+						<name>tmp_38</name>
 						<fileName>./esprit_utils.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>49</lineNumber>

@@ -70,7 +70,7 @@ newFuncRoot:2 %indvar_flatten13 = alloca i32 1
 
 <Node id="6" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm_i, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
+newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm_i, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -85,7 +85,7 @@ newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i
 
 <Node id="7" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:4 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTempPhiStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
+newFuncRoot:4 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTempPhiStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -477,7 +477,7 @@ for.inc46.i:4 %speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoop
 
 <Node id="26" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc46.i:8 %specpipeline_ln97 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15
+for.inc46.i:8 %specpipeline_ln97 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln97"/></StgValue>
@@ -508,7 +508,7 @@ for.inc46.i:9 %matrixTinStrm_i_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i
 
 <Node id="31" bw="32" op_0_bw="32" op_1_bw="0">
 <![CDATA[
-xlx_occurrence.if.then.2:0 %rbegin_i = specregionbegin i32 @_ssdm_op_SpecRegionBegin, void @empty_17
+xlx_occurrence.if.then.2:0 %rbegin_i = specregionbegin i32 @_ssdm_op_SpecRegionBegin, void @empty_16
 
 ]]></Node>
 <StgValue><ssdm name="rbegin_i"/></StgValue>
@@ -540,7 +540,7 @@ xlx_occurrence.if.then.2:1 %write_ln100 = write void @_ssdm_op_Write.ap_fifo.vol
 
 <Node id="33" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0">
 <![CDATA[
-xlx_occurrence.if.then.2:2 %specoccurrence_ln101 = specoccurrence void @_ssdm_op_SpecOccurrence, i64 3, void @empty_15
+xlx_occurrence.if.then.2:2 %specoccurrence_ln101 = specoccurrence void @_ssdm_op_SpecOccurrence, i64 3, void @empty_14
 
 ]]></Node>
 <StgValue><ssdm name="specoccurrence_ln101"/></StgValue>
@@ -556,7 +556,7 @@ xlx_occurrence.if.then.2:2 %specoccurrence_ln101 = specoccurrence void @_ssdm_op
 
 <Node id="34" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32">
 <![CDATA[
-xlx_occurrence.if.then.2:3 %rend_i = specregionend i32 @_ssdm_op_SpecRegionEnd, void @empty_17, i32 %rbegin_i
+xlx_occurrence.if.then.2:3 %rend_i = specregionend i32 @_ssdm_op_SpecRegionEnd, void @empty_16, i32 %rbegin_i
 
 ]]></Node>
 <StgValue><ssdm name="rend_i"/></StgValue>
@@ -608,17 +608,17 @@ xlx_occurrence.if.then.2:4 %br_ln101 = br void %for.inc43.i
 </dataflow>
 <dataflow id="63" from="StgValue_61" to="specinterface_ln0" fromId="61" toId="8">
 </dataflow>
-<dataflow id="65" from="empty_15" to="specinterface_ln0" fromId="64" toId="8">
+<dataflow id="65" from="empty_14" to="specinterface_ln0" fromId="64" toId="8">
 </dataflow>
 <dataflow id="66" from="StgValue_61" to="specinterface_ln0" fromId="61" toId="8">
 </dataflow>
 <dataflow id="67" from="StgValue_61" to="specinterface_ln0" fromId="61" toId="8">
 </dataflow>
-<dataflow id="68" from="empty_15" to="specinterface_ln0" fromId="64" toId="8">
+<dataflow id="68" from="empty_14" to="specinterface_ln0" fromId="64" toId="8">
 </dataflow>
-<dataflow id="69" from="empty_15" to="specinterface_ln0" fromId="64" toId="8">
+<dataflow id="69" from="empty_14" to="specinterface_ln0" fromId="64" toId="8">
 </dataflow>
-<dataflow id="70" from="empty_15" to="specinterface_ln0" fromId="64" toId="8">
+<dataflow id="70" from="empty_14" to="specinterface_ln0" fromId="64" toId="8">
 </dataflow>
 <dataflow id="71" from="StgValue_61" to="specinterface_ln0" fromId="61" toId="8">
 </dataflow>
@@ -628,9 +628,9 @@ xlx_occurrence.if.then.2:4 %br_ln101 = br void %for.inc43.i
 </dataflow>
 <dataflow id="74" from="StgValue_61" to="specinterface_ln0" fromId="61" toId="8">
 </dataflow>
-<dataflow id="75" from="empty_15" to="specinterface_ln0" fromId="64" toId="8">
+<dataflow id="75" from="empty_14" to="specinterface_ln0" fromId="64" toId="8">
 </dataflow>
-<dataflow id="76" from="empty_15" to="specinterface_ln0" fromId="64" toId="8">
+<dataflow id="76" from="empty_14" to="specinterface_ln0" fromId="64" toId="8">
 </dataflow>
 <dataflow id="78" from="StgValue_77" to="specinterface_ln0" fromId="77" toId="8">
 </dataflow>
@@ -648,17 +648,17 @@ xlx_occurrence.if.then.2:4 %br_ln101 = br void %for.inc43.i
 </dataflow>
 <dataflow id="85" from="StgValue_61" to="specinterface_ln0" fromId="61" toId="9">
 </dataflow>
-<dataflow id="86" from="empty_15" to="specinterface_ln0" fromId="64" toId="9">
+<dataflow id="86" from="empty_14" to="specinterface_ln0" fromId="64" toId="9">
 </dataflow>
 <dataflow id="87" from="StgValue_61" to="specinterface_ln0" fromId="61" toId="9">
 </dataflow>
 <dataflow id="88" from="StgValue_61" to="specinterface_ln0" fromId="61" toId="9">
 </dataflow>
-<dataflow id="89" from="empty_15" to="specinterface_ln0" fromId="64" toId="9">
+<dataflow id="89" from="empty_14" to="specinterface_ln0" fromId="64" toId="9">
 </dataflow>
-<dataflow id="90" from="empty_15" to="specinterface_ln0" fromId="64" toId="9">
+<dataflow id="90" from="empty_14" to="specinterface_ln0" fromId="64" toId="9">
 </dataflow>
-<dataflow id="91" from="empty_15" to="specinterface_ln0" fromId="64" toId="9">
+<dataflow id="91" from="empty_14" to="specinterface_ln0" fromId="64" toId="9">
 </dataflow>
 <dataflow id="92" from="StgValue_61" to="specinterface_ln0" fromId="61" toId="9">
 </dataflow>
@@ -668,9 +668,9 @@ xlx_occurrence.if.then.2:4 %br_ln101 = br void %for.inc43.i
 </dataflow>
 <dataflow id="95" from="StgValue_61" to="specinterface_ln0" fromId="61" toId="9">
 </dataflow>
-<dataflow id="96" from="empty_15" to="specinterface_ln0" fromId="64" toId="9">
+<dataflow id="96" from="empty_14" to="specinterface_ln0" fromId="64" toId="9">
 </dataflow>
-<dataflow id="97" from="empty_15" to="specinterface_ln0" fromId="64" toId="9">
+<dataflow id="97" from="empty_14" to="specinterface_ln0" fromId="64" toId="9">
 </dataflow>
 <dataflow id="98" from="StgValue_77" to="specinterface_ln0" fromId="77" toId="9">
 </dataflow>
@@ -770,7 +770,7 @@ xlx_occurrence.if.then.2:4 %br_ln101 = br void %for.inc43.i
 </dataflow>
 <dataflow id="157" from="StgValue_61" to="specpipeline_ln97" fromId="61" toId="33">
 </dataflow>
-<dataflow id="158" from="empty_15" to="specpipeline_ln97" fromId="64" toId="33">
+<dataflow id="158" from="empty_14" to="specpipeline_ln97" fromId="64" toId="33">
 </dataflow>
 <dataflow id="160" from="_ssdm_op_Read.ap_fifo.volatile.i64P0A" to="matrixTinStrm_i_read" fromId="159" toId="34">
 </dataflow>
@@ -778,7 +778,7 @@ xlx_occurrence.if.then.2:4 %br_ln101 = br void %for.inc43.i
 </dataflow>
 <dataflow id="163" from="_ssdm_op_SpecRegionBegin" to="rbegin_i" fromId="162" toId="35">
 </dataflow>
-<dataflow id="165" from="empty_17" to="rbegin_i" fromId="164" toId="35">
+<dataflow id="165" from="empty_16" to="rbegin_i" fromId="164" toId="35">
 </dataflow>
 <dataflow id="167" from="_ssdm_op_Write.ap_fifo.volatile.i64P0A" to="write_ln100" fromId="166" toId="36">
 </dataflow>
@@ -790,11 +790,11 @@ xlx_occurrence.if.then.2:4 %br_ln101 = br void %for.inc43.i
 </dataflow>
 <dataflow id="173" from="StgValue_172" to="specoccurrence_ln101" fromId="172" toId="37">
 </dataflow>
-<dataflow id="174" from="empty_15" to="specoccurrence_ln101" fromId="64" toId="37">
+<dataflow id="174" from="empty_14" to="specoccurrence_ln101" fromId="64" toId="37">
 </dataflow>
 <dataflow id="176" from="_ssdm_op_SpecRegionEnd" to="rend_i" fromId="175" toId="38">
 </dataflow>
-<dataflow id="177" from="empty_17" to="rend_i" fromId="164" toId="38">
+<dataflow id="177" from="empty_16" to="rend_i" fromId="164" toId="38">
 </dataflow>
 <dataflow id="178" from="rbegin_i" to="rend_i" fromId="35" toId="38">
 </dataflow>

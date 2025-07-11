@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'output_number_sources'" level="0">
-<item name = "Date">Fri Jul 11 15:54:53 2025
+<item name = "Date">Fri Jul 11 19:01:58 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">40.00 ns, 3.676 ns, 10.80 ns</column>
+<column name="ap_clk">10.00 ns, 3.676 ns, 2.70 ns</column>
 </table>
 </item>
 </section>

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s'
 ================================================================
-* Date:           Fri Jul 11 15:56:13 2025
+* Date:           Fri Jul 11 19:03:14 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -17,11 +17,11 @@
 ================================================================
 + Timing: 
     * Summary: 
-    +--------+----------+-----------+------------+
-    |  Clock |  Target  | Estimated | Uncertainty|
-    +--------+----------+-----------+------------+
-    |ap_clk  |  40.00 ns|  27.701 ns|    10.80 ns|
-    +--------+----------+-----------+------------+
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.114 ns|     2.70 ns|
+    +--------+----------+----------+------------+
 
 + Latency: 
     * Summary: 
@@ -29,20 +29,20 @@
     |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
     |   min   |   max   |    min   |    max   | min | max |   Type  |
     +---------+---------+----------+----------+-----+-----+---------+
-    |      153|      229|  6.120 us|  9.160 us|  153|  229|       no|
+    |      253|      369|  2.530 us|  3.690 us|  253|  369|       no|
     +---------+---------+----------+----------+-----+-----+---------+
 
     + Detail: 
         * Instance: 
-        +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-        |                                                                                             |                                                                                  |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
-        |                                           Instance                                          |                                      Module                                      |   min   |   max   |    min   |    max   | min | max |                      Type                     |
-        +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-        |grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236  |qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1  |        5|        5|  0.200 us|  0.200 us|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249  |qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3  |       22|       22|  0.880 us|  0.880 us|    2|    2|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273    |qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin    |       17|       17|  0.680 us|  0.680 us|   16|   16|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295  |qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2  |        5|        5|  0.200 us|  0.200 us|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+        +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
+        |                                                                                             |                                                                                  |  Latency (cycles) |   Latency (absolute)  |  Interval |                    Pipeline                   |
+        |                                           Instance                                          |                                      Module                                      |   min   |   max   |    min    |    max    | min | max |                      Type                     |
+        +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
+        |grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236  |qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1  |        5|        5|  50.000 ns|  50.000 ns|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249  |qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3  |       47|       47|   0.470 us|   0.470 us|    2|    2|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273    |qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin    |       27|       27|   0.270 us|   0.270 us|   16|   16|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295  |qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2  |        5|        5|  50.000 ns|  50.000 ns|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
 
         * Loop: 
         +-------------------+---------+---------+----------+-----------+-----------+-------+----------+
@@ -50,8 +50,8 @@
         |     Loop Name     |   min   |   max   |  Latency |  achieved |   target  | Count | Pipelined|
         +-------------------+---------+---------+----------+-----------+-----------+-------+----------+
         |- row_copy         |       21|       21|         7|          -|          -|      3|        no|
-        |- px               |      108|      184|   27 ~ 46|          -|          -|      4|        no|
-        | + rotate          |        0|       19|        19|          -|          -|  0 ~ 1|        no|
+        |- px               |      208|      324|   52 ~ 81|          -|          -|      4|        no|
+        | + rotate          |        0|       29|        29|          -|          -|  0 ~ 1|        no|
         |- row_assign_loop  |       21|       21|         7|          -|          -|      3|        no|
         +-------------------+---------+---------+----------+-----------+-----------+-------+----------+
 
@@ -67,37 +67,37 @@
 |DSP              |        -|     -|       -|       -|    -|
 |Expression       |        -|     -|       0|     191|    -|
 |FIFO             |        -|     -|     792|     536|    -|
-|Instance         |        0|    36|    9219|    5288|    -|
+|Instance         |        0|    36|   18350|    5914|    -|
 |Memory           |        0|     -|     257|      21|    0|
-|Multiplexer      |        -|     -|       0|     928|    -|
+|Multiplexer      |        -|     -|       0|     942|    -|
 |Register         |        -|     -|     434|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|    36|   10702|    6964|    0|
+|Total            |        0|    36|   19833|    7604|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
-|Utilization (%)  |        0|    ~0|       1|       1|    0|
+|Utilization (%)  |        0|    ~0|       2|       1|    0|
 +-----------------+---------+------+--------+--------+-----+
 
 + Detail: 
     * Instance: 
-    +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+----+------+------+-----+
-    |                                           Instance                                          |                                      Module                                      | BRAM_18K| DSP|  FF  |  LUT | URAM|
-    +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+----+------+------+-----+
-    |fadd_32ns_32ns_32_2_full_dsp_1_U980                                                          |fadd_32ns_32ns_32_2_full_dsp_1                                                    |        0|   2|   177|   194|    0|
-    |faddfsub_32ns_32ns_32_2_full_dsp_1_U979                                                      |faddfsub_32ns_32ns_32_2_full_dsp_1                                                |        0|   2|   177|   194|    0|
-    |faddfsub_32ns_32ns_32_2_full_dsp_1_U981                                                      |faddfsub_32ns_32ns_32_2_full_dsp_1                                                |        0|   2|   177|   194|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U982                                                           |fmul_32ns_32ns_32_2_max_dsp_1                                                     |        0|   3|   128|   135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U983                                                           |fmul_32ns_32ns_32_2_max_dsp_1                                                     |        0|   3|   128|   135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U984                                                           |fmul_32ns_32ns_32_2_max_dsp_1                                                     |        0|   3|   128|   135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U985                                                           |fmul_32ns_32ns_32_2_max_dsp_1                                                     |        0|   3|   128|   135|    0|
-    |grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273    |qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin    |        0|  18|  1440|  1923|    0|
-    |grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236  |qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1  |        0|   0|     9|   132|    0|
-    |grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295  |qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2  |        0|   0|     5|   106|    0|
-    |grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249  |qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3  |        0|   0|  6722|  2005|    0|
-    +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+----+------+------+-----+
-    |Total                                                                                        |                                                                                  |        0|  36|  9219|  5288|    0|
-    +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+----+------+------+-----+
+    +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+----+-------+------+-----+
+    |                                           Instance                                          |                                      Module                                      | BRAM_18K| DSP|   FF  |  LUT | URAM|
+    +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+----+-------+------+-----+
+    |faddfsub_32ns_32ns_32_4_full_dsp_1_U1011                                                     |faddfsub_32ns_32ns_32_4_full_dsp_1                                                |        0|   2|    227|   214|    0|
+    |faddfsub_32ns_32ns_32_4_full_dsp_1_U1012                                                     |faddfsub_32ns_32ns_32_4_full_dsp_1                                                |        0|   2|    227|   214|    0|
+    |faddfsub_32ns_32ns_32_4_full_dsp_1_U1013                                                     |faddfsub_32ns_32ns_32_4_full_dsp_1                                                |        0|   2|    227|   214|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1014                                                          |fmul_32ns_32ns_32_3_max_dsp_1                                                     |        0|   3|    128|   135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1015                                                          |fmul_32ns_32ns_32_3_max_dsp_1                                                     |        0|   3|    128|   135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1016                                                          |fmul_32ns_32ns_32_3_max_dsp_1                                                     |        0|   3|    128|   135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1017                                                          |fmul_32ns_32ns_32_3_max_dsp_1                                                     |        0|   3|    128|   135|    0|
+    |grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273    |qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin    |        0|  18|   3770|  2531|    0|
+    |grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236  |qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1  |        0|   0|      9|   132|    0|
+    |grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295  |qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2  |        0|   0|      5|   106|    0|
+    |grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249  |qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3  |        0|   0|  13373|  1963|    0|
+    +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+----+-------+------+-----+
+    |Total                                                                                        |                                                                                  |        0|  36|  18350|  5914|    0|
+    +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+----+-------+------+-----+
 
     * DSP: 
     N/A
@@ -165,6 +165,7 @@
     |grp_fu_823_p0       |  14|          3|   32|         96|
     |grp_fu_823_p1       |  14|          3|   32|         96|
     |grp_fu_827_ce       |  14|          3|    1|          3|
+    |grp_fu_827_opcode   |  14|          3|    2|          6|
     |grp_fu_827_p0       |  14|          3|   32|         96|
     |grp_fu_827_p1       |  14|          3|   32|         96|
     |grp_fu_831_ce       |  14|          3|    1|          3|
@@ -224,7 +225,7 @@
     |to_rot_2_write      |   9|          2|    1|          2|
     |to_rot_write        |   9|          2|    1|          2|
     +--------------------+----+-----------+-----+-----------+
-    |Total               | 928|        195|  678|       2017|
+    |Total               | 942|        198|  680|       2023|
     +--------------------+----+-----------+-----+-----------+
 
     * Register: 
@@ -343,33 +344,33 @@ IsGatedGlobalClock: 0
 
 State 1 <SV = 0> <Delay = 0.67>
 ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%r = alloca i32 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:762]   --->   Operation 12 'alloca' 'r' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 13 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 14 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 15 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 13 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 14 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 15 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%to_rot = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:746]   --->   Operation 16 'alloca' 'to_rot' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 1> <FIFO>
 ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%empty = specchannel i32 @_ssdm_op_SpecChannel, void @to_rot_str, i32 1, void @p_str, void @p_str, i32 1, i32 1, i32 %to_rot, i32 %to_rot"   --->   Operation 17 'specchannel' 'empty' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 18 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 18 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%to_rot_1 = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:746]   --->   Operation 19 'alloca' 'to_rot_1' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 1> <FIFO>
 ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%empty_144 = specchannel i32 @_ssdm_op_SpecChannel, void @to_rot_1_str, i32 1, void @p_str, void @p_str, i32 1, i32 1, i32 %to_rot_1, i32 %to_rot_1"   --->   Operation 20 'specchannel' 'empty_144' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_1, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 21 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_1, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 21 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%to_rot_2 = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:746]   --->   Operation 22 'alloca' 'to_rot_2' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 1> <FIFO>
 ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%empty_145 = specchannel i32 @_ssdm_op_SpecChannel, void @to_rot_2_str, i32 1, void @p_str, void @p_str, i32 1, i32 1, i32 %to_rot_2, i32 %to_rot_2"   --->   Operation 23 'specchannel' 'empty_145' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_2, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 24 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_2, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 24 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 25 [1/1] (0.00ns)   --->   "%rotations_0 = alloca i64 1"   --->   Operation 25 'alloca' 'rotations_0' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 1> <FIFO>
 ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%empty_146 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_0_str, i32 1, void @p_str, void @p_str, i32 1, i32 1, i64 %rotations_0, i64 %rotations_0"   --->   Operation 26 'specchannel' 'empty_146' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_0, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 27 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_0, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 27 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%rotations_1 = alloca i64 1"   --->   Operation 28 'alloca' 'rotations_1' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 1> <FIFO>
 ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%empty_147 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_1_str, i32 1, void @p_str, void @p_str, i32 1, i32 1, i64 %rotations_1, i64 %rotations_1"   --->   Operation 29 'specchannel' 'empty_147' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 30 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_1, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 30 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 30 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_1, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 30 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%rotations_2 = alloca i64 1"   --->   Operation 31 'alloca' 'rotations_2' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 1> <FIFO>
 ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%empty_148 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_2_str, i32 1, void @p_str, void @p_str, i32 1, i32 1, i64 %rotations_2, i64 %rotations_2"   --->   Operation 32 'specchannel' 'empty_148' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_2, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 33 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_2, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 33 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%rotations_3 = alloca i64 1"   --->   Operation 34 'alloca' 'rotations_3' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 1> <FIFO>
 ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%empty_149 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_3_str, i32 1, void @p_str, void @p_str, i32 1, i32 1, i64 %rotations_3, i64 %rotations_3"   --->   Operation 35 'specchannel' 'empty_149' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_3, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 36 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_3, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 36 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 37 [1/1] (0.00ns)   --->   "%rotations_4 = alloca i64 1"   --->   Operation 37 'alloca' 'rotations_4' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 1> <FIFO>
 ST_1 : Operation 38 [1/1] (0.00ns)   --->   "%empty_150 = specchannel i32 @_ssdm_op_SpecChannel, void @rotations_4_str, i32 1, void @p_str, void @p_str, i32 1, i32 1, i64 %rotations_4, i64 %rotations_4"   --->   Operation 38 'specchannel' 'empty_150' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 39 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_4, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 39 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 39 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_4, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 39 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 40 [1/1] (0.67ns)   --->   "%q_i_re = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:740]   --->   Operation 40 'alloca' 'q_i_re' <Predicate = true> <Delay = 0.67>
 ST_1 : Operation 41 [1/1] (0.67ns)   --->   "%q_i_im = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:740]   --->   Operation 41 'alloca' 'q_i_im' <Predicate = true> <Delay = 0.67>
 ST_1 : Operation 42 [1/1] (0.67ns)   --->   "%r_i_re = alloca i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:741]   --->   Operation 42 'alloca' 'r_i_re' <Predicate = true> <Delay = 0.67>
@@ -476,7 +477,7 @@ ST_8 : Operation 128 [1/1] (0.42ns)   --->   "%store_ln748 = store i32 %select_l
 ST_8 : Operation 129 [1/1] (0.00ns)   --->   "%br_ln783 = br void %calc_rotations" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:783]   --->   Operation 129 'br' 'br_ln783' <Predicate = (!and_ln809)> <Delay = 0.00>
 
 State 9 <SV = 7> <Delay = 0.00>
-ST_9 : Operation 130 [1/1] (0.00ns)   --->   "%specloopname_ln809 = specloopname void @_ssdm_op_SpecLoopName, void @empty_47" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:809]   --->   Operation 130 'specloopname' 'specloopname_ln809' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 130 [1/1] (0.00ns)   --->   "%specloopname_ln809 = specloopname void @_ssdm_op_SpecLoopName, void @empty_7" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:809]   --->   Operation 130 'specloopname' 'specloopname_ln809' <Predicate = true> <Delay = 0.00>
 ST_9 : Operation 131 [1/2] (0.00ns)   --->   "%call_ln842 = call void @qrf_alt<false,3,3,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin, i4 %sub_ln842, i32 %q_i_re, i4 %sub_ln842_2, i32 %q_i_im, i32 %G_delay_re, i32 %G_delay_im, i32 %G_delay_re_7, i32 %G_delay_im_7, i32 %G_delay_re_8, i32 %G_delay_im_8, i32 %G_delay_re_9, i32 %G_delay_im_9, i32 %r_i_re, i32 %r_i_im, i32 %rot_col, i32 %empty_155, i1 %cmp60" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:842]   --->   Operation 131 'call' 'call_ln842' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 ST_9 : Operation 132 [1/1] (0.00ns)   --->   "%br_ln809 = br void %for.body105" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:809]   --->   Operation 132 'br' 'br_ln809' <Predicate = true> <Delay = 0.00>
 
@@ -768,7 +769,7 @@ br_ln849                        (br               ) [ 000000000000]
 <pin id="23" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_15"/></StgValue>
+<StgValue><ssdm name="empty_14"/></StgValue>
 </bind>
 </comp>
 
@@ -1119,7 +1120,7 @@ br_ln849                        (br               ) [ 000000000000]
 <pin id="101" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_47"/></StgValue>
+<StgValue><ssdm name="empty_7"/></StgValue>
 </bind>
 </comp>
 
@@ -2563,7 +2564,7 @@ br_ln849                        (br               ) [ 000000000000]
 </pin_list>
 <bind>
 <opcode="fadd(9) fsub(11) " fcode="fadd"/>
-<opset="s1_3/10 s1/10 tmp5_re_18/3 tmp2_re_34/4 tmp5_re_20/5 tmp2_re_35/6 "/>
+<opset="s1_3/18 s1/18 tmp5_re_18/6 tmp5_im_20/7 tmp5_re_20/8 tmp5_re_16/9 "/>
 </bind>
 </comp>
 
@@ -2574,8 +2575,8 @@ br_ln849                        (br               ) [ 000000000000]
 <pin id="830" dir="1" index="2" bw="32" slack="2147483647"/>
 </pin_list>
 <bind>
-<opcode="fadd(9) " fcode="fadd"/>
-<opset="s2_3/10 s2/10 tmp5_im_18/3 tmp2_im_34/4 tmp5_im_20/5 tmp2_im_35/6 "/>
+<opcode="fadd(9) fsub(11) " fcode="fadd"/>
+<opset="s2_3/18 s2/18 tmp5_im_18/6 tmp5_im_21/7 tmp5_re_21/8 tmp5_im_16/9 "/>
 </bind>
 </comp>
 
@@ -2587,7 +2588,7 @@ br_ln849                        (br               ) [ 000000000000]
 </pin_list>
 <bind>
 <opcode="fadd(9) fsub(11) " fcode="fadd"/>
-<opset="s3/11 s3_3/11 tmp5_re_19/3 tmp5_re/4 tmp5_re_21/5 tmp5_re_16/6 "/>
+<opset="s3/22 s3_3/22 tmp5_re_19/6 tmp5_re/7 tmp5_re_15/8 tmp5_re_17/9 "/>
 </bind>
 </comp>
 
@@ -2599,7 +2600,7 @@ br_ln849                        (br               ) [ 000000000000]
 </pin_list>
 <bind>
 <opcode="fmul(13) " fcode="fmul"/>
-<opset="x1_sqd/9 x1_sqd_6/9 tmp1/2 tmp1_18/3 tmp1_16/4 tmp1_20/5 "/>
+<opset="x1_sqd/15 x1_sqd_6/15 tmp1/3 tmp3_16/4 tmp1_16/5 tmp1_20/6 "/>
 </bind>
 </comp>
 
@@ -2611,7 +2612,7 @@ br_ln849                        (br               ) [ 000000000000]
 </pin_list>
 <bind>
 <opcode="fmul(13) " fcode="fmul"/>
-<opset="x2_sqd_3/9 x3_sqd/9 tmp2/2 tmp2_18/3 tmp2_16/4 tmp2_20/5 "/>
+<opset="x2_sqd_3/15 x3_sqd/15 tmp2/3 tmp4_16/4 tmp2_16/5 tmp2_20/6 "/>
 </bind>
 </comp>
 
@@ -2623,7 +2624,7 @@ br_ln849                        (br               ) [ 000000000000]
 </pin_list>
 <bind>
 <opcode="fmul(13) " fcode="fmul"/>
-<opset="x3_sqd_3/9 tmp3/2 tmp3_18/3 tmp3_16/4 tmp3_20/5 "/>
+<opset="x3_sqd_3/15 tmp3/3 tmp3_17/4 tmp1_17/5 tmp3_20/6 "/>
 </bind>
 </comp>
 
@@ -2635,7 +2636,7 @@ br_ln849                        (br               ) [ 000000000000]
 </pin_list>
 <bind>
 <opcode="fmul(13) " fcode="fmul"/>
-<opset="mul37_i_i/17 mul37_i72_i/17 tmp4/2 tmp4_18/3 tmp4_16/4 tmp4_20/5 "/>
+<opset="mul37_i_i/34 mul37_i72_i/34 tmp4/3 tmp4_17/4 tmp2_17/5 tmp4_20/6 "/>
 </bind>
 </comp>
 
@@ -3207,13 +3208,13 @@ br_ln849                        (br               ) [ 000000000000]
 | Operation|                                       Functional Unit                                       |   DSP   |  Delay  |    FF   |   LUT   |
 |----------|---------------------------------------------------------------------------------------------|---------|---------|---------|---------|
 |          | grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236 |    0    |  1.281  |    66   |    57   |
-|   call   | grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249 |    18   |  16.849 |   2302  |   2286  |
-|          |  grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273  |    36   |  18.613 |   3115  |   2888  |
+|   call   | grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249 |    18   |  17.388 |   2746  |   2405  |
+|          |  grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273  |    36   |  18.907 |   4599  |   3040  |
 |          | grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295 |    0    |  1.708  |    18   |    82   |
 |----------|---------------------------------------------------------------------------------------------|---------|---------|---------|---------|
-|          |                                          grp_fu_823                                         |    2    |    0    |   177   |   194   |
-|   fadd   |                                          grp_fu_827                                         |    2    |    0    |   177   |   194   |
-|          |                                          grp_fu_831                                         |    2    |    0    |   177   |   194   |
+|          |                                          grp_fu_823                                         |    2    |    0    |   227   |   214   |
+|   fadd   |                                          grp_fu_827                                         |    2    |    0    |   227   |   214   |
+|          |                                          grp_fu_831                                         |    2    |    0    |   227   |   214   |
 |----------|---------------------------------------------------------------------------------------------|---------|---------|---------|---------|
 |          |                                          grp_fu_835                                         |    3    |    0    |   128   |   135   |
 |   fmul   |                                          grp_fu_839                                         |    3    |    0    |   128   |   135   |
@@ -3273,7 +3274,7 @@ br_ln849                        (br               ) [ 000000000000]
 |          |                                     trunc_ln813_3_fu_471                                    |    0    |    0    |    0    |    0    |
 |          |                                     trunc_ln814_3_fu_495                                    |    0    |    0    |    0    |    0    |
 |----------|---------------------------------------------------------------------------------------------|---------|---------|---------|---------|
-|   Total  |                                                                                             |    72   |  38.451 |   6544  |   6622  |
+|   Total  |                                                                                             |    72   |  39.284 |   8622  |   6953  |
 |----------|---------------------------------------------------------------------------------------------|---------|---------|---------|---------|
 
 Memories:
@@ -3365,10 +3366,10 @@ Memories:
 +-----------+--------+--------+--------+--------+--------+--------+
 |           |  BRAM  |   DSP  |  Delay |   FF   |   LUT  |  URAM  |
 +-----------+--------+--------+--------+--------+--------+--------+
-|  Function |    -   |   72   |   38   |  6544  |  6622  |    -   |
+|  Function |    -   |   72   |   39   |  8622  |  6953  |    -   |
 |   Memory  |    0   |    -   |    -   |   256  |   20   |    0   |
 |Multiplexer|    -   |    -   |    8   |    0   |   171  |    -   |
 |  Register |    -   |    -   |    -   |   840  |    -   |    -   |
 +-----------+--------+--------+--------+--------+--------+--------+
-|   Total   |    0   |   72   |   46   |  7640  |  6813  |    0   |
+|   Total   |    0   |   72   |   47   |  9718  |  7144  |    0   |
 +-----------+--------+--------+--------+--------+--------+--------+

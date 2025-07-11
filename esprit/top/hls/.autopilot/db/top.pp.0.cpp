@@ -55971,18 +55971,20 @@ void retrieve_doas(float Delta, float f, float c, hls::stream<hls::x_complex<flo
 
 
 
-inline float arithmetic_mean(int N, float array[N]){
+template<int N>
+inline float arithmetic_mean(float array[N]){
     float sum = 0;
-    VITIS_LOOP_10_1: for(int i = 0; i < N; i++){
+    VITIS_LOOP_11_1: for(int i = 0; i < N; i++){
 #pragma HLS PIPELINE
  sum += array[i];
     }
     return sum/N;
 }
 
-inline float geometric_mean(int N, float array[N]){
+template<int N>
+inline float geometric_mean(float array[N]){
     float product = 1;
-    VITIS_LOOP_19_1: for(int i = 0; i < N; i++){
+    VITIS_LOOP_21_1: for(int i = 0; i < N; i++){
 #pragma HLS PIPELINE
  product *= array[i];
     }
@@ -55991,7 +55993,7 @@ inline float geometric_mean(int N, float array[N]){
 
 inline int minimum_index(int N, float array[N]){
     int min_idx = 0;
-    VITIS_LOOP_28_1: for(int i = 1; i < N; i++){
+    VITIS_LOOP_30_1: for(int i = 1; i < N; i++){
 #pragma HLS PIPELINE
  if(array[i] < array[min_idx]){
             min_idx = i;
@@ -56000,32 +56002,63 @@ inline int minimum_index(int N, float array[N]){
     return min_idx;
 }
 
+template <int N, int d>
+float mdl_cost(int numberSnapshots, float eigvals[N]){
+    float noise_eigvals[N-d];
+#pragma HLS ARRAY_PARTITION variable=noise_eigvals dim=0 type=complete
+
+ VITIS_LOOP_44_1: for(int i = 0; i < (N-d); i++){
+#pragma HLS UNROLL
+ noise_eigvals[i] = eigvals[d+i];
+    }
+
+    float amean = arithmetic_mean<N-d>(noise_eigvals);
+    float gmean = geometric_mean<N-d>(noise_eigvals);
+    float L = ((N-d)*numberSnapshots) * hls::logf(amean/gmean);
+    return L + 0.5*(d*(2*N-d)+1)*hls::logf(numberSnapshots);
+}
+
+
+template<int... Is>
+struct index_range {};
+
+template<int N, int... Is>
+struct create_index_range_impl : create_index_range_impl<N - 1, N - 1, Is...> {};
+
+template<int... Is>
+struct create_index_range_impl<0, Is...> : index_range<Is...> {
+    using type = index_range<Is...>;
+};
+
+template<int N>
+using create_index_range = typename create_index_range_impl<N>::type;
+
+template<int N, int... Is>
+void unrolled_mdl_cost_impl(float res[N], int numberSnapshots, float eigvals[N], index_range<Is...>) {
+    (void)std::initializer_list<int>{ (res[Is] = mdl_cost<N, Is>(numberSnapshots, eigvals), 0)... };
+}
+
+template<int N>
+void unrolled_mdl_cost(int numberSnapshots, float eigvals[N], float res[N]) {
+    unrolled_mdl_cost_impl<N>(res, numberSnapshots, eigvals, create_index_range<N>{});
+}
+
 template <int N>
 void mdl(int numberSnapshots, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm, int& numberSources, float tol = 1e-6){
     float eigvals[N];
-    float noise_eigvals[N][N];
-    float mdl_costs[N];
+#pragma HLS ARRAY_PARTITION variable=eigvals dim=0 type=complete
+ float costs[N];
+#pragma HLS ARRAY_PARTITION variable=costs dim=0 type=complete
 
-    VITIS_LOOP_43_1: for(int i = 0; i < N; i++){
+ VITIS_LOOP_87_1: for(int i = 0; i < N; i++){
 #pragma HLS PIPELINE
  float eigval = vectorEigvalsStrm.read().real();
         eigvals[i] = eigval > tol ? eigval : tol;
     }
 
-    VITIS_LOOP_49_2: for(int d = 0; d < N; d++){
-#pragma HLS UNROLL
- VITIS_LOOP_51_3: for(int i = 0; i < (N-d); i++){
-#pragma HLS UNROLL
- noise_eigvals[d][i] = eigvals[d+i];
-        }
+    unrolled_mdl_cost<N>(numberSnapshots, eigvals, costs);
 
-        float amean = arithmetic_mean(N-d, noise_eigvals[d]);
-        float gmean = geometric_mean(N-d, noise_eigvals[d]);
-
-        float L = ((N-d)*numberSnapshots) * hls::logf(amean/gmean);
-        mdl_costs[d] = L + 0.5*(d*(2*N-d)+1)*hls::logf(numberSnapshots);
-    }
-    numberSources = minimum_index(N, mdl_costs);
+    numberSources = minimum_index(N, costs);
 }
 # 12 "./esprit.hpp" 2
 # 1 "./esprit_utils.hpp" 1
@@ -56271,7 +56304,6 @@ __attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args,
 #pragma HLS interface s_axilite port = args->invert_channel
 
 #pragma HLS INTERFACE mode=axis port=outStrm
-#pragma HLS STREAM variable = outStrm depth = N
 
 #pragma HLS INTERFACE mode=axis port=in1_real
 #pragma HLS INTERFACE mode=axis port=in1_imag
@@ -56281,14 +56313,6 @@ __attribute__((sdx_kernel("top", 0))) void top(top_axil_args *args,
 #pragma HLS INTERFACE mode=axis port=in3_imag
 #pragma HLS INTERFACE mode=axis port=in4_real
 #pragma HLS INTERFACE mode=axis port=in4_imag
-#pragma HLS STREAM variable = in1_real depth = N
-#pragma HLS STREAM variable = in1_imag depth = N
-#pragma HLS STREAM variable = in2_real depth = N
-#pragma HLS STREAM variable = in2_imag depth = N
-#pragma HLS STREAM variable = in3_real depth = N
-#pragma HLS STREAM variable = in3_imag depth = N
-#pragma HLS STREAM variable = in4_real depth = N
-#pragma HLS STREAM variable = in4_imag depth = N
 
 #pragma HLS DATAFLOW
 

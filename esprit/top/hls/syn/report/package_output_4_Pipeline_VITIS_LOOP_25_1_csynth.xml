@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu48dr-ffvg1517-2-e</Part>
 <TopModelName>package_output_4_Pipeline_VITIS_LOOP_25_1</TopModelName>
-<TargetClockPeriod>40.00</TargetClockPeriod>
-<ClockUncertainty>10.80</ClockUncertainty>
+<TargetClockPeriod>10.00</TargetClockPeriod>
+<ClockUncertainty>2.70</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -25,18 +25,18 @@
 <Best-caseLatency>5</Best-caseLatency>
 <Average-caseLatency>5</Average-caseLatency>
 <Worst-caseLatency>5</Worst-caseLatency>
-<Best-caseRealTimeLatency>0.200 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>0.200 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>0.200 us</Worst-caseRealTimeLatency>
+<Best-caseRealTimeLatency>50.000 ns</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>50.000 ns</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>50.000 ns</Worst-caseRealTimeLatency>
 <Interval-min>4</Interval-min>
 <Interval-max>4</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
 <VITIS_LOOP_25_1>
-<Slack>29.20</Slack>
+<Slack>7.30</Slack>
 <TripCount>3</TripCount>
 <Latency>3</Latency>
-<AbsoluteTimeLatency>120</AbsoluteTimeLatency>
+<AbsoluteTimeLatency>30</AbsoluteTimeLatency>
 <PipelineII>1</PipelineII>
 <PipelineDepth>2</PipelineDepth>
 <InstanceList>
@@ -46,13 +46,13 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>top.cpp:25~top.cpp:137</SourceLocation>
+<SourceLocation>top.cpp:25~top.cpp:128</SourceLocation>
 <SummaryOfLoopViolations>
 <VITIS_LOOP_25_1>
 <Name>VITIS_LOOP_25_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>top.cpp:28~top.cpp:137</SourceLocation>
+<SourceLocation>top.cpp:28~top.cpp:128</SourceLocation>
 </VITIS_LOOP_25_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>

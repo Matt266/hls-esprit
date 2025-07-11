@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'mdl_4_s'" level="0">
-<item name = "Date">Fri Jul 11 15:54:00 2025
+<item name = "Date">Fri Jul 11 19:01:14 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">40.00 ns, 28.391 ns, 10.80 ns</column>
+<column name="ap_clk">10.00 ns, 7.232 ns, 2.70 ns</column>
 </table>
 </item>
 </section>
@@ -24,24 +24,16 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">58, 58, 2.320 us, 2.320 us, 58, 58, no</column>
+<column name="">80, 80, 0.800 us, 0.800 us, 80, 80, no</column>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="grp_mdl_4_Pipeline_VITIS_LOOP_43_1_fu_335">mdl_4_Pipeline_VITIS_LOOP_43_1, 6, 6, 0.240 us, 0.240 us, 5, 5, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_pow_generic_float_s_fu_342">pow_generic_float_s, 6, 6, 0.240 us, 0.240 us, 1, 1, yes</column>
-<column name="grp_pow_generic_float_s_fu_365">pow_generic_float_s, 6, 6, 0.240 us, 0.240 us, 1, 1, yes</column>
-<column name="grp_pow_generic_float_s_fu_386">pow_generic_float_s, 6, 6, 0.240 us, 0.240 us, 1, 1, yes</column>
-<column name="grp_mdl_4_Pipeline_VITIS_LOOP_10_1_fu_407">mdl_4_Pipeline_VITIS_LOOP_10_1, 7, 7, 0.280 us, 0.280 us, 5, 5, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_mdl_4_Pipeline_VITIS_LOOP_10_16_fu_413">mdl_4_Pipeline_VITIS_LOOP_10_16, 6, 6, 0.240 us, 0.240 us, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_mdl_4_Pipeline_VITIS_LOOP_10_18_fu_419">mdl_4_Pipeline_VITIS_LOOP_10_18, 5, 5, 0.200 us, 0.200 us, 3, 3, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_mdl_4_Pipeline_VITIS_LOOP_19_1_fu_425">mdl_4_Pipeline_VITIS_LOOP_19_1, 7, 7, 0.280 us, 0.280 us, 5, 5, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_mdl_4_Pipeline_VITIS_LOOP_19_17_fu_431">mdl_4_Pipeline_VITIS_LOOP_19_17, 6, 6, 0.240 us, 0.240 us, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_mdl_4_Pipeline_VITIS_LOOP_19_19_fu_437">mdl_4_Pipeline_VITIS_LOOP_19_19, 5, 5, 0.200 us, 0.200 us, 3, 3, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_mdl_4_Pipeline_VITIS_LOOP_28_1_fu_443">mdl_4_Pipeline_VITIS_LOOP_28_1, 5, 5, 0.200 us, 0.200 us, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_mdl_4_Pipeline_VITIS_LOOP_87_1_fu_78">mdl_4_Pipeline_VITIS_LOOP_87_1, 7, 7, 70.000 ns, 70.000 ns, 5, 5, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_88">unrolled_mdl_cost_impl_4_0_1_2_3_s, 62, 62, 0.620 us, 0.620 us, 62, 62, no</column>
+<column name="grp_mdl_4_Pipeline_VITIS_LOOP_30_1_fu_111">mdl_4_Pipeline_VITIS_LOOP_30_1, 5, 5, 50.000 ns, 50.000 ns, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">

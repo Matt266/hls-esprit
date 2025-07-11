@@ -577,7 +577,7 @@
 					<Obj>
 						<type>0</type>
 						<id>25</id>
-						<name>i_7</name>
+						<name>i_12</name>
 						<fileName>./qr_iteration.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>84</lineNumber>
@@ -705,7 +705,7 @@
 					<Obj>
 						<type>0</type>
 						<id>27</id>
-						<name>i_8</name>
+						<name>i_13</name>
 						<fileName>./qr_iteration.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>84</lineNumber>

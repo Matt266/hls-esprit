@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'matrixMultiply_4'" level="0">
-<item name = "Date">Fri Jul 11 15:56:04 2025
+<item name = "Date">Fri Jul 11 19:03:06 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">40.00 ns, 25.306 ns, 10.80 ns</column>
+<column name="ap_clk">10.00 ns, 7.114 ns, 2.70 ns</column>
 </table>
 </item>
 </section>
@@ -24,17 +24,17 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">56, 56, 2.240 us, 2.240 us, 56, 56, no</column>
+<column name="">67, 67, 0.670 us, 0.670 us, 67, 67, no</column>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="grp_matrixMultiply_4_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_84">matrixMultiply_4_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2, 11, 11, 0.440 us, 0.440 us, 10, 10, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_matrixMultiply_4_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_102">matrixMultiply_4_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4, 11, 11, 0.440 us, 0.440 us, 10, 10, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_matrixMultiplyAddTree_2_fu_114">matrixMultiplyAddTree_2, 15, 15, 0.600 us, 0.600 us, 10, 10, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_matrixMultiply_4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_132">matrixMultiply_4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6, 11, 11, 0.440 us, 0.440 us, 10, 10, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_matrixMultiply_4_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_84">matrixMultiply_4_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2, 11, 11, 0.110 us, 0.110 us, 10, 10, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_matrixMultiply_4_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_102">matrixMultiply_4_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4, 11, 11, 0.110 us, 0.110 us, 10, 10, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_matrixMultiplyAddTree_2_fu_114">matrixMultiplyAddTree_2, 26, 26, 0.260 us, 0.260 us, 10, 10, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_matrixMultiply_4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_132">matrixMultiply_4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6, 11, 11, 0.110 us, 0.110 us, 10, 10, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
@@ -53,7 +53,7 @@
 <column name="DSP">-, -, -, -, -</column>
 <column name="Expression">-, -, 0, 2, -</column>
 <column name="FIFO">-, -, -, -, -</column>
-<column name="Instance">-, 56, 3494, 4165, -</column>
+<column name="Instance">-, 56, 5168, 4429, -</column>
 <column name="Memory">0, -, 448, 34, 0</column>
 <column name="Multiplexer">-, -, 0, 608, -</column>
 <column name="Register">-, -, 14, -, -</column>
@@ -65,7 +65,7 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="grp_matrixMultiplyAddTree_2_fu_114">matrixMultiplyAddTree_2, 0, 56, 3461, 3767, 0</column>
+<column name="grp_matrixMultiplyAddTree_2_fu_114">matrixMultiplyAddTree_2, 0, 56, 5135, 4031, 0</column>
 <column name="grp_matrixMultiply_4_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_84">matrixMultiply_4_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2, 0, 0, 11, 122, 0</column>
 <column name="grp_matrixMultiply_4_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_102">matrixMultiply_4_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4, 0, 0, 11, 122, 0</column>
 <column name="grp_matrixMultiply_4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_132">matrixMultiply_4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6, 0, 0, 11, 154, 0</column>

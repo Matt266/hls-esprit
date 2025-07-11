@@ -6,7 +6,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=40.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=28.391000,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=37,HLS_SYN_DSP=0,HLS_SYN_FF=77498,HLS_SYN_LUT=111479,HLS_VERSION=2024_1}" *)
+(* CORE_GENERATION_INFO="top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=10.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=7.232000,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=37,HLS_SYN_DSP=0,HLS_SYN_FF=122626,HLS_SYN_LUT=117865,HLS_VERSION=2024_1}" *)
 
 module top (
         s_axi_control_AWVALID,
@@ -130,13 +130,13 @@ wire    ap_start;
 wire    ap_ready;
 wire    ap_done;
 wire    ap_idle;
-wire    entry_proc18_U0_ap_start;
-wire    entry_proc18_U0_ap_done;
-wire    entry_proc18_U0_ap_continue;
-wire    entry_proc18_U0_ap_idle;
-wire    entry_proc18_U0_ap_ready;
-wire   [31:0] entry_proc18_U0_args_axis_packet_size_c_din;
-wire    entry_proc18_U0_args_axis_packet_size_c_write;
+wire    entry_proc20_U0_ap_start;
+wire    entry_proc20_U0_ap_done;
+wire    entry_proc20_U0_ap_continue;
+wire    entry_proc20_U0_ap_idle;
+wire    entry_proc20_U0_ap_ready;
+wire   [31:0] entry_proc20_U0_args_axis_packet_size_c_din;
+wire    entry_proc20_U0_args_axis_packet_size_c_write;
 wire    Block_entry_split_proc_U0_ap_start;
 wire    Block_entry_split_proc_U0_ap_done;
 wire    Block_entry_split_proc_U0_ap_continue;
@@ -261,8 +261,8 @@ wire   [2:0] numberSources_num_data_valid;
 wire   [2:0] numberSources_fifo_cap;
 wire    numberSources_empty_n;
 wire    ap_sync_ready;
-reg    ap_sync_reg_entry_proc18_U0_ap_ready;
-wire    ap_sync_entry_proc18_U0_ap_ready;
+reg    ap_sync_reg_entry_proc20_U0_ap_ready;
+wire    ap_sync_entry_proc20_U0_ap_ready;
 reg    ap_sync_reg_Block_entry_split_proc_U0_ap_ready;
 wire    ap_sync_Block_entry_split_proc_U0_ap_ready;
 wire    ap_ce_reg;
@@ -276,7 +276,7 @@ initial begin
 #0 ap_sync_reg_channel_write_internal_args_frequency_channel = 1'b0;
 #0 ap_sync_reg_channel_write_internal_args_Delta_channel = 1'b0;
 #0 ap_sync_reg_channel_write_args_invert_channel_load_loc_channel = 1'b0;
-#0 ap_sync_reg_entry_proc18_U0_ap_ready = 1'b0;
+#0 ap_sync_reg_entry_proc20_U0_ap_ready = 1'b0;
 #0 ap_sync_reg_Block_entry_split_proc_U0_ap_ready = 1'b0;
 end
 
@@ -320,20 +320,20 @@ control_s_axi_U(
     .ap_idle(ap_idle)
 );
 
-top_entry_proc18 entry_proc18_U0(
+top_entry_proc20 entry_proc20_U0(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst_int),
-    .ap_start(entry_proc18_U0_ap_start),
-    .ap_done(entry_proc18_U0_ap_done),
-    .ap_continue(entry_proc18_U0_ap_continue),
-    .ap_idle(entry_proc18_U0_ap_idle),
-    .ap_ready(entry_proc18_U0_ap_ready),
+    .ap_start(entry_proc20_U0_ap_start),
+    .ap_done(entry_proc20_U0_ap_done),
+    .ap_continue(entry_proc20_U0_ap_continue),
+    .ap_idle(entry_proc20_U0_ap_idle),
+    .ap_ready(entry_proc20_U0_ap_ready),
     .args_axis_packet_size(args_axis_packet_size),
-    .args_axis_packet_size_c_din(entry_proc18_U0_args_axis_packet_size_c_din),
+    .args_axis_packet_size_c_din(entry_proc20_U0_args_axis_packet_size_c_din),
     .args_axis_packet_size_c_num_data_valid(args_axis_packet_size_c_num_data_valid),
     .args_axis_packet_size_c_fifo_cap(args_axis_packet_size_c_fifo_cap),
     .args_axis_packet_size_c_full_n(args_axis_packet_size_c_full_n),
-    .args_axis_packet_size_c_write(entry_proc18_U0_args_axis_packet_size_c_write)
+    .args_axis_packet_size_c_write(entry_proc20_U0_args_axis_packet_size_c_write)
 );
 
 top_Block_entry_split_proc Block_entry_split_proc_U0(
@@ -460,9 +460,9 @@ top_fifo_w32_d5_S args_axis_packet_size_c_U(
     .reset(ap_rst_int),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(entry_proc18_U0_args_axis_packet_size_c_din),
+    .if_din(entry_proc20_U0_args_axis_packet_size_c_din),
     .if_full_n(args_axis_packet_size_c_full_n),
-    .if_write(entry_proc18_U0_args_axis_packet_size_c_write),
+    .if_write(entry_proc20_U0_args_axis_packet_size_c_write),
     .if_dout(args_axis_packet_size_c_dout),
     .if_num_data_valid(args_axis_packet_size_c_num_data_valid),
     .if_fifo_cap(args_axis_packet_size_c_fifo_cap),
@@ -718,12 +718,12 @@ end
 
 always @ (posedge ap_clk) begin
     if (ap_rst_n_inv == 1'b1) begin
-        ap_sync_reg_entry_proc18_U0_ap_ready <= 1'b0;
+        ap_sync_reg_entry_proc20_U0_ap_ready <= 1'b0;
     end else begin
         if (((ap_sync_ready & ap_start) == 1'b1)) begin
-            ap_sync_reg_entry_proc18_U0_ap_ready <= 1'b0;
+            ap_sync_reg_entry_proc20_U0_ap_ready <= 1'b0;
         end else begin
-            ap_sync_reg_entry_proc18_U0_ap_ready <= ap_sync_entry_proc18_U0_ap_ready;
+            ap_sync_reg_entry_proc20_U0_ap_ready <= ap_sync_entry_proc20_U0_ap_ready;
         end
     end
 end
@@ -748,7 +748,7 @@ assign ap_channel_done_internal_args_vec_iters_channel = ((ap_sync_reg_channel_w
 
 assign ap_done = package_output_4_U0_ap_done;
 
-assign ap_idle = (receive_input_U0_ap_idle & package_output_4_U0_ap_idle & (numberSources_empty_n ^ 1'b1) & (internal_args_val_iters_channel_empty_n ^ 1'b1) & (internal_args_vec_iters_channel_empty_n ^ 1'b1) & (internal_args_num_snapshots_channel_empty_n ^ 1'b1) & (internal_args_c_channel_empty_n ^ 1'b1) & (internal_args_frequency_channel_empty_n ^ 1'b1) & (internal_args_Delta_channel_empty_n ^ 1'b1) & (args_invert_channel_load_loc_channel_empty_n ^ 1'b1) & esprit_4_U0_ap_idle & entry_proc18_U0_ap_idle & Block_entry_split_proc_U0_ap_idle);
+assign ap_idle = (receive_input_U0_ap_idle & package_output_4_U0_ap_idle & (numberSources_empty_n ^ 1'b1) & (internal_args_val_iters_channel_empty_n ^ 1'b1) & (internal_args_vec_iters_channel_empty_n ^ 1'b1) & (internal_args_num_snapshots_channel_empty_n ^ 1'b1) & (internal_args_c_channel_empty_n ^ 1'b1) & (internal_args_frequency_channel_empty_n ^ 1'b1) & (internal_args_Delta_channel_empty_n ^ 1'b1) & (args_invert_channel_load_loc_channel_empty_n ^ 1'b1) & esprit_4_U0_ap_idle & entry_proc20_U0_ap_idle & Block_entry_split_proc_U0_ap_idle);
 
 assign ap_ready = ap_sync_ready;
 
@@ -774,13 +774,13 @@ assign ap_sync_channel_write_internal_args_val_iters_channel = ((internal_args_v
 
 assign ap_sync_channel_write_internal_args_vec_iters_channel = ((internal_args_vec_iters_channel_full_n & ap_channel_done_internal_args_vec_iters_channel) | ap_sync_reg_channel_write_internal_args_vec_iters_channel);
 
-assign ap_sync_entry_proc18_U0_ap_ready = (entry_proc18_U0_ap_ready | ap_sync_reg_entry_proc18_U0_ap_ready);
+assign ap_sync_entry_proc20_U0_ap_ready = (entry_proc20_U0_ap_ready | ap_sync_reg_entry_proc20_U0_ap_ready);
 
-assign ap_sync_ready = (ap_sync_entry_proc18_U0_ap_ready & ap_sync_Block_entry_split_proc_U0_ap_ready);
+assign ap_sync_ready = (ap_sync_entry_proc20_U0_ap_ready & ap_sync_Block_entry_split_proc_U0_ap_ready);
 
-assign entry_proc18_U0_ap_continue = 1'b1;
+assign entry_proc20_U0_ap_continue = 1'b1;
 
-assign entry_proc18_U0_ap_start = ((ap_sync_reg_entry_proc18_U0_ap_ready ^ 1'b1) & ap_start);
+assign entry_proc20_U0_ap_start = ((ap_sync_reg_entry_proc20_U0_ap_ready ^ 1'b1) & ap_start);
 
 assign esprit_4_U0_ap_continue = numberSources_full_n;
 

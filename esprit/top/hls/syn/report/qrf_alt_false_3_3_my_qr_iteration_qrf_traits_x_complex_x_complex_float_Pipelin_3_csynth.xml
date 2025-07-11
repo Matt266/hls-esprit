@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu48dr-ffvg1517-2-e</Part>
 <TopModelName>qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3</TopModelName>
-<TargetClockPeriod>40.00</TargetClockPeriod>
-<ClockUncertainty>10.80</ClockUncertainty>
+<TargetClockPeriod>10.00</TargetClockPeriod>
+<ClockUncertainty>2.70</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -18,27 +18,27 @@
 <PipelineType>loop auto-rewind stp(delay=0 clock cycles(s))</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>27.701</EstimatedClockPeriod>
+<EstimatedClockPeriod>7.057</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>22</Best-caseLatency>
-<Average-caseLatency>22</Average-caseLatency>
-<Worst-caseLatency>22</Worst-caseLatency>
-<Best-caseRealTimeLatency>0.880 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>0.880 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>0.880 us</Worst-caseRealTimeLatency>
+<Best-caseLatency>47</Best-caseLatency>
+<Average-caseLatency>47</Average-caseLatency>
+<Worst-caseLatency>47</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.470 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.470 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.470 us</Worst-caseRealTimeLatency>
 <Interval-min>2</Interval-min>
 <Interval-max>2</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
 <calc_rotations>
-<Slack>29.20</Slack>
+<Slack>7.30</Slack>
 <TripCount>1</TripCount>
-<Latency>20</Latency>
-<AbsoluteTimeLatency>800</AbsoluteTimeLatency>
+<Latency>45</Latency>
+<AbsoluteTimeLatency>450</AbsoluteTimeLatency>
 <PipelineII>1</PipelineII>
-<PipelineDepth>21</PipelineDepth>
+<PipelineDepth>46</PipelineDepth>
 <InstanceList>
 </InstanceList>
 </calc_rotations>
@@ -61,8 +61,8 @@
 <AreaEstimates>
 <Resources>
 <BRAM_18K>0</BRAM_18K>
-<FF>6722</FF>
-<LUT>2005</LUT>
+<FF>13373</FF>
+<LUT>1963</LUT>
 <DSP>0</DSP>
 <URAM>0</URAM>
 </Resources>
@@ -227,7 +227,7 @@
 <IOProtocol>ap_ctrl_hs</IOProtocol>
 <IOConfig></IOConfig>
 <Dir>out</Dir>
-<Bits>2</Bits>
+<Bits>1</Bits>
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>

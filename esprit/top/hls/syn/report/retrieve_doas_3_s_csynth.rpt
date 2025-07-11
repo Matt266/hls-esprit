@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'retrieve_doas_3_s'
 ================================================================
-* Date:           Fri Jul 11 15:56:29 2025
+* Date:           Fri Jul 11 19:03:29 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -17,34 +17,34 @@
 ================================================================
 + Timing: 
     * Summary: 
-    +--------+----------+-----------+------------+
-    |  Clock |  Target  | Estimated | Uncertainty|
-    +--------+----------+-----------+------------+
-    |ap_clk  |  40.00 ns|  26.040 ns|    10.80 ns|
-    +--------+----------+-----------+------------+
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.202 ns|     2.70 ns|
+    +--------+----------+----------+------------+
 
 + Latency: 
     * Summary: 
-    +---------+---------+----------+-----------+-----+-----+---------+
-    |  Latency (cycles) |  Latency (absolute)  |  Interval | Pipeline|
-    |   min   |   max   |    min   |    max    | min | max |   Type  |
-    +---------+---------+----------+-----------+-----+-----+---------+
-    |       34|      250|  1.360 us|  10.000 us|   34|  250|       no|
-    +---------+---------+----------+-----------+-----+-----+---------+
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |       51|      293|  0.510 us|  2.930 us|   51|  293|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
 
     + Detail: 
         * Instance: 
-        +-----------------------------------------------------+------------------------------------------+---------+---------+-----------+----------+-----+-----+-----------------------------------------------+
-        |                                                     |                                          |  Latency (cycles) |  Latency (absolute)  |  Interval |                    Pipeline                   |
-        |                       Instance                      |                  Module                  |   min   |   max   |    min    |    max   | min | max |                      Type                     |
-        +-----------------------------------------------------+------------------------------------------+---------+---------+-----------+----------+-----+-----+-----------------------------------------------+
-        |grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185  |retrieve_doas_3_Pipeline_VITIS_LOOP_18_1  |        5|        5|   0.200 us|  0.200 us|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_atan2_cordic_float_s_fu_193                      |atan2_cordic_float_s                      |        2|       54|  80.000 ns|  2.160 us|    2|   54|                                             no|
-        |grp_atan2_cordic_float_s_fu_203                      |atan2_cordic_float_s                      |        2|       54|  80.000 ns|  2.160 us|    2|   54|                                             no|
-        |grp_generic_asin_float_s_fu_215                      |generic_asin_float_s                      |        2|       58|  80.000 ns|  2.320 us|    2|   58|                                             no|
-        |grp_generic_asin_float_s_fu_222                      |generic_asin_float_s                      |        2|       58|  80.000 ns|  2.320 us|    2|   58|                                             no|
-        |grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229  |retrieve_doas_3_Pipeline_VITIS_LOOP_31_3  |        5|        5|   0.200 us|  0.200 us|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        +-----------------------------------------------------+------------------------------------------+---------+---------+-----------+----------+-----+-----+-----------------------------------------------+
+        +-----------------------------------------------------+------------------------------------------+---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
+        |                                                     |                                          |  Latency (cycles) |   Latency (absolute)  |  Interval |                    Pipeline                   |
+        |                       Instance                      |                  Module                  |   min   |   max   |    min    |    max    | min | max |                      Type                     |
+        +-----------------------------------------------------+------------------------------------------+---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
+        |grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185  |retrieve_doas_3_Pipeline_VITIS_LOOP_18_1  |        5|        5|  50.000 ns|  50.000 ns|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_atan2_cordic_float_s_fu_193                      |atan2_cordic_float_s                      |        2|       65|  20.000 ns|   0.650 us|    2|   65|                                             no|
+        |grp_atan2_cordic_float_s_fu_203                      |atan2_cordic_float_s                      |        2|       65|  20.000 ns|   0.650 us|    2|   65|                                             no|
+        |grp_generic_asin_float_s_fu_215                      |generic_asin_float_s                      |        2|       60|  20.000 ns|   0.600 us|    2|   60|                                             no|
+        |grp_generic_asin_float_s_fu_222                      |generic_asin_float_s                      |        2|       60|  20.000 ns|   0.600 us|    2|   60|                                             no|
+        |grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229  |retrieve_doas_3_Pipeline_VITIS_LOOP_31_3  |        5|        5|  50.000 ns|  50.000 ns|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        +-----------------------------------------------------+------------------------------------------+---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
 
         * Loop: 
         N/A
@@ -61,12 +61,12 @@
 |DSP              |        -|     -|       -|       -|    -|
 |Expression       |        -|     -|       0|       6|    -|
 |FIFO             |        -|     -|       -|       -|    -|
-|Instance         |       16|    10|    2350|   15506|    -|
+|Instance         |       16|    10|    2826|   15710|    -|
 |Memory           |        0|     -|     192|       6|    0|
-|Multiplexer      |        -|     -|       0|     383|    -|
-|Register         |        -|     -|     440|       -|    -|
+|Multiplexer      |        -|     -|       0|     453|    -|
+|Register         |        -|     -|     617|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |       16|    10|    2982|   15901|    0|
+|Total            |       16|    10|    3635|   16175|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
@@ -78,18 +78,18 @@
     +-----------------------------------------------------+------------------------------------------+---------+----+-----+------+-----+
     |                       Instance                      |                  Module                  | BRAM_18K| DSP|  FF |  LUT | URAM|
     +-----------------------------------------------------+------------------------------------------+---------+----+-----+------+-----+
-    |grp_atan2_cordic_float_s_fu_193                      |atan2_cordic_float_s                      |        4|   2|  673|  3119|    0|
-    |grp_atan2_cordic_float_s_fu_203                      |atan2_cordic_float_s                      |        4|   2|  673|  3119|    0|
-    |fdiv_32ns_32ns_32_5_no_dsp_1_U1100                   |fdiv_32ns_32ns_32_5_no_dsp_1              |        0|   0|    0|     0|    0|
-    |fdiv_32ns_32ns_32_5_no_dsp_1_U1101                   |fdiv_32ns_32ns_32_5_no_dsp_1              |        0|   0|    0|     0|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U1098                  |fmul_32ns_32ns_32_2_max_dsp_1             |        0|   3|  128|   135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U1099                  |fmul_32ns_32ns_32_2_max_dsp_1             |        0|   3|  128|   135|    0|
-    |grp_generic_asin_float_s_fu_215                      |generic_asin_float_s                      |        4|   0|  368|  4432|    0|
-    |grp_generic_asin_float_s_fu_222                      |generic_asin_float_s                      |        4|   0|  368|  4432|    0|
+    |grp_atan2_cordic_float_s_fu_193                      |atan2_cordic_float_s                      |        4|   2|  823|  3205|    0|
+    |grp_atan2_cordic_float_s_fu_203                      |atan2_cordic_float_s                      |        4|   2|  823|  3205|    0|
+    |fdiv_32ns_32ns_32_9_no_dsp_1_U1132                   |fdiv_32ns_32ns_32_9_no_dsp_1              |        0|   0|    0|     0|    0|
+    |fdiv_32ns_32ns_32_9_no_dsp_1_U1133                   |fdiv_32ns_32ns_32_9_no_dsp_1              |        0|   0|    0|     0|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1130                  |fmul_32ns_32ns_32_3_max_dsp_1             |        0|   3|  128|   135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1131                  |fmul_32ns_32ns_32_3_max_dsp_1             |        0|   3|  128|   135|    0|
+    |grp_generic_asin_float_s_fu_215                      |generic_asin_float_s                      |        4|   0|  456|  4448|    0|
+    |grp_generic_asin_float_s_fu_222                      |generic_asin_float_s                      |        4|   0|  456|  4448|    0|
     |grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185  |retrieve_doas_3_Pipeline_VITIS_LOOP_18_1  |        0|   0|    7|    67|    0|
     |grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229  |retrieve_doas_3_Pipeline_VITIS_LOOP_31_3  |        0|   0|    5|    67|    0|
     +-----------------------------------------------------+------------------------------------------+---------+----+-----+------+-----+
-    |Total                                                |                                          |       16|  10| 2350| 15506|    0|
+    |Total                                                |                                          |       16|  10| 2826| 15710|    0|
     +-----------------------------------------------------+------------------------------------------+---------+----+-----+------+-----+
 
     * DSP: 
@@ -114,73 +114,78 @@
     |           Variable Name          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
     +----------------------------------+----------+----+---+----+------------+------------+
     |ap_block_state1                   |        or|   0|  0|   2|           1|           1|
-    |ap_block_state13_on_subcall_done  |        or|   0|  0|   2|           1|           1|
-    |ap_block_state6_on_subcall_done   |        or|   0|  0|   2|           1|           1|
+    |ap_block_state16_on_subcall_done  |        or|   0|  0|   2|           1|           1|
+    |ap_block_state27_on_subcall_done  |        or|   0|  0|   2|           1|           1|
     +----------------------------------+----------+----+---+----+------------+------------+
     |Total                             |          |   0|  0|   6|           3|           3|
     +----------------------------------+----------+----+---+----+------------+------------+
 
     * Multiplexer: 
-    +--------------------------------------+----+-----------+-----+-----------+
-    |                 Name                 | LUT| Input Size| Bits| Total Bits|
-    +--------------------------------------+----+-----------+-----+-----------+
-    |DoAs_address0                         |   9|          2|    2|          4|
-    |DoAs_address0_local                   |  14|          3|    2|          6|
-    |DoAs_ce0                              |   9|          2|    1|          2|
-    |DoAs_d0_local                         |  14|          3|   32|         96|
-    |Phasors_im_address0                   |   9|          2|    2|          4|
-    |Phasors_im_address0_local             |  14|          3|    2|          6|
-    |Phasors_im_ce0                        |   9|          2|    1|          2|
-    |Phasors_im_we0                        |   9|          2|    1|          2|
-    |Phasors_re_address0                   |   9|          2|    2|          4|
-    |Phasors_re_address0_local             |  14|          3|    2|          6|
-    |Phasors_re_ce0                        |   9|          2|    1|          2|
-    |Phasors_re_we0                        |   9|          2|    1|          2|
-    |ap_NS_fsm                             |  89|         18|    1|         18|
-    |ap_done                               |   9|          2|    1|          2|
-    |args_Delta_blk_n                      |   9|          2|    1|          2|
-    |args_c_blk_n                          |   9|          2|    1|          2|
-    |args_frequency_blk_n                  |   9|          2|    1|          2|
-    |grp_fu_236_p0                         |  20|          4|   32|        128|
-    |grp_fu_236_p1                         |  20|          4|   32|        128|
-    |grp_fu_253_p0                         |  20|          4|   32|        128|
-    |grp_fu_253_p1                         |  20|          4|   32|        128|
-    |grp_generic_asin_float_s_fu_215_in_r  |  14|          3|   32|         96|
-    |matrixPhiStrm_read                    |   9|          2|    1|          2|
-    |reg_272                               |   9|          2|   32|         64|
-    |reg_278                               |   9|          2|   32|         64|
-    |vectorDoAsStrm_write                  |   9|          2|    1|          2|
-    +--------------------------------------+----+-----------+-----+-----------+
-    |Total                                 | 383|         81|  280|        902|
-    +--------------------------------------+----+-----------+-----+-----------+
+    +--------------------------------------+-----+-----------+-----+-----------+
+    |                 Name                 | LUT | Input Size| Bits| Total Bits|
+    +--------------------------------------+-----+-----------+-----+-----------+
+    |DoAs_address0                         |    9|          2|    2|          4|
+    |DoAs_address0_local                   |   14|          3|    2|          6|
+    |DoAs_ce0                              |    9|          2|    1|          2|
+    |DoAs_d0_local                         |   14|          3|   32|         96|
+    |Phasors_im_address0                   |    9|          2|    2|          4|
+    |Phasors_im_address0_local             |   14|          3|    2|          6|
+    |Phasors_im_ce0                        |    9|          2|    1|          2|
+    |Phasors_im_we0                        |    9|          2|    1|          2|
+    |Phasors_re_address0                   |    9|          2|    2|          4|
+    |Phasors_re_address0_local             |   14|          3|    2|          6|
+    |Phasors_re_ce0                        |    9|          2|    1|          2|
+    |Phasors_re_we0                        |    9|          2|    1|          2|
+    |ap_NS_fsm                             |  159|         35|    1|         35|
+    |ap_done                               |    9|          2|    1|          2|
+    |args_Delta_blk_n                      |    9|          2|    1|          2|
+    |args_c_blk_n                          |    9|          2|    1|          2|
+    |args_frequency_blk_n                  |    9|          2|    1|          2|
+    |grp_fu_236_p0                         |   26|          5|   32|        160|
+    |grp_fu_236_p1                         |   20|          4|   32|        128|
+    |grp_fu_247_p0                         |   20|          4|   32|        128|
+    |grp_fu_247_p1                         |   14|          3|   32|         96|
+    |grp_generic_asin_float_s_fu_215_in_r  |   14|          3|   32|         96|
+    |matrixPhiStrm_read                    |    9|          2|    1|          2|
+    |reg_270                               |    9|          2|   32|         64|
+    |reg_276                               |    9|          2|   32|         64|
+    |vectorDoAsStrm_write                  |    9|          2|    1|          2|
+    +--------------------------------------+-----+-----------+-----+-----------+
+    |Total                                 |  453|         98|  280|        919|
+    +--------------------------------------+-----+-----------+-----+-----------+
 
     * Register: 
     +------------------------------------------------------------------+----+----+-----+-----------+
     |                               Name                               | FF | LUT| Bits| Const Bits|
     +------------------------------------------------------------------+----+----+-----+-----------+
-    |Delta_reg_305                                                     |  32|   0|   32|          0|
-    |Phasors_im_load_1_reg_330                                         |  32|   0|   32|          0|
-    |Phasors_re_load_1_reg_335                                         |  32|   0|   32|          0|
-    |angle_1_reg_355                                                   |  32|   0|   32|          0|
-    |angle_2_reg_360                                                   |  32|   0|   32|          0|
-    |angle_reg_350                                                     |  32|   0|   32|          0|
-    |ap_CS_fsm                                                         |  17|   0|   17|          0|
+    |Delta_reg_292                                                     |  32|   0|   32|          0|
+    |Phasors_im_load_1_reg_317                                         |  32|   0|   32|          0|
+    |Phasors_re_load_1_reg_322                                         |  32|   0|   32|          0|
+    |angle_1_reg_342                                                   |  32|   0|   32|          0|
+    |angle_2_reg_347                                                   |  32|   0|   32|          0|
+    |angle_reg_337                                                     |  32|   0|   32|          0|
+    |ap_CS_fsm                                                         |  34|   0|   34|          0|
     |ap_done_reg                                                       |   1|   0|    1|          0|
-    |c_reg_295                                                         |  32|   0|   32|          0|
+    |c_reg_282                                                         |  32|   0|   32|          0|
+    |f_reg_287                                                         |  32|   0|   32|          0|
     |grp_atan2_cordic_float_s_fu_193_ap_start_reg                      |   1|   0|    1|          0|
     |grp_atan2_cordic_float_s_fu_203_ap_start_reg                      |   1|   0|    1|          0|
     |grp_generic_asin_float_s_fu_215_ap_start_reg                      |   1|   0|    1|          0|
     |grp_generic_asin_float_s_fu_222_ap_start_reg                      |   1|   0|    1|          0|
     |grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185_ap_start_reg  |   1|   0|    1|          0|
     |grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_ap_start_reg  |   1|   0|    1|          0|
-    |reg_265                                                           |  32|   0|   32|          0|
-    |reg_272                                                           |  32|   0|   32|          0|
-    |reg_278                                                           |  32|   0|   32|          0|
-    |reg_284                                                           |  32|   0|   32|          0|
-    |x_assign_1_reg_365                                                |  32|   0|   32|          0|
-    |x_assign_2_reg_370                                                |  32|   0|   32|          0|
+    |mul15_1_i_reg_377                                                 |  32|   0|   32|          0|
+    |reg_255                                                           |  32|   0|   32|          0|
+    |reg_264                                                           |  32|   0|   32|          0|
+    |reg_270                                                           |  32|   0|   32|          0|
+    |reg_276                                                           |  32|   0|   32|          0|
+    |tmp_58_i_reg_372                                                  |  32|   0|   32|          0|
+    |tmp_i_108_reg_367                                                 |  32|   0|   32|          0|
+    |tmp_i_reg_362                                                     |  32|   0|   32|          0|
+    |x_assign_1_reg_352                                                |  32|   0|   32|          0|
+    |x_assign_2_reg_357                                                |  32|   0|   32|          0|
     +------------------------------------------------------------------+----+----+-----+-----------+
-    |Total                                                             | 440|   0|  440|          0|
+    |Total                                                             | 617|   0|  617|          0|
     +------------------------------------------------------------------+----+----+-----+-----------+
 
 

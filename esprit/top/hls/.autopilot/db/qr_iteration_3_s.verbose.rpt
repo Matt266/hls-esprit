@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qr_iteration_3_s'
 ================================================================
-* Date:           Fri Jul 11 15:56:21 2025
+* Date:           Fri Jul 11 19:03:21 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -17,11 +17,11 @@
 ================================================================
 + Timing: 
     * Summary: 
-    +--------+----------+-----------+------------+
-    |  Clock |  Target  | Estimated | Uncertainty|
-    +--------+----------+-----------+------------+
-    |ap_clk  |  40.00 ns|  27.701 ns|    10.80 ns|
-    +--------+----------+-----------+------------+
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.114 ns|     2.70 ns|
+    +--------+----------+----------+------------+
 
 + Latency: 
     * Summary: 
@@ -38,10 +38,10 @@
         |                                                                    |                                                         |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
         |                              Instance                              |                          Module                         |   min   |   max   |    min   |    max   | min | max |                      Type                     |
         +--------------------------------------------------------------------+---------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-        |grp_qr_iteration_3_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_80   |qr_iteration_3_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2  |       11|       11|  0.440 us|  0.440 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_qr_single_iteration_3_s_fu_87                                   |qr_single_iteration_3_s                                  |      154|      230|  6.160 us|  9.200 us|  155|  231|                                       dataflow|
-        |grp_qr_iteration_3_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_101  |qr_iteration_3_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6  |       11|       11|  0.440 us|  0.440 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_qr_iteration_3_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_108  |qr_iteration_3_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4  |       11|       11|  0.440 us|  0.440 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_qr_iteration_3_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_80   |qr_iteration_3_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2  |       11|       11|  0.110 us|  0.110 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_qr_single_iteration_3_s_fu_87                                   |qr_single_iteration_3_s                                  |      254|      370|  2.540 us|  3.700 us|  255|  371|                                       dataflow|
+        |grp_qr_iteration_3_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_101  |qr_iteration_3_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6  |       11|       11|  0.110 us|  0.110 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_qr_iteration_3_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_108  |qr_iteration_3_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4  |       11|       11|  0.110 us|  0.110 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
         +--------------------------------------------------------------------+---------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
 
         * Loop: 
@@ -49,7 +49,7 @@
         |                  |  Latency (cycles) | Iteration |  Initiation Interval  | Trip |          |
         |     Loop Name    |   min   |   max   |  Latency  |  achieved |   target  | Count| Pipelined|
         +------------------+---------+---------+-----------+-----------+-----------+------+----------+
-        |- iteration_loop  |        ?|        ?|  169 ~ 245|          -|          -|     ?|        no|
+        |- iteration_loop  |        ?|        ?|  269 ~ 385|          -|          -|     ?|        no|
         +------------------+---------+---------+-----------+-----------+-----------+------+----------+
 
 
@@ -64,16 +64,16 @@
 |DSP              |        -|     -|       -|       -|    -|
 |Expression       |        -|     -|       0|      82|    -|
 |FIFO             |        -|     -|     198|     132|    -|
-|Instance         |        0|    92|   14887|   12296|    0|
+|Instance         |        0|    92|   25692|   13200|    0|
 |Memory           |        -|     -|       -|       -|    -|
 |Multiplexer      |        -|     -|       0|     163|    -|
 |Register         |        -|     -|      81|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|    92|   15166|   12673|    0|
+|Total            |        0|    92|   25971|   13577|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
-|Utilization (%)  |        0|     2|       1|       2|    0|
+|Utilization (%)  |        0|     2|       3|       3|    0|
 +-----------------+---------+------+--------+--------+-----+
 
 + Detail: 
@@ -84,9 +84,9 @@
     |grp_qr_iteration_3_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_80   |qr_iteration_3_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2  |        0|   0|      7|     84|    0|
     |grp_qr_iteration_3_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_108  |qr_iteration_3_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4  |        0|   0|      7|     84|    0|
     |grp_qr_iteration_3_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_101  |qr_iteration_3_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6  |        0|   0|     12|    160|    0|
-    |grp_qr_single_iteration_3_s_fu_87                                   |qr_single_iteration_3_s                                  |        0|  92|  14861|  11968|    0|
+    |grp_qr_single_iteration_3_s_fu_87                                   |qr_single_iteration_3_s                                  |        0|  92|  25666|  12872|    0|
     +--------------------------------------------------------------------+---------------------------------------------------------+---------+----+-------+-------+-----+
-    |Total                                                               |                                                         |        0|  92|  14887|  12296|    0|
+    |Total                                                               |                                                         |        0|  92|  25692|  13200|    0|
     +--------------------------------------------------------------------+---------------------------------------------------------+---------+----+-------+-------+-----+
 
     * DSP: 
@@ -109,7 +109,7 @@
     +----------------------------------------------------+----------+----+---+----+------------+------------+
     |                    Variable Name                   | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
     +----------------------------------------------------+----------+----+---+----+------------+------------+
-    |i_8_fu_127_p2                                       |         +|   0|  0|  39|          32|           1|
+    |i_13_fu_127_p2                                      |         +|   0|  0|  39|          32|           1|
     |icmp_ln84_fu_122_p2                                 |      icmp|   0|  0|  39|          32|          32|
     |ap_block_state1                                     |        or|   0|  0|   2|           1|           1|
     |ap_sync_grp_qr_single_iteration_3_s_fu_87_ap_ready  |        or|   0|  0|   2|           1|           1|
@@ -251,22 +251,22 @@ ST_3 : Operation 17 [1/2] (1.65ns)   --->   "%call_ln0 = call void @qr_iteration
 
 State 4 <SV = 3> <Delay = 0.00>
 ST_4 : Operation 18 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_val_iters, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 18 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_4 : Operation 19 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTempPhiStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 19 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_4 : Operation 20 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPsiStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 20 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 19 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTempPhiStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 19 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 20 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPsiStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 20 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_4 : Operation 21 [1/1] (0.00ns)   --->   "%empty = specchannel i32 @_ssdm_op_SpecChannel, void @matrixTinStrm_str, i32 1, void @p_str, void @p_str, i32 9, i32 9, i64 %matrixTinStrm_i, i64 %matrixTinStrm_i"   --->   Operation 21 'specchannel' 'empty' <Predicate = true> <Delay = 0.00>
-ST_4 : Operation 22 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm_i, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 22 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 22 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm_i, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 22 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_4 : Operation 23 [1/1] (0.00ns)   --->   "%empty_170 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixToutStrm_str, i32 1, void @p_str, void @p_str, i32 9, i32 9, i64 %matrixToutStrm_i, i64 %matrixToutStrm_i"   --->   Operation 23 'specchannel' 'empty_170' <Predicate = true> <Delay = 0.00>
-ST_4 : Operation 24 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixToutStrm_i, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 24 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 24 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixToutStrm_i, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 24 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_4 : Operation 25 [1/1] (0.00ns)   --->   "%empty_172 = wait i32 @_ssdm_op_Wait"   --->   Operation 25 'wait' 'empty_172' <Predicate = true> <Delay = 0.00>
 ST_4 : Operation 26 [1/1] (0.00ns)   --->   "%br_ln84 = br void %VITIS_LOOP_87_3.i" [./qr_iteration.hpp:84->./esprit.hpp:57]   --->   Operation 26 'br' 'br_ln84' <Predicate = true> <Delay = 0.00>
 
 State 5 <SV = 4> <Delay = 1.44>
-ST_5 : Operation 27 [1/1] (0.00ns)   --->   "%i_7 = load i32 %i" [./qr_iteration.hpp:84->./esprit.hpp:57]   --->   Operation 27 'load' 'i_7' <Predicate = true> <Delay = 0.00>
-ST_5 : Operation 28 [1/1] (1.01ns)   --->   "%icmp_ln84 = icmp_eq  i32 %i_7, i32 %iters" [./qr_iteration.hpp:84->./esprit.hpp:57]   --->   Operation 28 'icmp' 'icmp_ln84' <Predicate = true> <Delay = 1.01> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.01> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_5 : Operation 29 [1/1] (1.01ns)   --->   "%i_8 = add i32 %i_7, i32 1" [./qr_iteration.hpp:84->./esprit.hpp:57]   --->   Operation 29 'add' 'i_8' <Predicate = true> <Delay = 1.01> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.01> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 27 [1/1] (0.00ns)   --->   "%i_12 = load i32 %i" [./qr_iteration.hpp:84->./esprit.hpp:57]   --->   Operation 27 'load' 'i_12' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 28 [1/1] (1.01ns)   --->   "%icmp_ln84 = icmp_eq  i32 %i_12, i32 %iters" [./qr_iteration.hpp:84->./esprit.hpp:57]   --->   Operation 28 'icmp' 'icmp_ln84' <Predicate = true> <Delay = 1.01> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.01> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 29 [1/1] (1.01ns)   --->   "%i_13 = add i32 %i_12, i32 1" [./qr_iteration.hpp:84->./esprit.hpp:57]   --->   Operation 29 'add' 'i_13' <Predicate = true> <Delay = 1.01> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.01> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_5 : Operation 30 [1/1] (0.00ns)   --->   "%br_ln84 = br i1 %icmp_ln84, void %VITIS_LOOP_87_3.split.i, void %for.body41.i.preheader" [./qr_iteration.hpp:84->./esprit.hpp:57]   --->   Operation 30 'br' 'br_ln84' <Predicate = true> <Delay = 0.00>
 ST_5 : Operation 31 [2/2] (0.00ns)   --->   "%call_ln85 = call void @qr_single_iteration<3>, i64 %matrixTinStrm_i, i64 %matrixToutStrm_i, i1 %CONFIG_BATCH_CNTS_2, i1 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2" [./qr_iteration.hpp:85->./esprit.hpp:57]   --->   Operation 31 'call' 'call_ln85' <Predicate = (!icmp_ln84)> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_5 : Operation 32 [1/1] (0.42ns)   --->   "%store_ln84 = store i32 %i_8, i32 %i" [./qr_iteration.hpp:84->./esprit.hpp:57]   --->   Operation 32 'store' 'store_ln84' <Predicate = (!icmp_ln84)> <Delay = 0.42>
+ST_5 : Operation 32 [1/1] (0.42ns)   --->   "%store_ln84 = store i32 %i_13, i32 %i" [./qr_iteration.hpp:84->./esprit.hpp:57]   --->   Operation 32 'store' 'store_ln84' <Predicate = (!icmp_ln84)> <Delay = 0.42>
 ST_5 : Operation 33 [1/1] (0.00ns)   --->   "%empty_173 = wait i32 @_ssdm_op_Wait"   --->   Operation 33 'wait' 'empty_173' <Predicate = (icmp_ln84)> <Delay = 0.00>
 ST_5 : Operation 34 [2/2] (0.00ns)   --->   "%call_ln0 = call void @qr_iteration<3>_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6, i64 %matrixTinStrm_i, i64 %matrixTempPhiStrm"   --->   Operation 34 'call' 'call_ln0' <Predicate = (icmp_ln84)> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
@@ -327,9 +327,9 @@ empty_170         (specchannel  ) [ 0000000000]
 specinterface_ln0 (specinterface) [ 0000000000]
 empty_172         (wait         ) [ 0000000000]
 br_ln84           (br           ) [ 0000000000]
-i_7               (load         ) [ 0000000000]
+i_12              (load         ) [ 0000000000]
 icmp_ln84         (icmp         ) [ 0000011110]
-i_8               (add          ) [ 0000000000]
+i_13              (add          ) [ 0000000000]
 br_ln84           (br           ) [ 0000000000]
 store_ln84        (store        ) [ 0000000000]
 empty_173         (wait         ) [ 0000000000]
@@ -543,7 +543,7 @@ ret_ln57          (ret          ) [ 0000000000]
 <pin id="43" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_15"/></StgValue>
+<StgValue><ssdm name="empty_14"/></StgValue>
 </bind>
 </comp>
 
@@ -741,14 +741,14 @@ ret_ln57          (ret          ) [ 0000000000]
 </bind>
 </comp>
 
-<comp id="119" class="1004" name="i_7_load_fu_119">
+<comp id="119" class="1004" name="i_12_load_fu_119">
 <pin_list>
 <pin id="120" dir="0" index="0" bw="32" slack="4"/>
 <pin id="121" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="load(27) " fcode="load"/>
-<opset="i_7/5 "/>
+<opset="i_12/5 "/>
 </bind>
 </comp>
 
@@ -764,7 +764,7 @@ ret_ln57          (ret          ) [ 0000000000]
 </bind>
 </comp>
 
-<comp id="127" class="1004" name="i_8_fu_127">
+<comp id="127" class="1004" name="i_13_fu_127">
 <pin_list>
 <pin id="128" dir="0" index="0" bw="32" slack="0"/>
 <pin id="129" dir="0" index="1" bw="1" slack="0"/>
@@ -772,7 +772,7 @@ ret_ln57          (ret          ) [ 0000000000]
 </pin_list>
 <bind>
 <opcode="add(8) " fcode="add"/>
-<opset="i_8/5 "/>
+<opset="i_13/5 "/>
 </bind>
 </comp>
 
@@ -926,7 +926,7 @@ ret_ln57          (ret          ) [ 0000000000]
 	State 4
 	State 5
 		icmp_ln84 : 1
-		i_8 : 1
+		i_13 : 1
 		br_ln84 : 2
 		store_ln84 : 2
 	State 6
@@ -944,17 +944,17 @@ ret_ln57          (ret          ) [ 0000000000]
 | Operation|                           Functional Unit                          |   BRAM  |   DSP   |  Delay  |    FF   |   LUT   |   URAM  |
 |----------|--------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
 |          |  grp_qr_iteration_3_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_80 |    0    |    0    |    0    |    4    |    24   |    0    |
-|   call   |                  grp_qr_single_iteration_3_s_fu_87                 |    0    |   128   |  71.757 |  12743  |  11177  |    0    |
+|   call   |                  grp_qr_single_iteration_3_s_fu_87                 |    0    |   128   |  53.802 |  15321  |  11312  |    0    |
 |          | grp_qr_iteration_3_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_101 |    0    |    0    |    0    |    9    |    64   |    0    |
 |          | grp_qr_iteration_3_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4_fu_108 |    0    |    0    |    0    |    4    |    24   |    0    |
 |----------|--------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
 |   icmp   |                          icmp_ln84_fu_122                          |    0    |    0    |    0    |    0    |    39   |    0    |
 |----------|--------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
-|    add   |                             i_8_fu_127                             |    0    |    0    |    0    |    0    |    39   |    0    |
+|    add   |                             i_13_fu_127                            |    0    |    0    |    0    |    0    |    39   |    0    |
 |----------|--------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
 |   read   |                          iters_read_fu_74                          |    0    |    0    |    0    |    0    |    0    |    0    |
 |----------|--------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
-|   Total  |                                                                    |    0    |   128   |  71.757 |  12760  |  11367  |    0    |
+|   Total  |                                                                    |    0    |   128   |  53.802 |  15338  |  11502  |    0    |
 |----------|--------------------------------------------------------------------|---------|---------|---------|---------|---------|---------|
 
 Memories:
@@ -985,10 +985,10 @@ N/A
 +-----------+--------+--------+--------+--------+--------+--------+
 |           |  BRAM  |   DSP  |  Delay |   FF   |   LUT  |  URAM  |
 +-----------+--------+--------+--------+--------+--------+--------+
-|  Function |    0   |   128  |   71   |  12760 |  11367 |    0   |
+|  Function |    0   |   128  |   53   |  15338 |  11502 |    0   |
 |   Memory  |    -   |    -   |    -   |    -   |    -   |    -   |
 |Multiplexer|    -   |    -   |    -   |    -   |    -   |    -   |
 |  Register |    -   |    -   |    -   |   192  |    -   |    -   |
 +-----------+--------+--------+--------+--------+--------+--------+
-|   Total   |    0   |   128  |   71   |  12952 |  11367 |    0   |
+|   Total   |    0   |   128  |   53   |  15530 |  11502 |    0   |
 +-----------+--------+--------+--------+--------+--------+--------+

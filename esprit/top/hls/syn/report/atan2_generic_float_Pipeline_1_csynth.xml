@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu48dr-ffvg1517-2-e</Part>
 <TopModelName>atan2_generic_float_Pipeline_1</TopModelName>
-<TargetClockPeriod>40.00</TargetClockPeriod>
-<ClockUncertainty>10.80</ClockUncertainty>
+<TargetClockPeriod>10.00</TargetClockPeriod>
+<ClockUncertainty>2.70</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -25,18 +25,18 @@
 <Best-caseLatency>44</Best-caseLatency>
 <Average-caseLatency>44</Average-caseLatency>
 <Worst-caseLatency>44</Worst-caseLatency>
-<Best-caseRealTimeLatency>1.760 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>1.760 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>1.760 us</Worst-caseRealTimeLatency>
+<Best-caseRealTimeLatency>0.440 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.440 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.440 us</Worst-caseRealTimeLatency>
 <Interval-min>43</Interval-min>
 <Interval-max>43</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
 <Loop1>
-<Slack>29.20</Slack>
+<Slack>7.30</Slack>
 <TripCount>42</TripCount>
 <Latency>42</Latency>
-<AbsoluteTimeLatency>1680</AbsoluteTimeLatency>
+<AbsoluteTimeLatency>420</AbsoluteTimeLatency>
 <PipelineII>1</PipelineII>
 <PipelineDepth>2</PipelineDepth>
 <InstanceList>

@@ -60,7 +60,7 @@ wire   [63:0] zext_ln31_fu_80_p1;
 reg   [1:0] i_fu_36;
 wire   [1:0] add_ln31_fu_74_p2;
 wire    ap_loop_init;
-reg   [1:0] ap_sig_allocacmp_i_1;
+reg   [1:0] ap_sig_allocacmp_i_5;
 wire   [31:0] bitcast_ln33_fu_90_p1;
 reg    ap_block_pp0_stage0_01001;
 reg    vectorDoAsStrm_write_local;
@@ -190,9 +190,9 @@ end
 
 always @ (*) begin
     if (((ap_loop_init == 1'b1) & (1'b0 == ap_block_pp0_stage0) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        ap_sig_allocacmp_i_1 = 2'd0;
+        ap_sig_allocacmp_i_5 = 2'd0;
     end else begin
-        ap_sig_allocacmp_i_1 = i_fu_36;
+        ap_sig_allocacmp_i_5 = i_fu_36;
     end
 end
 
@@ -227,7 +227,7 @@ assign DoAs_address0 = zext_ln31_fu_80_p1;
 
 assign DoAs_ce0 = DoAs_ce0_local;
 
-assign add_ln31_fu_74_p2 = (ap_sig_allocacmp_i_1 + 2'd1);
+assign add_ln31_fu_74_p2 = (ap_sig_allocacmp_i_5 + 2'd1);
 
 assign ap_CS_fsm_pp0_stage0 = ap_CS_fsm[32'd0];
 
@@ -261,12 +261,12 @@ assign ap_ready = ap_ready_sig;
 
 assign bitcast_ln33_fu_90_p1 = DoAs_q0;
 
-assign icmp_ln31_fu_68_p2 = ((ap_sig_allocacmp_i_1 == 2'd3) ? 1'b1 : 1'b0);
+assign icmp_ln31_fu_68_p2 = ((ap_sig_allocacmp_i_5 == 2'd3) ? 1'b1 : 1'b0);
 
 assign vectorDoAsStrm_din = bitcast_ln33_fu_90_p1;
 
 assign vectorDoAsStrm_write = vectorDoAsStrm_write_local;
 
-assign zext_ln31_fu_80_p1 = ap_sig_allocacmp_i_1;
+assign zext_ln31_fu_80_p1 = ap_sig_allocacmp_i_5;
 
 endmodule //top_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3

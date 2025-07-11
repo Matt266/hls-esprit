@@ -1,669 +1,17 @@
 {
     "1": {
-        "name": "welford_covariance<4>_Pipeline_output_row_output_col",
-        "file": ".\/esprit.hpp",
-        "fileloc": "51",
-        "instructions": "78",
-        "total_instructions": "78",
+        "name": "Block_entry.split_proc",
+        "file": "top.cpp",
+        "fileloc": "125",
+        "instructions": "18",
+        "total_instructions": "18",
         "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "3"
-        },
-        "stores": {
-            "L": "6"
-        },
-        "loops": {
-            "L": "1"
-        }
+        "basicblocks": "1"
     },
     "2": {
-        "name": "qrf_alt<false, 3, 3, my_qr_iteration_qrf_traits<3>, hls::x_complex<float>, hls::x_complex<float> >",
-        "file": "qrf.hpp",
-        "fileloc": "725",
-        "instructions": "131",
-        "total_instructions": "618",
-        "calls": "93 85 55 88",
-        "basicblocks": "13",
-        "loads": {
-            "G": "1",
-            "L": "4"
-        },
-        "stores": {
-            "L": "8"
-        },
-        "loops": {
-            "L": "3",
-            "N": "1"
-        }
-    },
-    "0": {
-        "name": "top",
-        "file": "top.cpp",
-        "fileloc": "82",
-        "instructions": "71",
-        "total_instructions": "9265",
-        "calls": "32 81 45 21 84",
-        "basicblocks": "1"
-    },
-    "3": {
-        "name": "qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
-        "fileloc": "809",
-        "instructions": "126",
-        "total_instructions": "126",
-        "calls": "",
-        "basicblocks": "10",
-        "loads": {
-            "L": "9"
-        },
-        "stores": {
-            "L": "14"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "4": {
-        "name": "matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
-        "fileloc": "659",
-        "instructions": "55",
-        "total_instructions": "55",
-        "calls": "",
-        "basicblocks": "9",
-        "loads": {
-            "L": "3"
-        },
-        "stores": {
-            "L": "14"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "5": {
-        "name": "qrf<false, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_qrf_traits<4> >",
-        "file": "qrf.hpp",
-        "fileloc": "890",
-        "instructions": "5",
-        "total_instructions": "616",
-        "calls": "20",
-        "basicblocks": "1"
-    },
-    "6": {
-        "name": "matrixMultiply.4_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
-        "fileloc": "665",
-        "instructions": "49",
-        "total_instructions": "49",
-        "calls": "",
-        "basicblocks": "8",
-        "loads": {
-            "L": "3"
-        },
-        "stores": {
-            "L": "12"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "7": {
-        "name": "partition_least_squares<4>_Pipeline_VITIS_LOOP_41_3_VITIS_LOOP_42_4",
-        "file": ".\/esprit.hpp",
-        "fileloc": "54",
-        "instructions": "64",
-        "total_instructions": "64",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "7"
-        },
-        "stores": {
-            "L": "10"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "8": {
-        "name": "matrixMultiply.3_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
-        "fileloc": "659",
-        "instructions": "49",
-        "total_instructions": "49",
-        "calls": "",
-        "basicblocks": "8",
-        "loads": {
-            "L": "3"
-        },
-        "stores": {
-            "L": "12"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "9": {
-        "name": "qrf_alt<true, 3, 3, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >",
-        "file": "qrf.hpp",
-        "fileloc": "725",
-        "instructions": "131",
-        "total_instructions": "609",
-        "calls": "18 70 27 58",
-        "basicblocks": "13",
-        "loads": {
-            "G": "1",
-            "L": "4"
-        },
-        "stores": {
-            "L": "8"
-        },
-        "loops": {
-            "L": "3",
-            "N": "1"
-        }
-    },
-    "10": {
-        "name": "mdl<4>_Pipeline_VITIS_LOOP_43_1",
-        "file": ".\/esprit.hpp",
-        "fileloc": "53",
-        "instructions": "28",
-        "total_instructions": "28",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "1"
-        },
-        "stores": {
-            "L": "3"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "11": {
-        "name": "matrixMultiply.2_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
-        "fileloc": "673",
-        "instructions": "41",
-        "total_instructions": "41",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "5"
-        },
-        "stores": {
-            "L": "6"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "12": {
-        "name": "least_squares<3>",
-        "file": "least_squares.hpp",
-        "fileloc": "56",
-        "instructions": "10",
-        "total_instructions": "1406",
-        "calls": "76 34",
-        "basicblocks": "1"
-    },
-    "13": {
-        "name": "matrixMultiply.2_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
-        "fileloc": "665",
-        "instructions": "42",
-        "total_instructions": "42",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "3"
-        },
-        "stores": {
-            "L": "8"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "14": {
-        "name": "matrixMultiplyAddTree",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
-        "fileloc": "432",
-        "instructions": "100",
-        "total_instructions": "100",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "19"
-        },
-        "stores": {
-            "L": "8"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "15": {
-        "name": "backSubstituteAlt<3,backSubstituteTraits,x_complex<float>,x_complex<float>>",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\/back_substitute.hpp",
-        "fileloc": "268",
-        "instructions": "45",
-        "total_instructions": "183",
-        "calls": "91 49",
-        "basicblocks": "9",
-        "loads": {
-            "L": "5"
-        },
-        "stores": {
-            "L": "2"
-        },
-        "loops": {
-            "L": "1",
-            "N": "1"
-        }
-    },
-    "16": {
-        "name": "qr_iteration<3>_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4",
-        "file": ".\/esprit.hpp",
-        "fileloc": "57",
-        "instructions": "17",
-        "total_instructions": "17",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "1"
-        },
-        "stores": {
-            "L": "2"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "17": {
-        "name": "diagonal_loading<3>",
-        "file": "esprit_utils.hpp",
-        "fileloc": "9",
-        "instructions": "38",
-        "total_instructions": "38",
-        "calls": "",
-        "basicblocks": "3",
-        "loads": {
-            "L": "3"
-        },
-        "stores": {
-            "L": "6"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "18": {
-        "name": "qrf_alt<true,3,3,qrfTraits,x_complex,x_complex >_Pipeline_col_copy_r_i",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
-        "fileloc": "762",
-        "instructions": "44",
-        "total_instructions": "44",
-        "calls": "",
-        "basicblocks": "7",
-        "loads": {
-            "L": "1"
-        },
-        "stores": {
-            "L": "8"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "19": {
-        "name": "mdl<4>_Pipeline_VITIS_LOOP_19_1",
-        "file": ".\/esprit.hpp",
-        "fileloc": "53",
-        "instructions": "23",
-        "total_instructions": "23",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "4"
-        },
-        "stores": {
-            "L": "4"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "20": {
-        "name": "qrf_alt<false, 4, 4, my_qr_iteration_qrf_traits<4>, hls::x_complex<float>, hls::x_complex<float> >",
-        "file": "qrf.hpp",
-        "fileloc": "725",
-        "instructions": "131",
-        "total_instructions": "611",
-        "calls": "78 87 3 71",
-        "basicblocks": "13",
-        "loads": {
-            "G": "1",
-            "L": "4"
-        },
-        "stores": {
-            "L": "8"
-        },
-        "loops": {
-            "L": "3",
-            "N": "1"
-        }
-    },
-    "21": {
-        "name": "esprit<4>",
-        "file": ".\/esprit.hpp",
-        "fileloc": "51",
-        "instructions": "68",
-        "total_instructions": "8219",
-        "calls": "77 61 53 62 40 17 12 79 63 98 72",
-        "basicblocks": "1"
-    },
-    "22": {
-        "name": "welford_covariance<4>_Pipeline_update_variance_row_update_variance_col",
-        "file": ".\/esprit.hpp",
-        "fileloc": "51",
-        "instructions": "177",
-        "total_instructions": "177",
-        "calls": "",
-        "basicblocks": "29",
-        "loads": {
-            "L": "3"
-        },
-        "stores": {
-            "L": "6"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "23": {
-        "name": "qr_iteration<4>_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2",
-        "file": ".\/esprit.hpp",
-        "fileloc": "52",
-        "instructions": "36",
-        "total_instructions": "36",
-        "calls": "",
-        "basicblocks": "7",
-        "loads": {
-            "L": "3"
-        },
-        "stores": {
-            "L": "6"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "24": {
-        "name": "generic_asin<float>",
-        "file": "hls_asin_acos.h",
-        "fileloc": "55",
-        "instructions": "121",
-        "total_instructions": "194",
-        "calls": "51",
-        "basicblocks": "9",
-        "loads": {
-            "L": "1"
-        }
-    },
-    "25": {
-        "name": "mdl<4>_Pipeline_VITIS_LOOP_10_1",
-        "file": ".\/esprit.hpp",
-        "fileloc": "53",
-        "instructions": "23",
-        "total_instructions": "23",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "4"
-        },
-        "stores": {
-            "L": "4"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "26": {
-        "name": "backSubstitute<3,x_complex,x_complex,backSubstituteTraits >",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\/back_substitute.hpp",
-        "fileloc": "378",
-        "instructions": "13",
-        "total_instructions": "279",
-        "calls": "33 15 75",
-        "basicblocks": "1"
-    },
-    "27": {
-        "name": "qrf_alt<true,3,3,qrfTraits,x_complex,x_complex<float>>_Pipeline_update_q",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
-        "fileloc": "809",
-        "instructions": "126",
-        "total_instructions": "126",
-        "calls": "",
-        "basicblocks": "10",
-        "loads": {
-            "L": "9"
-        },
-        "stores": {
-            "L": "14"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "28": {
-        "name": "matrixMultiplyAlt2",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
-        "fileloc": "345",
-        "instructions": "93",
-        "total_instructions": "93",
-        "calls": "",
-        "basicblocks": "9",
-        "loads": {
-            "L": "11"
-        },
-        "stores": {
-            "L": "16"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "29": {
-        "name": "qr_iteration<3>_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6",
-        "file": ".\/esprit.hpp",
-        "fileloc": "57",
-        "instructions": "36",
-        "total_instructions": "36",
-        "calls": "",
-        "basicblocks": "6",
-        "loads": {
-            "L": "3"
-        },
-        "stores": {
-            "L": "6"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "30": {
-        "name": "matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
-        "fileloc": "665",
-        "instructions": "55",
-        "total_instructions": "55",
-        "calls": "",
-        "basicblocks": "9",
-        "loads": {
-            "L": "3"
-        },
-        "stores": {
-            "L": "14"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "31": {
-        "name": "matrixMultiply.4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
-        "fileloc": "673",
-        "instructions": "41",
-        "total_instructions": "41",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "5"
-        },
-        "stores": {
-            "L": "6"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "32": {
-        "name": "entry_proc18",
-        "file": "top.cpp",
-        "fileloc": "0",
-        "instructions": "4",
-        "total_instructions": "4",
-        "calls": "",
-        "basicblocks": "1"
-    },
-    "33": {
-        "name": "backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\/back_substitute.hpp",
-        "fileloc": "381",
-        "instructions": "42",
-        "total_instructions": "42",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "3"
-        },
-        "stores": {
-            "L": "8"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "34": {
-        "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, 3, 3, hls::x_complex<float>, hls::x_complex<float>, my_least_squares_mmul_traits<3> >",
-        "file": "matrix_multiply.hpp",
-        "fileloc": "652",
-        "instructions": "27",
-        "total_instructions": "250",
-        "calls": "46 6 94 31",
-        "basicblocks": "1"
-    },
-    "35": {
-        "name": "pow_generic<float>",
-        "file": "hls_pow.h",
-        "fileloc": "291",
-        "instructions": "311",
-        "total_instructions": "311",
-        "calls": "",
-        "basicblocks": "1",
-        "loads": {
-            "G": "7"
-        }
-    },
-    "36": {
-        "name": "matrixMultiply.3_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
-        "fileloc": "665",
-        "instructions": "49",
-        "total_instructions": "49",
-        "calls": "",
-        "basicblocks": "8",
-        "loads": {
-            "L": "3"
-        },
-        "stores": {
-            "L": "12"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "37": {
-        "name": "welford_covariance<4>_Pipeline_read_data_vector",
-        "file": ".\/esprit.hpp",
-        "fileloc": "51",
-        "instructions": "73",
-        "total_instructions": "73",
-        "calls": "",
-        "basicblocks": "9",
-        "loads": {
-            "L": "9"
-        },
-        "stores": {
-            "L": "18"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "38": {
-        "name": "matrixMultiply.1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
-        "fileloc": "665",
-        "instructions": "55",
-        "total_instructions": "55",
-        "calls": "",
-        "basicblocks": "9",
-        "loads": {
-            "L": "3"
-        },
-        "stores": {
-            "L": "14"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "39": {
-        "name": "partition_least_squares<4>_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6",
-        "file": ".\/esprit.hpp",
-        "fileloc": "54",
-        "instructions": "50",
-        "total_instructions": "50",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "7"
-        },
-        "stores": {
-            "L": "6"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "40": {
-        "name": "partition_least_squares<4>",
-        "file": ".\/esprit.hpp",
-        "fileloc": "54",
-        "instructions": "17",
-        "total_instructions": "172",
-        "calls": "96 7 39",
-        "basicblocks": "1"
-    },
-    "41": {
         "name": "package_output<4>_Pipeline_VITIS_LOOP_25_1",
         "file": "top.cpp",
-        "fileloc": "137",
+        "fileloc": "128",
         "instructions": "20",
         "total_instructions": "20",
         "calls": "",
@@ -678,154 +26,82 @@
             "L": "1"
         }
     },
-    "42": {
-        "name": "welford_covariance<4>_Pipeline_update_mean",
+    "3": {
+        "name": "qr_iteration<4>",
         "file": ".\/esprit.hpp",
-        "fileloc": "51",
-        "instructions": "37",
-        "total_instructions": "37",
-        "calls": "",
-        "basicblocks": "9",
+        "fileloc": "52",
+        "instructions": "39",
+        "total_instructions": "1372",
+        "calls": "87 96 4 59 50",
+        "basicblocks": "4",
         "loads": {
             "L": "1"
         },
         "stores": {
-            "L": "10"
+            "L": "2"
         },
         "loops": {
             "L": "1"
         }
     },
-    "43": {
-        "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_mmul_traits<4> >",
-        "file": "matrix_multiply.hpp",
-        "fileloc": "652",
-        "instructions": "31",
-        "total_instructions": "281",
-        "calls": "44 30 14 57",
-        "basicblocks": "1"
-    },
-    "44": {
-        "name": "matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
-        "fileloc": "659",
-        "instructions": "55",
-        "total_instructions": "55",
+    "4": {
+        "name": "qr_iteration<4>_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8",
+        "file": ".\/esprit.hpp",
+        "fileloc": "52",
+        "instructions": "40",
+        "total_instructions": "40",
         "calls": "",
-        "basicblocks": "9",
+        "basicblocks": "6",
         "loads": {
             "L": "3"
         },
         "stores": {
-            "L": "14"
+            "L": "6"
         },
         "loops": {
             "L": "1"
         }
     },
-    "45": {
+    "5": {
+        "name": "qrf<true, 3, 3, hls::x_complex<float>, hls::x_complex<float>, xf::solver::qrfTraits>",
+        "file": "qrf.hpp",
+        "fileloc": "890",
+        "instructions": "5",
+        "total_instructions": "614",
+        "calls": "10",
+        "basicblocks": "1"
+    },
+    "6": {
+        "name": "qrf<false, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_qrf_traits<4> >",
+        "file": "qrf.hpp",
+        "fileloc": "890",
+        "instructions": "5",
+        "total_instructions": "616",
+        "calls": "100",
+        "basicblocks": "1"
+    },
+    "7": {
         "name": "receive_input",
         "file": "top.cpp",
-        "fileloc": "135",
+        "fileloc": "126",
         "instructions": "855",
         "total_instructions": "878",
-        "calls": "68",
+        "calls": "97",
         "basicblocks": "33",
         "stores": {
             "L": "8"
         }
     },
-    "46": {
-        "name": "matrixMultiply.4_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
-        "fileloc": "659",
-        "instructions": "49",
-        "total_instructions": "49",
-        "calls": "",
-        "basicblocks": "8",
-        "loads": {
-            "L": "3"
-        },
-        "stores": {
-            "L": "12"
-        },
-        "loops": {
-            "L": "1"
-        }
+    "8": {
+        "name": "qr_single_iteration<3>",
+        "file": "qr_iteration.hpp",
+        "fileloc": "43",
+        "instructions": "12",
+        "total_instructions": "885",
+        "calls": "63 89",
+        "basicblocks": "1"
     },
-    "47": {
-        "name": "qr_iteration<4>_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6",
-        "file": ".\/esprit.hpp",
-        "fileloc": "52",
-        "instructions": "21",
-        "total_instructions": "21",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "1"
-        },
-        "stores": {
-            "L": "2"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "48": {
-        "name": "matrixMultiplyAddTree.1",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
-        "fileloc": "407",
-        "instructions": "84",
-        "total_instructions": "84",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "15"
-        },
-        "stores": {
-            "L": "8"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "49": {
-        "name": "backSubstituteAlt<3,backSubstituteTraits,x_complex,x_complex<float>>_Pipeline_b_",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\/back_substitute.hpp",
-        "fileloc": "273",
-        "instructions": "115",
-        "total_instructions": "115",
-        "calls": "",
-        "basicblocks": "10",
-        "loads": {
-            "L": "7"
-        },
-        "stores": {
-            "L": "10"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "50": {
-        "name": "qr_iteration<4>_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4",
-        "file": ".\/esprit.hpp",
-        "fileloc": "52",
-        "instructions": "17",
-        "total_instructions": "17",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "1"
-        },
-        "stores": {
-            "L": "2"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "51": {
+    "9": {
         "name": "generic_asin<float>_Pipeline_1",
         "file": "C:\\scratch\\2024.1\\hls_product\\545\\2024.1\\src\\shared\\hls\\clib\/hlsmath\/include\/FloatingPoint\\hls_asin_acos.h",
         "fileloc": "99",
@@ -844,61 +120,93 @@
             "L": "1"
         }
     },
-    "52": {
-        "name": "mdl<4>_Pipeline_VITIS_LOOP_10_18",
+    "10": {
+        "name": "qrf_alt<true, 3, 3, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >",
+        "file": "qrf.hpp",
+        "fileloc": "725",
+        "instructions": "131",
+        "total_instructions": "609",
+        "calls": "38 53 35 77",
+        "basicblocks": "13",
+        "loads": {
+            "G": "1",
+            "L": "4"
+        },
+        "stores": {
+            "L": "8"
+        },
+        "loops": {
+            "L": "3",
+            "N": "1"
+        }
+    },
+    "11": {
+        "name": "pow_generic<float>",
+        "file": "hls_pow.h",
+        "fileloc": "291",
+        "instructions": "311",
+        "total_instructions": "311",
+        "calls": "",
+        "basicblocks": "1",
+        "loads": {
+            "G": "7"
+        }
+    },
+    "12": {
+        "name": "mdl<4>_Pipeline_VITIS_LOOP_87_1",
         "file": ".\/esprit.hpp",
         "fileloc": "53",
-        "instructions": "23",
-        "total_instructions": "23",
+        "instructions": "47",
+        "total_instructions": "47",
         "calls": "",
-        "basicblocks": "4",
+        "basicblocks": "9",
         "loads": {
-            "L": "4"
+            "L": "5"
         },
         "stores": {
-            "L": "4"
+            "L": "6"
         },
         "loops": {
             "L": "1"
         }
     },
-    "53": {
-        "name": "qr_iteration<4>",
-        "file": ".\/esprit.hpp",
-        "fileloc": "52",
-        "instructions": "39",
-        "total_instructions": "1372",
-        "calls": "23 50 64 80 47",
-        "basicblocks": "4",
-        "loads": {
-            "L": "1"
-        },
-        "stores": {
-            "L": "2"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "54": {
-        "name": "qrf<true, 3, 3, hls::x_complex<float>, hls::x_complex<float>, xf::solver::qrfTraits>",
-        "file": "qrf.hpp",
-        "fileloc": "890",
-        "instructions": "5",
-        "total_instructions": "614",
-        "calls": "9",
+    "13": {
+        "name": "backSubstitute<3,x_complex,x_complex,backSubstituteTraits >",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\/back_substitute.hpp",
+        "fileloc": "378",
+        "instructions": "13",
+        "total_instructions": "279",
+        "calls": "68 26 22",
         "basicblocks": "1"
     },
-    "55": {
-        "name": "qrf_alt<false,3,3,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
-        "fileloc": "809",
-        "instructions": "126",
-        "total_instructions": "126",
+    "14": {
+        "name": "matrixMultiplyAlt2",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
+        "fileloc": "345",
+        "instructions": "93",
+        "total_instructions": "93",
         "calls": "",
-        "basicblocks": "10",
+        "basicblocks": "9",
         "loads": {
-            "L": "9"
+            "L": "11"
+        },
+        "stores": {
+            "L": "16"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "15": {
+        "name": "matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
+        "fileloc": "659",
+        "instructions": "55",
+        "total_instructions": "55",
+        "calls": "",
+        "basicblocks": "9",
+        "loads": {
+            "L": "3"
         },
         "stores": {
             "L": "14"
@@ -907,155 +215,44 @@
             "L": "1"
         }
     },
-    "56": {
-        "name": "mdl<4>_Pipeline_VITIS_LOOP_19_17",
-        "file": ".\/esprit.hpp",
-        "fileloc": "53",
-        "instructions": "23",
-        "total_instructions": "23",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "4"
-        },
-        "stores": {
-            "L": "4"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "57": {
-        "name": "matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
-        "fileloc": "673",
-        "instructions": "40",
-        "total_instructions": "40",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "5"
-        },
-        "stores": {
-            "L": "6"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "58": {
-        "name": "qrf_alt<true,3,3,qrfTraits,x_complex,x_complex >_Pipeline_col_assign_loop",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
-        "fileloc": "853",
-        "instructions": "35",
-        "total_instructions": "35",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "5"
-        },
-        "stores": {
-            "L": "2"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "59": {
-        "name": "matrixMultiply.2_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
-        "fileloc": "659",
-        "instructions": "42",
-        "total_instructions": "42",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "3"
-        },
-        "stores": {
-            "L": "8"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "60": {
-        "name": "qr_iteration<3>_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2",
-        "file": ".\/esprit.hpp",
-        "fileloc": "57",
-        "instructions": "17",
-        "total_instructions": "17",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "1"
-        },
-        "stores": {
-            "L": "2"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "61": {
-        "name": "welford_covariance<4>",
-        "file": ".\/esprit.hpp",
-        "fileloc": "51",
-        "instructions": "243",
-        "total_instructions": "702",
-        "calls": "37 97 22 42 1",
-        "basicblocks": "4",
-        "loads": {
-            "L": "73"
-        },
-        "stores": {
-            "L": "74"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "62": {
-        "name": "mdl<4>",
-        "file": ".\/esprit.hpp",
-        "fileloc": "53",
-        "instructions": "113",
-        "total_instructions": "1566",
-        "calls": "10 25 19 35 74 56 35 52 65 35 35 90",
+    "16": {
+        "name": "unrolled_mdl_cost_impl<4, 0, 1, 2, 3>",
+        "file": ".\/mdl.hpp",
+        "fileloc": "72",
+        "instructions": "73",
+        "total_instructions": "1465",
+        "calls": "84 34 11 30 58 11 64 85 11 11",
         "basicblocks": "1",
         "loads": {
-            "L": "11"
-        },
-        "stores": {
-            "L": "13"
+            "L": "6"
         }
     },
-    "63": {
-        "name": "clip_to_zero<3>",
-        "file": "esprit_utils.hpp",
-        "fileloc": "71",
-        "instructions": "41",
-        "total_instructions": "41",
+    "17": {
+        "name": "matrixMultiply.3_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
+        "fileloc": "665",
+        "instructions": "49",
+        "total_instructions": "49",
         "calls": "",
-        "basicblocks": "3",
+        "basicblocks": "8",
         "loads": {
-            "L": "1"
+            "L": "3"
         },
         "stores": {
-            "L": "2"
+            "L": "12"
         },
         "loops": {
             "L": "1"
         }
     },
-    "64": {
-        "name": "qr_iteration<4>_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8",
+    "18": {
+        "name": "welford_covariance<4>_Pipeline_output_row_output_col",
         "file": ".\/esprit.hpp",
-        "fileloc": "52",
-        "instructions": "40",
-        "total_instructions": "40",
+        "fileloc": "51",
+        "instructions": "78",
+        "total_instructions": "78",
         "calls": "",
-        "basicblocks": "6",
+        "basicblocks": "4",
         "loads": {
             "L": "3"
         },
@@ -1066,61 +263,25 @@
             "L": "1"
         }
     },
-    "65": {
-        "name": "mdl<4>_Pipeline_VITIS_LOOP_19_19",
-        "file": ".\/esprit.hpp",
-        "fileloc": "53",
-        "instructions": "23",
-        "total_instructions": "23",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "4"
-        },
-        "stores": {
-            "L": "4"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "66": {
-        "name": "qrf<false, 3, 3, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_qrf_traits<3> >",
-        "file": "qrf.hpp",
-        "fileloc": "890",
-        "instructions": "5",
-        "total_instructions": "623",
-        "calls": "2",
-        "basicblocks": "1"
-    },
-    "67": {
-        "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_mmul_traits<4> >",
+    "19": {
+        "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, 3, 3, hls::x_complex<float>, hls::x_complex<float>, xf::solver::matrixMultiplyTraits<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, hls::x_complex<float>, hls::x_complex<float> > >",
         "file": "matrix_multiply.hpp",
         "fileloc": "652",
-        "instructions": "31",
-        "total_instructions": "281",
-        "calls": "4 38 14 83",
+        "instructions": "19",
+        "total_instructions": "237",
+        "calls": "69 70 14 66",
         "basicblocks": "1"
     },
-    "68": {
-        "name": "receive_input_Pipeline_VITIS_LOOP_76_1",
-        "file": "top.cpp",
-        "fileloc": "135",
-        "instructions": "23",
-        "total_instructions": "23",
+    "20": {
+        "name": "output_number_sources",
+        "file": ".\/esprit.hpp",
+        "fileloc": "60",
+        "instructions": "3",
+        "total_instructions": "3",
         "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "3"
-        },
-        "stores": {
-            "L": "2"
-        },
-        "loops": {
-            "L": "1"
-        }
+        "basicblocks": "1"
     },
-    "69": {
+    "21": {
         "name": "copy_matrxStrm<4>",
         "file": "qr_iteration.hpp",
         "fileloc": "108",
@@ -1138,7 +299,548 @@
             "L": "1"
         }
     },
-    "70": {
+    "22": {
+        "name": "backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\/back_substitute.hpp",
+        "fileloc": "390",
+        "instructions": "41",
+        "total_instructions": "41",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "5"
+        },
+        "stores": {
+            "L": "6"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "23": {
+        "name": "qrf_alt<false,3,3,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
+        "fileloc": "809",
+        "instructions": "126",
+        "total_instructions": "126",
+        "calls": "",
+        "basicblocks": "10",
+        "loads": {
+            "L": "9"
+        },
+        "stores": {
+            "L": "14"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "24": {
+        "name": "qr_iteration<3>_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2",
+        "file": ".\/esprit.hpp",
+        "fileloc": "57",
+        "instructions": "17",
+        "total_instructions": "17",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "0": {
+        "name": "top",
+        "file": "top.cpp",
+        "fileloc": "82",
+        "instructions": "71",
+        "total_instructions": "9279",
+        "calls": "27 1 7 49 29",
+        "basicblocks": "1"
+    },
+    "25": {
+        "name": "matrixMultiply.3_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
+        "fileloc": "659",
+        "instructions": "49",
+        "total_instructions": "49",
+        "calls": "",
+        "basicblocks": "8",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "12"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "26": {
+        "name": "backSubstituteAlt<3,backSubstituteTraits,x_complex<float>,x_complex<float>>",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\/back_substitute.hpp",
+        "fileloc": "268",
+        "instructions": "45",
+        "total_instructions": "183",
+        "calls": "47 31",
+        "basicblocks": "9",
+        "loads": {
+            "L": "5"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1",
+            "N": "1"
+        }
+    },
+    "27": {
+        "name": "entry_proc20",
+        "file": "top.cpp",
+        "fileloc": "0",
+        "instructions": "4",
+        "total_instructions": "4",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "28": {
+        "name": "welford_covariance<4>_Pipeline_update_mean",
+        "file": ".\/esprit.hpp",
+        "fileloc": "51",
+        "instructions": "37",
+        "total_instructions": "37",
+        "calls": "",
+        "basicblocks": "9",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "10"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "29": {
+        "name": "package_output<4>",
+        "file": "top.cpp",
+        "fileloc": "128",
+        "instructions": "34",
+        "total_instructions": "75",
+        "calls": "2 39",
+        "basicblocks": "7",
+        "loads": {
+            "G": "1"
+        },
+        "stores": {
+            "G": "3",
+            "L": "3"
+        }
+    },
+    "30": {
+        "name": "unrolled_mdl_cost_impl<4, 0, 1, 2, 3>_Pipeline_VITIS_LOOP_11_16",
+        "file": ".\/mdl.hpp",
+        "fileloc": "72",
+        "instructions": "24",
+        "total_instructions": "24",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "4"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "31": {
+        "name": "backSubstituteAlt<3,backSubstituteTraits,x_complex,x_complex<float>>_Pipeline_b_",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\/back_substitute.hpp",
+        "fileloc": "273",
+        "instructions": "115",
+        "total_instructions": "115",
+        "calls": "",
+        "basicblocks": "10",
+        "loads": {
+            "L": "7"
+        },
+        "stores": {
+            "L": "10"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "32": {
+        "name": "matrixMultiply.4_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
+        "fileloc": "659",
+        "instructions": "49",
+        "total_instructions": "49",
+        "calls": "",
+        "basicblocks": "8",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "12"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "33": {
+        "name": "matrixMultiply.1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
+        "fileloc": "673",
+        "instructions": "40",
+        "total_instructions": "40",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "5"
+        },
+        "stores": {
+            "L": "6"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "34": {
+        "name": "unrolled_mdl_cost_impl<4, 0, 1, 2, 3>_Pipeline_VITIS_LOOP_21_1",
+        "file": ".\/mdl.hpp",
+        "fileloc": "72",
+        "instructions": "26",
+        "total_instructions": "26",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "4"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "35": {
+        "name": "qrf_alt<true,3,3,qrfTraits,x_complex,x_complex<float>>_Pipeline_update_q",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
+        "fileloc": "809",
+        "instructions": "126",
+        "total_instructions": "126",
+        "calls": "",
+        "basicblocks": "10",
+        "loads": {
+            "L": "9"
+        },
+        "stores": {
+            "L": "14"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "36": {
+        "name": "qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.1",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
+        "fileloc": "762",
+        "instructions": "45",
+        "total_instructions": "45",
+        "calls": "",
+        "basicblocks": "7",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "8"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "37": {
+        "name": "qrf_alt<false, 3, 3, my_qr_iteration_qrf_traits<3>, hls::x_complex<float>, hls::x_complex<float> >",
+        "file": "qrf.hpp",
+        "fileloc": "725",
+        "instructions": "131",
+        "total_instructions": "618",
+        "calls": "45 91 23 71",
+        "basicblocks": "13",
+        "loads": {
+            "G": "1",
+            "L": "4"
+        },
+        "stores": {
+            "L": "8"
+        },
+        "loops": {
+            "L": "3",
+            "N": "1"
+        }
+    },
+    "38": {
+        "name": "qrf_alt<true,3,3,qrfTraits,x_complex,x_complex >_Pipeline_col_copy_r_i",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
+        "fileloc": "762",
+        "instructions": "44",
+        "total_instructions": "44",
+        "calls": "",
+        "basicblocks": "7",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "8"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "39": {
+        "name": "package_output<4>_Pipeline_VITIS_LOOP_47_2",
+        "file": "top.cpp",
+        "fileloc": "128",
+        "instructions": "21",
+        "total_instructions": "21",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "40": {
+        "name": "least_squares<3>",
+        "file": "least_squares.hpp",
+        "fileloc": "56",
+        "instructions": "10",
+        "total_instructions": "1406",
+        "calls": "92 55",
+        "basicblocks": "1"
+    },
+    "41": {
+        "name": "qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
+        "fileloc": "809",
+        "instructions": "126",
+        "total_instructions": "126",
+        "calls": "",
+        "basicblocks": "10",
+        "loads": {
+            "L": "9"
+        },
+        "stores": {
+            "L": "14"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "42": {
+        "name": "qr_iteration<3>_Pipeline_VITIS_LOOP_87_3_VITIS_LOOP_88_4",
+        "file": ".\/esprit.hpp",
+        "fileloc": "57",
+        "instructions": "17",
+        "total_instructions": "17",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "43": {
+        "name": "matrixMultiply_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
+        "fileloc": "673",
+        "instructions": "40",
+        "total_instructions": "40",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "5"
+        },
+        "stores": {
+            "L": "6"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "44": {
+        "name": "qr_iteration<3>",
+        "file": ".\/esprit.hpp",
+        "fileloc": "57",
+        "instructions": "29",
+        "total_instructions": "984",
+        "calls": "24 52 8 42",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "45": {
+        "name": "qrf_alt<false,3,3,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.1",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
+        "fileloc": "762",
+        "instructions": "44",
+        "total_instructions": "44",
+        "calls": "",
+        "basicblocks": "7",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "8"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "46": {
+        "name": "matrixMultiply.4_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
+        "fileloc": "665",
+        "instructions": "49",
+        "total_instructions": "49",
+        "calls": "",
+        "basicblocks": "8",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "12"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "47": {
+        "name": "backSubstituteAlt<3,backSubstituteTraits,x_complex,x_complex<float>>_Pipeline_di",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\/back_substitute.hpp",
+        "fileloc": "269",
+        "instructions": "23",
+        "total_instructions": "23",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "2"
+        },
+        "stores": {
+            "L": "4"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "48": {
+        "name": "matrixMultiply.4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
+        "fileloc": "673",
+        "instructions": "41",
+        "total_instructions": "41",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "5"
+        },
+        "stores": {
+            "L": "6"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "49": {
+        "name": "esprit<4>",
+        "file": ".\/esprit.hpp",
+        "fileloc": "51",
+        "instructions": "68",
+        "total_instructions": "8233",
+        "calls": "83 65 3 54 99 51 40 44 78 72 20",
+        "basicblocks": "1"
+    },
+    "50": {
+        "name": "qr_iteration<4>_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6",
+        "file": ".\/esprit.hpp",
+        "fileloc": "52",
+        "instructions": "21",
+        "total_instructions": "21",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "51": {
+        "name": "diagonal_loading<3>",
+        "file": "esprit_utils.hpp",
+        "fileloc": "9",
+        "instructions": "38",
+        "total_instructions": "38",
+        "calls": "",
+        "basicblocks": "3",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "6"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "52": {
+        "name": "qr_iteration<3>_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6",
+        "file": ".\/esprit.hpp",
+        "fileloc": "57",
+        "instructions": "36",
+        "total_instructions": "36",
+        "calls": "",
+        "basicblocks": "6",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "6"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "53": {
         "name": "qrf_alt<true,3,3,qrfTraits,x_complex,x_complex >_Pipeline_calc_rotations",
         "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
         "fileloc": "748",
@@ -1157,16 +859,37 @@
             "L": "1"
         }
     },
-    "71": {
-        "name": "qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.2",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
-        "fileloc": "853",
-        "instructions": "42",
-        "total_instructions": "42",
+    "54": {
+        "name": "mdl<4>",
+        "file": ".\/esprit.hpp",
+        "fileloc": "53",
+        "instructions": "24",
+        "total_instructions": "1580",
+        "calls": "12 16 98",
+        "basicblocks": "1",
+        "loads": {
+            "L": "5"
+        }
+    },
+    "55": {
+        "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, 3, 3, hls::x_complex<float>, hls::x_complex<float>, my_least_squares_mmul_traits<3> >",
+        "file": "matrix_multiply.hpp",
+        "fileloc": "652",
+        "instructions": "27",
+        "total_instructions": "250",
+        "calls": "32 46 60 48",
+        "basicblocks": "1"
+    },
+    "56": {
+        "name": "retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3",
+        "file": ".\/esprit.hpp",
+        "fileloc": "59",
+        "instructions": "19",
+        "total_instructions": "19",
         "calls": "",
         "basicblocks": "4",
         "loads": {
-            "L": "5"
+            "L": "2"
         },
         "stores": {
             "L": "2"
@@ -1175,34 +898,34 @@
             "L": "1"
         }
     },
-    "72": {
-        "name": "output_number_sources",
+    "57": {
+        "name": "welford_covariance<4>_Pipeline_calc_mean_next",
         "file": ".\/esprit.hpp",
-        "fileloc": "60",
-        "instructions": "3",
-        "total_instructions": "3",
+        "fileloc": "51",
+        "instructions": "94",
+        "total_instructions": "94",
         "calls": "",
-        "basicblocks": "1"
+        "basicblocks": "9",
+        "loads": {
+            "L": "9"
+        },
+        "stores": {
+            "L": "18"
+        },
+        "loops": {
+            "L": "1"
+        }
     },
-    "73": {
-        "name": "qr_single_iteration<3>",
-        "file": "qr_iteration.hpp",
-        "fileloc": "43",
-        "instructions": "12",
-        "total_instructions": "885",
-        "calls": "66 99",
-        "basicblocks": "1"
-    },
-    "74": {
-        "name": "mdl<4>_Pipeline_VITIS_LOOP_10_16",
-        "file": ".\/esprit.hpp",
-        "fileloc": "53",
-        "instructions": "23",
-        "total_instructions": "23",
+    "58": {
+        "name": "unrolled_mdl_cost_impl<4, 0, 1, 2, 3>_Pipeline_VITIS_LOOP_21_17",
+        "file": ".\/mdl.hpp",
+        "fileloc": "72",
+        "instructions": "24",
+        "total_instructions": "24",
         "calls": "",
         "basicblocks": "4",
         "loads": {
-            "L": "4"
+            "L": "3"
         },
         "stores": {
             "L": "4"
@@ -1211,10 +934,118 @@
             "L": "1"
         }
     },
-    "75": {
-        "name": "backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\/back_substitute.hpp",
-        "fileloc": "390",
+    "59": {
+        "name": "qr_single_iteration<4>",
+        "file": "qr_iteration.hpp",
+        "fileloc": "121",
+        "instructions": "22",
+        "total_instructions": "1219",
+        "calls": "6 21 81 80",
+        "basicblocks": "1"
+    },
+    "60": {
+        "name": "matrixMultiplyAddTree.2",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
+        "fileloc": "407",
+        "instructions": "84",
+        "total_instructions": "84",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "15"
+        },
+        "stores": {
+            "L": "8"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "61": {
+        "name": "matrixMultiply.1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
+        "fileloc": "665",
+        "instructions": "55",
+        "total_instructions": "55",
+        "calls": "",
+        "basicblocks": "9",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "14"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "62": {
+        "name": "matrixMultiplyAddTree",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
+        "fileloc": "432",
+        "instructions": "100",
+        "total_instructions": "100",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "19"
+        },
+        "stores": {
+            "L": "8"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "63": {
+        "name": "qrf<false, 3, 3, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_qrf_traits<3> >",
+        "file": "qrf.hpp",
+        "fileloc": "890",
+        "instructions": "5",
+        "total_instructions": "623",
+        "calls": "37",
+        "basicblocks": "1"
+    },
+    "64": {
+        "name": "unrolled_mdl_cost_impl<4, 0, 1, 2, 3>_Pipeline_VITIS_LOOP_11_18",
+        "file": ".\/mdl.hpp",
+        "fileloc": "72",
+        "instructions": "24",
+        "total_instructions": "24",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "4"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "65": {
+        "name": "welford_covariance<4>",
+        "file": ".\/esprit.hpp",
+        "fileloc": "51",
+        "instructions": "243",
+        "total_instructions": "702",
+        "calls": "90 57 67 28 18",
+        "basicblocks": "4",
+        "loads": {
+            "L": "73"
+        },
+        "stores": {
+            "L": "74"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "66": {
+        "name": "matrixMultiply.2_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
+        "fileloc": "673",
         "instructions": "41",
         "total_instructions": "41",
         "calls": "",
@@ -1229,34 +1060,34 @@
             "L": "1"
         }
     },
-    "76": {
-        "name": "qrInverse<3,x_complex,x_complex,qrInverseTraits<3,x_complex,x_complex >>",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qr_inverse.hpp",
-        "fileloc": "105",
-        "instructions": "16",
-        "total_instructions": "1146",
-        "calls": "54 26 82",
-        "basicblocks": "1"
-    },
-    "77": {
-        "name": "entry_proc",
+    "67": {
+        "name": "welford_covariance<4>_Pipeline_update_variance_row_update_variance_col",
         "file": ".\/esprit.hpp",
-        "fileloc": "0",
-        "instructions": "16",
-        "total_instructions": "16",
+        "fileloc": "51",
+        "instructions": "177",
+        "total_instructions": "177",
         "calls": "",
-        "basicblocks": "1"
-    },
-    "78": {
-        "name": "qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.1",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
-        "fileloc": "762",
-        "instructions": "45",
-        "total_instructions": "45",
-        "calls": "",
-        "basicblocks": "7",
+        "basicblocks": "29",
         "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "6"
+        },
+        "loops": {
             "L": "1"
+        }
+    },
+    "68": {
+        "name": "backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\/back_substitute.hpp",
+        "fileloc": "381",
+        "instructions": "42",
+        "total_instructions": "42",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "3"
         },
         "stores": {
             "L": "8"
@@ -1265,16 +1096,52 @@
             "L": "1"
         }
     },
-    "79": {
-        "name": "qr_iteration<3>",
-        "file": ".\/esprit.hpp",
-        "fileloc": "57",
-        "instructions": "29",
-        "total_instructions": "984",
-        "calls": "60 29 73 16",
+    "69": {
+        "name": "matrixMultiply.2_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
+        "fileloc": "659",
+        "instructions": "42",
+        "total_instructions": "42",
+        "calls": "",
         "basicblocks": "4",
         "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "8"
+        },
+        "loops": {
             "L": "1"
+        }
+    },
+    "70": {
+        "name": "matrixMultiply.2_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
+        "fileloc": "665",
+        "instructions": "42",
+        "total_instructions": "42",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "8"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "71": {
+        "name": "qrf_alt<false,3,3,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.2",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
+        "fileloc": "853",
+        "instructions": "44",
+        "total_instructions": "44",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "5"
         },
         "stores": {
             "L": "2"
@@ -1283,39 +1150,81 @@
             "L": "1"
         }
     },
-    "80": {
-        "name": "qr_single_iteration<4>",
-        "file": "qr_iteration.hpp",
-        "fileloc": "121",
-        "instructions": "22",
-        "total_instructions": "1219",
-        "calls": "5 69 43 67",
-        "basicblocks": "1"
+    "72": {
+        "name": "retrieve_doas<3>",
+        "file": ".\/esprit.hpp",
+        "fileloc": "59",
+        "instructions": "50",
+        "total_instructions": "1851",
+        "calls": "94 79 79 79 56",
+        "basicblocks": "1",
+        "loads": {
+            "L": "6"
+        },
+        "stores": {
+            "L": "3"
+        }
     },
-    "81": {
-        "name": "Block_entry.split_proc",
-        "file": "top.cpp",
-        "fileloc": "134",
-        "instructions": "18",
-        "total_instructions": "18",
+    "73": {
+        "name": "partition_least_squares<4>_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2",
+        "file": ".\/esprit.hpp",
+        "fileloc": "54",
+        "instructions": "41",
+        "total_instructions": "41",
         "calls": "",
-        "basicblocks": "1"
+        "basicblocks": "4",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "8"
+        },
+        "loops": {
+            "L": "1"
+        }
     },
-    "82": {
-        "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, 3, 3, hls::x_complex<float>, hls::x_complex<float>, xf::solver::matrixMultiplyTraits<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, hls::x_complex<float>, hls::x_complex<float> > >",
-        "file": "matrix_multiply.hpp",
-        "fileloc": "652",
-        "instructions": "19",
-        "total_instructions": "237",
-        "calls": "59 13 28 11",
-        "basicblocks": "1"
+    "74": {
+        "name": "matrixMultiplyAddTree.1",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
+        "fileloc": "407",
+        "instructions": "84",
+        "total_instructions": "84",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "15"
+        },
+        "stores": {
+            "L": "8"
+        },
+        "loops": {
+            "L": "1"
+        }
     },
-    "83": {
-        "name": "matrixMultiply.1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6",
+    "75": {
+        "name": "matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
+        "fileloc": "665",
+        "instructions": "55",
+        "total_instructions": "55",
+        "calls": "",
+        "basicblocks": "9",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "14"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "76": {
+        "name": "matrixMultiply.3_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6",
         "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
         "fileloc": "673",
-        "instructions": "40",
-        "total_instructions": "40",
+        "instructions": "41",
+        "total_instructions": "41",
         "calls": "",
         "basicblocks": "4",
         "loads": {
@@ -1328,32 +1237,15 @@
             "L": "1"
         }
     },
-    "84": {
-        "name": "package_output<4>",
-        "file": "top.cpp",
-        "fileloc": "137",
-        "instructions": "34",
-        "total_instructions": "75",
-        "calls": "41 86",
-        "basicblocks": "7",
-        "loads": {
-            "G": "1"
-        },
-        "stores": {
-            "G": "3",
-            "L": "3"
-        }
-    },
-    "85": {
-        "name": "qrf_alt<false,3,3,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.3",
+    "77": {
+        "name": "qrf_alt<true,3,3,qrfTraits,x_complex,x_complex >_Pipeline_col_assign_loop",
         "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
-        "fileloc": "748",
-        "instructions": "273",
-        "total_instructions": "273",
+        "fileloc": "853",
+        "instructions": "35",
+        "total_instructions": "35",
         "calls": "",
-        "basicblocks": "16",
+        "basicblocks": "4",
         "loads": {
-            "G": "3",
             "L": "5"
         },
         "stores": {
@@ -1363,16 +1255,16 @@
             "L": "1"
         }
     },
-    "86": {
-        "name": "package_output<4>_Pipeline_VITIS_LOOP_47_2",
-        "file": "top.cpp",
-        "fileloc": "137",
-        "instructions": "21",
-        "total_instructions": "21",
+    "78": {
+        "name": "clip_to_zero<3>",
+        "file": "esprit_utils.hpp",
+        "fileloc": "71",
+        "instructions": "41",
+        "total_instructions": "41",
         "calls": "",
-        "basicblocks": "4",
+        "basicblocks": "3",
         "loads": {
-            "L": "3"
+            "L": "1"
         },
         "stores": {
             "L": "2"
@@ -1381,7 +1273,136 @@
             "L": "1"
         }
     },
+    "79": {
+        "name": "generic_asin<float>",
+        "file": "hls_asin_acos.h",
+        "fileloc": "55",
+        "instructions": "121",
+        "total_instructions": "194",
+        "calls": "9",
+        "basicblocks": "9",
+        "loads": {
+            "L": "1"
+        }
+    },
+    "80": {
+        "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_mmul_traits<4> >",
+        "file": "matrix_multiply.hpp",
+        "fileloc": "652",
+        "instructions": "31",
+        "total_instructions": "281",
+        "calls": "82 61 62 33",
+        "basicblocks": "1"
+    },
+    "81": {
+        "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_mmul_traits<4> >",
+        "file": "matrix_multiply.hpp",
+        "fileloc": "652",
+        "instructions": "31",
+        "total_instructions": "281",
+        "calls": "15 75 62 43",
+        "basicblocks": "1"
+    },
+    "82": {
+        "name": "matrixMultiply.1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
+        "fileloc": "659",
+        "instructions": "55",
+        "total_instructions": "55",
+        "calls": "",
+        "basicblocks": "9",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "14"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "83": {
+        "name": "entry_proc",
+        "file": ".\/esprit.hpp",
+        "fileloc": "0",
+        "instructions": "16",
+        "total_instructions": "16",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "84": {
+        "name": "unrolled_mdl_cost_impl<4, 0, 1, 2, 3>_Pipeline_VITIS_LOOP_11_1",
+        "file": ".\/mdl.hpp",
+        "fileloc": "72",
+        "instructions": "26",
+        "total_instructions": "26",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "4"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "85": {
+        "name": "unrolled_mdl_cost_impl<4, 0, 1, 2, 3>_Pipeline_VITIS_LOOP_21_19",
+        "file": ".\/mdl.hpp",
+        "fileloc": "72",
+        "instructions": "24",
+        "total_instructions": "24",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "4"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "86": {
+        "name": "partition_least_squares<4>_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6",
+        "file": ".\/esprit.hpp",
+        "fileloc": "54",
+        "instructions": "50",
+        "total_instructions": "50",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "7"
+        },
+        "stores": {
+            "L": "6"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
     "87": {
+        "name": "qr_iteration<4>_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2",
+        "file": ".\/esprit.hpp",
+        "fileloc": "52",
+        "instructions": "36",
+        "total_instructions": "36",
+        "calls": "",
+        "basicblocks": "7",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "6"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "88": {
         "name": "qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.3",
         "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
         "fileloc": "748",
@@ -1400,79 +1421,80 @@
             "L": "1"
         }
     },
-    "88": {
-        "name": "qrf_alt<false,3,3,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.2",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
-        "fileloc": "853",
-        "instructions": "44",
-        "total_instructions": "44",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "5"
-        },
-        "stores": {
-            "L": "2"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
     "89": {
-        "name": "matrixMultiply.3_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
-        "fileloc": "673",
-        "instructions": "41",
-        "total_instructions": "41",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "5"
-        },
-        "stores": {
-            "L": "6"
-        },
-        "loops": {
-            "L": "1"
-        }
+        "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, 3, 3, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_mmul_traits<3> >",
+        "file": "matrix_multiply.hpp",
+        "fileloc": "652",
+        "instructions": "27",
+        "total_instructions": "250",
+        "calls": "25 17 74 76",
+        "basicblocks": "1"
     },
     "90": {
-        "name": "mdl<4>_Pipeline_VITIS_LOOP_28_1",
+        "name": "welford_covariance<4>_Pipeline_read_data_vector",
         "file": ".\/esprit.hpp",
-        "fileloc": "53",
-        "instructions": "43",
-        "total_instructions": "43",
+        "fileloc": "51",
+        "instructions": "73",
+        "total_instructions": "73",
         "calls": "",
-        "basicblocks": "4",
+        "basicblocks": "9",
         "loads": {
-            "L": "5"
+            "L": "9"
         },
         "stores": {
-            "L": "4"
+            "L": "18"
         },
         "loops": {
             "L": "1"
         }
     },
     "91": {
-        "name": "backSubstituteAlt<3,backSubstituteTraits,x_complex,x_complex<float>>_Pipeline_di",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\/back_substitute.hpp",
-        "fileloc": "269",
-        "instructions": "23",
-        "total_instructions": "23",
+        "name": "qrf_alt<false,3,3,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.3",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
+        "fileloc": "748",
+        "instructions": "273",
+        "total_instructions": "273",
         "calls": "",
-        "basicblocks": "4",
+        "basicblocks": "16",
         "loads": {
-            "L": "2"
+            "G": "3",
+            "L": "5"
         },
         "stores": {
-            "L": "4"
+            "L": "2"
         },
         "loops": {
             "L": "1"
         }
     },
     "92": {
+        "name": "qrInverse<3,x_complex,x_complex,qrInverseTraits<3,x_complex,x_complex >>",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qr_inverse.hpp",
+        "fileloc": "105",
+        "instructions": "16",
+        "total_instructions": "1146",
+        "calls": "5 13 19",
+        "basicblocks": "1"
+    },
+    "93": {
+        "name": "partition_least_squares<4>_Pipeline_VITIS_LOOP_41_3_VITIS_LOOP_42_4",
+        "file": ".\/esprit.hpp",
+        "fileloc": "54",
+        "instructions": "64",
+        "total_instructions": "64",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "7"
+        },
+        "stores": {
+            "L": "10"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "94": {
         "name": "retrieve_doas<3>_Pipeline_VITIS_LOOP_18_1",
         "file": ".\/esprit.hpp",
         "fileloc": "59",
@@ -1490,52 +1512,16 @@
             "L": "1"
         }
     },
-    "93": {
-        "name": "qrf_alt<false,3,3,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.1",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
-        "fileloc": "762",
-        "instructions": "44",
-        "total_instructions": "44",
-        "calls": "",
-        "basicblocks": "7",
-        "loads": {
-            "L": "1"
-        },
-        "stores": {
-            "L": "8"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "94": {
-        "name": "matrixMultiplyAddTree.2",
-        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\matrix_multiply.hpp",
-        "fileloc": "407",
-        "instructions": "84",
-        "total_instructions": "84",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "15"
-        },
-        "stores": {
-            "L": "8"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
     "95": {
-        "name": "retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3",
-        "file": ".\/esprit.hpp",
-        "fileloc": "59",
-        "instructions": "19",
-        "total_instructions": "19",
+        "name": "qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin.2",
+        "file": "C:\/Users\/matt\/OneDrive\/Dokumente\/__Master\/Vitis_HLS\/hls-esprit\/esprit\/solver_L1_include_hw\\qrf.hpp",
+        "fileloc": "853",
+        "instructions": "42",
+        "total_instructions": "42",
         "calls": "",
         "basicblocks": "4",
         "loads": {
-            "L": "2"
+            "L": "5"
         },
         "stores": {
             "L": "2"
@@ -1545,63 +1531,86 @@
         }
     },
     "96": {
-        "name": "partition_least_squares<4>_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2",
+        "name": "qr_iteration<4>_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4",
         "file": ".\/esprit.hpp",
-        "fileloc": "54",
-        "instructions": "41",
-        "total_instructions": "41",
+        "fileloc": "52",
+        "instructions": "17",
+        "total_instructions": "17",
         "calls": "",
         "basicblocks": "4",
         "loads": {
-            "L": "3"
+            "L": "1"
         },
         "stores": {
-            "L": "8"
+            "L": "2"
         },
         "loops": {
             "L": "1"
         }
     },
     "97": {
-        "name": "welford_covariance<4>_Pipeline_calc_mean_next",
-        "file": ".\/esprit.hpp",
-        "fileloc": "51",
-        "instructions": "94",
-        "total_instructions": "94",
+        "name": "receive_input_Pipeline_VITIS_LOOP_76_1",
+        "file": "top.cpp",
+        "fileloc": "126",
+        "instructions": "23",
+        "total_instructions": "23",
         "calls": "",
-        "basicblocks": "9",
+        "basicblocks": "4",
         "loads": {
-            "L": "9"
+            "L": "3"
         },
         "stores": {
-            "L": "18"
+            "L": "2"
         },
         "loops": {
             "L": "1"
         }
     },
     "98": {
-        "name": "retrieve_doas<3>",
+        "name": "mdl<4>_Pipeline_VITIS_LOOP_30_1",
         "file": ".\/esprit.hpp",
-        "fileloc": "59",
-        "instructions": "50",
-        "total_instructions": "1851",
-        "calls": "92 24 24 24 95",
-        "basicblocks": "1",
+        "fileloc": "53",
+        "instructions": "44",
+        "total_instructions": "44",
+        "calls": "",
+        "basicblocks": "4",
         "loads": {
-            "L": "6"
+            "L": "3"
         },
         "stores": {
-            "L": "3"
+            "L": "4"
+        },
+        "loops": {
+            "L": "1"
         }
     },
     "99": {
-        "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, 3, 3, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_mmul_traits<3> >",
-        "file": "matrix_multiply.hpp",
-        "fileloc": "652",
-        "instructions": "27",
-        "total_instructions": "250",
-        "calls": "8 36 48 89",
+        "name": "partition_least_squares<4>",
+        "file": ".\/esprit.hpp",
+        "fileloc": "54",
+        "instructions": "17",
+        "total_instructions": "172",
+        "calls": "73 93 86",
         "basicblocks": "1"
+    },
+    "100": {
+        "name": "qrf_alt<false, 4, 4, my_qr_iteration_qrf_traits<4>, hls::x_complex<float>, hls::x_complex<float> >",
+        "file": "qrf.hpp",
+        "fileloc": "725",
+        "instructions": "131",
+        "total_instructions": "611",
+        "calls": "36 88 41 95",
+        "basicblocks": "13",
+        "loads": {
+            "G": "1",
+            "L": "4"
+        },
+        "stores": {
+            "L": "8"
+        },
+        "loops": {
+            "L": "3",
+            "N": "1"
+        }
     }
 }

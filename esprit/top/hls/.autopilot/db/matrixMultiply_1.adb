@@ -161,7 +161,7 @@
               <isStorage>1</isStorage>
               <storageDepth>4</storageDepth>
               <coreId>82</coreId>
-              <rtlModuleName>top_matrixMultiply_1_A_re_RAM_AUTO_1R1W</rtlModuleName>
+              <rtlModuleName>top_receive_input_in_real_RAM_AUTO_1R1W</rtlModuleName>
             </Obj>
             <bitwidth>32</bitwidth>
           </Value>
@@ -217,7 +217,7 @@
               <isStorage>1</isStorage>
               <storageDepth>4</storageDepth>
               <coreId>82</coreId>
-              <rtlModuleName>top_matrixMultiply_1_A_re_RAM_AUTO_1R1W</rtlModuleName>
+              <rtlModuleName>top_receive_input_in_real_RAM_AUTO_1R1W</rtlModuleName>
             </Obj>
             <bitwidth>32</bitwidth>
           </Value>
@@ -273,7 +273,7 @@
               <isStorage>1</isStorage>
               <storageDepth>4</storageDepth>
               <coreId>82</coreId>
-              <rtlModuleName>top_matrixMultiply_1_A_re_RAM_AUTO_1R1W</rtlModuleName>
+              <rtlModuleName>top_receive_input_in_real_RAM_AUTO_1R1W</rtlModuleName>
             </Obj>
             <bitwidth>32</bitwidth>
           </Value>
@@ -329,7 +329,7 @@
               <isStorage>1</isStorage>
               <storageDepth>4</storageDepth>
               <coreId>82</coreId>
-              <rtlModuleName>top_matrixMultiply_1_A_re_RAM_AUTO_1R1W</rtlModuleName>
+              <rtlModuleName>top_receive_input_in_real_RAM_AUTO_1R1W</rtlModuleName>
             </Obj>
             <bitwidth>32</bitwidth>
           </Value>
@@ -385,7 +385,7 @@
               <isStorage>1</isStorage>
               <storageDepth>4</storageDepth>
               <coreId>82</coreId>
-              <rtlModuleName>top_matrixMultiply_1_A_re_RAM_AUTO_1R1W</rtlModuleName>
+              <rtlModuleName>top_receive_input_in_real_RAM_AUTO_1R1W</rtlModuleName>
             </Obj>
             <bitwidth>32</bitwidth>
           </Value>
@@ -441,7 +441,7 @@
               <isStorage>1</isStorage>
               <storageDepth>4</storageDepth>
               <coreId>82</coreId>
-              <rtlModuleName>top_matrixMultiply_1_A_re_RAM_AUTO_1R1W</rtlModuleName>
+              <rtlModuleName>top_receive_input_in_real_RAM_AUTO_1R1W</rtlModuleName>
             </Obj>
             <bitwidth>32</bitwidth>
           </Value>
@@ -497,7 +497,7 @@
               <isStorage>1</isStorage>
               <storageDepth>4</storageDepth>
               <coreId>82</coreId>
-              <rtlModuleName>top_matrixMultiply_1_A_re_RAM_AUTO_1R1W</rtlModuleName>
+              <rtlModuleName>top_receive_input_in_real_RAM_AUTO_1R1W</rtlModuleName>
             </Obj>
             <bitwidth>32</bitwidth>
           </Value>
@@ -553,7 +553,7 @@
               <isStorage>1</isStorage>
               <storageDepth>4</storageDepth>
               <coreId>82</coreId>
-              <rtlModuleName>top_matrixMultiply_1_A_re_RAM_AUTO_1R1W</rtlModuleName>
+              <rtlModuleName>top_receive_input_in_real_RAM_AUTO_1R1W</rtlModuleName>
             </Obj>
             <bitwidth>32</bitwidth>
           </Value>
@@ -609,7 +609,7 @@
               <isStorage>1</isStorage>
               <storageDepth>4</storageDepth>
               <coreId>82</coreId>
-              <rtlModuleName>top_matrixMultiply_1_A_re_RAM_AUTO_1R1W</rtlModuleName>
+              <rtlModuleName>top_receive_input_in_real_RAM_AUTO_1R1W</rtlModuleName>
             </Obj>
             <bitwidth>32</bitwidth>
           </Value>
@@ -665,7 +665,7 @@
               <isStorage>1</isStorage>
               <storageDepth>4</storageDepth>
               <coreId>82</coreId>
-              <rtlModuleName>top_matrixMultiply_1_A_re_RAM_AUTO_1R1W</rtlModuleName>
+              <rtlModuleName>top_receive_input_in_real_RAM_AUTO_1R1W</rtlModuleName>
             </Obj>
             <bitwidth>32</bitwidth>
           </Value>
@@ -721,7 +721,7 @@
               <isStorage>1</isStorage>
               <storageDepth>4</storageDepth>
               <coreId>82</coreId>
-              <rtlModuleName>top_matrixMultiply_1_A_re_RAM_AUTO_1R1W</rtlModuleName>
+              <rtlModuleName>top_receive_input_in_real_RAM_AUTO_1R1W</rtlModuleName>
             </Obj>
             <bitwidth>32</bitwidth>
           </Value>
@@ -777,7 +777,7 @@
               <isStorage>1</isStorage>
               <storageDepth>4</storageDepth>
               <coreId>82</coreId>
-              <rtlModuleName>top_matrixMultiply_1_A_re_RAM_AUTO_1R1W</rtlModuleName>
+              <rtlModuleName>top_receive_input_in_real_RAM_AUTO_1R1W</rtlModuleName>
             </Obj>
             <bitwidth>32</bitwidth>
           </Value>
@@ -833,7 +833,7 @@
               <isStorage>1</isStorage>
               <storageDepth>4</storageDepth>
               <coreId>82</coreId>
-              <rtlModuleName>top_matrixMultiply_1_A_re_RAM_AUTO_1R1W</rtlModuleName>
+              <rtlModuleName>top_receive_input_in_real_RAM_AUTO_1R1W</rtlModuleName>
             </Obj>
             <bitwidth>32</bitwidth>
           </Value>
@@ -889,7 +889,7 @@
               <isStorage>1</isStorage>
               <storageDepth>4</storageDepth>
               <coreId>82</coreId>
-              <rtlModuleName>top_matrixMultiply_1_A_re_RAM_AUTO_1R1W</rtlModuleName>
+              <rtlModuleName>top_receive_input_in_real_RAM_AUTO_1R1W</rtlModuleName>
             </Obj>
             <bitwidth>32</bitwidth>
           </Value>
@@ -945,7 +945,7 @@
               <isStorage>1</isStorage>
               <storageDepth>4</storageDepth>
               <coreId>82</coreId>
-              <rtlModuleName>top_matrixMultiply_1_A_re_RAM_AUTO_1R1W</rtlModuleName>
+              <rtlModuleName>top_receive_input_in_real_RAM_AUTO_1R1W</rtlModuleName>
             </Obj>
             <bitwidth>32</bitwidth>
           </Value>
@@ -1001,7 +1001,7 @@
               <isStorage>1</isStorage>
               <storageDepth>4</storageDepth>
               <coreId>82</coreId>
-              <rtlModuleName>top_matrixMultiply_1_A_re_RAM_AUTO_1R1W</rtlModuleName>
+              <rtlModuleName>top_receive_input_in_real_RAM_AUTO_1R1W</rtlModuleName>
             </Obj>
             <bitwidth>32</bitwidth>
           </Value>
@@ -2427,8 +2427,8 @@
         <mDepth>-1</mDepth>
         <mMinTripCount>-1</mMinTripCount>
         <mMaxTripCount>-1</mMaxTripCount>
-        <mMinLatency>84</mMinLatency>
-        <mMaxLatency>84</mMaxLatency>
+        <mMinLatency>95</mMinLatency>
+        <mMaxLatency>95</mMaxLatency>
         <mIsDfPipe>0</mIsDfPipe>
         <mDfPipe class_id="-1"/>
       </item>
@@ -2816,11 +2816,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>4616</second>
+              <second>6746</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>5057</second>
+              <second>5337</second>
             </item>
           </second>
         </item>

@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s'" level="0">
-<item name = "Date">Fri Jul 11 15:54:34 2025
+<item name = "Date">Fri Jul 11 19:01:41 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">40.00 ns, 27.701 ns, 10.80 ns</column>
+<column name="ap_clk">10.00 ns, 7.114 ns, 2.70 ns</column>
 </table>
 </item>
 </section>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">153, 229, 6.120 us, 9.160 us, 153, 229, no</column>
+<column name="">253, 369, 2.530 us, 3.690 us, 253, 369, no</column>
 </table>
 </item>
 <item name = "Detail">
@@ -36,8 +36,8 @@
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
 <column name="- row_copy">21, 21, 7, -, -, 3, no</column>
-<column name="- px">108, 184, 27 ~ 46, -, -, 4, no</column>
-<column name=" + rotate">0, 19, 19, -, -, 0 ~ 1, no</column>
+<column name="- px">208, 324, 52 ~ 81, -, -, 4, no</column>
+<column name=" + rotate">0, 29, 29, -, -, 0 ~ 1, no</column>
 <column name="- row_assign_loop">21, 21, 7, -, -, 3, no</column>
 </table>
 </item>

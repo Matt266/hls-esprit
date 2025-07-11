@@ -142,7 +142,7 @@ wire    matrixToutStrm_i_empty_n;
 reg    matrixToutStrm_i_read;
 wire    ap_CS_fsm_state8;
 reg   [31:0] i_fu_62;
-wire   [31:0] i_8_fu_127_p2;
+wire   [31:0] i_13_fu_127_p2;
 reg    args_val_iters_read_local;
 reg   [8:0] ap_NS_fsm;
 reg    ap_ST_fsm_state1_blk;
@@ -369,7 +369,7 @@ always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         i_fu_62 <= 32'd0;
     end else if (((1'b1 == ap_CS_fsm_state5) & (icmp_ln84_fu_122_p2 == 1'd0))) begin
-        i_fu_62 <= i_8_fu_127_p2;
+        i_fu_62 <= i_13_fu_127_p2;
     end
 end
 
@@ -650,7 +650,7 @@ assign grp_qr_iteration_3_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_101_ap_sta
 
 assign grp_qr_single_iteration_3_s_fu_87_ap_start = grp_qr_single_iteration_3_s_fu_87_ap_start_reg;
 
-assign i_8_fu_127_p2 = (i_fu_62 + 32'd1);
+assign i_13_fu_127_p2 = (i_fu_62 + 32'd1);
 
 assign icmp_ln84_fu_122_p2 = ((i_fu_62 == iters_reg_145) ? 1'b1 : 1'b0);
 

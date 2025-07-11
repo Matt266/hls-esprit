@@ -3447,7 +3447,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>8.41</m_delay>
+				<m_delay>7.01</m_delay>
 				<m_topoIndex>61</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -3518,7 +3518,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>8.41</m_delay>
+				<m_delay>7.01</m_delay>
 				<m_topoIndex>62</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -3589,7 +3589,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>8.41</m_delay>
+				<m_delay>7.01</m_delay>
 				<m_topoIndex>63</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -3660,7 +3660,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>8.41</m_delay>
+				<m_delay>7.01</m_delay>
 				<m_topoIndex>64</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -3731,7 +3731,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>12.6</m_delay>
+				<m_delay>6.43</m_delay>
 				<m_topoIndex>77</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -3802,7 +3802,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>12.6</m_delay>
+				<m_delay>6.43</m_delay>
 				<m_topoIndex>78</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -4157,7 +4157,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>8.41</m_delay>
+				<m_delay>7.01</m_delay>
 				<m_topoIndex>65</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -4228,7 +4228,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>8.41</m_delay>
+				<m_delay>7.01</m_delay>
 				<m_topoIndex>66</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -4299,7 +4299,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>8.41</m_delay>
+				<m_delay>7.01</m_delay>
 				<m_topoIndex>67</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -4370,7 +4370,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>8.41</m_delay>
+				<m_delay>7.01</m_delay>
 				<m_topoIndex>68</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -4441,7 +4441,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>12.6</m_delay>
+				<m_delay>6.43</m_delay>
 				<m_topoIndex>79</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -4512,7 +4512,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>12.6</m_delay>
+				<m_delay>6.43</m_delay>
 				<m_topoIndex>80</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -4867,7 +4867,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>8.41</m_delay>
+				<m_delay>7.01</m_delay>
 				<m_topoIndex>69</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -4938,7 +4938,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>8.41</m_delay>
+				<m_delay>7.01</m_delay>
 				<m_topoIndex>70</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -5009,7 +5009,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>8.41</m_delay>
+				<m_delay>7.01</m_delay>
 				<m_topoIndex>71</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -5080,7 +5080,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>8.41</m_delay>
+				<m_delay>7.01</m_delay>
 				<m_topoIndex>72</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -5151,7 +5151,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>12.6</m_delay>
+				<m_delay>6.43</m_delay>
 				<m_topoIndex>81</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -5222,7 +5222,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>12.6</m_delay>
+				<m_delay>6.43</m_delay>
 				<m_topoIndex>82</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -5577,7 +5577,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>8.41</m_delay>
+				<m_delay>7.01</m_delay>
 				<m_topoIndex>73</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -5648,7 +5648,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>8.41</m_delay>
+				<m_delay>7.01</m_delay>
 				<m_topoIndex>74</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -5719,7 +5719,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>8.41</m_delay>
+				<m_delay>7.01</m_delay>
 				<m_topoIndex>75</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -5790,7 +5790,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>8.41</m_delay>
+				<m_delay>7.01</m_delay>
 				<m_topoIndex>76</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -5861,7 +5861,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>12.6</m_delay>
+				<m_delay>6.43</m_delay>
 				<m_topoIndex>83</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -5932,7 +5932,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>12.6</m_delay>
+				<m_delay>6.43</m_delay>
 				<m_topoIndex>84</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -6003,7 +6003,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>12.6</m_delay>
+				<m_delay>6.43</m_delay>
 				<m_topoIndex>85</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -6074,7 +6074,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>12.6</m_delay>
+				<m_delay>6.43</m_delay>
 				<m_topoIndex>86</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -6145,7 +6145,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>12.6</m_delay>
+				<m_delay>6.43</m_delay>
 				<m_topoIndex>87</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -6216,7 +6216,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>12.6</m_delay>
+				<m_delay>6.43</m_delay>
 				<m_topoIndex>88</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -6287,7 +6287,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>12.6</m_delay>
+				<m_delay>6.43</m_delay>
 				<m_topoIndex>89</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -6358,7 +6358,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>12.6</m_delay>
+				<m_delay>6.43</m_delay>
 				<m_topoIndex>90</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -8726,8 +8726,8 @@
 			<mDepth>-1</mDepth>
 			<mMinTripCount>-1</mMinTripCount>
 			<mMaxTripCount>-1</mMaxTripCount>
-			<mMinLatency>22</mMinLatency>
-			<mMaxLatency>22</mMaxLatency>
+			<mMinLatency>33</mMinLatency>
+			<mMaxLatency>33</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
@@ -8770,11 +8770,11 @@
 				<item>120</item>
 			</basic_blocks>
 			<mII>1</mII>
-			<mDepth>6</mDepth>
+			<mDepth>17</mDepth>
 			<mMinTripCount>16</mMinTripCount>
 			<mMaxTripCount>16</mMaxTripCount>
-			<mMinLatency>20</mMinLatency>
-			<mMaxLatency>20</mMaxLatency>
+			<mMinLatency>31</mMinLatency>
+			<mMaxLatency>31</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
@@ -9076,21 +9076,21 @@
 		<item>
 			<first>61</first>
 			<second>
-				<first>5</first>
+				<first>16</first>
 				<second>0</second>
 			</second>
 		</item>
 		<item>
 			<first>62</first>
 			<second>
-				<first>5</first>
+				<first>16</first>
 				<second>0</second>
 			</second>
 		</item>
 		<item>
 			<first>63</first>
 			<second>
-				<first>5</first>
+				<first>16</first>
 				<second>0</second>
 			</second>
 		</item>
@@ -9139,43 +9139,43 @@
 		<item>
 			<first>71</first>
 			<second>
-				<first>1</first>
-				<second>1</second>
+				<first>2</first>
+				<second>2</second>
 			</second>
 		</item>
 		<item>
 			<first>72</first>
 			<second>
-				<first>1</first>
-				<second>1</second>
+				<first>2</first>
+				<second>2</second>
 			</second>
 		</item>
 		<item>
 			<first>73</first>
 			<second>
-				<first>1</first>
-				<second>1</second>
+				<first>2</first>
+				<second>2</second>
 			</second>
 		</item>
 		<item>
 			<first>74</first>
 			<second>
-				<first>1</first>
-				<second>1</second>
+				<first>2</first>
+				<second>2</second>
 			</second>
 		</item>
 		<item>
 			<first>75</first>
 			<second>
-				<first>2</first>
-				<second>1</second>
+				<first>5</first>
+				<second>3</second>
 			</second>
 		</item>
 		<item>
 			<first>76</first>
 			<second>
-				<first>2</first>
-				<second>1</second>
+				<first>5</first>
+				<second>3</second>
 			</second>
 		</item>
 		<item>
@@ -9209,43 +9209,43 @@
 		<item>
 			<first>81</first>
 			<second>
-				<first>1</first>
-				<second>1</second>
+				<first>2</first>
+				<second>2</second>
 			</second>
 		</item>
 		<item>
 			<first>82</first>
 			<second>
-				<first>1</first>
-				<second>1</second>
+				<first>2</first>
+				<second>2</second>
 			</second>
 		</item>
 		<item>
 			<first>83</first>
 			<second>
-				<first>1</first>
-				<second>1</second>
+				<first>2</first>
+				<second>2</second>
 			</second>
 		</item>
 		<item>
 			<first>84</first>
 			<second>
-				<first>1</first>
-				<second>1</second>
+				<first>2</first>
+				<second>2</second>
 			</second>
 		</item>
 		<item>
 			<first>85</first>
 			<second>
-				<first>2</first>
-				<second>1</second>
+				<first>5</first>
+				<second>3</second>
 			</second>
 		</item>
 		<item>
 			<first>86</first>
 			<second>
-				<first>2</first>
-				<second>1</second>
+				<first>5</first>
+				<second>3</second>
 			</second>
 		</item>
 		<item>
@@ -9279,43 +9279,43 @@
 		<item>
 			<first>91</first>
 			<second>
-				<first>1</first>
-				<second>1</second>
+				<first>2</first>
+				<second>2</second>
 			</second>
 		</item>
 		<item>
 			<first>92</first>
 			<second>
-				<first>1</first>
-				<second>1</second>
+				<first>2</first>
+				<second>2</second>
 			</second>
 		</item>
 		<item>
 			<first>93</first>
 			<second>
-				<first>1</first>
-				<second>1</second>
+				<first>2</first>
+				<second>2</second>
 			</second>
 		</item>
 		<item>
 			<first>94</first>
 			<second>
-				<first>1</first>
-				<second>1</second>
+				<first>2</first>
+				<second>2</second>
 			</second>
 		</item>
 		<item>
 			<first>95</first>
 			<second>
-				<first>2</first>
-				<second>1</second>
+				<first>5</first>
+				<second>3</second>
 			</second>
 		</item>
 		<item>
 			<first>96</first>
 			<second>
-				<first>2</first>
-				<second>1</second>
+				<first>5</first>
+				<second>3</second>
 			</second>
 		</item>
 		<item>
@@ -9349,98 +9349,98 @@
 		<item>
 			<first>101</first>
 			<second>
-				<first>1</first>
-				<second>1</second>
+				<first>2</first>
+				<second>2</second>
 			</second>
 		</item>
 		<item>
 			<first>102</first>
 			<second>
-				<first>1</first>
-				<second>1</second>
+				<first>2</first>
+				<second>2</second>
 			</second>
 		</item>
 		<item>
 			<first>103</first>
 			<second>
-				<first>1</first>
-				<second>1</second>
+				<first>2</first>
+				<second>2</second>
 			</second>
 		</item>
 		<item>
 			<first>104</first>
 			<second>
-				<first>1</first>
-				<second>1</second>
+				<first>2</first>
+				<second>2</second>
 			</second>
 		</item>
 		<item>
 			<first>105</first>
 			<second>
-				<first>2</first>
-				<second>1</second>
+				<first>5</first>
+				<second>3</second>
 			</second>
 		</item>
 		<item>
 			<first>106</first>
 			<second>
-				<first>2</first>
-				<second>1</second>
+				<first>5</first>
+				<second>3</second>
 			</second>
 		</item>
 		<item>
 			<first>107</first>
 			<second>
-				<first>3</first>
-				<second>1</second>
+				<first>9</first>
+				<second>3</second>
 			</second>
 		</item>
 		<item>
 			<first>108</first>
 			<second>
-				<first>3</first>
-				<second>1</second>
+				<first>9</first>
+				<second>3</second>
 			</second>
 		</item>
 		<item>
 			<first>109</first>
 			<second>
-				<first>3</first>
-				<second>1</second>
+				<first>9</first>
+				<second>3</second>
 			</second>
 		</item>
 		<item>
 			<first>110</first>
 			<second>
-				<first>3</first>
-				<second>1</second>
+				<first>9</first>
+				<second>3</second>
 			</second>
 		</item>
 		<item>
 			<first>111</first>
 			<second>
-				<first>4</first>
-				<second>1</second>
+				<first>13</first>
+				<second>3</second>
 			</second>
 		</item>
 		<item>
 			<first>112</first>
 			<second>
-				<first>4</first>
-				<second>1</second>
+				<first>13</first>
+				<second>3</second>
 			</second>
 		</item>
 		<item>
 			<first>113</first>
 			<second>
-				<first>5</first>
+				<first>16</first>
 				<second>0</second>
 			</second>
 		</item>
 		<item>
 			<first>114</first>
 			<second>
-				<first>5</first>
+				<first>16</first>
 				<second>0</second>
 			</second>
 		</item>
@@ -9475,14 +9475,14 @@
 		<item>
 			<first>119</first>
 			<second>
-				<first>5</first>
+				<first>16</first>
 				<second>0</second>
 			</second>
 		</item>
 		<item>
 			<first>121</first>
 			<second>
-				<first>4</first>
+				<first>15</first>
 				<second>0</second>
 			</second>
 		</item>
@@ -9508,7 +9508,7 @@
 			<first>120</first>
 			<second>
 				<first>1</first>
-				<second>6</second>
+				<second>17</second>
 			</second>
 		</item>
 		<item>
@@ -9537,7 +9537,7 @@
 			<anchor_node>-1</anchor_node>
 			<region_type>8</region_type>
 			<interval>1</interval>
-			<pipe_depth>6</pipe_depth>
+			<pipe_depth>17</pipe_depth>
 			<mDBIIViolationVec class_id="34" tracking_level="0" version="0">
 				<count>0</count>
 				<item_version>0</item_version>

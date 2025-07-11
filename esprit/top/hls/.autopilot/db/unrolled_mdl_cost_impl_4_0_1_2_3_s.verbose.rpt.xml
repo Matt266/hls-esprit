@@ -1,0 +1,233 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'unrolled_mdl_cost_impl_4_0_1_2_3_s'" level="0">
+<item name = "Date">Fri Jul 11 19:02:41 2025
+</item>
+<item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
+<item name = "Project">top</item>
+<item name = "Solution">hls (Vivado IP Flow Target)</item>
+<item name = "Product family">zynquplusRFSOC</item>
+<item name = "Target device">xczu48dr-ffvg1517-2-e</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">10.00 ns, 7.232 ns, 2.70 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">62, 62, 0.620 us, 0.620 us, 62, 62, no</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_1_fu_126">unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_1, 15, 15, 0.150 us, 0.150 us, 14, 14, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_1_fu_139">unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_1, 18, 18, 0.180 us, 0.180 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_16_fu_152">unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_16, 11, 11, 0.110 us, 0.110 us, 10, 10, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_17_fu_163">unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_17, 14, 14, 0.140 us, 0.140 us, 13, 13, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_18_fu_174">unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_18, 9, 9, 90.000 ns, 90.000 ns, 8, 8, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_19_fu_183">unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_19, 10, 10, 0.100 us, 0.100 us, 9, 9, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_pow_generic_float_s_fu_192">pow_generic_float_s, 11, 11, 0.110 us, 0.110 us, 1, 1, yes</column>
+<column name="grp_pow_generic_float_s_fu_215">pow_generic_float_s, 11, 11, 0.110 us, 0.110 us, 1, 1, yes</column>
+<column name="grp_pow_generic_float_s_fu_236">pow_generic_float_s, 11, 11, 0.110 us, 0.110 us, 1, 1, yes</column>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Utilization Estimates" level="0">
+<item name = "Summary"><table name="" hasTotal="1">
+<keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="DSP">-, -, -, -, -</column>
+<column name="Expression">-, -, 0, 41, -</column>
+<column name="FIFO">-, -, -, -, -</column>
+<column name="Instance">21, 161, 11525, 20029, -</column>
+<column name="Memory">-, -, -, -, -</column>
+<column name="Multiplexer">-, -, 0, 556, -</column>
+<column name="Register">-, -, 1619, -, -</column>
+<specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
+<specialColumn name="Utilization (%)">~0, 3, 1, 4, 0</specialColumn>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="1">
+<keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="dadd_64ns_64ns_64_5_full_dsp_1_U617">dadd_64ns_64ns_64_5_full_dsp_1, 0, 3, 445, 782, 0</column>
+<column name="dadd_64ns_64ns_64_5_full_dsp_1_U618">dadd_64ns_64ns_64_5_full_dsp_1, 0, 3, 445, 782, 0</column>
+<column name="dadd_64ns_64ns_64_5_full_dsp_1_U619">dadd_64ns_64ns_64_5_full_dsp_1, 0, 3, 445, 782, 0</column>
+<column name="dadd_64ns_64ns_64_5_full_dsp_1_U620">dadd_64ns_64ns_64_5_full_dsp_1, 0, 3, 445, 782, 0</column>
+<column name="dmul_64ns_64ns_64_5_max_dsp_1_U621">dmul_64ns_64ns_64_5_max_dsp_1, 0, 11, 299, 203, 0</column>
+<column name="dmul_64ns_64ns_64_5_max_dsp_1_U622">dmul_64ns_64ns_64_5_max_dsp_1, 0, 11, 299, 203, 0</column>
+<column name="dmul_64ns_64ns_64_5_max_dsp_1_U623">dmul_64ns_64ns_64_5_max_dsp_1, 0, 11, 299, 203, 0</column>
+<column name="dmul_64ns_64ns_64_5_max_dsp_1_U624">dmul_64ns_64ns_64_5_max_dsp_1, 0, 11, 299, 203, 0</column>
+<column name="fadd_32ns_32ns_32_4_full_dsp_1_U596">fadd_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
+<column name="fdiv_32ns_32ns_32_9_no_dsp_1_U600">fdiv_32ns_32ns_32_9_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fdiv_32ns_32ns_32_9_no_dsp_1_U601">fdiv_32ns_32ns_32_9_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fdiv_32ns_32ns_32_9_no_dsp_1_U602">fdiv_32ns_32ns_32_9_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="flog_32ns_32ns_32_9_full_dsp_1_U614">flog_32ns_32ns_32_9_full_dsp_1, 0, 13, 446, 599, 0</column>
+<column name="flog_32ns_32ns_32_9_full_dsp_1_U615">flog_32ns_32ns_32_9_full_dsp_1, 0, 13, 446, 599, 0</column>
+<column name="flog_32ns_32ns_32_9_full_dsp_1_U616">flog_32ns_32ns_32_9_full_dsp_1, 0, 13, 446, 599, 0</column>
+<column name="fmul_32ns_32ns_32_3_max_dsp_1_U597">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fmul_32ns_32ns_32_3_max_dsp_1_U598">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fmul_32ns_32ns_32_3_max_dsp_1_U599">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fpext_32ns_64_2_no_dsp_1_U610">fpext_32ns_64_2_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fpext_32ns_64_2_no_dsp_1_U611">fpext_32ns_64_2_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fpext_32ns_64_2_no_dsp_1_U612">fpext_32ns_64_2_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fpext_32ns_64_2_no_dsp_1_U613">fpext_32ns_64_2_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fptrunc_64ns_32_2_no_dsp_1_U606">fptrunc_64ns_32_2_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fptrunc_64ns_32_2_no_dsp_1_U607">fptrunc_64ns_32_2_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fptrunc_64ns_32_2_no_dsp_1_U608">fptrunc_64ns_32_2_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fptrunc_64ns_32_2_no_dsp_1_U609">fptrunc_64ns_32_2_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="grp_pow_generic_float_s_fu_192">pow_generic_float_s, 7, 17, 1881, 4147, 0</column>
+<column name="grp_pow_generic_float_s_fu_215">pow_generic_float_s, 7, 17, 1881, 4147, 0</column>
+<column name="grp_pow_generic_float_s_fu_236">pow_generic_float_s, 7, 17, 1881, 4147, 0</column>
+<column name="sitofp_32ns_32_4_no_dsp_1_U603">sitofp_32ns_32_4_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="sitofp_32ns_32_4_no_dsp_1_U604">sitofp_32ns_32_4_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="sitofp_32ns_32_4_no_dsp_1_U605">sitofp_32ns_32_4_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_1_fu_126">unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_1, 0, 2, 301, 350, 0</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_16_fu_152">unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_16, 0, 0, 40, 112, 0</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_18_fu_174">unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_18, 0, 2, 300, 368, 0</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_1_fu_139">unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_1, 0, 0, 106, 133, 0</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_17_fu_163">unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_17, 0, 0, 105, 118, 0</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_19_fu_183">unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_19, 0, 0, 105, 151, 0</column>
+</table>
+</item>
+<item name = "DSP"><table name="" hasTotal="0">
+<keys size="3">Instance, Module, Expression</keys>
+</table>
+</item>
+<item name = "Memory"><table name="" hasTotal="1">
+<keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+</table>
+</item>
+<item name = "FIFO"><table name="" hasTotal="1">
+<keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
+</table>
+</item>
+<item name = "Expression"><table name="" hasTotal="1">
+<keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
+<column name="grp_fu_293_p0">-, 0, 0, 39, 32, 32</column>
+<column name="ap_block_state2_on_subcall_done">or, 0, 0, 2, 1, 1</column>
+</table>
+</item>
+<item name = "Multiplexer"><table name="" hasTotal="1">
+<keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+<column name="ap_NS_fsm">212, 46, 1, 46</column>
+<column name="ap_return_0">9, 2, 32, 64</column>
+<column name="ap_return_1">9, 2, 32, 64</column>
+<column name="ap_return_2">9, 2, 32, 64</column>
+<column name="ap_return_3">9, 2, 32, 64</column>
+<column name="grp_fu_257_ce">9, 2, 1, 2</column>
+<column name="grp_fu_257_p0">14, 3, 32, 96</column>
+<column name="grp_fu_257_p1">14, 3, 32, 96</column>
+<column name="grp_fu_262_ce">9, 2, 1, 2</column>
+<column name="grp_fu_262_p0">26, 5, 32, 160</column>
+<column name="grp_fu_262_p1">26, 5, 32, 160</column>
+<column name="grp_fu_267_ce">9, 2, 1, 2</column>
+<column name="grp_fu_267_p0">20, 4, 32, 128</column>
+<column name="grp_fu_267_p1">20, 4, 32, 128</column>
+<column name="grp_fu_272_ce">9, 2, 1, 2</column>
+<column name="grp_fu_272_p0">14, 3, 32, 96</column>
+<column name="grp_fu_272_p1">14, 3, 32, 96</column>
+<column name="grp_fu_276_p0">20, 4, 32, 128</column>
+<column name="grp_fu_276_p1">20, 4, 32, 128</column>
+<column name="grp_fu_289_p0">14, 3, 32, 96</column>
+<column name="grp_fu_311_p0">14, 3, 32, 96</column>
+<column name="grp_fu_323_p1">14, 3, 32, 96</column>
+<column name="grp_fu_328_p1">14, 3, 32, 96</column>
+<column name="grp_pow_generic_float_s_fu_192_base_r">14, 3, 32, 96</column>
+<column name="grp_pow_generic_float_s_fu_192_exp">14, 3, 32, 96</column>
+</table>
+</item>
+<item name = "Register"><table name="" hasTotal="1">
+<keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+<column name="L_2_reg_667">32, 0, 32, 0</column>
+<column name="L_reg_662">32, 0, 32, 0</column>
+<column name="add12_i1_reg_712">64, 0, 64, 0</column>
+<column name="add12_i2_reg_717">64, 0, 64, 0</column>
+<column name="add12_i3_reg_722">64, 0, 64, 0</column>
+<column name="add12_i_reg_707">64, 0, 64, 0</column>
+<column name="ap_CS_fsm">45, 0, 45, 0</column>
+<column name="ap_return_0_preg">32, 0, 32, 0</column>
+<column name="ap_return_1_preg">32, 0, 32, 0</column>
+<column name="ap_return_2_preg">32, 0, 32, 0</column>
+<column name="ap_return_3_preg">32, 0, 32, 0</column>
+<column name="conv7_i1_reg_677">64, 0, 64, 0</column>
+<column name="conv7_i2_reg_687">64, 0, 64, 0</column>
+<column name="conv7_i3_reg_697">64, 0, 64, 0</column>
+<column name="conv_i1_reg_642">32, 0, 32, 0</column>
+<column name="conv_i2_reg_652">32, 0, 32, 0</column>
+<column name="conv_i_reg_637">32, 0, 32, 0</column>
+<column name="gmean_1_reg_578">32, 0, 32, 0</column>
+<column name="gmean_2_reg_583">32, 0, 32, 0</column>
+<column name="gmean_3_reg_568">32, 0, 32, 0</column>
+<column name="gmean_reg_573">32, 0, 32, 0</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_16_fu_152_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_18_fu_174_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_1_fu_126_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_17_fu_163_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_19_fu_183_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_1_fu_139_ap_start_reg">1, 0, 1, 0</column>
+<column name="mul11_i1_reg_682">64, 0, 64, 0</column>
+<column name="mul11_i2_reg_692">64, 0, 64, 0</column>
+<column name="mul11_i3_reg_702">64, 0, 64, 0</column>
+<column name="mul11_i_reg_672">64, 0, 64, 0</column>
+<column name="reg_374">32, 0, 32, 0</column>
+<column name="reg_380">32, 0, 32, 0</column>
+<column name="reg_386">32, 0, 32, 0</column>
+<column name="reg_392">32, 0, 32, 0</column>
+<column name="reg_398">64, 0, 64, 0</column>
+<column name="sum_reg_563">32, 0, 32, 0</column>
+<column name="tmp_5_reg_647">32, 0, 32, 0</column>
+<column name="tmp_8_reg_657">32, 0, 32, 0</column>
+<column name="tmp_9_reg_632">32, 0, 32, 0</column>
+<column name="x_assign_5_reg_596">32, 0, 32, 0</column>
+<column name="x_assign_6_reg_607">32, 0, 32, 0</column>
+<column name="x_assign_7_reg_612">32, 0, 32, 0</column>
+<column name="x_assign_8_reg_602">32, 0, 32, 0</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Interface" level="0">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
+<column name="ap_clk">in, 1, ap_ctrl_hs, unrolled_mdl_cost_impl&lt;4, 0, 1, 2, 3&gt;, return value</column>
+<column name="ap_rst">in, 1, ap_ctrl_hs, unrolled_mdl_cost_impl&lt;4, 0, 1, 2, 3&gt;, return value</column>
+<column name="ap_start">in, 1, ap_ctrl_hs, unrolled_mdl_cost_impl&lt;4, 0, 1, 2, 3&gt;, return value</column>
+<column name="ap_done">out, 1, ap_ctrl_hs, unrolled_mdl_cost_impl&lt;4, 0, 1, 2, 3&gt;, return value</column>
+<column name="ap_idle">out, 1, ap_ctrl_hs, unrolled_mdl_cost_impl&lt;4, 0, 1, 2, 3&gt;, return value</column>
+<column name="ap_ready">out, 1, ap_ctrl_hs, unrolled_mdl_cost_impl&lt;4, 0, 1, 2, 3&gt;, return value</column>
+<column name="ap_return_0">out, 32, ap_ctrl_hs, unrolled_mdl_cost_impl&lt;4, 0, 1, 2, 3&gt;, return value</column>
+<column name="ap_return_1">out, 32, ap_ctrl_hs, unrolled_mdl_cost_impl&lt;4, 0, 1, 2, 3&gt;, return value</column>
+<column name="ap_return_2">out, 32, ap_ctrl_hs, unrolled_mdl_cost_impl&lt;4, 0, 1, 2, 3&gt;, return value</column>
+<column name="ap_return_3">out, 32, ap_ctrl_hs, unrolled_mdl_cost_impl&lt;4, 0, 1, 2, 3&gt;, return value</column>
+<column name="numberSnapshots">in, 32, ap_none, numberSnapshots, scalar</column>
+<column name="eigvals_0_val">in, 32, ap_none, eigvals_0_val, scalar</column>
+<column name="eigvals_1_val">in, 32, ap_none, eigvals_1_val, scalar</column>
+<column name="eigvals_2_val">in, 32, ap_none, eigvals_2_val, scalar</column>
+<column name="eigvals_3_val">in, 32, ap_none, eigvals_3_val, scalar</column>
+</table>
+</item>
+</section>
+</profile>

@@ -115,7 +115,7 @@ newFuncRoot:5 %r_cast = zext i2 %r_read
 
 <Node id="15" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
+newFuncRoot:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -318,7 +318,7 @@ for.body13:6 %q_i_im_addr_2 = getelementptr i32 %q_i_im, i64 0, i64 %zext_ln771_
 
 <Node id="30" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.body13:7 %specpipeline_ln767 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15
+for.body13:7 %specpipeline_ln767 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln767"/></StgValue>
@@ -564,7 +564,7 @@ for.inc:1 %r_i_im_addr = getelementptr i32 %r_i_im, i64 0, i64 %zext_ln771_2
 
 <Node id="45" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc:2 %specpipeline_ln776 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15
+for.inc:2 %specpipeline_ln776 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln776"/></StgValue>
@@ -784,17 +784,17 @@ for.inc:14 %br_ln762 = br void %merge_header
 </dataflow>
 <dataflow id="87" from="StgValue_85" to="specinterface_ln0" fromId="85" toId="11">
 </dataflow>
-<dataflow id="89" from="empty_15" to="specinterface_ln0" fromId="88" toId="11">
+<dataflow id="89" from="empty_14" to="specinterface_ln0" fromId="88" toId="11">
 </dataflow>
 <dataflow id="90" from="StgValue_85" to="specinterface_ln0" fromId="85" toId="11">
 </dataflow>
 <dataflow id="91" from="StgValue_85" to="specinterface_ln0" fromId="85" toId="11">
 </dataflow>
-<dataflow id="92" from="empty_15" to="specinterface_ln0" fromId="88" toId="11">
+<dataflow id="92" from="empty_14" to="specinterface_ln0" fromId="88" toId="11">
 </dataflow>
-<dataflow id="93" from="empty_15" to="specinterface_ln0" fromId="88" toId="11">
+<dataflow id="93" from="empty_14" to="specinterface_ln0" fromId="88" toId="11">
 </dataflow>
-<dataflow id="94" from="empty_15" to="specinterface_ln0" fromId="88" toId="11">
+<dataflow id="94" from="empty_14" to="specinterface_ln0" fromId="88" toId="11">
 </dataflow>
 <dataflow id="95" from="StgValue_85" to="specinterface_ln0" fromId="85" toId="11">
 </dataflow>
@@ -804,9 +804,9 @@ for.inc:14 %br_ln762 = br void %merge_header
 </dataflow>
 <dataflow id="98" from="StgValue_85" to="specinterface_ln0" fromId="85" toId="11">
 </dataflow>
-<dataflow id="99" from="empty_15" to="specinterface_ln0" fromId="88" toId="11">
+<dataflow id="99" from="empty_14" to="specinterface_ln0" fromId="88" toId="11">
 </dataflow>
-<dataflow id="100" from="empty_15" to="specinterface_ln0" fromId="88" toId="11">
+<dataflow id="100" from="empty_14" to="specinterface_ln0" fromId="88" toId="11">
 </dataflow>
 <dataflow id="102" from="StgValue_101" to="specinterface_ln0" fromId="101" toId="11">
 </dataflow>
@@ -868,7 +868,7 @@ for.inc:14 %br_ln762 = br void %merge_header
 </dataflow>
 <dataflow id="135" from="StgValue_85" to="specpipeline_ln767" fromId="85" toId="24">
 </dataflow>
-<dataflow id="136" from="empty_15" to="specpipeline_ln767" fromId="88" toId="24">
+<dataflow id="136" from="empty_14" to="specpipeline_ln767" fromId="88" toId="24">
 </dataflow>
 <dataflow id="138" from="_ssdm_op_SpecLoopName" to="specloopname_ln766" fromId="137" toId="25">
 </dataflow>
@@ -926,7 +926,7 @@ for.inc:14 %br_ln762 = br void %merge_header
 </dataflow>
 <dataflow id="169" from="StgValue_85" to="specpipeline_ln776" fromId="85" toId="38">
 </dataflow>
-<dataflow id="170" from="empty_15" to="specpipeline_ln776" fromId="88" toId="38">
+<dataflow id="170" from="empty_14" to="specpipeline_ln776" fromId="88" toId="38">
 </dataflow>
 <dataflow id="172" from="_ssdm_op_SpecLoopTripCount" to="speclooptripcount_ln775" fromId="171" toId="39">
 </dataflow>

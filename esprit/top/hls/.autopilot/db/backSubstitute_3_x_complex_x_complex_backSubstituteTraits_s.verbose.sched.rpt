@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'backSubstitute_3_x_complex_x_complex_backSubstituteTraits_s'
 ================================================================
-* Date:           Fri Jul 11 15:54:14 2025
+* Date:           Fri Jul 11 19:01:27 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -17,11 +17,11 @@
 ================================================================
 + Timing: 
     * Summary: 
-    +--------+----------+-----------+------------+
-    |  Clock |  Target  | Estimated | Uncertainty|
-    +--------+----------+-----------+------------+
-    |ap_clk  |  40.00 ns|  25.306 ns|    10.80 ns|
-    +--------+----------+-----------+------------+
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.057 ns|     2.70 ns|
+    +--------+----------+----------+------------+
 
 + Latency: 
     * Summary: 
@@ -29,7 +29,7 @@
     |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
     |   min   |   max   |    min   |    max   | min | max |   Type  |
     +---------+---------+----------+----------+-----+-----+---------+
-    |       65|      146|  2.600 us|  5.840 us|   65|  146|       no|
+    |       71|      233|  0.710 us|  2.330 us|   71|  233|       no|
     +---------+---------+----------+----------+-----+-----+---------+
 
     + Detail: 
@@ -102,8 +102,8 @@ ST_5 : Operation 17 [1/1] (0.00ns)   --->   "%empty_236 = wait i32 @_ssdm_op_Wai
 ST_5 : Operation 18 [2/2] (0.00ns)   --->   "%call_ln0 = call void @backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4, i32 %B_re, i32 %B_im, i64 %matrixInverseRStrm"   --->   Operation 18 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 6 <SV = 5> <Delay = 1.65>
-ST_6 : Operation 19 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseRStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 19 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 20 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 20 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 19 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseRStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 19 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 20 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixRStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 20 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 21 [1/2] (1.65ns)   --->   "%call_ln0 = call void @backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4, i32 %B_re, i32 %B_im, i64 %matrixInverseRStrm"   --->   Operation 21 'call' 'call_ln0' <Predicate = true> <Delay = 1.65> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 ST_6 : Operation 22 [1/1] (0.00ns)   --->   "%ret_ln396 = ret" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:396]   --->   Operation 22 'ret' 'ret_ln396' <Predicate = true> <Delay = 0.00>
 
@@ -111,7 +111,7 @@ ST_6 : Operation 22 [1/1] (0.00ns)   --->   "%ret_ln396 = ret" [C:/Users/matt/On
 ============================================================
 + Verbose Summary: Timing violations
 ============================================================
-Target clock period: 40.000ns, clock uncertainty: 10.800ns.
+Target clock period: 10.000ns, clock uncertainty: 2.700ns.
 
  <State 1>: 0.000ns
 The critical path consists of the following:

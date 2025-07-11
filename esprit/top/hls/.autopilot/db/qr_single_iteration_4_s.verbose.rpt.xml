@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qr_single_iteration_4_s'" level="0">
-<item name = "Date">Fri Jul 11 15:55:26 2025
+<item name = "Date">Fri Jul 11 19:02:29 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">40.00 ns, 27.701 ns, 10.80 ns</column>
+<column name="ap_clk">10.00 ns, 7.114 ns, 2.70 ns</column>
 </table>
 </item>
 </section>
@@ -24,17 +24,17 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">203, 438, 8.120 us, 17.520 us, 204, 439, dataflow</column>
+<column name="">328, 663, 3.280 us, 6.630 us, 329, 664, dataflow</column>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0">qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_s, 203, 438, 8.120 us, 17.520 us, 203, 438, no</column>
-<column name="copy_matrxStrm_4_U0">copy_matrxStrm_4_s, 18, 18, 0.720 us, 0.720 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="matrixMultiply_U0">matrixMultiply, 84, 84, 3.360 us, 3.360 us, 84, 84, no</column>
-<column name="matrixMultiply_1_U0">matrixMultiply_1, 84, 84, 3.360 us, 3.360 us, 84, 84, no</column>
+<column name="qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0">qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_s, 328, 663, 3.280 us, 6.630 us, 328, 663, no</column>
+<column name="copy_matrxStrm_4_U0">copy_matrxStrm_4_s, 18, 18, 0.180 us, 0.180 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="matrixMultiply_U0">matrixMultiply, 95, 95, 0.950 us, 0.950 us, 95, 95, no</column>
+<column name="matrixMultiply_1_U0">matrixMultiply_1, 95, 95, 0.950 us, 0.950 us, 95, 95, no</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
@@ -53,12 +53,12 @@
 <column name="DSP">-, -, -, -, -</column>
 <column name="Expression">-, -, 0, 8, -</column>
 <column name="FIFO">-, -, 396, 268, -</column>
-<column name="Instance">0, 188, 21219, 19692, 0</column>
+<column name="Instance">0, 188, 34610, 20892, 0</column>
 <column name="Memory">-, -, -, -, -</column>
 <column name="Multiplexer">-, -, -, -, -</column>
 <column name="Register">-, -, -, -, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
-<specialColumn name="Utilization (%)">0, 4, 2, 4, 0</specialColumn>
+<specialColumn name="Utilization (%)">0, 4, 4, 4, 0</specialColumn>
 </table>
 </item>
 <item name = "Detail">
@@ -66,9 +66,9 @@
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
 <column name="copy_matrxStrm_4_U0">copy_matrxStrm_4_s, 0, 0, 9, 105, 0</column>
-<column name="matrixMultiply_U0">matrixMultiply, 0, 76, 5248, 6283, 0</column>
-<column name="matrixMultiply_1_U0">matrixMultiply_1, 0, 76, 5248, 6283, 0</column>
-<column name="qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0">qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_s, 0, 36, 10714, 7021, 0</column>
+<column name="matrixMultiply_U0">matrixMultiply, 0, 76, 7378, 6563, 0</column>
+<column name="matrixMultiply_1_U0">matrixMultiply_1, 0, 76, 7378, 6563, 0</column>
+<column name="qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_U0">qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_s, 0, 36, 19845, 7661, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">

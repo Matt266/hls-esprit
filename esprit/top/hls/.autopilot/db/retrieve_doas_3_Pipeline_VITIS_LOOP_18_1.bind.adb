@@ -318,7 +318,7 @@
 					<Obj>
 						<type>0</type>
 						<id>9</id>
-						<name>i_2</name>
+						<name>i_6</name>
 						<fileName>./doa_retrieval.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>18</lineNumber>
@@ -2715,7 +2715,7 @@
 		<count>4</count>
 		<item_version>0</item_version>
 		<item>
-			<first>i_2_load_fu_85</first>
+			<first>i_6_load_fu_85</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -2801,7 +2801,7 @@
 		<count>2</count>
 		<item_version>0</item_version>
 		<item>
-			<first>i_2_reg_141</first>
+			<first>i_6_reg_141</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>

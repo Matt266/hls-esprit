@@ -262,6 +262,11 @@ set portList {
 	{ mux_case_1213496_i_reload sc_in sc_lv 32 signal 53 } 
 	{ mux_case_2214503_i_reload sc_in sc_lv 32 signal 54 } 
 	{ mux_case_3215510_i_reload sc_in sc_lv 32 signal 55 } 
+	{ grp_fu_1983_p_din0 sc_out sc_lv 32 signal -1 } 
+	{ grp_fu_1983_p_din1 sc_out sc_lv 32 signal -1 } 
+	{ grp_fu_1983_p_opcode sc_out sc_lv 2 signal -1 } 
+	{ grp_fu_1983_p_dout0 sc_in sc_lv 32 signal -1 } 
+	{ grp_fu_1983_p_ce sc_out sc_logic 1 signal -1 } 
 	{ grp_fu_1987_p_din0 sc_out sc_lv 32 signal -1 } 
 	{ grp_fu_1987_p_din1 sc_out sc_lv 32 signal -1 } 
 	{ grp_fu_1987_p_opcode sc_out sc_lv 2 signal -1 } 
@@ -269,7 +274,7 @@ set portList {
 	{ grp_fu_1987_p_ce sc_out sc_logic 1 signal -1 } 
 	{ grp_fu_1991_p_din0 sc_out sc_lv 32 signal -1 } 
 	{ grp_fu_1991_p_din1 sc_out sc_lv 32 signal -1 } 
-	{ grp_fu_1991_p_opcode sc_out sc_lv 2 signal -1 } 
+	{ grp_fu_1991_p_opcode sc_out sc_lv 1 signal -1 } 
 	{ grp_fu_1991_p_dout0 sc_in sc_lv 32 signal -1 } 
 	{ grp_fu_1991_p_ce sc_out sc_logic 1 signal -1 } 
 	{ grp_fu_1995_p_din0 sc_out sc_lv 32 signal -1 } 
@@ -277,11 +282,6 @@ set portList {
 	{ grp_fu_1995_p_opcode sc_out sc_lv 1 signal -1 } 
 	{ grp_fu_1995_p_dout0 sc_in sc_lv 32 signal -1 } 
 	{ grp_fu_1995_p_ce sc_out sc_logic 1 signal -1 } 
-	{ grp_fu_1999_p_din0 sc_out sc_lv 32 signal -1 } 
-	{ grp_fu_1999_p_din1 sc_out sc_lv 32 signal -1 } 
-	{ grp_fu_1999_p_opcode sc_out sc_lv 1 signal -1 } 
-	{ grp_fu_1999_p_dout0 sc_in sc_lv 32 signal -1 } 
-	{ grp_fu_1999_p_ce sc_out sc_logic 1 signal -1 } 
 }
 set NewPortList {[ 
 	{ "name": "ap_clk", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "clock", "bundle":{"name": "ap_clk", "role": "default" }} , 
@@ -410,6 +410,11 @@ set NewPortList {[
  	{ "name": "mux_case_1213496_i_reload", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_1213496_i_reload", "role": "default" }} , 
  	{ "name": "mux_case_2214503_i_reload", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_2214503_i_reload", "role": "default" }} , 
  	{ "name": "mux_case_3215510_i_reload", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_3215510_i_reload", "role": "default" }} , 
+ 	{ "name": "grp_fu_1983_p_din0", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_1983_p_din0", "role": "default" }} , 
+ 	{ "name": "grp_fu_1983_p_din1", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_1983_p_din1", "role": "default" }} , 
+ 	{ "name": "grp_fu_1983_p_opcode", "direction": "out", "datatype": "sc_lv", "bitwidth":2, "type": "signal", "bundle":{"name": "grp_fu_1983_p_opcode", "role": "default" }} , 
+ 	{ "name": "grp_fu_1983_p_dout0", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_1983_p_dout0", "role": "default" }} , 
+ 	{ "name": "grp_fu_1983_p_ce", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "grp_fu_1983_p_ce", "role": "default" }} , 
  	{ "name": "grp_fu_1987_p_din0", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_1987_p_din0", "role": "default" }} , 
  	{ "name": "grp_fu_1987_p_din1", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_1987_p_din1", "role": "default" }} , 
  	{ "name": "grp_fu_1987_p_opcode", "direction": "out", "datatype": "sc_lv", "bitwidth":2, "type": "signal", "bundle":{"name": "grp_fu_1987_p_opcode", "role": "default" }} , 
@@ -417,19 +422,14 @@ set NewPortList {[
  	{ "name": "grp_fu_1987_p_ce", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "grp_fu_1987_p_ce", "role": "default" }} , 
  	{ "name": "grp_fu_1991_p_din0", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_1991_p_din0", "role": "default" }} , 
  	{ "name": "grp_fu_1991_p_din1", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_1991_p_din1", "role": "default" }} , 
- 	{ "name": "grp_fu_1991_p_opcode", "direction": "out", "datatype": "sc_lv", "bitwidth":2, "type": "signal", "bundle":{"name": "grp_fu_1991_p_opcode", "role": "default" }} , 
+ 	{ "name": "grp_fu_1991_p_opcode", "direction": "out", "datatype": "sc_lv", "bitwidth":1, "type": "signal", "bundle":{"name": "grp_fu_1991_p_opcode", "role": "default" }} , 
  	{ "name": "grp_fu_1991_p_dout0", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_1991_p_dout0", "role": "default" }} , 
  	{ "name": "grp_fu_1991_p_ce", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "grp_fu_1991_p_ce", "role": "default" }} , 
  	{ "name": "grp_fu_1995_p_din0", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_1995_p_din0", "role": "default" }} , 
  	{ "name": "grp_fu_1995_p_din1", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_1995_p_din1", "role": "default" }} , 
  	{ "name": "grp_fu_1995_p_opcode", "direction": "out", "datatype": "sc_lv", "bitwidth":1, "type": "signal", "bundle":{"name": "grp_fu_1995_p_opcode", "role": "default" }} , 
  	{ "name": "grp_fu_1995_p_dout0", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_1995_p_dout0", "role": "default" }} , 
- 	{ "name": "grp_fu_1995_p_ce", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "grp_fu_1995_p_ce", "role": "default" }} , 
- 	{ "name": "grp_fu_1999_p_din0", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_1999_p_din0", "role": "default" }} , 
- 	{ "name": "grp_fu_1999_p_din1", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_1999_p_din1", "role": "default" }} , 
- 	{ "name": "grp_fu_1999_p_opcode", "direction": "out", "datatype": "sc_lv", "bitwidth":1, "type": "signal", "bundle":{"name": "grp_fu_1999_p_opcode", "role": "default" }} , 
- 	{ "name": "grp_fu_1999_p_dout0", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "grp_fu_1999_p_dout0", "role": "default" }} , 
- 	{ "name": "grp_fu_1999_p_ce", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "grp_fu_1999_p_ce", "role": "default" }}  ]}
+ 	{ "name": "grp_fu_1995_p_ce", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "grp_fu_1995_p_ce", "role": "default" }}  ]}
 
 set RtlHierarchyInfo {[
 	{"ID" : "0", "Level" : "0", "Path" : "`AUTOTB_DUT_INST", "Parent" : "", "Child" : ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27"],
@@ -438,7 +438,7 @@ set RtlHierarchyInfo {[
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "21", "EstimateLatencyMax" : "21",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "32", "EstimateLatencyMax" : "32",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -505,15 +505,15 @@ set RtlHierarchyInfo {[
 			{"Name" : "mux_case_3215510_i_reload", "Type" : "None", "Direction" : "I"}],
 		"Loop" : [
 			{"Name" : "update_variance_row_update_variance_col", "PipelineType" : "UPC",
-				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter4", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter4", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "1", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fsub_32ns_32ns_32_2_full_dsp_1_U107", "Parent" : "0"},
-	{"ID" : "2", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fadd_32ns_32ns_32_2_full_dsp_1_U108", "Parent" : "0"},
-	{"ID" : "3", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fadd_32ns_32ns_32_2_full_dsp_1_U109", "Parent" : "0"},
-	{"ID" : "4", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fadd_32ns_32ns_32_2_full_dsp_1_U110", "Parent" : "0"},
-	{"ID" : "5", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fmul_32ns_32ns_32_2_max_dsp_1_U111", "Parent" : "0"},
-	{"ID" : "6", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fmul_32ns_32ns_32_2_max_dsp_1_U112", "Parent" : "0"},
-	{"ID" : "7", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fmul_32ns_32ns_32_2_max_dsp_1_U113", "Parent" : "0"},
-	{"ID" : "8", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fmul_32ns_32ns_32_2_max_dsp_1_U114", "Parent" : "0"},
+				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter15", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter15", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
+	{"ID" : "1", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fsub_32ns_32ns_32_4_full_dsp_1_U107", "Parent" : "0"},
+	{"ID" : "2", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fadd_32ns_32ns_32_4_full_dsp_1_U108", "Parent" : "0"},
+	{"ID" : "3", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fadd_32ns_32ns_32_4_full_dsp_1_U109", "Parent" : "0"},
+	{"ID" : "4", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fadd_32ns_32ns_32_4_full_dsp_1_U110", "Parent" : "0"},
+	{"ID" : "5", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fmul_32ns_32ns_32_3_max_dsp_1_U111", "Parent" : "0"},
+	{"ID" : "6", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fmul_32ns_32ns_32_3_max_dsp_1_U112", "Parent" : "0"},
+	{"ID" : "7", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fmul_32ns_32ns_32_3_max_dsp_1_U113", "Parent" : "0"},
+	{"ID" : "8", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fmul_32ns_32ns_32_3_max_dsp_1_U114", "Parent" : "0"},
 	{"ID" : "9", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U115", "Parent" : "0"},
 	{"ID" : "10", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U116", "Parent" : "0"},
 	{"ID" : "11", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sparsemux_9_2_32_1_1_U117", "Parent" : "0"},
@@ -537,8 +537,8 @@ set RtlHierarchyInfo {[
 
 set ArgLastReadFirstWriteLatency {
 	welford_covariance_4_Pipeline_update_variance_row_update_variance_col {
-		R_re {Type IO LastRead 0 FirstWrite 4}
-		R_im {Type IO LastRead 0 FirstWrite 4}
+		R_re {Type IO LastRead 0 FirstWrite 15}
+		R_im {Type IO LastRead 0 FirstWrite 15}
 		mux_case_0352_i_reload {Type I LastRead 0 FirstWrite -1}
 		mux_case_1356_i_reload {Type I LastRead 0 FirstWrite -1}
 		mux_case_2362_i_reload {Type I LastRead 0 FirstWrite -1}
@@ -555,36 +555,36 @@ set ArgLastReadFirstWriteLatency {
 		mux_case_1181422_i {Type I LastRead 0 FirstWrite -1}
 		mux_case_2182428_i {Type I LastRead 0 FirstWrite -1}
 		mux_case_3183434_i {Type I LastRead 0 FirstWrite -1}
-		R_im_15 {Type IO LastRead 0 FirstWrite 4}
-		R_im_14 {Type IO LastRead 0 FirstWrite 4}
-		R_im_13 {Type IO LastRead 0 FirstWrite 4}
-		R_im_12 {Type IO LastRead 0 FirstWrite 4}
-		R_im_11 {Type IO LastRead 0 FirstWrite 4}
-		R_im_10 {Type IO LastRead 0 FirstWrite 4}
-		R_im_9 {Type IO LastRead 0 FirstWrite 4}
-		R_im_8 {Type IO LastRead 0 FirstWrite 4}
-		R_im_7 {Type IO LastRead 0 FirstWrite 4}
-		R_im_6 {Type IO LastRead 0 FirstWrite 4}
-		R_im_5 {Type IO LastRead 0 FirstWrite 4}
-		R_im_4 {Type IO LastRead 0 FirstWrite 4}
-		R_im_3 {Type IO LastRead 0 FirstWrite 4}
-		R_im_2 {Type IO LastRead 0 FirstWrite 4}
-		R_im_1 {Type IO LastRead 0 FirstWrite 4}
-		R_re_15 {Type IO LastRead 0 FirstWrite 4}
-		R_re_14 {Type IO LastRead 0 FirstWrite 4}
-		R_re_13 {Type IO LastRead 0 FirstWrite 4}
-		R_re_12 {Type IO LastRead 0 FirstWrite 4}
-		R_re_11 {Type IO LastRead 0 FirstWrite 4}
-		R_re_10 {Type IO LastRead 0 FirstWrite 4}
-		R_re_9 {Type IO LastRead 0 FirstWrite 4}
-		R_re_8 {Type IO LastRead 0 FirstWrite 4}
-		R_re_7 {Type IO LastRead 0 FirstWrite 4}
-		R_re_6 {Type IO LastRead 0 FirstWrite 4}
-		R_re_5 {Type IO LastRead 0 FirstWrite 4}
-		R_re_4 {Type IO LastRead 0 FirstWrite 4}
-		R_re_3 {Type IO LastRead 0 FirstWrite 4}
-		R_re_2 {Type IO LastRead 0 FirstWrite 4}
-		R_re_1 {Type IO LastRead 0 FirstWrite 4}
+		R_im_15 {Type IO LastRead 0 FirstWrite 15}
+		R_im_14 {Type IO LastRead 0 FirstWrite 15}
+		R_im_13 {Type IO LastRead 0 FirstWrite 15}
+		R_im_12 {Type IO LastRead 0 FirstWrite 15}
+		R_im_11 {Type IO LastRead 0 FirstWrite 15}
+		R_im_10 {Type IO LastRead 0 FirstWrite 15}
+		R_im_9 {Type IO LastRead 0 FirstWrite 15}
+		R_im_8 {Type IO LastRead 0 FirstWrite 15}
+		R_im_7 {Type IO LastRead 0 FirstWrite 15}
+		R_im_6 {Type IO LastRead 0 FirstWrite 15}
+		R_im_5 {Type IO LastRead 0 FirstWrite 15}
+		R_im_4 {Type IO LastRead 0 FirstWrite 15}
+		R_im_3 {Type IO LastRead 0 FirstWrite 15}
+		R_im_2 {Type IO LastRead 0 FirstWrite 15}
+		R_im_1 {Type IO LastRead 0 FirstWrite 15}
+		R_re_15 {Type IO LastRead 0 FirstWrite 15}
+		R_re_14 {Type IO LastRead 0 FirstWrite 15}
+		R_re_13 {Type IO LastRead 0 FirstWrite 15}
+		R_re_12 {Type IO LastRead 0 FirstWrite 15}
+		R_re_11 {Type IO LastRead 0 FirstWrite 15}
+		R_re_10 {Type IO LastRead 0 FirstWrite 15}
+		R_re_9 {Type IO LastRead 0 FirstWrite 15}
+		R_re_8 {Type IO LastRead 0 FirstWrite 15}
+		R_re_7 {Type IO LastRead 0 FirstWrite 15}
+		R_re_6 {Type IO LastRead 0 FirstWrite 15}
+		R_re_5 {Type IO LastRead 0 FirstWrite 15}
+		R_re_4 {Type IO LastRead 0 FirstWrite 15}
+		R_re_3 {Type IO LastRead 0 FirstWrite 15}
+		R_re_2 {Type IO LastRead 0 FirstWrite 15}
+		R_re_1 {Type IO LastRead 0 FirstWrite 15}
 		mux_case_0208465_i_reload {Type I LastRead 0 FirstWrite -1}
 		mux_case_1209470_i_reload {Type I LastRead 0 FirstWrite -1}
 		mux_case_2210477_i_reload {Type I LastRead 0 FirstWrite -1}
@@ -597,8 +597,8 @@ set ArgLastReadFirstWriteLatency {
 set hasDtUnsupportedChannel 0
 
 set PerformanceInfo {[
-	{"Name" : "Latency", "Min" : "21", "Max" : "21"}
-	, {"Name" : "Interval", "Min" : "21", "Max" : "21"}
+	{"Name" : "Latency", "Min" : "32", "Max" : "32"}
+	, {"Name" : "Interval", "Min" : "32", "Max" : "32"}
 ]}
 
 set PipelineEnableSignalInfo {[

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qr_iteration_4_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8'
 ================================================================
-* Date:           Fri Jul 11 15:53:51 2025
+* Date:           Fri Jul 11 19:01:03 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+----------+------------+
     |  Clock |  Target  | Estimated| Uncertainty|
     +--------+----------+----------+------------+
-    |ap_clk  |  40.00 ns|  4.088 ns|    10.80 ns|
+    |ap_clk  |  10.00 ns|  4.088 ns|     2.70 ns|
     +--------+----------+----------+------------+
 
 + Latency: 
@@ -29,7 +29,7 @@
     |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
     |   min   |   max   |    min   |    max   | min | max |                      Type                     |
     +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-    |       18|       18|  0.720 us|  0.720 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+    |       18|       18|  0.180 us|  0.180 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
     +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
 
     + Detail: 
@@ -88,10 +88,10 @@ State 1 <SV = 0> <Delay = 2.40>
 ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%c = alloca i32 1" [./qr_iteration.hpp:205->./esprit.hpp:52]   --->   Operation 5 'alloca' 'c' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%r_6 = alloca i32 1" [./qr_iteration.hpp:204->./esprit.hpp:52]   --->   Operation 6 'alloca' 'r_6' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%indvar_flatten20 = alloca i32 1"   --->   Operation 7 'alloca' 'indvar_flatten20' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixUinStrm_i, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 8 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm_i, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 9 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceEigvecsStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 10 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorCovarianceEigvalsStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 11 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixUinStrm_i, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 8 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm_i, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 9 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceEigvecsStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 10 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorCovarianceEigvalsStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 11 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 12 [1/1] (0.42ns)   --->   "%store_ln0 = store i5 0, i5 %indvar_flatten20"   --->   Operation 12 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 13 [1/1] (0.42ns)   --->   "%store_ln204 = store i3 0, i3 %r_6" [./qr_iteration.hpp:204->./esprit.hpp:52]   --->   Operation 13 'store' 'store_ln204' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 14 [1/1] (0.42ns)   --->   "%store_ln205 = store i3 0, i3 %c" [./qr_iteration.hpp:205->./esprit.hpp:52]   --->   Operation 14 'store' 'store_ln205' <Predicate = true> <Delay = 0.42>
@@ -118,14 +118,14 @@ ST_1 : Operation 44 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 
 State 2 <SV = 1> <Delay = 4.08>
 ST_2 : Operation 33 [1/1] (0.00ns)   --->   "%specloopname_ln0 = specloopname void @_ssdm_op_SpecLoopName, void @VITIS_LOOP_204_7_VITIS_LOOP_205_8_str"   --->   Operation 33 'specloopname' 'specloopname_ln0' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 34 [1/1] (0.00ns)   --->   "%speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 16, i64 16, i64 16"   --->   Operation 34 'speclooptripcount' 'speclooptripcount_ln0' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 35 [1/1] (0.00ns)   --->   "%specpipeline_ln206 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15" [./qr_iteration.hpp:206->./esprit.hpp:52]   --->   Operation 35 'specpipeline' 'specpipeline_ln206' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 35 [1/1] (0.00ns)   --->   "%specpipeline_ln206 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14" [./qr_iteration.hpp:206->./esprit.hpp:52]   --->   Operation 35 'specpipeline' 'specpipeline_ln206' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 36 [1/1] (2.04ns)   --->   "%matrixTinStrm_i_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %matrixTinStrm_i" [./qr_iteration.hpp:207->./esprit.hpp:52]   --->   Operation 36 'read' 'matrixTinStrm_i_read' <Predicate = true> <Delay = 2.04> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
 ST_2 : Operation 37 [1/1] (2.04ns)   --->   "%matrixUinStrm_i_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %matrixUinStrm_i" [./qr_iteration.hpp:208->./esprit.hpp:52]   --->   Operation 37 'read' 'matrixUinStrm_i_read' <Predicate = true> <Delay = 2.04> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
 ST_2 : Operation 38 [1/1] (2.04ns)   --->   "%write_ln210 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixCovarianceEigvecsStrm, i64 %matrixUinStrm_i_read" [./qr_iteration.hpp:210->./esprit.hpp:52]   --->   Operation 38 'write' 'write_ln210' <Predicate = true> <Delay = 2.04> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
-ST_2 : Operation 39 [1/1] (0.00ns)   --->   "%rbegin1_i = specregionbegin i32 @_ssdm_op_SpecRegionBegin, void @empty_14" [./qr_iteration.hpp:213->./esprit.hpp:52]   --->   Operation 39 'specregionbegin' 'rbegin1_i' <Predicate = (icmp_ln212)> <Delay = 0.00>
+ST_2 : Operation 39 [1/1] (0.00ns)   --->   "%rbegin1_i = specregionbegin i32 @_ssdm_op_SpecRegionBegin, void @empty_13" [./qr_iteration.hpp:213->./esprit.hpp:52]   --->   Operation 39 'specregionbegin' 'rbegin1_i' <Predicate = (icmp_ln212)> <Delay = 0.00>
 ST_2 : Operation 40 [1/1] (1.83ns)   --->   "%write_ln213 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %vectorCovarianceEigvalsStrm, i64 %matrixTinStrm_i_read" [./qr_iteration.hpp:213->./esprit.hpp:52]   --->   Operation 40 'write' 'write_ln213' <Predicate = (icmp_ln212)> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 4> <FIFO>
-ST_2 : Operation 41 [1/1] (0.00ns)   --->   "%specoccurrence_ln214 = specoccurrence void @_ssdm_op_SpecOccurrence, i64 4, void @empty_15" [./qr_iteration.hpp:214->./esprit.hpp:52]   --->   Operation 41 'specoccurrence' 'specoccurrence_ln214' <Predicate = (icmp_ln212)> <Delay = 0.00>
-ST_2 : Operation 42 [1/1] (0.00ns)   --->   "%rend2_i = specregionend i32 @_ssdm_op_SpecRegionEnd, void @empty_14, i32 %rbegin1_i" [./qr_iteration.hpp:214->./esprit.hpp:52]   --->   Operation 42 'specregionend' 'rend2_i' <Predicate = (icmp_ln212)> <Delay = 0.00>
+ST_2 : Operation 41 [1/1] (0.00ns)   --->   "%specoccurrence_ln214 = specoccurrence void @_ssdm_op_SpecOccurrence, i64 4, void @empty_14" [./qr_iteration.hpp:214->./esprit.hpp:52]   --->   Operation 41 'specoccurrence' 'specoccurrence_ln214' <Predicate = (icmp_ln212)> <Delay = 0.00>
+ST_2 : Operation 42 [1/1] (0.00ns)   --->   "%rend2_i = specregionend i32 @_ssdm_op_SpecRegionEnd, void @empty_13, i32 %rbegin1_i" [./qr_iteration.hpp:214->./esprit.hpp:52]   --->   Operation 42 'specregionend' 'rend2_i' <Predicate = (icmp_ln212)> <Delay = 0.00>
 ST_2 : Operation 43 [1/1] (0.00ns)   --->   "%br_ln214 = br void %for.inc67.i" [./qr_iteration.hpp:214->./esprit.hpp:52]   --->   Operation 43 'br' 'br_ln214' <Predicate = (icmp_ln212)> <Delay = 0.00>
 
 
@@ -272,7 +272,7 @@ ret_ln0               (ret              ) [ 000]
 <pin id="17" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_15"/></StgValue>
+<StgValue><ssdm name="empty_14"/></StgValue>
 </bind>
 </comp>
 
@@ -416,7 +416,7 @@ ret_ln0               (ret              ) [ 000]
 <pin id="49" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_14"/></StgValue>
+<StgValue><ssdm name="empty_13"/></StgValue>
 </bind>
 </comp>
 

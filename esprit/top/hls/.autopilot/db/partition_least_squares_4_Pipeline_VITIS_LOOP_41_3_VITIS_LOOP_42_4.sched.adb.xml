@@ -382,10 +382,10 @@ for.inc43.i:15 %select_ln41_2 = select i1 %icmp_ln42, i2 %indvars_iv_next48_i_mi
 
 <Node id="39" bw="4" op_0_bw="4" op_1_bw="2" op_2_bw="2">
 <![CDATA[
-for.inc43.i:17 %tmp_34 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %select_ln41_1, i2 %select_ln41
+for.inc43.i:17 %tmp_37 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %select_ln41_1, i2 %select_ln41
 
 ]]></Node>
-<StgValue><ssdm name="tmp_34"/></StgValue>
+<StgValue><ssdm name="tmp_37"/></StgValue>
 </operation>
 
 <operation id="29" st_id="1" stage="1" lat="1">
@@ -398,7 +398,7 @@ for.inc43.i:17 %tmp_34 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2
 
 <Node id="40" bw="64" op_0_bw="4">
 <![CDATA[
-for.inc43.i:18 %zext_ln48 = zext i4 %tmp_34
+for.inc43.i:18 %zext_ln48 = zext i4 %tmp_37
 
 ]]></Node>
 <StgValue><ssdm name="zext_ln48"/></StgValue>
@@ -430,10 +430,10 @@ for.inc43.i:19 %matrixEigvecs_re_addr = getelementptr i32 %matrixEigvecs_re, i64
 
 <Node id="42" bw="4" op_0_bw="4" op_1_bw="2" op_2_bw="2">
 <![CDATA[
-for.inc43.i:20 %tmp_35 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %select_ln41_2, i2 %select_ln41
+for.inc43.i:20 %tmp_38 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %select_ln41_2, i2 %select_ln41
 
 ]]></Node>
-<StgValue><ssdm name="tmp_35"/></StgValue>
+<StgValue><ssdm name="tmp_38"/></StgValue>
 </operation>
 
 <operation id="32" st_id="1" stage="1" lat="1">
@@ -446,7 +446,7 @@ for.inc43.i:20 %tmp_35 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2
 
 <Node id="43" bw="64" op_0_bw="4">
 <![CDATA[
-for.inc43.i:21 %zext_ln49 = zext i4 %tmp_35
+for.inc43.i:21 %zext_ln49 = zext i4 %tmp_38
 
 ]]></Node>
 <StgValue><ssdm name="zext_ln49"/></StgValue>
@@ -868,7 +868,7 @@ for.inc43.i:30 %matrixB_im_addr = getelementptr i32 %matrixB_im, i64 0, i64 %zex
 
 <Node id="54" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc43.i:32 %specpipeline_ln43 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15
+for.inc43.i:32 %specpipeline_ln43 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln43"/></StgValue>

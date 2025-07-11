@@ -40,7 +40,7 @@ newFuncRoot:0 %i = alloca i32 1
 
 <Node id="4" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
+newFuncRoot:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -85,10 +85,10 @@ newFuncRoot:3 %br_ln0 = br void %for.inc28.i
 
 <Node id="8" bw="2" op_0_bw="2" op_1_bw="0">
 <![CDATA[
-for.inc28.i:0 %i_1 = load i2 %i
+for.inc28.i:0 %i_5 = load i2 %i
 
 ]]></Node>
-<StgValue><ssdm name="i_1"/></StgValue>
+<StgValue><ssdm name="i_5"/></StgValue>
 </operation>
 
 <operation id="10" st_id="1" stage="1" lat="1">
@@ -100,7 +100,7 @@ for.inc28.i:0 %i_1 = load i2 %i
 
 <Node id="9" bw="1" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-for.inc28.i:1 %icmp_ln31 = icmp_eq  i2 %i_1, i2 3
+for.inc28.i:1 %icmp_ln31 = icmp_eq  i2 %i_5, i2 3
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln31"/></StgValue>
@@ -115,7 +115,7 @@ for.inc28.i:1 %icmp_ln31 = icmp_eq  i2 %i_1, i2 3
 
 <Node id="10" bw="2" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-for.inc28.i:2 %add_ln31 = add i2 %i_1, i2 1
+for.inc28.i:2 %add_ln31 = add i2 %i_5, i2 1
 
 ]]></Node>
 <StgValue><ssdm name="add_ln31"/></StgValue>
@@ -146,7 +146,7 @@ for.inc28.i:3 %br_ln31 = br i1 %icmp_ln31, void %for.inc28.split.i, void %retrie
 
 <Node id="13" bw="64" op_0_bw="2">
 <![CDATA[
-for.inc28.split.i:0 %zext_ln31 = zext i2 %i_1
+for.inc28.split.i:0 %zext_ln31 = zext i2 %i_5
 
 ]]></Node>
 <StgValue><ssdm name="zext_ln31"/></StgValue>
@@ -228,7 +228,7 @@ retrieve_doas<3>.exit.exitStub:0 %ret_ln0 = ret
 
 <Node id="14" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc28.split.i:1 %specpipeline_ln32 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15
+for.inc28.split.i:1 %specpipeline_ln32 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln32"/></StgValue>
@@ -258,7 +258,7 @@ for.inc28.split.i:2 %speclooptripcount_ln31 = speclooptripcount void @_ssdm_op_S
 
 <Node id="16" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.inc28.split.i:3 %specloopname_ln31 = specloopname void @_ssdm_op_SpecLoopName, void @empty_1
+for.inc28.split.i:3 %specloopname_ln31 = specloopname void @_ssdm_op_SpecLoopName, void @empty_32
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln31"/></StgValue>

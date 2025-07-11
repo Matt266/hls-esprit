@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_s'" level="0">
-<item name = "Date">Fri Jul 11 15:56:00 2025
+<item name = "Date">Fri Jul 11 19:03:02 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">40.00 ns, 27.701 ns, 10.80 ns</column>
+<column name="ap_clk">10.00 ns, 7.114 ns, 2.70 ns</column>
 </table>
 </item>
 </section>
@@ -24,16 +24,16 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">154, 230, 6.160 us, 9.200 us, 155, 231, dataflow</column>
+<column name="">254, 370, 2.540 us, 3.700 us, 255, 371, dataflow</column>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0">qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_s, 154, 230, 6.160 us, 9.200 us, 154, 230, no</column>
-<column name="backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0">backSubstitute_3_x_complex_x_complex_backSubstituteTraits_s, 65, 146, 2.600 us, 5.840 us, 65, 146, no</column>
-<column name="matrixMultiply_2_U0">matrixMultiply_2, 74, 74, 2.960 us, 2.960 us, 74, 74, no</column>
+<column name="qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0">qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_s, 254, 370, 2.540 us, 3.700 us, 254, 370, no</column>
+<column name="backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0">backSubstitute_3_x_complex_x_complex_backSubstituteTraits_s, 71, 233, 0.710 us, 2.330 us, 71, 233, no</column>
+<column name="matrixMultiply_2_U0">matrixMultiply_2, 81, 81, 0.810 us, 0.810 us, 81, 81, no</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
@@ -52,21 +52,21 @@
 <column name="DSP">-, -, -, -, -</column>
 <column name="Expression">-, -, 0, 4, -</column>
 <column name="FIFO">-, -, 297, 201, -</column>
-<column name="Instance">0, 76, 15343, 12300, 0</column>
+<column name="Instance">0, 76, 25990, 13292, 0</column>
 <column name="Memory">-, -, -, -, -</column>
 <column name="Multiplexer">-, -, 0, 9, -</column>
 <column name="Register">-, -, 1, -, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
-<specialColumn name="Utilization (%)">0, 1, 1, 2, 0</specialColumn>
+<specialColumn name="Utilization (%)">0, 1, 3, 3, 0</specialColumn>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0">backSubstitute_3_x_complex_x_complex_backSubstituteTraits_s, 0, 20, 2795, 2869, 0</column>
-<column name="matrixMultiply_2_U0">matrixMultiply_2, 0, 20, 1843, 2422, 0</column>
-<column name="qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0">qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_s, 0, 36, 10705, 7009, 0</column>
+<column name="backSubstitute_3_x_complex_x_complex_backSubstituteTraits_U0">backSubstitute_3_x_complex_x_complex_backSubstituteTraits_s, 0, 20, 3601, 3013, 0</column>
+<column name="matrixMultiply_2_U0">matrixMultiply_2, 0, 20, 2553, 2630, 0</column>
+<column name="qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0">qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_s, 0, 36, 19836, 7649, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">

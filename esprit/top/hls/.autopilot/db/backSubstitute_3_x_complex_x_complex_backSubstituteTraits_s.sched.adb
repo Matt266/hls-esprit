@@ -1056,8 +1056,8 @@
 			<mDepth>-1</mDepth>
 			<mMinTripCount>-1</mMinTripCount>
 			<mMaxTripCount>-1</mMaxTripCount>
-			<mMinLatency>65</mMinLatency>
-			<mMaxLatency>146</mMaxLatency>
+			<mMinLatency>71</mMinLatency>
+			<mMaxLatency>233</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'retrieve_doas_3_s'
 ================================================================
-* Date:           Fri Jul 11 15:56:29 2025
+* Date:           Fri Jul 11 19:03:29 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -17,34 +17,34 @@
 ================================================================
 + Timing: 
     * Summary: 
-    +--------+----------+-----------+------------+
-    |  Clock |  Target  | Estimated | Uncertainty|
-    +--------+----------+-----------+------------+
-    |ap_clk  |  40.00 ns|  26.040 ns|    10.80 ns|
-    +--------+----------+-----------+------------+
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.202 ns|     2.70 ns|
+    +--------+----------+----------+------------+
 
 + Latency: 
     * Summary: 
-    +---------+---------+----------+-----------+-----+-----+---------+
-    |  Latency (cycles) |  Latency (absolute)  |  Interval | Pipeline|
-    |   min   |   max   |    min   |    max    | min | max |   Type  |
-    +---------+---------+----------+-----------+-----+-----+---------+
-    |       34|      250|  1.360 us|  10.000 us|   34|  250|       no|
-    +---------+---------+----------+-----------+-----+-----+---------+
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |       51|      293|  0.510 us|  2.930 us|   51|  293|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
 
     + Detail: 
         * Instance: 
-        +-----------------------------------------------------+------------------------------------------+---------+---------+-----------+----------+-----+-----+-----------------------------------------------+
-        |                                                     |                                          |  Latency (cycles) |  Latency (absolute)  |  Interval |                    Pipeline                   |
-        |                       Instance                      |                  Module                  |   min   |   max   |    min    |    max   | min | max |                      Type                     |
-        +-----------------------------------------------------+------------------------------------------+---------+---------+-----------+----------+-----+-----+-----------------------------------------------+
-        |grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185  |retrieve_doas_3_Pipeline_VITIS_LOOP_18_1  |        5|        5|   0.200 us|  0.200 us|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_atan2_cordic_float_s_fu_193                      |atan2_cordic_float_s                      |        2|       54|  80.000 ns|  2.160 us|    2|   54|                                             no|
-        |grp_atan2_cordic_float_s_fu_203                      |atan2_cordic_float_s                      |        2|       54|  80.000 ns|  2.160 us|    2|   54|                                             no|
-        |grp_generic_asin_float_s_fu_215                      |generic_asin_float_s                      |        2|       58|  80.000 ns|  2.320 us|    2|   58|                                             no|
-        |grp_generic_asin_float_s_fu_222                      |generic_asin_float_s                      |        2|       58|  80.000 ns|  2.320 us|    2|   58|                                             no|
-        |grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229  |retrieve_doas_3_Pipeline_VITIS_LOOP_31_3  |        5|        5|   0.200 us|  0.200 us|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        +-----------------------------------------------------+------------------------------------------+---------+---------+-----------+----------+-----+-----+-----------------------------------------------+
+        +-----------------------------------------------------+------------------------------------------+---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
+        |                                                     |                                          |  Latency (cycles) |   Latency (absolute)  |  Interval |                    Pipeline                   |
+        |                       Instance                      |                  Module                  |   min   |   max   |    min    |    max    | min | max |                      Type                     |
+        +-----------------------------------------------------+------------------------------------------+---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
+        |grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185  |retrieve_doas_3_Pipeline_VITIS_LOOP_18_1  |        5|        5|  50.000 ns|  50.000 ns|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_atan2_cordic_float_s_fu_193                      |atan2_cordic_float_s                      |        2|       65|  20.000 ns|   0.650 us|    2|   65|                                             no|
+        |grp_atan2_cordic_float_s_fu_203                      |atan2_cordic_float_s                      |        2|       65|  20.000 ns|   0.650 us|    2|   65|                                             no|
+        |grp_generic_asin_float_s_fu_215                      |generic_asin_float_s                      |        2|       60|  20.000 ns|   0.600 us|    2|   60|                                             no|
+        |grp_generic_asin_float_s_fu_222                      |generic_asin_float_s                      |        2|       60|  20.000 ns|   0.600 us|    2|   60|                                             no|
+        |grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229  |retrieve_doas_3_Pipeline_VITIS_LOOP_31_3  |        5|        5|  50.000 ns|  50.000 ns|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        +-----------------------------------------------------+------------------------------------------+---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
 
         * Loop: 
         N/A
@@ -61,12 +61,12 @@
 |DSP              |        -|     -|       -|       -|    -|
 |Expression       |        -|     -|       0|       6|    -|
 |FIFO             |        -|     -|       -|       -|    -|
-|Instance         |       16|    10|    2350|   15506|    -|
+|Instance         |       16|    10|    2826|   15710|    -|
 |Memory           |        0|     -|     192|       6|    0|
-|Multiplexer      |        -|     -|       0|     383|    -|
-|Register         |        -|     -|     440|       -|    -|
+|Multiplexer      |        -|     -|       0|     453|    -|
+|Register         |        -|     -|     617|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |       16|    10|    2982|   15901|    0|
+|Total            |       16|    10|    3635|   16175|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
@@ -78,18 +78,18 @@
     +-----------------------------------------------------+------------------------------------------+---------+----+-----+------+-----+
     |                       Instance                      |                  Module                  | BRAM_18K| DSP|  FF |  LUT | URAM|
     +-----------------------------------------------------+------------------------------------------+---------+----+-----+------+-----+
-    |grp_atan2_cordic_float_s_fu_193                      |atan2_cordic_float_s                      |        4|   2|  673|  3119|    0|
-    |grp_atan2_cordic_float_s_fu_203                      |atan2_cordic_float_s                      |        4|   2|  673|  3119|    0|
-    |fdiv_32ns_32ns_32_5_no_dsp_1_U1100                   |fdiv_32ns_32ns_32_5_no_dsp_1              |        0|   0|    0|     0|    0|
-    |fdiv_32ns_32ns_32_5_no_dsp_1_U1101                   |fdiv_32ns_32ns_32_5_no_dsp_1              |        0|   0|    0|     0|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U1098                  |fmul_32ns_32ns_32_2_max_dsp_1             |        0|   3|  128|   135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U1099                  |fmul_32ns_32ns_32_2_max_dsp_1             |        0|   3|  128|   135|    0|
-    |grp_generic_asin_float_s_fu_215                      |generic_asin_float_s                      |        4|   0|  368|  4432|    0|
-    |grp_generic_asin_float_s_fu_222                      |generic_asin_float_s                      |        4|   0|  368|  4432|    0|
+    |grp_atan2_cordic_float_s_fu_193                      |atan2_cordic_float_s                      |        4|   2|  823|  3205|    0|
+    |grp_atan2_cordic_float_s_fu_203                      |atan2_cordic_float_s                      |        4|   2|  823|  3205|    0|
+    |fdiv_32ns_32ns_32_9_no_dsp_1_U1132                   |fdiv_32ns_32ns_32_9_no_dsp_1              |        0|   0|    0|     0|    0|
+    |fdiv_32ns_32ns_32_9_no_dsp_1_U1133                   |fdiv_32ns_32ns_32_9_no_dsp_1              |        0|   0|    0|     0|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1130                  |fmul_32ns_32ns_32_3_max_dsp_1             |        0|   3|  128|   135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1131                  |fmul_32ns_32ns_32_3_max_dsp_1             |        0|   3|  128|   135|    0|
+    |grp_generic_asin_float_s_fu_215                      |generic_asin_float_s                      |        4|   0|  456|  4448|    0|
+    |grp_generic_asin_float_s_fu_222                      |generic_asin_float_s                      |        4|   0|  456|  4448|    0|
     |grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185  |retrieve_doas_3_Pipeline_VITIS_LOOP_18_1  |        0|   0|    7|    67|    0|
     |grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229  |retrieve_doas_3_Pipeline_VITIS_LOOP_31_3  |        0|   0|    5|    67|    0|
     +-----------------------------------------------------+------------------------------------------+---------+----+-----+------+-----+
-    |Total                                                |                                          |       16|  10| 2350| 15506|    0|
+    |Total                                                |                                          |       16|  10| 2826| 15710|    0|
     +-----------------------------------------------------+------------------------------------------+---------+----+-----+------+-----+
 
     * DSP: 
@@ -114,73 +114,78 @@
     |           Variable Name          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
     +----------------------------------+----------+----+---+----+------------+------------+
     |ap_block_state1                   |        or|   0|  0|   2|           1|           1|
-    |ap_block_state13_on_subcall_done  |        or|   0|  0|   2|           1|           1|
-    |ap_block_state6_on_subcall_done   |        or|   0|  0|   2|           1|           1|
+    |ap_block_state16_on_subcall_done  |        or|   0|  0|   2|           1|           1|
+    |ap_block_state27_on_subcall_done  |        or|   0|  0|   2|           1|           1|
     +----------------------------------+----------+----+---+----+------------+------------+
     |Total                             |          |   0|  0|   6|           3|           3|
     +----------------------------------+----------+----+---+----+------------+------------+
 
     * Multiplexer: 
-    +--------------------------------------+----+-----------+-----+-----------+
-    |                 Name                 | LUT| Input Size| Bits| Total Bits|
-    +--------------------------------------+----+-----------+-----+-----------+
-    |DoAs_address0                         |   9|          2|    2|          4|
-    |DoAs_address0_local                   |  14|          3|    2|          6|
-    |DoAs_ce0                              |   9|          2|    1|          2|
-    |DoAs_d0_local                         |  14|          3|   32|         96|
-    |Phasors_im_address0                   |   9|          2|    2|          4|
-    |Phasors_im_address0_local             |  14|          3|    2|          6|
-    |Phasors_im_ce0                        |   9|          2|    1|          2|
-    |Phasors_im_we0                        |   9|          2|    1|          2|
-    |Phasors_re_address0                   |   9|          2|    2|          4|
-    |Phasors_re_address0_local             |  14|          3|    2|          6|
-    |Phasors_re_ce0                        |   9|          2|    1|          2|
-    |Phasors_re_we0                        |   9|          2|    1|          2|
-    |ap_NS_fsm                             |  89|         18|    1|         18|
-    |ap_done                               |   9|          2|    1|          2|
-    |args_Delta_blk_n                      |   9|          2|    1|          2|
-    |args_c_blk_n                          |   9|          2|    1|          2|
-    |args_frequency_blk_n                  |   9|          2|    1|          2|
-    |grp_fu_236_p0                         |  20|          4|   32|        128|
-    |grp_fu_236_p1                         |  20|          4|   32|        128|
-    |grp_fu_253_p0                         |  20|          4|   32|        128|
-    |grp_fu_253_p1                         |  20|          4|   32|        128|
-    |grp_generic_asin_float_s_fu_215_in_r  |  14|          3|   32|         96|
-    |matrixPhiStrm_read                    |   9|          2|    1|          2|
-    |reg_272                               |   9|          2|   32|         64|
-    |reg_278                               |   9|          2|   32|         64|
-    |vectorDoAsStrm_write                  |   9|          2|    1|          2|
-    +--------------------------------------+----+-----------+-----+-----------+
-    |Total                                 | 383|         81|  280|        902|
-    +--------------------------------------+----+-----------+-----+-----------+
+    +--------------------------------------+-----+-----------+-----+-----------+
+    |                 Name                 | LUT | Input Size| Bits| Total Bits|
+    +--------------------------------------+-----+-----------+-----+-----------+
+    |DoAs_address0                         |    9|          2|    2|          4|
+    |DoAs_address0_local                   |   14|          3|    2|          6|
+    |DoAs_ce0                              |    9|          2|    1|          2|
+    |DoAs_d0_local                         |   14|          3|   32|         96|
+    |Phasors_im_address0                   |    9|          2|    2|          4|
+    |Phasors_im_address0_local             |   14|          3|    2|          6|
+    |Phasors_im_ce0                        |    9|          2|    1|          2|
+    |Phasors_im_we0                        |    9|          2|    1|          2|
+    |Phasors_re_address0                   |    9|          2|    2|          4|
+    |Phasors_re_address0_local             |   14|          3|    2|          6|
+    |Phasors_re_ce0                        |    9|          2|    1|          2|
+    |Phasors_re_we0                        |    9|          2|    1|          2|
+    |ap_NS_fsm                             |  159|         35|    1|         35|
+    |ap_done                               |    9|          2|    1|          2|
+    |args_Delta_blk_n                      |    9|          2|    1|          2|
+    |args_c_blk_n                          |    9|          2|    1|          2|
+    |args_frequency_blk_n                  |    9|          2|    1|          2|
+    |grp_fu_236_p0                         |   26|          5|   32|        160|
+    |grp_fu_236_p1                         |   20|          4|   32|        128|
+    |grp_fu_247_p0                         |   20|          4|   32|        128|
+    |grp_fu_247_p1                         |   14|          3|   32|         96|
+    |grp_generic_asin_float_s_fu_215_in_r  |   14|          3|   32|         96|
+    |matrixPhiStrm_read                    |    9|          2|    1|          2|
+    |reg_270                               |    9|          2|   32|         64|
+    |reg_276                               |    9|          2|   32|         64|
+    |vectorDoAsStrm_write                  |    9|          2|    1|          2|
+    +--------------------------------------+-----+-----------+-----+-----------+
+    |Total                                 |  453|         98|  280|        919|
+    +--------------------------------------+-----+-----------+-----+-----------+
 
     * Register: 
     +------------------------------------------------------------------+----+----+-----+-----------+
     |                               Name                               | FF | LUT| Bits| Const Bits|
     +------------------------------------------------------------------+----+----+-----+-----------+
-    |Delta_reg_305                                                     |  32|   0|   32|          0|
-    |Phasors_im_load_1_reg_330                                         |  32|   0|   32|          0|
-    |Phasors_re_load_1_reg_335                                         |  32|   0|   32|          0|
-    |angle_1_reg_355                                                   |  32|   0|   32|          0|
-    |angle_2_reg_360                                                   |  32|   0|   32|          0|
-    |angle_reg_350                                                     |  32|   0|   32|          0|
-    |ap_CS_fsm                                                         |  17|   0|   17|          0|
+    |Delta_reg_292                                                     |  32|   0|   32|          0|
+    |Phasors_im_load_1_reg_317                                         |  32|   0|   32|          0|
+    |Phasors_re_load_1_reg_322                                         |  32|   0|   32|          0|
+    |angle_1_reg_342                                                   |  32|   0|   32|          0|
+    |angle_2_reg_347                                                   |  32|   0|   32|          0|
+    |angle_reg_337                                                     |  32|   0|   32|          0|
+    |ap_CS_fsm                                                         |  34|   0|   34|          0|
     |ap_done_reg                                                       |   1|   0|    1|          0|
-    |c_reg_295                                                         |  32|   0|   32|          0|
+    |c_reg_282                                                         |  32|   0|   32|          0|
+    |f_reg_287                                                         |  32|   0|   32|          0|
     |grp_atan2_cordic_float_s_fu_193_ap_start_reg                      |   1|   0|    1|          0|
     |grp_atan2_cordic_float_s_fu_203_ap_start_reg                      |   1|   0|    1|          0|
     |grp_generic_asin_float_s_fu_215_ap_start_reg                      |   1|   0|    1|          0|
     |grp_generic_asin_float_s_fu_222_ap_start_reg                      |   1|   0|    1|          0|
     |grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185_ap_start_reg  |   1|   0|    1|          0|
     |grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_ap_start_reg  |   1|   0|    1|          0|
-    |reg_265                                                           |  32|   0|   32|          0|
-    |reg_272                                                           |  32|   0|   32|          0|
-    |reg_278                                                           |  32|   0|   32|          0|
-    |reg_284                                                           |  32|   0|   32|          0|
-    |x_assign_1_reg_365                                                |  32|   0|   32|          0|
-    |x_assign_2_reg_370                                                |  32|   0|   32|          0|
+    |mul15_1_i_reg_377                                                 |  32|   0|   32|          0|
+    |reg_255                                                           |  32|   0|   32|          0|
+    |reg_264                                                           |  32|   0|   32|          0|
+    |reg_270                                                           |  32|   0|   32|          0|
+    |reg_276                                                           |  32|   0|   32|          0|
+    |tmp_58_i_reg_372                                                  |  32|   0|   32|          0|
+    |tmp_i_108_reg_367                                                 |  32|   0|   32|          0|
+    |tmp_i_reg_362                                                     |  32|   0|   32|          0|
+    |x_assign_1_reg_352                                                |  32|   0|   32|          0|
+    |x_assign_2_reg_357                                                |  32|   0|   32|          0|
     +------------------------------------------------------------------+----+----+-----+-----------+
-    |Total                                                             | 440|   0|  440|          0|
+    |Total                                                             | 617|   0|  617|          0|
     +------------------------------------------------------------------+----+----+-----+-----------+
 
 
@@ -252,7 +257,7 @@ IsGatedGlobalClock: 0
 ============================================================
 + Verbose Summary: Schedule
 ============================================================
-* Number of FSM states : 17
+* Number of FSM states : 34
 * Pipeline : 0
 * Dataflow Pipeline: 0
 
@@ -273,128 +278,200 @@ IsGatedGlobalClock: 0
 14 --> 15 
 15 --> 16 
 16 --> 17 
-17 --> 
+17 --> 18 
+18 --> 19 
+19 --> 20 
+20 --> 21 
+21 --> 22 
+22 --> 23 
+23 --> 24 
+24 --> 25 
+25 --> 26 
+26 --> 27 
+27 --> 28 
+28 --> 29 
+29 --> 30 
+30 --> 31 
+31 --> 32 
+32 --> 33 
+33 --> 34 
+34 --> 
 
 * FSM state operations: 
 
-State 1 <SV = 0> <Delay = 10.3>
-ST_1 : Operation 18 [1/1] (1.95ns)   --->   "%c = read i32 @_ssdm_op_Read.ap_fifo.floatP0A, i32 %args_c"   --->   Operation 18 'read' 'c' <Predicate = true> <Delay = 1.95> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.95> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 10> <FIFO>
-ST_1 : Operation 19 [1/1] (1.95ns)   --->   "%f = read i32 @_ssdm_op_Read.ap_fifo.floatP0A, i32 %args_frequency"   --->   Operation 19 'read' 'f' <Predicate = true> <Delay = 1.95> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.95> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 10> <FIFO>
-ST_1 : Operation 20 [1/1] (1.95ns)   --->   "%Delta = read i32 @_ssdm_op_Read.ap_fifo.floatP0A, i32 %args_Delta"   --->   Operation 20 'read' 'Delta' <Predicate = true> <Delay = 1.95> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.95> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 10> <FIFO>
-ST_1 : Operation 21 [1/1] (0.67ns)   --->   "%Phasors_re = alloca i64 1" [./doa_retrieval.hpp:15->./esprit.hpp:59]   --->   Operation 21 'alloca' 'Phasors_re' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_1 : Operation 22 [1/1] (0.67ns)   --->   "%Phasors_im = alloca i64 1" [./doa_retrieval.hpp:15->./esprit.hpp:59]   --->   Operation 22 'alloca' 'Phasors_im' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_1 : Operation 23 [1/1] (0.67ns)   --->   "%DoAs = alloca i64 1" [./doa_retrieval.hpp:16->./esprit.hpp:59]   --->   Operation 23 'alloca' 'DoAs' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_1 : Operation 24 [2/2] (8.41ns)   --->   "%mul_i = fmul i32 %f, i32 6.28319" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 24 'fmul' 'mul_i' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+State 1 <SV = 0> <Delay = 1.95>
+ST_1 : Operation 35 [1/1] (1.95ns)   --->   "%c = read i32 @_ssdm_op_Read.ap_fifo.floatP0A, i32 %args_c"   --->   Operation 35 'read' 'c' <Predicate = true> <Delay = 1.95> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.95> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 10> <FIFO>
+ST_1 : Operation 36 [1/1] (1.95ns)   --->   "%f = read i32 @_ssdm_op_Read.ap_fifo.floatP0A, i32 %args_frequency"   --->   Operation 36 'read' 'f' <Predicate = true> <Delay = 1.95> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.95> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 10> <FIFO>
+ST_1 : Operation 37 [1/1] (1.95ns)   --->   "%Delta = read i32 @_ssdm_op_Read.ap_fifo.floatP0A, i32 %args_Delta"   --->   Operation 37 'read' 'Delta' <Predicate = true> <Delay = 1.95> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.95> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 10> <FIFO>
+ST_1 : Operation 38 [1/1] (0.67ns)   --->   "%Phasors_re = alloca i64 1" [./doa_retrieval.hpp:15->./esprit.hpp:59]   --->   Operation 38 'alloca' 'Phasors_re' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+ST_1 : Operation 39 [1/1] (0.67ns)   --->   "%Phasors_im = alloca i64 1" [./doa_retrieval.hpp:15->./esprit.hpp:59]   --->   Operation 39 'alloca' 'Phasors_im' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+ST_1 : Operation 40 [1/1] (0.67ns)   --->   "%DoAs = alloca i64 1" [./doa_retrieval.hpp:16->./esprit.hpp:59]   --->   Operation 40 'alloca' 'DoAs' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
 
-State 2 <SV = 1> <Delay = 26.0>
-ST_2 : Operation 25 [1/1] (0.00ns)   --->   "%empty = wait i32 @_ssdm_op_Wait"   --->   Operation 25 'wait' 'empty' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 26 [2/2] (0.00ns)   --->   "%call_ln0 = call void @retrieve_doas<3>_Pipeline_VITIS_LOOP_18_1, i64 %matrixPhiStrm, i32 %Phasors_re, i32 %Phasors_im"   --->   Operation 26 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_2 : Operation 27 [1/2] (8.41ns)   --->   "%mul_i = fmul i32 %f, i32 6.28319" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 27 'fmul' 'mul_i' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 28 [5/5] (17.6ns)   --->   "%k = fdiv i32 %mul_i, i32 %c" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 28 'fdiv' 'k' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+State 2 <SV = 1> <Delay = 7.01>
+ST_2 : Operation 41 [1/1] (0.00ns)   --->   "%empty = wait i32 @_ssdm_op_Wait"   --->   Operation 41 'wait' 'empty' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 42 [2/2] (0.00ns)   --->   "%call_ln0 = call void @retrieve_doas<3>_Pipeline_VITIS_LOOP_18_1, i64 %matrixPhiStrm, i32 %Phasors_re, i32 %Phasors_im"   --->   Operation 42 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_2 : Operation 43 [3/3] (7.01ns)   --->   "%mul_i = fmul i32 %f, i32 6.28319" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 43 'fmul' 'mul_i' <Predicate = true> <Delay = 7.01> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 2> <II = 1> <Delay = 7.01> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
 
-State 3 <SV = 2> <Delay = 17.6>
-ST_3 : Operation 29 [1/2] (1.40ns)   --->   "%call_ln0 = call void @retrieve_doas<3>_Pipeline_VITIS_LOOP_18_1, i64 %matrixPhiStrm, i32 %Phasors_re, i32 %Phasors_im"   --->   Operation 29 'call' 'call_ln0' <Predicate = true> <Delay = 1.40> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_3 : Operation 30 [4/5] (17.6ns)   --->   "%k = fdiv i32 %mul_i, i32 %c" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 30 'fdiv' 'k' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+State 3 <SV = 2> <Delay = 7.01>
+ST_3 : Operation 44 [1/2] (1.40ns)   --->   "%call_ln0 = call void @retrieve_doas<3>_Pipeline_VITIS_LOOP_18_1, i64 %matrixPhiStrm, i32 %Phasors_re, i32 %Phasors_im"   --->   Operation 44 'call' 'call_ln0' <Predicate = true> <Delay = 1.40> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_3 : Operation 45 [2/3] (7.01ns)   --->   "%mul_i = fmul i32 %f, i32 6.28319" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 45 'fmul' 'mul_i' <Predicate = true> <Delay = 7.01> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 2> <II = 1> <Delay = 7.01> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
 
-State 4 <SV = 3> <Delay = 17.6>
-ST_4 : Operation 31 [1/1] (0.00ns)   --->   "%empty_107 = wait i32 @_ssdm_op_Wait"   --->   Operation 31 'wait' 'empty_107' <Predicate = true> <Delay = 0.00>
-ST_4 : Operation 32 [3/5] (17.6ns)   --->   "%k = fdiv i32 %mul_i, i32 %c" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 32 'fdiv' 'k' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
-ST_4 : Operation 33 [1/1] (0.00ns)   --->   "%Phasors_re_addr = getelementptr i32 %Phasors_re, i64 0, i64 0" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 33 'getelementptr' 'Phasors_re_addr' <Predicate = true> <Delay = 0.00>
-ST_4 : Operation 34 [1/1] (0.00ns)   --->   "%Phasors_im_addr = getelementptr i32 %Phasors_im, i64 0, i64 0" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 34 'getelementptr' 'Phasors_im_addr' <Predicate = true> <Delay = 0.00>
-ST_4 : Operation 35 [2/2] (0.67ns)   --->   "%Phasors_im_load = load i2 %Phasors_im_addr" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 35 'load' 'Phasors_im_load' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_4 : Operation 36 [2/2] (0.67ns)   --->   "%Phasors_re_load = load i2 %Phasors_re_addr" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 36 'load' 'Phasors_re_load' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_4 : Operation 37 [1/1] (0.00ns)   --->   "%Phasors_re_addr_1 = getelementptr i32 %Phasors_re, i64 0, i64 1" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 37 'getelementptr' 'Phasors_re_addr_1' <Predicate = true> <Delay = 0.00>
-ST_4 : Operation 38 [1/1] (0.00ns)   --->   "%Phasors_im_addr_1 = getelementptr i32 %Phasors_im, i64 0, i64 1" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 38 'getelementptr' 'Phasors_im_addr_1' <Predicate = true> <Delay = 0.00>
-ST_4 : Operation 39 [2/2] (0.67ns)   --->   "%Phasors_im_load_1 = load i2 %Phasors_im_addr_1" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 39 'load' 'Phasors_im_load_1' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_4 : Operation 40 [2/2] (0.67ns)   --->   "%Phasors_re_load_1 = load i2 %Phasors_re_addr_1" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 40 'load' 'Phasors_re_load_1' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+State 4 <SV = 3> <Delay = 7.01>
+ST_4 : Operation 46 [1/1] (0.00ns)   --->   "%empty_107 = wait i32 @_ssdm_op_Wait"   --->   Operation 46 'wait' 'empty_107' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 47 [1/3] (7.01ns)   --->   "%mul_i = fmul i32 %f, i32 6.28319" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 47 'fmul' 'mul_i' <Predicate = true> <Delay = 7.01> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 2> <II = 1> <Delay = 7.01> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
 
-State 5 <SV = 4> <Delay = 17.6>
-ST_5 : Operation 41 [2/5] (17.6ns)   --->   "%k = fdiv i32 %mul_i, i32 %c" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 41 'fdiv' 'k' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
-ST_5 : Operation 42 [1/2] (0.67ns)   --->   "%Phasors_im_load = load i2 %Phasors_im_addr" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 42 'load' 'Phasors_im_load' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_5 : Operation 43 [1/2] (0.67ns)   --->   "%Phasors_re_load = load i2 %Phasors_re_addr" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 43 'load' 'Phasors_re_load' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_5 : Operation 44 [2/2] (11.8ns)   --->   "%angle = call i32 @atan2_cordic<float>, i32 %Phasors_im_load, i32 %Phasors_re_load, i126 %cordic_ctab_table_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:11->./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 44 'call' 'angle' <Predicate = true> <Delay = 11.8> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_5 : Operation 45 [1/2] (0.67ns)   --->   "%Phasors_im_load_1 = load i2 %Phasors_im_addr_1" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 45 'load' 'Phasors_im_load_1' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_5 : Operation 46 [1/2] (0.67ns)   --->   "%Phasors_re_load_1 = load i2 %Phasors_re_addr_1" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 46 'load' 'Phasors_re_load_1' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_5 : Operation 47 [2/2] (11.8ns)   --->   "%angle_1 = call i32 @atan2_cordic<float>, i32 %Phasors_im_load_1, i32 %Phasors_re_load_1, i126 %cordic_ctab_table_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:11->./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 47 'call' 'angle_1' <Predicate = true> <Delay = 11.8> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_5 : Operation 48 [1/1] (0.00ns)   --->   "%Phasors_re_addr_2 = getelementptr i32 %Phasors_re, i64 0, i64 2" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 48 'getelementptr' 'Phasors_re_addr_2' <Predicate = true> <Delay = 0.00>
-ST_5 : Operation 49 [1/1] (0.00ns)   --->   "%Phasors_im_addr_2 = getelementptr i32 %Phasors_im, i64 0, i64 2" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 49 'getelementptr' 'Phasors_im_addr_2' <Predicate = true> <Delay = 0.00>
-ST_5 : Operation 50 [2/2] (0.67ns)   --->   "%Phasors_im_load_2 = load i2 %Phasors_im_addr_2" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 50 'load' 'Phasors_im_load_2' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_5 : Operation 51 [2/2] (0.67ns)   --->   "%Phasors_re_load_2 = load i2 %Phasors_re_addr_2" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 51 'load' 'Phasors_re_load_2' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+State 5 <SV = 4> <Delay = 7.05>
+ST_5 : Operation 48 [9/9] (7.05ns)   --->   "%k = fdiv i32 %mul_i, i32 %c" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 48 'fdiv' 'k' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 
-State 6 <SV = 5> <Delay = 26.0>
-ST_6 : Operation 52 [1/5] (17.6ns)   --->   "%k = fdiv i32 %mul_i, i32 %c" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 52 'fdiv' 'k' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
-ST_6 : Operation 53 [2/2] (8.41ns)   --->   "%mul1_i = fmul i32 %k, i32 %Delta" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 53 'fmul' 'mul1_i' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
-ST_6 : Operation 54 [1/2] (13.6ns)   --->   "%angle = call i32 @atan2_cordic<float>, i32 %Phasors_im_load, i32 %Phasors_re_load, i126 %cordic_ctab_table_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:11->./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 54 'call' 'angle' <Predicate = true> <Delay = 13.6> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_6 : Operation 55 [1/2] (13.6ns)   --->   "%angle_1 = call i32 @atan2_cordic<float>, i32 %Phasors_im_load_1, i32 %Phasors_re_load_1, i126 %cordic_ctab_table_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:11->./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 55 'call' 'angle_1' <Predicate = true> <Delay = 13.6> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_6 : Operation 56 [1/2] (0.67ns)   --->   "%Phasors_im_load_2 = load i2 %Phasors_im_addr_2" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 56 'load' 'Phasors_im_load_2' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_6 : Operation 57 [1/2] (0.67ns)   --->   "%Phasors_re_load_2 = load i2 %Phasors_re_addr_2" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 57 'load' 'Phasors_re_load_2' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_6 : Operation 58 [2/2] (11.8ns)   --->   "%angle_2 = call i32 @atan2_cordic<float>, i32 %Phasors_im_load_2, i32 %Phasors_re_load_2, i126 %cordic_ctab_table_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:11->./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 58 'call' 'angle_2' <Predicate = true> <Delay = 11.8> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+State 6 <SV = 5> <Delay = 7.05>
+ST_6 : Operation 49 [8/9] (7.05ns)   --->   "%k = fdiv i32 %mul_i, i32 %c" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 49 'fdiv' 'k' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 
-State 7 <SV = 6> <Delay = 26.0>
-ST_7 : Operation 59 [1/2] (8.41ns)   --->   "%mul1_i = fmul i32 %k, i32 %Delta" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 59 'fmul' 'mul1_i' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
-ST_7 : Operation 60 [5/5] (17.6ns)   --->   "%x_assign_s = fdiv i32 %angle, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 60 'fdiv' 'x_assign_s' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
-ST_7 : Operation 61 [5/5] (17.6ns)   --->   "%x_assign_1 = fdiv i32 %angle_1, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 61 'fdiv' 'x_assign_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
-ST_7 : Operation 62 [1/2] (13.6ns)   --->   "%angle_2 = call i32 @atan2_cordic<float>, i32 %Phasors_im_load_2, i32 %Phasors_re_load_2, i126 %cordic_ctab_table_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:11->./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 62 'call' 'angle_2' <Predicate = true> <Delay = 13.6> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+State 7 <SV = 6> <Delay = 7.05>
+ST_7 : Operation 50 [7/9] (7.05ns)   --->   "%k = fdiv i32 %mul_i, i32 %c" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 50 'fdiv' 'k' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 
-State 8 <SV = 7> <Delay = 17.6>
-ST_8 : Operation 63 [4/5] (17.6ns)   --->   "%x_assign_s = fdiv i32 %angle, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 63 'fdiv' 'x_assign_s' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
-ST_8 : Operation 64 [4/5] (17.6ns)   --->   "%x_assign_1 = fdiv i32 %angle_1, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 64 'fdiv' 'x_assign_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
-ST_8 : Operation 65 [5/5] (17.6ns)   --->   "%x_assign_2 = fdiv i32 %angle_2, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 65 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+State 8 <SV = 7> <Delay = 7.05>
+ST_8 : Operation 51 [6/9] (7.05ns)   --->   "%k = fdiv i32 %mul_i, i32 %c" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 51 'fdiv' 'k' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 
-State 9 <SV = 8> <Delay = 17.6>
-ST_9 : Operation 66 [3/5] (17.6ns)   --->   "%x_assign_s = fdiv i32 %angle, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 66 'fdiv' 'x_assign_s' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
-ST_9 : Operation 67 [3/5] (17.6ns)   --->   "%x_assign_1 = fdiv i32 %angle_1, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 67 'fdiv' 'x_assign_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
-ST_9 : Operation 68 [4/5] (17.6ns)   --->   "%x_assign_2 = fdiv i32 %angle_2, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 68 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+State 9 <SV = 8> <Delay = 7.05>
+ST_9 : Operation 52 [5/9] (7.05ns)   --->   "%k = fdiv i32 %mul_i, i32 %c" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 52 'fdiv' 'k' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 
-State 10 <SV = 9> <Delay = 17.6>
-ST_10 : Operation 69 [2/5] (17.6ns)   --->   "%x_assign_s = fdiv i32 %angle, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 69 'fdiv' 'x_assign_s' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
-ST_10 : Operation 70 [2/5] (17.6ns)   --->   "%x_assign_1 = fdiv i32 %angle_1, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 70 'fdiv' 'x_assign_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
-ST_10 : Operation 71 [3/5] (17.6ns)   --->   "%x_assign_2 = fdiv i32 %angle_2, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 71 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+State 10 <SV = 9> <Delay = 7.05>
+ST_10 : Operation 53 [4/9] (7.05ns)   --->   "%k = fdiv i32 %mul_i, i32 %c" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 53 'fdiv' 'k' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 
-State 11 <SV = 10> <Delay = 17.6>
-ST_11 : Operation 72 [1/5] (17.6ns)   --->   "%x_assign_s = fdiv i32 %angle, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 72 'fdiv' 'x_assign_s' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
-ST_11 : Operation 73 [1/5] (17.6ns)   --->   "%x_assign_1 = fdiv i32 %angle_1, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 73 'fdiv' 'x_assign_1' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
-ST_11 : Operation 74 [2/5] (17.6ns)   --->   "%x_assign_2 = fdiv i32 %angle_2, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 74 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+State 11 <SV = 10> <Delay = 7.05>
+ST_11 : Operation 54 [3/9] (7.05ns)   --->   "%k = fdiv i32 %mul_i, i32 %c" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 54 'fdiv' 'k' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 
-State 12 <SV = 11> <Delay = 17.6>
-ST_12 : Operation 75 [2/2] (14.8ns)   --->   "%tmp_i = call i32 @generic_asin<float>, i32 %x_assign_s, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 75 'call' 'tmp_i' <Predicate = true> <Delay = 14.8> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_12 : Operation 76 [2/2] (14.8ns)   --->   "%tmp_i_108 = call i32 @generic_asin<float>, i32 %x_assign_1, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 76 'call' 'tmp_i_108' <Predicate = true> <Delay = 14.8> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_12 : Operation 77 [1/5] (17.6ns)   --->   "%x_assign_2 = fdiv i32 %angle_2, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 77 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+State 12 <SV = 11> <Delay = 7.05>
+ST_12 : Operation 55 [2/9] (7.05ns)   --->   "%k = fdiv i32 %mul_i, i32 %c" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 55 'fdiv' 'k' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 
-State 13 <SV = 12> <Delay = 18.0>
-ST_13 : Operation 78 [1/2] (9.66ns)   --->   "%tmp_i = call i32 @generic_asin<float>, i32 %x_assign_s, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 78 'call' 'tmp_i' <Predicate = true> <Delay = 9.66> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_13 : Operation 79 [2/2] (8.41ns)   --->   "%mul2_i = fmul i32 %tmp_i, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 79 'fmul' 'mul2_i' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
-ST_13 : Operation 80 [1/2] (9.66ns)   --->   "%tmp_i_108 = call i32 @generic_asin<float>, i32 %x_assign_1, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 80 'call' 'tmp_i_108' <Predicate = true> <Delay = 9.66> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_13 : Operation 81 [2/2] (8.41ns)   --->   "%mul15_1_i = fmul i32 %tmp_i_108, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 81 'fmul' 'mul15_1_i' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
-ST_13 : Operation 82 [2/2] (14.8ns)   --->   "%tmp_51_i = call i32 @generic_asin<float>, i32 %x_assign_2, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 82 'call' 'tmp_51_i' <Predicate = true> <Delay = 14.8> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+State 13 <SV = 12> <Delay = 7.05>
+ST_13 : Operation 56 [1/9] (7.05ns)   --->   "%k = fdiv i32 %mul_i, i32 %c" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 56 'fdiv' 'k' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 
-State 14 <SV = 13> <Delay = 18.0>
-ST_14 : Operation 83 [1/2] (8.41ns)   --->   "%mul2_i = fmul i32 %tmp_i, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 83 'fmul' 'mul2_i' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
-ST_14 : Operation 84 [1/1] (0.00ns)   --->   "%DoAs_addr = getelementptr i32 %DoAs, i64 0, i64 0" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 84 'getelementptr' 'DoAs_addr' <Predicate = true> <Delay = 0.00>
-ST_14 : Operation 85 [1/1] (0.67ns)   --->   "%store_ln28 = store i32 %mul2_i, i2 %DoAs_addr" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 85 'store' 'store_ln28' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_14 : Operation 86 [1/2] (8.41ns)   --->   "%mul15_1_i = fmul i32 %tmp_i_108, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 86 'fmul' 'mul15_1_i' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
-ST_14 : Operation 87 [1/1] (0.00ns)   --->   "%DoAs_addr_1 = getelementptr i32 %DoAs, i64 0, i64 1" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 87 'getelementptr' 'DoAs_addr_1' <Predicate = true> <Delay = 0.00>
-ST_14 : Operation 88 [1/1] (0.67ns)   --->   "%store_ln28 = store i32 %mul15_1_i, i2 %DoAs_addr_1" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 88 'store' 'store_ln28' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_14 : Operation 89 [1/2] (9.66ns)   --->   "%tmp_51_i = call i32 @generic_asin<float>, i32 %x_assign_2, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 89 'call' 'tmp_51_i' <Predicate = true> <Delay = 9.66> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_14 : Operation 90 [2/2] (8.41ns)   --->   "%mul15_2_i = fmul i32 %tmp_51_i, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 90 'fmul' 'mul15_2_i' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+State 14 <SV = 13> <Delay = 7.01>
+ST_14 : Operation 57 [3/3] (7.01ns)   --->   "%mul1_i = fmul i32 %k, i32 %Delta" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 57 'fmul' 'mul1_i' <Predicate = true> <Delay = 7.01> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 2> <II = 1> <Delay = 7.01> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_14 : Operation 58 [1/1] (0.00ns)   --->   "%Phasors_re_addr = getelementptr i32 %Phasors_re, i64 0, i64 0" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 58 'getelementptr' 'Phasors_re_addr' <Predicate = true> <Delay = 0.00>
+ST_14 : Operation 59 [1/1] (0.00ns)   --->   "%Phasors_im_addr = getelementptr i32 %Phasors_im, i64 0, i64 0" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 59 'getelementptr' 'Phasors_im_addr' <Predicate = true> <Delay = 0.00>
+ST_14 : Operation 60 [2/2] (0.67ns)   --->   "%Phasors_im_load = load i2 %Phasors_im_addr" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 60 'load' 'Phasors_im_load' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+ST_14 : Operation 61 [2/2] (0.67ns)   --->   "%Phasors_re_load = load i2 %Phasors_re_addr" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 61 'load' 'Phasors_re_load' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+ST_14 : Operation 62 [1/1] (0.00ns)   --->   "%Phasors_re_addr_1 = getelementptr i32 %Phasors_re, i64 0, i64 1" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 62 'getelementptr' 'Phasors_re_addr_1' <Predicate = true> <Delay = 0.00>
+ST_14 : Operation 63 [1/1] (0.00ns)   --->   "%Phasors_im_addr_1 = getelementptr i32 %Phasors_im, i64 0, i64 1" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 63 'getelementptr' 'Phasors_im_addr_1' <Predicate = true> <Delay = 0.00>
+ST_14 : Operation 64 [2/2] (0.67ns)   --->   "%Phasors_im_load_1 = load i2 %Phasors_im_addr_1" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 64 'load' 'Phasors_im_load_1' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+ST_14 : Operation 65 [2/2] (0.67ns)   --->   "%Phasors_re_load_1 = load i2 %Phasors_re_addr_1" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 65 'load' 'Phasors_re_load_1' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
 
-State 15 <SV = 14> <Delay = 9.09>
-ST_15 : Operation 91 [1/2] (8.41ns)   --->   "%mul15_2_i = fmul i32 %tmp_51_i, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 91 'fmul' 'mul15_2_i' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
-ST_15 : Operation 92 [1/1] (0.00ns)   --->   "%DoAs_addr_2 = getelementptr i32 %DoAs, i64 0, i64 2" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 92 'getelementptr' 'DoAs_addr_2' <Predicate = true> <Delay = 0.00>
-ST_15 : Operation 93 [1/1] (0.67ns)   --->   "%store_ln28 = store i32 %mul15_2_i, i2 %DoAs_addr_2" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 93 'store' 'store_ln28' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+State 15 <SV = 14> <Delay = 7.01>
+ST_15 : Operation 66 [2/3] (7.01ns)   --->   "%mul1_i = fmul i32 %k, i32 %Delta" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 66 'fmul' 'mul1_i' <Predicate = true> <Delay = 7.01> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 2> <II = 1> <Delay = 7.01> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_15 : Operation 67 [1/2] (0.67ns)   --->   "%Phasors_im_load = load i2 %Phasors_im_addr" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 67 'load' 'Phasors_im_load' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+ST_15 : Operation 68 [1/2] (0.67ns)   --->   "%Phasors_re_load = load i2 %Phasors_re_addr" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 68 'load' 'Phasors_re_load' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+ST_15 : Operation 69 [2/2] (2.78ns)   --->   "%angle = call i32 @atan2_cordic<float>, i32 %Phasors_im_load, i32 %Phasors_re_load, i126 %cordic_ctab_table_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:11->./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 69 'call' 'angle' <Predicate = true> <Delay = 2.78> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_15 : Operation 70 [1/2] (0.67ns)   --->   "%Phasors_im_load_1 = load i2 %Phasors_im_addr_1" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 70 'load' 'Phasors_im_load_1' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+ST_15 : Operation 71 [1/2] (0.67ns)   --->   "%Phasors_re_load_1 = load i2 %Phasors_re_addr_1" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 71 'load' 'Phasors_re_load_1' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+ST_15 : Operation 72 [2/2] (2.78ns)   --->   "%angle_1 = call i32 @atan2_cordic<float>, i32 %Phasors_im_load_1, i32 %Phasors_re_load_1, i126 %cordic_ctab_table_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:11->./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 72 'call' 'angle_1' <Predicate = true> <Delay = 2.78> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_15 : Operation 73 [1/1] (0.00ns)   --->   "%Phasors_re_addr_2 = getelementptr i32 %Phasors_re, i64 0, i64 2" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 73 'getelementptr' 'Phasors_re_addr_2' <Predicate = true> <Delay = 0.00>
+ST_15 : Operation 74 [1/1] (0.00ns)   --->   "%Phasors_im_addr_2 = getelementptr i32 %Phasors_im, i64 0, i64 2" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 74 'getelementptr' 'Phasors_im_addr_2' <Predicate = true> <Delay = 0.00>
+ST_15 : Operation 75 [2/2] (0.67ns)   --->   "%Phasors_im_load_2 = load i2 %Phasors_im_addr_2" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 75 'load' 'Phasors_im_load_2' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+ST_15 : Operation 76 [2/2] (0.67ns)   --->   "%Phasors_re_load_2 = load i2 %Phasors_re_addr_2" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 76 'load' 'Phasors_re_load_2' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
 
-State 16 <SV = 15> <Delay = 0.00>
-ST_16 : Operation 94 [1/1] (0.00ns)   --->   "%empty_109 = wait i32 @_ssdm_op_Wait"   --->   Operation 94 'wait' 'empty_109' <Predicate = true> <Delay = 0.00>
-ST_16 : Operation 95 [2/2] (0.00ns)   --->   "%call_ln0 = call void @retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3, i32 %DoAs, i32 %vectorDoAsStrm"   --->   Operation 95 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+State 16 <SV = 15> <Delay = 7.01>
+ST_16 : Operation 77 [1/3] (7.01ns)   --->   "%mul1_i = fmul i32 %k, i32 %Delta" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 77 'fmul' 'mul1_i' <Predicate = true> <Delay = 7.01> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 2> <II = 1> <Delay = 7.01> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_16 : Operation 78 [1/2] (1.02ns)   --->   "%angle = call i32 @atan2_cordic<float>, i32 %Phasors_im_load, i32 %Phasors_re_load, i126 %cordic_ctab_table_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:11->./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 78 'call' 'angle' <Predicate = true> <Delay = 1.02> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_16 : Operation 79 [1/2] (1.02ns)   --->   "%angle_1 = call i32 @atan2_cordic<float>, i32 %Phasors_im_load_1, i32 %Phasors_re_load_1, i126 %cordic_ctab_table_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:11->./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 79 'call' 'angle_1' <Predicate = true> <Delay = 1.02> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_16 : Operation 80 [1/2] (0.67ns)   --->   "%Phasors_im_load_2 = load i2 %Phasors_im_addr_2" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 80 'load' 'Phasors_im_load_2' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+ST_16 : Operation 81 [1/2] (0.67ns)   --->   "%Phasors_re_load_2 = load i2 %Phasors_re_addr_2" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 81 'load' 'Phasors_re_load_2' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+ST_16 : Operation 82 [2/2] (2.78ns)   --->   "%angle_2 = call i32 @atan2_cordic<float>, i32 %Phasors_im_load_2, i32 %Phasors_re_load_2, i126 %cordic_ctab_table_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:11->./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 82 'call' 'angle_2' <Predicate = true> <Delay = 2.78> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
-State 17 <SV = 16> <Delay = 1.40>
-ST_17 : Operation 96 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_c, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 96 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 97 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_frequency, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 97 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 98 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_Delta, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 98 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 99 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPhiStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 99 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 100 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 100 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 101 [1/2] (1.40ns)   --->   "%call_ln0 = call void @retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3, i32 %DoAs, i32 %vectorDoAsStrm"   --->   Operation 101 'call' 'call_ln0' <Predicate = true> <Delay = 1.40> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_17 : Operation 102 [1/1] (0.00ns)   --->   "%ret_ln59 = ret" [./esprit.hpp:59]   --->   Operation 102 'ret' 'ret_ln59' <Predicate = true> <Delay = 0.00>
+State 17 <SV = 16> <Delay = 7.05>
+ST_17 : Operation 83 [9/9] (7.05ns)   --->   "%x_assign_s = fdiv i32 %angle, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 83 'fdiv' 'x_assign_s' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_17 : Operation 84 [9/9] (7.05ns)   --->   "%x_assign_1 = fdiv i32 %angle_1, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 84 'fdiv' 'x_assign_1' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_17 : Operation 85 [1/2] (1.02ns)   --->   "%angle_2 = call i32 @atan2_cordic<float>, i32 %Phasors_im_load_2, i32 %Phasors_re_load_2, i126 %cordic_ctab_table_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\atan2float.cpp:11->./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 85 'call' 'angle_2' <Predicate = true> <Delay = 1.02> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 18 <SV = 17> <Delay = 7.05>
+ST_18 : Operation 86 [8/9] (7.05ns)   --->   "%x_assign_s = fdiv i32 %angle, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 86 'fdiv' 'x_assign_s' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_18 : Operation 87 [8/9] (7.05ns)   --->   "%x_assign_1 = fdiv i32 %angle_1, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 87 'fdiv' 'x_assign_1' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_18 : Operation 88 [9/9] (7.05ns)   --->   "%x_assign_2 = fdiv i32 %angle_2, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 88 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+
+State 19 <SV = 18> <Delay = 7.05>
+ST_19 : Operation 89 [7/9] (7.05ns)   --->   "%x_assign_s = fdiv i32 %angle, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 89 'fdiv' 'x_assign_s' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_19 : Operation 90 [7/9] (7.05ns)   --->   "%x_assign_1 = fdiv i32 %angle_1, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 90 'fdiv' 'x_assign_1' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_19 : Operation 91 [8/9] (7.05ns)   --->   "%x_assign_2 = fdiv i32 %angle_2, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 91 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+
+State 20 <SV = 19> <Delay = 7.05>
+ST_20 : Operation 92 [6/9] (7.05ns)   --->   "%x_assign_s = fdiv i32 %angle, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 92 'fdiv' 'x_assign_s' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_20 : Operation 93 [6/9] (7.05ns)   --->   "%x_assign_1 = fdiv i32 %angle_1, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 93 'fdiv' 'x_assign_1' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_20 : Operation 94 [7/9] (7.05ns)   --->   "%x_assign_2 = fdiv i32 %angle_2, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 94 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+
+State 21 <SV = 20> <Delay = 7.05>
+ST_21 : Operation 95 [5/9] (7.05ns)   --->   "%x_assign_s = fdiv i32 %angle, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 95 'fdiv' 'x_assign_s' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_21 : Operation 96 [5/9] (7.05ns)   --->   "%x_assign_1 = fdiv i32 %angle_1, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 96 'fdiv' 'x_assign_1' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_21 : Operation 97 [6/9] (7.05ns)   --->   "%x_assign_2 = fdiv i32 %angle_2, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 97 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+
+State 22 <SV = 21> <Delay = 7.05>
+ST_22 : Operation 98 [4/9] (7.05ns)   --->   "%x_assign_s = fdiv i32 %angle, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 98 'fdiv' 'x_assign_s' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_22 : Operation 99 [4/9] (7.05ns)   --->   "%x_assign_1 = fdiv i32 %angle_1, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 99 'fdiv' 'x_assign_1' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_22 : Operation 100 [5/9] (7.05ns)   --->   "%x_assign_2 = fdiv i32 %angle_2, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 100 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+
+State 23 <SV = 22> <Delay = 7.05>
+ST_23 : Operation 101 [3/9] (7.05ns)   --->   "%x_assign_s = fdiv i32 %angle, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 101 'fdiv' 'x_assign_s' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_23 : Operation 102 [3/9] (7.05ns)   --->   "%x_assign_1 = fdiv i32 %angle_1, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 102 'fdiv' 'x_assign_1' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_23 : Operation 103 [4/9] (7.05ns)   --->   "%x_assign_2 = fdiv i32 %angle_2, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 103 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+
+State 24 <SV = 23> <Delay = 7.05>
+ST_24 : Operation 104 [2/9] (7.05ns)   --->   "%x_assign_s = fdiv i32 %angle, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 104 'fdiv' 'x_assign_s' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_24 : Operation 105 [2/9] (7.05ns)   --->   "%x_assign_1 = fdiv i32 %angle_1, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 105 'fdiv' 'x_assign_1' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_24 : Operation 106 [3/9] (7.05ns)   --->   "%x_assign_2 = fdiv i32 %angle_2, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 106 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+
+State 25 <SV = 24> <Delay = 7.05>
+ST_25 : Operation 107 [1/9] (7.05ns)   --->   "%x_assign_s = fdiv i32 %angle, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 107 'fdiv' 'x_assign_s' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_25 : Operation 108 [1/9] (7.05ns)   --->   "%x_assign_1 = fdiv i32 %angle_1, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 108 'fdiv' 'x_assign_1' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+ST_25 : Operation 109 [2/9] (7.05ns)   --->   "%x_assign_2 = fdiv i32 %angle_2, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 109 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+
+State 26 <SV = 25> <Delay = 7.05>
+ST_26 : Operation 110 [2/2] (2.75ns)   --->   "%tmp_i = call i32 @generic_asin<float>, i32 %x_assign_s, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 110 'call' 'tmp_i' <Predicate = true> <Delay = 2.75> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_26 : Operation 111 [2/2] (2.75ns)   --->   "%tmp_i_108 = call i32 @generic_asin<float>, i32 %x_assign_1, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 111 'call' 'tmp_i_108' <Predicate = true> <Delay = 2.75> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_26 : Operation 112 [1/9] (7.05ns)   --->   "%x_assign_2 = fdiv i32 %angle_2, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 112 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 7.05> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 8> <II = 1> <Delay = 7.05> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
+
+State 27 <SV = 26> <Delay = 2.75>
+ST_27 : Operation 113 [1/2] (2.46ns)   --->   "%tmp_i = call i32 @generic_asin<float>, i32 %x_assign_s, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 113 'call' 'tmp_i' <Predicate = true> <Delay = 2.46> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_27 : Operation 114 [1/2] (2.46ns)   --->   "%tmp_i_108 = call i32 @generic_asin<float>, i32 %x_assign_1, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 114 'call' 'tmp_i_108' <Predicate = true> <Delay = 2.46> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_27 : Operation 115 [2/2] (2.75ns)   --->   "%tmp_58_i = call i32 @generic_asin<float>, i32 %x_assign_2, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 115 'call' 'tmp_58_i' <Predicate = true> <Delay = 2.75> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 28 <SV = 27> <Delay = 7.01>
+ST_28 : Operation 116 [3/3] (7.01ns)   --->   "%mul2_i = fmul i32 %tmp_i, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 116 'fmul' 'mul2_i' <Predicate = true> <Delay = 7.01> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 2> <II = 1> <Delay = 7.01> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_28 : Operation 117 [3/3] (7.01ns)   --->   "%mul15_1_i = fmul i32 %tmp_i_108, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 117 'fmul' 'mul15_1_i' <Predicate = true> <Delay = 7.01> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 2> <II = 1> <Delay = 7.01> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_28 : Operation 118 [1/2] (2.46ns)   --->   "%tmp_58_i = call i32 @generic_asin<float>, i32 %x_assign_2, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 118 'call' 'tmp_58_i' <Predicate = true> <Delay = 2.46> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 29 <SV = 28> <Delay = 7.01>
+ST_29 : Operation 119 [2/3] (7.01ns)   --->   "%mul2_i = fmul i32 %tmp_i, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 119 'fmul' 'mul2_i' <Predicate = true> <Delay = 7.01> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 2> <II = 1> <Delay = 7.01> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_29 : Operation 120 [2/3] (7.01ns)   --->   "%mul15_1_i = fmul i32 %tmp_i_108, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 120 'fmul' 'mul15_1_i' <Predicate = true> <Delay = 7.01> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 2> <II = 1> <Delay = 7.01> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_29 : Operation 121 [3/3] (7.01ns)   --->   "%mul15_2_i = fmul i32 %tmp_58_i, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 121 'fmul' 'mul15_2_i' <Predicate = true> <Delay = 7.01> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 2> <II = 1> <Delay = 7.01> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+
+State 30 <SV = 29> <Delay = 7.01>
+ST_30 : Operation 122 [1/3] (7.01ns)   --->   "%mul2_i = fmul i32 %tmp_i, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 122 'fmul' 'mul2_i' <Predicate = true> <Delay = 7.01> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 2> <II = 1> <Delay = 7.01> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_30 : Operation 123 [1/3] (7.01ns)   --->   "%mul15_1_i = fmul i32 %tmp_i_108, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 123 'fmul' 'mul15_1_i' <Predicate = true> <Delay = 7.01> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 2> <II = 1> <Delay = 7.01> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_30 : Operation 124 [2/3] (7.01ns)   --->   "%mul15_2_i = fmul i32 %tmp_58_i, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 124 'fmul' 'mul15_2_i' <Predicate = true> <Delay = 7.01> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 2> <II = 1> <Delay = 7.01> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+
+State 31 <SV = 30> <Delay = 7.01>
+ST_31 : Operation 125 [1/1] (0.00ns)   --->   "%DoAs_addr = getelementptr i32 %DoAs, i64 0, i64 0" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 125 'getelementptr' 'DoAs_addr' <Predicate = true> <Delay = 0.00>
+ST_31 : Operation 126 [1/1] (0.67ns)   --->   "%store_ln28 = store i32 %mul2_i, i2 %DoAs_addr" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 126 'store' 'store_ln28' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+ST_31 : Operation 127 [1/1] (0.00ns)   --->   "%DoAs_addr_1 = getelementptr i32 %DoAs, i64 0, i64 1" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 127 'getelementptr' 'DoAs_addr_1' <Predicate = true> <Delay = 0.00>
+ST_31 : Operation 128 [1/1] (0.67ns)   --->   "%store_ln28 = store i32 %mul15_1_i, i2 %DoAs_addr_1" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 128 'store' 'store_ln28' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+ST_31 : Operation 129 [1/3] (7.01ns)   --->   "%mul15_2_i = fmul i32 %tmp_58_i, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 129 'fmul' 'mul15_2_i' <Predicate = true> <Delay = 7.01> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 2> <II = 1> <Delay = 7.01> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+
+State 32 <SV = 31> <Delay = 0.67>
+ST_32 : Operation 130 [1/1] (0.00ns)   --->   "%DoAs_addr_2 = getelementptr i32 %DoAs, i64 0, i64 2" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 130 'getelementptr' 'DoAs_addr_2' <Predicate = true> <Delay = 0.00>
+ST_32 : Operation 131 [1/1] (0.67ns)   --->   "%store_ln28 = store i32 %mul15_2_i, i2 %DoAs_addr_2" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 131 'store' 'store_ln28' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+
+State 33 <SV = 32> <Delay = 0.00>
+ST_33 : Operation 132 [1/1] (0.00ns)   --->   "%empty_109 = wait i32 @_ssdm_op_Wait"   --->   Operation 132 'wait' 'empty_109' <Predicate = true> <Delay = 0.00>
+ST_33 : Operation 133 [2/2] (0.00ns)   --->   "%call_ln0 = call void @retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3, i32 %DoAs, i32 %vectorDoAsStrm"   --->   Operation 133 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 34 <SV = 33> <Delay = 1.40>
+ST_34 : Operation 134 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_c, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 134 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_34 : Operation 135 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_frequency, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 135 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_34 : Operation 136 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_Delta, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 136 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_34 : Operation 137 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPhiStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 137 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_34 : Operation 138 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 138 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_34 : Operation 139 [1/2] (1.40ns)   --->   "%call_ln0 = call void @retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3, i32 %DoAs, i32 %vectorDoAsStrm"   --->   Operation 139 'call' 'call_ln0' <Predicate = true> <Delay = 1.40> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_34 : Operation 140 [1/1] (0.00ns)   --->   "%ret_ln59 = ret" [./esprit.hpp:59]   --->   Operation 140 'ret' 'ret_ln59' <Predicate = true> <Delay = 0.00>
 
 
 ============================================================
@@ -421,56 +498,56 @@ Port [ cordic_apfixed_circ_table_arctan_128]:  wired=0; compound=1; hidden=1; no
 
 <LifeTime>
 <method=bitvector/>
-c                 (read         ) [ 001111100000000000]
-f                 (read         ) [ 001000000000000000]
-Delta             (read         ) [ 001111110000000000]
-Phasors_re        (alloca       ) [ 001111000000000000]
-Phasors_im        (alloca       ) [ 001111000000000000]
-DoAs              (alloca       ) [ 001111111111111111]
-empty             (wait         ) [ 000000000000000000]
-mul_i             (fmul         ) [ 000111100000000000]
-call_ln0          (call         ) [ 000000000000000000]
-empty_107         (wait         ) [ 000000000000000000]
-Phasors_re_addr   (getelementptr) [ 000001000000000000]
-Phasors_im_addr   (getelementptr) [ 000001000000000000]
-Phasors_re_addr_1 (getelementptr) [ 000001000000000000]
-Phasors_im_addr_1 (getelementptr) [ 000001000000000000]
-Phasors_im_load   (load         ) [ 000000100000000000]
-Phasors_re_load   (load         ) [ 000000100000000000]
-Phasors_im_load_1 (load         ) [ 000000100000000000]
-Phasors_re_load_1 (load         ) [ 000000100000000000]
-Phasors_re_addr_2 (getelementptr) [ 000000100000000000]
-Phasors_im_addr_2 (getelementptr) [ 000000100000000000]
-k                 (fdiv         ) [ 000000010000000000]
-angle             (call         ) [ 000000011111000000]
-angle_1           (call         ) [ 000000011111000000]
-Phasors_im_load_2 (load         ) [ 000000010000000000]
-Phasors_re_load_2 (load         ) [ 000000010000000000]
-mul1_i            (fmul         ) [ 000000001111100000]
-angle_2           (call         ) [ 000000001111100000]
-x_assign_s        (fdiv         ) [ 000000000000110000]
-x_assign_1        (fdiv         ) [ 000000000000110000]
-x_assign_2        (fdiv         ) [ 000000000000011000]
-tmp_i             (call         ) [ 000000000000001000]
-tmp_i_108         (call         ) [ 000000000000001000]
-mul2_i            (fmul         ) [ 000000000000000000]
-DoAs_addr         (getelementptr) [ 000000000000000000]
-store_ln28        (store        ) [ 000000000000000000]
-mul15_1_i         (fmul         ) [ 000000000000000000]
-DoAs_addr_1       (getelementptr) [ 000000000000000000]
-store_ln28        (store        ) [ 000000000000000000]
-tmp_51_i          (call         ) [ 000000000000000100]
-mul15_2_i         (fmul         ) [ 000000000000000000]
-DoAs_addr_2       (getelementptr) [ 000000000000000000]
-store_ln28        (store        ) [ 000000000000000000]
-empty_109         (wait         ) [ 000000000000000000]
-specinterface_ln0 (specinterface) [ 000000000000000000]
-specinterface_ln0 (specinterface) [ 000000000000000000]
-specinterface_ln0 (specinterface) [ 000000000000000000]
-specinterface_ln0 (specinterface) [ 000000000000000000]
-specinterface_ln0 (specinterface) [ 000000000000000000]
-call_ln0          (call         ) [ 000000000000000000]
-ret_ln59          (ret          ) [ 000000000000000000]
+c                 (read         ) [ 00111111111111000000000000000000000]
+f                 (read         ) [ 00111000000000000000000000000000000]
+Delta             (read         ) [ 00111111111111111000000000000000000]
+Phasors_re        (alloca       ) [ 00111111111111110000000000000000000]
+Phasors_im        (alloca       ) [ 00111111111111110000000000000000000]
+DoAs              (alloca       ) [ 00111111111111111111111111111111111]
+empty             (wait         ) [ 00000000000000000000000000000000000]
+call_ln0          (call         ) [ 00000000000000000000000000000000000]
+empty_107         (wait         ) [ 00000000000000000000000000000000000]
+mul_i             (fmul         ) [ 00000111111111000000000000000000000]
+k                 (fdiv         ) [ 00000000000000111000000000000000000]
+Phasors_re_addr   (getelementptr) [ 00000000000000010000000000000000000]
+Phasors_im_addr   (getelementptr) [ 00000000000000010000000000000000000]
+Phasors_re_addr_1 (getelementptr) [ 00000000000000010000000000000000000]
+Phasors_im_addr_1 (getelementptr) [ 00000000000000010000000000000000000]
+Phasors_im_load   (load         ) [ 00000000000000001000000000000000000]
+Phasors_re_load   (load         ) [ 00000000000000001000000000000000000]
+Phasors_im_load_1 (load         ) [ 00000000000000001000000000000000000]
+Phasors_re_load_1 (load         ) [ 00000000000000001000000000000000000]
+Phasors_re_addr_2 (getelementptr) [ 00000000000000001000000000000000000]
+Phasors_im_addr_2 (getelementptr) [ 00000000000000001000000000000000000]
+mul1_i            (fmul         ) [ 00000000000000000111111111100000000]
+angle             (call         ) [ 00000000000000000111111111000000000]
+angle_1           (call         ) [ 00000000000000000111111111000000000]
+Phasors_im_load_2 (load         ) [ 00000000000000000100000000000000000]
+Phasors_re_load_2 (load         ) [ 00000000000000000100000000000000000]
+angle_2           (call         ) [ 00000000000000000011111111100000000]
+x_assign_s        (fdiv         ) [ 00000000000000000000000000110000000]
+x_assign_1        (fdiv         ) [ 00000000000000000000000000110000000]
+x_assign_2        (fdiv         ) [ 00000000000000000000000000011000000]
+tmp_i             (call         ) [ 00000000000000000000000000001110000]
+tmp_i_108         (call         ) [ 00000000000000000000000000001110000]
+tmp_58_i          (call         ) [ 00000000000000000000000000000111000]
+mul2_i            (fmul         ) [ 00000000000000000000000000000001000]
+mul15_1_i         (fmul         ) [ 00000000000000000000000000000001000]
+DoAs_addr         (getelementptr) [ 00000000000000000000000000000000000]
+store_ln28        (store        ) [ 00000000000000000000000000000000000]
+DoAs_addr_1       (getelementptr) [ 00000000000000000000000000000000000]
+store_ln28        (store        ) [ 00000000000000000000000000000000000]
+mul15_2_i         (fmul         ) [ 00000000000000000000000000000000100]
+DoAs_addr_2       (getelementptr) [ 00000000000000000000000000000000000]
+store_ln28        (store        ) [ 00000000000000000000000000000000000]
+empty_109         (wait         ) [ 00000000000000000000000000000000000]
+specinterface_ln0 (specinterface) [ 00000000000000000000000000000000000]
+specinterface_ln0 (specinterface) [ 00000000000000000000000000000000000]
+specinterface_ln0 (specinterface) [ 00000000000000000000000000000000000]
+specinterface_ln0 (specinterface) [ 00000000000000000000000000000000000]
+specinterface_ln0 (specinterface) [ 00000000000000000000000000000000000]
+call_ln0          (call         ) [ 00000000000000000000000000000000000]
+ret_ln59          (ret          ) [ 00000000000000000000000000000000000]
 </LifeTime>
 
 <model>
@@ -561,19 +638,19 @@ ret_ln59          (ret          ) [ 000000000000000000]
 
 <comp id="18" class="1001" name="const_18">
 <pin_list>
-<pin id="19" dir="1" index="0" bw="1" slack="0"/>
+<pin id="19" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name=""/></StgValue>
+<StgValue><ssdm name="_ssdm_op_Wait"/></StgValue>
 </bind>
 </comp>
 
 <comp id="20" class="1001" name="const_20">
 <pin_list>
-<pin id="21" dir="1" index="0" bw="1" slack="2147483647"/>
+<pin id="21" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="_ssdm_op_Wait"/></StgValue>
+<StgValue><ssdm name="retrieve_doas<3>_Pipeline_VITIS_LOOP_18_1"/></StgValue>
 </bind>
 </comp>
 
@@ -582,7 +659,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 <pin id="23" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="retrieve_doas<3>_Pipeline_VITIS_LOOP_18_1"/></StgValue>
+<StgValue><ssdm name=""/></StgValue>
 </bind>
 </comp>
 
@@ -726,7 +803,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 <pin id="55" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_15"/></StgValue>
+<StgValue><ssdm name="empty_14"/></StgValue>
 </bind>
 </comp>
 
@@ -767,7 +844,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 <pin_list>
 <pin id="69" dir="0" index="0" bw="32" slack="0"/>
 <pin id="70" dir="0" index="1" bw="32" slack="0"/>
-<pin id="71" dir="1" index="2" bw="32" slack="1"/>
+<pin id="71" dir="1" index="2" bw="32" slack="4"/>
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
@@ -779,7 +856,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 <pin_list>
 <pin id="75" dir="0" index="0" bw="32" slack="0"/>
 <pin id="76" dir="0" index="1" bw="32" slack="0"/>
-<pin id="77" dir="1" index="2" bw="32" slack="0"/>
+<pin id="77" dir="1" index="2" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
@@ -791,7 +868,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 <pin_list>
 <pin id="81" dir="0" index="0" bw="32" slack="0"/>
 <pin id="82" dir="0" index="1" bw="32" slack="0"/>
-<pin id="83" dir="1" index="2" bw="32" slack="5"/>
+<pin id="83" dir="1" index="2" bw="32" slack="13"/>
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
@@ -808,7 +885,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="getelementptr(29) " fcode="getelementptr"/>
-<opset="Phasors_re_addr/4 "/>
+<opset="Phasors_re_addr/14 "/>
 </bind>
 </comp>
 
@@ -821,7 +898,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="getelementptr(29) " fcode="getelementptr"/>
-<opset="Phasors_im_addr/4 "/>
+<opset="Phasors_im_addr/14 "/>
 </bind>
 </comp>
 
@@ -838,7 +915,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="load(27) " fcode="load"/>
-<opset="Phasors_im_load/4 Phasors_im_load_1/4 Phasors_im_load_2/5 "/>
+<opset="Phasors_im_load/14 Phasors_im_load_1/14 Phasors_im_load_2/15 "/>
 </bind>
 </comp>
 
@@ -855,7 +932,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="load(27) " fcode="load"/>
-<opset="Phasors_re_load/4 Phasors_re_load_1/4 Phasors_re_load_2/5 "/>
+<opset="Phasors_re_load/14 Phasors_re_load_1/14 Phasors_re_load_2/15 "/>
 </bind>
 </comp>
 
@@ -868,7 +945,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="getelementptr(29) " fcode="getelementptr"/>
-<opset="Phasors_re_addr_1/4 "/>
+<opset="Phasors_re_addr_1/14 "/>
 </bind>
 </comp>
 
@@ -881,7 +958,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="getelementptr(29) " fcode="getelementptr"/>
-<opset="Phasors_im_addr_1/4 "/>
+<opset="Phasors_im_addr_1/14 "/>
 </bind>
 </comp>
 
@@ -894,7 +971,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="getelementptr(29) " fcode="getelementptr"/>
-<opset="Phasors_re_addr_2/5 "/>
+<opset="Phasors_re_addr_2/15 "/>
 </bind>
 </comp>
 
@@ -907,7 +984,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="getelementptr(29) " fcode="getelementptr"/>
-<opset="Phasors_im_addr_2/5 "/>
+<opset="Phasors_im_addr_2/15 "/>
 </bind>
 </comp>
 
@@ -920,16 +997,16 @@ ret_ln59          (ret          ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="getelementptr(29) " fcode="getelementptr"/>
-<opset="DoAs_addr/14 "/>
+<opset="DoAs_addr/31 "/>
 </bind>
 </comp>
 
 <comp id="159" class="1004" name="grp_access_fu_159">
 <pin_list>
 <pin id="160" dir="0" index="0" bw="2" slack="0"/>
-<pin id="161" dir="0" index="1" bw="32" slack="0"/>
+<pin id="161" dir="0" index="1" bw="32" slack="1"/>
 <pin id="162" dir="0" index="2" bw="0" slack="0"/>
-<pin id="164" dir="0" index="4" bw="2" slack="0"/>
+<pin id="164" dir="0" index="4" bw="2" slack="1"/>
 <pin id="165" dir="0" index="5" bw="32" slack="2147483647"/>
 <pin id="166" dir="0" index="6" bw="0" slack="2147483647"/>
 <pin id="163" dir="1" index="3" bw="32" slack="2147483647"/>
@@ -937,7 +1014,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="store(28) " fcode="store"/>
-<opset="store_ln28/14 store_ln28/14 store_ln28/15 "/>
+<opset="store_ln28/31 store_ln28/31 store_ln28/32 "/>
 </bind>
 </comp>
 
@@ -950,7 +1027,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="getelementptr(29) " fcode="getelementptr"/>
-<opset="DoAs_addr_1/14 "/>
+<opset="DoAs_addr_1/31 "/>
 </bind>
 </comp>
 
@@ -963,7 +1040,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="getelementptr(29) " fcode="getelementptr"/>
-<opset="DoAs_addr_2/15 "/>
+<opset="DoAs_addr_2/32 "/>
 </bind>
 </comp>
 
@@ -991,7 +1068,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="angle/5 angle_2/6 "/>
+<opset="angle/15 angle_2/16 "/>
 </bind>
 </comp>
 
@@ -1005,7 +1082,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="angle_1/5 "/>
+<opset="angle_1/15 "/>
 </bind>
 </comp>
 
@@ -1014,11 +1091,11 @@ ret_ln59          (ret          ) [ 000000000000000000]
 <pin id="216" dir="0" index="0" bw="32" slack="0"/>
 <pin id="217" dir="0" index="1" bw="32" slack="1"/>
 <pin id="218" dir="0" index="2" bw="126" slack="0"/>
-<pin id="219" dir="1" index="3" bw="32" slack="0"/>
+<pin id="219" dir="1" index="3" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="tmp_i/12 tmp_51_i/13 "/>
+<opset="tmp_i/26 tmp_58_i/27 "/>
 </bind>
 </comp>
 
@@ -1027,11 +1104,11 @@ ret_ln59          (ret          ) [ 000000000000000000]
 <pin id="223" dir="0" index="0" bw="32" slack="0"/>
 <pin id="224" dir="0" index="1" bw="32" slack="1"/>
 <pin id="225" dir="0" index="2" bw="126" slack="0"/>
-<pin id="226" dir="1" index="3" bw="32" slack="0"/>
+<pin id="226" dir="1" index="3" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="tmp_i_108/12 "/>
+<opset="tmp_i_108/26 "/>
 </bind>
 </comp>
 
@@ -1044,275 +1121,295 @@ ret_ln59          (ret          ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln0/16 "/>
+<opset="call_ln0/33 "/>
 </bind>
 </comp>
 
 <comp id="236" class="1004" name="grp_fu_236">
 <pin_list>
-<pin id="237" dir="0" index="0" bw="32" slack="0"/>
+<pin id="237" dir="0" index="0" bw="32" slack="1"/>
 <pin id="238" dir="0" index="1" bw="32" slack="0"/>
-<pin id="239" dir="1" index="2" bw="32" slack="0"/>
+<pin id="239" dir="1" index="2" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opcode="fmul(13) " fcode="fmul"/>
-<opset="mul_i/1 mul1_i/6 mul2_i/13 mul15_2_i/14 "/>
+<opset="mul_i/2 mul1_i/14 mul2_i/28 mul15_2_i/29 "/>
 </bind>
 </comp>
 
-<comp id="245" class="1004" name="grp_fu_245">
+<comp id="242" class="1004" name="grp_fu_242">
 <pin_list>
-<pin id="246" dir="0" index="0" bw="32" slack="0"/>
-<pin id="247" dir="0" index="1" bw="32" slack="0"/>
-<pin id="248" dir="1" index="2" bw="32" slack="0"/>
+<pin id="243" dir="0" index="0" bw="32" slack="1"/>
+<pin id="244" dir="0" index="1" bw="32" slack="0"/>
+<pin id="245" dir="1" index="2" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opcode="fmul(13) " fcode="fmul"/>
-<opset="mul15_1_i/13 "/>
+<opset="mul15_1_i/28 "/>
 </bind>
 </comp>
 
-<comp id="253" class="1004" name="grp_fu_253">
+<comp id="247" class="1004" name="grp_fu_247">
 <pin_list>
-<pin id="254" dir="0" index="0" bw="32" slack="0"/>
-<pin id="255" dir="0" index="1" bw="32" slack="0"/>
-<pin id="256" dir="1" index="2" bw="32" slack="0"/>
+<pin id="248" dir="0" index="0" bw="32" slack="1"/>
+<pin id="249" dir="0" index="1" bw="32" slack="1"/>
+<pin id="250" dir="1" index="2" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opcode="fdiv(16) " fcode="fdiv"/>
-<opset="k/2 x_assign_s/7 x_assign_2/8 "/>
+<opset="k/5 x_assign_s/17 x_assign_2/18 "/>
 </bind>
 </comp>
 
-<comp id="260" class="1004" name="grp_fu_260">
+<comp id="251" class="1004" name="grp_fu_251">
 <pin_list>
-<pin id="261" dir="0" index="0" bw="32" slack="1"/>
-<pin id="262" dir="0" index="1" bw="32" slack="0"/>
-<pin id="263" dir="1" index="2" bw="32" slack="1"/>
+<pin id="252" dir="0" index="0" bw="32" slack="1"/>
+<pin id="253" dir="0" index="1" bw="32" slack="1"/>
+<pin id="254" dir="1" index="2" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opcode="fdiv(16) " fcode="fdiv"/>
-<opset="x_assign_1/7 "/>
+<opset="x_assign_1/17 "/>
 </bind>
 </comp>
 
-<comp id="265" class="1005" name="reg_265">
+<comp id="255" class="1005" name="reg_255">
 <pin_list>
-<pin id="266" dir="0" index="0" bw="32" slack="1"/>
-<pin id="267" dir="1" index="1" bw="32" slack="1"/>
+<pin id="256" dir="0" index="0" bw="32" slack="1"/>
+<pin id="257" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
-<opset="mul_i mul1_i "/>
+<opset="mul_i mul1_i mul2_i mul15_2_i "/>
 </bind>
 </comp>
 
-<comp id="272" class="1005" name="reg_272">
+<comp id="264" class="1005" name="reg_264">
 <pin_list>
-<pin id="273" dir="0" index="0" bw="32" slack="1"/>
-<pin id="274" dir="1" index="1" bw="32" slack="1"/>
-</pin_list>
-<bind>
-<opset="Phasors_im_load Phasors_im_load_2 "/>
-</bind>
-</comp>
-
-<comp id="278" class="1005" name="reg_278">
-<pin_list>
-<pin id="279" dir="0" index="0" bw="32" slack="1"/>
-<pin id="280" dir="1" index="1" bw="32" slack="1"/>
-</pin_list>
-<bind>
-<opset="Phasors_re_load Phasors_re_load_2 "/>
-</bind>
-</comp>
-
-<comp id="284" class="1005" name="reg_284">
-<pin_list>
-<pin id="285" dir="0" index="0" bw="32" slack="1"/>
-<pin id="286" dir="1" index="1" bw="32" slack="1"/>
+<pin id="265" dir="0" index="0" bw="32" slack="1"/>
+<pin id="266" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opset="k x_assign_s "/>
 </bind>
 </comp>
 
-<comp id="290" class="1005" name="reg_290">
+<comp id="270" class="1005" name="reg_270">
 <pin_list>
-<pin id="291" dir="0" index="0" bw="32" slack="1"/>
-<pin id="292" dir="1" index="1" bw="32" slack="1"/>
+<pin id="271" dir="0" index="0" bw="32" slack="1"/>
+<pin id="272" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
-<opset="tmp_i tmp_51_i "/>
+<opset="Phasors_im_load Phasors_im_load_2 "/>
 </bind>
 </comp>
 
-<comp id="295" class="1005" name="c_reg_295">
+<comp id="276" class="1005" name="reg_276">
 <pin_list>
-<pin id="296" dir="0" index="0" bw="32" slack="1"/>
-<pin id="297" dir="1" index="1" bw="32" slack="1"/>
+<pin id="277" dir="0" index="0" bw="32" slack="1"/>
+<pin id="278" dir="1" index="1" bw="32" slack="1"/>
+</pin_list>
+<bind>
+<opset="Phasors_re_load Phasors_re_load_2 "/>
+</bind>
+</comp>
+
+<comp id="282" class="1005" name="c_reg_282">
+<pin_list>
+<pin id="283" dir="0" index="0" bw="32" slack="4"/>
+<pin id="284" dir="1" index="1" bw="32" slack="4"/>
 </pin_list>
 <bind>
 <opset="c "/>
 </bind>
 </comp>
 
-<comp id="300" class="1005" name="f_reg_300">
+<comp id="287" class="1005" name="f_reg_287">
 <pin_list>
-<pin id="301" dir="0" index="0" bw="32" slack="1"/>
-<pin id="302" dir="1" index="1" bw="32" slack="1"/>
+<pin id="288" dir="0" index="0" bw="32" slack="1"/>
+<pin id="289" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opset="f "/>
 </bind>
 </comp>
 
-<comp id="305" class="1005" name="Delta_reg_305">
+<comp id="292" class="1005" name="Delta_reg_292">
 <pin_list>
-<pin id="306" dir="0" index="0" bw="32" slack="5"/>
-<pin id="307" dir="1" index="1" bw="32" slack="5"/>
+<pin id="293" dir="0" index="0" bw="32" slack="13"/>
+<pin id="294" dir="1" index="1" bw="32" slack="13"/>
 </pin_list>
 <bind>
 <opset="Delta "/>
 </bind>
 </comp>
 
-<comp id="310" class="1005" name="Phasors_re_addr_reg_310">
+<comp id="297" class="1005" name="Phasors_re_addr_reg_297">
 <pin_list>
-<pin id="311" dir="0" index="0" bw="2" slack="1"/>
-<pin id="312" dir="1" index="1" bw="2" slack="1"/>
+<pin id="298" dir="0" index="0" bw="2" slack="1"/>
+<pin id="299" dir="1" index="1" bw="2" slack="1"/>
 </pin_list>
 <bind>
 <opset="Phasors_re_addr "/>
 </bind>
 </comp>
 
-<comp id="315" class="1005" name="Phasors_im_addr_reg_315">
+<comp id="302" class="1005" name="Phasors_im_addr_reg_302">
 <pin_list>
-<pin id="316" dir="0" index="0" bw="2" slack="1"/>
-<pin id="317" dir="1" index="1" bw="2" slack="1"/>
+<pin id="303" dir="0" index="0" bw="2" slack="1"/>
+<pin id="304" dir="1" index="1" bw="2" slack="1"/>
 </pin_list>
 <bind>
 <opset="Phasors_im_addr "/>
 </bind>
 </comp>
 
-<comp id="320" class="1005" name="Phasors_re_addr_1_reg_320">
+<comp id="307" class="1005" name="Phasors_re_addr_1_reg_307">
 <pin_list>
-<pin id="321" dir="0" index="0" bw="2" slack="1"/>
-<pin id="322" dir="1" index="1" bw="2" slack="1"/>
+<pin id="308" dir="0" index="0" bw="2" slack="1"/>
+<pin id="309" dir="1" index="1" bw="2" slack="1"/>
 </pin_list>
 <bind>
 <opset="Phasors_re_addr_1 "/>
 </bind>
 </comp>
 
-<comp id="325" class="1005" name="Phasors_im_addr_1_reg_325">
+<comp id="312" class="1005" name="Phasors_im_addr_1_reg_312">
 <pin_list>
-<pin id="326" dir="0" index="0" bw="2" slack="1"/>
-<pin id="327" dir="1" index="1" bw="2" slack="1"/>
+<pin id="313" dir="0" index="0" bw="2" slack="1"/>
+<pin id="314" dir="1" index="1" bw="2" slack="1"/>
 </pin_list>
 <bind>
 <opset="Phasors_im_addr_1 "/>
 </bind>
 </comp>
 
-<comp id="330" class="1005" name="Phasors_im_load_1_reg_330">
+<comp id="317" class="1005" name="Phasors_im_load_1_reg_317">
 <pin_list>
-<pin id="331" dir="0" index="0" bw="32" slack="1"/>
-<pin id="332" dir="1" index="1" bw="32" slack="1"/>
+<pin id="318" dir="0" index="0" bw="32" slack="1"/>
+<pin id="319" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opset="Phasors_im_load_1 "/>
 </bind>
 </comp>
 
-<comp id="335" class="1005" name="Phasors_re_load_1_reg_335">
+<comp id="322" class="1005" name="Phasors_re_load_1_reg_322">
 <pin_list>
-<pin id="336" dir="0" index="0" bw="32" slack="1"/>
-<pin id="337" dir="1" index="1" bw="32" slack="1"/>
+<pin id="323" dir="0" index="0" bw="32" slack="1"/>
+<pin id="324" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opset="Phasors_re_load_1 "/>
 </bind>
 </comp>
 
-<comp id="340" class="1005" name="Phasors_re_addr_2_reg_340">
+<comp id="327" class="1005" name="Phasors_re_addr_2_reg_327">
 <pin_list>
-<pin id="341" dir="0" index="0" bw="2" slack="1"/>
-<pin id="342" dir="1" index="1" bw="2" slack="1"/>
+<pin id="328" dir="0" index="0" bw="2" slack="1"/>
+<pin id="329" dir="1" index="1" bw="2" slack="1"/>
 </pin_list>
 <bind>
 <opset="Phasors_re_addr_2 "/>
 </bind>
 </comp>
 
-<comp id="345" class="1005" name="Phasors_im_addr_2_reg_345">
+<comp id="332" class="1005" name="Phasors_im_addr_2_reg_332">
 <pin_list>
-<pin id="346" dir="0" index="0" bw="2" slack="1"/>
-<pin id="347" dir="1" index="1" bw="2" slack="1"/>
+<pin id="333" dir="0" index="0" bw="2" slack="1"/>
+<pin id="334" dir="1" index="1" bw="2" slack="1"/>
 </pin_list>
 <bind>
 <opset="Phasors_im_addr_2 "/>
 </bind>
 </comp>
 
-<comp id="350" class="1005" name="angle_reg_350">
+<comp id="337" class="1005" name="angle_reg_337">
 <pin_list>
-<pin id="351" dir="0" index="0" bw="32" slack="1"/>
-<pin id="352" dir="1" index="1" bw="32" slack="1"/>
+<pin id="338" dir="0" index="0" bw="32" slack="1"/>
+<pin id="339" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opset="angle "/>
 </bind>
 </comp>
 
-<comp id="355" class="1005" name="angle_1_reg_355">
+<comp id="342" class="1005" name="angle_1_reg_342">
 <pin_list>
-<pin id="356" dir="0" index="0" bw="32" slack="1"/>
-<pin id="357" dir="1" index="1" bw="32" slack="1"/>
+<pin id="343" dir="0" index="0" bw="32" slack="1"/>
+<pin id="344" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opset="angle_1 "/>
 </bind>
 </comp>
 
-<comp id="360" class="1005" name="angle_2_reg_360">
+<comp id="347" class="1005" name="angle_2_reg_347">
 <pin_list>
-<pin id="361" dir="0" index="0" bw="32" slack="1"/>
-<pin id="362" dir="1" index="1" bw="32" slack="1"/>
+<pin id="348" dir="0" index="0" bw="32" slack="1"/>
+<pin id="349" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opset="angle_2 "/>
 </bind>
 </comp>
 
-<comp id="365" class="1005" name="x_assign_1_reg_365">
+<comp id="352" class="1005" name="x_assign_1_reg_352">
 <pin_list>
-<pin id="366" dir="0" index="0" bw="32" slack="1"/>
-<pin id="367" dir="1" index="1" bw="32" slack="1"/>
+<pin id="353" dir="0" index="0" bw="32" slack="1"/>
+<pin id="354" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opset="x_assign_1 "/>
 </bind>
 </comp>
 
-<comp id="370" class="1005" name="x_assign_2_reg_370">
+<comp id="357" class="1005" name="x_assign_2_reg_357">
 <pin_list>
-<pin id="371" dir="0" index="0" bw="32" slack="1"/>
-<pin id="372" dir="1" index="1" bw="32" slack="1"/>
+<pin id="358" dir="0" index="0" bw="32" slack="1"/>
+<pin id="359" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opset="x_assign_2 "/>
 </bind>
 </comp>
 
-<comp id="375" class="1005" name="tmp_i_108_reg_375">
+<comp id="362" class="1005" name="tmp_i_reg_362">
 <pin_list>
-<pin id="376" dir="0" index="0" bw="32" slack="1"/>
-<pin id="377" dir="1" index="1" bw="32" slack="1"/>
+<pin id="363" dir="0" index="0" bw="32" slack="1"/>
+<pin id="364" dir="1" index="1" bw="32" slack="1"/>
+</pin_list>
+<bind>
+<opset="tmp_i "/>
+</bind>
+</comp>
+
+<comp id="367" class="1005" name="tmp_i_108_reg_367">
+<pin_list>
+<pin id="368" dir="0" index="0" bw="32" slack="1"/>
+<pin id="369" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opset="tmp_i_108 "/>
+</bind>
+</comp>
+
+<comp id="372" class="1005" name="tmp_58_i_reg_372">
+<pin_list>
+<pin id="373" dir="0" index="0" bw="32" slack="1"/>
+<pin id="374" dir="1" index="1" bw="32" slack="1"/>
+</pin_list>
+<bind>
+<opset="tmp_58_i "/>
+</bind>
+</comp>
+
+<comp id="377" class="1005" name="mul15_1_i_reg_377">
+<pin_list>
+<pin id="378" dir="0" index="0" bw="32" slack="1"/>
+<pin id="379" dir="1" index="1" bw="32" slack="1"/>
+</pin_list>
+<bind>
+<opset="mul15_1_i "/>
 </bind>
 </comp>
 
@@ -1391,7 +1488,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 
 <net id="184"><net_src comp="177" pin="3"/><net_sink comp="159" pin=0"/></net>
 
-<net id="191"><net_src comp="22" pin="0"/><net_sink comp="185" pin=0"/></net>
+<net id="191"><net_src comp="20" pin="0"/><net_sink comp="185" pin=0"/></net>
 
 <net id="192"><net_src comp="6" pin="0"/><net_sink comp="185" pin=1"/></net>
 
@@ -1427,129 +1524,121 @@ ret_ln59          (ret          ) [ 000000000000000000]
 
 <net id="235"><net_src comp="8" pin="0"/><net_sink comp="229" pin=2"/></net>
 
-<net id="240"><net_src comp="74" pin="2"/><net_sink comp="236" pin=0"/></net>
+<net id="240"><net_src comp="22" pin="0"/><net_sink comp="236" pin=1"/></net>
 
-<net id="241"><net_src comp="18" pin="0"/><net_sink comp="236" pin=1"/></net>
+<net id="241"><net_src comp="32" pin="0"/><net_sink comp="236" pin=1"/></net>
 
-<net id="242"><net_src comp="236" pin="2"/><net_sink comp="159" pin=4"/></net>
+<net id="246"><net_src comp="32" pin="0"/><net_sink comp="242" pin=1"/></net>
 
-<net id="243"><net_src comp="215" pin="3"/><net_sink comp="236" pin=0"/></net>
+<net id="258"><net_src comp="236" pin="2"/><net_sink comp="255" pin=0"/></net>
 
-<net id="244"><net_src comp="32" pin="0"/><net_sink comp="236" pin=1"/></net>
+<net id="259"><net_src comp="255" pin="1"/><net_sink comp="247" pin=0"/></net>
 
-<net id="249"><net_src comp="245" pin="2"/><net_sink comp="159" pin=1"/></net>
+<net id="260"><net_src comp="255" pin="1"/><net_sink comp="247" pin=1"/></net>
 
-<net id="250"><net_src comp="222" pin="3"/><net_sink comp="245" pin=0"/></net>
+<net id="261"><net_src comp="255" pin="1"/><net_sink comp="251" pin=1"/></net>
 
-<net id="251"><net_src comp="32" pin="0"/><net_sink comp="245" pin=1"/></net>
+<net id="262"><net_src comp="255" pin="1"/><net_sink comp="159" pin=4"/></net>
 
-<net id="252"><net_src comp="236" pin="2"/><net_sink comp="159" pin=1"/></net>
+<net id="263"><net_src comp="255" pin="1"/><net_sink comp="159" pin=1"/></net>
 
-<net id="257"><net_src comp="253" pin="2"/><net_sink comp="236" pin=0"/></net>
+<net id="267"><net_src comp="247" pin="2"/><net_sink comp="264" pin=0"/></net>
 
-<net id="258"><net_src comp="236" pin="2"/><net_sink comp="253" pin=0"/></net>
+<net id="268"><net_src comp="264" pin="1"/><net_sink comp="236" pin=0"/></net>
 
-<net id="259"><net_src comp="236" pin="2"/><net_sink comp="253" pin=1"/></net>
+<net id="269"><net_src comp="264" pin="1"/><net_sink comp="215" pin=1"/></net>
 
-<net id="264"><net_src comp="236" pin="2"/><net_sink comp="260" pin=1"/></net>
+<net id="273"><net_src comp="100" pin="7"/><net_sink comp="270" pin=0"/></net>
 
-<net id="268"><net_src comp="236" pin="2"/><net_sink comp="265" pin=0"/></net>
+<net id="274"><net_src comp="270" pin="1"/><net_sink comp="193" pin=1"/></net>
 
-<net id="269"><net_src comp="265" pin="1"/><net_sink comp="253" pin=0"/></net>
+<net id="275"><net_src comp="100" pin="3"/><net_sink comp="270" pin=0"/></net>
 
-<net id="270"><net_src comp="265" pin="1"/><net_sink comp="253" pin=1"/></net>
+<net id="279"><net_src comp="110" pin="7"/><net_sink comp="276" pin=0"/></net>
 
-<net id="271"><net_src comp="265" pin="1"/><net_sink comp="260" pin=1"/></net>
+<net id="280"><net_src comp="276" pin="1"/><net_sink comp="193" pin=2"/></net>
 
-<net id="275"><net_src comp="100" pin="7"/><net_sink comp="272" pin=0"/></net>
+<net id="281"><net_src comp="110" pin="3"/><net_sink comp="276" pin=0"/></net>
 
-<net id="276"><net_src comp="272" pin="1"/><net_sink comp="193" pin=1"/></net>
+<net id="285"><net_src comp="68" pin="2"/><net_sink comp="282" pin=0"/></net>
 
-<net id="277"><net_src comp="100" pin="3"/><net_sink comp="272" pin=0"/></net>
+<net id="286"><net_src comp="282" pin="1"/><net_sink comp="247" pin=1"/></net>
 
-<net id="281"><net_src comp="110" pin="7"/><net_sink comp="278" pin=0"/></net>
+<net id="290"><net_src comp="74" pin="2"/><net_sink comp="287" pin=0"/></net>
 
-<net id="282"><net_src comp="278" pin="1"/><net_sink comp="193" pin=2"/></net>
+<net id="291"><net_src comp="287" pin="1"/><net_sink comp="236" pin=0"/></net>
 
-<net id="283"><net_src comp="110" pin="3"/><net_sink comp="278" pin=0"/></net>
+<net id="295"><net_src comp="80" pin="2"/><net_sink comp="292" pin=0"/></net>
 
-<net id="287"><net_src comp="253" pin="2"/><net_sink comp="284" pin=0"/></net>
+<net id="296"><net_src comp="292" pin="1"/><net_sink comp="236" pin=1"/></net>
 
-<net id="288"><net_src comp="284" pin="1"/><net_sink comp="236" pin=0"/></net>
+<net id="300"><net_src comp="86" pin="3"/><net_sink comp="297" pin=0"/></net>
 
-<net id="289"><net_src comp="284" pin="1"/><net_sink comp="215" pin=1"/></net>
+<net id="301"><net_src comp="297" pin="1"/><net_sink comp="110" pin=2"/></net>
 
-<net id="293"><net_src comp="215" pin="3"/><net_sink comp="290" pin=0"/></net>
+<net id="305"><net_src comp="93" pin="3"/><net_sink comp="302" pin=0"/></net>
 
-<net id="294"><net_src comp="290" pin="1"/><net_sink comp="236" pin=0"/></net>
+<net id="306"><net_src comp="302" pin="1"/><net_sink comp="100" pin=2"/></net>
 
-<net id="298"><net_src comp="68" pin="2"/><net_sink comp="295" pin=0"/></net>
+<net id="310"><net_src comp="120" pin="3"/><net_sink comp="307" pin=0"/></net>
 
-<net id="299"><net_src comp="295" pin="1"/><net_sink comp="253" pin=1"/></net>
+<net id="311"><net_src comp="307" pin="1"/><net_sink comp="110" pin=0"/></net>
 
-<net id="303"><net_src comp="74" pin="2"/><net_sink comp="300" pin=0"/></net>
+<net id="315"><net_src comp="127" pin="3"/><net_sink comp="312" pin=0"/></net>
 
-<net id="304"><net_src comp="300" pin="1"/><net_sink comp="236" pin=0"/></net>
+<net id="316"><net_src comp="312" pin="1"/><net_sink comp="100" pin=0"/></net>
 
-<net id="308"><net_src comp="80" pin="2"/><net_sink comp="305" pin=0"/></net>
+<net id="320"><net_src comp="100" pin="3"/><net_sink comp="317" pin=0"/></net>
 
-<net id="309"><net_src comp="305" pin="1"/><net_sink comp="236" pin=1"/></net>
+<net id="321"><net_src comp="317" pin="1"/><net_sink comp="203" pin=1"/></net>
 
-<net id="313"><net_src comp="86" pin="3"/><net_sink comp="310" pin=0"/></net>
+<net id="325"><net_src comp="110" pin="3"/><net_sink comp="322" pin=0"/></net>
 
-<net id="314"><net_src comp="310" pin="1"/><net_sink comp="110" pin=2"/></net>
+<net id="326"><net_src comp="322" pin="1"/><net_sink comp="203" pin=2"/></net>
 
-<net id="318"><net_src comp="93" pin="3"/><net_sink comp="315" pin=0"/></net>
+<net id="330"><net_src comp="136" pin="3"/><net_sink comp="327" pin=0"/></net>
 
-<net id="319"><net_src comp="315" pin="1"/><net_sink comp="100" pin=2"/></net>
+<net id="331"><net_src comp="327" pin="1"/><net_sink comp="110" pin=0"/></net>
 
-<net id="323"><net_src comp="120" pin="3"/><net_sink comp="320" pin=0"/></net>
+<net id="335"><net_src comp="143" pin="3"/><net_sink comp="332" pin=0"/></net>
 
-<net id="324"><net_src comp="320" pin="1"/><net_sink comp="110" pin=0"/></net>
+<net id="336"><net_src comp="332" pin="1"/><net_sink comp="100" pin=0"/></net>
 
-<net id="328"><net_src comp="127" pin="3"/><net_sink comp="325" pin=0"/></net>
+<net id="340"><net_src comp="193" pin="4"/><net_sink comp="337" pin=0"/></net>
 
-<net id="329"><net_src comp="325" pin="1"/><net_sink comp="100" pin=0"/></net>
+<net id="341"><net_src comp="337" pin="1"/><net_sink comp="247" pin=0"/></net>
 
-<net id="333"><net_src comp="100" pin="3"/><net_sink comp="330" pin=0"/></net>
+<net id="345"><net_src comp="203" pin="4"/><net_sink comp="342" pin=0"/></net>
 
-<net id="334"><net_src comp="330" pin="1"/><net_sink comp="203" pin=1"/></net>
+<net id="346"><net_src comp="342" pin="1"/><net_sink comp="251" pin=0"/></net>
 
-<net id="338"><net_src comp="110" pin="3"/><net_sink comp="335" pin=0"/></net>
+<net id="350"><net_src comp="193" pin="4"/><net_sink comp="347" pin=0"/></net>
 
-<net id="339"><net_src comp="335" pin="1"/><net_sink comp="203" pin=2"/></net>
+<net id="351"><net_src comp="347" pin="1"/><net_sink comp="247" pin=0"/></net>
 
-<net id="343"><net_src comp="136" pin="3"/><net_sink comp="340" pin=0"/></net>
+<net id="355"><net_src comp="251" pin="2"/><net_sink comp="352" pin=0"/></net>
 
-<net id="344"><net_src comp="340" pin="1"/><net_sink comp="110" pin=0"/></net>
+<net id="356"><net_src comp="352" pin="1"/><net_sink comp="222" pin=1"/></net>
 
-<net id="348"><net_src comp="143" pin="3"/><net_sink comp="345" pin=0"/></net>
+<net id="360"><net_src comp="247" pin="2"/><net_sink comp="357" pin=0"/></net>
 
-<net id="349"><net_src comp="345" pin="1"/><net_sink comp="100" pin=0"/></net>
+<net id="361"><net_src comp="357" pin="1"/><net_sink comp="215" pin=1"/></net>
 
-<net id="353"><net_src comp="193" pin="4"/><net_sink comp="350" pin=0"/></net>
+<net id="365"><net_src comp="215" pin="3"/><net_sink comp="362" pin=0"/></net>
 
-<net id="354"><net_src comp="350" pin="1"/><net_sink comp="253" pin=0"/></net>
+<net id="366"><net_src comp="362" pin="1"/><net_sink comp="236" pin=0"/></net>
 
-<net id="358"><net_src comp="203" pin="4"/><net_sink comp="355" pin=0"/></net>
+<net id="370"><net_src comp="222" pin="3"/><net_sink comp="367" pin=0"/></net>
 
-<net id="359"><net_src comp="355" pin="1"/><net_sink comp="260" pin=0"/></net>
+<net id="371"><net_src comp="367" pin="1"/><net_sink comp="242" pin=0"/></net>
 
-<net id="363"><net_src comp="193" pin="4"/><net_sink comp="360" pin=0"/></net>
+<net id="375"><net_src comp="215" pin="3"/><net_sink comp="372" pin=0"/></net>
 
-<net id="364"><net_src comp="360" pin="1"/><net_sink comp="253" pin=0"/></net>
+<net id="376"><net_src comp="372" pin="1"/><net_sink comp="236" pin=0"/></net>
 
-<net id="368"><net_src comp="260" pin="2"/><net_sink comp="365" pin=0"/></net>
+<net id="380"><net_src comp="242" pin="2"/><net_sink comp="377" pin=0"/></net>
 
-<net id="369"><net_src comp="365" pin="1"/><net_sink comp="222" pin=1"/></net>
-
-<net id="373"><net_src comp="253" pin="2"/><net_sink comp="370" pin=0"/></net>
-
-<net id="374"><net_src comp="370" pin="1"/><net_sink comp="215" pin=1"/></net>
-
-<net id="378"><net_src comp="222" pin="3"/><net_sink comp="375" pin=0"/></net>
-
-<net id="379"><net_src comp="375" pin="1"/><net_sink comp="245" pin=0"/></net>
+<net id="381"><net_src comp="377" pin="1"/><net_sink comp="159" pin=1"/></net>
 
 </net_list>
 
@@ -1558,7 +1647,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 
 * FSMD analyzer results:
   - Output states:
-	Port: vectorDoAsStrm | {16 17 }
+	Port: vectorDoAsStrm | {33 34 }
 	Port: cordic_ctab_table_128 | {}
 	Port: cordic_apfixed_circ_table_arctan_128 | {}
  - Input state : 
@@ -1567,45 +1656,55 @@ ret_ln59          (ret          ) [ 000000000000000000]
 	Port: retrieve_doas<3> : args_c | {1 }
 	Port: retrieve_doas<3> : matrixPhiStrm | {2 3 }
 	Port: retrieve_doas<3> : vectorDoAsStrm | {}
-	Port: retrieve_doas<3> : cordic_ctab_table_128 | {5 6 7 }
-	Port: retrieve_doas<3> : cordic_apfixed_circ_table_arctan_128 | {12 13 14 }
+	Port: retrieve_doas<3> : cordic_ctab_table_128 | {15 16 17 }
+	Port: retrieve_doas<3> : cordic_apfixed_circ_table_arctan_128 | {26 27 28 }
   - Chain level:
 	State 1
 	State 2
-		k : 1
 	State 3
 	State 4
-		Phasors_im_load : 1
-		Phasors_re_load : 1
-		Phasors_im_load_1 : 1
-		Phasors_re_load_1 : 1
 	State 5
-		angle : 1
-		angle_1 : 1
-		Phasors_im_load_2 : 1
-		Phasors_re_load_2 : 1
 	State 6
-		mul1_i : 1
-		angle_2 : 1
 	State 7
-		x_assign_s : 1
-		x_assign_1 : 1
 	State 8
 	State 9
 	State 10
 	State 11
 	State 12
 	State 13
-		mul2_i : 1
-		mul15_1_i : 1
 	State 14
-		store_ln28 : 1
-		store_ln28 : 1
-		mul15_2_i : 1
+		Phasors_im_load : 1
+		Phasors_re_load : 1
+		Phasors_im_load_1 : 1
+		Phasors_re_load_1 : 1
 	State 15
-		store_ln28 : 1
+		angle : 1
+		angle_1 : 1
+		Phasors_im_load_2 : 1
+		Phasors_re_load_2 : 1
 	State 16
+		angle_2 : 1
 	State 17
+	State 18
+	State 19
+	State 20
+	State 21
+	State 22
+	State 23
+	State 24
+	State 25
+	State 26
+	State 27
+	State 28
+	State 29
+	State 30
+	State 31
+		store_ln28 : 1
+		store_ln28 : 1
+	State 32
+		store_ln28 : 1
+	State 33
+	State 34
 
 
 ============================================================
@@ -1617,23 +1716,23 @@ ret_ln59          (ret          ) [ 000000000000000000]
 | Operation|                   Functional Unit                   |   DSP   |  Delay  |    FF   |   LUT   |
 |----------|-----------------------------------------------------|---------|---------|---------|---------|
 |          | grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185 |    0    |    0    |    4    |    18   |
-|          |           grp_atan2_cordic_float_s_fu_193           |    2    |   5.04  |   998   |   2620  |
-|   call   |           grp_atan2_cordic_float_s_fu_203           |    2    |   5.04  |   998   |   2620  |
-|          |           grp_generic_asin_float_s_fu_215           |    0    |  1.281  |   453   |   4185  |
-|          |           grp_generic_asin_float_s_fu_222           |    0    |  1.281  |   453   |   4185  |
+|          |           grp_atan2_cordic_float_s_fu_193           |    2    |  5.943  |   1228  |   2663  |
+|   call   |           grp_atan2_cordic_float_s_fu_203           |    2    |  5.943  |   1228  |   2663  |
+|          |           grp_generic_asin_float_s_fu_215           |    0    |  1.708  |   538   |   4194  |
+|          |           grp_generic_asin_float_s_fu_222           |    0    |  1.708  |   538   |   4194  |
 |          | grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229 |    0    |  0.427  |    4    |    27   |
 |----------|-----------------------------------------------------|---------|---------|---------|---------|
 |   fmul   |                      grp_fu_236                     |    3    |    0    |   128   |   135   |
-|          |                      grp_fu_245                     |    3    |    0    |   128   |   135   |
+|          |                      grp_fu_242                     |    3    |    0    |   128   |   135   |
 |----------|-----------------------------------------------------|---------|---------|---------|---------|
 |          |                     c_read_fu_68                    |    0    |    0    |    0    |    0    |
 |   read   |                     f_read_fu_74                    |    0    |    0    |    0    |    0    |
 |          |                   Delta_read_fu_80                  |    0    |    0    |    0    |    0    |
 |----------|-----------------------------------------------------|---------|---------|---------|---------|
-|   fdiv   |                      grp_fu_253                     |    0    |    0    |    0    |    0    |
-|          |                      grp_fu_260                     |    0    |    0    |    0    |    0    |
+|   fdiv   |                      grp_fu_247                     |    0    |    0    |    0    |    0    |
+|          |                      grp_fu_251                     |    0    |    0    |    0    |    0    |
 |----------|-----------------------------------------------------|---------|---------|---------|---------|
-|   Total  |                                                     |    10   |  13.069 |   3166  |  13925  |
+|   Total  |                                                     |    10   |  15.729 |   3796  |  14029  |
 |----------|-----------------------------------------------------|---------|---------|---------|---------|
 
 Memories:
@@ -1651,30 +1750,32 @@ Memories:
 +-------------------------+--------+
 |                         |   FF   |
 +-------------------------+--------+
-|      Delta_reg_305      |   32   |
-|Phasors_im_addr_1_reg_325|    2   |
-|Phasors_im_addr_2_reg_345|    2   |
-| Phasors_im_addr_reg_315 |    2   |
-|Phasors_im_load_1_reg_330|   32   |
-|Phasors_re_addr_1_reg_320|    2   |
-|Phasors_re_addr_2_reg_340|    2   |
-| Phasors_re_addr_reg_310 |    2   |
-|Phasors_re_load_1_reg_335|   32   |
-|     angle_1_reg_355     |   32   |
-|     angle_2_reg_360     |   32   |
-|      angle_reg_350      |   32   |
-|        c_reg_295        |   32   |
-|        f_reg_300        |   32   |
-|         reg_265         |   32   |
-|         reg_272         |   32   |
-|         reg_278         |   32   |
-|         reg_284         |   32   |
-|         reg_290         |   32   |
-|    tmp_i_108_reg_375    |   32   |
-|    x_assign_1_reg_365   |   32   |
-|    x_assign_2_reg_370   |   32   |
+|      Delta_reg_292      |   32   |
+|Phasors_im_addr_1_reg_312|    2   |
+|Phasors_im_addr_2_reg_332|    2   |
+| Phasors_im_addr_reg_302 |    2   |
+|Phasors_im_load_1_reg_317|   32   |
+|Phasors_re_addr_1_reg_307|    2   |
+|Phasors_re_addr_2_reg_327|    2   |
+| Phasors_re_addr_reg_297 |    2   |
+|Phasors_re_load_1_reg_322|   32   |
+|     angle_1_reg_342     |   32   |
+|     angle_2_reg_347     |   32   |
+|      angle_reg_337      |   32   |
+|        c_reg_282        |   32   |
+|        f_reg_287        |   32   |
+|    mul15_1_i_reg_377    |   32   |
+|         reg_255         |   32   |
+|         reg_264         |   32   |
+|         reg_270         |   32   |
+|         reg_276         |   32   |
+|     tmp_58_i_reg_372    |   32   |
+|    tmp_i_108_reg_367    |   32   |
+|      tmp_i_reg_362      |   32   |
+|    x_assign_1_reg_352   |   32   |
+|    x_assign_2_reg_357   |   32   |
 +-------------------------+--------+
-|          Total          |   524  |
+|          Total          |   588  |
 +-------------------------+--------+
 
 * Multiplexer (MUX) list: 
@@ -1692,16 +1793,14 @@ Memories:
 | grp_atan2_cordic_float_s_fu_203 |  p1  |   2  |  32  |   64   ||    0    ||    9    |
 | grp_atan2_cordic_float_s_fu_203 |  p2  |   2  |  32  |   64   ||    0    ||    9    |
 | grp_generic_asin_float_s_fu_215 |  p1  |   2  |  32  |   64   ||    0    ||    9    |
-|            grp_fu_236           |  p0  |   6  |  32  |   192  ||    0    ||    31   |
+|            grp_fu_236           |  p0  |   4  |  32  |   128  ||    0    ||    20   |
 |            grp_fu_236           |  p1  |   3  |  32  |   96   ||    0    ||    9    |
-|            grp_fu_245           |  p0  |   2  |  32  |   64   ||    0    ||    9    |
-|            grp_fu_253           |  p0  |   4  |  32  |   128  ||    0    ||    20   |
-|            grp_fu_253           |  p1  |   3  |  32  |   96   ||    0    ||    14   |
-|            grp_fu_260           |  p1  |   2  |  32  |   64   ||    0    ||    9    |
-|             reg_272             |  p0  |   2  |  32  |   64   ||    0    ||    9    |
-|             reg_278             |  p0  |   2  |  32  |   64   ||    0    ||    9    |
+|            grp_fu_247           |  p0  |   3  |  32  |   96   ||    0    ||    14   |
+|            grp_fu_247           |  p1  |   2  |  32  |   64   ||    0    ||    9    |
+|             reg_270             |  p0  |   2  |  32  |   64   ||    0    ||    9    |
+|             reg_276             |  p0  |   2  |  32  |   64   ||    0    ||    9    |
 |---------------------------------|------|------|------|--------||---------||---------||---------|
-|              Total              |      |      |      |  1236  ||  8.799  ||    0    ||   241   |
+|              Total              |      |      |      |   980  ||  7.749  ||    0    ||   201   |
 |---------------------------------|------|------|------|--------||---------||---------||---------|
 
 
@@ -1710,10 +1809,10 @@ Memories:
 +-----------+--------+--------+--------+--------+--------+--------+
 |           |  BRAM  |   DSP  |  Delay |   FF   |   LUT  |  URAM  |
 +-----------+--------+--------+--------+--------+--------+--------+
-|  Function |    -   |   10   |   13   |  3166  |  13925 |    -   |
+|  Function |    -   |   10   |   15   |  3796  |  14029 |    -   |
 |   Memory  |    0   |    -   |    -   |   192  |    6   |    0   |
-|Multiplexer|    -   |    -   |    8   |    0   |   241  |    -   |
-|  Register |    -   |    -   |    -   |   524  |    -   |    -   |
+|Multiplexer|    -   |    -   |    7   |    0   |   201  |    -   |
+|  Register |    -   |    -   |    -   |   588  |    -   |    -   |
 +-----------+--------+--------+--------+--------+--------+--------+
-|   Total   |    0   |   10   |   21   |  3882  |  14172 |    0   |
+|   Total   |    0   |   10   |   23   |  4576  |  14236 |    0   |
 +-----------+--------+--------+--------+--------+--------+--------+

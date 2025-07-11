@@ -261,7 +261,7 @@ entry:5 %specaxissidechannel_ln0 = specaxissidechannel void @_ssdm_op_SpecAXISSi
 
 <Node id="13" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
+entry:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -276,7 +276,7 @@ entry:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %ve
 
 <Node id="14" bw="0" op_0_bw="0" op_1_bw="1" op_2_bw="32" op_3_bw="0" op_4_bw="32" op_5_bw="32" op_6_bw="0" op_7_bw="32" op_8_bw="32" op_9_bw="0" op_10_bw="0" op_11_bw="0" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="32" op_16_bw="0" op_17_bw="0" op_18_bw="32" op_19_bw="32" op_20_bw="32">
 <![CDATA[
-entry:7 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i1 %outStrm_V_last_V, i32 %outStrm_V_data_V, void @empty_46, i32 1, i32 1, void @empty_19, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
+entry:7 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i1 %outStrm_V_last_V, i32 %outStrm_V_data_V, void @empty_31, i32 1, i32 1, void @empty_18, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -621,10 +621,10 @@ VITIS_LOOP_47_2.i:1 %call_ln0 = call void @package_output<4>_Pipeline_VITIS_LOOP
 
 <Node id="46" bw="0">
 <![CDATA[
-VITIS_LOOP_47_2.i:2 %ret_ln137 = ret
+VITIS_LOOP_47_2.i:2 %ret_ln128 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln137"/></StgValue>
+<StgValue><ssdm name="ret_ln128"/></StgValue>
 </operation>
 </state>
 </state_list>
@@ -771,17 +771,17 @@ VITIS_LOOP_47_2.i:2 %ret_ln137 = ret
 </dataflow>
 <dataflow id="135" from="StgValue_95" to="specinterface_ln0" fromId="95" toId="21">
 </dataflow>
-<dataflow id="137" from="empty_15" to="specinterface_ln0" fromId="136" toId="21">
+<dataflow id="137" from="empty_14" to="specinterface_ln0" fromId="136" toId="21">
 </dataflow>
 <dataflow id="138" from="StgValue_95" to="specinterface_ln0" fromId="95" toId="21">
 </dataflow>
 <dataflow id="139" from="StgValue_95" to="specinterface_ln0" fromId="95" toId="21">
 </dataflow>
-<dataflow id="140" from="empty_15" to="specinterface_ln0" fromId="136" toId="21">
+<dataflow id="140" from="empty_14" to="specinterface_ln0" fromId="136" toId="21">
 </dataflow>
-<dataflow id="141" from="empty_15" to="specinterface_ln0" fromId="136" toId="21">
+<dataflow id="141" from="empty_14" to="specinterface_ln0" fromId="136" toId="21">
 </dataflow>
-<dataflow id="142" from="empty_15" to="specinterface_ln0" fromId="136" toId="21">
+<dataflow id="142" from="empty_14" to="specinterface_ln0" fromId="136" toId="21">
 </dataflow>
 <dataflow id="143" from="StgValue_95" to="specinterface_ln0" fromId="95" toId="21">
 </dataflow>
@@ -791,9 +791,9 @@ VITIS_LOOP_47_2.i:2 %ret_ln137 = ret
 </dataflow>
 <dataflow id="146" from="StgValue_95" to="specinterface_ln0" fromId="95" toId="21">
 </dataflow>
-<dataflow id="147" from="empty_15" to="specinterface_ln0" fromId="136" toId="21">
+<dataflow id="147" from="empty_14" to="specinterface_ln0" fromId="136" toId="21">
 </dataflow>
-<dataflow id="148" from="empty_15" to="specinterface_ln0" fromId="136" toId="21">
+<dataflow id="148" from="empty_14" to="specinterface_ln0" fromId="136" toId="21">
 </dataflow>
 <dataflow id="149" from="StgValue_114" to="specinterface_ln0" fromId="114" toId="21">
 </dataflow>
@@ -807,23 +807,23 @@ VITIS_LOOP_47_2.i:2 %ret_ln137 = ret
 </dataflow>
 <dataflow id="154" from="outStrm_V_data_V" to="specinterface_ln0" fromId="55" toId="22">
 </dataflow>
-<dataflow id="156" from="empty_46" to="specinterface_ln0" fromId="155" toId="22">
+<dataflow id="156" from="empty_31" to="specinterface_ln0" fromId="155" toId="22">
 </dataflow>
 <dataflow id="158" from="StgValue_157" to="specinterface_ln0" fromId="157" toId="22">
 </dataflow>
 <dataflow id="159" from="StgValue_157" to="specinterface_ln0" fromId="157" toId="22">
 </dataflow>
-<dataflow id="161" from="empty_19" to="specinterface_ln0" fromId="160" toId="22">
+<dataflow id="161" from="empty_18" to="specinterface_ln0" fromId="160" toId="22">
 </dataflow>
 <dataflow id="162" from="StgValue_95" to="specinterface_ln0" fromId="95" toId="22">
 </dataflow>
 <dataflow id="163" from="StgValue_95" to="specinterface_ln0" fromId="95" toId="22">
 </dataflow>
-<dataflow id="164" from="empty_15" to="specinterface_ln0" fromId="136" toId="22">
+<dataflow id="164" from="empty_14" to="specinterface_ln0" fromId="136" toId="22">
 </dataflow>
-<dataflow id="165" from="empty_15" to="specinterface_ln0" fromId="136" toId="22">
+<dataflow id="165" from="empty_14" to="specinterface_ln0" fromId="136" toId="22">
 </dataflow>
-<dataflow id="166" from="empty_15" to="specinterface_ln0" fromId="136" toId="22">
+<dataflow id="166" from="empty_14" to="specinterface_ln0" fromId="136" toId="22">
 </dataflow>
 <dataflow id="167" from="StgValue_95" to="specinterface_ln0" fromId="95" toId="22">
 </dataflow>
@@ -833,9 +833,9 @@ VITIS_LOOP_47_2.i:2 %ret_ln137 = ret
 </dataflow>
 <dataflow id="170" from="StgValue_95" to="specinterface_ln0" fromId="95" toId="22">
 </dataflow>
-<dataflow id="171" from="empty_15" to="specinterface_ln0" fromId="136" toId="22">
+<dataflow id="171" from="empty_14" to="specinterface_ln0" fromId="136" toId="22">
 </dataflow>
-<dataflow id="172" from="empty_15" to="specinterface_ln0" fromId="136" toId="22">
+<dataflow id="172" from="empty_14" to="specinterface_ln0" fromId="136" toId="22">
 </dataflow>
 <dataflow id="173" from="StgValue_114" to="specinterface_ln0" fromId="114" toId="22">
 </dataflow>

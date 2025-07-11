@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'diagonal_loading_3_s'" level="0">
-<item name = "Date">Fri Jul 11 15:55:43 2025
+<item name = "Date">Fri Jul 11 19:02:45 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">40.00 ns, 15.047 ns, 10.80 ns</column>
+<column name="ap_clk">10.00 ns, 6.886 ns, 2.70 ns</column>
 </table>
 </item>
 </section>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">11, 11, 0.440 us, 0.440 us, 9, 9, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="">15, 15, 0.150 us, 0.150 us, 9, 9, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Detail">
@@ -35,7 +35,7 @@
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- VITIS_LOOP_10_1_VITIS_LOOP_11_2">9, 9, 2, 1, 1, 9, yes</column>
+<column name="- VITIS_LOOP_10_1_VITIS_LOOP_11_2">13, 13, 6, 1, 1, 9, yes</column>
 </table>
 </item>
 </section>
@@ -50,10 +50,10 @@
 <column name="DSP">-, -, -, -, -</column>
 <column name="Expression">-, -, 0, 106, -</column>
 <column name="FIFO">-, -, -, -, -</column>
-<column name="Instance">-, 2, 177, 194, -</column>
+<column name="Instance">-, 2, 227, 214, -</column>
 <column name="Memory">-, -, -, -, -</column>
 <column name="Multiplexer">-, -, 0, 99, -</column>
-<column name="Register">-, -, 79, -, -</column>
+<column name="Register">-, -, 343, 96, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
 <specialColumn name="Utilization (%)">0, ~0, ~0, ~0, 0</specialColumn>
 </table>
@@ -62,7 +62,7 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="fadd_32ns_32ns_32_2_full_dsp_1_U637">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="fadd_32ns_32ns_32_4_full_dsp_1_U669">fadd_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -79,26 +79,26 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="add_ln10_fu_171_p2">+, 0, 0, 12, 4, 1</column>
-<column name="c_fu_165_p2">+, 0, 0, 9, 2, 1</column>
+<column name="add_ln10_fu_166_p2">+, 0, 0, 12, 4, 1</column>
+<column name="c_fu_160_p2">+, 0, 0, 9, 2, 1</column>
 <column name="r_fu_118_p2">+, 0, 0, 9, 2, 1</column>
-<column name="ap_condition_237">and, 0, 0, 2, 1, 1</column>
-<column name="ap_condition_95">and, 0, 0, 2, 1, 1</column>
-<column name="icmp_ln10_fu_183_p2">icmp, 0, 0, 12, 4, 5</column>
-<column name="icmp_ln11_fu_177_p2">icmp, 0, 0, 9, 2, 2</column>
-<column name="icmp_ln14_fu_159_p2">icmp, 0, 0, 9, 2, 2</column>
+<column name="ap_condition_115">and, 0, 0, 2, 1, 1</column>
+<column name="ap_condition_286">and, 0, 0, 2, 1, 1</column>
+<column name="icmp_ln10_fu_178_p2">icmp, 0, 0, 12, 4, 5</column>
+<column name="icmp_ln11_fu_172_p2">icmp, 0, 0, 9, 2, 2</column>
+<column name="icmp_ln14_fu_154_p2">icmp, 0, 0, 9, 2, 2</column>
 <column name="ap_block_pp0_stage0_01001">or, 0, 0, 2, 1, 1</column>
 <column name="ap_block_state1_pp0_stage0_iter0">or, 0, 0, 2, 1, 1</column>
 <column name="r_12_fu_132_p3">select, 0, 0, 2, 1, 2</column>
 <column name="select_ln10_fu_124_p3">select, 0, 0, 2, 1, 1</column>
-<column name="select_ln14_fu_204_p3">select, 0, 0, 32, 1, 32</column>
+<column name="select_ln14_fu_203_p3">select, 0, 0, 32, 1, 32</column>
 <column name="ap_enable_pp0">xor, 0, 0, 2, 1, 2</column>
 </table>
 </item>
 <item name = "Multiplexer"><table name="" hasTotal="1">
 <keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
 <column name="ap_done_int">9, 2, 1, 2</column>
-<column name="ap_loop_exit_ready_pp0_iter1_reg">9, 2, 1, 2</column>
+<column name="ap_loop_exit_ready_pp0_iter5_reg">9, 2, 1, 2</column>
 <column name="ap_phi_mux_icmp_ln115_phi_fu_82_p4">9, 2, 1, 2</column>
 <column name="ap_sig_allocacmp_c_0114_load">9, 2, 2, 4</column>
 <column name="ap_sig_allocacmp_indvar_flatten2_load">9, 2, 4, 8</column>
@@ -115,15 +115,28 @@
 <column name="ap_CS_fsm">1, 0, 1, 0</column>
 <column name="ap_done_reg">1, 0, 1, 0</column>
 <column name="ap_enable_reg_pp0_iter1">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter2">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter3">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter4">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter5">1, 0, 1, 0</column>
 <column name="ap_loop_exit_ready_pp0_iter1_reg">1, 0, 1, 0</column>
+<column name="ap_loop_exit_ready_pp0_iter2_reg">1, 0, 1, 0</column>
+<column name="ap_loop_exit_ready_pp0_iter3_reg">1, 0, 1, 0</column>
+<column name="ap_loop_exit_ready_pp0_iter4_reg">1, 0, 1, 0</column>
+<column name="ap_loop_exit_ready_pp0_iter5_reg">1, 0, 1, 0</column>
 <column name="c_0114_fu_62">2, 0, 2, 0</column>
-<column name="icmp_ln10_reg_264">1, 0, 1, 0</column>
-<column name="icmp_ln11_reg_259">1, 0, 1, 0</column>
-<column name="icmp_ln14_reg_254">1, 0, 1, 0</column>
+<column name="icmp_ln10_reg_261">1, 0, 1, 0</column>
+<column name="icmp_ln11_reg_256">1, 0, 1, 0</column>
+<column name="icmp_ln14_reg_251">1, 0, 1, 0</column>
 <column name="indvar_flatten2_fu_54">4, 0, 4, 0</column>
 <column name="r_0123_fu_58">2, 0, 2, 0</column>
-<column name="trunc_ln13_1_reg_243">32, 0, 32, 0</column>
-<column name="val_re_reg_248">32, 0, 32, 0</column>
+<column name="select_ln14_reg_271">32, 0, 32, 0</column>
+<column name="trunc_ln13_1_reg_246">32, 0, 32, 0</column>
+<column name="trunc_ln13_reg_241">32, 0, 32, 0</column>
+<column name="val_re_reg_265">32, 0, 32, 0</column>
+<column name="icmp_ln14_reg_251">64, 32, 1, 0</column>
+<column name="trunc_ln13_1_reg_246">64, 32, 32, 0</column>
+<column name="val_re_reg_265">64, 32, 32, 0</column>
 </table>
 </item>
 </section>

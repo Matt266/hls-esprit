@@ -65,7 +65,7 @@ attribute shreg_extract : string;
     signal i_fu_40 : STD_LOGIC_VECTOR (2 downto 0) := "000";
     signal add_ln76_fu_91_p2 : STD_LOGIC_VECTOR (2 downto 0);
     signal ap_loop_init : STD_LOGIC;
-    signal ap_sig_allocacmp_i_3 : STD_LOGIC_VECTOR (2 downto 0);
+    signal ap_sig_allocacmp_i_8 : STD_LOGIC_VECTOR (2 downto 0);
     signal p_0_fu_116_p3 : STD_LOGIC_VECTOR (63 downto 0);
     signal ap_block_pp0_stage0_01001 : BOOLEAN;
     signal vectorXStrm_write_local : STD_LOGIC;
@@ -187,7 +187,7 @@ begin
                 ap_NS_fsm <= "X";
         end case;
     end process;
-    add_ln76_fu_91_p2 <= std_logic_vector(unsigned(ap_sig_allocacmp_i_3) + unsigned(ap_const_lv3_1));
+    add_ln76_fu_91_p2 <= std_logic_vector(unsigned(ap_sig_allocacmp_i_8) + unsigned(ap_const_lv3_1));
     ap_CS_fsm_pp0_stage0 <= ap_CS_fsm(0);
         ap_block_pp0_stage0 <= not((ap_const_boolean_1 = ap_const_boolean_1));
 
@@ -270,18 +270,18 @@ begin
     end process;
 
 
-    ap_sig_allocacmp_i_3_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_block_pp0_stage0, i_fu_40, ap_loop_init)
+    ap_sig_allocacmp_i_8_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_block_pp0_stage0, i_fu_40, ap_loop_init)
     begin
         if (((ap_loop_init = ap_const_logic_1) and (ap_const_boolean_0 = ap_block_pp0_stage0) and (ap_const_logic_1 = ap_CS_fsm_pp0_stage0))) then 
-            ap_sig_allocacmp_i_3 <= ap_const_lv3_0;
+            ap_sig_allocacmp_i_8 <= ap_const_lv3_0;
         else 
-            ap_sig_allocacmp_i_3 <= i_fu_40;
+            ap_sig_allocacmp_i_8 <= i_fu_40;
         end if; 
     end process;
 
     bitcast_ln78_1_fu_112_p1 <= in_imag_q0;
     bitcast_ln78_fu_108_p1 <= in_real_q0;
-    icmp_ln76_fu_85_p2 <= "1" when (ap_sig_allocacmp_i_3 = ap_const_lv3_4) else "0";
+    icmp_ln76_fu_85_p2 <= "1" when (ap_sig_allocacmp_i_8 = ap_const_lv3_4) else "0";
     in_imag_address0 <= zext_ln76_fu_97_p1(2 - 1 downto 0);
     in_imag_ce0 <= in_imag_ce0_local;
 
@@ -329,5 +329,5 @@ begin
         end if; 
     end process;
 
-    zext_ln76_fu_97_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(ap_sig_allocacmp_i_3),64));
+    zext_ln76_fu_97_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(ap_sig_allocacmp_i_8),64));
 end behav;

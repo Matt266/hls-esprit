@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'backSubstitute_3_x_complex_x_complex_backSubstituteTraits_s'
 ================================================================
-* Date:           Fri Jul 11 15:55:55 2025
+* Date:           Fri Jul 11 19:02:58 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -17,11 +17,11 @@
 ================================================================
 + Timing: 
     * Summary: 
-    +--------+----------+-----------+------------+
-    |  Clock |  Target  | Estimated | Uncertainty|
-    +--------+----------+-----------+------------+
-    |ap_clk  |  40.00 ns|  25.306 ns|    10.80 ns|
-    +--------+----------+-----------+------------+
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.057 ns|     2.70 ns|
+    +--------+----------+----------+------------+
 
 + Latency: 
     * Summary: 
@@ -29,7 +29,7 @@
     |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
     |   min   |   max   |    min   |    max   | min | max |   Type  |
     +---------+---------+----------+----------+-----+-----+---------+
-    |       65|      146|  2.600 us|  5.840 us|   65|  146|       no|
+    |       71|      233|  0.710 us|  2.330 us|   71|  233|       no|
     +---------+---------+----------+----------+-----+-----+---------+
 
     + Detail: 
@@ -38,9 +38,9 @@
         |                                                                                      |                                                                            |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
         |                                       Instance                                       |                                   Module                                   |   min   |   max   |    min   |    max   | min | max |                      Type                     |
         +--------------------------------------------------------------------------------------+----------------------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-        |grp_backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2_fu_40                   |backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2                   |       11|       11|  0.440 us|  0.440 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50  |backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s  |       38|      119|  1.520 us|  4.760 us|   38|  119|                                             no|
-        |grp_backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4_fu_58                   |backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4                   |       11|       11|  0.440 us|  0.440 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2_fu_40                   |backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2                   |       11|       11|  0.110 us|  0.110 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50  |backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s  |       44|      206|  0.440 us|  2.060 us|   44|  206|                                             no|
+        |grp_backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4_fu_58                   |backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4                   |       11|       11|  0.110 us|  0.110 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
         +--------------------------------------------------------------------------------------+----------------------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
 
         * Loop: 
@@ -58,12 +58,12 @@
 |DSP              |        -|     -|       -|       -|    -|
 |Expression       |        -|     -|       0|       2|    -|
 |FIFO             |        -|     -|       -|       -|    -|
-|Instance         |        0|    20|    2593|    2599|    0|
+|Instance         |        0|    20|    3399|    2743|    0|
 |Memory           |        0|     -|     192|      20|    0|
 |Multiplexer      |        -|     -|       0|     248|    -|
 |Register         |        -|     -|      10|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|    20|    2795|    2869|    0|
+|Total            |        0|    20|    3601|    3013|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
@@ -75,11 +75,11 @@
     +--------------------------------------------------------------------------------------+----------------------------------------------------------------------------+---------+----+------+------+-----+
     |                                       Instance                                       |                                   Module                                   | BRAM_18K| DSP|  FF  |  LUT | URAM|
     +--------------------------------------------------------------------------------------+----------------------------------------------------------------------------+---------+----+------+------+-----+
-    |grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50  |backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s  |        0|  20|  2571|  2309|    0|
+    |grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s_fu_50  |backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s  |        0|  20|  3377|  2453|    0|
     |grp_backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2_fu_40                   |backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2                   |        0|   0|    11|   136|    0|
     |grp_backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4_fu_58                   |backSubstitute_Pipeline_VITIS_LOOP_390_3_VITIS_LOOP_391_4                   |        0|   0|    11|   154|    0|
     +--------------------------------------------------------------------------------------+----------------------------------------------------------------------------+---------+----+------+------+-----+
-    |Total                                                                                 |                                                                            |        0|  20|  2593|  2599|    0|
+    |Total                                                                                 |                                                                            |        0|  20|  3399|  2743|    0|
     +--------------------------------------------------------------------------------------+----------------------------------------------------------------------------+---------+----+------+------+-----+
 
     * DSP: 

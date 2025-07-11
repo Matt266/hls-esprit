@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'partition_least_squares_4_s'
 ================================================================
-* Date:           Fri Jul 11 15:55:42 2025
+* Date:           Fri Jul 11 19:02:45 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+----------+------------+
     |  Clock |  Target  | Estimated| Uncertainty|
     +--------+----------+----------+------------+
-    |ap_clk  |  40.00 ns|  2.721 ns|    10.80 ns|
+    |ap_clk  |  10.00 ns|  2.721 ns|     2.70 ns|
     +--------+----------+----------+------------+
 
 + Latency: 
@@ -29,7 +29,7 @@
     |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
     |   min   |   max   |    min   |    max   | min | max |   Type  |
     +---------+---------+----------+----------+-----+-----+---------+
-    |       46|       46|  1.840 us|  1.840 us|   46|   46|       no|
+    |       46|       46|  0.460 us|  0.460 us|   46|   46|       no|
     +---------+---------+----------+----------+-----+-----+---------+
 
     + Detail: 
@@ -38,9 +38,9 @@
         |                                                                              |                                                                    |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
         |                                   Instance                                   |                               Module                               |   min   |   max   |    min   |    max   | min | max |                      Type                     |
         +------------------------------------------------------------------------------+--------------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-        |grp_partition_least_squares_4_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2_fu_60  |partition_least_squares_4_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2  |       18|       18|  0.720 us|  0.720 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_partition_least_squares_4_Pipeline_VITIS_LOOP_41_3_VITIS_LOOP_42_4_fu_68  |partition_least_squares_4_Pipeline_VITIS_LOOP_41_3_VITIS_LOOP_42_4  |       11|       11|  0.440 us|  0.440 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6_fu_79  |partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6  |       11|       11|  0.440 us|  0.440 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_partition_least_squares_4_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2_fu_60  |partition_least_squares_4_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2  |       18|       18|  0.180 us|  0.180 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_partition_least_squares_4_Pipeline_VITIS_LOOP_41_3_VITIS_LOOP_42_4_fu_68  |partition_least_squares_4_Pipeline_VITIS_LOOP_41_3_VITIS_LOOP_42_4  |       11|       11|  0.110 us|  0.110 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6_fu_79  |partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6  |       11|       11|  0.110 us|  0.110 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
         +------------------------------------------------------------------------------+--------------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
 
         * Loop: 

@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu48dr-ffvg1517-2-e</Part>
 <TopModelName>welford_covariance_4_Pipeline_calc_mean_next</TopModelName>
-<TargetClockPeriod>40.00</TargetClockPeriod>
-<ClockUncertainty>10.80</ClockUncertainty>
+<TargetClockPeriod>10.00</TargetClockPeriod>
+<ClockUncertainty>2.70</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -18,27 +18,27 @@
 <PipelineType>loop auto-rewind stp(delay=0 clock cycles(s))</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>17.621</EstimatedClockPeriod>
+<EstimatedClockPeriod>7.057</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>13</Best-caseLatency>
-<Average-caseLatency>13</Average-caseLatency>
-<Worst-caseLatency>13</Worst-caseLatency>
-<Best-caseRealTimeLatency>0.520 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>0.520 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>0.520 us</Worst-caseRealTimeLatency>
+<Best-caseLatency>22</Best-caseLatency>
+<Average-caseLatency>22</Average-caseLatency>
+<Worst-caseLatency>22</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.220 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.220 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.220 us</Worst-caseRealTimeLatency>
 <Interval-min>5</Interval-min>
 <Interval-max>5</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
 <calc_mean_next>
-<Slack>29.20</Slack>
+<Slack>7.30</Slack>
 <TripCount>4</TripCount>
-<Latency>11</Latency>
-<AbsoluteTimeLatency>440</AbsoluteTimeLatency>
+<Latency>20</Latency>
+<AbsoluteTimeLatency>200</AbsoluteTimeLatency>
 <PipelineII>1</PipelineII>
-<PipelineDepth>9</PipelineDepth>
+<PipelineDepth>18</PipelineDepth>
 <InstanceList>
 </InstanceList>
 </calc_mean_next>
@@ -60,7 +60,7 @@
 
 <AreaEstimates>
 <Resources>
-<FF>727</FF>
+<FF>745</FF>
 <LUT>340</LUT>
 <BRAM_18K>0</BRAM_18K>
 <DSP>0</DSP>
@@ -141,6 +141,61 @@
 <Dir>out</Dir>
 <Bits>1</Bits>
 <Attribute>control</Attribute>
+</RtlPorts>
+<RtlPorts>
+<name>grp_fu_1983_p_din0</name>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
+<Type>return value</Type>
+<Scope></Scope>
+<IOProtocol>ap_ctrl_hs</IOProtocol>
+<IOConfig></IOConfig>
+<Dir>out</Dir>
+<Bits>32</Bits>
+<Attribute>data</Attribute>
+</RtlPorts>
+<RtlPorts>
+<name>grp_fu_1983_p_din1</name>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
+<Type>return value</Type>
+<Scope></Scope>
+<IOProtocol>ap_ctrl_hs</IOProtocol>
+<IOConfig></IOConfig>
+<Dir>out</Dir>
+<Bits>32</Bits>
+<Attribute>data</Attribute>
+</RtlPorts>
+<RtlPorts>
+<name>grp_fu_1983_p_opcode</name>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
+<Type>return value</Type>
+<Scope></Scope>
+<IOProtocol>ap_ctrl_hs</IOProtocol>
+<IOConfig></IOConfig>
+<Dir>out</Dir>
+<Bits>2</Bits>
+<Attribute>data</Attribute>
+</RtlPorts>
+<RtlPorts>
+<name>grp_fu_1983_p_dout0</name>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
+<Type>return value</Type>
+<Scope></Scope>
+<IOProtocol>ap_ctrl_hs</IOProtocol>
+<IOConfig></IOConfig>
+<Dir>in</Dir>
+<Bits>32</Bits>
+<Attribute>data</Attribute>
+</RtlPorts>
+<RtlPorts>
+<name>grp_fu_1983_p_ce</name>
+<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
+<Type>return value</Type>
+<Scope></Scope>
+<IOProtocol>ap_ctrl_hs</IOProtocol>
+<IOConfig></IOConfig>
+<Dir>out</Dir>
+<Bits>1</Bits>
+<Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_1987_p_din0</name>
@@ -227,7 +282,7 @@
 <IOProtocol>ap_ctrl_hs</IOProtocol>
 <IOConfig></IOConfig>
 <Dir>out</Dir>
-<Bits>2</Bits>
+<Bits>1</Bits>
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
@@ -330,17 +385,6 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1999_p_opcode</name>
-<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
-<Type>return value</Type>
-<Scope></Scope>
-<IOProtocol>ap_ctrl_hs</IOProtocol>
-<IOConfig></IOConfig>
-<Dir>out</Dir>
-<Bits>1</Bits>
-<Attribute>data</Attribute>
-</RtlPorts>
-<RtlPorts>
 <name>grp_fu_1999_p_dout0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
@@ -397,50 +441,6 @@
 </RtlPorts>
 <RtlPorts>
 <name>grp_fu_2003_p_ce</name>
-<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
-<Type>return value</Type>
-<Scope></Scope>
-<IOProtocol>ap_ctrl_hs</IOProtocol>
-<IOConfig></IOConfig>
-<Dir>out</Dir>
-<Bits>1</Bits>
-<Attribute>data</Attribute>
-</RtlPorts>
-<RtlPorts>
-<name>grp_fu_2007_p_din0</name>
-<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
-<Type>return value</Type>
-<Scope></Scope>
-<IOProtocol>ap_ctrl_hs</IOProtocol>
-<IOConfig></IOConfig>
-<Dir>out</Dir>
-<Bits>32</Bits>
-<Attribute>data</Attribute>
-</RtlPorts>
-<RtlPorts>
-<name>grp_fu_2007_p_din1</name>
-<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
-<Type>return value</Type>
-<Scope></Scope>
-<IOProtocol>ap_ctrl_hs</IOProtocol>
-<IOConfig></IOConfig>
-<Dir>out</Dir>
-<Bits>32</Bits>
-<Attribute>data</Attribute>
-</RtlPorts>
-<RtlPorts>
-<name>grp_fu_2007_p_dout0</name>
-<Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
-<Type>return value</Type>
-<Scope></Scope>
-<IOProtocol>ap_ctrl_hs</IOProtocol>
-<IOConfig></IOConfig>
-<Dir>in</Dir>
-<Bits>32</Bits>
-<Attribute>data</Attribute>
-</RtlPorts>
-<RtlPorts>
-<name>grp_fu_2007_p_ce</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_calc_mean_next</Object>
 <Type>return value</Type>
 <Scope></Scope>

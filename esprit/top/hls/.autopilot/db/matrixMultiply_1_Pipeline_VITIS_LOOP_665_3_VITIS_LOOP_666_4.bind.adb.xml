@@ -70,7 +70,7 @@ newFuncRoot:2 %indvar_flatten6 = alloca i32 1
 
 <Node id="13" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm3, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
+newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm3, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -390,7 +390,7 @@ for.inc27:9 %zext_ln666 = zext i3 %select_ln665
 
 <Node id="34" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc27:10 %specpipeline_ln667 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15
+for.inc27:10 %specpipeline_ln667 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln667"/></StgValue>
@@ -917,17 +917,17 @@ arrayidx232.19.exit:4 %br_ln666 = br void %for.inc24
 </dataflow>
 <dataflow id="89" from="StgValue_87" to="specinterface_ln0" fromId="87" toId="8">
 </dataflow>
-<dataflow id="91" from="empty_15" to="specinterface_ln0" fromId="90" toId="8">
+<dataflow id="91" from="empty_14" to="specinterface_ln0" fromId="90" toId="8">
 </dataflow>
 <dataflow id="92" from="StgValue_87" to="specinterface_ln0" fromId="87" toId="8">
 </dataflow>
 <dataflow id="93" from="StgValue_87" to="specinterface_ln0" fromId="87" toId="8">
 </dataflow>
-<dataflow id="94" from="empty_15" to="specinterface_ln0" fromId="90" toId="8">
+<dataflow id="94" from="empty_14" to="specinterface_ln0" fromId="90" toId="8">
 </dataflow>
-<dataflow id="95" from="empty_15" to="specinterface_ln0" fromId="90" toId="8">
+<dataflow id="95" from="empty_14" to="specinterface_ln0" fromId="90" toId="8">
 </dataflow>
-<dataflow id="96" from="empty_15" to="specinterface_ln0" fromId="90" toId="8">
+<dataflow id="96" from="empty_14" to="specinterface_ln0" fromId="90" toId="8">
 </dataflow>
 <dataflow id="97" from="StgValue_87" to="specinterface_ln0" fromId="87" toId="8">
 </dataflow>
@@ -937,9 +937,9 @@ arrayidx232.19.exit:4 %br_ln666 = br void %for.inc24
 </dataflow>
 <dataflow id="100" from="StgValue_87" to="specinterface_ln0" fromId="87" toId="8">
 </dataflow>
-<dataflow id="101" from="empty_15" to="specinterface_ln0" fromId="90" toId="8">
+<dataflow id="101" from="empty_14" to="specinterface_ln0" fromId="90" toId="8">
 </dataflow>
-<dataflow id="102" from="empty_15" to="specinterface_ln0" fromId="90" toId="8">
+<dataflow id="102" from="empty_14" to="specinterface_ln0" fromId="90" toId="8">
 </dataflow>
 <dataflow id="104" from="StgValue_103" to="specinterface_ln0" fromId="103" toId="8">
 </dataflow>
@@ -1025,7 +1025,7 @@ arrayidx232.19.exit:4 %br_ln666 = br void %for.inc24
 </dataflow>
 <dataflow id="156" from="StgValue_87" to="specpipeline_ln667" fromId="87" toId="28">
 </dataflow>
-<dataflow id="157" from="empty_15" to="specpipeline_ln667" fromId="90" toId="28">
+<dataflow id="157" from="empty_14" to="specpipeline_ln667" fromId="90" toId="28">
 </dataflow>
 <dataflow id="158" from="B_re" to="B_re_addr" fromId="76" toId="29">
 </dataflow>

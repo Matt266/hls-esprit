@@ -1056,8 +1056,8 @@
         <mDepth>-1</mDepth>
         <mMinTripCount>-1</mMinTripCount>
         <mMaxTripCount>-1</mMaxTripCount>
-        <mMinLatency>65</mMinLatency>
-        <mMaxLatency>146</mMaxLatency>
+        <mMinLatency>71</mMinLatency>
+        <mMaxLatency>233</mMaxLatency>
         <mIsDfPipe>0</mIsDfPipe>
         <mDfPipe class_id="-1"/>
       </item>
@@ -1288,11 +1288,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>2571</second>
+              <second>3377</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>2309</second>
+              <second>2453</second>
             </item>
             <item>
               <first>URAM</first>

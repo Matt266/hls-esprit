@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'partition_least_squares_4_Pipeline_VITIS_LOOP_41_3_VITIS_LOOP_42_4'
 ================================================================
-* Date:           Fri Jul 11 15:54:01 2025
+* Date:           Fri Jul 11 19:01:15 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+----------+------------+
     |  Clock |  Target  | Estimated| Uncertainty|
     +--------+----------+----------+------------+
-    |ap_clk  |  40.00 ns|  2.170 ns|    10.80 ns|
+    |ap_clk  |  10.00 ns|  2.170 ns|     2.70 ns|
     +--------+----------+----------+------------+
 
 + Latency: 
@@ -29,7 +29,7 @@
     |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
     |   min   |   max   |    min   |    max   | min | max |                      Type                     |
     +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-    |       11|       11|  0.440 us|  0.440 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
+    |       11|       11|  0.110 us|  0.110 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
     +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
 
     + Detail: 
@@ -108,11 +108,11 @@ ST_1 : Operation 24 [1/1] (0.00ns) (grouped into LUT with out node select_ln41_2
 ST_1 : Operation 25 [1/1] (0.54ns)   --->   "%indvars_iv_next48_i99 = add i2 %r_load, i2 1"   --->   Operation 25 'add' 'indvars_iv_next48_i99' <Predicate = (!icmp_ln41)> <Delay = 0.54> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_1 : Operation 26 [1/1] (0.17ns)   --->   "%select_ln41_1 = select i1 %icmp_ln42, i2 %indvars_iv_next48_i99, i2 %r_load" [./esprit_utils.hpp:41->./esprit.hpp:54]   --->   Operation 26 'select' 'select_ln41_1' <Predicate = (!icmp_ln41)> <Delay = 0.17> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.17> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
 ST_1 : Operation 27 [1/1] (0.28ns) (out node of the LUT)   --->   "%select_ln41_2 = select i1 %icmp_ln42, i2 %indvars_iv_next48_i_mid1, i2 %indvars_iv_next48_i99" [./esprit_utils.hpp:41->./esprit.hpp:54]   --->   Operation 27 'select' 'select_ln41_2' <Predicate = (!icmp_ln41)> <Delay = 0.28> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.17> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
-ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%tmp_34 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %select_ln41_1, i2 %select_ln41" [./esprit_utils.hpp:48->./esprit.hpp:54]   --->   Operation 28 'bitconcatenate' 'tmp_34' <Predicate = (!icmp_ln41)> <Delay = 0.00>
-ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%zext_ln48 = zext i4 %tmp_34" [./esprit_utils.hpp:48->./esprit.hpp:54]   --->   Operation 29 'zext' 'zext_ln48' <Predicate = (!icmp_ln41)> <Delay = 0.00>
+ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%tmp_37 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %select_ln41_1, i2 %select_ln41" [./esprit_utils.hpp:48->./esprit.hpp:54]   --->   Operation 28 'bitconcatenate' 'tmp_37' <Predicate = (!icmp_ln41)> <Delay = 0.00>
+ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%zext_ln48 = zext i4 %tmp_37" [./esprit_utils.hpp:48->./esprit.hpp:54]   --->   Operation 29 'zext' 'zext_ln48' <Predicate = (!icmp_ln41)> <Delay = 0.00>
 ST_1 : Operation 30 [1/1] (0.00ns)   --->   "%matrixEigvecs_re_addr = getelementptr i32 %matrixEigvecs_re, i64 0, i64 %zext_ln48" [./esprit_utils.hpp:48->./esprit.hpp:54]   --->   Operation 30 'getelementptr' 'matrixEigvecs_re_addr' <Predicate = (!icmp_ln41)> <Delay = 0.00>
-ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%tmp_35 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %select_ln41_2, i2 %select_ln41" [./esprit_utils.hpp:49->./esprit.hpp:54]   --->   Operation 31 'bitconcatenate' 'tmp_35' <Predicate = (!icmp_ln41)> <Delay = 0.00>
-ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%zext_ln49 = zext i4 %tmp_35" [./esprit_utils.hpp:49->./esprit.hpp:54]   --->   Operation 32 'zext' 'zext_ln49' <Predicate = (!icmp_ln41)> <Delay = 0.00>
+ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%tmp_38 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %select_ln41_2, i2 %select_ln41" [./esprit_utils.hpp:49->./esprit.hpp:54]   --->   Operation 31 'bitconcatenate' 'tmp_38' <Predicate = (!icmp_ln41)> <Delay = 0.00>
+ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%zext_ln49 = zext i4 %tmp_38" [./esprit_utils.hpp:49->./esprit.hpp:54]   --->   Operation 32 'zext' 'zext_ln49' <Predicate = (!icmp_ln41)> <Delay = 0.00>
 ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%matrixEigvecs_re_addr_1 = getelementptr i32 %matrixEigvecs_re, i64 0, i64 %zext_ln49" [./esprit_utils.hpp:49->./esprit.hpp:54]   --->   Operation 33 'getelementptr' 'matrixEigvecs_re_addr_1' <Predicate = (!icmp_ln41)> <Delay = 0.00>
 ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%matrixEigvecs_im_addr = getelementptr i32 %matrixEigvecs_im, i64 0, i64 %zext_ln48" [./esprit_utils.hpp:48->./esprit.hpp:54]   --->   Operation 34 'getelementptr' 'matrixEigvecs_im_addr' <Predicate = (!icmp_ln41)> <Delay = 0.00>
 ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%matrixEigvecs_im_addr_1 = getelementptr i32 %matrixEigvecs_im, i64 0, i64 %zext_ln49" [./esprit_utils.hpp:49->./esprit.hpp:54]   --->   Operation 35 'getelementptr' 'matrixEigvecs_im_addr_1' <Predicate = (!icmp_ln41)> <Delay = 0.00>
@@ -141,7 +141,7 @@ ST_2 : Operation 54 [1/1] (0.00ns)   --->   "%matrixA_re_addr = getelementptr i3
 ST_2 : Operation 55 [1/1] (0.00ns)   --->   "%matrixA_im_addr = getelementptr i32 %matrixA_im, i64 0, i64 %zext_ln55_1" [./esprit_utils.hpp:55->./esprit.hpp:54]   --->   Operation 55 'getelementptr' 'matrixA_im_addr' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 56 [1/1] (0.00ns)   --->   "%matrixB_re_addr = getelementptr i32 %matrixB_re, i64 0, i64 %zext_ln55_1" [./esprit_utils.hpp:56->./esprit.hpp:54]   --->   Operation 56 'getelementptr' 'matrixB_re_addr' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 57 [1/1] (0.00ns)   --->   "%matrixB_im_addr = getelementptr i32 %matrixB_im, i64 0, i64 %zext_ln55_1" [./esprit_utils.hpp:56->./esprit.hpp:54]   --->   Operation 57 'getelementptr' 'matrixB_im_addr' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 58 [1/1] (0.00ns)   --->   "%specpipeline_ln43 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15" [./esprit_utils.hpp:43->./esprit.hpp:54]   --->   Operation 58 'specpipeline' 'specpipeline_ln43' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 58 [1/1] (0.00ns)   --->   "%specpipeline_ln43 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14" [./esprit_utils.hpp:43->./esprit.hpp:54]   --->   Operation 58 'specpipeline' 'specpipeline_ln43' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 59 [1/2] (0.67ns)   --->   "%valA_re = load i4 %matrixEigvecs_re_addr" [./esprit_utils.hpp:48->./esprit.hpp:54]   --->   Operation 59 'load' 'valA_re' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 16> <RAM>
 ST_2 : Operation 60 [1/2] (0.67ns)   --->   "%valA_im = load i4 %matrixEigvecs_im_addr" [./esprit_utils.hpp:48->./esprit.hpp:54]   --->   Operation 60 'load' 'valA_im' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 16> <RAM>
 ST_2 : Operation 61 [1/2] (0.67ns)   --->   "%valB_re = load i4 %matrixEigvecs_re_addr_1" [./esprit_utils.hpp:49->./esprit.hpp:54]   --->   Operation 61 'load' 'valB_re' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 16> <RAM>
@@ -204,10 +204,10 @@ indvars_iv_next48_i_mid1 (bitconcatenate   ) [ 000]
 indvars_iv_next48_i99    (add              ) [ 000]
 select_ln41_1            (select           ) [ 011]
 select_ln41_2            (select           ) [ 000]
-tmp_34                   (bitconcatenate   ) [ 000]
+tmp_37                   (bitconcatenate   ) [ 000]
 zext_ln48                (zext             ) [ 000]
 matrixEigvecs_re_addr    (getelementptr    ) [ 011]
-tmp_35                   (bitconcatenate   ) [ 000]
+tmp_38                   (bitconcatenate   ) [ 000]
 zext_ln49                (zext             ) [ 000]
 matrixEigvecs_re_addr_1  (getelementptr    ) [ 011]
 matrixEigvecs_im_addr    (getelementptr    ) [ 011]
@@ -504,7 +504,7 @@ ret_ln0                  (ret              ) [ 000]
 <pin id="55" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_15"/></StgValue>
+<StgValue><ssdm name="empty_14"/></StgValue>
 </bind>
 </comp>
 
@@ -957,7 +957,7 @@ ret_ln0                  (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="276" class="1004" name="tmp_34_fu_276">
+<comp id="276" class="1004" name="tmp_37_fu_276">
 <pin_list>
 <pin id="277" dir="0" index="0" bw="4" slack="0"/>
 <pin id="278" dir="0" index="1" bw="2" slack="0"/>
@@ -966,7 +966,7 @@ ret_ln0                  (ret              ) [ 000]
 </pin_list>
 <bind>
 <opcode="bitconcatenate(1004) " fcode="bitconcatenate"/>
-<opset="tmp_34/1 "/>
+<opset="tmp_37/1 "/>
 </bind>
 </comp>
 
@@ -981,7 +981,7 @@ ret_ln0                  (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="290" class="1004" name="tmp_35_fu_290">
+<comp id="290" class="1004" name="tmp_38_fu_290">
 <pin_list>
 <pin id="291" dir="0" index="0" bw="4" slack="0"/>
 <pin id="292" dir="0" index="1" bw="2" slack="0"/>
@@ -990,7 +990,7 @@ ret_ln0                  (ret              ) [ 000]
 </pin_list>
 <bind>
 <opcode="bitconcatenate(1004) " fcode="bitconcatenate"/>
-<opset="tmp_35/1 "/>
+<opset="tmp_38/1 "/>
 </bind>
 </comp>
 
@@ -1598,10 +1598,10 @@ ret_ln0                  (ret              ) [ 000]
 		indvars_iv_next48_i99 : 2
 		select_ln41_1 : 3
 		select_ln41_2 : 4
-		tmp_34 : 4
+		tmp_37 : 4
 		zext_ln48 : 5
 		matrixEigvecs_re_addr : 6
-		tmp_35 : 5
+		tmp_38 : 5
 		zext_ln49 : 6
 		matrixEigvecs_re_addr_1 : 7
 		matrixEigvecs_im_addr : 6
@@ -1670,8 +1670,8 @@ ret_ln0                  (ret              ) [ 000]
 |   trunc  |           empty_fu_242          |    0    |    0    |
 |----------|---------------------------------|---------|---------|
 |          | indvars_iv_next48_i_mid1_fu_246 |    0    |    0    |
-|bitconcatenate|          tmp_34_fu_276          |    0    |    0    |
-|          |          tmp_35_fu_290          |    0    |    0    |
+|bitconcatenate|          tmp_37_fu_276          |    0    |    0    |
+|          |          tmp_38_fu_290          |    0    |    0    |
 |          |           p_shl_fu_338          |    0    |    0    |
 |----------|---------------------------------|---------|---------|
 |          |         zext_ln48_fu_284        |    0    |    0    |

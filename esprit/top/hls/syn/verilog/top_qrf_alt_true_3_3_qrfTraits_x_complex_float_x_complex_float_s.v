@@ -207,7 +207,7 @@ wire   [0:0] grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_ro
 wire    grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249_grp_fu_816_p_ce;
 wire   [31:0] grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249_grp_fu_820_p_din0;
 wire   [31:0] grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249_grp_fu_820_p_din1;
-wire   [1:0] grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249_grp_fu_820_p_opcode;
+wire   [0:0] grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249_grp_fu_820_p_opcode;
 wire    grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249_grp_fu_820_p_ce;
 wire   [31:0] grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249_grp_fu_824_p_din0;
 wire   [31:0] grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249_grp_fu_824_p_din1;
@@ -392,6 +392,7 @@ reg    grp_fu_816_ce;
 wire   [31:0] grp_fu_820_p2;
 reg   [31:0] grp_fu_820_p0;
 reg   [31:0] grp_fu_820_p1;
+reg   [1:0] grp_fu_820_opcode;
 reg    grp_fu_820_ce;
 wire   [31:0] grp_fu_824_p2;
 reg   [31:0] grp_fu_824_p0;
@@ -766,13 +767,13 @@ top_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop grp_
     .r_i_im_q0(r_i_im_q0)
 );
 
-top_faddfsub_32ns_32ns_32_2_full_dsp_1 #(
+top_faddfsub_32ns_32ns_32_4_full_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 4 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-faddfsub_32ns_32ns_32_2_full_dsp_1_U729(
+faddfsub_32ns_32ns_32_4_full_dsp_1_U761(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_816_p0),
@@ -782,28 +783,29 @@ faddfsub_32ns_32ns_32_2_full_dsp_1_U729(
     .dout(grp_fu_816_p2)
 );
 
-top_fadd_32ns_32ns_32_2_full_dsp_1 #(
+top_faddfsub_32ns_32ns_32_4_full_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 4 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fadd_32ns_32ns_32_2_full_dsp_1_U730(
+faddfsub_32ns_32ns_32_4_full_dsp_1_U762(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_820_p0),
     .din1(grp_fu_820_p1),
+    .opcode(grp_fu_820_opcode),
     .ce(grp_fu_820_ce),
     .dout(grp_fu_820_p2)
 );
 
-top_faddfsub_32ns_32ns_32_2_full_dsp_1 #(
+top_faddfsub_32ns_32ns_32_4_full_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 4 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-faddfsub_32ns_32ns_32_2_full_dsp_1_U731(
+faddfsub_32ns_32ns_32_4_full_dsp_1_U763(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_824_p0),
@@ -813,13 +815,13 @@ faddfsub_32ns_32ns_32_2_full_dsp_1_U731(
     .dout(grp_fu_824_p2)
 );
 
-top_fmul_32ns_32ns_32_2_max_dsp_1 #(
+top_fmul_32ns_32ns_32_3_max_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 3 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U732(
+fmul_32ns_32ns_32_3_max_dsp_1_U764(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_828_p0),
@@ -828,13 +830,13 @@ fmul_32ns_32ns_32_2_max_dsp_1_U732(
     .dout(grp_fu_828_p2)
 );
 
-top_fmul_32ns_32ns_32_2_max_dsp_1 #(
+top_fmul_32ns_32ns_32_3_max_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 3 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U733(
+fmul_32ns_32ns_32_3_max_dsp_1_U765(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_832_p0),
@@ -843,13 +845,13 @@ fmul_32ns_32ns_32_2_max_dsp_1_U733(
     .dout(grp_fu_832_p2)
 );
 
-top_fmul_32ns_32ns_32_2_max_dsp_1 #(
+top_fmul_32ns_32ns_32_3_max_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 3 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U734(
+fmul_32ns_32ns_32_3_max_dsp_1_U766(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_836_p0),
@@ -858,13 +860,13 @@ fmul_32ns_32ns_32_2_max_dsp_1_U734(
     .dout(grp_fu_836_p2)
 );
 
-top_fmul_32ns_32ns_32_2_max_dsp_1 #(
+top_fmul_32ns_32ns_32_3_max_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 3 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U735(
+fmul_32ns_32ns_32_3_max_dsp_1_U767(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_840_p0),
@@ -1260,6 +1262,16 @@ always @ (*) begin
         grp_fu_820_ce = grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249_grp_fu_820_p_ce;
     end else begin
         grp_fu_820_ce = 1'b1;
+    end
+end
+
+always @ (*) begin
+    if ((1'b1 == ap_CS_fsm_state9)) begin
+        grp_fu_820_opcode = grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q_fu_273_grp_fu_820_p_opcode;
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
+        grp_fu_820_opcode = grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249_grp_fu_820_p_opcode;
+    end else begin
+        grp_fu_820_opcode = 'bx;
     end
 end
 

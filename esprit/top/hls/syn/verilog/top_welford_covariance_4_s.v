@@ -35,15 +35,18 @@ module top_welford_covariance_4_s (
         args_num_snapshots_c_write
 );
 
-parameter    ap_ST_fsm_state1 = 9'd1;
-parameter    ap_ST_fsm_state2 = 9'd2;
-parameter    ap_ST_fsm_state3 = 9'd4;
-parameter    ap_ST_fsm_state4 = 9'd8;
-parameter    ap_ST_fsm_state5 = 9'd16;
-parameter    ap_ST_fsm_state6 = 9'd32;
-parameter    ap_ST_fsm_state7 = 9'd64;
-parameter    ap_ST_fsm_state8 = 9'd128;
-parameter    ap_ST_fsm_state9 = 9'd256;
+parameter    ap_ST_fsm_state1 = 12'd1;
+parameter    ap_ST_fsm_state2 = 12'd2;
+parameter    ap_ST_fsm_state3 = 12'd4;
+parameter    ap_ST_fsm_state4 = 12'd8;
+parameter    ap_ST_fsm_state5 = 12'd16;
+parameter    ap_ST_fsm_state6 = 12'd32;
+parameter    ap_ST_fsm_state7 = 12'd64;
+parameter    ap_ST_fsm_state8 = 12'd128;
+parameter    ap_ST_fsm_state9 = 12'd256;
+parameter    ap_ST_fsm_state10 = 12'd512;
+parameter    ap_ST_fsm_state11 = 12'd1024;
+parameter    ap_ST_fsm_state12 = 12'd2048;
 
 input   ap_clk;
 input   ap_rst;
@@ -81,30 +84,27 @@ reg matrixCovarianceStrm_write;
 reg    real_start;
 reg    start_once_reg;
 reg    ap_done_reg;
-(* fsm_encoding = "none" *) reg   [8:0] ap_CS_fsm;
+(* fsm_encoding = "none" *) reg   [11:0] ap_CS_fsm;
 wire    ap_CS_fsm_state1;
 reg    internal_ap_ready;
 reg    args_num_snapshots_c_blk_n;
 wire   [31:0] grp_fu_542_p1;
 reg   [31:0] reg_547;
-wire    ap_CS_fsm_state4;
-wire    ap_CS_fsm_state8;
+wire    ap_CS_fsm_state5;
+wire    ap_CS_fsm_state11;
 reg    ap_block_state1;
-wire   [30:0] m_1_fu_850_p2;
-reg   [30:0] m_1_reg_1745;
+wire   [31:0] m_1_cast_i_fu_888_p1;
 wire    ap_CS_fsm_state2;
-wire   [31:0] m_1_cast_i_fu_893_p1;
-wire    ap_CS_fsm_state3;
-wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_done;
-reg   [31:0] mux_case_0176396_i_load_reg_1779;
-reg   [31:0] mux_case_1177400_i_load_reg_1784;
-reg   [31:0] mux_case_2178406_i_load_reg_1789;
-reg   [31:0] mux_case_3179412_i_load_reg_1794;
-reg   [31:0] mux_case_0180418_i_load_reg_1799;
-reg   [31:0] mux_case_1181422_i_load_reg_1804;
-reg   [31:0] mux_case_2182428_i_load_reg_1809;
-reg   [31:0] mux_case_3183434_i_load_reg_1814;
+reg   [31:0] mux_case_0176396_i_load_reg_1775;
+reg   [31:0] mux_case_1177400_i_load_reg_1780;
+reg   [31:0] mux_case_2178406_i_load_reg_1785;
+reg   [31:0] mux_case_3179412_i_load_reg_1790;
+reg   [31:0] mux_case_0180418_i_load_reg_1795;
+reg   [31:0] mux_case_1181422_i_load_reg_1800;
+reg   [31:0] mux_case_2182428_i_load_reg_1805;
+reg   [31:0] mux_case_3183434_i_load_reg_1810;
 wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_start;
+wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_done;
 wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_idle;
 wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_ready;
 wire    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_vectorXStrm_read;
@@ -144,13 +144,17 @@ wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1
 wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1209470_i_out_ap_vld;
 wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0208465_i_out;
 wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0208465_i_out_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1983_p_din0;
+wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1983_p_din1;
+wire   [1:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1983_p_opcode;
+wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1983_p_ce;
 wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_din0;
 wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_din1;
 wire   [1:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_opcode;
 wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_ce;
 wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_din0;
 wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_din1;
-wire   [1:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_opcode;
+wire   [0:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_opcode;
 wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_ce;
 wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_din0;
 wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_din1;
@@ -158,14 +162,10 @@ wire   [0:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995
 wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_ce;
 wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_din0;
 wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_din1;
-wire   [0:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_opcode;
 wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_ce;
 wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2003_p_din0;
 wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2003_p_din1;
 wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2003_p_ce;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2007_p_din0;
-wire   [31:0] grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2007_p_din1;
-wire    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2007_p_ce;
 wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_start;
 wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_done;
 wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_idle;
@@ -234,22 +234,22 @@ wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_varia
 wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_2_o_ap_vld;
 wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_1_o;
 wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_1_o_ap_vld;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1983_p_din0;
+wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1983_p_din1;
+wire   [1:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1983_p_opcode;
+wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1983_p_ce;
 wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_din0;
 wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_din1;
 wire   [1:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_opcode;
 wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_ce;
 wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_din0;
 wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_din1;
-wire   [1:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_opcode;
+wire   [0:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_opcode;
 wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_ce;
 wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_din0;
 wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_din1;
 wire   [0:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_opcode;
 wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_ce;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_din0;
-wire   [31:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_din1;
-wire   [0:0] grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_opcode;
-wire    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_ce;
 wire    grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_start;
 wire    grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_done;
 wire    grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_idle;
@@ -276,20 +276,21 @@ wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_idle;
 wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_ready;
 wire   [63:0] grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_matrixCovarianceStrm_din;
 wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_matrixCovarianceStrm_write;
+wire   [31:0] grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_1999_p_din0;
+wire   [31:0] grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_1999_p_din1;
+wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_1999_p_ce;
 wire   [31:0] grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_din0;
 wire   [31:0] grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_din1;
 wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_ce;
-wire   [31:0] grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2007_p_din0;
-wire   [31:0] grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2007_p_din1;
-wire    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2007_p_ce;
 reg    grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_start_reg;
 wire   [0:0] icmp_ln18_fu_845_p2;
+wire    ap_CS_fsm_state3;
 reg    grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_start_reg;
-wire    ap_CS_fsm_state5;
-reg    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_start_reg;
 wire    ap_CS_fsm_state6;
-reg   [31:0] R_re_fu_222;
+reg    grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_start_reg;
 wire    ap_CS_fsm_state7;
+reg   [31:0] R_re_fu_222;
+wire    ap_CS_fsm_state8;
 reg   [31:0] R_im_fu_286;
 reg   [31:0] R_im_15_fu_346;
 reg   [31:0] R_im_14_fu_342;
@@ -331,8 +332,9 @@ reg   [31:0] mux_case_2178406_i_fu_102;
 reg   [31:0] mux_case_1177400_i_fu_98;
 reg   [31:0] mux_case_0176396_i_fu_94;
 reg    grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_start_reg;
-wire    ap_CS_fsm_state9;
+wire    ap_CS_fsm_state12;
 reg   [30:0] m_fu_58;
+wire   [30:0] m_1_fu_850_p2;
 reg   [31:0] mux_case_0354_i_fu_62;
 reg   [31:0] mux_case_1358_i_fu_66;
 reg   [31:0] mux_case_2364_i_fu_70;
@@ -353,6 +355,13 @@ reg    args_num_snapshots_c_write_local;
 reg   [31:0] grp_fu_542_p0;
 wire   [31:0] zext_ln18_fu_841_p1;
 reg    grp_fu_542_ce;
+wire    ap_CS_fsm_state4;
+wire    ap_CS_fsm_state9;
+wire    ap_CS_fsm_state10;
+wire   [31:0] grp_fu_1983_p2;
+reg   [31:0] grp_fu_1983_p0;
+reg   [31:0] grp_fu_1983_p1;
+reg    grp_fu_1983_ce;
 wire   [31:0] grp_fu_1987_p2;
 reg   [31:0] grp_fu_1987_p0;
 reg   [31:0] grp_fu_1987_p1;
@@ -360,6 +369,7 @@ reg    grp_fu_1987_ce;
 wire   [31:0] grp_fu_1991_p2;
 reg   [31:0] grp_fu_1991_p0;
 reg   [31:0] grp_fu_1991_p1;
+reg   [1:0] grp_fu_1991_opcode;
 reg    grp_fu_1991_ce;
 wire   [31:0] grp_fu_1995_p2;
 reg   [31:0] grp_fu_1995_p0;
@@ -369,34 +379,32 @@ reg    grp_fu_1995_ce;
 wire   [31:0] grp_fu_1999_p2;
 reg   [31:0] grp_fu_1999_p0;
 reg   [31:0] grp_fu_1999_p1;
-reg   [1:0] grp_fu_1999_opcode;
 reg    grp_fu_1999_ce;
 wire   [31:0] grp_fu_2003_p2;
 reg   [31:0] grp_fu_2003_p0;
 reg   [31:0] grp_fu_2003_p1;
 reg    grp_fu_2003_ce;
-wire   [31:0] grp_fu_2007_p2;
-reg   [31:0] grp_fu_2007_p0;
-reg   [31:0] grp_fu_2007_p1;
-reg    grp_fu_2007_ce;
-reg   [8:0] ap_NS_fsm;
+reg   [11:0] ap_NS_fsm;
 reg    ap_ST_fsm_state1_blk;
 wire    ap_ST_fsm_state2_blk;
 reg    ap_ST_fsm_state3_blk;
 wire    ap_ST_fsm_state4_blk;
-reg    ap_ST_fsm_state5_blk;
-wire    ap_ST_fsm_state6_blk;
-reg    ap_block_state7_on_subcall_done;
-reg    ap_ST_fsm_state7_blk;
-wire    ap_ST_fsm_state8_blk;
-reg    ap_ST_fsm_state9_blk;
+wire    ap_ST_fsm_state5_blk;
+reg    ap_ST_fsm_state6_blk;
+wire    ap_ST_fsm_state7_blk;
+reg    ap_block_state8_on_subcall_done;
+reg    ap_ST_fsm_state8_blk;
+wire    ap_ST_fsm_state9_blk;
+wire    ap_ST_fsm_state10_blk;
+wire    ap_ST_fsm_state11_blk;
+reg    ap_ST_fsm_state12_blk;
 wire    ap_ce_reg;
 
 // power-on initialization
 initial begin
 #0 start_once_reg = 1'b0;
 #0 ap_done_reg = 1'b0;
-#0 ap_CS_fsm = 9'd1;
+#0 ap_CS_fsm = 12'd1;
 #0 grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_start_reg = 1'b0;
 #0 grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_start_reg = 1'b0;
 #0 grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_start_reg = 1'b0;
@@ -547,6 +555,11 @@ top_welford_covariance_4_Pipeline_calc_mean_next grp_welford_covariance_4_Pipeli
     .mux_case_1209470_i_out_ap_vld(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1209470_i_out_ap_vld),
     .mux_case_0208465_i_out(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0208465_i_out),
     .mux_case_0208465_i_out_ap_vld(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0208465_i_out_ap_vld),
+    .grp_fu_1983_p_din0(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1983_p_din0),
+    .grp_fu_1983_p_din1(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1983_p_din1),
+    .grp_fu_1983_p_opcode(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1983_p_opcode),
+    .grp_fu_1983_p_dout0(grp_fu_1983_p2),
+    .grp_fu_1983_p_ce(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1983_p_ce),
     .grp_fu_1987_p_din0(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_din0),
     .grp_fu_1987_p_din1(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_din1),
     .grp_fu_1987_p_opcode(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_opcode),
@@ -564,17 +577,12 @@ top_welford_covariance_4_Pipeline_calc_mean_next grp_welford_covariance_4_Pipeli
     .grp_fu_1995_p_ce(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_ce),
     .grp_fu_1999_p_din0(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_din0),
     .grp_fu_1999_p_din1(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_din1),
-    .grp_fu_1999_p_opcode(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_opcode),
     .grp_fu_1999_p_dout0(grp_fu_1999_p2),
     .grp_fu_1999_p_ce(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_ce),
     .grp_fu_2003_p_din0(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2003_p_din0),
     .grp_fu_2003_p_din1(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2003_p_din1),
     .grp_fu_2003_p_dout0(grp_fu_2003_p2),
-    .grp_fu_2003_p_ce(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2003_p_ce),
-    .grp_fu_2007_p_din0(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2007_p_din0),
-    .grp_fu_2007_p_din1(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2007_p_din1),
-    .grp_fu_2007_p_dout0(grp_fu_2007_p2),
-    .grp_fu_2007_p_ce(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2007_p_ce)
+    .grp_fu_2003_p_ce(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2003_p_ce)
 );
 
 top_welford_covariance_4_Pipeline_update_variance_row_update_variance_col grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423(
@@ -598,14 +606,14 @@ top_welford_covariance_4_Pipeline_update_variance_row_update_variance_col grp_we
     .mux_case_1173378_i_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_1173378_i_out),
     .mux_case_2174384_i_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_2174384_i_out),
     .mux_case_3175390_i_reload(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_3175390_i_out),
-    .mux_case_0176396_i(mux_case_0176396_i_load_reg_1779),
-    .mux_case_1177400_i(mux_case_1177400_i_load_reg_1784),
-    .mux_case_2178406_i(mux_case_2178406_i_load_reg_1789),
-    .mux_case_3179412_i(mux_case_3179412_i_load_reg_1794),
-    .mux_case_0180418_i(mux_case_0180418_i_load_reg_1799),
-    .mux_case_1181422_i(mux_case_1181422_i_load_reg_1804),
-    .mux_case_2182428_i(mux_case_2182428_i_load_reg_1809),
-    .mux_case_3183434_i(mux_case_3183434_i_load_reg_1814),
+    .mux_case_0176396_i(mux_case_0176396_i_load_reg_1775),
+    .mux_case_1177400_i(mux_case_1177400_i_load_reg_1780),
+    .mux_case_2178406_i(mux_case_2178406_i_load_reg_1785),
+    .mux_case_3179412_i(mux_case_3179412_i_load_reg_1790),
+    .mux_case_0180418_i(mux_case_0180418_i_load_reg_1795),
+    .mux_case_1181422_i(mux_case_1181422_i_load_reg_1800),
+    .mux_case_2182428_i(mux_case_2182428_i_load_reg_1805),
+    .mux_case_3183434_i(mux_case_3183434_i_load_reg_1810),
     .R_im_15_i(R_im_15_fu_346),
     .R_im_15_o(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_15_o),
     .R_im_15_o_ap_vld(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_15_o_ap_vld),
@@ -704,6 +712,11 @@ top_welford_covariance_4_Pipeline_update_variance_row_update_variance_col grp_we
     .mux_case_1213496_i_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1213496_i_out),
     .mux_case_2214503_i_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_2214503_i_out),
     .mux_case_3215510_i_reload(grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_3215510_i_out),
+    .grp_fu_1983_p_din0(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1983_p_din0),
+    .grp_fu_1983_p_din1(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1983_p_din1),
+    .grp_fu_1983_p_opcode(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1983_p_opcode),
+    .grp_fu_1983_p_dout0(grp_fu_1983_p2),
+    .grp_fu_1983_p_ce(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1983_p_ce),
     .grp_fu_1987_p_din0(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_din0),
     .grp_fu_1987_p_din1(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_din1),
     .grp_fu_1987_p_opcode(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_opcode),
@@ -718,12 +731,7 @@ top_welford_covariance_4_Pipeline_update_variance_row_update_variance_col grp_we
     .grp_fu_1995_p_din1(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_din1),
     .grp_fu_1995_p_opcode(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_opcode),
     .grp_fu_1995_p_dout0(grp_fu_1995_p2),
-    .grp_fu_1995_p_ce(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_ce),
-    .grp_fu_1999_p_din0(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_din0),
-    .grp_fu_1999_p_din1(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_din1),
-    .grp_fu_1999_p_opcode(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_opcode),
-    .grp_fu_1999_p_dout0(grp_fu_1999_p2),
-    .grp_fu_1999_p_ce(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_ce)
+    .grp_fu_1995_p_ce(grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_ce)
 );
 
 top_welford_covariance_4_Pipeline_update_mean grp_welford_covariance_4_Pipeline_update_mean_fu_483(
@@ -804,22 +812,22 @@ top_welford_covariance_4_Pipeline_output_row_output_col grp_welford_covariance_4
     .R_im_14_load(R_im_14_fu_342),
     .R_im_15_load(R_im_15_fu_346),
     .conv1_i(reg_547),
+    .grp_fu_1999_p_din0(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_1999_p_din0),
+    .grp_fu_1999_p_din1(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_1999_p_din1),
+    .grp_fu_1999_p_dout0(grp_fu_1999_p2),
+    .grp_fu_1999_p_ce(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_1999_p_ce),
     .grp_fu_2003_p_din0(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_din0),
     .grp_fu_2003_p_din1(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_din1),
     .grp_fu_2003_p_dout0(grp_fu_2003_p2),
-    .grp_fu_2003_p_ce(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_ce),
-    .grp_fu_2007_p_din0(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2007_p_din0),
-    .grp_fu_2007_p_din1(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2007_p_din1),
-    .grp_fu_2007_p_dout0(grp_fu_2007_p2),
-    .grp_fu_2007_p_ce(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2007_p_ce)
+    .grp_fu_2003_p_ce(grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_ce)
 );
 
-top_sitofp_32ns_32_2_no_dsp_1 #(
+top_sitofp_32ns_32_4_no_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 4 ),
     .din0_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-sitofp_32ns_32_2_no_dsp_1_U255(
+sitofp_32ns_32_4_no_dsp_1_U255(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_542_p0),
@@ -827,13 +835,28 @@ sitofp_32ns_32_2_no_dsp_1_U255(
     .dout(grp_fu_542_p1)
 );
 
-top_fsub_32ns_32ns_32_2_full_dsp_1 #(
+top_fsub_32ns_32ns_32_4_full_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 4 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fsub_32ns_32ns_32_2_full_dsp_1_U256(
+fsub_32ns_32ns_32_4_full_dsp_1_U256(
+    .clk(ap_clk),
+    .reset(ap_rst),
+    .din0(grp_fu_1983_p0),
+    .din1(grp_fu_1983_p1),
+    .ce(grp_fu_1983_ce),
+    .dout(grp_fu_1983_p2)
+);
+
+top_fsub_32ns_32ns_32_4_full_dsp_1 #(
+    .ID( 1 ),
+    .NUM_STAGE( 4 ),
+    .din0_WIDTH( 32 ),
+    .din1_WIDTH( 32 ),
+    .dout_WIDTH( 32 ))
+fsub_32ns_32ns_32_4_full_dsp_1_U257(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_1987_p0),
@@ -842,28 +865,29 @@ fsub_32ns_32ns_32_2_full_dsp_1_U256(
     .dout(grp_fu_1987_p2)
 );
 
-top_fsub_32ns_32ns_32_2_full_dsp_1 #(
+top_faddfsub_32ns_32ns_32_4_full_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 4 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fsub_32ns_32ns_32_2_full_dsp_1_U257(
+faddfsub_32ns_32ns_32_4_full_dsp_1_U258(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_1991_p0),
     .din1(grp_fu_1991_p1),
+    .opcode(grp_fu_1991_opcode),
     .ce(grp_fu_1991_ce),
     .dout(grp_fu_1991_p2)
 );
 
-top_faddfsub_32ns_32ns_32_2_full_dsp_1 #(
+top_faddfsub_32ns_32ns_32_4_full_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 4 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-faddfsub_32ns_32ns_32_2_full_dsp_1_U258(
+faddfsub_32ns_32ns_32_4_full_dsp_1_U259(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_1995_p0),
@@ -873,50 +897,34 @@ faddfsub_32ns_32ns_32_2_full_dsp_1_U258(
     .dout(grp_fu_1995_p2)
 );
 
-top_faddfsub_32ns_32ns_32_2_full_dsp_1 #(
+top_fdiv_32ns_32ns_32_9_no_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 9 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-faddfsub_32ns_32ns_32_2_full_dsp_1_U259(
+fdiv_32ns_32ns_32_9_no_dsp_1_U260(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_1999_p0),
     .din1(grp_fu_1999_p1),
-    .opcode(grp_fu_1999_opcode),
     .ce(grp_fu_1999_ce),
     .dout(grp_fu_1999_p2)
 );
 
-top_fdiv_32ns_32ns_32_5_no_dsp_1 #(
+top_fdiv_32ns_32ns_32_9_no_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 5 ),
+    .NUM_STAGE( 9 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fdiv_32ns_32ns_32_5_no_dsp_1_U260(
+fdiv_32ns_32ns_32_9_no_dsp_1_U261(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_2003_p0),
     .din1(grp_fu_2003_p1),
     .ce(grp_fu_2003_ce),
     .dout(grp_fu_2003_p2)
-);
-
-top_fdiv_32ns_32ns_32_5_no_dsp_1 #(
-    .ID( 1 ),
-    .NUM_STAGE( 5 ),
-    .din0_WIDTH( 32 ),
-    .din1_WIDTH( 32 ),
-    .dout_WIDTH( 32 ))
-fdiv_32ns_32ns_32_5_no_dsp_1_U261(
-    .clk(ap_clk),
-    .reset(ap_rst),
-    .din0(grp_fu_2007_p0),
-    .din1(grp_fu_2007_p1),
-    .ce(grp_fu_2007_ce),
-    .dout(grp_fu_2007_p2)
 );
 
 always @ (posedge ap_clk) begin
@@ -933,7 +941,7 @@ always @ (posedge ap_clk) begin
     end else begin
         if ((ap_continue == 1'b1)) begin
             ap_done_reg <= 1'b0;
-        end else if (((grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state9))) begin
+        end else if (((grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state12))) begin
             ap_done_reg <= 1'b1;
         end
     end
@@ -943,7 +951,7 @@ always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
         grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_start_reg <= 1'b0;
     end else begin
-        if ((1'b1 == ap_CS_fsm_state4)) begin
+        if ((1'b1 == ap_CS_fsm_state5)) begin
             grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_start_reg <= 1'b1;
         end else if ((grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_ready == 1'b1)) begin
             grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_start_reg <= 1'b0;
@@ -955,7 +963,7 @@ always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
         grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_start_reg <= 1'b0;
     end else begin
-        if ((1'b1 == ap_CS_fsm_state8)) begin
+        if ((1'b1 == ap_CS_fsm_state11)) begin
             grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_start_reg <= 1'b1;
         end else if ((grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_ready == 1'b1)) begin
             grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_start_reg <= 1'b0;
@@ -979,7 +987,7 @@ always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
         grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_start_reg <= 1'b0;
     end else begin
-        if ((1'b1 == ap_CS_fsm_state6)) begin
+        if ((1'b1 == ap_CS_fsm_state7)) begin
             grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_start_reg <= 1'b1;
         end else if ((grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_ready == 1'b1)) begin
             grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_start_reg <= 1'b0;
@@ -991,7 +999,7 @@ always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
         grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_start_reg <= 1'b0;
     end else begin
-        if ((1'b1 == ap_CS_fsm_state6)) begin
+        if ((1'b1 == ap_CS_fsm_state7)) begin
             grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_start_reg <= 1'b1;
         end else if ((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_ready == 1'b1)) begin
             grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_start_reg <= 1'b0;
@@ -1014,7 +1022,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_im_10_fu_326 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_10_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_10_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_im_10_fu_326 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_10_o;
     end
 end
@@ -1022,7 +1030,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_im_11_fu_330 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_11_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_11_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_im_11_fu_330 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_11_o;
     end
 end
@@ -1030,7 +1038,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_im_12_fu_334 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_12_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_12_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_im_12_fu_334 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_12_o;
     end
 end
@@ -1038,7 +1046,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_im_13_fu_338 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_13_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_13_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_im_13_fu_338 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_13_o;
     end
 end
@@ -1046,7 +1054,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_im_14_fu_342 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_14_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_14_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_im_14_fu_342 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_14_o;
     end
 end
@@ -1054,7 +1062,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_im_15_fu_346 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_15_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_15_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_im_15_fu_346 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_15_o;
     end
 end
@@ -1062,7 +1070,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_im_1_fu_290 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_1_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_1_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_im_1_fu_290 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_1_o;
     end
 end
@@ -1070,7 +1078,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_im_2_fu_294 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_2_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_2_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_im_2_fu_294 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_2_o;
     end
 end
@@ -1078,7 +1086,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_im_3_fu_298 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_3_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_3_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_im_3_fu_298 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_3_o;
     end
 end
@@ -1086,7 +1094,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_im_4_fu_302 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_4_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_4_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_im_4_fu_302 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_4_o;
     end
 end
@@ -1094,7 +1102,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_im_5_fu_306 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_5_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_5_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_im_5_fu_306 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_5_o;
     end
 end
@@ -1102,7 +1110,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_im_6_fu_310 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_6_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_6_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_im_6_fu_310 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_6_o;
     end
 end
@@ -1110,7 +1118,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_im_7_fu_314 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_7_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_7_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_im_7_fu_314 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_7_o;
     end
 end
@@ -1118,7 +1126,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_im_8_fu_318 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_8_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_8_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_im_8_fu_318 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_8_o;
     end
 end
@@ -1126,7 +1134,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_im_9_fu_322 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_9_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_9_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_im_9_fu_322 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_9_o;
     end
 end
@@ -1134,7 +1142,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_im_fu_286 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_im_fu_286 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_im_o;
     end
 end
@@ -1142,7 +1150,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_re_10_fu_262 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_10_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_10_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_re_10_fu_262 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_10_o;
     end
 end
@@ -1150,7 +1158,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_re_11_fu_266 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_11_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_11_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_re_11_fu_266 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_11_o;
     end
 end
@@ -1158,7 +1166,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_re_12_fu_270 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_12_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_12_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_re_12_fu_270 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_12_o;
     end
 end
@@ -1166,7 +1174,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_re_13_fu_274 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_13_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_13_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_re_13_fu_274 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_13_o;
     end
 end
@@ -1174,7 +1182,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_re_14_fu_278 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_14_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_14_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_re_14_fu_278 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_14_o;
     end
 end
@@ -1182,7 +1190,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_re_15_fu_282 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_15_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_15_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_re_15_fu_282 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_15_o;
     end
 end
@@ -1190,7 +1198,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_re_1_fu_226 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_1_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_1_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_re_1_fu_226 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_1_o;
     end
 end
@@ -1198,7 +1206,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_re_2_fu_230 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_2_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_2_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_re_2_fu_230 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_2_o;
     end
 end
@@ -1206,7 +1214,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_re_3_fu_234 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_3_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_3_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_re_3_fu_234 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_3_o;
     end
 end
@@ -1214,7 +1222,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_re_4_fu_238 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_4_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_4_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_re_4_fu_238 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_4_o;
     end
 end
@@ -1222,7 +1230,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_re_5_fu_242 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_5_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_5_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_re_5_fu_242 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_5_o;
     end
 end
@@ -1230,7 +1238,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_re_6_fu_246 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_6_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_6_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_re_6_fu_246 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_6_o;
     end
 end
@@ -1238,7 +1246,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_re_7_fu_250 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_7_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_7_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_re_7_fu_250 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_7_o;
     end
 end
@@ -1246,7 +1254,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_re_8_fu_254 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_8_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_8_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_re_8_fu_254 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_8_o;
     end
 end
@@ -1254,7 +1262,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_re_9_fu_258 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_9_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_9_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_re_9_fu_258 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_9_o;
     end
 end
@@ -1262,7 +1270,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         R_re_fu_222 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_o_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         R_re_fu_222 <= grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_R_re_o;
     end
 end
@@ -1278,7 +1286,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_0172376_i_fu_78 <= 32'd0;
-    end else if ((1'b1 == ap_CS_fsm_state4)) begin
+    end else if ((1'b1 == ap_CS_fsm_state5)) begin
         mux_case_0172376_i_fu_78 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_0172374_i_out;
     end
 end
@@ -1286,7 +1294,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_0176396_i_fu_94 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_0176397_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_0176397_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         mux_case_0176396_i_fu_94 <= grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_0176397_i_out;
     end
 end
@@ -1294,7 +1302,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_0180418_i_fu_110 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_0180419_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_0180419_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         mux_case_0180418_i_fu_110 <= grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_0180419_i_out;
     end
 end
@@ -1302,7 +1310,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_0208467_i_fu_126 <= 32'd0;
-    end else if ((1'b1 == ap_CS_fsm_state6)) begin
+    end else if ((1'b1 == ap_CS_fsm_state7)) begin
         mux_case_0208467_i_fu_126 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0208465_i_out;
     end
 end
@@ -1310,7 +1318,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_0212493_i_fu_142 <= 32'd0;
-    end else if ((1'b1 == ap_CS_fsm_state6)) begin
+    end else if ((1'b1 == ap_CS_fsm_state7)) begin
         mux_case_0212493_i_fu_142 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_0212491_i_out;
     end
 end
@@ -1318,7 +1326,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_0354_i_fu_62 <= 32'd0;
-    end else if ((1'b1 == ap_CS_fsm_state4)) begin
+    end else if ((1'b1 == ap_CS_fsm_state5)) begin
         mux_case_0354_i_fu_62 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_0352_i_out;
     end
 end
@@ -1326,7 +1334,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_1173380_i_fu_82 <= 32'd0;
-    end else if ((1'b1 == ap_CS_fsm_state4)) begin
+    end else if ((1'b1 == ap_CS_fsm_state5)) begin
         mux_case_1173380_i_fu_82 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_1173378_i_out;
     end
 end
@@ -1334,7 +1342,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_1177400_i_fu_98 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_1177401_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_1177401_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         mux_case_1177400_i_fu_98 <= grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_1177401_i_out;
     end
 end
@@ -1342,7 +1350,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_1181422_i_fu_114 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_1181423_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_1181423_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         mux_case_1181422_i_fu_114 <= grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_1181423_i_out;
     end
 end
@@ -1350,7 +1358,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_1209472_i_fu_130 <= 32'd0;
-    end else if ((1'b1 == ap_CS_fsm_state6)) begin
+    end else if ((1'b1 == ap_CS_fsm_state7)) begin
         mux_case_1209472_i_fu_130 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1209470_i_out;
     end
 end
@@ -1358,7 +1366,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_1213498_i_fu_146 <= 32'd0;
-    end else if ((1'b1 == ap_CS_fsm_state6)) begin
+    end else if ((1'b1 == ap_CS_fsm_state7)) begin
         mux_case_1213498_i_fu_146 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_1213496_i_out;
     end
 end
@@ -1366,7 +1374,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_1358_i_fu_66 <= 32'd0;
-    end else if ((1'b1 == ap_CS_fsm_state4)) begin
+    end else if ((1'b1 == ap_CS_fsm_state5)) begin
         mux_case_1358_i_fu_66 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_1356_i_out;
     end
 end
@@ -1374,7 +1382,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_2174386_i_fu_86 <= 32'd0;
-    end else if ((1'b1 == ap_CS_fsm_state4)) begin
+    end else if ((1'b1 == ap_CS_fsm_state5)) begin
         mux_case_2174386_i_fu_86 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_2174384_i_out;
     end
 end
@@ -1382,7 +1390,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_2178406_i_fu_102 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_2178407_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_2178407_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         mux_case_2178406_i_fu_102 <= grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_2178407_i_out;
     end
 end
@@ -1390,7 +1398,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_2182428_i_fu_118 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_2182429_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_2182429_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         mux_case_2182428_i_fu_118 <= grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_2182429_i_out;
     end
 end
@@ -1398,7 +1406,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_2210479_i_fu_134 <= 32'd0;
-    end else if ((1'b1 == ap_CS_fsm_state6)) begin
+    end else if ((1'b1 == ap_CS_fsm_state7)) begin
         mux_case_2210479_i_fu_134 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_2210477_i_out;
     end
 end
@@ -1406,7 +1414,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_2214505_i_fu_150 <= 32'd0;
-    end else if ((1'b1 == ap_CS_fsm_state6)) begin
+    end else if ((1'b1 == ap_CS_fsm_state7)) begin
         mux_case_2214505_i_fu_150 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_2214503_i_out;
     end
 end
@@ -1414,7 +1422,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_2364_i_fu_70 <= 32'd0;
-    end else if ((1'b1 == ap_CS_fsm_state4)) begin
+    end else if ((1'b1 == ap_CS_fsm_state5)) begin
         mux_case_2364_i_fu_70 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_2362_i_out;
     end
 end
@@ -1422,7 +1430,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_3175392_i_fu_90 <= 32'd0;
-    end else if ((1'b1 == ap_CS_fsm_state4)) begin
+    end else if ((1'b1 == ap_CS_fsm_state5)) begin
         mux_case_3175392_i_fu_90 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_3175390_i_out;
     end
 end
@@ -1430,7 +1438,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_3179412_i_fu_106 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_3179413_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_3179413_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         mux_case_3179412_i_fu_106 <= grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_3179413_i_out;
     end
 end
@@ -1438,7 +1446,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_3183434_i_fu_122 <= 32'd0;
-    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_3183435_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state7))) begin
+    end else if (((grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_3183435_i_out_ap_vld == 1'b1) & (1'b1 == ap_CS_fsm_state8))) begin
         mux_case_3183434_i_fu_122 <= grp_welford_covariance_4_Pipeline_update_mean_fu_483_mux_case_3183435_i_out;
     end
 end
@@ -1446,7 +1454,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_3211486_i_fu_138 <= 32'd0;
-    end else if ((1'b1 == ap_CS_fsm_state6)) begin
+    end else if ((1'b1 == ap_CS_fsm_state7)) begin
         mux_case_3211486_i_fu_138 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_3211484_i_out;
     end
 end
@@ -1454,7 +1462,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_3215512_i_fu_154 <= 32'd0;
-    end else if ((1'b1 == ap_CS_fsm_state6)) begin
+    end else if ((1'b1 == ap_CS_fsm_state7)) begin
         mux_case_3215512_i_fu_154 <= grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_mux_case_3215510_i_out;
     end
 end
@@ -1462,33 +1470,39 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
         mux_case_3370_i_fu_74 <= 32'd0;
-    end else if ((1'b1 == ap_CS_fsm_state4)) begin
+    end else if ((1'b1 == ap_CS_fsm_state5)) begin
         mux_case_3370_i_fu_74 <= grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_mux_case_3368_i_out;
     end
 end
 
 always @ (posedge ap_clk) begin
-    if ((1'b1 == ap_CS_fsm_state2)) begin
-        m_1_reg_1745 <= m_1_fu_850_p2;
+    if ((1'b1 == ap_CS_fsm_state5)) begin
+        mux_case_0176396_i_load_reg_1775 <= mux_case_0176396_i_fu_94;
+        mux_case_0180418_i_load_reg_1795 <= mux_case_0180418_i_fu_110;
+        mux_case_1177400_i_load_reg_1780 <= mux_case_1177400_i_fu_98;
+        mux_case_1181422_i_load_reg_1800 <= mux_case_1181422_i_fu_114;
+        mux_case_2178406_i_load_reg_1785 <= mux_case_2178406_i_fu_102;
+        mux_case_2182428_i_load_reg_1805 <= mux_case_2182428_i_fu_118;
+        mux_case_3179412_i_load_reg_1790 <= mux_case_3179412_i_fu_106;
+        mux_case_3183434_i_load_reg_1810 <= mux_case_3183434_i_fu_122;
     end
 end
 
 always @ (posedge ap_clk) begin
-    if ((1'b1 == ap_CS_fsm_state4)) begin
-        mux_case_0176396_i_load_reg_1779 <= mux_case_0176396_i_fu_94;
-        mux_case_0180418_i_load_reg_1799 <= mux_case_0180418_i_fu_110;
-        mux_case_1177400_i_load_reg_1784 <= mux_case_1177400_i_fu_98;
-        mux_case_1181422_i_load_reg_1804 <= mux_case_1181422_i_fu_114;
-        mux_case_2178406_i_load_reg_1789 <= mux_case_2178406_i_fu_102;
-        mux_case_2182428_i_load_reg_1809 <= mux_case_2182428_i_fu_118;
-        mux_case_3179412_i_load_reg_1794 <= mux_case_3179412_i_fu_106;
-        mux_case_3183434_i_load_reg_1814 <= mux_case_3183434_i_fu_122;
-    end
-end
-
-always @ (posedge ap_clk) begin
-    if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state4))) begin
+    if (((1'b1 == ap_CS_fsm_state11) | (1'b1 == ap_CS_fsm_state5))) begin
         reg_547 <= grp_fu_542_p1;
+    end
+end
+
+assign ap_ST_fsm_state10_blk = 1'b0;
+
+assign ap_ST_fsm_state11_blk = 1'b0;
+
+always @ (*) begin
+    if ((grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_done == 1'b0)) begin
+        ap_ST_fsm_state12_blk = 1'b1;
+    end else begin
+        ap_ST_fsm_state12_blk = 1'b0;
     end
 end
 
@@ -1512,36 +1526,30 @@ end
 
 assign ap_ST_fsm_state4_blk = 1'b0;
 
+assign ap_ST_fsm_state5_blk = 1'b0;
+
 always @ (*) begin
     if ((grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_done == 1'b0)) begin
-        ap_ST_fsm_state5_blk = 1'b1;
+        ap_ST_fsm_state6_blk = 1'b1;
     end else begin
-        ap_ST_fsm_state5_blk = 1'b0;
+        ap_ST_fsm_state6_blk = 1'b0;
     end
 end
 
-assign ap_ST_fsm_state6_blk = 1'b0;
+assign ap_ST_fsm_state7_blk = 1'b0;
 
 always @ (*) begin
-    if ((1'b1 == ap_block_state7_on_subcall_done)) begin
-        ap_ST_fsm_state7_blk = 1'b1;
+    if ((1'b1 == ap_block_state8_on_subcall_done)) begin
+        ap_ST_fsm_state8_blk = 1'b1;
     end else begin
-        ap_ST_fsm_state7_blk = 1'b0;
+        ap_ST_fsm_state8_blk = 1'b0;
     end
 end
 
-assign ap_ST_fsm_state8_blk = 1'b0;
+assign ap_ST_fsm_state9_blk = 1'b0;
 
 always @ (*) begin
-    if ((grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_done == 1'b0)) begin
-        ap_ST_fsm_state9_blk = 1'b1;
-    end else begin
-        ap_ST_fsm_state9_blk = 1'b0;
-    end
-end
-
-always @ (*) begin
-    if (((grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state9))) begin
+    if (((grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state12))) begin
         ap_done = 1'b1;
     end else begin
         ap_done = ap_done_reg;
@@ -1573,9 +1581,39 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state7)) begin
+    if ((1'b1 == ap_CS_fsm_state8)) begin
+        grp_fu_1983_ce = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1983_p_ce;
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
+        grp_fu_1983_ce = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1983_p_ce;
+    end else begin
+        grp_fu_1983_ce = 1'b1;
+    end
+end
+
+always @ (*) begin
+    if ((1'b1 == ap_CS_fsm_state8)) begin
+        grp_fu_1983_p0 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1983_p_din0;
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
+        grp_fu_1983_p0 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1983_p_din0;
+    end else begin
+        grp_fu_1983_p0 = 'bx;
+    end
+end
+
+always @ (*) begin
+    if ((1'b1 == ap_CS_fsm_state8)) begin
+        grp_fu_1983_p1 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1983_p_din1;
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
+        grp_fu_1983_p1 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1983_p_din1;
+    end else begin
+        grp_fu_1983_p1 = 'bx;
+    end
+end
+
+always @ (*) begin
+    if ((1'b1 == ap_CS_fsm_state8)) begin
         grp_fu_1987_ce = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_ce;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
         grp_fu_1987_ce = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_ce;
     end else begin
         grp_fu_1987_ce = 1'b1;
@@ -1583,9 +1621,9 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state7)) begin
+    if ((1'b1 == ap_CS_fsm_state8)) begin
         grp_fu_1987_p0 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_din0;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
         grp_fu_1987_p0 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_din0;
     end else begin
         grp_fu_1987_p0 = 'bx;
@@ -1593,9 +1631,9 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state7)) begin
+    if ((1'b1 == ap_CS_fsm_state8)) begin
         grp_fu_1987_p1 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1987_p_din1;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
         grp_fu_1987_p1 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1987_p_din1;
     end else begin
         grp_fu_1987_p1 = 'bx;
@@ -1603,9 +1641,9 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state7)) begin
+    if ((1'b1 == ap_CS_fsm_state8)) begin
         grp_fu_1991_ce = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_ce;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
         grp_fu_1991_ce = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_ce;
     end else begin
         grp_fu_1991_ce = 1'b1;
@@ -1613,9 +1651,19 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state7)) begin
+    if ((1'b1 == ap_CS_fsm_state8)) begin
+        grp_fu_1991_opcode = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_opcode;
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
+        grp_fu_1991_opcode = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_opcode;
+    end else begin
+        grp_fu_1991_opcode = 'bx;
+    end
+end
+
+always @ (*) begin
+    if ((1'b1 == ap_CS_fsm_state8)) begin
         grp_fu_1991_p0 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_din0;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
         grp_fu_1991_p0 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_din0;
     end else begin
         grp_fu_1991_p0 = 'bx;
@@ -1623,9 +1671,9 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state7)) begin
+    if ((1'b1 == ap_CS_fsm_state8)) begin
         grp_fu_1991_p1 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1991_p_din1;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
         grp_fu_1991_p1 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1991_p_din1;
     end else begin
         grp_fu_1991_p1 = 'bx;
@@ -1633,9 +1681,9 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state7)) begin
+    if ((1'b1 == ap_CS_fsm_state8)) begin
         grp_fu_1995_ce = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_ce;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
         grp_fu_1995_ce = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_ce;
     end else begin
         grp_fu_1995_ce = 1'b1;
@@ -1643,9 +1691,9 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state7)) begin
+    if ((1'b1 == ap_CS_fsm_state8)) begin
         grp_fu_1995_opcode = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_opcode;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
         grp_fu_1995_opcode = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_opcode;
     end else begin
         grp_fu_1995_opcode = 'bx;
@@ -1653,9 +1701,9 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state7)) begin
+    if ((1'b1 == ap_CS_fsm_state8)) begin
         grp_fu_1995_p0 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_din0;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
         grp_fu_1995_p0 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_din0;
     end else begin
         grp_fu_1995_p0 = 'bx;
@@ -1663,9 +1711,9 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state7)) begin
+    if ((1'b1 == ap_CS_fsm_state8)) begin
         grp_fu_1995_p1 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1995_p_din1;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
         grp_fu_1995_p1 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1995_p_din1;
     end else begin
         grp_fu_1995_p1 = 'bx;
@@ -1673,9 +1721,9 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state7)) begin
-        grp_fu_1999_ce = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_ce;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+    if ((1'b1 == ap_CS_fsm_state12)) begin
+        grp_fu_1999_ce = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_1999_p_ce;
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
         grp_fu_1999_ce = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_ce;
     end else begin
         grp_fu_1999_ce = 1'b1;
@@ -1683,19 +1731,9 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state7)) begin
-        grp_fu_1999_opcode = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_opcode;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_1999_opcode = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_opcode;
-    end else begin
-        grp_fu_1999_opcode = 'bx;
-    end
-end
-
-always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state7)) begin
-        grp_fu_1999_p0 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_din0;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+    if ((1'b1 == ap_CS_fsm_state12)) begin
+        grp_fu_1999_p0 = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_1999_p_din0;
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
         grp_fu_1999_p0 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_din0;
     end else begin
         grp_fu_1999_p0 = 'bx;
@@ -1703,9 +1741,9 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state7)) begin
-        grp_fu_1999_p1 = grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_grp_fu_1999_p_din1;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+    if ((1'b1 == ap_CS_fsm_state12)) begin
+        grp_fu_1999_p1 = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_1999_p_din1;
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
         grp_fu_1999_p1 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_1999_p_din1;
     end else begin
         grp_fu_1999_p1 = 'bx;
@@ -1713,9 +1751,9 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state9)) begin
+    if ((1'b1 == ap_CS_fsm_state12)) begin
         grp_fu_2003_ce = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_ce;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
         grp_fu_2003_ce = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2003_p_ce;
     end else begin
         grp_fu_2003_ce = 1'b1;
@@ -1723,9 +1761,9 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state9)) begin
+    if ((1'b1 == ap_CS_fsm_state12)) begin
         grp_fu_2003_p0 = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_din0;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
         grp_fu_2003_p0 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2003_p_din0;
     end else begin
         grp_fu_2003_p0 = 'bx;
@@ -1733,9 +1771,9 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state9)) begin
+    if ((1'b1 == ap_CS_fsm_state12)) begin
         grp_fu_2003_p1 = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_din1;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
         grp_fu_2003_p1 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2003_p_din1;
     end else begin
         grp_fu_2003_p1 = 'bx;
@@ -1743,37 +1781,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state9)) begin
-        grp_fu_2007_ce = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2007_p_ce;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2007_ce = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2007_p_ce;
-    end else begin
-        grp_fu_2007_ce = 1'b1;
-    end
-end
-
-always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state9)) begin
-        grp_fu_2007_p0 = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2007_p_din0;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2007_p0 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2007_p_din0;
-    end else begin
-        grp_fu_2007_p0 = 'bx;
-    end
-end
-
-always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state9)) begin
-        grp_fu_2007_p1 = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2007_p_din1;
-    end else if ((1'b1 == ap_CS_fsm_state5)) begin
-        grp_fu_2007_p1 = grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_grp_fu_2007_p_din1;
-    end else begin
-        grp_fu_2007_p1 = 'bx;
-    end
-end
-
-always @ (*) begin
-    if (((1'b1 == ap_CS_fsm_state2) | (1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state4) | ((1'b1 == ap_CS_fsm_state3) & (grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_done == 1'b1)))) begin
+    if (((1'b1 == ap_CS_fsm_state2) | (1'b1 == ap_CS_fsm_state10) | (1'b1 == ap_CS_fsm_state9) | (1'b1 == ap_CS_fsm_state4) | (1'b1 == ap_CS_fsm_state11) | (1'b1 == ap_CS_fsm_state5) | ((1'b1 == ap_CS_fsm_state3) & (grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_done == 1'b1)))) begin
         grp_fu_542_ce = 1'b1;
     end else begin
         grp_fu_542_ce = 1'b0;
@@ -1781,17 +1789,21 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state3)) begin
-        grp_fu_542_p0 = m_1_cast_i_fu_893_p1;
-    end else if ((1'b1 == ap_CS_fsm_state2)) begin
-        grp_fu_542_p0 = p_read;
+    if ((1'b1 == ap_CS_fsm_state2)) begin
+        if ((icmp_ln18_fu_845_p2 == 1'd0)) begin
+            grp_fu_542_p0 = p_read;
+        end else if ((icmp_ln18_fu_845_p2 == 1'd1)) begin
+            grp_fu_542_p0 = m_1_cast_i_fu_888_p1;
+        end else begin
+            grp_fu_542_p0 = 'bx;
+        end
     end else begin
         grp_fu_542_p0 = 'bx;
     end
 end
 
 always @ (*) begin
-    if (((grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state9))) begin
+    if (((grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state12))) begin
         internal_ap_ready = 1'b1;
     end else begin
         internal_ap_ready = 1'b0;
@@ -1799,7 +1811,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state9)) begin
+    if ((1'b1 == ap_CS_fsm_state12)) begin
         matrixCovarianceStrm_write = grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_matrixCovarianceStrm_write;
     end else begin
         matrixCovarianceStrm_write = 1'b0;
@@ -1841,7 +1853,7 @@ always @ (*) begin
         end
         ap_ST_fsm_state2 : begin
             if (((icmp_ln18_fu_845_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state2))) begin
-                ap_NS_fsm = ap_ST_fsm_state8;
+                ap_NS_fsm = ap_ST_fsm_state9;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state3;
             end
@@ -1857,30 +1869,39 @@ always @ (*) begin
             ap_NS_fsm = ap_ST_fsm_state5;
         end
         ap_ST_fsm_state5 : begin
-            if (((1'b1 == ap_CS_fsm_state5) & (grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_done == 1'b1))) begin
-                ap_NS_fsm = ap_ST_fsm_state6;
-            end else begin
-                ap_NS_fsm = ap_ST_fsm_state5;
-            end
+            ap_NS_fsm = ap_ST_fsm_state6;
         end
         ap_ST_fsm_state6 : begin
-            ap_NS_fsm = ap_ST_fsm_state7;
-        end
-        ap_ST_fsm_state7 : begin
-            if (((1'b0 == ap_block_state7_on_subcall_done) & (1'b1 == ap_CS_fsm_state7))) begin
-                ap_NS_fsm = ap_ST_fsm_state2;
-            end else begin
+            if (((1'b1 == ap_CS_fsm_state6) & (grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386_ap_done == 1'b1))) begin
                 ap_NS_fsm = ap_ST_fsm_state7;
+            end else begin
+                ap_NS_fsm = ap_ST_fsm_state6;
             end
         end
+        ap_ST_fsm_state7 : begin
+            ap_NS_fsm = ap_ST_fsm_state8;
+        end
         ap_ST_fsm_state8 : begin
-            ap_NS_fsm = ap_ST_fsm_state9;
+            if (((1'b0 == ap_block_state8_on_subcall_done) & (1'b1 == ap_CS_fsm_state8))) begin
+                ap_NS_fsm = ap_ST_fsm_state2;
+            end else begin
+                ap_NS_fsm = ap_ST_fsm_state8;
+            end
         end
         ap_ST_fsm_state9 : begin
-            if (((grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state9))) begin
+            ap_NS_fsm = ap_ST_fsm_state10;
+        end
+        ap_ST_fsm_state10 : begin
+            ap_NS_fsm = ap_ST_fsm_state11;
+        end
+        ap_ST_fsm_state11 : begin
+            ap_NS_fsm = ap_ST_fsm_state12;
+        end
+        ap_ST_fsm_state12 : begin
+            if (((grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state12))) begin
                 ap_NS_fsm = ap_ST_fsm_state1;
             end else begin
-                ap_NS_fsm = ap_ST_fsm_state9;
+                ap_NS_fsm = ap_ST_fsm_state12;
             end
         end
         default : begin
@@ -1890,6 +1911,12 @@ always @ (*) begin
 end
 
 assign ap_CS_fsm_state1 = ap_CS_fsm[32'd0];
+
+assign ap_CS_fsm_state10 = ap_CS_fsm[32'd9];
+
+assign ap_CS_fsm_state11 = ap_CS_fsm[32'd10];
+
+assign ap_CS_fsm_state12 = ap_CS_fsm[32'd11];
 
 assign ap_CS_fsm_state2 = ap_CS_fsm[32'd1];
 
@@ -1912,7 +1939,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    ap_block_state7_on_subcall_done = ((grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_done == 1'b0) | (grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_done == 1'b0));
+    ap_block_state8_on_subcall_done = ((grp_welford_covariance_4_Pipeline_update_mean_fu_483_ap_done == 1'b0) | (grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423_ap_done == 1'b0));
 end
 
 assign ap_ready = internal_ap_ready;
@@ -1933,7 +1960,7 @@ assign grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col
 
 assign icmp_ln18_fu_845_p2 = (($signed(zext_ln18_fu_841_p1) < $signed(p_read)) ? 1'b1 : 1'b0);
 
-assign m_1_cast_i_fu_893_p1 = m_1_reg_1745;
+assign m_1_cast_i_fu_888_p1 = m_1_fu_850_p2;
 
 assign m_1_fu_850_p2 = (m_fu_58 + 31'd1);
 

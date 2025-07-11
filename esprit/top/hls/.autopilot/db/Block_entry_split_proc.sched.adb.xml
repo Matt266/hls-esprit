@@ -274,10 +274,10 @@ newFuncRoot:16 %mrv_6 = insertvalue i200 %mrv_5, i32 %internal_args_val_iters
 
 <Node id="25" bw="0" op_0_bw="200">
 <![CDATA[
-newFuncRoot:17 %ret_ln135 = ret i200 %mrv_6
+newFuncRoot:17 %ret_ln126 = ret i200 %mrv_6
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln135"/></StgValue>
+<StgValue><ssdm name="ret_ln126"/></StgValue>
 </operation>
 </state>
 </state_list>

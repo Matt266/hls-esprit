@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'welford_covariance_4_Pipeline_update_variance_row_update_variance_col'" level="0">
-<item name = "Date">Fri Jul 11 15:55:06 2025
+<item name = "Date">Fri Jul 11 19:02:11 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">40.00 ns, 25.306 ns, 10.80 ns</column>
+<column name="ap_clk">10.00 ns, 7.016 ns, 2.70 ns</column>
 </table>
 </item>
 </section>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">21, 21, 0.840 us, 0.840 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="">32, 32, 0.320 us, 0.320 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Detail">
@@ -35,7 +35,7 @@
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- update_variance_row_update_variance_col">19, 19, 5, 1, 1, 16, yes</column>
+<column name="- update_variance_row_update_variance_col">30, 30, 16, 1, 1, 16, yes</column>
 </table>
 </item>
 </section>
@@ -50,10 +50,10 @@
 <column name="DSP">-, -, -, -, -</column>
 <column name="Expression">-, -, 0, 67, -</column>
 <column name="FIFO">-, -, -, -, -</column>
-<column name="Instance">-, 20, 1220, 1676, -</column>
+<column name="Instance">-, 20, 1420, 1756, -</column>
 <column name="Memory">-, -, -, -, -</column>
 <column name="Multiplexer">-, -, 0, 360, -</column>
-<column name="Register">-, -, 344, 128, -</column>
+<column name="Register">-, -, 686, 128, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
 <specialColumn name="Utilization (%)">0, ~0, ~0, ~0, 0</specialColumn>
 </table>
@@ -62,14 +62,14 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="fadd_32ns_32ns_32_2_full_dsp_1_U108">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
-<column name="fadd_32ns_32ns_32_2_full_dsp_1_U109">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
-<column name="fadd_32ns_32ns_32_2_full_dsp_1_U110">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U111">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U112">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U113">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U114">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fsub_32ns_32ns_32_2_full_dsp_1_U107">fsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="fadd_32ns_32ns_32_4_full_dsp_1_U108">fadd_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
+<column name="fadd_32ns_32ns_32_4_full_dsp_1_U109">fadd_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
+<column name="fadd_32ns_32ns_32_4_full_dsp_1_U110">fadd_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
+<column name="fmul_32ns_32ns_32_3_max_dsp_1_U111">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fmul_32ns_32ns_32_3_max_dsp_1_U112">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fmul_32ns_32ns_32_3_max_dsp_1_U113">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fmul_32ns_32ns_32_3_max_dsp_1_U114">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fsub_32ns_32ns_32_4_full_dsp_1_U107">fsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
 <column name="sparsemux_9_2_32_1_1_U115">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
 <column name="sparsemux_9_2_32_1_1_U116">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
 <column name="sparsemux_9_2_32_1_1_U117">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
@@ -104,15 +104,15 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="add_ln29_1_fu_856_p2">+, 0, 0, 12, 5, 1</column>
-<column name="add_ln29_fu_868_p2">+, 0, 0, 10, 3, 1</column>
-<column name="add_ln30_fu_1344_p2">+, 0, 0, 10, 3, 1</column>
-<column name="icmp_ln29_fu_850_p2">icmp, 0, 0, 13, 5, 6</column>
-<column name="icmp_ln30_fu_874_p2">icmp, 0, 0, 12, 3, 4</column>
-<column name="select_ln29_1_fu_888_p3">select, 0, 0, 3, 1, 3</column>
-<column name="select_ln29_fu_880_p3">select, 0, 0, 3, 1, 1</column>
+<column name="add_ln29_1_fu_844_p2">+, 0, 0, 12, 5, 1</column>
+<column name="add_ln29_fu_856_p2">+, 0, 0, 10, 3, 1</column>
+<column name="add_ln30_fu_1132_p2">+, 0, 0, 10, 3, 1</column>
+<column name="icmp_ln29_fu_838_p2">icmp, 0, 0, 13, 5, 6</column>
+<column name="icmp_ln30_fu_862_p2">icmp, 0, 0, 12, 3, 4</column>
+<column name="select_ln29_1_fu_876_p3">select, 0, 0, 3, 1, 3</column>
+<column name="select_ln29_fu_868_p3">select, 0, 0, 3, 1, 1</column>
 <column name="ap_enable_pp0">xor, 0, 0, 2, 1, 2</column>
-<column name="xor_ln345_fu_1377_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln345_fu_1325_p2">xor, 0, 0, 2, 1, 2</column>
 </table>
 </item>
 <item name = "Multiplexer"><table name="" hasTotal="1">
@@ -164,23 +164,56 @@
 <column name="ap_CS_fsm">1, 0, 1, 0</column>
 <column name="ap_done_reg">1, 0, 1, 0</column>
 <column name="ap_enable_reg_pp0_iter1">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter10">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter11">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter12">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter13">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter14">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter15">1, 0, 1, 0</column>
 <column name="ap_enable_reg_pp0_iter2">1, 0, 1, 0</column>
 <column name="ap_enable_reg_pp0_iter3">1, 0, 1, 0</column>
 <column name="ap_enable_reg_pp0_iter4">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter5">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter6">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter7">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter8">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter9">1, 0, 1, 0</column>
+<column name="ap_loop_exit_ready_pp0_iter10_reg">1, 0, 1, 0</column>
+<column name="ap_loop_exit_ready_pp0_iter11_reg">1, 0, 1, 0</column>
+<column name="ap_loop_exit_ready_pp0_iter12_reg">1, 0, 1, 0</column>
+<column name="ap_loop_exit_ready_pp0_iter13_reg">1, 0, 1, 0</column>
+<column name="ap_loop_exit_ready_pp0_iter14_reg">1, 0, 1, 0</column>
 <column name="ap_loop_exit_ready_pp0_iter1_reg">1, 0, 1, 0</column>
 <column name="ap_loop_exit_ready_pp0_iter2_reg">1, 0, 1, 0</column>
 <column name="ap_loop_exit_ready_pp0_iter3_reg">1, 0, 1, 0</column>
+<column name="ap_loop_exit_ready_pp0_iter4_reg">1, 0, 1, 0</column>
+<column name="ap_loop_exit_ready_pp0_iter5_reg">1, 0, 1, 0</column>
+<column name="ap_loop_exit_ready_pp0_iter6_reg">1, 0, 1, 0</column>
+<column name="ap_loop_exit_ready_pp0_iter7_reg">1, 0, 1, 0</column>
+<column name="ap_loop_exit_ready_pp0_iter8_reg">1, 0, 1, 0</column>
+<column name="ap_loop_exit_ready_pp0_iter9_reg">1, 0, 1, 0</column>
 <column name="c_fu_168">3, 0, 3, 0</column>
 <column name="indvar_flatten_fu_176">5, 0, 5, 0</column>
 <column name="r_fu_172">3, 0, 3, 0</column>
-<column name="tmp_im_reg_1479">32, 0, 32, 0</column>
-<column name="tmp_re_reg_1474">32, 0, 32, 0</column>
-<column name="trunc_ln29_reg_1426">2, 0, 2, 0</column>
-<column name="trunc_ln30_reg_1450">2, 0, 2, 0</column>
-<column name="tmp_im_reg_1479">64, 32, 32, 0</column>
-<column name="tmp_re_reg_1474">64, 32, 32, 0</column>
-<column name="trunc_ln29_reg_1426">64, 32, 2, 0</column>
-<column name="trunc_ln30_reg_1450">64, 32, 2, 0</column>
+<column name="tmp1_reg_1600">32, 0, 32, 0</column>
+<column name="tmp2_im_5_reg_1572">32, 0, 32, 0</column>
+<column name="tmp2_re_5_reg_1566">32, 0, 32, 0</column>
+<column name="tmp2_re_reg_1578">32, 0, 32, 0</column>
+<column name="tmp2_reg_1605">32, 0, 32, 0</column>
+<column name="tmp3_reg_1610">32, 0, 32, 0</column>
+<column name="tmp4_reg_1615">32, 0, 32, 0</column>
+<column name="tmp5_im_reg_1625">32, 0, 32, 0</column>
+<column name="tmp5_re_reg_1620">32, 0, 32, 0</column>
+<column name="tmp_im_reg_1521">32, 0, 32, 0</column>
+<column name="tmp_re_reg_1516">32, 0, 32, 0</column>
+<column name="trunc_ln29_reg_1500">2, 0, 2, 0</column>
+<column name="trunc_ln30_reg_1508">2, 0, 2, 0</column>
+<column name="trunc_ln345_reg_1589">31, 0, 31, 0</column>
+<column name="xor_ln345_reg_1584">1, 0, 1, 0</column>
+<column name="tmp_im_reg_1521">64, 32, 32, 0</column>
+<column name="tmp_re_reg_1516">64, 32, 32, 0</column>
+<column name="trunc_ln29_reg_1500">64, 32, 2, 0</column>
+<column name="trunc_ln30_reg_1508">64, 32, 2, 0</column>
 </table>
 </item>
 </section>
@@ -196,6 +229,11 @@
 <column name="ap_done">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
 <column name="ap_idle">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
 <column name="ap_ready">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1983_p_din0">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1983_p_din1">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1983_p_opcode">out, 2, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1983_p_dout0">in, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1983_p_ce">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
 <column name="grp_fu_1987_p_din0">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
 <column name="grp_fu_1987_p_din1">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
 <column name="grp_fu_1987_p_opcode">out, 2, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
@@ -203,7 +241,7 @@
 <column name="grp_fu_1987_p_ce">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
 <column name="grp_fu_1991_p_din0">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
 <column name="grp_fu_1991_p_din1">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_1991_p_opcode">out, 2, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
+<column name="grp_fu_1991_p_opcode">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
 <column name="grp_fu_1991_p_dout0">in, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
 <column name="grp_fu_1991_p_ce">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
 <column name="grp_fu_1995_p_din0">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
@@ -211,11 +249,6 @@
 <column name="grp_fu_1995_p_opcode">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
 <column name="grp_fu_1995_p_dout0">in, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
 <column name="grp_fu_1995_p_ce">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_1999_p_din0">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_1999_p_din1">out, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_1999_p_opcode">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_1999_p_dout0">in, 32, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
-<column name="grp_fu_1999_p_ce">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col, return value</column>
 <column name="R_re_i">in, 32, ap_ovld, R_re, pointer</column>
 <column name="R_re_o">out, 32, ap_ovld, R_re, pointer</column>
 <column name="R_re_o_ap_vld">out, 1, ap_ovld, R_re, pointer</column>

@@ -5,7 +5,8 @@
 #include "hls_x_complex.h"
 #include <hls_math.h>
 
-inline float arithmetic_mean(int N, float array[N]){
+template<int N>
+inline float arithmetic_mean(float array[N]){
     float sum = 0;
     for(int i = 0; i < N; i++){
     #pragma HLS PIPELINE
@@ -14,7 +15,8 @@ inline float arithmetic_mean(int N, float array[N]){
     return sum/N;
 }
 
-inline float geometric_mean(int N, float array[N]){
+template<int N>
+inline float geometric_mean(float array[N]){
     float product = 1;
     for(int i = 0; i < N; i++){
     #pragma HLS PIPELINE
@@ -34,11 +36,53 @@ inline int minimum_index(int N, float array[N]){
     return min_idx;
 }
 
+template <int N, int d>
+float mdl_cost(int numberSnapshots, float eigvals[N]){
+    float noise_eigvals[N-d];
+    #pragma HLS ARRAY_PARTITION variable=noise_eigvals dim=0 type=complete
+
+    for(int i = 0; i < (N-d); i++){
+    #pragma HLS UNROLL
+        noise_eigvals[i] = eigvals[d+i];
+    }
+
+    float amean = arithmetic_mean<N-d>(noise_eigvals);
+    float gmean = geometric_mean<N-d>(noise_eigvals);
+    float L = ((N-d)*numberSnapshots) * hls::logf(amean/gmean);
+    return L + 0.5*(d*(2*N-d)+1)*hls::logf(numberSnapshots);
+}
+
+// unique type for each realization of a index range. e.g.: 0, 1, 2, 3 or 0, 1, 2, 3, 4
+template<int... Is>
+struct index_range {};
+
+template<int N, int... Is>
+struct create_index_range_impl : create_index_range_impl<N - 1, N - 1, Is...> {};
+
+template<int... Is>
+struct create_index_range_impl<0, Is...> : index_range<Is...> {
+    using type = index_range<Is...>;
+};
+
+template<int N>
+using create_index_range = typename create_index_range_impl<N>::type;
+ 
+template<int N, int... Is>
+void unrolled_mdl_cost_impl(float res[N], int numberSnapshots, float eigvals[N], index_range<Is...>) {
+    (void)std::initializer_list<int>{ (res[Is] = mdl_cost<N, Is>(numberSnapshots, eigvals), 0)... };
+}
+
+template<int N>
+void unrolled_mdl_cost(int numberSnapshots, float eigvals[N], float res[N]) {
+    unrolled_mdl_cost_impl<N>(res, numberSnapshots, eigvals, create_index_range<N>{});
+}
+
 template <int N>
 void mdl(int numberSnapshots, hls::stream<hls::x_complex<float>> &vectorEigvalsStrm, int& numberSources, float tol = 1e-6){
     float eigvals[N];
-    float noise_eigvals[N][N]; // only first N-d will be used. Local array 'noise_eigvals[N-d]' can't be synthesized: "he GCC/LLVM intrinsic function 'stacksave' is not supported"
-    float mdl_costs[N];
+    #pragma HLS ARRAY_PARTITION variable=eigvals dim=0 type=complete
+    float costs[N];
+    #pragma HLS ARRAY_PARTITION variable=costs dim=0 type=complete
 
     for(int i = 0; i < N; i++){
     #pragma HLS PIPELINE
@@ -46,20 +90,9 @@ void mdl(int numberSnapshots, hls::stream<hls::x_complex<float>> &vectorEigvalsS
         eigvals[i] = eigval > tol ? eigval : tol;
     }
 
-    for(int d = 0; d < N; d++){
-    #pragma HLS UNROLL
-        for(int i = 0; i < (N-d); i++){
-        #pragma HLS UNROLL
-            noise_eigvals[d][i] = eigvals[d+i];
-        }
+    unrolled_mdl_cost<N>(numberSnapshots, eigvals, costs);
 
-        float amean = arithmetic_mean(N-d, noise_eigvals[d]);
-        float gmean = geometric_mean(N-d, noise_eigvals[d]);
-
-        float L = ((N-d)*numberSnapshots) * hls::logf(amean/gmean);
-        mdl_costs[d] = L + 0.5*(d*(2*N-d)+1)*hls::logf(numberSnapshots);
-    }
-    numberSources = minimum_index(N, mdl_costs);
+    numberSources = minimum_index(N, costs);
 }
 
 #endif // __MDL_HPP__

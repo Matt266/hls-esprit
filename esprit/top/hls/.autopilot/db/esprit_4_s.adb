@@ -5172,11 +5172,11 @@
             <item_version>0</item_version>
             <item class_id="48" tracking_level="0" version="0">
               <first>FF</first>
-              <second>4</second>
+              <second>74</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>228</second>
+              <second>245</second>
             </item>
           </second>
         </item>
@@ -5191,11 +5191,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>256</second>
+              <second>570</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>399</second>
+              <second>515</second>
             </item>
           </second>
         </item>
@@ -5229,11 +5229,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>19696</second>
+              <second>32017</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>17391</second>
+              <second>18647</second>
             </item>
             <item>
               <first>URAM</first>
@@ -5244,7 +5244,7 @@
         <item>
           <first>mdl_4_U0 (mdl_4_s)</first>
           <second>
-            <count>5</count>
+            <count>4</count>
             <item_version>0</item_version>
             <item>
               <first>BRAM</first>
@@ -5252,19 +5252,15 @@
             </item>
             <item>
               <first>DSP</first>
-              <second>147</second>
+              <second>161</second>
             </item>
             <item>
               <first>FF</first>
-              <second>7864</second>
+              <second>13567</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>18799</second>
-            </item>
-            <item>
-              <first>URAM</first>
-              <second>0</second>
+              <second>21148</second>
             </item>
           </second>
         </item>
@@ -5321,11 +5317,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>15166</second>
+              <second>25971</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>12673</second>
+              <second>13577</second>
             </item>
             <item>
               <first>URAM</first>
@@ -5348,11 +5344,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>22141</second>
+              <second>35532</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>21098</second>
+              <second>22298</second>
             </item>
             <item>
               <first>URAM</first>
@@ -5375,11 +5371,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>2982</second>
+              <second>3635</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>15901</second>
+              <second>16175</second>
             </item>
             <item>
               <first>URAM</first>
@@ -5447,11 +5443,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>5446</second>
+              <second>6318</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>4914</second>
+              <second>5085</second>
             </item>
           </second>
         </item>

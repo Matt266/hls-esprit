@@ -409,7 +409,7 @@ a_row_loop.split:4 %speclooptripcount_ln295 = speclooptripcount void @_ssdm_op_S
 
 <Node id="22" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-a_row_loop.split:5 %specloopname_ln295 = specloopname void @_ssdm_op_SpecLoopName, void @empty_44
+a_row_loop.split:5 %specloopname_ln295 = specloopname void @_ssdm_op_SpecLoopName, void @empty_47
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln295"/></StgValue>
@@ -659,7 +659,7 @@ for.body18.split:5 %speclooptripcount_ln299 = speclooptripcount void @_ssdm_op_S
 
 <Node id="42" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body18.split:6 %specloopname_ln299 = specloopname void @_ssdm_op_SpecLoopName, void @empty_29
+for.body18.split:6 %specloopname_ln299 = specloopname void @_ssdm_op_SpecLoopName, void @empty_48
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln299"/></StgValue>

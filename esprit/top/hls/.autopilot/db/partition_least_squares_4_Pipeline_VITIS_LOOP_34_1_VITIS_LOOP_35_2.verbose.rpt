@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'partition_least_squares_4_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2'
 ================================================================
-* Date:           Fri Jul 11 15:55:40 2025
+* Date:           Fri Jul 11 19:02:43 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+----------+------------+
     |  Clock |  Target  | Estimated| Uncertainty|
     +--------+----------+----------+------------+
-    |ap_clk  |  40.00 ns|  2.721 ns|    10.80 ns|
+    |ap_clk  |  10.00 ns|  2.721 ns|     2.70 ns|
     +--------+----------+----------+------------+
 
 + Latency: 
@@ -29,7 +29,7 @@
     |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
     |   min   |   max   |    min   |    max   | min | max |                      Type                     |
     +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-    |       18|       18|  0.720 us|  0.720 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+    |       18|       18|  0.180 us|  0.180 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
     +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
 
     + Detail: 
@@ -202,7 +202,7 @@ State 1 <SV = 0> <Delay = 1.64>
 ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%c = alloca i32 1" [./esprit_utils.hpp:35->./esprit.hpp:54]   --->   Operation 5 'alloca' 'c' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%r = alloca i32 1" [./esprit_utils.hpp:34->./esprit.hpp:54]   --->   Operation 6 'alloca' 'r' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%indvar_flatten = alloca i32 1"   --->   Operation 7 'alloca' 'indvar_flatten' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceEigvecsStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 8 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceEigvecsStrm, void @empty_38, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 8 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 9 [1/1] (0.42ns)   --->   "%store_ln0 = store i5 0, i5 %indvar_flatten"   --->   Operation 9 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 10 [1/1] (0.42ns)   --->   "%store_ln34 = store i3 0, i3 %r" [./esprit_utils.hpp:34->./esprit.hpp:54]   --->   Operation 10 'store' 'store_ln34' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 11 [1/1] (0.42ns)   --->   "%store_ln35 = store i3 0, i3 %c" [./esprit_utils.hpp:35->./esprit.hpp:54]   --->   Operation 11 'store' 'store_ln35' <Predicate = true> <Delay = 0.42>
@@ -230,7 +230,7 @@ ST_2 : Operation 29 [1/1] (0.79ns)   --->   "%add_ln37 = add i4 %tmp, i4 %zext_l
 ST_2 : Operation 30 [1/1] (0.00ns)   --->   "%zext_ln37_1 = zext i4 %add_ln37" [./esprit_utils.hpp:37->./esprit.hpp:54]   --->   Operation 30 'zext' 'zext_ln37_1' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 31 [1/1] (0.00ns)   --->   "%matrixEigvecs_re_addr = getelementptr i32 %matrixEigvecs_re, i64 0, i64 %zext_ln37_1" [./esprit_utils.hpp:37->./esprit.hpp:54]   --->   Operation 31 'getelementptr' 'matrixEigvecs_re_addr' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 32 [1/1] (0.00ns)   --->   "%matrixEigvecs_im_addr = getelementptr i32 %matrixEigvecs_im, i64 0, i64 %zext_ln37_1" [./esprit_utils.hpp:37->./esprit.hpp:54]   --->   Operation 32 'getelementptr' 'matrixEigvecs_im_addr' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 33 [1/1] (0.00ns)   --->   "%specpipeline_ln36 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15" [./esprit_utils.hpp:36->./esprit.hpp:54]   --->   Operation 33 'specpipeline' 'specpipeline_ln36' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 33 [1/1] (0.00ns)   --->   "%specpipeline_ln36 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14" [./esprit_utils.hpp:36->./esprit.hpp:54]   --->   Operation 33 'specpipeline' 'specpipeline_ln36' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 34 [1/1] (2.04ns)   --->   "%matrixCovarianceEigvecsStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %matrixCovarianceEigvecsStrm" [./esprit_utils.hpp:37->./esprit.hpp:54]   --->   Operation 34 'read' 'matrixCovarianceEigvecsStrm_read' <Predicate = true> <Delay = 2.04> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
 ST_2 : Operation 35 [1/1] (0.00ns)   --->   "%trunc_ln37_2 = trunc i64 %matrixCovarianceEigvecsStrm_read" [./esprit_utils.hpp:37->./esprit.hpp:54]   --->   Operation 35 'trunc' 'trunc_ln37_2' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 36 [1/1] (0.00ns)   --->   "%trunc_ln37_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %matrixCovarianceEigvecsStrm_read, i32 32, i32 63" [./esprit_utils.hpp:37->./esprit.hpp:54]   --->   Operation 36 'partselect' 'trunc_ln37_1' <Predicate = true> <Delay = 0.00>
@@ -380,7 +380,7 @@ ret_ln0                          (ret              ) [ 000]
 <pin id="15" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_15"/></StgValue>
+<StgValue><ssdm name="empty_14"/></StgValue>
 </bind>
 </comp>
 

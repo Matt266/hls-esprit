@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qr_iteration_4_s'
 ================================================================
-* Date:           Fri Jul 11 15:55:28 2025
+* Date:           Fri Jul 11 19:02:31 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -17,11 +17,11 @@
 ================================================================
 + Timing: 
     * Summary: 
-    +--------+----------+-----------+------------+
-    |  Clock |  Target  | Estimated | Uncertainty|
-    +--------+----------+-----------+------------+
-    |ap_clk  |  40.00 ns|  27.701 ns|    10.80 ns|
-    +--------+----------+-----------+------------+
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.114 ns|     2.70 ns|
+    +--------+----------+----------+------------+
 
 + Latency: 
     * Summary: 
@@ -34,23 +34,23 @@
 
     + Detail: 
         * Instance: 
-        +----------------------------------------------------------------------+-----------------------------------------------------------+---------+---------+----------+-----------+-----+-----+-----------------------------------------------+
-        |                                                                      |                                                           |  Latency (cycles) |  Latency (absolute)  |  Interval |                    Pipeline                   |
-        |                               Instance                               |                           Module                          |   min   |   max   |    min   |    max    | min | max |                      Type                     |
-        +----------------------------------------------------------------------+-----------------------------------------------------------+---------+---------+----------+-----------+-----+-----+-----------------------------------------------+
-        |grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_94   |qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2  |       18|       18|  0.720 us|   0.720 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_99   |qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4  |       18|       18|  0.720 us|   0.720 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_qr_single_iteration_4_s_fu_106                                    |qr_single_iteration_4_s                                    |      203|      438|  8.120 us|  17.520 us|  204|  439|                                       dataflow|
-        |grp_qr_iteration_4_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8_fu_122  |qr_iteration_4_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8  |       18|       18|  0.720 us|   0.720 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_qr_iteration_4_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6_fu_132  |qr_iteration_4_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6  |       18|       18|  0.720 us|   0.720 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        +----------------------------------------------------------------------+-----------------------------------------------------------+---------+---------+----------+-----------+-----+-----+-----------------------------------------------+
+        +----------------------------------------------------------------------+-----------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+        |                                                                      |                                                           |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
+        |                               Instance                               |                           Module                          |   min   |   max   |    min   |    max   | min | max |                      Type                     |
+        +----------------------------------------------------------------------+-----------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+        |grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_94   |qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2  |       18|       18|  0.180 us|  0.180 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_99   |qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4  |       18|       18|  0.180 us|  0.180 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_qr_single_iteration_4_s_fu_106                                    |qr_single_iteration_4_s                                    |      328|      663|  3.280 us|  6.630 us|  329|  664|                                       dataflow|
+        |grp_qr_iteration_4_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8_fu_122  |qr_iteration_4_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8  |       18|       18|  0.180 us|  0.180 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_qr_iteration_4_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6_fu_132  |qr_iteration_4_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6  |       18|       18|  0.180 us|  0.180 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        +----------------------------------------------------------------------+-----------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
 
         * Loop: 
         +------------------+---------+---------+-----------+-----------+-----------+------+----------+
         |                  |  Latency (cycles) | Iteration |  Initiation Interval  | Trip |          |
         |     Loop Name    |   min   |   max   |  Latency  |  achieved |   target  | Count| Pipelined|
         +------------------+---------+---------+-----------+-----------+-----------+------+----------+
-        |- iteration_loop  |        ?|        ?|  225 ~ 460|          -|          -|     ?|        no|
+        |- iteration_loop  |        ?|        ?|  350 ~ 685|          -|          -|     ?|        no|
         +------------------+---------+---------+-----------+-----------+-----------+------+----------+
 
 
@@ -65,16 +65,16 @@
 |DSP              |        -|     -|       -|       -|    -|
 |Expression       |        -|     -|       0|      82|    -|
 |FIFO             |        -|     -|     396|     268|    -|
-|Instance         |        0|   188|   21661|   20519|    0|
+|Instance         |        0|   188|   35052|   21719|    0|
 |Memory           |        -|     -|       -|       -|    -|
 |Multiplexer      |        -|     -|       0|     229|    -|
 |Register         |        -|     -|      84|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|   188|   22141|   21098|    0|
+|Total            |        0|   188|   35532|   22298|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
-|Utilization (%)  |        0|     4|       2|       4|    0|
+|Utilization (%)  |        0|     4|       4|       5|    0|
 +-----------------+---------+------+--------+--------+-----+
 
 + Detail: 
@@ -86,9 +86,9 @@
     |grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_99   |qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4  |        0|    0|      8|     85|    0|
     |grp_qr_iteration_4_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6_fu_132  |qr_iteration_4_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6  |        0|    0|      8|    103|    0|
     |grp_qr_iteration_4_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8_fu_122  |qr_iteration_4_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8  |        0|    0|     15|    187|    0|
-    |grp_qr_single_iteration_4_s_fu_106                                    |qr_single_iteration_4_s                                    |        0|  188|  21615|  19968|    0|
+    |grp_qr_single_iteration_4_s_fu_106                                    |qr_single_iteration_4_s                                    |        0|  188|  35006|  21168|    0|
     +----------------------------------------------------------------------+-----------------------------------------------------------+---------+-----+-------+-------+-----+
-    |Total                                                                 |                                                           |        0|  188|  21661|  20519|    0|
+    |Total                                                                 |                                                           |        0|  188|  35052|  21719|    0|
     +----------------------------------------------------------------------+-----------------------------------------------------------+---------+-----+-------+-------+-----+
 
     * DSP: 
@@ -113,7 +113,7 @@
     +-----------------------------------------------------+----------+----+---+----+------------+------------+
     |                    Variable Name                    | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
     +-----------------------------------------------------+----------+----+---+----+------------+------------+
-    |i_6_fu_153_p2                                        |         +|   0|  0|  39|          32|           1|
+    |i_11_fu_153_p2                                       |         +|   0|  0|  39|          32|           1|
     |icmp_ln191_fu_148_p2                                 |      icmp|   0|  0|  39|          32|          32|
     |ap_block_state1                                      |        or|   0|  0|   2|           1|           1|
     |ap_sync_grp_qr_single_iteration_4_s_fu_106_ap_ready  |        or|   0|  0|   2|           1|           1|

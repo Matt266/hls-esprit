@@ -1,0 +1,54 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'unrolled_mdl_cost_impl_4_0_1_2_3_s'" level="0">
+<item name = "Date">Fri Jul 11 19:01:13 2025
+</item>
+<item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
+<item name = "Project">top</item>
+<item name = "Solution">hls (Vivado IP Flow Target)</item>
+<item name = "Product family">zynquplusRFSOC</item>
+<item name = "Target device">xczu48dr-ffvg1517-2-e</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">10.00 ns, 7.232 ns, 2.70 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">62, 62, 0.620 us, 0.620 us, 62, 62, no</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_1_fu_126">unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_1, 15, 15, 0.150 us, 0.150 us, 14, 14, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_1_fu_139">unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_1, 18, 18, 0.180 us, 0.180 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_16_fu_152">unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_16, 11, 11, 0.110 us, 0.110 us, 10, 10, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_17_fu_163">unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_17, 14, 14, 0.140 us, 0.140 us, 13, 13, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_18_fu_174">unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_18, 9, 9, 90.000 ns, 90.000 ns, 8, 8, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_19_fu_183">unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_21_19, 10, 10, 0.100 us, 0.100 us, 9, 9, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_pow_generic_float_s_fu_192">pow_generic_float_s, 11, 11, 0.110 us, 0.110 us, 1, 1, yes</column>
+<column name="grp_pow_generic_float_s_fu_215">pow_generic_float_s, 11, 11, 0.110 us, 0.110 us, 1, 1, yes</column>
+<column name="grp_pow_generic_float_s_fu_236">pow_generic_float_s, 11, 11, 0.110 us, 0.110 us, 1, 1, yes</column>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+</profile>

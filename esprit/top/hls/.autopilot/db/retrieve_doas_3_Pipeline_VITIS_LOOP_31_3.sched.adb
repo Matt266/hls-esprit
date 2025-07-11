@@ -261,7 +261,7 @@
 					<Obj>
 						<type>0</type>
 						<id>8</id>
-						<name>i_1</name>
+						<name>i_5</name>
 						<fileName>./doa_retrieval.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>31</lineNumber>
