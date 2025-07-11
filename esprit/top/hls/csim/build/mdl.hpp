@@ -46,7 +46,6 @@ void mdl(int numberSnapshots, hls::stream<hls::x_complex<float>> &vectorEigvalsS
         eigvals[i] = eigval > tol ? eigval : tol;
     }
 
-    std::cout << "MDL Cost:" << std::endl;
     for(int d = 0; d < N; d++){
     #pragma HLS UNROLL
         for(int i = 0; i < (N-d); i++){
@@ -59,12 +58,8 @@ void mdl(int numberSnapshots, hls::stream<hls::x_complex<float>> &vectorEigvalsS
 
         float L = ((N-d)*numberSnapshots) * hls::logf(amean/gmean);
         mdl_costs[d] = L + 0.5*(d*(2*N-d)+1)*hls::logf(numberSnapshots);
-        std::cout << std::setw(12) << std::setprecision(9) << mdl_costs[d];
     }
     numberSources = minimum_index(N, mdl_costs);
-    std::cout << std::endl;
-    std::cout << "Minimum Index:" << std::endl;
-    std::cout << std::setw(12) << std::setprecision(9) << numberSources << std::endl;
 }
 
 #endif // __MDL_HPP__
