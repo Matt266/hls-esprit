@@ -25,8 +25,6 @@ int test_esprit_single(float tol, const float X_real[N][numberSnapshots], const 
         }
     }
 
-    std::cout << "ESPRIT Test '" << test_case << "' Debug" << std::endl;
-
     esprit<N>(args, vectorXStrm, vectorDoAsStrm, numberSources, 1e-6, 1e-6, 1e-6);
 
     int ret = 0; 
@@ -38,18 +36,21 @@ int test_esprit_single(float tol, const float X_real[N][numberSnapshots], const 
         }
     }
 
-    std::cout << "Expected Values" << std::endl;
-    for(int r = 0; r < (N-1); r++){
-        std::cout << std::setw(12) << std::setprecision(9) << DoAs[r];
+    if(ret != 0){
+        std::cout << "ESPRIT Test '" << test_case << "' Failed!" << std::endl;
+        std::cout << "Expected Values" << std::endl;
+        for(int r = 0; r < (N-1); r++){
+            std::cout << std::setw(12) << std::setprecision(9) << DoAs[r];
+        }
+        std::cout << std::endl;
+        std::cout << "Got Values" << std::endl;
+        for(int r = 0; r < (N-1); r++){
+            std::cout << std::setw(12) << std::setprecision(9) << estimatedDoAs[r];
+        }
+        std::cout << std::endl;
+        std::cout << "Estimated Number Sources: " << std::endl;
+        std::cout << std::setw(12) << std::setprecision(9) << numberSources << std::endl;
     }
-    std::cout << std::endl;
-    std::cout << "Got Values" << std::endl;
-    for(int r = 0; r < (N-1); r++){
-        std::cout << std::setw(12) << std::setprecision(9) << estimatedDoAs[r];
-    }
-    std::cout << std::endl;
-    std::cout << "Estimated Number Sources: " << std::endl;
-    std::cout << std::setw(12) << std::setprecision(9) << numberSources << std::endl;
     
     return ret;
 }
@@ -58,19 +59,19 @@ int test_esprit (float tol){
     int ret=0;
  
     ret = test_esprit_single(tol, X0_real, X0_imag, DoAs_est0, 0);
-    //if (ret != 0) return 1;
+    if (ret != 0) return 1;
 
     ret = test_esprit_single(tol, X1_real, X1_imag, DoAs_est1, 1);
-    //if (ret != 0) return 2;
+    if (ret != 0) return 2;
 
     ret = test_esprit_single(tol, X2_real, X2_imag, DoAs_est2, 2);
-    //if (ret != 0) return 3;
+    if (ret != 0) return 3;
 
     ret = test_esprit_single(tol, X3_real, X3_imag, DoAs_est3, 3);
-    //if (ret != 0) return 4;
+    if (ret != 0) return 4;
 
     ret = test_esprit_single(tol, X4_real, X4_imag, DoAs_est4, 4);
-    //if (ret != 0) return 5;
+    if (ret != 0) return 5;
 
     return ret;
 }

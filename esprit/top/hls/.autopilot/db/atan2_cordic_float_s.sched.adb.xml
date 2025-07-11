@@ -692,10 +692,10 @@ if.end68:0 %br_ln747 = br i1 %icmp_ln737, void %if.end75, void %if.then71
 
 <Node id="38" bw="2" op_0_bw="2" op_1_bw="1" op_2_bw="1">
 <![CDATA[
-if.end75:0 %tmp_8 = bitconcatenate i2 @_ssdm_op_BitConcatenate.i2.i1.i1, i1 %fpsx_sign, i1 %fpsy_sign
+if.end75:0 %tmp_33 = bitconcatenate i2 @_ssdm_op_BitConcatenate.i2.i1.i1, i1 %fpsx_sign, i1 %fpsy_sign
 
 ]]></Node>
-<StgValue><ssdm name="tmp_8"/></StgValue>
+<StgValue><ssdm name="tmp_33"/></StgValue>
 </operation>
 
 <operation id="45" st_id="1" stage="1" lat="1">
@@ -1198,7 +1198,7 @@ land.lhs.true81:0 %br_ln765 = br i1 %and_ln18_3, void %if.then99, void %if.then8
 
 <Node id="97" bw="0" op_0_bw="2" op_1_bw="0" op_2_bw="2" op_3_bw="0" op_4_bw="2" op_5_bw="0" op_6_bw="2" op_7_bw="0">
 <![CDATA[
-if.then99:0 %switch_ln773 = switch i2 %tmp_8, void %sw.bb110, i2 0, void %UnifiedReturnBlock, i2 1, void %sw.bb103, i2 2, void %sw.bb107
+if.then99:0 %switch_ln773 = switch i2 %tmp_33, void %sw.bb110, i2 0, void %UnifiedReturnBlock, i2 1, void %sw.bb103, i2 2, void %sw.bb107
 
 ]]></Node>
 <StgValue><ssdm name="switch_ln773"/></StgValue>
@@ -1216,7 +1216,7 @@ if.then99:0 %switch_ln773 = switch i2 %tmp_8, void %sw.bb110, i2 0, void %Unifie
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="1"/>
 <literal name="and_ln18_3" val="0"/>
-<literal name="tmp_8" val="-2"/>
+<literal name="tmp_33" val="-2"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1240,7 +1240,7 @@ sw.bb107:0 %br_ln776 = br void %UnifiedReturnBlock
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="1"/>
 <literal name="and_ln18_3" val="0"/>
-<literal name="tmp_8" val="1"/>
+<literal name="tmp_33" val="1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1264,7 +1264,7 @@ sw.bb103:0 %br_ln775 = br void %UnifiedReturnBlock
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="1"/>
 <literal name="and_ln18_3" val="0"/>
-<literal name="tmp_8" val="-1"/>
+<literal name="tmp_33" val="-1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1293,7 +1293,7 @@ sw.bb110:0 %br_ln777 = br void %UnifiedReturnBlock
 
 <Node id="105" bw="0" op_0_bw="2" op_1_bw="0" op_2_bw="2" op_3_bw="0" op_4_bw="2" op_5_bw="0" op_6_bw="2" op_7_bw="0">
 <![CDATA[
-if.then84:0 %switch_ln766 = switch i2 %tmp_8, void %sw.bb93, i2 0, void %UnifiedReturnBlock, i2 1, void %sw.bb87, i2 2, void %sw.bb90
+if.then84:0 %switch_ln766 = switch i2 %tmp_33, void %sw.bb93, i2 0, void %UnifiedReturnBlock, i2 1, void %sw.bb87, i2 2, void %sw.bb90
 
 ]]></Node>
 <StgValue><ssdm name="switch_ln766"/></StgValue>
@@ -1311,7 +1311,7 @@ if.then84:0 %switch_ln766 = switch i2 %tmp_8, void %sw.bb93, i2 0, void %Unified
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="1"/>
 <literal name="and_ln18_3" val="1"/>
-<literal name="tmp_8" val="-2"/>
+<literal name="tmp_33" val="-2"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1335,7 +1335,7 @@ sw.bb90:0 %br_ln769 = br void %UnifiedReturnBlock
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="1"/>
 <literal name="and_ln18_3" val="1"/>
-<literal name="tmp_8" val="1"/>
+<literal name="tmp_33" val="1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1359,7 +1359,7 @@ sw.bb87:0 %br_ln768 = br void %UnifiedReturnBlock
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="1"/>
 <literal name="and_ln18_3" val="1"/>
-<literal name="tmp_8" val="-1"/>
+<literal name="tmp_33" val="-1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1438,10 +1438,10 @@ if.then:0 %br_ln729 = br void %UnifiedReturnBlock
 
 <Node id="63" bw="32" op_0_bw="32" op_1_bw="32" op_2_bw="32" op_3_bw="126">
 <![CDATA[
-if.else7.i:0 %tmp_31 = call i32 @atan2_generic<float>, i32 %a, i32 %b, i126 %cordic_ctab_table_128
+if.else7.i:0 %tmp_36 = call i32 @atan2_generic<float>, i32 %a, i32 %b, i126 %cordic_ctab_table_128
 
 ]]></Node>
-<StgValue><ssdm name="tmp_31"/></StgValue>
+<StgValue><ssdm name="tmp_36"/></StgValue>
 </operation>
 </state>
 
@@ -1456,10 +1456,10 @@ if.else7.i:0 %tmp_31 = call i32 @atan2_generic<float>, i32 %a, i32 %b, i126 %cor
 
 <Node id="63" bw="32" op_0_bw="32" op_1_bw="32" op_2_bw="32" op_3_bw="126">
 <![CDATA[
-if.else7.i:0 %tmp_31 = call i32 @atan2_generic<float>, i32 %a, i32 %b, i126 %cordic_ctab_table_128
+if.else7.i:0 %tmp_36 = call i32 @atan2_generic<float>, i32 %a, i32 %b, i126 %cordic_ctab_table_128
 
 ]]></Node>
-<StgValue><ssdm name="tmp_31"/></StgValue>
+<StgValue><ssdm name="tmp_36"/></StgValue>
 </operation>
 
 <operation id="79" st_id="3" stage="1" lat="1">
@@ -1577,7 +1577,7 @@ if.then3.i:2 %br_ln787 = br void %_ZN7cordic_L15atan2_cordic_Q1IfEET_S1_S1_.exit
 
 <Node id="70" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32" op_3_bw="0" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-_ZN7cordic_L15atan2_cordic_Q1IfEET_S1_S1_.exit:0 %c = phi i32 %sub_i, void %if.then3.i, i32 %tmp_31, void %if.else7.i, i32 0.785398, void %if.else127
+_ZN7cordic_L15atan2_cordic_Q1IfEET_S1_S1_.exit:0 %c = phi i32 %sub_i, void %if.then3.i, i32 %tmp_36, void %if.else7.i, i32 0.785398, void %if.else127
 
 ]]></Node>
 <StgValue><ssdm name="c"/></StgValue>
@@ -1641,7 +1641,7 @@ _ZN7cordic_L15atan2_cordic_Q1IfEET_S1_S1_.exit:1 %d = fsub i32 3.14159, i32 %c
 
 <Node id="72" bw="0" op_0_bw="2" op_1_bw="0" op_2_bw="2" op_3_bw="0" op_4_bw="2" op_5_bw="0" op_6_bw="2" op_7_bw="0">
 <![CDATA[
-_ZN7cordic_L15atan2_cordic_Q1IfEET_S1_S1_.exit:2 %switch_ln789 = switch i2 %tmp_8, void %sw.bb138, i2 0, void %sw.bb134, i2 1, void %sw.bb135, i2 2, void %UnifiedReturnBlock
+_ZN7cordic_L15atan2_cordic_Q1IfEET_S1_S1_.exit:2 %switch_ln789 = switch i2 %tmp_33, void %sw.bb138, i2 0, void %sw.bb134, i2 1, void %sw.bb135, i2 2, void %UnifiedReturnBlock
 
 ]]></Node>
 <StgValue><ssdm name="switch_ln789"/></StgValue>
@@ -1659,7 +1659,7 @@ _ZN7cordic_L15atan2_cordic_Q1IfEET_S1_S1_.exit:2 %switch_ln789 = switch i2 %tmp_
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="0"/>
 <literal name="and_ln18_3" val="0"/>
-<literal name="tmp_8" val="1"/>
+<literal name="tmp_33" val="1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1683,7 +1683,7 @@ sw.bb135:0 %bitcast_ln793 = bitcast i32 %c
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="0"/>
 <literal name="and_ln18_3" val="0"/>
-<literal name="tmp_8" val="1"/>
+<literal name="tmp_33" val="1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1707,7 +1707,7 @@ sw.bb135:1 %bit_sel = bitselect i1 @_ssdm_op_BitSelect.i1.i32.i32, i32 %bitcast_
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="0"/>
 <literal name="and_ln18_3" val="0"/>
-<literal name="tmp_8" val="1"/>
+<literal name="tmp_33" val="1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1731,7 +1731,7 @@ sw.bb135:2 %xor_ln793 = xor i1 %bit_sel, i1 1
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="0"/>
 <literal name="and_ln18_3" val="0"/>
-<literal name="tmp_8" val="1"/>
+<literal name="tmp_33" val="1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1755,16 +1755,16 @@ sw.bb135:3 %trunc_ln793 = trunc i32 %bitcast_ln793
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="0"/>
 <literal name="and_ln18_3" val="0"/>
-<literal name="tmp_8" val="1"/>
+<literal name="tmp_33" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="78" bw="32" op_0_bw="32" op_1_bw="1" op_2_bw="31">
 <![CDATA[
-sw.bb135:4 %xor_ln4 = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i1.i31, i1 %xor_ln793, i31 %trunc_ln793
+sw.bb135:4 %xor_ln2 = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i1.i31, i1 %xor_ln793, i31 %trunc_ln793
 
 ]]></Node>
-<StgValue><ssdm name="xor_ln4"/></StgValue>
+<StgValue><ssdm name="xor_ln2"/></StgValue>
 </operation>
 
 <operation id="94" st_id="8" stage="1" lat="1">
@@ -1779,13 +1779,13 @@ sw.bb135:4 %xor_ln4 = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i1.i31, i1
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="0"/>
 <literal name="and_ln18_3" val="0"/>
-<literal name="tmp_8" val="1"/>
+<literal name="tmp_33" val="1"/>
 </and_exp></or_exp>
 </condition>
 
 <Node id="79" bw="32" op_0_bw="32">
 <![CDATA[
-sw.bb135:5 %bitcast_ln793_1 = bitcast i32 %xor_ln4
+sw.bb135:5 %bitcast_ln793_1 = bitcast i32 %xor_ln2
 
 ]]></Node>
 <StgValue><ssdm name="bitcast_ln793_1"/></StgValue>
@@ -1803,7 +1803,7 @@ sw.bb135:5 %bitcast_ln793_1 = bitcast i32 %xor_ln4
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="0"/>
 <literal name="and_ln18_3" val="0"/>
-<literal name="tmp_8" val="1"/>
+<literal name="tmp_33" val="1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1827,7 +1827,7 @@ sw.bb135:6 %br_ln793 = br void %UnifiedReturnBlock
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="0"/>
 <literal name="and_ln18_3" val="0"/>
-<literal name="tmp_8" val="0"/>
+<literal name="tmp_33" val="0"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1851,7 +1851,7 @@ sw.bb134:0 %br_ln791 = br void %UnifiedReturnBlock
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="0"/>
 <literal name="and_ln18_3" val="0"/>
-<literal name="tmp_8" val="-1"/>
+<literal name="tmp_33" val="-1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1875,7 +1875,7 @@ sw.bb138:0 %bitcast_ln797 = bitcast i32 %d
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="0"/>
 <literal name="and_ln18_3" val="0"/>
-<literal name="tmp_8" val="-1"/>
+<literal name="tmp_33" val="-1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1899,7 +1899,7 @@ sw.bb138:1 %bit_sel1 = bitselect i1 @_ssdm_op_BitSelect.i1.i32.i32, i32 %bitcast
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="0"/>
 <literal name="and_ln18_3" val="0"/>
-<literal name="tmp_8" val="-1"/>
+<literal name="tmp_33" val="-1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1923,7 +1923,7 @@ sw.bb138:2 %xor_ln797 = xor i1 %bit_sel1, i1 1
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="0"/>
 <literal name="and_ln18_3" val="0"/>
-<literal name="tmp_8" val="-1"/>
+<literal name="tmp_33" val="-1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1947,7 +1947,7 @@ sw.bb138:3 %trunc_ln797 = trunc i32 %bitcast_ln797
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="0"/>
 <literal name="and_ln18_3" val="0"/>
-<literal name="tmp_8" val="-1"/>
+<literal name="tmp_33" val="-1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1971,7 +1971,7 @@ sw.bb138:4 %xor_ln = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i1.i31, i1 
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="0"/>
 <literal name="and_ln18_3" val="0"/>
-<literal name="tmp_8" val="-1"/>
+<literal name="tmp_33" val="-1"/>
 </and_exp></or_exp>
 </condition>
 
@@ -1995,7 +1995,7 @@ sw.bb138:5 %bitcast_ln797_1 = bitcast i32 %xor_ln
 <literal name="icmp_ln737" val="0"/>
 <literal name="and_ln18_2" val="0"/>
 <literal name="and_ln18_3" val="0"/>
-<literal name="tmp_8" val="-1"/>
+<literal name="tmp_33" val="-1"/>
 </and_exp></or_exp>
 </condition>
 

@@ -409,7 +409,7 @@ a_row_loop.split:4 %speclooptripcount_ln295 = speclooptripcount void @_ssdm_op_S
 
 <Node id="22" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-a_row_loop.split:5 %specloopname_ln295 = specloopname void @_ssdm_op_SpecLoopName, void @empty_34
+a_row_loop.split:5 %specloopname_ln295 = specloopname void @_ssdm_op_SpecLoopName, void @empty_44
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln295"/></StgValue>
@@ -579,10 +579,10 @@ for.body18.split:0 %j_cast = zext i2 %j
 
 <Node id="37" bw="4" op_0_bw="4" op_1_bw="4">
 <![CDATA[
-for.body18.split:1 %empty_217 = add i4 %empty, i4 %j_cast
+for.body18.split:1 %empty_234 = add i4 %empty, i4 %j_cast
 
 ]]></Node>
-<StgValue><ssdm name="empty_217"/></StgValue>
+<StgValue><ssdm name="empty_234"/></StgValue>
 </operation>
 
 <operation id="41" st_id="5" stage="1" lat="1">
@@ -595,7 +595,7 @@ for.body18.split:1 %empty_217 = add i4 %empty, i4 %j_cast
 
 <Node id="38" bw="64" op_0_bw="4">
 <![CDATA[
-for.body18.split:2 %p_cast = zext i4 %empty_217
+for.body18.split:2 %p_cast = zext i4 %empty_234
 
 ]]></Node>
 <StgValue><ssdm name="p_cast"/></StgValue>
@@ -659,7 +659,7 @@ for.body18.split:5 %speclooptripcount_ln299 = speclooptripcount void @_ssdm_op_S
 
 <Node id="42" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body18.split:6 %specloopname_ln299 = specloopname void @_ssdm_op_SpecLoopName, void @empty_27
+for.body18.split:6 %specloopname_ln299 = specloopname void @_ssdm_op_SpecLoopName, void @empty_29
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln299"/></StgValue>

@@ -178,6 +178,40 @@ u32 XTop_Get_args_val_iters(XTop *InstancePtr) {
     return Data;
 }
 
+void XTop_Set_args_axis_packet_size(XTop *InstancePtr, u32 Data) {
+    Xil_AssertVoid(InstancePtr != NULL);
+    Xil_AssertVoid(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);
+
+    XTop_WriteReg(InstancePtr->Control_BaseAddress, XTOP_CONTROL_ADDR_ARGS_AXIS_PACKET_SIZE_DATA, Data);
+}
+
+u32 XTop_Get_args_axis_packet_size(XTop *InstancePtr) {
+    u32 Data;
+
+    Xil_AssertNonvoid(InstancePtr != NULL);
+    Xil_AssertNonvoid(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);
+
+    Data = XTop_ReadReg(InstancePtr->Control_BaseAddress, XTOP_CONTROL_ADDR_ARGS_AXIS_PACKET_SIZE_DATA);
+    return Data;
+}
+
+void XTop_Set_args_invert_channel(XTop *InstancePtr, u32 Data) {
+    Xil_AssertVoid(InstancePtr != NULL);
+    Xil_AssertVoid(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);
+
+    XTop_WriteReg(InstancePtr->Control_BaseAddress, XTOP_CONTROL_ADDR_ARGS_INVERT_CHANNEL_DATA, Data);
+}
+
+u32 XTop_Get_args_invert_channel(XTop *InstancePtr) {
+    u32 Data;
+
+    Xil_AssertNonvoid(InstancePtr != NULL);
+    Xil_AssertNonvoid(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);
+
+    Data = XTop_ReadReg(InstancePtr->Control_BaseAddress, XTOP_CONTROL_ADDR_ARGS_INVERT_CHANNEL_DATA);
+    return Data;
+}
+
 void XTop_InterruptGlobalEnable(XTop *InstancePtr) {
     Xil_AssertVoid(InstancePtr != NULL);
     Xil_AssertVoid(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);

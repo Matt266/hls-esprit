@@ -3,7 +3,7 @@
 
 <trans_list>
 
-<trans id="50" from="1" to="2">
+<trans id="53" from="1" to="2">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
@@ -70,7 +70,7 @@ newFuncRoot:2 %indvar_flatten20 = alloca i32 1
 
 <Node id="8" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixUinStrm_i, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixUinStrm_i, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -85,7 +85,7 @@ newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i
 
 <Node id="9" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:4 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm_i, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:4 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm_i, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -100,7 +100,7 @@ newFuncRoot:4 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i
 
 <Node id="10" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:5 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceEigvecsStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:5 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceEigvecsStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -115,7 +115,7 @@ newFuncRoot:5 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i
 
 <Node id="11" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorCovarianceEigvalsStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorCovarianceEigvalsStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -363,7 +363,7 @@ for.inc70.i:12 %icmp_ln212 = icmp_eq  i3 %select_ln204_1, i3 %select_ln204
 
 <Node id="35" bw="0" op_0_bw="1" op_1_bw="0" op_2_bw="0">
 <![CDATA[
-for.inc70.i:13 %br_ln212 = br i1 %icmp_ln212, void %for.inc67.i, void %if.then65.i
+for.inc70.i:13 %br_ln212 = br i1 %icmp_ln212, void %for.inc67.i, void %xlx_occurrence.if.then65.0
 
 ]]></Node>
 <StgValue><ssdm name="br_ln212"/></StgValue>
@@ -377,7 +377,7 @@ for.inc70.i:13 %br_ln212 = br i1 %icmp_ln212, void %for.inc67.i, void %if.then65
 </and_exp></or_exp>
 </condition>
 
-<Node id="40" bw="3" op_0_bw="3" op_1_bw="3">
+<Node id="43" bw="3" op_0_bw="3" op_1_bw="3">
 <![CDATA[
 for.inc67.i:0 %c_7 = add i3 %select_ln204, i3 1
 
@@ -393,7 +393,7 @@ for.inc67.i:0 %c_7 = add i3 %select_ln204, i3 1
 </and_exp></or_exp>
 </condition>
 
-<Node id="41" bw="0" op_0_bw="5" op_1_bw="5" op_2_bw="0" op_3_bw="0">
+<Node id="44" bw="0" op_0_bw="5" op_1_bw="5" op_2_bw="0" op_3_bw="0">
 <![CDATA[
 for.inc67.i:1 %store_ln204 = store i5 %add_ln204, i5 %indvar_flatten20
 
@@ -409,7 +409,7 @@ for.inc67.i:1 %store_ln204 = store i5 %add_ln204, i5 %indvar_flatten20
 </and_exp></or_exp>
 </condition>
 
-<Node id="42" bw="0" op_0_bw="3" op_1_bw="3" op_2_bw="0" op_3_bw="0">
+<Node id="45" bw="0" op_0_bw="3" op_1_bw="3" op_2_bw="0" op_3_bw="0">
 <![CDATA[
 for.inc67.i:2 %store_ln204 = store i3 %select_ln204_1, i3 %r_6
 
@@ -425,7 +425,7 @@ for.inc67.i:2 %store_ln204 = store i3 %select_ln204_1, i3 %r_6
 </and_exp></or_exp>
 </condition>
 
-<Node id="43" bw="0" op_0_bw="3" op_1_bw="3" op_2_bw="0" op_3_bw="0">
+<Node id="46" bw="0" op_0_bw="3" op_1_bw="3" op_2_bw="0" op_3_bw="0">
 <![CDATA[
 for.inc67.i:3 %store_ln205 = store i3 %c_7, i3 %c
 
@@ -441,7 +441,7 @@ for.inc67.i:3 %store_ln205 = store i3 %c_7, i3 %c
 </and_exp></or_exp>
 </condition>
 
-<Node id="44" bw="0" op_0_bw="0">
+<Node id="47" bw="0" op_0_bw="0">
 <![CDATA[
 for.inc67.i:4 %br_ln205 = br void %for.body63.i
 
@@ -449,7 +449,7 @@ for.inc67.i:4 %br_ln205 = br void %for.body63.i
 <StgValue><ssdm name="br_ln205"/></StgValue>
 </operation>
 
-<operation id="41" st_id="1" stage="1" lat="1">
+<operation id="44" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -457,7 +457,7 @@ for.inc67.i:4 %br_ln205 = br void %for.body63.i
 </and_exp></or_exp>
 </condition>
 
-<Node id="46" bw="0">
+<Node id="49" bw="0">
 <![CDATA[
 qr_iteration<4>.exit.exitStub:0 %ret_ln0 = ret
 
@@ -507,7 +507,7 @@ for.inc70.i:4 %speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoop
 
 <Node id="30" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc70.i:8 %specpipeline_ln206 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6
+for.inc70.i:8 %specpipeline_ln206 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln206"/></StgValue>
@@ -559,22 +559,6 @@ for.inc70.i:11 %write_ln210 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A
 </operation>
 
 <operation id="39" st_id="2" stage="1" lat="1">
-<core>FIFO_SRL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln212" val="1"/>
-</and_exp></or_exp>
-</condition>
-
-<Node id="37" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64">
-<![CDATA[
-if.then65.i:0 %write_ln213 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %vectorCovarianceEigvalsStrm, i64 %matrixTinStrm_i_read
-
-]]></Node>
-<StgValue><ssdm name="write_ln213"/></StgValue>
-</operation>
-
-<operation id="40" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
@@ -582,9 +566,73 @@ if.then65.i:0 %write_ln213 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A,
 </and_exp></or_exp>
 </condition>
 
-<Node id="38" bw="0" op_0_bw="0">
+<Node id="37" bw="32" op_0_bw="32" op_1_bw="0">
 <![CDATA[
-if.then65.i:1 %br_ln214 = br void %for.inc67.i
+xlx_occurrence.if.then65.0:0 %rbegin1_i = specregionbegin i32 @_ssdm_op_SpecRegionBegin, void @empty_14
+
+]]></Node>
+<StgValue><ssdm name="rbegin1_i"/></StgValue>
+</operation>
+
+<operation id="40" st_id="2" stage="1" lat="1">
+<core>FIFO_SRL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp><literal name="icmp_ln212" val="1"/>
+</and_exp></or_exp>
+</condition>
+
+<Node id="38" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64">
+<![CDATA[
+xlx_occurrence.if.then65.0:1 %write_ln213 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %vectorCovarianceEigvalsStrm, i64 %matrixTinStrm_i_read
+
+]]></Node>
+<StgValue><ssdm name="write_ln213"/></StgValue>
+</operation>
+
+<operation id="41" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp><literal name="icmp_ln212" val="1"/>
+</and_exp></or_exp>
+</condition>
+
+<Node id="39" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0">
+<![CDATA[
+xlx_occurrence.if.then65.0:2 %specoccurrence_ln214 = specoccurrence void @_ssdm_op_SpecOccurrence, i64 4, void @empty_15
+
+]]></Node>
+<StgValue><ssdm name="specoccurrence_ln214"/></StgValue>
+</operation>
+
+<operation id="42" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp><literal name="icmp_ln212" val="1"/>
+</and_exp></or_exp>
+</condition>
+
+<Node id="40" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32">
+<![CDATA[
+xlx_occurrence.if.then65.0:3 %rend2_i = specregionend i32 @_ssdm_op_SpecRegionEnd, void @empty_14, i32 %rbegin1_i
+
+]]></Node>
+<StgValue><ssdm name="rend2_i"/></StgValue>
+</operation>
+
+<operation id="43" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp><literal name="icmp_ln212" val="1"/>
+</and_exp></or_exp>
+</condition>
+
+<Node id="41" bw="0" op_0_bw="0">
+<![CDATA[
+xlx_occurrence.if.then65.0:4 %br_ln214 = br void %for.inc67.i
 
 ]]></Node>
 <StgValue><ssdm name="br_ln214"/></StgValue>

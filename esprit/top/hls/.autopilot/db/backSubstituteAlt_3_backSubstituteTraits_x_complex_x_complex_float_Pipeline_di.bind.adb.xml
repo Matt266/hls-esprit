@@ -94,10 +94,10 @@ newFuncRoot:2 %br_ln0 = br void %for.body
 
 <Node id="8" bw="2" op_0_bw="2" op_1_bw="0">
 <![CDATA[
-for.body:0 %i_9 = load i2 %i
+for.body:0 %i_12 = load i2 %i
 
 ]]></Node>
-<StgValue><ssdm name="i_9"/></StgValue>
+<StgValue><ssdm name="i_12"/></StgValue>
 </operation>
 
 <operation id="13" st_id="1" stage="1" lat="1">
@@ -109,7 +109,7 @@ for.body:0 %i_9 = load i2 %i
 
 <Node id="9" bw="1" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-for.body:1 %icmp_ln286 = icmp_eq  i2 %i_9, i2 3
+for.body:1 %icmp_ln286 = icmp_eq  i2 %i_12, i2 3
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln286"/></StgValue>
@@ -124,7 +124,7 @@ for.body:1 %icmp_ln286 = icmp_eq  i2 %i_9, i2 3
 
 <Node id="10" bw="2" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-for.body:2 %add_ln286 = add i2 %i_9, i2 1
+for.body:2 %add_ln286 = add i2 %i_12, i2 1
 
 ]]></Node>
 <StgValue><ssdm name="add_ln286"/></StgValue>
@@ -155,7 +155,7 @@ for.body:3 %br_ln286 = br i1 %icmp_ln286, void %for.body.split, void %a_row_loop
 
 <Node id="13" bw="64" op_0_bw="2">
 <![CDATA[
-for.body.split:0 %zext_ln286 = zext i2 %i_9
+for.body.split:0 %zext_ln286 = zext i2 %i_12
 
 ]]></Node>
 <StgValue><ssdm name="zext_ln286"/></StgValue>
@@ -171,10 +171,10 @@ for.body.split:0 %zext_ln286 = zext i2 %i_9
 
 <Node id="14" bw="4" op_0_bw="4" op_1_bw="2" op_2_bw="2">
 <![CDATA[
-for.body.split:1 %tmp_42 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %i_9, i2 0
+for.body.split:1 %tmp_49 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %i_12, i2 0
 
 ]]></Node>
-<StgValue><ssdm name="tmp_42"/></StgValue>
+<StgValue><ssdm name="tmp_49"/></StgValue>
 </operation>
 
 <operation id="18" st_id="1" stage="1" lat="1">
@@ -187,7 +187,7 @@ for.body.split:1 %tmp_42 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, 
 
 <Node id="15" bw="64" op_0_bw="4">
 <![CDATA[
-for.body.split:2 %zext_ln288 = zext i4 %tmp_42
+for.body.split:2 %zext_ln288 = zext i4 %tmp_49
 
 ]]></Node>
 <StgValue><ssdm name="zext_ln288"/></StgValue>
@@ -388,7 +388,7 @@ a_row_loop.preheader.exitStub:0 %ret_ln0 = ret
 
 <Node id="17" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.body.split:4 %specpipeline_ln287 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_6
+for.body.split:4 %specpipeline_ln287 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_15
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln287"/></StgValue>
@@ -418,7 +418,7 @@ for.body.split:5 %speclooptripcount_ln286 = speclooptripcount void @_ssdm_op_Spe
 
 <Node id="19" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body.split:6 %specloopname_ln286 = specloopname void @_ssdm_op_SpecLoopName, void @empty_36
+for.body.split:6 %specloopname_ln286 = specloopname void @_ssdm_op_SpecLoopName, void @empty_45
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln286"/></StgValue>
@@ -510,27 +510,27 @@ for.body.split:14 %br_ln286 = br void %for.body
 </dataflow>
 <dataflow id="61" from="i" to="store_ln286" fromId="9" toId="10">
 </dataflow>
-<dataflow id="62" from="i" to="i_9" fromId="9" toId="12">
+<dataflow id="62" from="i" to="i_12" fromId="9" toId="12">
 </dataflow>
-<dataflow id="63" from="i_9" to="icmp_ln286" fromId="12" toId="13">
+<dataflow id="63" from="i_12" to="icmp_ln286" fromId="12" toId="13">
 </dataflow>
 <dataflow id="65" from="StgValue_64" to="icmp_ln286" fromId="64" toId="13">
 </dataflow>
-<dataflow id="66" from="i_9" to="add_ln286" fromId="12" toId="14">
+<dataflow id="66" from="i_12" to="add_ln286" fromId="12" toId="14">
 </dataflow>
 <dataflow id="68" from="StgValue_67" to="add_ln286" fromId="67" toId="14">
 </dataflow>
 <dataflow id="69" from="icmp_ln286" to="br_ln286" fromId="13" toId="15">
 </dataflow>
-<dataflow id="70" from="i_9" to="zext_ln286" fromId="12" toId="16">
+<dataflow id="70" from="i_12" to="zext_ln286" fromId="12" toId="16">
 </dataflow>
-<dataflow id="72" from="_ssdm_op_BitConcatenate.i4.i2.i2" to="tmp_42" fromId="71" toId="17">
+<dataflow id="72" from="_ssdm_op_BitConcatenate.i4.i2.i2" to="tmp_49" fromId="71" toId="17">
 </dataflow>
-<dataflow id="73" from="i_9" to="tmp_42" fromId="12" toId="17">
+<dataflow id="73" from="i_12" to="tmp_49" fromId="12" toId="17">
 </dataflow>
-<dataflow id="74" from="StgValue_59" to="tmp_42" fromId="59" toId="17">
+<dataflow id="74" from="StgValue_59" to="tmp_49" fromId="59" toId="17">
 </dataflow>
-<dataflow id="75" from="tmp_42" to="zext_ln288" fromId="17" toId="18">
+<dataflow id="75" from="tmp_49" to="zext_ln288" fromId="17" toId="18">
 </dataflow>
 <dataflow id="76" from="A_re" to="A_re_addr" fromId="54" toId="19">
 </dataflow>
@@ -582,7 +582,7 @@ for.body.split:14 %br_ln286 = br void %for.body
 </dataflow>
 <dataflow id="105" from="StgValue_102" to="specpipeline_ln287" fromId="102" toId="29">
 </dataflow>
-<dataflow id="107" from="empty_6" to="specpipeline_ln287" fromId="106" toId="29">
+<dataflow id="107" from="empty_15" to="specpipeline_ln287" fromId="106" toId="29">
 </dataflow>
 <dataflow id="109" from="_ssdm_op_SpecLoopTripCount" to="speclooptripcount_ln286" fromId="108" toId="30">
 </dataflow>
@@ -594,7 +594,7 @@ for.body.split:14 %br_ln286 = br void %for.body
 </dataflow>
 <dataflow id="115" from="_ssdm_op_SpecLoopName" to="specloopname_ln286" fromId="114" toId="31">
 </dataflow>
-<dataflow id="117" from="empty_36" to="specloopname_ln286" fromId="116" toId="31">
+<dataflow id="117" from="empty_45" to="specloopname_ln286" fromId="116" toId="31">
 </dataflow>
 <dataflow id="118" from="StgValue_90" to="recip" fromId="90" toId="32">
 </dataflow>

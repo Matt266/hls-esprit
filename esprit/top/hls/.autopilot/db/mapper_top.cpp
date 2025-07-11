@@ -242,28 +242,56 @@ class AESL_RUNTIME_BC {
     fstream file_token;
     string mName;
 };
-unsigned int ap_apatb_vectorXStrm_cap_bc;
-static AESL_RUNTIME_BC __xlx_vectorXStrm_V_size_Reader("../tv/stream_size/stream_size_in_vectorXStrm.dat");
-unsigned int ap_apatb_vectorDoAsStrm_cap_bc;
-static AESL_RUNTIME_BC __xlx_vectorDoAsStrm_V_size_Reader("../tv/stream_size/stream_size_out_vectorDoAsStrm.dat");
-unsigned int ap_apatb_NumberSourcesStrm_cap_bc;
-static AESL_RUNTIME_BC __xlx_NumberSourcesStrm_V_size_Reader("../tv/stream_size/stream_size_out_NumberSourcesStrm.dat");
+unsigned int ap_apatb_in1_real_cap_bc;
+static AESL_RUNTIME_BC __xlx_in1_real_V_size_Reader("../tv/stream_size/stream_size_in_in1_real.dat");
+unsigned int ap_apatb_in1_imag_cap_bc;
+static AESL_RUNTIME_BC __xlx_in1_imag_V_size_Reader("../tv/stream_size/stream_size_in_in1_imag.dat");
+unsigned int ap_apatb_in2_real_cap_bc;
+static AESL_RUNTIME_BC __xlx_in2_real_V_size_Reader("../tv/stream_size/stream_size_in_in2_real.dat");
+unsigned int ap_apatb_in2_imag_cap_bc;
+static AESL_RUNTIME_BC __xlx_in2_imag_V_size_Reader("../tv/stream_size/stream_size_in_in2_imag.dat");
+unsigned int ap_apatb_in3_real_cap_bc;
+static AESL_RUNTIME_BC __xlx_in3_real_V_size_Reader("../tv/stream_size/stream_size_in_in3_real.dat");
+unsigned int ap_apatb_in3_imag_cap_bc;
+static AESL_RUNTIME_BC __xlx_in3_imag_V_size_Reader("../tv/stream_size/stream_size_in_in3_imag.dat");
+unsigned int ap_apatb_in4_real_cap_bc;
+static AESL_RUNTIME_BC __xlx_in4_real_V_size_Reader("../tv/stream_size/stream_size_in_in4_real.dat");
+unsigned int ap_apatb_in4_imag_cap_bc;
+static AESL_RUNTIME_BC __xlx_in4_imag_V_size_Reader("../tv/stream_size/stream_size_in_in4_imag.dat");
+unsigned int ap_apatb_outStrm_V_data_V_cap_bc;
+static AESL_RUNTIME_BC __xlx_outStrm_V_data_V_V_size_Reader("../tv/stream_size/stream_size_out_outStrm_V_data_V.dat");
+unsigned int ap_apatb_outStrm_V_last_V_cap_bc;
+static AESL_RUNTIME_BC __xlx_outStrm_V_last_V_V_size_Reader("../tv/stream_size/stream_size_out_outStrm_V_last_V.dat");
 using hls::sim::Byte;
-extern "C" void top(volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, long long*, float*, int*);
-extern "C" void apatb_top_hw(volatile void * __xlx_apatb_param_args_Delta, volatile void * __xlx_apatb_param_args_frequency, volatile void * __xlx_apatb_param_args_c, volatile void * __xlx_apatb_param_args_num_snapshots, volatile void * __xlx_apatb_param_args_vec_iters, volatile void * __xlx_apatb_param_args_val_iters, volatile void * __xlx_apatb_param_vectorXStrm, volatile void * __xlx_apatb_param_vectorDoAsStrm, volatile void * __xlx_apatb_param_NumberSourcesStrm) {
+extern "C" void top(volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, short*, short*, short*, short*, short*, short*, short*, short*, volatile void *, volatile void *);
+extern "C" void apatb_top_hw(volatile void * __xlx_apatb_param_args_Delta, volatile void * __xlx_apatb_param_args_frequency, volatile void * __xlx_apatb_param_args_c, volatile void * __xlx_apatb_param_args_num_snapshots, volatile void * __xlx_apatb_param_args_vec_iters, volatile void * __xlx_apatb_param_args_val_iters, volatile void * __xlx_apatb_param_args_axis_packet_size, volatile void * __xlx_apatb_param_args_invert_channel, volatile void * __xlx_apatb_param_in1_real, volatile void * __xlx_apatb_param_in1_imag, volatile void * __xlx_apatb_param_in2_real, volatile void * __xlx_apatb_param_in2_imag, volatile void * __xlx_apatb_param_in3_real, volatile void * __xlx_apatb_param_in3_imag, volatile void * __xlx_apatb_param_in4_real, volatile void * __xlx_apatb_param_in4_imag, volatile void * __xlx_apatb_param_outStrm_V_data_V, volatile void * __xlx_apatb_param_outStrm_V_last_V) {
 using hls::sim::createStream;
-auto* svectorXStrm = createStream((hls::stream<long long>*)__xlx_apatb_param_vectorXStrm);
-  //Create input buffer for vectorDoAsStrm
-  ap_apatb_vectorDoAsStrm_cap_bc = __xlx_vectorDoAsStrm_V_size_Reader.read_size();
-  float* __xlx_vectorDoAsStrm_input_buffer= new float[ap_apatb_vectorDoAsStrm_cap_bc];
-auto* svectorDoAsStrm = createStream((hls::stream<float>*)__xlx_apatb_param_vectorDoAsStrm);
-  //Create input buffer for NumberSourcesStrm
-  ap_apatb_NumberSourcesStrm_cap_bc = __xlx_NumberSourcesStrm_V_size_Reader.read_size();
-  int* __xlx_NumberSourcesStrm_input_buffer= new int[ap_apatb_NumberSourcesStrm_cap_bc];
-auto* sNumberSourcesStrm = createStream((hls::stream<int>*)__xlx_apatb_param_NumberSourcesStrm);
+auto* sin1_real = createStream((hls::stream<short>*)__xlx_apatb_param_in1_real);
+auto* sin1_imag = createStream((hls::stream<short>*)__xlx_apatb_param_in1_imag);
+auto* sin2_real = createStream((hls::stream<short>*)__xlx_apatb_param_in2_real);
+auto* sin2_imag = createStream((hls::stream<short>*)__xlx_apatb_param_in2_imag);
+auto* sin3_real = createStream((hls::stream<short>*)__xlx_apatb_param_in3_real);
+auto* sin3_imag = createStream((hls::stream<short>*)__xlx_apatb_param_in3_imag);
+auto* sin4_real = createStream((hls::stream<short>*)__xlx_apatb_param_in4_real);
+auto* sin4_imag = createStream((hls::stream<short>*)__xlx_apatb_param_in4_imag);
+  //Create input buffer for outStrm_V_data_V
+  ap_apatb_outStrm_V_data_V_cap_bc = __xlx_outStrm_V_data_V_V_size_Reader.read_size();
+  int* __xlx_outStrm_V_data_V_input_buffer= new int[ap_apatb_outStrm_V_data_V_cap_bc];
+auto* soutStrm_V_data_V = createStream((hls::stream<int>*)__xlx_apatb_param_outStrm_V_data_V);
+  //Create input buffer for outStrm_V_last_V
+  ap_apatb_outStrm_V_last_V_cap_bc = __xlx_outStrm_V_last_V_V_size_Reader.read_size();
+  char* __xlx_outStrm_V_last_V_input_buffer= new char[ap_apatb_outStrm_V_last_V_cap_bc];
+auto* soutStrm_V_last_V = createStream((hls::stream<char>*)__xlx_apatb_param_outStrm_V_last_V);
   // DUT call
-  top(__xlx_apatb_param_args_Delta, __xlx_apatb_param_args_frequency, __xlx_apatb_param_args_c, __xlx_apatb_param_args_num_snapshots, __xlx_apatb_param_args_vec_iters, __xlx_apatb_param_args_val_iters, svectorXStrm->data<long long>(), svectorDoAsStrm->data<float>(), sNumberSourcesStrm->data<int>());
-svectorXStrm->transfer((hls::stream<long long>*)__xlx_apatb_param_vectorXStrm);
-svectorDoAsStrm->transfer((hls::stream<float>*)__xlx_apatb_param_vectorDoAsStrm);
-sNumberSourcesStrm->transfer((hls::stream<int>*)__xlx_apatb_param_NumberSourcesStrm);
+  top(__xlx_apatb_param_args_Delta, __xlx_apatb_param_args_frequency, __xlx_apatb_param_args_c, __xlx_apatb_param_args_num_snapshots, __xlx_apatb_param_args_vec_iters, __xlx_apatb_param_args_val_iters, __xlx_apatb_param_args_axis_packet_size, __xlx_apatb_param_args_invert_channel, sin1_real->data<short>(), sin1_imag->data<short>(), sin2_real->data<short>(), sin2_imag->data<short>(), sin3_real->data<short>(), sin3_imag->data<short>(), sin4_real->data<short>(), sin4_imag->data<short>(), soutStrm_V_data_V->data<int>(), soutStrm_V_last_V->data<char>());
+sin1_real->transfer((hls::stream<short>*)__xlx_apatb_param_in1_real);
+sin1_imag->transfer((hls::stream<short>*)__xlx_apatb_param_in1_imag);
+sin2_real->transfer((hls::stream<short>*)__xlx_apatb_param_in2_real);
+sin2_imag->transfer((hls::stream<short>*)__xlx_apatb_param_in2_imag);
+sin3_real->transfer((hls::stream<short>*)__xlx_apatb_param_in3_real);
+sin3_imag->transfer((hls::stream<short>*)__xlx_apatb_param_in3_imag);
+sin4_real->transfer((hls::stream<short>*)__xlx_apatb_param_in4_real);
+sin4_imag->transfer((hls::stream<short>*)__xlx_apatb_param_in4_imag);
+soutStrm_V_data_V->transfer((hls::stream<int>*)__xlx_apatb_param_outStrm_V_data_V);
+soutStrm_V_last_V->transfer((hls::stream<char>*)__xlx_apatb_param_outStrm_V_last_V);
 }

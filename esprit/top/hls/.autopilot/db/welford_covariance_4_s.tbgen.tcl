@@ -30,7 +30,7 @@ set C_modelArgMapList {[
  	{ "Name" : "matrixCovarianceStrm", "interface" : "fifo", "bitwidth" : 64, "direction" : "WRITEONLY"} , 
  	{ "Name" : "args_num_snapshots_c", "interface" : "fifo", "bitwidth" : 32, "direction" : "WRITEONLY"} ]}
 # RTL Port declarations: 
-set portNum 24
+set portNum 26
 set portList { 
 	{ ap_clk sc_in sc_logic 1 clock -1 } 
 	{ ap_rst sc_in sc_logic 1 reset -1 active_high_sync } 
@@ -44,6 +44,8 @@ set portList {
 	{ start_write sc_out sc_logic 1 signal -1 } 
 	{ p_read sc_in sc_lv 32 signal 0 } 
 	{ vectorXStrm_dout sc_in sc_lv 64 signal 1 } 
+	{ vectorXStrm_num_data_valid sc_in sc_lv 3 signal 1 } 
+	{ vectorXStrm_fifo_cap sc_in sc_lv 3 signal 1 } 
 	{ vectorXStrm_empty_n sc_in sc_logic 1 signal 1 } 
 	{ vectorXStrm_read sc_out sc_logic 1 signal 1 } 
 	{ matrixCovarianceStrm_din sc_out sc_lv 64 signal 2 } 
@@ -70,6 +72,8 @@ set NewPortList {[
  	{ "name": "start_write", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "start_write", "role": "default" }} , 
  	{ "name": "p_read", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "p_read", "role": "default" }} , 
  	{ "name": "vectorXStrm_dout", "direction": "in", "datatype": "sc_lv", "bitwidth":64, "type": "signal", "bundle":{"name": "vectorXStrm", "role": "dout" }} , 
+ 	{ "name": "vectorXStrm_num_data_valid", "direction": "in", "datatype": "sc_lv", "bitwidth":3, "type": "signal", "bundle":{"name": "vectorXStrm", "role": "num_data_valid" }} , 
+ 	{ "name": "vectorXStrm_fifo_cap", "direction": "in", "datatype": "sc_lv", "bitwidth":3, "type": "signal", "bundle":{"name": "vectorXStrm", "role": "fifo_cap" }} , 
  	{ "name": "vectorXStrm_empty_n", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "vectorXStrm", "role": "empty_n" }} , 
  	{ "name": "vectorXStrm_read", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "vectorXStrm", "role": "read" }} , 
  	{ "name": "matrixCovarianceStrm_din", "direction": "out", "datatype": "sc_lv", "bitwidth":64, "type": "signal", "bundle":{"name": "matrixCovarianceStrm", "role": "din" }} , 
@@ -99,8 +103,8 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "p_read", "Type" : "None", "Direction" : "I", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "2", "DependentChanType" : "1"},
-			{"Name" : "vectorXStrm", "Type" : "Fifo", "Direction" : "I",
+			{"Name" : "p_read", "Type" : "None", "Direction" : "I", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "3", "DependentChanType" : "1"},
+			{"Name" : "vectorXStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "4", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "1", "SubInstance" : "grp_welford_covariance_4_Pipeline_read_data_vector_fu_364", "Port" : "vectorXStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
 			{"Name" : "matrixCovarianceStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "16", "DependentChanType" : "0",
@@ -201,10 +205,10 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "calc_mean_next", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter8", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter8", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "4", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386.sparsemux_9_2_32_1_1_U40", "Parent" : "3"},
-	{"ID" : "5", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386.sparsemux_9_2_32_1_1_U41", "Parent" : "3"},
-	{"ID" : "6", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386.sparsemux_9_2_32_1_1_U42", "Parent" : "3"},
-	{"ID" : "7", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386.sparsemux_9_2_32_1_1_U43", "Parent" : "3"},
+	{"ID" : "4", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386.sparsemux_9_2_32_1_1_U65", "Parent" : "3"},
+	{"ID" : "5", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386.sparsemux_9_2_32_1_1_U66", "Parent" : "3"},
+	{"ID" : "6", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386.sparsemux_9_2_32_1_1_U67", "Parent" : "3"},
+	{"ID" : "7", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386.sparsemux_9_2_32_1_1_U68", "Parent" : "3"},
 	{"ID" : "8", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386.flow_control_loop_pipe_sequential_init_U", "Parent" : "3"},
 	{"ID" : "9", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423", "Parent" : "0", "Child" : ["10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36"],
 		"CDFG" : "welford_covariance_4_Pipeline_update_variance_row_update_variance_col",
@@ -280,32 +284,32 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "update_variance_row_update_variance_col", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter4", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter4", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "10", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fsub_32ns_32ns_32_2_full_dsp_1_U82", "Parent" : "9"},
-	{"ID" : "11", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fadd_32ns_32ns_32_2_full_dsp_1_U83", "Parent" : "9"},
-	{"ID" : "12", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fadd_32ns_32ns_32_2_full_dsp_1_U84", "Parent" : "9"},
-	{"ID" : "13", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fadd_32ns_32ns_32_2_full_dsp_1_U85", "Parent" : "9"},
-	{"ID" : "14", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_2_max_dsp_1_U86", "Parent" : "9"},
-	{"ID" : "15", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_2_max_dsp_1_U87", "Parent" : "9"},
-	{"ID" : "16", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_2_max_dsp_1_U88", "Parent" : "9"},
-	{"ID" : "17", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_2_max_dsp_1_U89", "Parent" : "9"},
-	{"ID" : "18", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U90", "Parent" : "9"},
-	{"ID" : "19", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U91", "Parent" : "9"},
-	{"ID" : "20", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U92", "Parent" : "9"},
-	{"ID" : "21", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U93", "Parent" : "9"},
-	{"ID" : "22", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U94", "Parent" : "9"},
-	{"ID" : "23", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U95", "Parent" : "9"},
-	{"ID" : "24", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U96", "Parent" : "9"},
-	{"ID" : "25", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U97", "Parent" : "9"},
-	{"ID" : "26", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U98", "Parent" : "9"},
-	{"ID" : "27", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U99", "Parent" : "9"},
-	{"ID" : "28", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U100", "Parent" : "9"},
-	{"ID" : "29", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U101", "Parent" : "9"},
-	{"ID" : "30", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U102", "Parent" : "9"},
-	{"ID" : "31", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U103", "Parent" : "9"},
-	{"ID" : "32", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U104", "Parent" : "9"},
-	{"ID" : "33", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U105", "Parent" : "9"},
-	{"ID" : "34", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U106", "Parent" : "9"},
-	{"ID" : "35", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U107", "Parent" : "9"},
+	{"ID" : "10", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fsub_32ns_32ns_32_2_full_dsp_1_U107", "Parent" : "9"},
+	{"ID" : "11", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fadd_32ns_32ns_32_2_full_dsp_1_U108", "Parent" : "9"},
+	{"ID" : "12", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fadd_32ns_32ns_32_2_full_dsp_1_U109", "Parent" : "9"},
+	{"ID" : "13", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fadd_32ns_32ns_32_2_full_dsp_1_U110", "Parent" : "9"},
+	{"ID" : "14", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_2_max_dsp_1_U111", "Parent" : "9"},
+	{"ID" : "15", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_2_max_dsp_1_U112", "Parent" : "9"},
+	{"ID" : "16", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_2_max_dsp_1_U113", "Parent" : "9"},
+	{"ID" : "17", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.fmul_32ns_32ns_32_2_max_dsp_1_U114", "Parent" : "9"},
+	{"ID" : "18", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U115", "Parent" : "9"},
+	{"ID" : "19", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U116", "Parent" : "9"},
+	{"ID" : "20", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U117", "Parent" : "9"},
+	{"ID" : "21", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U118", "Parent" : "9"},
+	{"ID" : "22", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U119", "Parent" : "9"},
+	{"ID" : "23", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U120", "Parent" : "9"},
+	{"ID" : "24", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U121", "Parent" : "9"},
+	{"ID" : "25", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U122", "Parent" : "9"},
+	{"ID" : "26", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U123", "Parent" : "9"},
+	{"ID" : "27", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U124", "Parent" : "9"},
+	{"ID" : "28", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U125", "Parent" : "9"},
+	{"ID" : "29", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U126", "Parent" : "9"},
+	{"ID" : "30", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U127", "Parent" : "9"},
+	{"ID" : "31", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U128", "Parent" : "9"},
+	{"ID" : "32", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U129", "Parent" : "9"},
+	{"ID" : "33", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U130", "Parent" : "9"},
+	{"ID" : "34", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U131", "Parent" : "9"},
+	{"ID" : "35", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.sparsemux_9_2_32_1_1_U132", "Parent" : "9"},
 	{"ID" : "36", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_variance_row_update_variance_col_fu_423.flow_control_loop_pipe_sequential_init_U", "Parent" : "9"},
 	{"ID" : "37", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_mean_fu_483", "Parent" : "0", "Child" : ["38", "39", "40"],
 		"CDFG" : "welford_covariance_4_Pipeline_update_mean",
@@ -341,8 +345,8 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "update_mean", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_state1", "FirstStateIter" : "", "FirstStateBlock" : "ap_ST_fsm_state1_blk", "LastState" : "ap_ST_fsm_state1", "LastStateIter" : "", "LastStateBlock" : "ap_ST_fsm_state1_blk", "QuitState" : "ap_ST_fsm_state1", "QuitStateIter" : "", "QuitStateBlock" : "ap_ST_fsm_state1_blk", "OneDepthLoop" : "1", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "38", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_mean_fu_483.sparsemux_9_2_32_1_1_U166", "Parent" : "37"},
-	{"ID" : "39", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_mean_fu_483.sparsemux_9_2_32_1_1_U167", "Parent" : "37"},
+	{"ID" : "38", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_mean_fu_483.sparsemux_9_2_32_1_1_U191", "Parent" : "37"},
+	{"ID" : "39", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_mean_fu_483.sparsemux_9_2_32_1_1_U192", "Parent" : "37"},
 	{"ID" : "40", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_update_mean_fu_483.flow_control_loop_pipe_sequential_init_U", "Parent" : "37"},
 	{"ID" : "41", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503", "Parent" : "0", "Child" : ["42", "43", "44", "45", "46", "47", "48", "49", "50", "51", "52"],
 		"CDFG" : "welford_covariance_4_Pipeline_output_row_output_col",
@@ -398,24 +402,24 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "output_row_output_col", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter4", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter4", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "42", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U186", "Parent" : "41"},
-	{"ID" : "43", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U187", "Parent" : "41"},
-	{"ID" : "44", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U188", "Parent" : "41"},
-	{"ID" : "45", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U189", "Parent" : "41"},
-	{"ID" : "46", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U190", "Parent" : "41"},
-	{"ID" : "47", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U191", "Parent" : "41"},
-	{"ID" : "48", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U192", "Parent" : "41"},
-	{"ID" : "49", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U193", "Parent" : "41"},
-	{"ID" : "50", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U194", "Parent" : "41"},
-	{"ID" : "51", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U195", "Parent" : "41"},
+	{"ID" : "42", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U211", "Parent" : "41"},
+	{"ID" : "43", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U212", "Parent" : "41"},
+	{"ID" : "44", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U213", "Parent" : "41"},
+	{"ID" : "45", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U214", "Parent" : "41"},
+	{"ID" : "46", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U215", "Parent" : "41"},
+	{"ID" : "47", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U216", "Parent" : "41"},
+	{"ID" : "48", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U217", "Parent" : "41"},
+	{"ID" : "49", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U218", "Parent" : "41"},
+	{"ID" : "50", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U219", "Parent" : "41"},
+	{"ID" : "51", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.sparsemux_9_2_32_1_1_U220", "Parent" : "41"},
 	{"ID" : "52", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503.flow_control_loop_pipe_sequential_init_U", "Parent" : "41"},
-	{"ID" : "53", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sitofp_32ns_32_2_no_dsp_1_U230", "Parent" : "0"},
-	{"ID" : "54", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fsub_32ns_32ns_32_2_full_dsp_1_U231", "Parent" : "0"},
-	{"ID" : "55", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fsub_32ns_32ns_32_2_full_dsp_1_U232", "Parent" : "0"},
-	{"ID" : "56", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.faddfsub_32ns_32ns_32_2_full_dsp_1_U233", "Parent" : "0"},
-	{"ID" : "57", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.faddfsub_32ns_32ns_32_2_full_dsp_1_U234", "Parent" : "0"},
-	{"ID" : "58", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fdiv_32ns_32ns_32_5_no_dsp_1_U235", "Parent" : "0"},
-	{"ID" : "59", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fdiv_32ns_32ns_32_5_no_dsp_1_U236", "Parent" : "0"}]}
+	{"ID" : "53", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sitofp_32ns_32_2_no_dsp_1_U255", "Parent" : "0"},
+	{"ID" : "54", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fsub_32ns_32ns_32_2_full_dsp_1_U256", "Parent" : "0"},
+	{"ID" : "55", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fsub_32ns_32ns_32_2_full_dsp_1_U257", "Parent" : "0"},
+	{"ID" : "56", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.faddfsub_32ns_32ns_32_2_full_dsp_1_U258", "Parent" : "0"},
+	{"ID" : "57", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.faddfsub_32ns_32ns_32_2_full_dsp_1_U259", "Parent" : "0"},
+	{"ID" : "58", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fdiv_32ns_32ns_32_5_no_dsp_1_U260", "Parent" : "0"},
+	{"ID" : "59", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.fdiv_32ns_32ns_32_5_no_dsp_1_U261", "Parent" : "0"}]}
 
 
 set ArgLastReadFirstWriteLatency {
@@ -598,7 +602,7 @@ set PipelineEnableSignalInfo {[
 
 set Spec2ImplPortList { 
 	p_read { ap_none {  { p_read in_data 0 32 } } }
-	vectorXStrm { ap_fifo {  { vectorXStrm_dout fifo_data_in 0 64 }  { vectorXStrm_empty_n fifo_status 0 1 }  { vectorXStrm_read fifo_port_we 1 1 } } }
+	vectorXStrm { ap_fifo {  { vectorXStrm_dout fifo_data_in 0 64 }  { vectorXStrm_num_data_valid fifo_status_num_data_valid 0 3 }  { vectorXStrm_fifo_cap fifo_update 0 3 }  { vectorXStrm_empty_n fifo_status 0 1 }  { vectorXStrm_read fifo_port_we 1 1 } } }
 	matrixCovarianceStrm { ap_fifo {  { matrixCovarianceStrm_din fifo_data_in 1 64 }  { matrixCovarianceStrm_num_data_valid fifo_status_num_data_valid 0 5 }  { matrixCovarianceStrm_fifo_cap fifo_update 0 5 }  { matrixCovarianceStrm_full_n fifo_status 0 1 }  { matrixCovarianceStrm_write fifo_port_we 1 1 } } }
 	args_num_snapshots_c { ap_fifo {  { args_num_snapshots_c_din fifo_data_in 1 32 }  { args_num_snapshots_c_num_data_valid fifo_status_num_data_valid 0 3 }  { args_num_snapshots_c_fifo_cap fifo_update 0 3 }  { args_num_snapshots_c_full_n fifo_status 0 1 }  { args_num_snapshots_c_write fifo_port_we 1 1 } } }
 }

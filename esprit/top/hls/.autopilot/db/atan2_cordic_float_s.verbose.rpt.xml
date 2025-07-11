@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'atan2_cordic_float_s'" level="0">
-<item name = "Date">Thu Jul 10 10:31:18 2025
+<item name = "Date">Fri Jul 11 15:56:25 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -63,8 +63,8 @@
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
 <column name="grp_atan2_generic_float_s_fu_158">atan2_generic_float_s, 4, 0, 277, 2394, 0</column>
-<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U1063">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fsub_32ns_32ns_32_2_full_dsp_1_U1062">fsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U1087">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fsub_32ns_32ns_32_2_full_dsp_1_U1086">fsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -142,7 +142,7 @@
 <column name="icmp_ln715_reg_604">1, 0, 1, 0</column>
 <column name="icmp_ln733_reg_564">1, 0, 1, 0</column>
 <column name="icmp_ln737_reg_572">1, 0, 1, 0</column>
-<column name="tmp_8_reg_580">2, 0, 2, 0</column>
+<column name="tmp_33_reg_580">2, 0, 2, 0</column>
 <column name="tmp_s_reg_617">32, 0, 32, 0</column>
 </table>
 </item>

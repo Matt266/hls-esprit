@@ -27,7 +27,7 @@ set C_modelArgMapList {[
 	{ "Name" : "DoAs", "interface" : "memory", "bitwidth" : 32, "direction" : "READONLY"} , 
  	{ "Name" : "vectorDoAsStrm", "interface" : "fifo", "bitwidth" : 32, "direction" : "WRITEONLY"} ]}
 # RTL Port declarations: 
-set portNum 12
+set portNum 14
 set portList { 
 	{ ap_clk sc_in sc_logic 1 clock -1 } 
 	{ ap_rst sc_in sc_logic 1 reset -1 active_high_sync } 
@@ -36,6 +36,8 @@ set portList {
 	{ ap_idle sc_out sc_logic 1 done -1 } 
 	{ ap_ready sc_out sc_logic 1 ready -1 } 
 	{ vectorDoAsStrm_din sc_out sc_lv 32 signal 1 } 
+	{ vectorDoAsStrm_num_data_valid sc_in sc_lv 3 signal 1 } 
+	{ vectorDoAsStrm_fifo_cap sc_in sc_lv 3 signal 1 } 
 	{ vectorDoAsStrm_full_n sc_in sc_logic 1 signal 1 } 
 	{ vectorDoAsStrm_write sc_out sc_logic 1 signal 1 } 
 	{ DoAs_address0 sc_out sc_lv 2 signal 0 } 
@@ -50,6 +52,8 @@ set NewPortList {[
  	{ "name": "ap_idle", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "done", "bundle":{"name": "ap_idle", "role": "default" }} , 
  	{ "name": "ap_ready", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "ready", "bundle":{"name": "ap_ready", "role": "default" }} , 
  	{ "name": "vectorDoAsStrm_din", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "vectorDoAsStrm", "role": "din" }} , 
+ 	{ "name": "vectorDoAsStrm_num_data_valid", "direction": "in", "datatype": "sc_lv", "bitwidth":3, "type": "signal", "bundle":{"name": "vectorDoAsStrm", "role": "num_data_valid" }} , 
+ 	{ "name": "vectorDoAsStrm_fifo_cap", "direction": "in", "datatype": "sc_lv", "bitwidth":3, "type": "signal", "bundle":{"name": "vectorDoAsStrm", "role": "fifo_cap" }} , 
  	{ "name": "vectorDoAsStrm_full_n", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "vectorDoAsStrm", "role": "full_n" }} , 
  	{ "name": "vectorDoAsStrm_write", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "vectorDoAsStrm", "role": "write" }} , 
  	{ "name": "DoAs_address0", "direction": "out", "datatype": "sc_lv", "bitwidth":2, "type": "signal", "bundle":{"name": "DoAs", "role": "address0" }} , 
@@ -100,5 +104,5 @@ set PipelineEnableSignalInfo {[
 
 set Spec2ImplPortList { 
 	DoAs { ap_memory {  { DoAs_address0 mem_address 1 2 }  { DoAs_ce0 mem_ce 1 1 }  { DoAs_q0 mem_dout 0 32 } } }
-	vectorDoAsStrm { ap_fifo {  { vectorDoAsStrm_din fifo_data_in 1 32 }  { vectorDoAsStrm_full_n fifo_status 0 1 }  { vectorDoAsStrm_write fifo_port_we 1 1 } } }
+	vectorDoAsStrm { ap_fifo {  { vectorDoAsStrm_din fifo_data_in 1 32 }  { vectorDoAsStrm_num_data_valid fifo_status_num_data_valid 0 3 }  { vectorDoAsStrm_fifo_cap fifo_update 0 3 }  { vectorDoAsStrm_full_n fifo_status 0 1 }  { vectorDoAsStrm_write fifo_port_we 1 1 } } }
 }

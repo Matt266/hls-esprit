@@ -1083,7 +1083,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fcmp_32ns_32ns_1_1_no_dsp_1_U1048</rtlName>
+              <rtlName>fcmp_32ns_32ns_1_1_no_dsp_1_U1072</rtlName>
               <control>auto</control>
               <opType>fcmp</opType>
               <implIndex>auto</implIndex>
@@ -1172,7 +1172,7 @@
             <Obj>
               <type>0</type>
               <id>26</id>
-              <name>tmp_11</name>
+              <name>tmp_37</name>
               <fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h</fileName>
               <fileDirectory>../../../../../../../../../scratch/2024.1/hls_product/545/2024.1/src/shared/hls/clib/hlsmath</fileDirectory>
               <lineNumber>313</lineNumber>
@@ -1246,7 +1246,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>tmp_11_fu_174_p4</rtlName>
+              <rtlName>tmp_37_fu_174_p4</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1799,7 +1799,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fcmp_32ns_32ns_1_1_no_dsp_1_U1049</rtlName>
+              <rtlName>fcmp_32ns_32ns_1_1_no_dsp_1_U1073</rtlName>
               <control>auto</control>
               <opType>fcmp</opType>
               <implIndex>auto</implIndex>
@@ -3887,14 +3887,14 @@
         <count>3</count>
         <item_version>0</item_version>
         <item class_id="32" tracking_level="0" version="0">
-          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U1048 (fcmp_32ns_32ns_1_1_no_dsp_1)</first>
+          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U1072 (fcmp_32ns_32ns_1_1_no_dsp_1)</first>
           <second class_id="33" tracking_level="0" version="0">
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U1049 (fcmp_32ns_32ns_1_1_no_dsp_1)</first>
+          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U1073 (fcmp_32ns_32ns_1_1_no_dsp_1)</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -4431,14 +4431,14 @@
         <count>3</count>
         <item_version>0</item_version>
         <item>
-          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U1048</first>
+          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U1072</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U1049</first>
+          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U1073</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -4456,7 +4456,7 @@
         <count>2</count>
         <item_version>0</item_version>
         <item class_id="36" tracking_level="0" version="0">
-          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U1048 (fcmp_32ns_32ns_1_1_no_dsp_1)</first>
+          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U1072 (fcmp_32ns_32ns_1_1_no_dsp_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -4464,7 +4464,7 @@
           </second>
         </item>
         <item>
-          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U1049 (fcmp_32ns_32ns_1_1_no_dsp_1)</first>
+          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U1073 (fcmp_32ns_32ns_1_1_no_dsp_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -5294,7 +5294,7 @@
         </second>
       </item>
       <item>
-        <first>tmp_11_fu_174</first>
+        <first>tmp_37_fu_174</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>

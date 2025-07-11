@@ -43,6 +43,7 @@ end;
 architecture behav of top_esprit_4_s is 
     constant ap_const_logic_0 : STD_LOGIC := '0';
     constant ap_const_logic_1 : STD_LOGIC := '1';
+    constant ap_const_lv3_0 : STD_LOGIC_VECTOR (2 downto 0) := "000";
     constant ap_const_boolean_1 : BOOLEAN := true;
 
 attribute shreg_extract : string;
@@ -349,6 +350,8 @@ attribute shreg_extract : string;
         start_write : OUT STD_LOGIC;
         p_read : IN STD_LOGIC_VECTOR (31 downto 0);
         vectorXStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
+        vectorXStrm_num_data_valid : IN STD_LOGIC_VECTOR (2 downto 0);
+        vectorXStrm_fifo_cap : IN STD_LOGIC_VECTOR (2 downto 0);
         vectorXStrm_empty_n : IN STD_LOGIC;
         vectorXStrm_read : OUT STD_LOGIC;
         matrixCovarianceStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
@@ -576,6 +579,8 @@ attribute shreg_extract : string;
         matrixPhiStrm_empty_n : IN STD_LOGIC;
         matrixPhiStrm_read : OUT STD_LOGIC;
         vectorDoAsStrm_din : OUT STD_LOGIC_VECTOR (31 downto 0);
+        vectorDoAsStrm_num_data_valid : IN STD_LOGIC_VECTOR (2 downto 0);
+        vectorDoAsStrm_fifo_cap : IN STD_LOGIC_VECTOR (2 downto 0);
         vectorDoAsStrm_full_n : IN STD_LOGIC;
         vectorDoAsStrm_write : OUT STD_LOGIC );
     end component;
@@ -878,6 +883,8 @@ begin
         start_write => welford_covariance_4_U0_start_write,
         p_read => p_read3,
         vectorXStrm_dout => vectorXStrm_dout,
+        vectorXStrm_num_data_valid => ap_const_lv3_0,
+        vectorXStrm_fifo_cap => ap_const_lv3_0,
         vectorXStrm_empty_n => vectorXStrm_empty_n,
         vectorXStrm_read => welford_covariance_4_U0_vectorXStrm_read,
         matrixCovarianceStrm_din => welford_covariance_4_U0_matrixCovarianceStrm_din,
@@ -1089,6 +1096,8 @@ begin
         matrixPhiStrm_empty_n => matrixPhiStrm_empty_n,
         matrixPhiStrm_read => retrieve_doas_3_U0_matrixPhiStrm_read,
         vectorDoAsStrm_din => retrieve_doas_3_U0_vectorDoAsStrm_din,
+        vectorDoAsStrm_num_data_valid => ap_const_lv3_0,
+        vectorDoAsStrm_fifo_cap => ap_const_lv3_0,
         vectorDoAsStrm_full_n => vectorDoAsStrm_full_n,
         vectorDoAsStrm_write => retrieve_doas_3_U0_vectorDoAsStrm_write);
 

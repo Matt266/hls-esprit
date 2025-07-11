@@ -50,8 +50,46 @@ void package_output(int axis_packet_size, int numberSources, hls::stream<float> 
     }
 }
 
+void receive_input(uint8_t invert_channel,
+                    hls::stream<fxd_16_1_t> &in1_real,
+                    hls::stream<fxd_16_1_t> &in1_imag,
+                    hls::stream<fxd_16_1_t> &in2_real,
+                    hls::stream<fxd_16_1_t> &in2_imag,
+                    hls::stream<fxd_16_1_t> &in3_real,
+                    hls::stream<fxd_16_1_t> &in3_imag,
+                    hls::stream<fxd_16_1_t> &in4_real,
+                    hls::stream<fxd_16_1_t> &in4_imag,
+                    hls::stream<hls::x_complex<float>> &vectorXStrm)
+{
+    float in_real[N];
+    float in_imag[N];
+
+    in_real[0] = (invert_channel & INVERT_IN1_REAL) ? -float(in1_real.read()) : float(in1_real.read());
+    in_imag[0] = (invert_channel & INVERT_IN1_IMAG) ? -float(in1_imag.read()) : float(in1_imag.read());
+    in_real[1] = (invert_channel & INVERT_IN2_REAL) ? -float(in2_real.read()) : float(in2_real.read());
+    in_imag[1] = (invert_channel & INVERT_IN2_IMAG) ? -float(in2_imag.read()) : float(in2_imag.read());
+    in_real[2] = (invert_channel & INVERT_IN3_REAL) ? -float(in3_real.read()) : float(in3_real.read());
+    in_imag[2] = (invert_channel & INVERT_IN3_IMAG) ? -float(in3_imag.read()) : float(in3_imag.read());
+    in_real[3] = (invert_channel & INVERT_IN4_REAL) ? -float(in4_real.read()) : float(in4_real.read());
+    in_imag[3] = (invert_channel & INVERT_IN4_IMAG) ? -float(in4_imag.read()) : float(in4_imag.read());
+
+    for(int i = 0; i < N; i++){
+        #pragma HLS PIPELINE
+        vectorXStrm.write(hls::x_complex<float>(in_real[i], in_imag[i]));
+    }
+}
+
 void top(top_axil_args *args, 
-        hls::stream<out_pkt_t> &outStrm){
+        hls::stream<fxd_16_1_t> &in1_real,
+        hls::stream<fxd_16_1_t> &in1_imag,
+        hls::stream<fxd_16_1_t> &in2_real,
+        hls::stream<fxd_16_1_t> &in2_imag,
+        hls::stream<fxd_16_1_t> &in3_real,
+        hls::stream<fxd_16_1_t> &in3_imag,
+        hls::stream<fxd_16_1_t> &in4_real,
+        hls::stream<fxd_16_1_t> &in4_imag,
+        hls::stream<out_pkt_t> &outStrm
+){
     #pragma HLS INTERFACE mode=s_axilite port=return
     #pragma HLS INTERFACE port=return mode=ap_ctrl_hs
 
@@ -65,7 +103,16 @@ void top(top_axil_args *args,
     #pragma HLS interface s_axilite port = args->axis_packet_size
     #pragma HLS interface s_axilite port = args->invert_channel
 
-    #pragma HLS STREAM variable = outStrm depth = N
+    #pragma HLS INTERFACE mode=axis port=outStrm
+    
+    #pragma HLS INTERFACE mode=axis port=in1_real
+    #pragma HLS INTERFACE mode=axis port=in1_imag
+	#pragma HLS INTERFACE mode=axis port=in2_real
+    #pragma HLS INTERFACE mode=axis port=in2_imag
+	#pragma HLS INTERFACE mode=axis port=in3_real
+    #pragma HLS INTERFACE mode=axis port=in3_imag
+	#pragma HLS INTERFACE mode=axis port=in4_real
+    #pragma HLS INTERFACE mode=axis port=in4_imag
 
     #pragma HLS DATAFLOW
 
@@ -76,6 +123,7 @@ void top(top_axil_args *args,
 
     int numberSources;
     esprit_args internal_args = {.Delta=args->Delta, .frequency=args->frequency, .c=args->c, .num_snapshots = args->num_snapshots, .vec_iters=args->vec_iters, .val_iters=args->val_iters};
+    receive_input(args->invert_channel, in1_real, in1_imag, in2_real, in2_imag, in3_real, in3_imag, in4_real, in4_imag, vectorXStrm);
     esprit<N>(internal_args, vectorXStrm, vectorDoAsStrm, numberSources);
     package_output<N>(args->axis_packet_size, numberSources, vectorDoAsStrm, outStrm);
 }

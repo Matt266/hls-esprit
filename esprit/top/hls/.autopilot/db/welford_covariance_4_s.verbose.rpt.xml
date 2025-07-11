@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'welford_covariance_4_s'" level="0">
-<item name = "Date">Thu Jul 10 10:29:43 2025
+<item name = "Date">Fri Jul 11 15:55:09 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -67,13 +67,13 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="faddfsub_32ns_32ns_32_2_full_dsp_1_U233">faddfsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
-<column name="faddfsub_32ns_32ns_32_2_full_dsp_1_U234">faddfsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
-<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U235">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U236">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fsub_32ns_32ns_32_2_full_dsp_1_U231">fsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
-<column name="fsub_32ns_32ns_32_2_full_dsp_1_U232">fsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
-<column name="sitofp_32ns_32_2_no_dsp_1_U230">sitofp_32ns_32_2_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="faddfsub_32ns_32ns_32_2_full_dsp_1_U258">faddfsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="faddfsub_32ns_32ns_32_2_full_dsp_1_U259">faddfsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U260">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U261">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fsub_32ns_32ns_32_2_full_dsp_1_U256">fsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="fsub_32ns_32ns_32_2_full_dsp_1_U257">fsub_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="sitofp_32ns_32_2_no_dsp_1_U255">sitofp_32ns_32_2_no_dsp_1, 0, 0, 0, 0, 0</column>
 <column name="grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386">welford_covariance_4_Pipeline_calc_mean_next, 0, 0, 727, 340, 0</column>
 <column name="grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503">welford_covariance_4_Pipeline_output_row_output_col, 0, 0, 20, 348, 0</column>
 <column name="grp_welford_covariance_4_Pipeline_read_data_vector_fu_364">welford_covariance_4_Pipeline_read_data_vector, 0, 0, 264, 143, 0</column>
@@ -287,6 +287,8 @@
 <column name="start_write">out, 1, ap_ctrl_hs, welford_covariance&lt;4&gt;, return value</column>
 <column name="p_read">in, 32, ap_none, p_read, scalar</column>
 <column name="vectorXStrm_dout">in, 64, ap_fifo, vectorXStrm, pointer</column>
+<column name="vectorXStrm_num_data_valid">in, 3, ap_fifo, vectorXStrm, pointer</column>
+<column name="vectorXStrm_fifo_cap">in, 3, ap_fifo, vectorXStrm, pointer</column>
 <column name="vectorXStrm_empty_n">in, 1, ap_fifo, vectorXStrm, pointer</column>
 <column name="vectorXStrm_read">out, 1, ap_fifo, vectorXStrm, pointer</column>
 <column name="matrixCovarianceStrm_din">out, 64, ap_fifo, matrixCovarianceStrm, pointer</column>

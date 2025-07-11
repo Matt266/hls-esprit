@@ -314,7 +314,7 @@ attribute shreg_extract : string;
 
 
 begin
-    sparsemux_9_2_32_1_1_U40 : component top_sparsemux_9_2_32_1_1
+    sparsemux_9_2_32_1_1_U65 : component top_sparsemux_9_2_32_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -338,7 +338,7 @@ begin
         sel => trunc_ln24_fu_432_p1,
         dout => tmp_re_8_fu_436_p11);
 
-    sparsemux_9_2_32_1_1_U41 : component top_sparsemux_9_2_32_1_1
+    sparsemux_9_2_32_1_1_U66 : component top_sparsemux_9_2_32_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -362,7 +362,7 @@ begin
         sel => trunc_ln24_fu_432_p1,
         dout => tmp_im_9_fu_461_p11);
 
-    sparsemux_9_2_32_1_1_U42 : component top_sparsemux_9_2_32_1_1
+    sparsemux_9_2_32_1_1_U67 : component top_sparsemux_9_2_32_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -386,7 +386,7 @@ begin
         sel => trunc_ln24_fu_432_p1,
         dout => tmp_re_fu_486_p11);
 
-    sparsemux_9_2_32_1_1_U43 : component top_sparsemux_9_2_32_1_1
+    sparsemux_9_2_32_1_1_U68 : component top_sparsemux_9_2_32_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,

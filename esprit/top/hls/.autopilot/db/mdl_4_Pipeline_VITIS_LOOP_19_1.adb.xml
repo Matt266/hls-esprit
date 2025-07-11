@@ -46,10 +46,10 @@ newFuncRoot:0 %product = alloca i32 1
 
 <Node id="4" bw="3" op_0_bw="32">
 <![CDATA[
-newFuncRoot:1 %i_5 = alloca i32 1
+newFuncRoot:1 %i_7 = alloca i32 1
 
 ]]></Node>
-<StgValue><ssdm name="i_5"/></StgValue>
+<StgValue><ssdm name="i_7"/></StgValue>
 </operation>
 
 <operation id="8" st_id="1" stage="1" lat="1">
@@ -61,7 +61,7 @@ newFuncRoot:1 %i_5 = alloca i32 1
 
 <Node id="5" bw="0" op_0_bw="3" op_1_bw="3">
 <![CDATA[
-newFuncRoot:2 %store_ln19 = store i3 0, i3 %i_5
+newFuncRoot:2 %store_ln19 = store i3 0, i3 %i_7
 
 ]]></Node>
 <StgValue><ssdm name="store_ln19"/></StgValue>
@@ -106,7 +106,7 @@ newFuncRoot:4 %br_ln0 = br void %for.inc.i25.i
 
 <Node id="9" bw="3" op_0_bw="3" op_1_bw="0">
 <![CDATA[
-for.inc.i25.i:0 %i = load i3 %i_5
+for.inc.i25.i:0 %i = load i3 %i_7
 
 ]]></Node>
 <StgValue><ssdm name="i"/></StgValue>
@@ -230,7 +230,7 @@ for.inc.i25.split.i:5 %noise_eigvals_0_load = load i2 %noise_eigvals_0_addr
 
 <Node id="22" bw="0" op_0_bw="3" op_1_bw="3" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-for.inc.i25.split.i:7 %store_ln19 = store i3 %add_ln19, i3 %i_5
+for.inc.i25.split.i:7 %store_ln19 = store i3 %add_ln19, i3 %i_7
 
 ]]></Node>
 <StgValue><ssdm name="store_ln19"/></StgValue>
@@ -344,7 +344,7 @@ _Z14geometric_meaniPf.exit.i.exitStub:2 %ret_ln0 = ret
 
 <Node id="17" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc.i25.split.i:2 %specpipeline_ln20 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6
+for.inc.i25.split.i:2 %specpipeline_ln20 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln20"/></StgValue>
@@ -359,7 +359,7 @@ for.inc.i25.split.i:2 %specpipeline_ln20 = specpipeline void @_ssdm_op_SpecPipel
 
 <Node id="18" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.inc.i25.split.i:3 %specloopname_ln19 = specloopname void @_ssdm_op_SpecLoopName, void @empty_32
+for.inc.i25.split.i:3 %specloopname_ln19 = specloopname void @_ssdm_op_SpecLoopName, void @empty_42
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln19"/></StgValue>
@@ -427,17 +427,17 @@ for.inc.i25.split.i:9 %br_ln19 = br void %for.inc.i25.i
 <dataflows>
 <dataflow id="45" from="StgValue_44" to="product" fromId="44" toId="6">
 </dataflow>
-<dataflow id="46" from="StgValue_44" to="i_5" fromId="44" toId="7">
+<dataflow id="46" from="StgValue_44" to="i_7" fromId="44" toId="7">
 </dataflow>
 <dataflow id="48" from="StgValue_47" to="store_ln19" fromId="47" toId="8">
 </dataflow>
-<dataflow id="49" from="i_5" to="store_ln19" fromId="7" toId="8">
+<dataflow id="49" from="i_7" to="store_ln19" fromId="7" toId="8">
 </dataflow>
 <dataflow id="51" from="StgValue_50" to="store_ln18" fromId="50" toId="9">
 </dataflow>
 <dataflow id="52" from="product" to="store_ln18" fromId="6" toId="9">
 </dataflow>
-<dataflow id="53" from="i_5" to="i" fromId="7" toId="11">
+<dataflow id="53" from="i_7" to="i" fromId="7" toId="11">
 </dataflow>
 <dataflow id="54" from="i" to="icmp_ln19" fromId="11" toId="12">
 </dataflow>
@@ -469,7 +469,7 @@ for.inc.i25.split.i:9 %br_ln19 = br void %for.inc.i25.i
 </dataflow>
 <dataflow id="73" from="add_ln19" to="store_ln19" fromId="14" toId="19">
 </dataflow>
-<dataflow id="74" from="i_5" to="store_ln19" fromId="7" toId="19">
+<dataflow id="74" from="i_7" to="store_ln19" fromId="7" toId="19">
 </dataflow>
 <dataflow id="75" from="product" to="product_load" fromId="6" toId="20">
 </dataflow>
@@ -489,11 +489,11 @@ for.inc.i25.split.i:9 %br_ln19 = br void %for.inc.i25.i
 </dataflow>
 <dataflow id="86" from="StgValue_83" to="specpipeline_ln20" fromId="83" toId="23">
 </dataflow>
-<dataflow id="88" from="empty_6" to="specpipeline_ln20" fromId="87" toId="23">
+<dataflow id="88" from="empty_15" to="specpipeline_ln20" fromId="87" toId="23">
 </dataflow>
 <dataflow id="90" from="_ssdm_op_SpecLoopName" to="specloopname_ln19" fromId="89" toId="24">
 </dataflow>
-<dataflow id="92" from="empty_32" to="specloopname_ln19" fromId="91" toId="24">
+<dataflow id="92" from="empty_42" to="specloopname_ln19" fromId="91" toId="24">
 </dataflow>
 <dataflow id="93" from="product_load" to="product_1" fromId="20" toId="25">
 </dataflow>

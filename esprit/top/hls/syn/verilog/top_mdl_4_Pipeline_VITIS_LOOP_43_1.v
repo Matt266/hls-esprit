@@ -57,13 +57,13 @@ wire    ap_loop_exit_ready;
 reg    ap_ready_int;
 reg    vectorCovarianceEigvalsStrm_blk_n;
 wire    ap_block_pp0_stage0;
-reg   [2:0] i_7_reg_168;
+reg   [2:0] i_10_reg_168;
 reg    ap_block_pp0_stage0_11001;
 wire   [63:0] zext_ln43_fu_101_p1;
 reg   [2:0] i_fu_48;
 wire   [2:0] add_ln43_fu_90_p2;
 wire    ap_loop_init;
-reg   [2:0] ap_sig_allocacmp_i_7;
+reg   [2:0] ap_sig_allocacmp_i_10;
 reg    vectorCovarianceEigvalsStrm_read_local;
 reg    eigvals_we0_local;
 wire   [31:0] select_ln46_fu_152_p3;
@@ -102,7 +102,7 @@ top_fcmp_32ns_32ns_1_1_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 1 ))
-fcmp_32ns_32ns_1_1_no_dsp_1_U497(
+fcmp_32ns_32ns_1_1_no_dsp_1_U522(
     .din0(eigval_fu_109_p1),
     .din1(32'd897988541),
     .opcode(5'd2),
@@ -168,7 +168,7 @@ end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        i_7_reg_168 <= ap_sig_allocacmp_i_7;
+        i_10_reg_168 <= ap_sig_allocacmp_i_10;
     end
 end
 
@@ -214,9 +214,9 @@ end
 
 always @ (*) begin
     if (((ap_loop_init == 1'b1) & (1'b0 == ap_block_pp0_stage0) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        ap_sig_allocacmp_i_7 = 3'd0;
+        ap_sig_allocacmp_i_10 = 3'd0;
     end else begin
-        ap_sig_allocacmp_i_7 = i_fu_48;
+        ap_sig_allocacmp_i_10 = i_fu_48;
     end
 end
 
@@ -263,7 +263,7 @@ always @ (*) begin
     endcase
 end
 
-assign add_ln43_fu_90_p2 = (ap_sig_allocacmp_i_7 + 3'd1);
+assign add_ln43_fu_90_p2 = (ap_sig_allocacmp_i_10 + 3'd1);
 
 assign and_ln46_fu_146_p2 = (tmp_s_fu_71_p2 & or_ln46_fu_140_p2);
 
@@ -307,7 +307,7 @@ assign eigvals_d0 = select_ln46_fu_152_p3;
 
 assign eigvals_we0 = eigvals_we0_local;
 
-assign icmp_ln43_fu_84_p2 = ((ap_sig_allocacmp_i_7 == 3'd4) ? 1'b1 : 1'b0);
+assign icmp_ln43_fu_84_p2 = ((ap_sig_allocacmp_i_10 == 3'd4) ? 1'b1 : 1'b0);
 
 assign icmp_ln46_1_fu_134_p2 = ((trunc_ln46_fu_124_p1 == 23'd0) ? 1'b1 : 1'b0);
 
@@ -325,6 +325,6 @@ assign trunc_ln46_fu_124_p1 = vectorCovarianceEigvalsStrm_dout[22:0];
 
 assign vectorCovarianceEigvalsStrm_read = vectorCovarianceEigvalsStrm_read_local;
 
-assign zext_ln43_fu_101_p1 = i_7_reg_168;
+assign zext_ln43_fu_101_p1 = i_10_reg_168;
 
 endmodule //top_mdl_4_Pipeline_VITIS_LOOP_43_1

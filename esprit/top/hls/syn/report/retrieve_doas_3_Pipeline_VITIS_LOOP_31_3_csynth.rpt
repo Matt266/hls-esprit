@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'retrieve_doas_3_Pipeline_VITIS_LOOP_31_3'
 ================================================================
-* Date:           Thu Jul 10 10:31:22 2025
+* Date:           Fri Jul 11 15:56:28 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+----------+------------+
     |  Clock |  Target  | Estimated| Uncertainty|
     +--------+----------+----------+------------+
-    |ap_clk  |  40.00 ns|  2.313 ns|    10.80 ns|
+    |ap_clk  |  40.00 ns|  2.515 ns|    10.80 ns|
     +--------+----------+----------+------------+
 
 + Latency: 
@@ -124,20 +124,22 @@
 == Interface
 ================================================================
 * Summary: 
-+-----------------------+-----+-----+------------+-------------------------------------------+--------------+
-|       RTL Ports       | Dir | Bits|  Protocol  |               Source Object               |    C Type    |
-+-----------------------+-----+-----+------------+-------------------------------------------+--------------+
-|ap_clk                 |   in|    1|  ap_ctrl_hs|  retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3|  return value|
-|ap_rst                 |   in|    1|  ap_ctrl_hs|  retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3|  return value|
-|ap_start               |   in|    1|  ap_ctrl_hs|  retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3|  return value|
-|ap_done                |  out|    1|  ap_ctrl_hs|  retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3|  return value|
-|ap_idle                |  out|    1|  ap_ctrl_hs|  retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3|  return value|
-|ap_ready               |  out|    1|  ap_ctrl_hs|  retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3|  return value|
-|vectorDoAsStrm_din     |  out|   32|     ap_fifo|                             vectorDoAsStrm|       pointer|
-|vectorDoAsStrm_full_n  |   in|    1|     ap_fifo|                             vectorDoAsStrm|       pointer|
-|vectorDoAsStrm_write   |  out|    1|     ap_fifo|                             vectorDoAsStrm|       pointer|
-|DoAs_address0          |  out|    2|   ap_memory|                                       DoAs|         array|
-|DoAs_ce0               |  out|    1|   ap_memory|                                       DoAs|         array|
-|DoAs_q0                |   in|   32|   ap_memory|                                       DoAs|         array|
-+-----------------------+-----+-----+------------+-------------------------------------------+--------------+
++-------------------------------+-----+-----+------------+-------------------------------------------+--------------+
+|           RTL Ports           | Dir | Bits|  Protocol  |               Source Object               |    C Type    |
++-------------------------------+-----+-----+------------+-------------------------------------------+--------------+
+|ap_clk                         |   in|    1|  ap_ctrl_hs|  retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3|  return value|
+|ap_rst                         |   in|    1|  ap_ctrl_hs|  retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3|  return value|
+|ap_start                       |   in|    1|  ap_ctrl_hs|  retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3|  return value|
+|ap_done                        |  out|    1|  ap_ctrl_hs|  retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3|  return value|
+|ap_idle                        |  out|    1|  ap_ctrl_hs|  retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3|  return value|
+|ap_ready                       |  out|    1|  ap_ctrl_hs|  retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3|  return value|
+|vectorDoAsStrm_din             |  out|   32|     ap_fifo|                             vectorDoAsStrm|       pointer|
+|vectorDoAsStrm_num_data_valid  |   in|    3|     ap_fifo|                             vectorDoAsStrm|       pointer|
+|vectorDoAsStrm_fifo_cap        |   in|    3|     ap_fifo|                             vectorDoAsStrm|       pointer|
+|vectorDoAsStrm_full_n          |   in|    1|     ap_fifo|                             vectorDoAsStrm|       pointer|
+|vectorDoAsStrm_write           |  out|    1|     ap_fifo|                             vectorDoAsStrm|       pointer|
+|DoAs_address0                  |  out|    2|   ap_memory|                                       DoAs|         array|
+|DoAs_ce0                       |  out|    1|   ap_memory|                                       DoAs|         array|
+|DoAs_q0                        |   in|   32|   ap_memory|                                       DoAs|         array|
++-------------------------------+-----+-----+------------+-------------------------------------------+--------------+
 

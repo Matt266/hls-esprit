@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'retrieve_doas_3_Pipeline_VITIS_LOOP_31_3'
 ================================================================
-* Date:           Thu Jul 10 10:29:29 2025
+* Date:           Fri Jul 11 15:54:52 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+----------+------------+
     |  Clock |  Target  | Estimated| Uncertainty|
     +--------+----------+----------+------------+
-    |ap_clk  |  40.00 ns|  2.313 ns|    10.80 ns|
+    |ap_clk  |  40.00 ns|  2.515 ns|    10.80 ns|
     +--------+----------+----------+------------+
 
 + Latency: 
@@ -86,7 +86,7 @@ IsGatedGlobalClock: 0
 
 State 1 <SV = 0> <Delay = 1.40>
 ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%i = alloca i32 1" [./doa_retrieval.hpp:31->./esprit.hpp:59]   --->   Operation 5 'alloca' 'i' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 6 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 6 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 7 [1/1] (0.42ns)   --->   "%store_ln31 = store i2 0, i2 %i" [./doa_retrieval.hpp:31->./esprit.hpp:59]   --->   Operation 7 'store' 'store_ln31' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%br_ln0 = br void %for.inc28.i"   --->   Operation 8 'br' 'br_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%i_1 = load i2 %i" [./doa_retrieval.hpp:31->./esprit.hpp:59]   --->   Operation 9 'load' 'i_1' <Predicate = true> <Delay = 0.00>
@@ -99,13 +99,13 @@ ST_1 : Operation 15 [2/2] (0.67ns)   --->   "%DoAs_load = load i2 %DoAs_addr" [.
 ST_1 : Operation 16 [1/1] (0.42ns)   --->   "%store_ln31 = store i2 %add_ln31, i2 %i" [./doa_retrieval.hpp:31->./esprit.hpp:59]   --->   Operation 16 'store' 'store_ln31' <Predicate = (!icmp_ln31)> <Delay = 0.42>
 ST_1 : Operation 24 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 24 'ret' 'ret_ln0' <Predicate = (icmp_ln31)> <Delay = 0.42>
 
-State 2 <SV = 1> <Delay = 2.31>
-ST_2 : Operation 17 [1/1] (0.00ns)   --->   "%specpipeline_ln32 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6" [./doa_retrieval.hpp:32->./esprit.hpp:59]   --->   Operation 17 'specpipeline' 'specpipeline_ln32' <Predicate = true> <Delay = 0.00>
+State 2 <SV = 1> <Delay = 2.51>
+ST_2 : Operation 17 [1/1] (0.00ns)   --->   "%specpipeline_ln32 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15" [./doa_retrieval.hpp:32->./esprit.hpp:59]   --->   Operation 17 'specpipeline' 'specpipeline_ln32' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 18 [1/1] (0.00ns)   --->   "%speclooptripcount_ln31 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 3, i64 3, i64 3" [./doa_retrieval.hpp:31->./esprit.hpp:59]   --->   Operation 18 'speclooptripcount' 'speclooptripcount_ln31' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 19 [1/1] (0.00ns)   --->   "%specloopname_ln31 = specloopname void @_ssdm_op_SpecLoopName, void @empty_37" [./doa_retrieval.hpp:31->./esprit.hpp:59]   --->   Operation 19 'specloopname' 'specloopname_ln31' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 19 [1/1] (0.00ns)   --->   "%specloopname_ln31 = specloopname void @_ssdm_op_SpecLoopName, void @empty_1" [./doa_retrieval.hpp:31->./esprit.hpp:59]   --->   Operation 19 'specloopname' 'specloopname_ln31' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 20 [1/2] (0.67ns)   --->   "%DoAs_load = load i2 %DoAs_addr" [./doa_retrieval.hpp:33->./esprit.hpp:59]   --->   Operation 20 'load' 'DoAs_load' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
 ST_2 : Operation 21 [1/1] (0.00ns)   --->   "%bitcast_ln33 = bitcast i32 %DoAs_load" [./doa_retrieval.hpp:33->./esprit.hpp:59]   --->   Operation 21 'bitcast' 'bitcast_ln33' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 22 [1/1] (1.63ns)   --->   "%write_ln33 = write void @_ssdm_op_Write.ap_fifo.volatile.i32P0A, i32 %vectorDoAsStrm, i32 %bitcast_ln33" [./doa_retrieval.hpp:33->./esprit.hpp:59]   --->   Operation 22 'write' 'write_ln33' <Predicate = true> <Delay = 1.63> <CoreInst = "FIFO">   --->   Core 77 'FIFO' <Latency = 0> <II = 1> <Delay = 1.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_2 : Operation 22 [1/1] (1.83ns)   --->   "%write_ln33 = write void @_ssdm_op_Write.ap_fifo.volatile.i32P0A, i32 %vectorDoAsStrm, i32 %bitcast_ln33" [./doa_retrieval.hpp:33->./esprit.hpp:59]   --->   Operation 22 'write' 'write_ln33' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 3> <FIFO>
 ST_2 : Operation 23 [1/1] (0.00ns)   --->   "%br_ln31 = br void %for.inc28.i" [./doa_retrieval.hpp:31->./esprit.hpp:59]   --->   Operation 23 'br' 'br_ln31' <Predicate = true> <Delay = 0.00>
 
 
@@ -194,7 +194,7 @@ ret_ln0                (ret              ) [ 000]
 <pin id="9" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_16"/></StgValue>
+<StgValue><ssdm name="empty_38"/></StgValue>
 </bind>
 </comp>
 
@@ -212,7 +212,7 @@ ret_ln0                (ret              ) [ 000]
 <pin id="13" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_6"/></StgValue>
+<StgValue><ssdm name="empty_15"/></StgValue>
 </bind>
 </comp>
 
@@ -302,7 +302,7 @@ ret_ln0                (ret              ) [ 000]
 <pin id="33" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_37"/></StgValue>
+<StgValue><ssdm name="empty_1"/></StgValue>
 </bind>
 </comp>
 

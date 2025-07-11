@@ -136,7 +136,7 @@ attribute shreg_extract : string;
 
 
 begin
-    fcmp_32ns_32ns_1_1_no_dsp_1_U553 : component top_fcmp_32ns_32ns_1_1_no_dsp_1
+    fcmp_32ns_32ns_1_1_no_dsp_1_U578 : component top_fcmp_32ns_32ns_1_1_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,

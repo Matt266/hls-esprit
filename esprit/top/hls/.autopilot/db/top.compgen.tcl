@@ -1,32 +1,52 @@
 # This script segment is generated automatically by AutoPilot
 
 if {${::AESL::PGuard_rtl_comp_handler}} {
-	::AP::rtl_comp_handler top_fifo_w32_d2_S_x0 BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {internal_args_Delta_channel_U}
+	::AP::rtl_comp_handler top_fifo_w32_d5_S BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {args_axis_packet_size_c_U}
 }
 
 
 if {${::AESL::PGuard_rtl_comp_handler}} {
-	::AP::rtl_comp_handler top_fifo_w32_d2_S_x0 BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {internal_args_frequency_channel_U}
+	::AP::rtl_comp_handler top_fifo_w8_d2_S BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {args_invert_channel_load_loc_channel_U}
 }
 
 
 if {${::AESL::PGuard_rtl_comp_handler}} {
-	::AP::rtl_comp_handler top_fifo_w32_d2_S_x0 BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {internal_args_c_channel_U}
+	::AP::rtl_comp_handler top_fifo_w32_d3_S_x BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {internal_args_Delta_channel_U}
 }
 
 
 if {${::AESL::PGuard_rtl_comp_handler}} {
-	::AP::rtl_comp_handler top_fifo_w32_d2_S_x0 BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {internal_args_num_snapshots_channel_U}
+	::AP::rtl_comp_handler top_fifo_w32_d3_S_x BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {internal_args_frequency_channel_U}
 }
 
 
 if {${::AESL::PGuard_rtl_comp_handler}} {
-	::AP::rtl_comp_handler top_fifo_w32_d2_S_x0 BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {internal_args_vec_iters_channel_U}
+	::AP::rtl_comp_handler top_fifo_w32_d3_S_x BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {internal_args_c_channel_U}
 }
 
 
 if {${::AESL::PGuard_rtl_comp_handler}} {
-	::AP::rtl_comp_handler top_fifo_w32_d2_S_x0 BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {internal_args_val_iters_channel_U}
+	::AP::rtl_comp_handler top_fifo_w32_d3_S_x BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {internal_args_num_snapshots_channel_U}
+}
+
+
+if {${::AESL::PGuard_rtl_comp_handler}} {
+	::AP::rtl_comp_handler top_fifo_w32_d3_S_x BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {internal_args_vec_iters_channel_U}
+}
+
+
+if {${::AESL::PGuard_rtl_comp_handler}} {
+	::AP::rtl_comp_handler top_fifo_w32_d3_S_x BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {internal_args_val_iters_channel_U}
+}
+
+
+if {${::AESL::PGuard_rtl_comp_handler}} {
+	::AP::rtl_comp_handler top_fifo_w64_d4_S_x BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {vectorXStrm_U}
+}
+
+
+if {${::AESL::PGuard_rtl_comp_handler}} {
+	::AP::rtl_comp_handler top_fifo_w32_d3_S_x BINDTYPE {storage} TYPE {fifo} IMPL {srl} ALLOW_PRAGMA 1 INSTNAME {vectorDoAsStrm_U}
 }
 
 
@@ -92,6 +112,22 @@ args_val_iters {
 	offset 60
 	offset_end 67
 }
+args_axis_packet_size { 
+	dir I
+	width 32
+	depth 1
+	mode ap_none
+	offset 68
+	offset_end 75
+}
+args_invert_channel { 
+	dir I
+	width 8
+	depth 1
+	mode ap_none
+	offset 76
+	offset_end 83
+}
 ap_start { }
 ap_done { }
 ap_ready { }
@@ -115,7 +151,7 @@ dict set axilite_register_dict control $port_control
 if {${::AESL::PGuard_simmodel_gen}} {
 	if {[info proc ::AESL_LIB_XILADAPTER::s_axilite_gen] == "::AESL_LIB_XILADAPTER::s_axilite_gen"} {
 		eval "::AESL_LIB_XILADAPTER::s_axilite_gen { \
-			id 1129 \
+			id 1171 \
 			corename top_control_axilite \
 			name top_control_s_axi \
 			ports {$port_control} \
@@ -135,50 +171,195 @@ if {${::AESL::PGuard_rtl_comp_handler}} {
 	::AP::rtl_comp_handler top_control_s_axi BINDTYPE interface TYPE interface_s_axilite
 }
 
-# Direct connection:
+# Native AXIS:
 if {${::AESL::PGuard_autoexp_gen}} {
-eval "cg_default_interface_gen_dc { \
-    id 1130 \
-    name vectorXStrm \
-    type fifo \
-    dir I \
+if {[info proc ::AESL_LIB_XILADAPTER::native_axis_add] == "::AESL_LIB_XILADAPTER::native_axis_add"} {
+eval "::AESL_LIB_XILADAPTER::native_axis_add { \
+    id 1172 \
+    name in1_real \
     reset_level 0 \
     sync_rst true \
-    corename dc_vectorXStrm \
+    corename {} \
+    metadata {  } \
     op interface \
-    ports { vectorXStrm_dout { I 64 vector } vectorXStrm_empty_n { I 1 bit } vectorXStrm_read { O 1 bit } } \
+    ports { in1_real_TDATA { I 16 vector } in1_real_TVALID { I 1 bit } in1_real_TREADY { O 1 bit } } \
 } "
+} else {
+puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'in1_real'"
+}
 }
 
-# Direct connection:
+
+# Native AXIS:
 if {${::AESL::PGuard_autoexp_gen}} {
-eval "cg_default_interface_gen_dc { \
-    id 1131 \
-    name vectorDoAsStrm \
-    type fifo \
-    dir O \
+if {[info proc ::AESL_LIB_XILADAPTER::native_axis_add] == "::AESL_LIB_XILADAPTER::native_axis_add"} {
+eval "::AESL_LIB_XILADAPTER::native_axis_add { \
+    id 1173 \
+    name in1_imag \
     reset_level 0 \
     sync_rst true \
-    corename dc_vectorDoAsStrm \
+    corename {} \
+    metadata {  } \
     op interface \
-    ports { vectorDoAsStrm_din { O 32 vector } vectorDoAsStrm_full_n { I 1 bit } vectorDoAsStrm_write { O 1 bit } } \
+    ports { in1_imag_TDATA { I 16 vector } in1_imag_TVALID { I 1 bit } in1_imag_TREADY { O 1 bit } } \
 } "
+} else {
+puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'in1_imag'"
+}
 }
 
-# Direct connection:
+
+# Native AXIS:
 if {${::AESL::PGuard_autoexp_gen}} {
-eval "cg_default_interface_gen_dc { \
-    id 1132 \
-    name NumberSourcesStrm \
-    type fifo \
-    dir O \
+if {[info proc ::AESL_LIB_XILADAPTER::native_axis_add] == "::AESL_LIB_XILADAPTER::native_axis_add"} {
+eval "::AESL_LIB_XILADAPTER::native_axis_add { \
+    id 1174 \
+    name in2_real \
     reset_level 0 \
     sync_rst true \
-    corename dc_NumberSourcesStrm \
+    corename {} \
+    metadata {  } \
     op interface \
-    ports { NumberSourcesStrm_din { O 32 vector } NumberSourcesStrm_full_n { I 1 bit } NumberSourcesStrm_write { O 1 bit } } \
+    ports { in2_real_TDATA { I 16 vector } in2_real_TVALID { I 1 bit } in2_real_TREADY { O 1 bit } } \
 } "
+} else {
+puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'in2_real'"
 }
+}
+
+
+# Native AXIS:
+if {${::AESL::PGuard_autoexp_gen}} {
+if {[info proc ::AESL_LIB_XILADAPTER::native_axis_add] == "::AESL_LIB_XILADAPTER::native_axis_add"} {
+eval "::AESL_LIB_XILADAPTER::native_axis_add { \
+    id 1175 \
+    name in2_imag \
+    reset_level 0 \
+    sync_rst true \
+    corename {} \
+    metadata {  } \
+    op interface \
+    ports { in2_imag_TDATA { I 16 vector } in2_imag_TVALID { I 1 bit } in2_imag_TREADY { O 1 bit } } \
+} "
+} else {
+puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'in2_imag'"
+}
+}
+
+
+# Native AXIS:
+if {${::AESL::PGuard_autoexp_gen}} {
+if {[info proc ::AESL_LIB_XILADAPTER::native_axis_add] == "::AESL_LIB_XILADAPTER::native_axis_add"} {
+eval "::AESL_LIB_XILADAPTER::native_axis_add { \
+    id 1176 \
+    name in3_real \
+    reset_level 0 \
+    sync_rst true \
+    corename {} \
+    metadata {  } \
+    op interface \
+    ports { in3_real_TDATA { I 16 vector } in3_real_TVALID { I 1 bit } in3_real_TREADY { O 1 bit } } \
+} "
+} else {
+puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'in3_real'"
+}
+}
+
+
+# Native AXIS:
+if {${::AESL::PGuard_autoexp_gen}} {
+if {[info proc ::AESL_LIB_XILADAPTER::native_axis_add] == "::AESL_LIB_XILADAPTER::native_axis_add"} {
+eval "::AESL_LIB_XILADAPTER::native_axis_add { \
+    id 1177 \
+    name in3_imag \
+    reset_level 0 \
+    sync_rst true \
+    corename {} \
+    metadata {  } \
+    op interface \
+    ports { in3_imag_TDATA { I 16 vector } in3_imag_TVALID { I 1 bit } in3_imag_TREADY { O 1 bit } } \
+} "
+} else {
+puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'in3_imag'"
+}
+}
+
+
+# Native AXIS:
+if {${::AESL::PGuard_autoexp_gen}} {
+if {[info proc ::AESL_LIB_XILADAPTER::native_axis_add] == "::AESL_LIB_XILADAPTER::native_axis_add"} {
+eval "::AESL_LIB_XILADAPTER::native_axis_add { \
+    id 1178 \
+    name in4_real \
+    reset_level 0 \
+    sync_rst true \
+    corename {} \
+    metadata {  } \
+    op interface \
+    ports { in4_real_TDATA { I 16 vector } in4_real_TVALID { I 1 bit } in4_real_TREADY { O 1 bit } } \
+} "
+} else {
+puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'in4_real'"
+}
+}
+
+
+# Native AXIS:
+if {${::AESL::PGuard_autoexp_gen}} {
+if {[info proc ::AESL_LIB_XILADAPTER::native_axis_add] == "::AESL_LIB_XILADAPTER::native_axis_add"} {
+eval "::AESL_LIB_XILADAPTER::native_axis_add { \
+    id 1179 \
+    name in4_imag \
+    reset_level 0 \
+    sync_rst true \
+    corename {} \
+    metadata {  } \
+    op interface \
+    ports { in4_imag_TDATA { I 16 vector } in4_imag_TVALID { I 1 bit } in4_imag_TREADY { O 1 bit } } \
+} "
+} else {
+puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'in4_imag'"
+}
+}
+
+
+# Native AXIS:
+if {${::AESL::PGuard_autoexp_gen}} {
+if {[info proc ::AESL_LIB_XILADAPTER::native_axis_add] == "::AESL_LIB_XILADAPTER::native_axis_add"} {
+eval "::AESL_LIB_XILADAPTER::native_axis_add { \
+    id 1180 \
+    name outStrm_V_data_V \
+    reset_level 0 \
+    sync_rst true \
+    corename {outStrm} \
+    metadata {  } \
+    op interface \
+    ports { outStrm_TDATA { O 32 vector } } \
+} "
+} else {
+puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'outStrm_V_data_V'"
+}
+}
+
+
+# Native AXIS:
+if {${::AESL::PGuard_autoexp_gen}} {
+if {[info proc ::AESL_LIB_XILADAPTER::native_axis_add] == "::AESL_LIB_XILADAPTER::native_axis_add"} {
+eval "::AESL_LIB_XILADAPTER::native_axis_add { \
+    id 1181 \
+    name outStrm_V_last_V \
+    reset_level 0 \
+    sync_rst true \
+    corename {outStrm} \
+    metadata {  } \
+    op interface \
+    ports { outStrm_TLAST { O 1 vector } outStrm_TVALID { O 1 bit } outStrm_TREADY { I 1 bit } } \
+} "
+} else {
+puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'outStrm_V_last_V'"
+}
+}
+
 
 
 # Adapter definition:

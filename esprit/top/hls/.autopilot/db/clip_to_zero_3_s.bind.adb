@@ -1172,7 +1172,7 @@
 					<Obj>
 						<type>0</type>
 						<id>26</id>
-						<name>tmp_11</name>
+						<name>tmp_37</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>313</lineNumber>
@@ -4596,7 +4596,7 @@
 			</second>
 		</item>
 		<item>
-			<first>tmp_11_fu_174</first>
+			<first>tmp_37_fu_174</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>

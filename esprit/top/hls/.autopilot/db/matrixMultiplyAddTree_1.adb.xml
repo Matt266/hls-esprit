@@ -1773,7 +1773,7 @@ for.inc67:29 %C_im_addr = getelementptr i32 %C_im, i64 0, i64 %zext_ln467_4
 
 <Node id="58" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc67:30 %specpipeline_ln436 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_6
+for.inc67:30 %specpipeline_ln436 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_15
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln436"/></StgValue>
@@ -2334,7 +2334,7 @@ for.inc67:71 %br_ln434 = br void %a_col_loop
 </dataflow>
 <dataflow id="380" from="StgValue_377" to="specpipeline_ln436" fromId="377" toId="120">
 </dataflow>
-<dataflow id="382" from="empty_6" to="specpipeline_ln436" fromId="381" toId="120">
+<dataflow id="382" from="empty_15" to="specpipeline_ln436" fromId="381" toId="120">
 </dataflow>
 <dataflow id="383" from="tmp2_re" to="tmp2_re_43" fromId="106" toId="121">
 </dataflow>

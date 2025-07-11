@@ -14,6 +14,8 @@ module top_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3 (
         ap_idle,
         ap_ready,
         vectorDoAsStrm_din,
+        vectorDoAsStrm_num_data_valid,
+        vectorDoAsStrm_fifo_cap,
         vectorDoAsStrm_full_n,
         vectorDoAsStrm_write,
         DoAs_address0,
@@ -30,6 +32,8 @@ output   ap_done;
 output   ap_idle;
 output   ap_ready;
 output  [31:0] vectorDoAsStrm_din;
+input  [2:0] vectorDoAsStrm_num_data_valid;
+input  [2:0] vectorDoAsStrm_fifo_cap;
 input   vectorDoAsStrm_full_n;
 output   vectorDoAsStrm_write;
 output  [1:0] DoAs_address0;

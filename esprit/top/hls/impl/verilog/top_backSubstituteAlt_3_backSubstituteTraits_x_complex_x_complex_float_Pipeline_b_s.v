@@ -201,7 +201,7 @@ wire   [31:0] bitcast_ln261_fu_485_p1;
 wire   [0:0] bit_sel_fu_489_p3;
 wire   [0:0] xor_ln261_fu_497_p2;
 wire   [30:0] trunc_ln261_fu_503_p1;
-wire   [31:0] xor_ln3_fu_507_p3;
+wire   [31:0] xor_ln1_fu_507_p3;
 wire   [31:0] A_1_cast_i6_fu_531_p1;
 wire   [31:0] A_0_cast_i5_fu_527_p1;
 wire   [63:0] tmp_fu_521_p3;
@@ -316,7 +316,7 @@ top_fsub_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fsub_32ns_32ns_32_2_full_dsp_1_U735(
+fsub_32ns_32ns_32_2_full_dsp_1_U759(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_310_p2),
@@ -331,7 +331,7 @@ top_fadd_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fadd_32ns_32ns_32_2_full_dsp_1_U736(
+fadd_32ns_32ns_32_2_full_dsp_1_U760(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_322_p2),
@@ -346,7 +346,7 @@ top_fadd_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fadd_32ns_32ns_32_2_full_dsp_1_U737(
+fadd_32ns_32ns_32_2_full_dsp_1_U761(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(tmp_re_64_reg_756_pp0_iter2_reg),
@@ -361,7 +361,7 @@ top_fadd_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fadd_32ns_32ns_32_2_full_dsp_1_U738(
+fadd_32ns_32ns_32_2_full_dsp_1_U762(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(tmp_im_83_reg_761_pp0_iter2_reg),
@@ -376,7 +376,7 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U739(
+fmul_32ns_32ns_32_2_max_dsp_1_U763(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_310_p0),
@@ -391,7 +391,7 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U740(
+fmul_32ns_32ns_32_2_max_dsp_1_U764(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_316_p0),
@@ -406,7 +406,7 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U741(
+fmul_32ns_32ns_32_2_max_dsp_1_U765(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_322_p0),
@@ -421,7 +421,7 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U742(
+fmul_32ns_32ns_32_2_max_dsp_1_U766(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_328_p0),
@@ -1058,7 +1058,7 @@ assign tmp_79_fu_622_p4 = {{subst_sum_fu_606_p3[63:32]}};
 
 assign tmp_fu_521_p3 = {{A_1_cast_i}, {A_0_cast_i}};
 
-assign tmp_im_fu_515_p1 = xor_ln3_fu_507_p3;
+assign tmp_im_fu_515_p1 = xor_ln1_fu_507_p3;
 
 assign tmp_re_fu_479_p1 = xor_ln_fu_471_p3;
 
@@ -1072,11 +1072,11 @@ assign trunc_ln318_fu_550_p1 = select_column_multiplier_fu_543_p3[31:0];
 
 assign trunc_ln330_fu_613_p1 = subst_sum_fu_606_p3[31:0];
 
+assign xor_ln1_fu_507_p3 = {{xor_ln261_fu_497_p2}, {trunc_ln261_fu_503_p1}};
+
 assign xor_ln260_fu_461_p2 = (bit_sel1_fu_453_p3 ^ 1'd1);
 
 assign xor_ln261_fu_497_p2 = (bit_sel_fu_489_p3 ^ 1'd1);
-
-assign xor_ln3_fu_507_p3 = {{xor_ln261_fu_497_p2}, {trunc_ln261_fu_503_p1}};
 
 assign xor_ln_fu_471_p3 = {{xor_ln260_fu_461_p2}, {trunc_ln260_fu_467_p1}};
 

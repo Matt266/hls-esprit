@@ -50,6 +50,22 @@ args_val_iters {
 	offset 60
 	offset_end 67
 }
+args_axis_packet_size { 
+	dir I
+	width 32
+	depth 1
+	mode ap_none
+	offset 68
+	offset_end 75
+}
+args_invert_channel { 
+	dir I
+	width 8
+	depth 1
+	mode ap_none
+	offset 76
+	offset_end 83
+}
 ap_start { }
 ap_done { }
 ap_ready { }

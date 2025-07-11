@@ -70,10 +70,10 @@ newFuncRoot:2 %indvar_flatten6 = alloca i32 1
 
 <Node id="11" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-newFuncRoot:3 %p_read_2 = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %p_read
+newFuncRoot:3 %p_read_3 = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %p_read
 
 ]]></Node>
-<StgValue><ssdm name="p_read_2"/></StgValue>
+<StgValue><ssdm name="p_read_3"/></StgValue>
 </operation>
 
 <operation id="9" st_id="1" stage="1" lat="1">
@@ -526,7 +526,7 @@ for.inc43.i:31 %zext_ln42_2 = zext i2 %select_ln41
 
 <Node id="55" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.inc43.i:33 %icmp_ln47 = icmp_slt  i32 %zext_ln42_2, i32 %p_read_2
+for.inc43.i:33 %icmp_ln47 = icmp_slt  i32 %zext_ln42_2, i32 %p_read_3
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln47"/></StgValue>
@@ -868,7 +868,7 @@ for.inc43.i:30 %matrixB_im_addr = getelementptr i32 %matrixB_im, i64 0, i64 %zex
 
 <Node id="54" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc43.i:32 %specpipeline_ln43 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6
+for.inc43.i:32 %specpipeline_ln43 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln43"/></StgValue>
@@ -1110,9 +1110,9 @@ for.inc43.i:50 %br_ln42 = br void %for.body19.i
 </dataflow>
 <dataflow id="92" from="StgValue_89" to="indvar_flatten6" fromId="89" toId="7">
 </dataflow>
-<dataflow id="94" from="_ssdm_op_Read.ap_auto.i32" to="p_read_2" fromId="93" toId="8">
+<dataflow id="94" from="_ssdm_op_Read.ap_auto.i32" to="p_read_3" fromId="93" toId="8">
 </dataflow>
-<dataflow id="95" from="p_read" to="p_read_2" fromId="88" toId="8">
+<dataflow id="95" from="p_read" to="p_read_3" fromId="88" toId="8">
 </dataflow>
 <dataflow id="97" from="StgValue_96" to="store_ln0" fromId="96" toId="9">
 </dataflow>
@@ -1230,7 +1230,7 @@ for.inc43.i:50 %br_ln42 = br void %for.body19.i
 </dataflow>
 <dataflow id="164" from="zext_ln42_2" to="icmp_ln47" fromId="36" toId="37">
 </dataflow>
-<dataflow id="165" from="p_read_2" to="icmp_ln47" fromId="8" toId="37">
+<dataflow id="165" from="p_read_3" to="icmp_ln47" fromId="8" toId="37">
 </dataflow>
 <dataflow id="166" from="matrixEigvecs_re_addr" to="valA_re" fromId="30" toId="38">
 </dataflow>
@@ -1322,7 +1322,7 @@ for.inc43.i:50 %br_ln42 = br void %for.body19.i
 </dataflow>
 <dataflow id="217" from="StgValue_214" to="specpipeline_ln43" fromId="214" toId="58">
 </dataflow>
-<dataflow id="219" from="empty_6" to="specpipeline_ln43" fromId="218" toId="58">
+<dataflow id="219" from="empty_15" to="specpipeline_ln43" fromId="218" toId="58">
 </dataflow>
 <dataflow id="220" from="matrixEigvecs_re_addr" to="valA_re" fromId="30" toId="59">
 </dataflow>

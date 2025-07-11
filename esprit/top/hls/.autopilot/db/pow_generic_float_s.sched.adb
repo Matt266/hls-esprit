@@ -2283,7 +2283,7 @@
 					<Obj>
 						<type>0</type>
 						<id>47</id>
-						<name>tmp_4</name>
+						<name>tmp_90</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>373</lineNumber>
@@ -3662,7 +3662,7 @@
 					<Obj>
 						<type>0</type>
 						<id>71</id>
-						<name>tmp_5</name>
+						<name>tmp_91</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>416</lineNumber>
@@ -5795,7 +5795,7 @@
 					<Obj>
 						<type>0</type>
 						<id>107</id>
-						<name>tmp_7</name>
+						<name>tmp_93</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>475</lineNumber>
@@ -7011,7 +7011,7 @@
 					<Obj>
 						<type>0</type>
 						<id>128</id>
-						<name>trunc_ln39</name>
+						<name>trunc_ln39_1</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>39</lineNumber>
@@ -7081,7 +7081,7 @@
 					<Obj>
 						<type>0</type>
 						<id>129</id>
-						<name>tmp_8</name>
+						<name>tmp_94</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>41</lineNumber>
@@ -13743,7 +13743,7 @@
 					<Obj>
 						<type>0</type>
 						<id>231</id>
-						<name>tmp_9</name>
+						<name>tmp_95</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>553</lineNumber>
@@ -14431,7 +14431,7 @@
 					<Obj>
 						<type>0</type>
 						<id>243</id>
-						<name>tmp_10</name>
+						<name>tmp_96</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>560</lineNumber>
@@ -14832,7 +14832,7 @@
 					<Obj>
 						<type>0</type>
 						<id>250</id>
-						<name>tmp_11</name>
+						<name>tmp_97</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>563</lineNumber>
@@ -16659,7 +16659,7 @@
 					<Obj>
 						<type>0</type>
 						<id>281</id>
-						<name>tmp_12</name>
+						<name>tmp_98</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>622</lineNumber>
@@ -16946,7 +16946,7 @@
 					<Obj>
 						<type>0</type>
 						<id>286</id>
-						<name>tmp_13</name>
+						<name>tmp_99</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>628</lineNumber>
@@ -17119,7 +17119,7 @@
 					<Obj>
 						<type>0</type>
 						<id>289</id>
-						<name>tmp_14</name>
+						<name>tmp_100</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>629</lineNumber>

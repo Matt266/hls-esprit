@@ -111,6 +111,10 @@ void XTop_Set_args_vec_iters(XTop *InstancePtr, u32 Data);
 u32 XTop_Get_args_vec_iters(XTop *InstancePtr);
 void XTop_Set_args_val_iters(XTop *InstancePtr, u32 Data);
 u32 XTop_Get_args_val_iters(XTop *InstancePtr);
+void XTop_Set_args_axis_packet_size(XTop *InstancePtr, u32 Data);
+u32 XTop_Get_args_axis_packet_size(XTop *InstancePtr);
+void XTop_Set_args_invert_channel(XTop *InstancePtr, u32 Data);
+u32 XTop_Get_args_invert_channel(XTop *InstancePtr);
 
 void XTop_InterruptGlobalEnable(XTop *InstancePtr);
 void XTop_InterruptGlobalDisable(XTop *InstancePtr);

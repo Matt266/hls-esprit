@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'retrieve_doas_3_s'
 ================================================================
-* Date:           Thu Jul 10 10:31:24 2025
+* Date:           Fri Jul 11 15:56:29 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -80,10 +80,10 @@
     +-----------------------------------------------------+------------------------------------------+---------+----+-----+------+-----+
     |grp_atan2_cordic_float_s_fu_193                      |atan2_cordic_float_s                      |        4|   2|  673|  3119|    0|
     |grp_atan2_cordic_float_s_fu_203                      |atan2_cordic_float_s                      |        4|   2|  673|  3119|    0|
-    |fdiv_32ns_32ns_32_5_no_dsp_1_U1076                   |fdiv_32ns_32ns_32_5_no_dsp_1              |        0|   0|    0|     0|    0|
-    |fdiv_32ns_32ns_32_5_no_dsp_1_U1077                   |fdiv_32ns_32ns_32_5_no_dsp_1              |        0|   0|    0|     0|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U1074                  |fmul_32ns_32ns_32_2_max_dsp_1             |        0|   3|  128|   135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U1075                  |fmul_32ns_32ns_32_2_max_dsp_1             |        0|   3|  128|   135|    0|
+    |fdiv_32ns_32ns_32_5_no_dsp_1_U1100                   |fdiv_32ns_32ns_32_5_no_dsp_1              |        0|   0|    0|     0|    0|
+    |fdiv_32ns_32ns_32_5_no_dsp_1_U1101                   |fdiv_32ns_32ns_32_5_no_dsp_1              |        0|   0|    0|     0|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U1098                  |fmul_32ns_32ns_32_2_max_dsp_1             |        0|   3|  128|   135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U1099                  |fmul_32ns_32ns_32_2_max_dsp_1             |        0|   3|  128|   135|    0|
     |grp_generic_asin_float_s_fu_215                      |generic_asin_float_s                      |        4|   0|  368|  4432|    0|
     |grp_generic_asin_float_s_fu_222                      |generic_asin_float_s                      |        4|   0|  368|  4432|    0|
     |grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185  |retrieve_doas_3_Pipeline_VITIS_LOOP_18_1  |        0|   0|    7|    67|    0|
@@ -220,6 +220,8 @@
 |matrixPhiStrm_empty_n          |   in|    1|     ap_fifo|     matrixPhiStrm|       pointer|
 |matrixPhiStrm_read             |  out|    1|     ap_fifo|     matrixPhiStrm|       pointer|
 |vectorDoAsStrm_din             |  out|   32|     ap_fifo|    vectorDoAsStrm|       pointer|
+|vectorDoAsStrm_num_data_valid  |   in|    3|     ap_fifo|    vectorDoAsStrm|       pointer|
+|vectorDoAsStrm_fifo_cap        |   in|    3|     ap_fifo|    vectorDoAsStrm|       pointer|
 |vectorDoAsStrm_full_n          |   in|    1|     ap_fifo|    vectorDoAsStrm|       pointer|
 |vectorDoAsStrm_write           |  out|    1|     ap_fifo|    vectorDoAsStrm|       pointer|
 +-------------------------------+-----+-----+------------+------------------+--------------+
@@ -295,7 +297,7 @@ ST_3 : Operation 29 [1/2] (1.40ns)   --->   "%call_ln0 = call void @retrieve_doa
 ST_3 : Operation 30 [4/5] (17.6ns)   --->   "%k = fdiv i32 %mul_i, i32 %c" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 30 'fdiv' 'k' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 
 State 4 <SV = 3> <Delay = 17.6>
-ST_4 : Operation 31 [1/1] (0.00ns)   --->   "%empty_93 = wait i32 @_ssdm_op_Wait"   --->   Operation 31 'wait' 'empty_93' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 31 [1/1] (0.00ns)   --->   "%empty_107 = wait i32 @_ssdm_op_Wait"   --->   Operation 31 'wait' 'empty_107' <Predicate = true> <Delay = 0.00>
 ST_4 : Operation 32 [3/5] (17.6ns)   --->   "%k = fdiv i32 %mul_i, i32 %c" [./doa_retrieval.hpp:23->./esprit.hpp:59]   --->   Operation 32 'fdiv' 'k' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 ST_4 : Operation 33 [1/1] (0.00ns)   --->   "%Phasors_re_addr = getelementptr i32 %Phasors_re, i64 0, i64 0" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 33 'getelementptr' 'Phasors_re_addr' <Predicate = true> <Delay = 0.00>
 ST_4 : Operation 34 [1/1] (0.00ns)   --->   "%Phasors_im_addr = getelementptr i32 %Phasors_im, i64 0, i64 0" [./doa_retrieval.hpp:27->./esprit.hpp:59]   --->   Operation 34 'getelementptr' 'Phasors_im_addr' <Predicate = true> <Delay = 0.00>
@@ -356,21 +358,21 @@ ST_11 : Operation 74 [2/5] (17.6ns)   --->   "%x_assign_2 = fdiv i32 %angle_2, i
 
 State 12 <SV = 11> <Delay = 17.6>
 ST_12 : Operation 75 [2/2] (14.8ns)   --->   "%tmp_i = call i32 @generic_asin<float>, i32 %x_assign_s, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 75 'call' 'tmp_i' <Predicate = true> <Delay = 14.8> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_12 : Operation 76 [2/2] (14.8ns)   --->   "%tmp_i_94 = call i32 @generic_asin<float>, i32 %x_assign_1, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 76 'call' 'tmp_i_94' <Predicate = true> <Delay = 14.8> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_12 : Operation 76 [2/2] (14.8ns)   --->   "%tmp_i_108 = call i32 @generic_asin<float>, i32 %x_assign_1, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 76 'call' 'tmp_i_108' <Predicate = true> <Delay = 14.8> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 ST_12 : Operation 77 [1/5] (17.6ns)   --->   "%x_assign_2 = fdiv i32 %angle_2, i32 %mul1_i" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 77 'fdiv' 'x_assign_2' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 
 State 13 <SV = 12> <Delay = 18.0>
 ST_13 : Operation 78 [1/2] (9.66ns)   --->   "%tmp_i = call i32 @generic_asin<float>, i32 %x_assign_s, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 78 'call' 'tmp_i' <Predicate = true> <Delay = 9.66> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 ST_13 : Operation 79 [2/2] (8.41ns)   --->   "%mul2_i = fmul i32 %tmp_i, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 79 'fmul' 'mul2_i' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
-ST_13 : Operation 80 [1/2] (9.66ns)   --->   "%tmp_i_94 = call i32 @generic_asin<float>, i32 %x_assign_1, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 80 'call' 'tmp_i_94' <Predicate = true> <Delay = 9.66> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_13 : Operation 81 [2/2] (8.41ns)   --->   "%mul15_1_i = fmul i32 %tmp_i_94, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 81 'fmul' 'mul15_1_i' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_13 : Operation 80 [1/2] (9.66ns)   --->   "%tmp_i_108 = call i32 @generic_asin<float>, i32 %x_assign_1, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 80 'call' 'tmp_i_108' <Predicate = true> <Delay = 9.66> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_13 : Operation 81 [2/2] (8.41ns)   --->   "%mul15_1_i = fmul i32 %tmp_i_108, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 81 'fmul' 'mul15_1_i' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
 ST_13 : Operation 82 [2/2] (14.8ns)   --->   "%tmp_51_i = call i32 @generic_asin<float>, i32 %x_assign_2, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 82 'call' 'tmp_51_i' <Predicate = true> <Delay = 14.8> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 14 <SV = 13> <Delay = 18.0>
 ST_14 : Operation 83 [1/2] (8.41ns)   --->   "%mul2_i = fmul i32 %tmp_i, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 83 'fmul' 'mul2_i' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
 ST_14 : Operation 84 [1/1] (0.00ns)   --->   "%DoAs_addr = getelementptr i32 %DoAs, i64 0, i64 0" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 84 'getelementptr' 'DoAs_addr' <Predicate = true> <Delay = 0.00>
 ST_14 : Operation 85 [1/1] (0.67ns)   --->   "%store_ln28 = store i32 %mul2_i, i2 %DoAs_addr" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 85 'store' 'store_ln28' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_14 : Operation 86 [1/2] (8.41ns)   --->   "%mul15_1_i = fmul i32 %tmp_i_94, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 86 'fmul' 'mul15_1_i' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
+ST_14 : Operation 86 [1/2] (8.41ns)   --->   "%mul15_1_i = fmul i32 %tmp_i_108, i32 57.2958" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 86 'fmul' 'mul15_1_i' <Predicate = true> <Delay = 8.41> <CoreInst = "FMul_maxdsp">   --->   Core 30 'FMul_maxdsp' <Latency = 1> <II = 1> <Delay = 8.41> <FuncUnit> <Opcode : 'fmul'> <InPorts = 2> <OutPorts = 1>
 ST_14 : Operation 87 [1/1] (0.00ns)   --->   "%DoAs_addr_1 = getelementptr i32 %DoAs, i64 0, i64 1" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 87 'getelementptr' 'DoAs_addr_1' <Predicate = true> <Delay = 0.00>
 ST_14 : Operation 88 [1/1] (0.67ns)   --->   "%store_ln28 = store i32 %mul15_1_i, i2 %DoAs_addr_1" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 88 'store' 'store_ln28' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
 ST_14 : Operation 89 [1/2] (9.66ns)   --->   "%tmp_51_i = call i32 @generic_asin<float>, i32 %x_assign_2, i126 %cordic_apfixed_circ_table_arctan_128" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp:38->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:7->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\c++\asinfloat.cpp:11->./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 89 'call' 'tmp_51_i' <Predicate = true> <Delay = 9.66> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
@@ -382,15 +384,15 @@ ST_15 : Operation 92 [1/1] (0.00ns)   --->   "%DoAs_addr_2 = getelementptr i32 %
 ST_15 : Operation 93 [1/1] (0.67ns)   --->   "%store_ln28 = store i32 %mul15_2_i, i2 %DoAs_addr_2" [./doa_retrieval.hpp:28->./esprit.hpp:59]   --->   Operation 93 'store' 'store_ln28' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
 
 State 16 <SV = 15> <Delay = 0.00>
-ST_16 : Operation 94 [1/1] (0.00ns)   --->   "%empty_95 = wait i32 @_ssdm_op_Wait"   --->   Operation 94 'wait' 'empty_95' <Predicate = true> <Delay = 0.00>
+ST_16 : Operation 94 [1/1] (0.00ns)   --->   "%empty_109 = wait i32 @_ssdm_op_Wait"   --->   Operation 94 'wait' 'empty_109' <Predicate = true> <Delay = 0.00>
 ST_16 : Operation 95 [2/2] (0.00ns)   --->   "%call_ln0 = call void @retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3, i32 %DoAs, i32 %vectorDoAsStrm"   --->   Operation 95 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 17 <SV = 16> <Delay = 1.40>
 ST_17 : Operation 96 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_c, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 96 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_17 : Operation 97 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_frequency, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 97 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_17 : Operation 98 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_Delta, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 98 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 99 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPhiStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 99 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 100 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 100 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 99 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPhiStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 99 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 100 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 100 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_17 : Operation 101 [1/2] (1.40ns)   --->   "%call_ln0 = call void @retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3, i32 %DoAs, i32 %vectorDoAsStrm"   --->   Operation 101 'call' 'call_ln0' <Predicate = true> <Delay = 1.40> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 ST_17 : Operation 102 [1/1] (0.00ns)   --->   "%ret_ln59 = ret" [./esprit.hpp:59]   --->   Operation 102 'ret' 'ret_ln59' <Predicate = true> <Delay = 0.00>
 
@@ -428,7 +430,7 @@ DoAs              (alloca       ) [ 001111111111111111]
 empty             (wait         ) [ 000000000000000000]
 mul_i             (fmul         ) [ 000111100000000000]
 call_ln0          (call         ) [ 000000000000000000]
-empty_93          (wait         ) [ 000000000000000000]
+empty_107         (wait         ) [ 000000000000000000]
 Phasors_re_addr   (getelementptr) [ 000001000000000000]
 Phasors_im_addr   (getelementptr) [ 000001000000000000]
 Phasors_re_addr_1 (getelementptr) [ 000001000000000000]
@@ -450,7 +452,7 @@ x_assign_s        (fdiv         ) [ 000000000000110000]
 x_assign_1        (fdiv         ) [ 000000000000110000]
 x_assign_2        (fdiv         ) [ 000000000000011000]
 tmp_i             (call         ) [ 000000000000001000]
-tmp_i_94          (call         ) [ 000000000000001000]
+tmp_i_108         (call         ) [ 000000000000001000]
 mul2_i            (fmul         ) [ 000000000000000000]
 DoAs_addr         (getelementptr) [ 000000000000000000]
 store_ln28        (store        ) [ 000000000000000000]
@@ -461,7 +463,7 @@ tmp_51_i          (call         ) [ 000000000000000100]
 mul15_2_i         (fmul         ) [ 000000000000000000]
 DoAs_addr_2       (getelementptr) [ 000000000000000000]
 store_ln28        (store        ) [ 000000000000000000]
-empty_95          (wait         ) [ 000000000000000000]
+empty_109         (wait         ) [ 000000000000000000]
 specinterface_ln0 (specinterface) [ 000000000000000000]
 specinterface_ln0 (specinterface) [ 000000000000000000]
 specinterface_ln0 (specinterface) [ 000000000000000000]
@@ -715,7 +717,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 <pin id="53" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_16"/></StgValue>
+<StgValue><ssdm name="empty_38"/></StgValue>
 </bind>
 </comp>
 
@@ -724,7 +726,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 <pin id="55" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_6"/></StgValue>
+<StgValue><ssdm name="empty_15"/></StgValue>
 </bind>
 </comp>
 
@@ -1029,7 +1031,7 @@ ret_ln59          (ret          ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="tmp_i_94/12 "/>
+<opset="tmp_i_108/12 "/>
 </bind>
 </comp>
 
@@ -1304,13 +1306,13 @@ ret_ln59          (ret          ) [ 000000000000000000]
 </bind>
 </comp>
 
-<comp id="375" class="1005" name="tmp_i_94_reg_375">
+<comp id="375" class="1005" name="tmp_i_108_reg_375">
 <pin_list>
 <pin id="376" dir="0" index="0" bw="32" slack="1"/>
 <pin id="377" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
-<opset="tmp_i_94 "/>
+<opset="tmp_i_108 "/>
 </bind>
 </comp>
 
@@ -1668,7 +1670,7 @@ Memories:
 |         reg_278         |   32   |
 |         reg_284         |   32   |
 |         reg_290         |   32   |
-|     tmp_i_94_reg_375    |   32   |
+|    tmp_i_108_reg_375    |   32   |
 |    x_assign_1_reg_365   |   32   |
 |    x_assign_2_reg_370   |   32   |
 +-------------------------+--------+

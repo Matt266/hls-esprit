@@ -1822,7 +1822,7 @@
 					<Obj>
 						<type>0</type>
 						<id>38</id>
-						<name>tmp_8</name>
+						<name>tmp_33</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>750</lineNumber>
@@ -3232,7 +3232,7 @@
 					<Obj>
 						<type>0</type>
 						<id>63</id>
-						<name>tmp_31</name>
+						<name>tmp_36</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>787</lineNumber>
@@ -3927,7 +3927,7 @@
 					<Obj>
 						<type>0</type>
 						<id>78</id>
-						<name>xor_ln4</name>
+						<name>xor_ln2</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>793</lineNumber>
@@ -14551,19 +14551,19 @@
 			</second>
 		</item>
 		<item>
+			<first>tmp_33_fu_303</first>
+			<second>
+				<count>1</count>
+				<item_version>0</item_version>
+				<item>38</item>
+			</second>
+		</item>
+		<item>
 			<first>tmp_80_fu_175</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
 				<item>59</item>
-			</second>
-		</item>
-		<item>
-			<first>tmp_8_fu_303</first>
-			<second>
-				<count>1</count>
-				<item_version>0</item_version>
-				<item>38</item>
 			</second>
 		</item>
 		<item>
@@ -14615,7 +14615,7 @@
 			</second>
 		</item>
 		<item>
-			<first>xor_ln4_fu_421</first>
+			<first>xor_ln2_fu_421</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -15097,19 +15097,19 @@
 			</second>
 		</item>
 		<item>
-			<first>tmp_31_reg_612</first>
-			<second>
-				<count>1</count>
-				<item_version>0</item_version>
-				<item>63</item>
-			</second>
-		</item>
-		<item>
-			<first>tmp_8_reg_580</first>
+			<first>tmp_33_reg_580</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
 				<item>38</item>
+			</second>
+		</item>
+		<item>
+			<first>tmp_36_reg_612</first>
+			<second>
+				<count>1</count>
+				<item_version>0</item_version>
+				<item>63</item>
 			</second>
 		</item>
 		<item>

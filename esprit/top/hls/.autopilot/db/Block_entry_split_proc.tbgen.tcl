@@ -13,7 +13,7 @@ set hasInterrupt 0
 set DLRegFirstOffset 0
 set DLRegItemOffset 0
 set C_modelName {Block_entry.split_proc}
-set C_modelType { int 192 }
+set C_modelType { int 200 }
 set ap_memory_interface_dict [dict create]
 set C_modelArgList {
 	{ args_Delta int 32 regular {pointer 0}  }
@@ -22,6 +22,7 @@ set C_modelArgList {
 	{ args_num_snapshots int 32 regular {pointer 0}  }
 	{ args_vec_iters int 32 regular {pointer 0}  }
 	{ args_val_iters int 32 regular {pointer 0}  }
+	{ args_invert_channel int 8 regular {pointer 0}  }
 }
 set hasAXIMCache 0
 set hasAXIML2Cache 0
@@ -33,9 +34,10 @@ set C_modelArgMapList {[
  	{ "Name" : "args_num_snapshots", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
  	{ "Name" : "args_vec_iters", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
  	{ "Name" : "args_val_iters", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
- 	{ "Name" : "ap_return", "interface" : "wire", "bitwidth" : 192} ]}
+ 	{ "Name" : "args_invert_channel", "interface" : "wire", "bitwidth" : 8, "direction" : "READONLY"} , 
+ 	{ "Name" : "ap_return", "interface" : "wire", "bitwidth" : 200} ]}
 # RTL Port declarations: 
-set portNum 19
+set portNum 21
 set portList { 
 	{ ap_clk sc_in sc_logic 1 clock -1 } 
 	{ ap_rst sc_in sc_logic 1 reset -1 active_high_sync } 
@@ -50,12 +52,14 @@ set portList {
 	{ args_num_snapshots sc_in sc_lv 32 signal 3 } 
 	{ args_vec_iters sc_in sc_lv 32 signal 4 } 
 	{ args_val_iters sc_in sc_lv 32 signal 5 } 
-	{ ap_return_0 sc_out sc_lv 32 signal -1 } 
+	{ args_invert_channel sc_in sc_lv 8 signal 6 } 
+	{ ap_return_0 sc_out sc_lv 8 signal -1 } 
 	{ ap_return_1 sc_out sc_lv 32 signal -1 } 
 	{ ap_return_2 sc_out sc_lv 32 signal -1 } 
 	{ ap_return_3 sc_out sc_lv 32 signal -1 } 
 	{ ap_return_4 sc_out sc_lv 32 signal -1 } 
 	{ ap_return_5 sc_out sc_lv 32 signal -1 } 
+	{ ap_return_6 sc_out sc_lv 32 signal -1 } 
 }
 set NewPortList {[ 
 	{ "name": "ap_clk", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "clock", "bundle":{"name": "ap_clk", "role": "default" }} , 
@@ -71,12 +75,14 @@ set NewPortList {[
  	{ "name": "args_num_snapshots", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "args_num_snapshots", "role": "default" }} , 
  	{ "name": "args_vec_iters", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "args_vec_iters", "role": "default" }} , 
  	{ "name": "args_val_iters", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "args_val_iters", "role": "default" }} , 
- 	{ "name": "ap_return_0", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "ap_return_0", "role": "default" }} , 
+ 	{ "name": "args_invert_channel", "direction": "in", "datatype": "sc_lv", "bitwidth":8, "type": "signal", "bundle":{"name": "args_invert_channel", "role": "default" }} , 
+ 	{ "name": "ap_return_0", "direction": "out", "datatype": "sc_lv", "bitwidth":8, "type": "signal", "bundle":{"name": "ap_return_0", "role": "default" }} , 
  	{ "name": "ap_return_1", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "ap_return_1", "role": "default" }} , 
  	{ "name": "ap_return_2", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "ap_return_2", "role": "default" }} , 
  	{ "name": "ap_return_3", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "ap_return_3", "role": "default" }} , 
  	{ "name": "ap_return_4", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "ap_return_4", "role": "default" }} , 
- 	{ "name": "ap_return_5", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "ap_return_5", "role": "default" }}  ]}
+ 	{ "name": "ap_return_5", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "ap_return_5", "role": "default" }} , 
+ 	{ "name": "ap_return_6", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "ap_return_6", "role": "default" }}  ]}
 
 set RtlHierarchyInfo {[
 	{"ID" : "0", "Level" : "0", "Path" : "`AUTOTB_DUT_INST", "Parent" : "",
@@ -99,7 +105,8 @@ set RtlHierarchyInfo {[
 			{"Name" : "args_c", "Type" : "None", "Direction" : "I"},
 			{"Name" : "args_num_snapshots", "Type" : "None", "Direction" : "I"},
 			{"Name" : "args_vec_iters", "Type" : "None", "Direction" : "I"},
-			{"Name" : "args_val_iters", "Type" : "None", "Direction" : "I"}]}]}
+			{"Name" : "args_val_iters", "Type" : "None", "Direction" : "I"},
+			{"Name" : "args_invert_channel", "Type" : "None", "Direction" : "I"}]}]}
 
 
 set ArgLastReadFirstWriteLatency {
@@ -109,7 +116,8 @@ set ArgLastReadFirstWriteLatency {
 		args_c {Type I LastRead 0 FirstWrite -1}
 		args_num_snapshots {Type I LastRead 0 FirstWrite -1}
 		args_vec_iters {Type I LastRead 0 FirstWrite -1}
-		args_val_iters {Type I LastRead 0 FirstWrite -1}}}
+		args_val_iters {Type I LastRead 0 FirstWrite -1}
+		args_invert_channel {Type I LastRead 0 FirstWrite -1}}}
 
 set hasDtUnsupportedChannel 0
 
@@ -128,4 +136,5 @@ set Spec2ImplPortList {
 	args_num_snapshots { ap_none {  { args_num_snapshots in_data 0 32 } } }
 	args_vec_iters { ap_none {  { args_vec_iters in_data 0 32 } } }
 	args_val_iters { ap_none {  { args_val_iters in_data 0 32 } } }
+	args_invert_channel { ap_none {  { args_invert_channel in_data 0 8 } } }
 }

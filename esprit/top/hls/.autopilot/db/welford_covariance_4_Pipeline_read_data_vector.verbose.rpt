@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_4_Pipeline_read_data_vector'
 ================================================================
-* Date:           Thu Jul 10 10:29:37 2025
+* Date:           Fri Jul 11 15:55:04 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+----------+------------+
     |  Clock |  Target  | Estimated| Uncertainty|
     +--------+----------+----------+------------+
-    |ap_clk  |  40.00 ns|  2.063 ns|    10.80 ns|
+    |ap_clk  |  40.00 ns|  2.265 ns|    10.80 ns|
     +--------+----------+----------+------------+
 
 + Latency: 
@@ -151,6 +151,8 @@
 |ap_idle                        |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_read_data_vector|  return value|
 |ap_ready                       |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_read_data_vector|  return value|
 |vectorXStrm_dout               |   in|   64|     ap_fifo|                                      vectorXStrm|       pointer|
+|vectorXStrm_num_data_valid     |   in|    3|     ap_fifo|                                      vectorXStrm|       pointer|
+|vectorXStrm_fifo_cap           |   in|    3|     ap_fifo|                                      vectorXStrm|       pointer|
 |vectorXStrm_empty_n            |   in|    1|     ap_fifo|                                      vectorXStrm|       pointer|
 |vectorXStrm_read               |  out|    1|     ap_fifo|                                      vectorXStrm|       pointer|
 |mux_case_3175392_i             |   in|   32|     ap_none|                               mux_case_3175392_i|        scalar|
@@ -229,7 +231,7 @@ ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%mux_case_0172374_i = alloca i32 1"
 ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%mux_case_1173378_i = alloca i32 1"   --->   Operation 11 'alloca' 'mux_case_1173378_i' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%mux_case_2174384_i = alloca i32 1"   --->   Operation 12 'alloca' 'mux_case_2174384_i' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%mux_case_3175390_i = alloca i32 1"   --->   Operation 13 'alloca' 'mux_case_3175390_i' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorXStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 14 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorXStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 14 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%mux_case_0354_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_0354_i"   --->   Operation 15 'read' 'mux_case_0354_i_read' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%mux_case_1358_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_1358_i"   --->   Operation 16 'read' 'mux_case_1358_i_read' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%mux_case_2364_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %mux_case_2364_i"   --->   Operation 17 'read' 'mux_case_2364_i_read' <Predicate = true> <Delay = 0.00>
@@ -274,11 +276,11 @@ ST_1 : Operation 75 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_W
 ST_1 : Operation 76 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %mux_case_0352_i_out, i32 %mux_case_0352_i_load"   --->   Operation 76 'write' 'write_ln0' <Predicate = (icmp_ln19)> <Delay = 0.00>
 ST_1 : Operation 77 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 77 'ret' 'ret_ln0' <Predicate = (icmp_ln19)> <Delay = 0.42>
 
-State 2 <SV = 1> <Delay = 2.06>
-ST_2 : Operation 41 [1/1] (0.00ns)   --->   "%specpipeline_ln20 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6" [./welford_covariance.hpp:20->./esprit.hpp:51]   --->   Operation 41 'specpipeline' 'specpipeline_ln20' <Predicate = true> <Delay = 0.00>
+State 2 <SV = 1> <Delay = 2.26>
+ST_2 : Operation 41 [1/1] (0.00ns)   --->   "%specpipeline_ln20 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15" [./welford_covariance.hpp:20->./esprit.hpp:51]   --->   Operation 41 'specpipeline' 'specpipeline_ln20' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 42 [1/1] (0.00ns)   --->   "%speclooptripcount_ln19 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4" [./welford_covariance.hpp:19->./esprit.hpp:51]   --->   Operation 42 'speclooptripcount' 'speclooptripcount_ln19' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 43 [1/1] (0.00ns)   --->   "%specloopname_ln19 = specloopname void @_ssdm_op_SpecLoopName, void @empty_18" [./welford_covariance.hpp:19->./esprit.hpp:51]   --->   Operation 43 'specloopname' 'specloopname_ln19' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 44 [1/1] (1.63ns)   --->   "%vectorXStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %vectorXStrm" [./welford_covariance.hpp:21->./esprit.hpp:51]   --->   Operation 44 'read' 'vectorXStrm_read' <Predicate = true> <Delay = 1.63> <CoreInst = "FIFO">   --->   Core 77 'FIFO' <Latency = 0> <II = 1> <Delay = 1.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_2 : Operation 43 [1/1] (0.00ns)   --->   "%specloopname_ln19 = specloopname void @_ssdm_op_SpecLoopName, void @empty_34" [./welford_covariance.hpp:19->./esprit.hpp:51]   --->   Operation 43 'specloopname' 'specloopname_ln19' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 44 [1/1] (1.83ns)   --->   "%vectorXStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %vectorXStrm" [./welford_covariance.hpp:21->./esprit.hpp:51]   --->   Operation 44 'read' 'vectorXStrm_read' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 4> <FIFO>
 ST_2 : Operation 45 [1/1] (0.00ns)   --->   "%trunc_ln21 = trunc i64 %vectorXStrm_read" [./welford_covariance.hpp:21->./esprit.hpp:51]   --->   Operation 45 'trunc' 'trunc_ln21' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 46 [1/1] (0.00ns)   --->   "%trunc_ln21_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %vectorXStrm_read, i32 32, i32 63" [./welford_covariance.hpp:21->./esprit.hpp:51]   --->   Operation 46 'partselect' 'trunc_ln21_1' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 47 [1/1] (0.00ns)   --->   "%X_re = bitcast i32 %trunc_ln21" [./welford_covariance.hpp:21->./esprit.hpp:51]   --->   Operation 47 'bitcast' 'X_re' <Predicate = true> <Delay = 0.00>
@@ -585,7 +587,7 @@ ret_ln0                 (ret              ) [ 000]
 <pin id="39" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_16"/></StgValue>
+<StgValue><ssdm name="empty_38"/></StgValue>
 </bind>
 </comp>
 
@@ -603,7 +605,7 @@ ret_ln0                 (ret              ) [ 000]
 <pin id="43" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_6"/></StgValue>
+<StgValue><ssdm name="empty_15"/></StgValue>
 </bind>
 </comp>
 
@@ -720,7 +722,7 @@ ret_ln0                 (ret              ) [ 000]
 <pin id="69" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_18"/></StgValue>
+<StgValue><ssdm name="empty_34"/></StgValue>
 </bind>
 </comp>
 

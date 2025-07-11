@@ -74,14 +74,14 @@ wire    ap_block_pp0_stage0;
 reg   [1:0] i_fu_36;
 wire   [1:0] add_ln286_fu_101_p2;
 wire    ap_loop_init;
-reg   [1:0] ap_sig_allocacmp_i_9;
+reg   [1:0] ap_sig_allocacmp_i_12;
 reg    A_re_ce0_local;
 reg    diag_im_we0_local;
 reg    diag_im_ce0_local;
 reg    diag_re_we0_local;
 wire   [31:0] grp_fu_80_p2;
 reg    diag_re_ce0_local;
-wire   [3:0] tmp_42_fu_112_p3;
+wire   [3:0] tmp_49_fu_112_p3;
 reg    ap_done_reg;
 wire    ap_continue_int;
 reg    ap_done_int;
@@ -114,7 +114,7 @@ top_fdiv_32ns_32ns_32_5_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fdiv_32ns_32ns_32_5_no_dsp_1_U731(
+fdiv_32ns_32ns_32_5_no_dsp_1_U755(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(32'd1065353216),
@@ -289,9 +289,9 @@ end
 
 always @ (*) begin
     if (((1'b0 == ap_block_pp0_stage0) & (1'b1 == ap_CS_fsm_pp0_stage0) & (ap_loop_init == 1'b1))) begin
-        ap_sig_allocacmp_i_9 = 2'd0;
+        ap_sig_allocacmp_i_12 = 2'd0;
     end else begin
-        ap_sig_allocacmp_i_9 = i_fu_36;
+        ap_sig_allocacmp_i_12 = i_fu_36;
     end
 end
 
@@ -342,7 +342,7 @@ assign A_re_address0 = zext_ln288_fu_120_p1;
 
 assign A_re_ce0 = A_re_ce0_local;
 
-assign add_ln286_fu_101_p2 = (ap_sig_allocacmp_i_9 + 2'd1);
+assign add_ln286_fu_101_p2 = (ap_sig_allocacmp_i_12 + 2'd1);
 
 assign ap_CS_fsm_pp0_stage0 = ap_CS_fsm[32'd0];
 
@@ -378,13 +378,13 @@ assign diag_re_d0 = grp_fu_80_p2;
 
 assign diag_re_we0 = diag_re_we0_local;
 
-assign icmp_ln286_fu_95_p2 = ((ap_sig_allocacmp_i_9 == 2'd3) ? 1'b1 : 1'b0);
+assign icmp_ln286_fu_95_p2 = ((ap_sig_allocacmp_i_12 == 2'd3) ? 1'b1 : 1'b0);
 
-assign tmp_42_fu_112_p3 = {{ap_sig_allocacmp_i_9}, {2'd0}};
+assign tmp_49_fu_112_p3 = {{ap_sig_allocacmp_i_12}, {2'd0}};
 
-assign zext_ln286_fu_107_p1 = ap_sig_allocacmp_i_9;
+assign zext_ln286_fu_107_p1 = ap_sig_allocacmp_i_12;
 
-assign zext_ln288_fu_120_p1 = tmp_42_fu_112_p3;
+assign zext_ln288_fu_120_p1 = tmp_49_fu_112_p3;
 
 always @ (posedge ap_clk) begin
     zext_ln286_reg_141[63:2] <= 62'b00000000000000000000000000000000000000000000000000000000000000;

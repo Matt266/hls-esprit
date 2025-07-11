@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qr_iteration_3_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6'" level="0">
-<item name = "Date">Thu Jul 10 10:31:12 2025
+<item name = "Date">Fri Jul 11 15:56:20 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -78,16 +78,16 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="add_ln95_fu_92_p2">+, 0, 0, 12, 4, 1</column>
-<column name="c_9_fu_138_p2">+, 0, 0, 9, 2, 1</column>
-<column name="r_10_fu_104_p2">+, 0, 0, 9, 2, 1</column>
+<column name="add_ln95_fu_102_p2">+, 0, 0, 12, 4, 1</column>
+<column name="c_9_fu_148_p2">+, 0, 0, 9, 2, 1</column>
+<column name="r_10_fu_114_p2">+, 0, 0, 9, 2, 1</column>
 <column name="ap_block_pp0_stage0_01001">and, 0, 0, 2, 1, 1</column>
-<column name="icmp_ln95_fu_86_p2">icmp, 0, 0, 12, 4, 4</column>
-<column name="icmp_ln96_fu_110_p2">icmp, 0, 0, 9, 2, 2</column>
-<column name="icmp_ln99_fu_132_p2">icmp, 0, 0, 9, 2, 2</column>
+<column name="icmp_ln95_fu_96_p2">icmp, 0, 0, 12, 4, 4</column>
+<column name="icmp_ln96_fu_120_p2">icmp, 0, 0, 9, 2, 2</column>
+<column name="icmp_ln99_fu_142_p2">icmp, 0, 0, 9, 2, 2</column>
 <column name="ap_block_state2_pp0_stage0_iter1">or, 0, 0, 2, 1, 1</column>
-<column name="select_ln95_1_fu_124_p3">select, 0, 0, 2, 1, 2</column>
-<column name="select_ln95_fu_116_p3">select, 0, 0, 2, 1, 1</column>
+<column name="select_ln95_1_fu_134_p3">select, 0, 0, 2, 1, 2</column>
+<column name="select_ln95_fu_126_p3">select, 0, 0, 2, 1, 1</column>
 <column name="ap_enable_pp0">xor, 0, 0, 2, 1, 2</column>
 </table>
 </item>
@@ -98,11 +98,11 @@
 <column name="ap_sig_allocacmp_c_load">9, 2, 2, 4</column>
 <column name="ap_sig_allocacmp_indvar_flatten13_load">9, 2, 4, 8</column>
 <column name="ap_sig_allocacmp_r_load">9, 2, 2, 4</column>
-<column name="c_fu_42">9, 2, 2, 4</column>
-<column name="indvar_flatten13_fu_50">9, 2, 4, 8</column>
+<column name="c_fu_52">9, 2, 2, 4</column>
+<column name="indvar_flatten13_fu_60">9, 2, 4, 8</column>
 <column name="matrixTempPhiStrm_blk_n">9, 2, 1, 2</column>
 <column name="matrixTinStrm_i_blk_n">9, 2, 1, 2</column>
-<column name="r_fu_46">9, 2, 2, 4</column>
+<column name="r_fu_56">9, 2, 2, 4</column>
 </table>
 </item>
 <item name = "Register"><table name="" hasTotal="1">
@@ -110,10 +110,10 @@
 <column name="ap_CS_fsm">1, 0, 1, 0</column>
 <column name="ap_done_reg">1, 0, 1, 0</column>
 <column name="ap_enable_reg_pp0_iter1">1, 0, 1, 0</column>
-<column name="c_fu_42">2, 0, 2, 0</column>
-<column name="icmp_ln99_reg_183">1, 0, 1, 0</column>
-<column name="indvar_flatten13_fu_50">4, 0, 4, 0</column>
-<column name="r_fu_46">2, 0, 2, 0</column>
+<column name="c_fu_52">2, 0, 2, 0</column>
+<column name="icmp_ln99_reg_193">1, 0, 1, 0</column>
+<column name="indvar_flatten13_fu_60">4, 0, 4, 0</column>
+<column name="r_fu_56">2, 0, 2, 0</column>
 </table>
 </item>
 </section>

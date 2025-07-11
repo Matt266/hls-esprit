@@ -14,6 +14,8 @@ module top_welford_covariance_4_Pipeline_read_data_vector (
         ap_idle,
         ap_ready,
         vectorXStrm_dout,
+        vectorXStrm_num_data_valid,
+        vectorXStrm_fifo_cap,
         vectorXStrm_empty_n,
         vectorXStrm_read,
         mux_case_3175392_i,
@@ -51,6 +53,8 @@ output   ap_done;
 output   ap_idle;
 output   ap_ready;
 input  [63:0] vectorXStrm_dout;
+input  [2:0] vectorXStrm_num_data_valid;
+input  [2:0] vectorXStrm_fifo_cap;
 input   vectorXStrm_empty_n;
 output   vectorXStrm_read;
 input  [31:0] mux_case_3175392_i;

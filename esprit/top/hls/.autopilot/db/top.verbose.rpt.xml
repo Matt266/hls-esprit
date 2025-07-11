@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'top'" level="0">
-<item name = "Date">Thu Jul 10 10:31:33 2025
+<item name = "Date">Fri Jul 11 15:56:38 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -32,8 +32,10 @@
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
 <column name="Block_entry_split_proc_U0">Block_entry_split_proc, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
+<column name="receive_input_U0">receive_input, 9, 9, 0.360 us, 0.360 us, 9, 9, no</column>
 <column name="esprit_4_U0">esprit_4_s, ?, ?, ?, ?, ?, ?, dataflow</column>
-<column name="Block_entry_split_split_split_proc9_U0">Block_entry_split_split_split_proc9, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
+<column name="entry_proc18_U0">entry_proc18, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
+<column name="package_output_4_U0">package_output_4_s, 17, 17, 0.680 us, 0.680 us, 17, 17, no</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
@@ -50,24 +52,26 @@
 <item name = "Summary"><table name="" hasTotal="1">
 <keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
 <column name="DSP">-, -, -, -, -</column>
-<column name="Expression">-, -, 0, 32, -</column>
-<column name="FIFO">-, -, 693, 469, -</column>
-<column name="Instance">37, 599, 76048, 94179, 0</column>
+<column name="Expression">-, -, 0, 46, -</column>
+<column name="FIFO">-, -, 1089, 736, -</column>
+<column name="Instance">37, 599, 76400, 110616, 0</column>
 <column name="Memory">-, -, -, -, -</column>
-<column name="Multiplexer">-, -, 0, 54, -</column>
-<column name="Register">-, -, 6, -, -</column>
+<column name="Multiplexer">-, -, 0, 81, -</column>
+<column name="Register">-, -, 9, -, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
-<specialColumn name="Utilization (%)">1, 14, 9, 22, 0</specialColumn>
+<specialColumn name="Utilization (%)">1, 14, 9, 26, 0</specialColumn>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="Block_entry_split_proc_U0">Block_entry_split_proc, 0, 0, 194, 65, 0</column>
-<column name="Block_entry_split_split_split_proc9_U0">Block_entry_split_split_split_proc9, 0, 0, 2, 20, 0</column>
-<column name="control_s_axi_U">control_s_axi, 0, 0, 264, 424, 0</column>
+<column name="Block_entry_split_proc_U0">Block_entry_split_proc, 0, 0, 202, 74, 0</column>
+<column name="control_s_axi_U">control_s_axi, 0, 0, 316, 504, 0</column>
+<column name="entry_proc18_U0">entry_proc18, 0, 0, 2, 20, 0</column>
 <column name="esprit_4_U0">esprit_4_s, 37, 599, 75588, 93670, 0</column>
+<column name="package_output_4_U0">package_output_4_s, 0, 0, 120, 507, 0</column>
+<column name="receive_input_U0">receive_input, 0, 0, 172, 15841, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -80,18 +84,24 @@
 </item>
 <item name = "FIFO"><table name="" hasTotal="1">
 <keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
-<column name="internal_args_Delta_channel_U">0, 99, 0, -, 2, 32, 64</column>
-<column name="internal_args_c_channel_U">0, 99, 0, -, 2, 32, 64</column>
-<column name="internal_args_frequency_channel_U">0, 99, 0, -, 2, 32, 64</column>
-<column name="internal_args_num_snapshots_channel_U">0, 99, 0, -, 2, 32, 64</column>
-<column name="internal_args_val_iters_channel_U">0, 99, 0, -, 2, 32, 64</column>
-<column name="internal_args_vec_iters_channel_U">0, 99, 0, -, 2, 32, 64</column>
+<column name="args_axis_packet_size_c_U">0, 99, 0, -, 5, 32, 160</column>
+<column name="args_invert_channel_load_loc_channel_U">0, 99, 0, -, 2, 8, 16</column>
+<column name="internal_args_Delta_channel_U">0, 99, 0, -, 3, 32, 96</column>
+<column name="internal_args_c_channel_U">0, 99, 0, -, 3, 32, 96</column>
+<column name="internal_args_frequency_channel_U">0, 99, 0, -, 3, 32, 96</column>
+<column name="internal_args_num_snapshots_channel_U">0, 99, 0, -, 3, 32, 96</column>
+<column name="internal_args_val_iters_channel_U">0, 99, 0, -, 3, 32, 96</column>
+<column name="internal_args_vec_iters_channel_U">0, 99, 0, -, 3, 32, 96</column>
 <column name="numberSources_U">0, 99, 0, -, 2, 32, 64</column>
+<column name="vectorDoAsStrm_U">0, 99, 0, -, 3, 32, 96</column>
+<column name="vectorXStrm_U">0, 99, 0, -, 4, 64, 256</column>
 </table>
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
 <column name="Block_entry_split_proc_U0_ap_continue">and, 0, 0, 2, 1, 1</column>
+<column name="Block_entry_split_proc_U0_ap_start">and, 0, 0, 2, 1, 1</column>
+<column name="ap_channel_done_args_invert_channel_load_loc_channel">and, 0, 0, 2, 1, 1</column>
 <column name="ap_channel_done_internal_args_Delta_channel">and, 0, 0, 2, 1, 1</column>
 <column name="ap_channel_done_internal_args_c_channel">and, 0, 0, 2, 1, 1</column>
 <column name="ap_channel_done_internal_args_frequency_channel">and, 0, 0, 2, 1, 1</column>
@@ -99,34 +109,45 @@
 <column name="ap_channel_done_internal_args_val_iters_channel">and, 0, 0, 2, 1, 1</column>
 <column name="ap_channel_done_internal_args_vec_iters_channel">and, 0, 0, 2, 1, 1</column>
 <column name="ap_idle">and, 0, 0, 2, 1, 1</column>
+<column name="ap_sync_ready">and, 0, 0, 2, 1, 1</column>
+<column name="entry_proc18_U0_ap_start">and, 0, 0, 2, 1, 1</column>
 <column name="esprit_4_U0_ap_start">and, 0, 0, 2, 1, 1</column>
 <column name="ap_rst_int">or, 0, 0, 2, 1, 1</column>
+<column name="ap_sync_Block_entry_split_proc_U0_ap_ready">or, 0, 0, 2, 1, 1</column>
+<column name="ap_sync_channel_write_args_invert_channel_load_loc_channel">or, 0, 0, 2, 1, 1</column>
 <column name="ap_sync_channel_write_internal_args_Delta_channel">or, 0, 0, 2, 1, 1</column>
 <column name="ap_sync_channel_write_internal_args_c_channel">or, 0, 0, 2, 1, 1</column>
 <column name="ap_sync_channel_write_internal_args_frequency_channel">or, 0, 0, 2, 1, 1</column>
 <column name="ap_sync_channel_write_internal_args_num_snapshots_channel">or, 0, 0, 2, 1, 1</column>
 <column name="ap_sync_channel_write_internal_args_val_iters_channel">or, 0, 0, 2, 1, 1</column>
 <column name="ap_sync_channel_write_internal_args_vec_iters_channel">or, 0, 0, 2, 1, 1</column>
+<column name="ap_sync_entry_proc18_U0_ap_ready">or, 0, 0, 2, 1, 1</column>
 </table>
 </item>
 <item name = "Multiplexer"><table name="" hasTotal="1">
 <keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+<column name="ap_sync_reg_Block_entry_split_proc_U0_ap_ready">9, 2, 1, 2</column>
+<column name="ap_sync_reg_channel_write_args_invert_channel_load_loc_channel">9, 2, 1, 2</column>
 <column name="ap_sync_reg_channel_write_internal_args_Delta_channel">9, 2, 1, 2</column>
 <column name="ap_sync_reg_channel_write_internal_args_c_channel">9, 2, 1, 2</column>
 <column name="ap_sync_reg_channel_write_internal_args_frequency_channel">9, 2, 1, 2</column>
 <column name="ap_sync_reg_channel_write_internal_args_num_snapshots_channel">9, 2, 1, 2</column>
 <column name="ap_sync_reg_channel_write_internal_args_val_iters_channel">9, 2, 1, 2</column>
 <column name="ap_sync_reg_channel_write_internal_args_vec_iters_channel">9, 2, 1, 2</column>
+<column name="ap_sync_reg_entry_proc18_U0_ap_ready">9, 2, 1, 2</column>
 </table>
 </item>
 <item name = "Register"><table name="" hasTotal="1">
 <keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+<column name="ap_sync_reg_Block_entry_split_proc_U0_ap_ready">1, 0, 1, 0</column>
+<column name="ap_sync_reg_channel_write_args_invert_channel_load_loc_channel">1, 0, 1, 0</column>
 <column name="ap_sync_reg_channel_write_internal_args_Delta_channel">1, 0, 1, 0</column>
 <column name="ap_sync_reg_channel_write_internal_args_c_channel">1, 0, 1, 0</column>
 <column name="ap_sync_reg_channel_write_internal_args_frequency_channel">1, 0, 1, 0</column>
 <column name="ap_sync_reg_channel_write_internal_args_num_snapshots_channel">1, 0, 1, 0</column>
 <column name="ap_sync_reg_channel_write_internal_args_val_iters_channel">1, 0, 1, 0</column>
 <column name="ap_sync_reg_channel_write_internal_args_vec_iters_channel">1, 0, 1, 0</column>
+<column name="ap_sync_reg_entry_proc18_U0_ap_ready">1, 0, 1, 0</column>
 </table>
 </item>
 </section>
@@ -156,15 +177,34 @@
 <column name="ap_clk">in, 1, ap_ctrl_hs, top, return value</column>
 <column name="ap_rst_n">in, 1, ap_ctrl_hs, top, return value</column>
 <column name="interrupt">out, 1, ap_ctrl_hs, top, return value</column>
-<column name="vectorXStrm_dout">in, 64, ap_fifo, vectorXStrm, pointer</column>
-<column name="vectorXStrm_empty_n">in, 1, ap_fifo, vectorXStrm, pointer</column>
-<column name="vectorXStrm_read">out, 1, ap_fifo, vectorXStrm, pointer</column>
-<column name="vectorDoAsStrm_din">out, 32, ap_fifo, vectorDoAsStrm, pointer</column>
-<column name="vectorDoAsStrm_full_n">in, 1, ap_fifo, vectorDoAsStrm, pointer</column>
-<column name="vectorDoAsStrm_write">out, 1, ap_fifo, vectorDoAsStrm, pointer</column>
-<column name="NumberSourcesStrm_din">out, 32, ap_fifo, NumberSourcesStrm, pointer</column>
-<column name="NumberSourcesStrm_full_n">in, 1, ap_fifo, NumberSourcesStrm, pointer</column>
-<column name="NumberSourcesStrm_write">out, 1, ap_fifo, NumberSourcesStrm, pointer</column>
+<column name="in1_real_TDATA">in, 16, axis, in1_real, pointer</column>
+<column name="in1_real_TVALID">in, 1, axis, in1_real, pointer</column>
+<column name="in1_real_TREADY">out, 1, axis, in1_real, pointer</column>
+<column name="in1_imag_TDATA">in, 16, axis, in1_imag, pointer</column>
+<column name="in1_imag_TVALID">in, 1, axis, in1_imag, pointer</column>
+<column name="in1_imag_TREADY">out, 1, axis, in1_imag, pointer</column>
+<column name="in2_real_TDATA">in, 16, axis, in2_real, pointer</column>
+<column name="in2_real_TVALID">in, 1, axis, in2_real, pointer</column>
+<column name="in2_real_TREADY">out, 1, axis, in2_real, pointer</column>
+<column name="in2_imag_TDATA">in, 16, axis, in2_imag, pointer</column>
+<column name="in2_imag_TVALID">in, 1, axis, in2_imag, pointer</column>
+<column name="in2_imag_TREADY">out, 1, axis, in2_imag, pointer</column>
+<column name="in3_real_TDATA">in, 16, axis, in3_real, pointer</column>
+<column name="in3_real_TVALID">in, 1, axis, in3_real, pointer</column>
+<column name="in3_real_TREADY">out, 1, axis, in3_real, pointer</column>
+<column name="in3_imag_TDATA">in, 16, axis, in3_imag, pointer</column>
+<column name="in3_imag_TVALID">in, 1, axis, in3_imag, pointer</column>
+<column name="in3_imag_TREADY">out, 1, axis, in3_imag, pointer</column>
+<column name="in4_real_TDATA">in, 16, axis, in4_real, pointer</column>
+<column name="in4_real_TVALID">in, 1, axis, in4_real, pointer</column>
+<column name="in4_real_TREADY">out, 1, axis, in4_real, pointer</column>
+<column name="in4_imag_TDATA">in, 16, axis, in4_imag, pointer</column>
+<column name="in4_imag_TVALID">in, 1, axis, in4_imag, pointer</column>
+<column name="in4_imag_TREADY">out, 1, axis, in4_imag, pointer</column>
+<column name="outStrm_TDATA">out, 32, axis, outStrm_V_data_V, pointer</column>
+<column name="outStrm_TLAST">out, 1, axis, outStrm_V_last_V, pointer</column>
+<column name="outStrm_TVALID">out, 1, axis, outStrm_V_last_V, pointer</column>
+<column name="outStrm_TREADY">in, 1, axis, outStrm_V_last_V, pointer</column>
 </table>
 </item>
 </section>

@@ -113,7 +113,7 @@ top_fcmp_32ns_32ns_1_1_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 1 ))
-fcmp_32ns_32ns_1_1_no_dsp_1_U553(
+fcmp_32ns_32ns_1_1_no_dsp_1_U578(
     .din0(mdl_costs_q1),
     .din1(mdl_costs_q0),
     .opcode(5'd4),

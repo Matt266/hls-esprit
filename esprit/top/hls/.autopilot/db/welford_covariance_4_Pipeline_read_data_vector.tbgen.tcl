@@ -56,7 +56,7 @@ set C_modelArgMapList {[
  	{ "Name" : "mux_case_1356_i_out", "interface" : "wire", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
  	{ "Name" : "mux_case_0352_i_out", "interface" : "wire", "bitwidth" : 32, "direction" : "WRITEONLY"} ]}
 # RTL Port declarations: 
-set portNum 33
+set portNum 35
 set portList { 
 	{ ap_clk sc_in sc_logic 1 clock -1 } 
 	{ ap_rst sc_in sc_logic 1 reset -1 active_high_sync } 
@@ -65,6 +65,8 @@ set portList {
 	{ ap_idle sc_out sc_logic 1 done -1 } 
 	{ ap_ready sc_out sc_logic 1 ready -1 } 
 	{ vectorXStrm_dout sc_in sc_lv 64 signal 8 } 
+	{ vectorXStrm_num_data_valid sc_in sc_lv 3 signal 8 } 
+	{ vectorXStrm_fifo_cap sc_in sc_lv 3 signal 8 } 
 	{ vectorXStrm_empty_n sc_in sc_logic 1 signal 8 } 
 	{ vectorXStrm_read sc_out sc_logic 1 signal 8 } 
 	{ mux_case_3175392_i sc_in sc_lv 32 signal 0 } 
@@ -100,6 +102,8 @@ set NewPortList {[
  	{ "name": "ap_idle", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "done", "bundle":{"name": "ap_idle", "role": "default" }} , 
  	{ "name": "ap_ready", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "ready", "bundle":{"name": "ap_ready", "role": "default" }} , 
  	{ "name": "vectorXStrm_dout", "direction": "in", "datatype": "sc_lv", "bitwidth":64, "type": "signal", "bundle":{"name": "vectorXStrm", "role": "dout" }} , 
+ 	{ "name": "vectorXStrm_num_data_valid", "direction": "in", "datatype": "sc_lv", "bitwidth":3, "type": "signal", "bundle":{"name": "vectorXStrm", "role": "num_data_valid" }} , 
+ 	{ "name": "vectorXStrm_fifo_cap", "direction": "in", "datatype": "sc_lv", "bitwidth":3, "type": "signal", "bundle":{"name": "vectorXStrm", "role": "fifo_cap" }} , 
  	{ "name": "vectorXStrm_empty_n", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "vectorXStrm", "role": "empty_n" }} , 
  	{ "name": "vectorXStrm_read", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "vectorXStrm", "role": "read" }} , 
  	{ "name": "mux_case_3175392_i", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mux_case_3175392_i", "role": "default" }} , 
@@ -208,7 +212,7 @@ set Spec2ImplPortList {
 	mux_case_2364_i { ap_none {  { mux_case_2364_i in_data 0 32 } } }
 	mux_case_1358_i { ap_none {  { mux_case_1358_i in_data 0 32 } } }
 	mux_case_0354_i { ap_none {  { mux_case_0354_i in_data 0 32 } } }
-	vectorXStrm { ap_fifo {  { vectorXStrm_dout fifo_data_in 0 64 }  { vectorXStrm_empty_n fifo_status 0 1 }  { vectorXStrm_read fifo_port_we 1 1 } } }
+	vectorXStrm { ap_fifo {  { vectorXStrm_dout fifo_data_in 0 64 }  { vectorXStrm_num_data_valid fifo_status_num_data_valid 0 3 }  { vectorXStrm_fifo_cap fifo_update 0 3 }  { vectorXStrm_empty_n fifo_status 0 1 }  { vectorXStrm_read fifo_port_we 1 1 } } }
 	mux_case_3175390_i_out { ap_vld {  { mux_case_3175390_i_out out_data 1 32 }  { mux_case_3175390_i_out_ap_vld out_vld 1 1 } } }
 	mux_case_2174384_i_out { ap_vld {  { mux_case_2174384_i_out out_data 1 32 }  { mux_case_2174384_i_out_ap_vld out_vld 1 1 } } }
 	mux_case_1173378_i_out { ap_vld {  { mux_case_1173378_i_out out_data 1 32 }  { mux_case_1173378_i_out_ap_vld out_vld 1 1 } } }

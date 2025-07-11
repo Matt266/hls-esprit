@@ -46,10 +46,10 @@ newFuncRoot:0 %sum = alloca i32 1
 
 <Node id="4" bw="3" op_0_bw="32">
 <![CDATA[
-newFuncRoot:1 %i_4 = alloca i32 1
+newFuncRoot:1 %i_6 = alloca i32 1
 
 ]]></Node>
-<StgValue><ssdm name="i_4"/></StgValue>
+<StgValue><ssdm name="i_6"/></StgValue>
 </operation>
 
 <operation id="8" st_id="1" stage="1" lat="1">
@@ -61,7 +61,7 @@ newFuncRoot:1 %i_4 = alloca i32 1
 
 <Node id="5" bw="0" op_0_bw="3" op_1_bw="3">
 <![CDATA[
-newFuncRoot:2 %store_ln10 = store i3 0, i3 %i_4
+newFuncRoot:2 %store_ln10 = store i3 0, i3 %i_6
 
 ]]></Node>
 <StgValue><ssdm name="store_ln10"/></StgValue>
@@ -106,7 +106,7 @@ newFuncRoot:4 %br_ln0 = br void %for.inc.i.i
 
 <Node id="9" bw="3" op_0_bw="3" op_1_bw="0">
 <![CDATA[
-for.inc.i.i:0 %i = load i3 %i_4
+for.inc.i.i:0 %i = load i3 %i_6
 
 ]]></Node>
 <StgValue><ssdm name="i"/></StgValue>
@@ -230,7 +230,7 @@ for.inc.i.split.i:5 %noise_eigvals_0_load = load i2 %noise_eigvals_0_addr
 
 <Node id="22" bw="0" op_0_bw="3" op_1_bw="3" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-for.inc.i.split.i:7 %store_ln10 = store i3 %add_ln10, i3 %i_4
+for.inc.i.split.i:7 %store_ln10 = store i3 %add_ln10, i3 %i_6
 
 ]]></Node>
 <StgValue><ssdm name="store_ln10"/></StgValue>
@@ -344,7 +344,7 @@ for.inc.i25.i.preheader.exitStub:2 %ret_ln0 = ret
 
 <Node id="17" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc.i.split.i:2 %specpipeline_ln11 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6
+for.inc.i.split.i:2 %specpipeline_ln11 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln11"/></StgValue>
@@ -359,7 +359,7 @@ for.inc.i.split.i:2 %specpipeline_ln11 = specpipeline void @_ssdm_op_SpecPipelin
 
 <Node id="18" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.inc.i.split.i:3 %specloopname_ln10 = specloopname void @_ssdm_op_SpecLoopName, void @empty_30
+for.inc.i.split.i:3 %specloopname_ln10 = specloopname void @_ssdm_op_SpecLoopName, void @empty_41
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln10"/></StgValue>

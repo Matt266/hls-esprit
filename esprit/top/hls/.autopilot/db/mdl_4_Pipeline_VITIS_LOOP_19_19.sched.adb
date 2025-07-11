@@ -416,7 +416,7 @@
 					<Obj>
 						<type>0</type>
 						<id>9</id>
-						<name>i_8</name>
+						<name>i_11</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>19</lineNumber>

@@ -66,7 +66,7 @@ wire    ap_loop_init;
 reg    ap_loop_exit_ready_pp0_iter1_reg;
 reg   [1:0] i_fu_38;
 wire   [1:0] add_ln19_fu_86_p2;
-reg   [1:0] ap_sig_allocacmp_i_8;
+reg   [1:0] ap_sig_allocacmp_i_11;
 wire    ap_block_pp0_stage0_01001;
 reg    noise_eigvals_2_ce0_local;
 reg    ap_done_reg;
@@ -215,9 +215,9 @@ end
 
 always @ (*) begin
     if (((ap_loop_init == 1'b1) & (1'b0 == ap_block_pp0_stage0) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        ap_sig_allocacmp_i_8 = 2'd0;
+        ap_sig_allocacmp_i_11 = 2'd0;
     end else begin
-        ap_sig_allocacmp_i_8 = i_fu_38;
+        ap_sig_allocacmp_i_11 = i_fu_38;
     end
 end
 
@@ -256,7 +256,7 @@ always @ (*) begin
     endcase
 end
 
-assign add_ln19_fu_86_p2 = (ap_sig_allocacmp_i_8 + 2'd1);
+assign add_ln19_fu_86_p2 = (ap_sig_allocacmp_i_11 + 2'd1);
 
 assign ap_CS_fsm_pp0_stage0 = ap_CS_fsm[32'd0];
 
@@ -284,7 +284,7 @@ assign grp_fu_459_p_din0 = ap_sig_allocacmp_product_load_1;
 
 assign grp_fu_459_p_din1 = noise_eigvals_2_q0;
 
-assign icmp_ln19_fu_80_p2 = ((ap_sig_allocacmp_i_8 == 2'd2) ? 1'b1 : 1'b0);
+assign icmp_ln19_fu_80_p2 = ((ap_sig_allocacmp_i_11 == 2'd2) ? 1'b1 : 1'b0);
 
 assign noise_eigvals_2_address0 = zext_ln19_fu_92_p1;
 
@@ -292,6 +292,6 @@ assign noise_eigvals_2_ce0 = noise_eigvals_2_ce0_local;
 
 assign product_5_out = product_fu_34;
 
-assign zext_ln19_fu_92_p1 = ap_sig_allocacmp_i_8;
+assign zext_ln19_fu_92_p1 = ap_sig_allocacmp_i_11;
 
 endmodule //top_mdl_4_Pipeline_VITIS_LOOP_19_19

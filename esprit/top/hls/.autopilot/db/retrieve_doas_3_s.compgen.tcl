@@ -20,7 +20,7 @@ if {${::AESL::PGuard_autoexp_gen}} {
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 1080 \
+    id 1104 \
     name args_Delta \
     type fifo \
     dir I \
@@ -35,7 +35,7 @@ eval "cg_default_interface_gen_dc { \
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 1081 \
+    id 1105 \
     name args_frequency \
     type fifo \
     dir I \
@@ -50,7 +50,7 @@ eval "cg_default_interface_gen_dc { \
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 1082 \
+    id 1106 \
     name args_c \
     type fifo \
     dir I \
@@ -65,7 +65,7 @@ eval "cg_default_interface_gen_dc { \
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 1083 \
+    id 1107 \
     name matrixPhiStrm \
     type fifo \
     dir I \
@@ -80,7 +80,7 @@ eval "cg_default_interface_gen_dc { \
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 1084 \
+    id 1108 \
     name vectorDoAsStrm \
     type fifo \
     dir O \
@@ -88,7 +88,7 @@ eval "cg_default_interface_gen_dc { \
     sync_rst true \
     corename dc_vectorDoAsStrm \
     op interface \
-    ports { vectorDoAsStrm_din { O 32 vector } vectorDoAsStrm_full_n { I 1 bit } vectorDoAsStrm_write { O 1 bit } } \
+    ports { vectorDoAsStrm_din { O 32 vector } vectorDoAsStrm_num_data_valid { I 3 vector } vectorDoAsStrm_fifo_cap { I 3 vector } vectorDoAsStrm_full_n { I 1 bit } vectorDoAsStrm_write { O 1 bit } } \
 } "
 }
 

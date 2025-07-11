@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations'" level="0">
-<item name = "Date">Thu Jul 10 10:30:27 2025
+<item name = "Date">Fri Jul 11 15:55:45 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -62,25 +62,25 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U638">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U639">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U640">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U641">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U642">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U643">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U644">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U645">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U646">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U647">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U631">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U632">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U633">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U634">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U635">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U636">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U637">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fsqrt_32ns_32ns_32_4_no_dsp_1_U648">fsqrt_32ns_32ns_32_4_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="sparsemux_7_2_32_1_1_U649">sparsemux_7_2_32_1_1, 0, 0, 0, 9, 0</column>
+<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U662">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U663">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U664">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U665">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U666">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U667">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U668">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U669">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U670">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fcmp_32ns_32ns_1_1_no_dsp_1_U671">fcmp_32ns_32ns_1_1_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U655">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U656">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U657">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U658">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U659">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U660">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U661">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fsqrt_32ns_32ns_32_4_no_dsp_1_U672">fsqrt_32ns_32ns_32_4_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="sparsemux_7_2_32_1_1_U673">sparsemux_7_2_32_1_1, 0, 0, 0, 9, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">

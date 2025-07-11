@@ -282,7 +282,7 @@
 					<Obj>
 						<type>0</type>
 						<id>8</id>
-						<name>i_7</name>
+						<name>i_10</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>43</lineNumber>

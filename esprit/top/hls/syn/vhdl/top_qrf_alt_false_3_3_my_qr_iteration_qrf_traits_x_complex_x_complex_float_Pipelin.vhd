@@ -350,7 +350,7 @@ attribute shreg_extract : string;
 
 
 begin
-    fadd_32ns_32ns_32_2_full_dsp_1_U919 : component top_fadd_32ns_32ns_32_2_full_dsp_1
+    fadd_32ns_32ns_32_2_full_dsp_1_U943 : component top_fadd_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -365,7 +365,7 @@ begin
         ce => ap_const_logic_1,
         dout => grp_fu_282_p2);
 
-    faddfsub_32ns_32ns_32_2_full_dsp_1_U920 : component top_faddfsub_32ns_32ns_32_2_full_dsp_1
+    faddfsub_32ns_32ns_32_2_full_dsp_1_U944 : component top_faddfsub_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -381,7 +381,7 @@ begin
         ce => ap_const_logic_1,
         dout => grp_fu_290_p2);
 
-    fadd_32ns_32ns_32_2_full_dsp_1_U921 : component top_fadd_32ns_32ns_32_2_full_dsp_1
+    fadd_32ns_32ns_32_2_full_dsp_1_U945 : component top_fadd_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -396,7 +396,7 @@ begin
         ce => ap_const_logic_1,
         dout => grp_fu_294_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U926 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_2_max_dsp_1_U950 : component top_fmul_32ns_32ns_32_2_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -411,7 +411,7 @@ begin
         ce => ap_const_logic_1,
         dout => grp_fu_332_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U927 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_2_max_dsp_1_U951 : component top_fmul_32ns_32ns_32_2_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -426,7 +426,7 @@ begin
         ce => ap_const_logic_1,
         dout => grp_fu_338_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U928 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_2_max_dsp_1_U952 : component top_fmul_32ns_32ns_32_2_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -441,7 +441,7 @@ begin
         ce => ap_const_logic_1,
         dout => grp_fu_344_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U929 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_2_max_dsp_1_U953 : component top_fmul_32ns_32ns_32_2_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,

@@ -31,20 +31,47 @@ using namespace std;
 #define AUTOTB_TVOUT_args_vec_iters "../tv/cdatafile/c.top.autotvout_args_vec_iters.dat"
 #define AUTOTB_TVIN_args_val_iters "../tv/cdatafile/c.top.autotvin_args_val_iters.dat"
 #define AUTOTB_TVOUT_args_val_iters "../tv/cdatafile/c.top.autotvout_args_val_iters.dat"
-#define AUTOTB_TVIN_vectorXStrm "../tv/cdatafile/c.top.autotvin_vectorXStrm.dat"
-#define WRAPC_STREAM_SIZE_IN_vectorXStrm "../tv/stream_size/stream_size_in_vectorXStrm.dat"
-#define WRAPC_STREAM_INGRESS_STATUS_vectorXStrm "../tv/stream_size/stream_ingress_status_vectorXStrm.dat"
-#define AUTOTB_TVOUT_vectorDoAsStrm "../tv/cdatafile/c.top.autotvout_vectorDoAsStrm.dat"
-#define WRAPC_STREAM_SIZE_OUT_vectorDoAsStrm "../tv/stream_size/stream_size_out_vectorDoAsStrm.dat"
-#define WRAPC_STREAM_EGRESS_STATUS_vectorDoAsStrm "../tv/stream_size/stream_egress_status_vectorDoAsStrm.dat"
-#define AUTOTB_TVOUT_NumberSourcesStrm "../tv/cdatafile/c.top.autotvout_NumberSourcesStrm.dat"
-#define WRAPC_STREAM_SIZE_OUT_NumberSourcesStrm "../tv/stream_size/stream_size_out_NumberSourcesStrm.dat"
-#define WRAPC_STREAM_EGRESS_STATUS_NumberSourcesStrm "../tv/stream_size/stream_egress_status_NumberSourcesStrm.dat"
+#define AUTOTB_TVIN_args_axis_packet_size "../tv/cdatafile/c.top.autotvin_args_axis_packet_size.dat"
+#define AUTOTB_TVOUT_args_axis_packet_size "../tv/cdatafile/c.top.autotvout_args_axis_packet_size.dat"
+#define AUTOTB_TVIN_args_invert_channel "../tv/cdatafile/c.top.autotvin_args_invert_channel.dat"
+#define AUTOTB_TVOUT_args_invert_channel "../tv/cdatafile/c.top.autotvout_args_invert_channel.dat"
+#define AUTOTB_TVIN_in1_real "../tv/cdatafile/c.top.autotvin_in1_real.dat"
+#define WRAPC_STREAM_SIZE_IN_in1_real "../tv/stream_size/stream_size_in_in1_real.dat"
+#define WRAPC_STREAM_INGRESS_STATUS_in1_real "../tv/stream_size/stream_ingress_status_in1_real.dat"
+#define AUTOTB_TVIN_in1_imag "../tv/cdatafile/c.top.autotvin_in1_imag.dat"
+#define WRAPC_STREAM_SIZE_IN_in1_imag "../tv/stream_size/stream_size_in_in1_imag.dat"
+#define WRAPC_STREAM_INGRESS_STATUS_in1_imag "../tv/stream_size/stream_ingress_status_in1_imag.dat"
+#define AUTOTB_TVIN_in2_real "../tv/cdatafile/c.top.autotvin_in2_real.dat"
+#define WRAPC_STREAM_SIZE_IN_in2_real "../tv/stream_size/stream_size_in_in2_real.dat"
+#define WRAPC_STREAM_INGRESS_STATUS_in2_real "../tv/stream_size/stream_ingress_status_in2_real.dat"
+#define AUTOTB_TVIN_in2_imag "../tv/cdatafile/c.top.autotvin_in2_imag.dat"
+#define WRAPC_STREAM_SIZE_IN_in2_imag "../tv/stream_size/stream_size_in_in2_imag.dat"
+#define WRAPC_STREAM_INGRESS_STATUS_in2_imag "../tv/stream_size/stream_ingress_status_in2_imag.dat"
+#define AUTOTB_TVIN_in3_real "../tv/cdatafile/c.top.autotvin_in3_real.dat"
+#define WRAPC_STREAM_SIZE_IN_in3_real "../tv/stream_size/stream_size_in_in3_real.dat"
+#define WRAPC_STREAM_INGRESS_STATUS_in3_real "../tv/stream_size/stream_ingress_status_in3_real.dat"
+#define AUTOTB_TVIN_in3_imag "../tv/cdatafile/c.top.autotvin_in3_imag.dat"
+#define WRAPC_STREAM_SIZE_IN_in3_imag "../tv/stream_size/stream_size_in_in3_imag.dat"
+#define WRAPC_STREAM_INGRESS_STATUS_in3_imag "../tv/stream_size/stream_ingress_status_in3_imag.dat"
+#define AUTOTB_TVIN_in4_real "../tv/cdatafile/c.top.autotvin_in4_real.dat"
+#define WRAPC_STREAM_SIZE_IN_in4_real "../tv/stream_size/stream_size_in_in4_real.dat"
+#define WRAPC_STREAM_INGRESS_STATUS_in4_real "../tv/stream_size/stream_ingress_status_in4_real.dat"
+#define AUTOTB_TVIN_in4_imag "../tv/cdatafile/c.top.autotvin_in4_imag.dat"
+#define WRAPC_STREAM_SIZE_IN_in4_imag "../tv/stream_size/stream_size_in_in4_imag.dat"
+#define WRAPC_STREAM_INGRESS_STATUS_in4_imag "../tv/stream_size/stream_ingress_status_in4_imag.dat"
+#define AUTOTB_TVIN_outStrm_V_data_V "../tv/cdatafile/c.top.autotvin_outStrm_V_data_V.dat"
+#define AUTOTB_TVOUT_outStrm_V_data_V "../tv/cdatafile/c.top.autotvout_outStrm_V_data_V.dat"
+#define AUTOTB_TVIN_outStrm_V_last_V "../tv/cdatafile/c.top.autotvin_outStrm_V_last_V.dat"
+#define AUTOTB_TVOUT_outStrm_V_last_V "../tv/cdatafile/c.top.autotvout_outStrm_V_last_V.dat"
+#define WRAPC_STREAM_SIZE_OUT_outStrm_V_data_V "../tv/stream_size/stream_size_out_outStrm_V_data_V.dat"
+#define WRAPC_STREAM_EGRESS_STATUS_outStrm_V_data_V "../tv/stream_size/stream_egress_status_outStrm_V_data_V.dat"
+#define WRAPC_STREAM_SIZE_OUT_outStrm_V_last_V "../tv/stream_size/stream_size_out_outStrm_V_last_V.dat"
+#define WRAPC_STREAM_EGRESS_STATUS_outStrm_V_last_V "../tv/stream_size/stream_egress_status_outStrm_V_last_V.dat"
 
 
 // tvout file define:
-#define AUTOTB_TVOUT_PC_vectorDoAsStrm "../tv/rtldatafile/rtl.top.autotvout_vectorDoAsStrm.dat"
-#define AUTOTB_TVOUT_PC_NumberSourcesStrm "../tv/rtldatafile/rtl.top.autotvout_NumberSourcesStrm.dat"
+#define AUTOTB_TVOUT_PC_outStrm_V_data_V "../tv/rtldatafile/rtl.top.autotvout_outStrm_V_data_V.dat"
+#define AUTOTB_TVOUT_PC_outStrm_V_last_V "../tv/rtldatafile/rtl.top.autotvout_outStrm_V_last_V.dat"
 
 
 namespace hls::sim
@@ -1175,10 +1202,10 @@ namespace hls::sim
 
 
 extern "C"
-void top_hw_stub_wrapper(void*, void*, void*, void*, void*, void*, void*, void*, void*);
+void top_hw_stub_wrapper(void*, void*, void*, void*, void*, void*, void*, void*, void*, void*, void*, void*, void*, void*, void*, void*, void*, void*);
 
 extern "C"
-void apatb_top_hw(void* __xlx_apatb_param_args_Delta, void* __xlx_apatb_param_args_frequency, void* __xlx_apatb_param_args_c, void* __xlx_apatb_param_args_num_snapshots, void* __xlx_apatb_param_args_vec_iters, void* __xlx_apatb_param_args_val_iters, void* __xlx_apatb_param_vectorXStrm, void* __xlx_apatb_param_vectorDoAsStrm, void* __xlx_apatb_param_NumberSourcesStrm)
+void apatb_top_hw(void* __xlx_apatb_param_args_Delta, void* __xlx_apatb_param_args_frequency, void* __xlx_apatb_param_args_c, void* __xlx_apatb_param_args_num_snapshots, void* __xlx_apatb_param_args_vec_iters, void* __xlx_apatb_param_args_val_iters, void* __xlx_apatb_param_args_axis_packet_size, void* __xlx_apatb_param_args_invert_channel, void* __xlx_apatb_param_in1_real, void* __xlx_apatb_param_in1_imag, void* __xlx_apatb_param_in2_real, void* __xlx_apatb_param_in2_imag, void* __xlx_apatb_param_in3_real, void* __xlx_apatb_param_in3_imag, void* __xlx_apatb_param_in4_real, void* __xlx_apatb_param_in4_imag, void* __xlx_apatb_param_outStrm_V_data_V, void* __xlx_apatb_param_outStrm_V_last_V)
 {
   static hls::sim::Register port0 {
     .name = "args_Delta",
@@ -1246,54 +1273,181 @@ void apatb_top_hw(void* __xlx_apatb_param_args_Delta, void* __xlx_apatb_param_ar
   };
   port5.param = __xlx_apatb_param_args_val_iters;
 
-  static hls::sim::Stream<hls::sim::Byte<8>> port6 {
-    .width = 64,
-    .name = "vectorXStrm",
-#ifdef POST_CHECK
-    .reader = new hls::sim::Reader(WRAPC_STREAM_SIZE_IN_vectorXStrm),
-#else
-    .writer = new hls::sim::Writer(AUTOTB_TVIN_vectorXStrm),
-    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_IN_vectorXStrm),
-    .gwriter = new hls::sim::Writer(WRAPC_STREAM_INGRESS_STATUS_vectorXStrm),
-#endif
-  };
-  port6.param = (hls::stream<hls::sim::Byte<8>>*)__xlx_apatb_param_vectorXStrm;
-  port6.hasWrite = false;
-
-  static hls::sim::Stream<float> port7 {
+  static hls::sim::Register port6 {
+    .name = "args_axis_packet_size",
     .width = 32,
-    .name = "vectorDoAsStrm",
 #ifdef POST_CHECK
-    .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_vectorDoAsStrm),
 #else
-    .writer = new hls::sim::Writer(AUTOTB_TVOUT_vectorDoAsStrm),
-    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_OUT_vectorDoAsStrm),
-    .gwriter = new hls::sim::Writer(WRAPC_STREAM_EGRESS_STATUS_vectorDoAsStrm),
+    .owriter = nullptr,
+    .iwriter = new hls::sim::Writer(AUTOTB_TVIN_args_axis_packet_size),
 #endif
   };
-  port7.param = (hls::stream<float>*)__xlx_apatb_param_vectorDoAsStrm;
-  port7.hasWrite = true;
+  port6.param = __xlx_apatb_param_args_axis_packet_size;
 
-  static hls::sim::Stream<hls::sim::Byte<4>> port8 {
-    .width = 32,
-    .name = "NumberSourcesStrm",
+  static hls::sim::Register port7 {
+    .name = "args_invert_channel",
+    .width = 8,
 #ifdef POST_CHECK
-    .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_NumberSourcesStrm),
 #else
-    .writer = new hls::sim::Writer(AUTOTB_TVOUT_NumberSourcesStrm),
-    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_OUT_NumberSourcesStrm),
-    .gwriter = new hls::sim::Writer(WRAPC_STREAM_EGRESS_STATUS_NumberSourcesStrm),
+    .owriter = nullptr,
+    .iwriter = new hls::sim::Writer(AUTOTB_TVIN_args_invert_channel),
 #endif
   };
-  port8.param = (hls::stream<hls::sim::Byte<4>>*)__xlx_apatb_param_NumberSourcesStrm;
-  port8.hasWrite = true;
+  port7.param = __xlx_apatb_param_args_invert_channel;
+
+  static hls::sim::Stream<hls::sim::Byte<2>> port8 {
+    .width = 16,
+    .name = "in1_real",
+#ifdef POST_CHECK
+    .reader = new hls::sim::Reader(WRAPC_STREAM_SIZE_IN_in1_real),
+#else
+    .writer = new hls::sim::Writer(AUTOTB_TVIN_in1_real),
+    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_IN_in1_real),
+    .gwriter = new hls::sim::Writer(WRAPC_STREAM_INGRESS_STATUS_in1_real),
+#endif
+  };
+  port8.param = (hls::stream<hls::sim::Byte<2>>*)__xlx_apatb_param_in1_real;
+  port8.hasWrite = false;
+
+  static hls::sim::Stream<hls::sim::Byte<2>> port9 {
+    .width = 16,
+    .name = "in1_imag",
+#ifdef POST_CHECK
+    .reader = new hls::sim::Reader(WRAPC_STREAM_SIZE_IN_in1_imag),
+#else
+    .writer = new hls::sim::Writer(AUTOTB_TVIN_in1_imag),
+    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_IN_in1_imag),
+    .gwriter = new hls::sim::Writer(WRAPC_STREAM_INGRESS_STATUS_in1_imag),
+#endif
+  };
+  port9.param = (hls::stream<hls::sim::Byte<2>>*)__xlx_apatb_param_in1_imag;
+  port9.hasWrite = false;
+
+  static hls::sim::Stream<hls::sim::Byte<2>> port10 {
+    .width = 16,
+    .name = "in2_real",
+#ifdef POST_CHECK
+    .reader = new hls::sim::Reader(WRAPC_STREAM_SIZE_IN_in2_real),
+#else
+    .writer = new hls::sim::Writer(AUTOTB_TVIN_in2_real),
+    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_IN_in2_real),
+    .gwriter = new hls::sim::Writer(WRAPC_STREAM_INGRESS_STATUS_in2_real),
+#endif
+  };
+  port10.param = (hls::stream<hls::sim::Byte<2>>*)__xlx_apatb_param_in2_real;
+  port10.hasWrite = false;
+
+  static hls::sim::Stream<hls::sim::Byte<2>> port11 {
+    .width = 16,
+    .name = "in2_imag",
+#ifdef POST_CHECK
+    .reader = new hls::sim::Reader(WRAPC_STREAM_SIZE_IN_in2_imag),
+#else
+    .writer = new hls::sim::Writer(AUTOTB_TVIN_in2_imag),
+    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_IN_in2_imag),
+    .gwriter = new hls::sim::Writer(WRAPC_STREAM_INGRESS_STATUS_in2_imag),
+#endif
+  };
+  port11.param = (hls::stream<hls::sim::Byte<2>>*)__xlx_apatb_param_in2_imag;
+  port11.hasWrite = false;
+
+  static hls::sim::Stream<hls::sim::Byte<2>> port12 {
+    .width = 16,
+    .name = "in3_real",
+#ifdef POST_CHECK
+    .reader = new hls::sim::Reader(WRAPC_STREAM_SIZE_IN_in3_real),
+#else
+    .writer = new hls::sim::Writer(AUTOTB_TVIN_in3_real),
+    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_IN_in3_real),
+    .gwriter = new hls::sim::Writer(WRAPC_STREAM_INGRESS_STATUS_in3_real),
+#endif
+  };
+  port12.param = (hls::stream<hls::sim::Byte<2>>*)__xlx_apatb_param_in3_real;
+  port12.hasWrite = false;
+
+  static hls::sim::Stream<hls::sim::Byte<2>> port13 {
+    .width = 16,
+    .name = "in3_imag",
+#ifdef POST_CHECK
+    .reader = new hls::sim::Reader(WRAPC_STREAM_SIZE_IN_in3_imag),
+#else
+    .writer = new hls::sim::Writer(AUTOTB_TVIN_in3_imag),
+    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_IN_in3_imag),
+    .gwriter = new hls::sim::Writer(WRAPC_STREAM_INGRESS_STATUS_in3_imag),
+#endif
+  };
+  port13.param = (hls::stream<hls::sim::Byte<2>>*)__xlx_apatb_param_in3_imag;
+  port13.hasWrite = false;
+
+  static hls::sim::Stream<hls::sim::Byte<2>> port14 {
+    .width = 16,
+    .name = "in4_real",
+#ifdef POST_CHECK
+    .reader = new hls::sim::Reader(WRAPC_STREAM_SIZE_IN_in4_real),
+#else
+    .writer = new hls::sim::Writer(AUTOTB_TVIN_in4_real),
+    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_IN_in4_real),
+    .gwriter = new hls::sim::Writer(WRAPC_STREAM_INGRESS_STATUS_in4_real),
+#endif
+  };
+  port14.param = (hls::stream<hls::sim::Byte<2>>*)__xlx_apatb_param_in4_real;
+  port14.hasWrite = false;
+
+  static hls::sim::Stream<hls::sim::Byte<2>> port15 {
+    .width = 16,
+    .name = "in4_imag",
+#ifdef POST_CHECK
+    .reader = new hls::sim::Reader(WRAPC_STREAM_SIZE_IN_in4_imag),
+#else
+    .writer = new hls::sim::Writer(AUTOTB_TVIN_in4_imag),
+    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_IN_in4_imag),
+    .gwriter = new hls::sim::Writer(WRAPC_STREAM_INGRESS_STATUS_in4_imag),
+#endif
+  };
+  port15.param = (hls::stream<hls::sim::Byte<2>>*)__xlx_apatb_param_in4_imag;
+  port15.hasWrite = false;
+
+  static hls::sim::Stream<hls::sim::Byte<4>> port16 {
+    .width = 32,
+    .name = "outStrm_V_data_V",
+#ifdef POST_CHECK
+    .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_outStrm_V_data_V),
+#else
+    .writer = new hls::sim::Writer(AUTOTB_TVOUT_outStrm_V_data_V),
+    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_OUT_outStrm_V_data_V),
+    .gwriter = new hls::sim::Writer(WRAPC_STREAM_EGRESS_STATUS_outStrm_V_data_V),
+#endif
+  };
+  port16.param = (hls::stream<hls::sim::Byte<4>>*)__xlx_apatb_param_outStrm_V_data_V;
+  port16.hasWrite = true;
+
+  static hls::sim::Stream<hls::sim::Byte<1>> port17 {
+    .width = 1,
+    .name = "outStrm_V_last_V",
+#ifdef POST_CHECK
+    .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_outStrm_V_last_V),
+#else
+    .writer = new hls::sim::Writer(AUTOTB_TVOUT_outStrm_V_last_V),
+    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_OUT_outStrm_V_last_V),
+    .gwriter = new hls::sim::Writer(WRAPC_STREAM_EGRESS_STATUS_outStrm_V_last_V),
+#endif
+  };
+  port17.param = (hls::stream<hls::sim::Byte<1>>*)__xlx_apatb_param_outStrm_V_last_V;
+  port17.hasWrite = true;
 
   try {
 #ifdef POST_CHECK
     CodeState = ENTER_WRAPC_PC;
-    check(port6);
-    check(port7);
     check(port8);
+    check(port9);
+    check(port10);
+    check(port11);
+    check(port12);
+    check(port13);
+    check(port14);
+    check(port15);
+    check(port16);
+    check(port17);
 #else
     static hls::sim::RefTCL tcl("../tv/cdatafile/ref.tcl");
     CodeState = DUMP_INPUTS;
@@ -1303,27 +1457,59 @@ void apatb_top_hw(void* __xlx_apatb_param_args_Delta, void* __xlx_apatb_param_ar
     dump(port3, port3.iwriter, tcl.AESL_transaction);
     dump(port4, port4.iwriter, tcl.AESL_transaction);
     dump(port5, port5.iwriter, tcl.AESL_transaction);
+    dump(port6, port6.iwriter, tcl.AESL_transaction);
+    dump(port7, port7.iwriter, tcl.AESL_transaction);
     port0.doTCL(tcl);
     port1.doTCL(tcl);
     port2.doTCL(tcl);
     port3.doTCL(tcl);
     port4.doTCL(tcl);
     port5.doTCL(tcl);
-    port6.markSize();
-    port6.buffer();
-    port7.markSize();
-    port8.markSize();
-    CodeState = CALL_C_DUT;
-    top_hw_stub_wrapper(__xlx_apatb_param_args_Delta, __xlx_apatb_param_args_frequency, __xlx_apatb_param_args_c, __xlx_apatb_param_args_num_snapshots, __xlx_apatb_param_args_vec_iters, __xlx_apatb_param_args_val_iters, __xlx_apatb_param_vectorXStrm, __xlx_apatb_param_vectorDoAsStrm, __xlx_apatb_param_NumberSourcesStrm);
-    port7.buffer();
-    port8.buffer();
-    dump(port6, tcl.AESL_transaction);
     port6.doTCL(tcl);
-    CodeState = DUMP_OUTPUTS;
-    dump(port7, tcl.AESL_transaction);
-    dump(port8, tcl.AESL_transaction);
     port7.doTCL(tcl);
+    port8.markSize();
+    port9.markSize();
+    port10.markSize();
+    port11.markSize();
+    port12.markSize();
+    port13.markSize();
+    port14.markSize();
+    port15.markSize();
+    port8.buffer();
+    port9.buffer();
+    port10.buffer();
+    port11.buffer();
+    port12.buffer();
+    port13.buffer();
+    port14.buffer();
+    port15.buffer();
+    port16.markSize();
+    port17.markSize();
+    CodeState = CALL_C_DUT;
+    top_hw_stub_wrapper(__xlx_apatb_param_args_Delta, __xlx_apatb_param_args_frequency, __xlx_apatb_param_args_c, __xlx_apatb_param_args_num_snapshots, __xlx_apatb_param_args_vec_iters, __xlx_apatb_param_args_val_iters, __xlx_apatb_param_args_axis_packet_size, __xlx_apatb_param_args_invert_channel, __xlx_apatb_param_in1_real, __xlx_apatb_param_in1_imag, __xlx_apatb_param_in2_real, __xlx_apatb_param_in2_imag, __xlx_apatb_param_in3_real, __xlx_apatb_param_in3_imag, __xlx_apatb_param_in4_real, __xlx_apatb_param_in4_imag, __xlx_apatb_param_outStrm_V_data_V, __xlx_apatb_param_outStrm_V_last_V);
+    port16.buffer();
+    port17.buffer();
+    dump(port8, tcl.AESL_transaction);
+    dump(port9, tcl.AESL_transaction);
+    dump(port10, tcl.AESL_transaction);
+    dump(port11, tcl.AESL_transaction);
+    dump(port12, tcl.AESL_transaction);
+    dump(port13, tcl.AESL_transaction);
+    dump(port14, tcl.AESL_transaction);
+    dump(port15, tcl.AESL_transaction);
     port8.doTCL(tcl);
+    port9.doTCL(tcl);
+    port10.doTCL(tcl);
+    port11.doTCL(tcl);
+    port12.doTCL(tcl);
+    port13.doTCL(tcl);
+    port14.doTCL(tcl);
+    port15.doTCL(tcl);
+    CodeState = DUMP_OUTPUTS;
+    dump(port16, tcl.AESL_transaction);
+    dump(port17, tcl.AESL_transaction);
+    port16.doTCL(tcl);
+    port17.doTCL(tcl);
     tcl.AESL_transaction++;
 #endif
   } catch (const hls::sim::SimException &e) {

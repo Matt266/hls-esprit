@@ -137,7 +137,7 @@ end
     .def_WIDTH( 32 ),
     .sel_WIDTH( 2 ),
     .dout_WIDTH( 32 ))
-sparsemux_9_2_32_1_1_U166(
+sparsemux_9_2_32_1_1_U191(
     .din0(mux_case_0208465_i_reload),
     .din1(mux_case_1209470_i_reload),
     .din2(mux_case_2210477_i_reload),
@@ -161,7 +161,7 @@ sparsemux_9_2_32_1_1_U166(
     .def_WIDTH( 32 ),
     .sel_WIDTH( 2 ),
     .dout_WIDTH( 32 ))
-sparsemux_9_2_32_1_1_U167(
+sparsemux_9_2_32_1_1_U192(
     .din0(mux_case_0212491_i_reload),
     .din1(mux_case_1213496_i_reload),
     .din2(mux_case_2214503_i_reload),

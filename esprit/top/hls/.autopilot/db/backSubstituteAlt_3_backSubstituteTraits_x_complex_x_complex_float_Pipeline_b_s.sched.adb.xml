@@ -613,7 +613,7 @@ for.body24.split:13 %this_im = getelementptr i32 %row_sum_im, i64 0, i64 %zext_l
 
 <Node id="52" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.body24.split:14 %specpipeline_ln303 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_6
+for.body24.split:14 %specpipeline_ln303 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_15
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln303"/></StgValue>
@@ -645,7 +645,7 @@ for.body24.split:15 %speclooptripcount_ln302 = speclooptripcount void @_ssdm_op_
 
 <Node id="54" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body24.split:16 %specloopname_ln302 = specloopname void @_ssdm_op_SpecLoopName, void @empty_28
+for.body24.split:16 %specloopname_ln302 = specloopname void @_ssdm_op_SpecLoopName, void @empty_0
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln302"/></StgValue>
@@ -1326,10 +1326,10 @@ if.then28_ifconv:12 %trunc_ln261 = trunc i32 %bitcast_ln261
 
 <Node id="103" bw="32" op_0_bw="32" op_1_bw="1" op_2_bw="31">
 <![CDATA[
-if.then28_ifconv:13 %xor_ln3 = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i1.i31, i1 %xor_ln261, i31 %trunc_ln261
+if.then28_ifconv:13 %xor_ln1 = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i1.i31, i1 %xor_ln261, i31 %trunc_ln261
 
 ]]></Node>
-<StgValue><ssdm name="xor_ln3"/></StgValue>
+<StgValue><ssdm name="xor_ln1"/></StgValue>
 </operation>
 
 <operation id="87" st_id="2" stage="1" lat="1">
@@ -1344,7 +1344,7 @@ if.then28_ifconv:13 %xor_ln3 = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i
 
 <Node id="104" bw="32" op_0_bw="32">
 <![CDATA[
-if.then28_ifconv:14 %tmp_im = bitcast i32 %xor_ln3
+if.then28_ifconv:14 %tmp_im = bitcast i32 %xor_ln1
 
 ]]></Node>
 <StgValue><ssdm name="tmp_im"/></StgValue>

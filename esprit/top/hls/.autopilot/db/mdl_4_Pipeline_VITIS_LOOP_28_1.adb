@@ -2087,7 +2087,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fcmp_32ns_32ns_1_1_no_dsp_1_U553</rtlName>
+              <rtlName>fcmp_32ns_32ns_1_1_no_dsp_1_U578</rtlName>
               <control>auto</control>
               <opType>fcmp</opType>
               <implIndex>auto</implIndex>
@@ -4201,7 +4201,7 @@
         <count>2</count>
         <item_version>0</item_version>
         <item class_id="36" tracking_level="0" version="0">
-          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U553 (fcmp_32ns_32ns_1_1_no_dsp_1)</first>
+          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U578 (fcmp_32ns_32ns_1_1_no_dsp_1)</first>
           <second class_id="37" tracking_level="0" version="0">
             <count>0</count>
             <item_version>0</item_version>
@@ -4833,7 +4833,7 @@
         <count>2</count>
         <item_version>0</item_version>
         <item>
-          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U553</first>
+          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U578</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -4851,7 +4851,7 @@
         <count>1</count>
         <item_version>0</item_version>
         <item class_id="40" tracking_level="0" version="0">
-          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U553 (fcmp_32ns_32ns_1_1_no_dsp_1)</first>
+          <first>fcmp_32ns_32ns_1_1_no_dsp_1_U578 (fcmp_32ns_32ns_1_1_no_dsp_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>

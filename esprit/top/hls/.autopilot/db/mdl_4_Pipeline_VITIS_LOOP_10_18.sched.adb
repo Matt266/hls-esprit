@@ -162,7 +162,7 @@
 					<Obj>
 						<type>0</type>
 						<id>4</id>
-						<name>i_8</name>
+						<name>i_10</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>10</lineNumber>
@@ -232,7 +232,7 @@
 					<Obj>
 						<type>0</type>
 						<id>5</id>
-						<name>i_8_write_ln10</name>
+						<name>i_10_write_ln10</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>10</lineNumber>
@@ -1055,7 +1055,7 @@
 					<Obj>
 						<type>0</type>
 						<id>22</id>
-						<name>i_8_write_ln10</name>
+						<name>i_10_write_ln10</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>10</lineNumber>

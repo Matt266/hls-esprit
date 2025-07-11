@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'mdl_4_Pipeline_VITIS_LOOP_28_1'
 ================================================================
-* Date:           Thu Jul 10 10:28:32 2025
+* Date:           Fri Jul 11 15:53:59 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -110,9 +110,9 @@ ST_2 : Operation 48 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_W
 ST_2 : Operation 49 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 49 'ret' 'ret_ln0' <Predicate = (icmp_ln28)> <Delay = 0.42>
 
 State 3 <SV = 2> <Delay = 13.4>
-ST_3 : Operation 22 [1/1] (0.00ns)   --->   "%specpipeline_ln29 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6" [./mdl.hpp:29->./mdl.hpp:62->./esprit.hpp:53]   --->   Operation 22 'specpipeline' 'specpipeline_ln29' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 22 [1/1] (0.00ns)   --->   "%specpipeline_ln29 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15" [./mdl.hpp:29->./mdl.hpp:62->./esprit.hpp:53]   --->   Operation 22 'specpipeline' 'specpipeline_ln29' <Predicate = true> <Delay = 0.00>
 ST_3 : Operation 23 [1/1] (0.00ns)   --->   "%speclooptripcount_ln27 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 3, i64 3, i64 3" [./mdl.hpp:27->./mdl.hpp:62->./esprit.hpp:53]   --->   Operation 23 'speclooptripcount' 'speclooptripcount_ln27' <Predicate = true> <Delay = 0.00>
-ST_3 : Operation 24 [1/1] (0.00ns)   --->   "%specloopname_ln28 = specloopname void @_ssdm_op_SpecLoopName, void @empty_25" [./mdl.hpp:28->./mdl.hpp:62->./esprit.hpp:53]   --->   Operation 24 'specloopname' 'specloopname_ln28' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 24 [1/1] (0.00ns)   --->   "%specloopname_ln28 = specloopname void @_ssdm_op_SpecLoopName, void @empty_43" [./mdl.hpp:28->./mdl.hpp:62->./esprit.hpp:53]   --->   Operation 24 'specloopname' 'specloopname_ln28' <Predicate = true> <Delay = 0.00>
 ST_3 : Operation 25 [1/2] (0.67ns)   --->   "%mdl_costs_load = load i2 %mdl_costs_addr" [./mdl.hpp:30->./mdl.hpp:62->./esprit.hpp:53]   --->   Operation 25 'load' 'mdl_costs_load' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
 ST_3 : Operation 26 [1/2] (0.67ns)   --->   "%mdl_costs_load_1 = load i2 %mdl_costs_addr_1" [./mdl.hpp:30->./mdl.hpp:62->./esprit.hpp:53]   --->   Operation 26 'load' 'mdl_costs_load_1' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
 ST_3 : Operation 27 [1/1] (0.00ns)   --->   "%bitcast_ln30 = bitcast i32 %mdl_costs_load" [./mdl.hpp:30->./mdl.hpp:62->./esprit.hpp:53]   --->   Operation 27 'bitcast' 'bitcast_ln30' <Predicate = true> <Delay = 0.00>

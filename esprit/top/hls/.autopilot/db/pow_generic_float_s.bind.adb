@@ -2283,7 +2283,7 @@
 					<Obj>
 						<type>0</type>
 						<id>47</id>
-						<name>tmp_4</name>
+						<name>tmp_90</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>373</lineNumber>
@@ -3662,7 +3662,7 @@
 					<Obj>
 						<type>0</type>
 						<id>71</id>
-						<name>tmp_5</name>
+						<name>tmp_91</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>416</lineNumber>
@@ -5795,7 +5795,7 @@
 					<Obj>
 						<type>0</type>
 						<id>107</id>
-						<name>tmp_7</name>
+						<name>tmp_93</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>475</lineNumber>
@@ -7011,7 +7011,7 @@
 					<Obj>
 						<type>0</type>
 						<id>128</id>
-						<name>trunc_ln39</name>
+						<name>trunc_ln39_1</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>39</lineNumber>
@@ -7081,7 +7081,7 @@
 					<Obj>
 						<type>0</type>
 						<id>129</id>
-						<name>tmp_8</name>
+						<name>tmp_94</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>41</lineNumber>
@@ -13743,7 +13743,7 @@
 					<Obj>
 						<type>0</type>
 						<id>231</id>
-						<name>tmp_9</name>
+						<name>tmp_95</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>553</lineNumber>
@@ -14431,7 +14431,7 @@
 					<Obj>
 						<type>0</type>
 						<id>243</id>
-						<name>tmp_10</name>
+						<name>tmp_96</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>560</lineNumber>
@@ -14832,7 +14832,7 @@
 					<Obj>
 						<type>0</type>
 						<id>250</id>
-						<name>tmp_11</name>
+						<name>tmp_97</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>563</lineNumber>
@@ -16659,7 +16659,7 @@
 					<Obj>
 						<type>0</type>
 						<id>281</id>
-						<name>tmp_12</name>
+						<name>tmp_98</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>622</lineNumber>
@@ -16946,7 +16946,7 @@
 					<Obj>
 						<type>0</type>
 						<id>286</id>
-						<name>tmp_13</name>
+						<name>tmp_99</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>628</lineNumber>
@@ -17119,7 +17119,7 @@
 					<Obj>
 						<type>0</type>
 						<id>289</id>
-						<name>tmp_14</name>
+						<name>tmp_100</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>629</lineNumber>
@@ -34365,39 +34365,7 @@
 			</second>
 		</item>
 		<item>
-			<first>tmp_10_fu_1754</first>
-			<second>
-				<count>1</count>
-				<item_version>0</item_version>
-				<item>243</item>
-			</second>
-		</item>
-		<item>
-			<first>tmp_11_fu_1800</first>
-			<second>
-				<count>1</count>
-				<item_version>0</item_version>
-				<item>250</item>
-			</second>
-		</item>
-		<item>
-			<first>tmp_12_fu_1996</first>
-			<second>
-				<count>1</count>
-				<item_version>0</item_version>
-				<item>281</item>
-			</second>
-		</item>
-		<item>
-			<first>tmp_13_fu_2020</first>
-			<second>
-				<count>1</count>
-				<item_version>0</item_version>
-				<item>286</item>
-			</second>
-		</item>
-		<item>
-			<first>tmp_14_fu_1772</first>
+			<first>tmp_100_fu_1772</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -34453,22 +34421,6 @@
 			</second>
 		</item>
 		<item>
-			<first>tmp_4_fu_1082</first>
-			<second>
-				<count>1</count>
-				<item_version>0</item_version>
-				<item>47</item>
-			</second>
-		</item>
-		<item>
-			<first>tmp_5_fu_1248</first>
-			<second>
-				<count>1</count>
-				<item_version>0</item_version>
-				<item>71</item>
-			</second>
-		</item>
-		<item>
 			<first>tmp_70_fu_2058</first>
 			<second>
 				<count>1</count>
@@ -34477,7 +34429,23 @@
 			</second>
 		</item>
 		<item>
-			<first>tmp_7_fu_469</first>
+			<first>tmp_90_fu_1082</first>
+			<second>
+				<count>1</count>
+				<item_version>0</item_version>
+				<item>47</item>
+			</second>
+		</item>
+		<item>
+			<first>tmp_91_fu_1248</first>
+			<second>
+				<count>1</count>
+				<item_version>0</item_version>
+				<item>71</item>
+			</second>
+		</item>
+		<item>
+			<first>tmp_93_fu_469</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -34485,7 +34453,7 @@
 			</second>
 		</item>
 		<item>
-			<first>tmp_8_fu_565</first>
+			<first>tmp_94_fu_565</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -34493,11 +34461,43 @@
 			</second>
 		</item>
 		<item>
-			<first>tmp_9_fu_1674</first>
+			<first>tmp_95_fu_1674</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
 				<item>231</item>
+			</second>
+		</item>
+		<item>
+			<first>tmp_96_fu_1754</first>
+			<second>
+				<count>1</count>
+				<item_version>0</item_version>
+				<item>243</item>
+			</second>
+		</item>
+		<item>
+			<first>tmp_97_fu_1800</first>
+			<second>
+				<count>1</count>
+				<item_version>0</item_version>
+				<item>250</item>
+			</second>
+		</item>
+		<item>
+			<first>tmp_98_fu_1996</first>
+			<second>
+				<count>1</count>
+				<item_version>0</item_version>
+				<item>281</item>
+			</second>
+		</item>
+		<item>
+			<first>tmp_99_fu_2020</first>
+			<second>
+				<count>1</count>
+				<item_version>0</item_version>
+				<item>286</item>
 			</second>
 		</item>
 		<item>
@@ -34533,7 +34533,7 @@
 			</second>
 		</item>
 		<item>
-			<first>trunc_ln39_fu_561</first>
+			<first>trunc_ln39_1_fu_561</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -35797,15 +35797,7 @@
 			</second>
 		</item>
 		<item>
-			<first>tmp_10_reg_2404</first>
-			<second>
-				<count>1</count>
-				<item_version>0</item_version>
-				<item>243</item>
-			</second>
-		</item>
-		<item>
-			<first>tmp_14_reg_2419</first>
+			<first>tmp_100_reg_2419</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -35813,11 +35805,19 @@
 			</second>
 		</item>
 		<item>
-			<first>tmp_7_reg_2307</first>
+			<first>tmp_93_reg_2307</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
 				<item>107</item>
+			</second>
+		</item>
+		<item>
+			<first>tmp_96_reg_2404</first>
+			<second>
+				<count>1</count>
+				<item_version>0</item_version>
+				<item>243</item>
 			</second>
 		</item>
 		<item>

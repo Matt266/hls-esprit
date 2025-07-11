@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'mdl_4_s'" level="0">
-<item name = "Date">Thu Jul 10 10:30:20 2025
+<item name = "Date">Fri Jul 11 15:55:39 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -72,28 +72,28 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="dadd_64ns_64ns_64_2_full_dsp_1_U575">dadd_64ns_64ns_64_2_full_dsp_1, 0, 3, 342, 688, 0</column>
-<column name="dadd_64ns_64ns_64_2_full_dsp_1_U576">dadd_64ns_64ns_64_2_full_dsp_1, 0, 3, 342, 688, 0</column>
-<column name="dadd_64ns_64ns_64_2_full_dsp_1_U577">dadd_64ns_64ns_64_2_full_dsp_1, 0, 3, 342, 688, 0</column>
-<column name="dmul_64ns_64ns_64_2_max_dsp_1_U578">dmul_64ns_64ns_64_2_max_dsp_1, 0, 11, 256, 179, 0</column>
-<column name="dmul_64ns_64ns_64_2_max_dsp_1_U579">dmul_64ns_64ns_64_2_max_dsp_1, 0, 11, 256, 179, 0</column>
-<column name="dmul_64ns_64ns_64_2_max_dsp_1_U580">dmul_64ns_64ns_64_2_max_dsp_1, 0, 11, 256, 179, 0</column>
-<column name="fadd_32ns_32ns_32_2_full_dsp_1_U556">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
-<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U560">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U561">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U562">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="flog_32ns_32ns_32_3_full_dsp_1_U572">flog_32ns_32ns_32_3_full_dsp_1, 0, 13, 96, 528, 0</column>
-<column name="flog_32ns_32ns_32_3_full_dsp_1_U573">flog_32ns_32ns_32_3_full_dsp_1, 0, 13, 96, 528, 0</column>
-<column name="flog_32ns_32ns_32_3_full_dsp_1_U574">flog_32ns_32ns_32_3_full_dsp_1, 0, 13, 96, 528, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U557">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U558">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U559">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fpext_32ns_64_1_no_dsp_1_U569">fpext_32ns_64_1_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fpext_32ns_64_1_no_dsp_1_U570">fpext_32ns_64_1_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fpext_32ns_64_1_no_dsp_1_U571">fpext_32ns_64_1_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fptrunc_64ns_32_1_no_dsp_1_U566">fptrunc_64ns_32_1_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fptrunc_64ns_32_1_no_dsp_1_U567">fptrunc_64ns_32_1_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fptrunc_64ns_32_1_no_dsp_1_U568">fptrunc_64ns_32_1_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="dadd_64ns_64ns_64_2_full_dsp_1_U600">dadd_64ns_64ns_64_2_full_dsp_1, 0, 3, 342, 688, 0</column>
+<column name="dadd_64ns_64ns_64_2_full_dsp_1_U601">dadd_64ns_64ns_64_2_full_dsp_1, 0, 3, 342, 688, 0</column>
+<column name="dadd_64ns_64ns_64_2_full_dsp_1_U602">dadd_64ns_64ns_64_2_full_dsp_1, 0, 3, 342, 688, 0</column>
+<column name="dmul_64ns_64ns_64_2_max_dsp_1_U603">dmul_64ns_64ns_64_2_max_dsp_1, 0, 11, 256, 179, 0</column>
+<column name="dmul_64ns_64ns_64_2_max_dsp_1_U604">dmul_64ns_64ns_64_2_max_dsp_1, 0, 11, 256, 179, 0</column>
+<column name="dmul_64ns_64ns_64_2_max_dsp_1_U605">dmul_64ns_64ns_64_2_max_dsp_1, 0, 11, 256, 179, 0</column>
+<column name="fadd_32ns_32ns_32_2_full_dsp_1_U581">fadd_32ns_32ns_32_2_full_dsp_1, 0, 2, 177, 194, 0</column>
+<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U585">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U586">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fdiv_32ns_32ns_32_5_no_dsp_1_U587">fdiv_32ns_32ns_32_5_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="flog_32ns_32ns_32_3_full_dsp_1_U597">flog_32ns_32ns_32_3_full_dsp_1, 0, 13, 96, 528, 0</column>
+<column name="flog_32ns_32ns_32_3_full_dsp_1_U598">flog_32ns_32ns_32_3_full_dsp_1, 0, 13, 96, 528, 0</column>
+<column name="flog_32ns_32ns_32_3_full_dsp_1_U599">flog_32ns_32ns_32_3_full_dsp_1, 0, 13, 96, 528, 0</column>
+<column name="fmul_32ns_32ns_32_2_max_dsp_1_U582">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fmul_32ns_32ns_32_2_max_dsp_1_U583">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fmul_32ns_32ns_32_2_max_dsp_1_U584">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fpext_32ns_64_1_no_dsp_1_U594">fpext_32ns_64_1_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fpext_32ns_64_1_no_dsp_1_U595">fpext_32ns_64_1_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fpext_32ns_64_1_no_dsp_1_U596">fpext_32ns_64_1_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fptrunc_64ns_32_1_no_dsp_1_U591">fptrunc_64ns_32_1_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fptrunc_64ns_32_1_no_dsp_1_U592">fptrunc_64ns_32_1_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fptrunc_64ns_32_1_no_dsp_1_U593">fptrunc_64ns_32_1_no_dsp_1, 0, 0, 0, 0, 0</column>
 <column name="grp_mdl_4_Pipeline_VITIS_LOOP_10_1_fu_407">mdl_4_Pipeline_VITIS_LOOP_10_1, 0, 2, 218, 272, 0</column>
 <column name="grp_mdl_4_Pipeline_VITIS_LOOP_10_16_fu_413">mdl_4_Pipeline_VITIS_LOOP_10_16, 0, 0, 40, 74, 0</column>
 <column name="grp_mdl_4_Pipeline_VITIS_LOOP_10_18_fu_419">mdl_4_Pipeline_VITIS_LOOP_10_18, 0, 2, 217, 269, 0</column>
@@ -105,9 +105,9 @@
 <column name="grp_pow_generic_float_s_fu_342">pow_generic_float_s, 7, 17, 1073, 3987, 0</column>
 <column name="grp_pow_generic_float_s_fu_365">pow_generic_float_s, 7, 17, 1073, 3987, 0</column>
 <column name="grp_pow_generic_float_s_fu_386">pow_generic_float_s, 7, 17, 1073, 3987, 0</column>
-<column name="sitofp_32ns_32_2_no_dsp_1_U563">sitofp_32ns_32_2_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="sitofp_32ns_32_2_no_dsp_1_U564">sitofp_32ns_32_2_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="sitofp_32ns_32_2_no_dsp_1_U565">sitofp_32ns_32_2_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="sitofp_32ns_32_2_no_dsp_1_U588">sitofp_32ns_32_2_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="sitofp_32ns_32_2_no_dsp_1_U589">sitofp_32ns_32_2_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="sitofp_32ns_32_2_no_dsp_1_U590">sitofp_32ns_32_2_no_dsp_1, 0, 0, 0, 0, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -118,9 +118,9 @@
 <keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
 <column name="eigvals_U">mdl_4_s_eigvals_RAM_AUTO_1R1W, 0, 64, 2, 0, 4, 32, 1, 128</column>
 <column name="mdl_costs_U">mdl_4_s_mdl_costs_RAM_AUTO_1R1W, 0, 64, 2, 0, 4, 32, 1, 128</column>
-<column name="noise_eigvals_0_U">mdl_4_s_noise_eigvals_0_RAM_AUTO_1R1W, 0, 64, 2, 0, 4, 32, 1, 128</column>
-<column name="noise_eigvals_1_U">mdl_4_s_noise_eigvals_0_RAM_AUTO_1R1W, 0, 64, 2, 0, 4, 32, 1, 128</column>
-<column name="noise_eigvals_2_U">mdl_4_s_noise_eigvals_0_RAM_AUTO_1R1W, 0, 64, 2, 0, 4, 32, 1, 128</column>
+<column name="noise_eigvals_0_U">receive_input_in_real_RAM_AUTO_1R1W, 0, 64, 2, 0, 4, 32, 1, 128</column>
+<column name="noise_eigvals_1_U">receive_input_in_real_RAM_AUTO_1R1W, 0, 64, 2, 0, 4, 32, 1, 128</column>
+<column name="noise_eigvals_2_U">receive_input_in_real_RAM_AUTO_1R1W, 0, 64, 2, 0, 4, 32, 1, 128</column>
 </table>
 </item>
 <item name = "FIFO"><table name="" hasTotal="1">
@@ -219,8 +219,8 @@
 <column name="reg_608">64, 0, 64, 0</column>
 <column name="reg_616">64, 0, 64, 0</column>
 <column name="sum_reg_763">32, 0, 32, 0</column>
-<column name="tmp_77_i_reg_802">32, 0, 32, 0</column>
-<column name="tmp_78_i_reg_812">32, 0, 32, 0</column>
+<column name="tmp_185_i_reg_802">32, 0, 32, 0</column>
+<column name="tmp_186_i_reg_812">32, 0, 32, 0</column>
 <column name="x_assign_4_reg_787">32, 0, 32, 0</column>
 </table>
 </item>

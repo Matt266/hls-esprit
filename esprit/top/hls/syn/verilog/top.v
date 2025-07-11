@@ -6,7 +6,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=40.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=28.391000,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=37,HLS_SYN_DSP=0,HLS_SYN_FF=76747,HLS_SYN_LUT=94734,HLS_VERSION=2024_1}" *)
+(* CORE_GENERATION_INFO="top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=40.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=28.391000,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=37,HLS_SYN_DSP=0,HLS_SYN_FF=77498,HLS_SYN_LUT=111479,HLS_VERSION=2024_1}" *)
 
 module top (
         s_axi_control_AWVALID,
@@ -29,15 +29,34 @@ module top (
         ap_clk,
         ap_rst_n,
         interrupt,
-        vectorXStrm_dout,
-        vectorXStrm_empty_n,
-        vectorXStrm_read,
-        vectorDoAsStrm_din,
-        vectorDoAsStrm_full_n,
-        vectorDoAsStrm_write,
-        NumberSourcesStrm_din,
-        NumberSourcesStrm_full_n,
-        NumberSourcesStrm_write
+        in1_real_TDATA,
+        in1_imag_TDATA,
+        in2_real_TDATA,
+        in2_imag_TDATA,
+        in3_real_TDATA,
+        in3_imag_TDATA,
+        in4_real_TDATA,
+        in4_imag_TDATA,
+        outStrm_TDATA,
+        outStrm_TLAST,
+        in1_real_TVALID,
+        in1_real_TREADY,
+        in1_imag_TVALID,
+        in1_imag_TREADY,
+        in2_real_TVALID,
+        in2_real_TREADY,
+        in2_imag_TVALID,
+        in2_imag_TREADY,
+        in3_real_TVALID,
+        in3_real_TREADY,
+        in3_imag_TVALID,
+        in3_imag_TREADY,
+        in4_real_TVALID,
+        in4_real_TREADY,
+        in4_imag_TVALID,
+        in4_imag_TREADY,
+        outStrm_TVALID,
+        outStrm_TREADY
 );
 
 parameter    C_S_AXI_CONTROL_DATA_WIDTH = 32;
@@ -67,15 +86,34 @@ output  [1:0] s_axi_control_BRESP;
 input   ap_clk;
 input   ap_rst_n;
 output   interrupt;
-input  [63:0] vectorXStrm_dout;
-input   vectorXStrm_empty_n;
-output   vectorXStrm_read;
-output  [31:0] vectorDoAsStrm_din;
-input   vectorDoAsStrm_full_n;
-output   vectorDoAsStrm_write;
-output  [31:0] NumberSourcesStrm_din;
-input   NumberSourcesStrm_full_n;
-output   NumberSourcesStrm_write;
+input  [15:0] in1_real_TDATA;
+input  [15:0] in1_imag_TDATA;
+input  [15:0] in2_real_TDATA;
+input  [15:0] in2_imag_TDATA;
+input  [15:0] in3_real_TDATA;
+input  [15:0] in3_imag_TDATA;
+input  [15:0] in4_real_TDATA;
+input  [15:0] in4_imag_TDATA;
+output  [31:0] outStrm_TDATA;
+output  [0:0] outStrm_TLAST;
+input   in1_real_TVALID;
+output   in1_real_TREADY;
+input   in1_imag_TVALID;
+output   in1_imag_TREADY;
+input   in2_real_TVALID;
+output   in2_real_TREADY;
+input   in2_imag_TVALID;
+output   in2_imag_TREADY;
+input   in3_real_TVALID;
+output   in3_real_TREADY;
+input   in3_imag_TVALID;
+output   in3_imag_TREADY;
+input   in4_real_TVALID;
+output   in4_real_TREADY;
+input   in4_imag_TVALID;
+output   in4_imag_TREADY;
+output   outStrm_TVALID;
+input   outStrm_TREADY;
 
 reg    ap_rst_int;
 wire    ap_rst_sw;
@@ -86,21 +124,31 @@ wire   [31:0] args_c;
 wire   [31:0] args_num_snapshots;
 wire   [31:0] args_vec_iters;
 wire   [31:0] args_val_iters;
+wire   [31:0] args_axis_packet_size;
+wire   [7:0] args_invert_channel;
 wire    ap_start;
 wire    ap_ready;
 wire    ap_done;
 wire    ap_idle;
+wire    entry_proc18_U0_ap_start;
+wire    entry_proc18_U0_ap_done;
+wire    entry_proc18_U0_ap_continue;
+wire    entry_proc18_U0_ap_idle;
+wire    entry_proc18_U0_ap_ready;
+wire   [31:0] entry_proc18_U0_args_axis_packet_size_c_din;
+wire    entry_proc18_U0_args_axis_packet_size_c_write;
 wire    Block_entry_split_proc_U0_ap_start;
 wire    Block_entry_split_proc_U0_ap_done;
 wire    Block_entry_split_proc_U0_ap_continue;
 wire    Block_entry_split_proc_U0_ap_idle;
 wire    Block_entry_split_proc_U0_ap_ready;
-wire   [31:0] Block_entry_split_proc_U0_ap_return_0;
+wire   [7:0] Block_entry_split_proc_U0_ap_return_0;
 wire   [31:0] Block_entry_split_proc_U0_ap_return_1;
 wire   [31:0] Block_entry_split_proc_U0_ap_return_2;
 wire   [31:0] Block_entry_split_proc_U0_ap_return_3;
 wire   [31:0] Block_entry_split_proc_U0_ap_return_4;
 wire   [31:0] Block_entry_split_proc_U0_ap_return_5;
+wire   [31:0] Block_entry_split_proc_U0_ap_return_6;
 wire    ap_channel_done_internal_args_val_iters_channel;
 wire    internal_args_val_iters_channel_full_n;
 reg    ap_sync_reg_channel_write_internal_args_val_iters_channel;
@@ -125,6 +173,25 @@ wire    ap_channel_done_internal_args_Delta_channel;
 wire    internal_args_Delta_channel_full_n;
 reg    ap_sync_reg_channel_write_internal_args_Delta_channel;
 wire    ap_sync_channel_write_internal_args_Delta_channel;
+wire    ap_channel_done_args_invert_channel_load_loc_channel;
+wire    args_invert_channel_load_loc_channel_full_n;
+reg    ap_sync_reg_channel_write_args_invert_channel_load_loc_channel;
+wire    ap_sync_channel_write_args_invert_channel_load_loc_channel;
+wire    receive_input_U0_ap_start;
+wire    receive_input_U0_ap_done;
+wire    receive_input_U0_ap_continue;
+wire    receive_input_U0_ap_idle;
+wire    receive_input_U0_ap_ready;
+wire    receive_input_U0_in1_real_TREADY;
+wire    receive_input_U0_in1_imag_TREADY;
+wire    receive_input_U0_in2_real_TREADY;
+wire    receive_input_U0_in2_imag_TREADY;
+wire    receive_input_U0_in3_real_TREADY;
+wire    receive_input_U0_in3_imag_TREADY;
+wire    receive_input_U0_in4_real_TREADY;
+wire    receive_input_U0_in4_imag_TREADY;
+wire   [63:0] receive_input_U0_vectorXStrm_din;
+wire    receive_input_U0_vectorXStrm_write;
 wire    esprit_4_U0_vectorXStrm_read;
 wire   [31:0] esprit_4_U0_vectorDoAsStrm_din;
 wire    esprit_4_U0_vectorDoAsStrm_write;
@@ -136,13 +203,25 @@ wire    esprit_4_U0_ap_ready;
 wire    esprit_4_U0_ap_idle;
 wire    esprit_4_U0_ap_continue;
 wire    numberSources_full_n;
-wire    Block_entry_split_split_split_proc9_U0_ap_start;
-wire    Block_entry_split_split_split_proc9_U0_ap_done;
-wire    Block_entry_split_split_split_proc9_U0_ap_continue;
-wire    Block_entry_split_split_split_proc9_U0_ap_idle;
-wire    Block_entry_split_split_split_proc9_U0_ap_ready;
-wire   [31:0] Block_entry_split_split_split_proc9_U0_NumberSourcesStrm_din;
-wire    Block_entry_split_split_split_proc9_U0_NumberSourcesStrm_write;
+wire    package_output_4_U0_ap_start;
+wire    package_output_4_U0_ap_done;
+wire    package_output_4_U0_ap_continue;
+wire    package_output_4_U0_ap_idle;
+wire    package_output_4_U0_ap_ready;
+wire    package_output_4_U0_args_axis_packet_size_read;
+wire    package_output_4_U0_vectorDoAsStrm_read;
+wire   [31:0] package_output_4_U0_outStrm_TDATA;
+wire    package_output_4_U0_outStrm_TVALID;
+wire   [0:0] package_output_4_U0_outStrm_TLAST;
+wire    args_axis_packet_size_c_full_n;
+wire   [31:0] args_axis_packet_size_c_dout;
+wire   [3:0] args_axis_packet_size_c_num_data_valid;
+wire   [3:0] args_axis_packet_size_c_fifo_cap;
+wire    args_axis_packet_size_c_empty_n;
+wire   [7:0] args_invert_channel_load_loc_channel_dout;
+wire   [2:0] args_invert_channel_load_loc_channel_num_data_valid;
+wire   [2:0] args_invert_channel_load_loc_channel_fifo_cap;
+wire    args_invert_channel_load_loc_channel_empty_n;
 wire   [31:0] internal_args_Delta_channel_dout;
 wire   [2:0] internal_args_Delta_channel_num_data_valid;
 wire   [2:0] internal_args_Delta_channel_fifo_cap;
@@ -167,10 +246,25 @@ wire   [31:0] internal_args_val_iters_channel_dout;
 wire   [2:0] internal_args_val_iters_channel_num_data_valid;
 wire   [2:0] internal_args_val_iters_channel_fifo_cap;
 wire    internal_args_val_iters_channel_empty_n;
+wire    vectorXStrm_full_n;
+wire   [63:0] vectorXStrm_dout;
+wire   [2:0] vectorXStrm_num_data_valid;
+wire   [2:0] vectorXStrm_fifo_cap;
+wire    vectorXStrm_empty_n;
+wire    vectorDoAsStrm_full_n;
+wire   [31:0] vectorDoAsStrm_dout;
+wire   [2:0] vectorDoAsStrm_num_data_valid;
+wire   [2:0] vectorDoAsStrm_fifo_cap;
+wire    vectorDoAsStrm_empty_n;
 wire   [31:0] numberSources_dout;
 wire   [2:0] numberSources_num_data_valid;
 wire   [2:0] numberSources_fifo_cap;
 wire    numberSources_empty_n;
+wire    ap_sync_ready;
+reg    ap_sync_reg_entry_proc18_U0_ap_ready;
+wire    ap_sync_entry_proc18_U0_ap_ready;
+reg    ap_sync_reg_Block_entry_split_proc_U0_ap_ready;
+wire    ap_sync_Block_entry_split_proc_U0_ap_ready;
 wire    ap_ce_reg;
 
 // power-on initialization
@@ -181,6 +275,9 @@ initial begin
 #0 ap_sync_reg_channel_write_internal_args_c_channel = 1'b0;
 #0 ap_sync_reg_channel_write_internal_args_frequency_channel = 1'b0;
 #0 ap_sync_reg_channel_write_internal_args_Delta_channel = 1'b0;
+#0 ap_sync_reg_channel_write_args_invert_channel_load_loc_channel = 1'b0;
+#0 ap_sync_reg_entry_proc18_U0_ap_ready = 1'b0;
+#0 ap_sync_reg_Block_entry_split_proc_U0_ap_ready = 1'b0;
 end
 
 top_control_s_axi #(
@@ -214,11 +311,29 @@ control_s_axi_U(
     .args_num_snapshots(args_num_snapshots),
     .args_vec_iters(args_vec_iters),
     .args_val_iters(args_val_iters),
+    .args_axis_packet_size(args_axis_packet_size),
+    .args_invert_channel(args_invert_channel),
     .ap_start(ap_start),
     .interrupt(interrupt),
     .ap_ready(ap_ready),
     .ap_done(ap_done),
     .ap_idle(ap_idle)
+);
+
+top_entry_proc18 entry_proc18_U0(
+    .ap_clk(ap_clk),
+    .ap_rst(ap_rst_int),
+    .ap_start(entry_proc18_U0_ap_start),
+    .ap_done(entry_proc18_U0_ap_done),
+    .ap_continue(entry_proc18_U0_ap_continue),
+    .ap_idle(entry_proc18_U0_ap_idle),
+    .ap_ready(entry_proc18_U0_ap_ready),
+    .args_axis_packet_size(args_axis_packet_size),
+    .args_axis_packet_size_c_din(entry_proc18_U0_args_axis_packet_size_c_din),
+    .args_axis_packet_size_c_num_data_valid(args_axis_packet_size_c_num_data_valid),
+    .args_axis_packet_size_c_fifo_cap(args_axis_packet_size_c_fifo_cap),
+    .args_axis_packet_size_c_full_n(args_axis_packet_size_c_full_n),
+    .args_axis_packet_size_c_write(entry_proc18_U0_args_axis_packet_size_c_write)
 );
 
 top_Block_entry_split_proc Block_entry_split_proc_U0(
@@ -235,12 +350,54 @@ top_Block_entry_split_proc Block_entry_split_proc_U0(
     .args_num_snapshots(args_num_snapshots),
     .args_vec_iters(args_vec_iters),
     .args_val_iters(args_val_iters),
+    .args_invert_channel(args_invert_channel),
     .ap_return_0(Block_entry_split_proc_U0_ap_return_0),
     .ap_return_1(Block_entry_split_proc_U0_ap_return_1),
     .ap_return_2(Block_entry_split_proc_U0_ap_return_2),
     .ap_return_3(Block_entry_split_proc_U0_ap_return_3),
     .ap_return_4(Block_entry_split_proc_U0_ap_return_4),
-    .ap_return_5(Block_entry_split_proc_U0_ap_return_5)
+    .ap_return_5(Block_entry_split_proc_U0_ap_return_5),
+    .ap_return_6(Block_entry_split_proc_U0_ap_return_6)
+);
+
+top_receive_input receive_input_U0(
+    .ap_clk(ap_clk),
+    .ap_rst(ap_rst_int),
+    .ap_start(receive_input_U0_ap_start),
+    .ap_done(receive_input_U0_ap_done),
+    .ap_continue(receive_input_U0_ap_continue),
+    .ap_idle(receive_input_U0_ap_idle),
+    .ap_ready(receive_input_U0_ap_ready),
+    .p_read(args_invert_channel_load_loc_channel_dout),
+    .in1_real_TDATA(in1_real_TDATA),
+    .in1_real_TVALID(in1_real_TVALID),
+    .in1_real_TREADY(receive_input_U0_in1_real_TREADY),
+    .in1_imag_TDATA(in1_imag_TDATA),
+    .in1_imag_TVALID(in1_imag_TVALID),
+    .in1_imag_TREADY(receive_input_U0_in1_imag_TREADY),
+    .in2_real_TDATA(in2_real_TDATA),
+    .in2_real_TVALID(in2_real_TVALID),
+    .in2_real_TREADY(receive_input_U0_in2_real_TREADY),
+    .in2_imag_TDATA(in2_imag_TDATA),
+    .in2_imag_TVALID(in2_imag_TVALID),
+    .in2_imag_TREADY(receive_input_U0_in2_imag_TREADY),
+    .in3_real_TDATA(in3_real_TDATA),
+    .in3_real_TVALID(in3_real_TVALID),
+    .in3_real_TREADY(receive_input_U0_in3_real_TREADY),
+    .in3_imag_TDATA(in3_imag_TDATA),
+    .in3_imag_TVALID(in3_imag_TVALID),
+    .in3_imag_TREADY(receive_input_U0_in3_imag_TREADY),
+    .in4_real_TDATA(in4_real_TDATA),
+    .in4_real_TVALID(in4_real_TVALID),
+    .in4_real_TREADY(receive_input_U0_in4_real_TREADY),
+    .in4_imag_TDATA(in4_imag_TDATA),
+    .in4_imag_TVALID(in4_imag_TVALID),
+    .in4_imag_TREADY(receive_input_U0_in4_imag_TREADY),
+    .vectorXStrm_din(receive_input_U0_vectorXStrm_din),
+    .vectorXStrm_num_data_valid(vectorXStrm_num_data_valid),
+    .vectorXStrm_fifo_cap(vectorXStrm_fifo_cap),
+    .vectorXStrm_full_n(vectorXStrm_full_n),
+    .vectorXStrm_write(receive_input_U0_vectorXStrm_write)
 );
 
 top_esprit_4_s esprit_4_U0(
@@ -273,26 +430,67 @@ top_esprit_4_s esprit_4_U0(
     .ap_continue(esprit_4_U0_ap_continue)
 );
 
-top_Block_entry_split_split_split_proc9 Block_entry_split_split_split_proc9_U0(
+top_package_output_4_s package_output_4_U0(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst_int),
-    .ap_start(Block_entry_split_split_split_proc9_U0_ap_start),
-    .ap_done(Block_entry_split_split_split_proc9_U0_ap_done),
-    .ap_continue(Block_entry_split_split_split_proc9_U0_ap_continue),
-    .ap_idle(Block_entry_split_split_split_proc9_U0_ap_idle),
-    .ap_ready(Block_entry_split_split_split_proc9_U0_ap_ready),
+    .ap_start(package_output_4_U0_ap_start),
+    .ap_done(package_output_4_U0_ap_done),
+    .ap_continue(package_output_4_U0_ap_continue),
+    .ap_idle(package_output_4_U0_ap_idle),
+    .ap_ready(package_output_4_U0_ap_ready),
+    .args_axis_packet_size_dout(args_axis_packet_size_c_dout),
+    .args_axis_packet_size_num_data_valid(args_axis_packet_size_c_num_data_valid),
+    .args_axis_packet_size_fifo_cap(args_axis_packet_size_c_fifo_cap),
+    .args_axis_packet_size_empty_n(args_axis_packet_size_c_empty_n),
+    .args_axis_packet_size_read(package_output_4_U0_args_axis_packet_size_read),
     .numberSources(numberSources_dout),
-    .NumberSourcesStrm_din(Block_entry_split_split_split_proc9_U0_NumberSourcesStrm_din),
-    .NumberSourcesStrm_full_n(NumberSourcesStrm_full_n),
-    .NumberSourcesStrm_write(Block_entry_split_split_split_proc9_U0_NumberSourcesStrm_write)
+    .vectorDoAsStrm_dout(vectorDoAsStrm_dout),
+    .vectorDoAsStrm_num_data_valid(vectorDoAsStrm_num_data_valid),
+    .vectorDoAsStrm_fifo_cap(vectorDoAsStrm_fifo_cap),
+    .vectorDoAsStrm_empty_n(vectorDoAsStrm_empty_n),
+    .vectorDoAsStrm_read(package_output_4_U0_vectorDoAsStrm_read),
+    .outStrm_TDATA(package_output_4_U0_outStrm_TDATA),
+    .outStrm_TVALID(package_output_4_U0_outStrm_TVALID),
+    .outStrm_TREADY(outStrm_TREADY),
+    .outStrm_TLAST(package_output_4_U0_outStrm_TLAST)
 );
 
-top_fifo_w32_d2_S_x0 internal_args_Delta_channel_U(
+top_fifo_w32_d5_S args_axis_packet_size_c_U(
+    .clk(ap_clk),
+    .reset(ap_rst_int),
+    .if_read_ce(1'b1),
+    .if_write_ce(1'b1),
+    .if_din(entry_proc18_U0_args_axis_packet_size_c_din),
+    .if_full_n(args_axis_packet_size_c_full_n),
+    .if_write(entry_proc18_U0_args_axis_packet_size_c_write),
+    .if_dout(args_axis_packet_size_c_dout),
+    .if_num_data_valid(args_axis_packet_size_c_num_data_valid),
+    .if_fifo_cap(args_axis_packet_size_c_fifo_cap),
+    .if_empty_n(args_axis_packet_size_c_empty_n),
+    .if_read(package_output_4_U0_args_axis_packet_size_read)
+);
+
+top_fifo_w8_d2_S args_invert_channel_load_loc_channel_U(
     .clk(ap_clk),
     .reset(ap_rst_int),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
     .if_din(Block_entry_split_proc_U0_ap_return_0),
+    .if_full_n(args_invert_channel_load_loc_channel_full_n),
+    .if_write(ap_channel_done_args_invert_channel_load_loc_channel),
+    .if_dout(args_invert_channel_load_loc_channel_dout),
+    .if_num_data_valid(args_invert_channel_load_loc_channel_num_data_valid),
+    .if_fifo_cap(args_invert_channel_load_loc_channel_fifo_cap),
+    .if_empty_n(args_invert_channel_load_loc_channel_empty_n),
+    .if_read(receive_input_U0_ap_ready)
+);
+
+top_fifo_w32_d3_S_x internal_args_Delta_channel_U(
+    .clk(ap_clk),
+    .reset(ap_rst_int),
+    .if_read_ce(1'b1),
+    .if_write_ce(1'b1),
+    .if_din(Block_entry_split_proc_U0_ap_return_1),
     .if_full_n(internal_args_Delta_channel_full_n),
     .if_write(ap_channel_done_internal_args_Delta_channel),
     .if_dout(internal_args_Delta_channel_dout),
@@ -302,12 +500,12 @@ top_fifo_w32_d2_S_x0 internal_args_Delta_channel_U(
     .if_read(esprit_4_U0_ap_ready)
 );
 
-top_fifo_w32_d2_S_x0 internal_args_frequency_channel_U(
+top_fifo_w32_d3_S_x internal_args_frequency_channel_U(
     .clk(ap_clk),
     .reset(ap_rst_int),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(Block_entry_split_proc_U0_ap_return_1),
+    .if_din(Block_entry_split_proc_U0_ap_return_2),
     .if_full_n(internal_args_frequency_channel_full_n),
     .if_write(ap_channel_done_internal_args_frequency_channel),
     .if_dout(internal_args_frequency_channel_dout),
@@ -317,12 +515,12 @@ top_fifo_w32_d2_S_x0 internal_args_frequency_channel_U(
     .if_read(esprit_4_U0_ap_ready)
 );
 
-top_fifo_w32_d2_S_x0 internal_args_c_channel_U(
+top_fifo_w32_d3_S_x internal_args_c_channel_U(
     .clk(ap_clk),
     .reset(ap_rst_int),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(Block_entry_split_proc_U0_ap_return_2),
+    .if_din(Block_entry_split_proc_U0_ap_return_3),
     .if_full_n(internal_args_c_channel_full_n),
     .if_write(ap_channel_done_internal_args_c_channel),
     .if_dout(internal_args_c_channel_dout),
@@ -332,12 +530,12 @@ top_fifo_w32_d2_S_x0 internal_args_c_channel_U(
     .if_read(esprit_4_U0_ap_ready)
 );
 
-top_fifo_w32_d2_S_x0 internal_args_num_snapshots_channel_U(
+top_fifo_w32_d3_S_x internal_args_num_snapshots_channel_U(
     .clk(ap_clk),
     .reset(ap_rst_int),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(Block_entry_split_proc_U0_ap_return_3),
+    .if_din(Block_entry_split_proc_U0_ap_return_4),
     .if_full_n(internal_args_num_snapshots_channel_full_n),
     .if_write(ap_channel_done_internal_args_num_snapshots_channel),
     .if_dout(internal_args_num_snapshots_channel_dout),
@@ -347,12 +545,12 @@ top_fifo_w32_d2_S_x0 internal_args_num_snapshots_channel_U(
     .if_read(esprit_4_U0_ap_ready)
 );
 
-top_fifo_w32_d2_S_x0 internal_args_vec_iters_channel_U(
+top_fifo_w32_d3_S_x internal_args_vec_iters_channel_U(
     .clk(ap_clk),
     .reset(ap_rst_int),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(Block_entry_split_proc_U0_ap_return_4),
+    .if_din(Block_entry_split_proc_U0_ap_return_5),
     .if_full_n(internal_args_vec_iters_channel_full_n),
     .if_write(ap_channel_done_internal_args_vec_iters_channel),
     .if_dout(internal_args_vec_iters_channel_dout),
@@ -362,12 +560,12 @@ top_fifo_w32_d2_S_x0 internal_args_vec_iters_channel_U(
     .if_read(esprit_4_U0_ap_ready)
 );
 
-top_fifo_w32_d2_S_x0 internal_args_val_iters_channel_U(
+top_fifo_w32_d3_S_x internal_args_val_iters_channel_U(
     .clk(ap_clk),
     .reset(ap_rst_int),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(Block_entry_split_proc_U0_ap_return_5),
+    .if_din(Block_entry_split_proc_U0_ap_return_6),
     .if_full_n(internal_args_val_iters_channel_full_n),
     .if_write(ap_channel_done_internal_args_val_iters_channel),
     .if_dout(internal_args_val_iters_channel_dout),
@@ -375,6 +573,36 @@ top_fifo_w32_d2_S_x0 internal_args_val_iters_channel_U(
     .if_fifo_cap(internal_args_val_iters_channel_fifo_cap),
     .if_empty_n(internal_args_val_iters_channel_empty_n),
     .if_read(esprit_4_U0_ap_ready)
+);
+
+top_fifo_w64_d4_S_x vectorXStrm_U(
+    .clk(ap_clk),
+    .reset(ap_rst_int),
+    .if_read_ce(1'b1),
+    .if_write_ce(1'b1),
+    .if_din(receive_input_U0_vectorXStrm_din),
+    .if_full_n(vectorXStrm_full_n),
+    .if_write(receive_input_U0_vectorXStrm_write),
+    .if_dout(vectorXStrm_dout),
+    .if_num_data_valid(vectorXStrm_num_data_valid),
+    .if_fifo_cap(vectorXStrm_fifo_cap),
+    .if_empty_n(vectorXStrm_empty_n),
+    .if_read(esprit_4_U0_vectorXStrm_read)
+);
+
+top_fifo_w32_d3_S_x vectorDoAsStrm_U(
+    .clk(ap_clk),
+    .reset(ap_rst_int),
+    .if_read_ce(1'b1),
+    .if_write_ce(1'b1),
+    .if_din(esprit_4_U0_vectorDoAsStrm_din),
+    .if_full_n(vectorDoAsStrm_full_n),
+    .if_write(esprit_4_U0_vectorDoAsStrm_write),
+    .if_dout(vectorDoAsStrm_dout),
+    .if_num_data_valid(vectorDoAsStrm_num_data_valid),
+    .if_fifo_cap(vectorDoAsStrm_fifo_cap),
+    .if_empty_n(vectorDoAsStrm_empty_n),
+    .if_read(package_output_4_U0_vectorDoAsStrm_read)
 );
 
 top_fifo_w32_d2_S_x0 numberSources_U(
@@ -389,8 +617,32 @@ top_fifo_w32_d2_S_x0 numberSources_U(
     .if_num_data_valid(numberSources_num_data_valid),
     .if_fifo_cap(numberSources_fifo_cap),
     .if_empty_n(numberSources_empty_n),
-    .if_read(Block_entry_split_split_split_proc9_U0_ap_ready)
+    .if_read(package_output_4_U0_ap_ready)
 );
+
+always @ (posedge ap_clk) begin
+    if (ap_rst_n_inv == 1'b1) begin
+        ap_sync_reg_Block_entry_split_proc_U0_ap_ready <= 1'b0;
+    end else begin
+        if (((ap_sync_ready & ap_start) == 1'b1)) begin
+            ap_sync_reg_Block_entry_split_proc_U0_ap_ready <= 1'b0;
+        end else begin
+            ap_sync_reg_Block_entry_split_proc_U0_ap_ready <= ap_sync_Block_entry_split_proc_U0_ap_ready;
+        end
+    end
+end
+
+always @ (posedge ap_clk) begin
+    if (ap_rst_n_inv == 1'b1) begin
+        ap_sync_reg_channel_write_args_invert_channel_load_loc_channel <= 1'b0;
+    end else begin
+        if (((Block_entry_split_proc_U0_ap_done & Block_entry_split_proc_U0_ap_continue) == 1'b1)) begin
+            ap_sync_reg_channel_write_args_invert_channel_load_loc_channel <= 1'b0;
+        end else begin
+            ap_sync_reg_channel_write_args_invert_channel_load_loc_channel <= ap_sync_channel_write_args_invert_channel_load_loc_channel;
+        end
+    end
+end
 
 always @ (posedge ap_clk) begin
     if (ap_rst_n_inv == 1'b1) begin
@@ -464,17 +716,23 @@ always @ (posedge ap_clk) begin
     end
 end
 
-assign Block_entry_split_proc_U0_ap_continue = (ap_sync_channel_write_internal_args_vec_iters_channel & ap_sync_channel_write_internal_args_val_iters_channel & ap_sync_channel_write_internal_args_num_snapshots_channel & ap_sync_channel_write_internal_args_frequency_channel & ap_sync_channel_write_internal_args_c_channel & ap_sync_channel_write_internal_args_Delta_channel);
+always @ (posedge ap_clk) begin
+    if (ap_rst_n_inv == 1'b1) begin
+        ap_sync_reg_entry_proc18_U0_ap_ready <= 1'b0;
+    end else begin
+        if (((ap_sync_ready & ap_start) == 1'b1)) begin
+            ap_sync_reg_entry_proc18_U0_ap_ready <= 1'b0;
+        end else begin
+            ap_sync_reg_entry_proc18_U0_ap_ready <= ap_sync_entry_proc18_U0_ap_ready;
+        end
+    end
+end
 
-assign Block_entry_split_proc_U0_ap_start = ap_start;
+assign Block_entry_split_proc_U0_ap_continue = (ap_sync_channel_write_internal_args_vec_iters_channel & ap_sync_channel_write_internal_args_val_iters_channel & ap_sync_channel_write_internal_args_num_snapshots_channel & ap_sync_channel_write_internal_args_frequency_channel & ap_sync_channel_write_internal_args_c_channel & ap_sync_channel_write_internal_args_Delta_channel & ap_sync_channel_write_args_invert_channel_load_loc_channel);
 
-assign Block_entry_split_split_split_proc9_U0_ap_continue = 1'b1;
+assign Block_entry_split_proc_U0_ap_start = ((ap_sync_reg_Block_entry_split_proc_U0_ap_ready ^ 1'b1) & ap_start);
 
-assign Block_entry_split_split_split_proc9_U0_ap_start = numberSources_empty_n;
-
-assign NumberSourcesStrm_din = Block_entry_split_split_split_proc9_U0_NumberSourcesStrm_din;
-
-assign NumberSourcesStrm_write = Block_entry_split_split_split_proc9_U0_NumberSourcesStrm_write;
+assign ap_channel_done_args_invert_channel_load_loc_channel = ((ap_sync_reg_channel_write_args_invert_channel_load_loc_channel ^ 1'b1) & Block_entry_split_proc_U0_ap_done);
 
 assign ap_channel_done_internal_args_Delta_channel = ((ap_sync_reg_channel_write_internal_args_Delta_channel ^ 1'b1) & Block_entry_split_proc_U0_ap_done);
 
@@ -488,17 +746,21 @@ assign ap_channel_done_internal_args_val_iters_channel = ((ap_sync_reg_channel_w
 
 assign ap_channel_done_internal_args_vec_iters_channel = ((ap_sync_reg_channel_write_internal_args_vec_iters_channel ^ 1'b1) & Block_entry_split_proc_U0_ap_done);
 
-assign ap_done = Block_entry_split_split_split_proc9_U0_ap_done;
+assign ap_done = package_output_4_U0_ap_done;
 
-assign ap_idle = ((numberSources_empty_n ^ 1'b1) & (internal_args_val_iters_channel_empty_n ^ 1'b1) & (internal_args_vec_iters_channel_empty_n ^ 1'b1) & (internal_args_num_snapshots_channel_empty_n ^ 1'b1) & (internal_args_c_channel_empty_n ^ 1'b1) & (internal_args_frequency_channel_empty_n ^ 1'b1) & (internal_args_Delta_channel_empty_n ^ 1'b1) & esprit_4_U0_ap_idle & Block_entry_split_split_split_proc9_U0_ap_idle & Block_entry_split_proc_U0_ap_idle);
+assign ap_idle = (receive_input_U0_ap_idle & package_output_4_U0_ap_idle & (numberSources_empty_n ^ 1'b1) & (internal_args_val_iters_channel_empty_n ^ 1'b1) & (internal_args_vec_iters_channel_empty_n ^ 1'b1) & (internal_args_num_snapshots_channel_empty_n ^ 1'b1) & (internal_args_c_channel_empty_n ^ 1'b1) & (internal_args_frequency_channel_empty_n ^ 1'b1) & (internal_args_Delta_channel_empty_n ^ 1'b1) & (args_invert_channel_load_loc_channel_empty_n ^ 1'b1) & esprit_4_U0_ap_idle & entry_proc18_U0_ap_idle & Block_entry_split_proc_U0_ap_idle);
 
-assign ap_ready = Block_entry_split_proc_U0_ap_ready;
+assign ap_ready = ap_sync_ready;
 
 always @ (*) begin
     ap_rst_int = (~ap_rst_n | ap_rst_sw);
 end
 
 assign ap_rst_n_inv = ap_rst_int;
+
+assign ap_sync_Block_entry_split_proc_U0_ap_ready = (ap_sync_reg_Block_entry_split_proc_U0_ap_ready | Block_entry_split_proc_U0_ap_ready);
+
+assign ap_sync_channel_write_args_invert_channel_load_loc_channel = ((args_invert_channel_load_loc_channel_full_n & ap_channel_done_args_invert_channel_load_loc_channel) | ap_sync_reg_channel_write_args_invert_channel_load_loc_channel);
 
 assign ap_sync_channel_write_internal_args_Delta_channel = ((internal_args_Delta_channel_full_n & ap_channel_done_internal_args_Delta_channel) | ap_sync_reg_channel_write_internal_args_Delta_channel);
 
@@ -512,14 +774,46 @@ assign ap_sync_channel_write_internal_args_val_iters_channel = ((internal_args_v
 
 assign ap_sync_channel_write_internal_args_vec_iters_channel = ((internal_args_vec_iters_channel_full_n & ap_channel_done_internal_args_vec_iters_channel) | ap_sync_reg_channel_write_internal_args_vec_iters_channel);
 
+assign ap_sync_entry_proc18_U0_ap_ready = (entry_proc18_U0_ap_ready | ap_sync_reg_entry_proc18_U0_ap_ready);
+
+assign ap_sync_ready = (ap_sync_entry_proc18_U0_ap_ready & ap_sync_Block_entry_split_proc_U0_ap_ready);
+
+assign entry_proc18_U0_ap_continue = 1'b1;
+
+assign entry_proc18_U0_ap_start = ((ap_sync_reg_entry_proc18_U0_ap_ready ^ 1'b1) & ap_start);
+
 assign esprit_4_U0_ap_continue = numberSources_full_n;
 
 assign esprit_4_U0_ap_start = (internal_args_vec_iters_channel_empty_n & internal_args_val_iters_channel_empty_n & internal_args_num_snapshots_channel_empty_n & internal_args_frequency_channel_empty_n & internal_args_c_channel_empty_n & internal_args_Delta_channel_empty_n);
 
-assign vectorDoAsStrm_din = esprit_4_U0_vectorDoAsStrm_din;
+assign in1_imag_TREADY = receive_input_U0_in1_imag_TREADY;
 
-assign vectorDoAsStrm_write = esprit_4_U0_vectorDoAsStrm_write;
+assign in1_real_TREADY = receive_input_U0_in1_real_TREADY;
 
-assign vectorXStrm_read = esprit_4_U0_vectorXStrm_read;
+assign in2_imag_TREADY = receive_input_U0_in2_imag_TREADY;
+
+assign in2_real_TREADY = receive_input_U0_in2_real_TREADY;
+
+assign in3_imag_TREADY = receive_input_U0_in3_imag_TREADY;
+
+assign in3_real_TREADY = receive_input_U0_in3_real_TREADY;
+
+assign in4_imag_TREADY = receive_input_U0_in4_imag_TREADY;
+
+assign in4_real_TREADY = receive_input_U0_in4_real_TREADY;
+
+assign outStrm_TDATA = package_output_4_U0_outStrm_TDATA;
+
+assign outStrm_TLAST = package_output_4_U0_outStrm_TLAST;
+
+assign outStrm_TVALID = package_output_4_U0_outStrm_TVALID;
+
+assign package_output_4_U0_ap_continue = 1'b1;
+
+assign package_output_4_U0_ap_start = numberSources_empty_n;
+
+assign receive_input_U0_ap_continue = 1'b1;
+
+assign receive_input_U0_ap_start = args_invert_channel_load_loc_channel_empty_n;
 
 endmodule //top

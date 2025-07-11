@@ -188,7 +188,7 @@ attribute shreg_extract : string;
     signal bit_sel_fu_489_p3 : STD_LOGIC_VECTOR (0 downto 0);
     signal xor_ln261_fu_497_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal trunc_ln261_fu_503_p1 : STD_LOGIC_VECTOR (30 downto 0);
-    signal xor_ln3_fu_507_p3 : STD_LOGIC_VECTOR (31 downto 0);
+    signal xor_ln1_fu_507_p3 : STD_LOGIC_VECTOR (31 downto 0);
     signal A_1_cast_i6_fu_531_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal A_0_cast_i5_fu_527_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal tmp_fu_521_p3 : STD_LOGIC_VECTOR (63 downto 0);
@@ -392,7 +392,7 @@ begin
         ce1 => row_sum_re_ce1_local,
         q1 => row_sum_re_q1);
 
-    fsub_32ns_32ns_32_2_full_dsp_1_U735 : component top_fsub_32ns_32ns_32_2_full_dsp_1
+    fsub_32ns_32ns_32_2_full_dsp_1_U759 : component top_fsub_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -407,7 +407,7 @@ begin
         ce => ap_const_logic_1,
         dout => grp_fu_292_p2);
 
-    fadd_32ns_32ns_32_2_full_dsp_1_U736 : component top_fadd_32ns_32ns_32_2_full_dsp_1
+    fadd_32ns_32ns_32_2_full_dsp_1_U760 : component top_fadd_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -422,7 +422,7 @@ begin
         ce => ap_const_logic_1,
         dout => grp_fu_296_p2);
 
-    fadd_32ns_32ns_32_2_full_dsp_1_U737 : component top_fadd_32ns_32ns_32_2_full_dsp_1
+    fadd_32ns_32ns_32_2_full_dsp_1_U761 : component top_fadd_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -437,7 +437,7 @@ begin
         ce => ap_const_logic_1,
         dout => grp_fu_300_p2);
 
-    fadd_32ns_32ns_32_2_full_dsp_1_U738 : component top_fadd_32ns_32ns_32_2_full_dsp_1
+    fadd_32ns_32ns_32_2_full_dsp_1_U762 : component top_fadd_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -452,7 +452,7 @@ begin
         ce => ap_const_logic_1,
         dout => grp_fu_305_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U739 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_2_max_dsp_1_U763 : component top_fmul_32ns_32ns_32_2_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -467,7 +467,7 @@ begin
         ce => ap_const_logic_1,
         dout => grp_fu_310_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U740 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_2_max_dsp_1_U764 : component top_fmul_32ns_32ns_32_2_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -482,7 +482,7 @@ begin
         ce => ap_const_logic_1,
         dout => grp_fu_316_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U741 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_2_max_dsp_1_U765 : component top_fmul_32ns_32ns_32_2_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -497,7 +497,7 @@ begin
         ce => ap_const_logic_1,
         dout => grp_fu_322_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U742 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_2_max_dsp_1_U766 : component top_fmul_32ns_32ns_32_2_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -1200,16 +1200,16 @@ begin
     tmp_78_fu_560_p4 <= select_column_multiplier_fu_543_p3(63 downto 32);
     tmp_79_fu_622_p4 <= subst_sum_fu_606_p3(63 downto 32);
     tmp_fu_521_p3 <= (A_1_cast_i & A_0_cast_i);
-    tmp_im_fu_515_p1 <= xor_ln3_fu_507_p3;
+    tmp_im_fu_515_p1 <= xor_ln1_fu_507_p3;
     tmp_re_fu_479_p1 <= xor_ln_fu_471_p3;
     tmp_s_fu_535_p3 <= (A_1_cast_i6_fu_531_p1 & A_0_cast_i5_fu_527_p1);
     trunc_ln260_fu_467_p1 <= bitcast_ln260_fu_449_p1(31 - 1 downto 0);
     trunc_ln261_fu_503_p1 <= bitcast_ln261_fu_485_p1(31 - 1 downto 0);
     trunc_ln318_fu_550_p1 <= select_column_multiplier_fu_543_p3(32 - 1 downto 0);
     trunc_ln330_fu_613_p1 <= subst_sum_fu_606_p3(32 - 1 downto 0);
+    xor_ln1_fu_507_p3 <= (xor_ln261_fu_497_p2 & trunc_ln261_fu_503_p1);
     xor_ln260_fu_461_p2 <= (bit_sel1_fu_453_p3 xor ap_const_lv1_1);
     xor_ln261_fu_497_p2 <= (bit_sel_fu_489_p3 xor ap_const_lv1_1);
-    xor_ln3_fu_507_p3 <= (xor_ln261_fu_497_p2 & trunc_ln261_fu_503_p1);
     xor_ln_fu_471_p3 <= (xor_ln260_fu_461_p2 & trunc_ln260_fu_467_p1);
     zext_ln295_cast_fu_358_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(zext_ln295),4));
     zext_ln299_cast_fu_354_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(zext_ln299),4));

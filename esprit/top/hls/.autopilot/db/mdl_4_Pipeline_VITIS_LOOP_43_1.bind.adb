@@ -282,7 +282,7 @@
 					<Obj>
 						<type>0</type>
 						<id>8</id>
-						<name>i_7</name>
+						<name>i_10</name>
 						<fileName>./mdl.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>43</lineNumber>
@@ -3208,7 +3208,7 @@
 		<count>4</count>
 		<item_version>0</item_version>
 		<item>
-			<first>i_7_load_fu_81</first>
+			<first>i_10_load_fu_81</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -3283,7 +3283,7 @@
 		<count>2</count>
 		<item_version>0</item_version>
 		<item>
-			<first>i_7_reg_168</first>
+			<first>i_10_reg_168</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>

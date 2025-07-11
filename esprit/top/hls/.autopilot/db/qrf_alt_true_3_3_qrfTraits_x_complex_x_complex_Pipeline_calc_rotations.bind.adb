@@ -12830,7 +12830,7 @@
 					<Obj>
 						<type>0</type>
 						<id>209</id>
-						<name>xor_ln1</name>
+						<name>xor_ln8</name>
 						<fileName>C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>260</lineNumber>
@@ -31106,14 +31106,6 @@
 			</second>
 		</item>
 		<item>
-			<first>xor_ln1_fu_1467</first>
-			<second>
-				<count>1</count>
-				<item_version>0</item_version>
-				<item>209</item>
-			</second>
-		</item>
-		<item>
 			<first>xor_ln221_fu_1142</first>
 			<second>
 				<count>1</count>
@@ -31167,6 +31159,14 @@
 				<count>1</count>
 				<item_version>0</item_version>
 				<item>195</item>
+			</second>
+		</item>
+		<item>
+			<first>xor_ln8_fu_1467</first>
+			<second>
+				<count>1</count>
+				<item_version>0</item_version>
+				<item>209</item>
 			</second>
 		</item>
 		<item>

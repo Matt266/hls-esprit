@@ -35,6 +35,8 @@ module top_retrieve_doas_3_s (
         matrixPhiStrm_empty_n,
         matrixPhiStrm_read,
         vectorDoAsStrm_din,
+        vectorDoAsStrm_num_data_valid,
+        vectorDoAsStrm_fifo_cap,
         vectorDoAsStrm_full_n,
         vectorDoAsStrm_write
 );
@@ -85,6 +87,8 @@ input  [4:0] matrixPhiStrm_fifo_cap;
 input   matrixPhiStrm_empty_n;
 output   matrixPhiStrm_read;
 output  [31:0] vectorDoAsStrm_din;
+input  [2:0] vectorDoAsStrm_num_data_valid;
+input  [2:0] vectorDoAsStrm_fifo_cap;
 input   vectorDoAsStrm_full_n;
 output   vectorDoAsStrm_write;
 
@@ -383,6 +387,8 @@ top_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3 grp_retrieve_doas_3_Pipeline_VITIS_
     .ap_idle(grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_ap_idle),
     .ap_ready(grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_ap_ready),
     .vectorDoAsStrm_din(grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_vectorDoAsStrm_din),
+    .vectorDoAsStrm_num_data_valid(3'd0),
+    .vectorDoAsStrm_fifo_cap(3'd0),
     .vectorDoAsStrm_full_n(vectorDoAsStrm_full_n),
     .vectorDoAsStrm_write(grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_vectorDoAsStrm_write),
     .DoAs_address0(grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_DoAs_address0),
@@ -396,7 +402,7 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U1074(
+fmul_32ns_32ns_32_2_max_dsp_1_U1098(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_236_p0),
@@ -411,7 +417,7 @@ top_fmul_32ns_32ns_32_2_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U1075(
+fmul_32ns_32ns_32_2_max_dsp_1_U1099(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_generic_asin_float_s_fu_222_ap_return),
@@ -426,7 +432,7 @@ top_fdiv_32ns_32ns_32_5_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fdiv_32ns_32ns_32_5_no_dsp_1_U1076(
+fdiv_32ns_32ns_32_5_no_dsp_1_U1100(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_253_p0),
@@ -441,7 +447,7 @@ top_fdiv_32ns_32ns_32_5_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fdiv_32ns_32ns_32_5_no_dsp_1_U1077(
+fdiv_32ns_32ns_32_5_no_dsp_1_U1101(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(angle_1_reg_355),
@@ -966,7 +972,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((1'b1 == ap_CS_fsm_state15) | (1'b1 == ap_CS_fsm_state1) | (1'b1 == ap_CS_fsm_state17) | (1'b1 == ap_CS_fsm_state16) | (1'b1 == ap_CS_fsm_state14) | (1'b1 == ap_CS_fsm_state13) | ((grp_atan2_cordic_float_s_fu_193_ap_done == 1'b0) & (1'b1 == ap_CS_fsm_state7)) | ((grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185_ap_done == 1'b0) & (1'b1 == ap_CS_fsm_state3)) | ((1'b1 == ap_block_state6_on_subcall_done) & (1'b1 == ap_CS_fsm_state6)))) begin
+    if (((1'b1 == ap_CS_fsm_state15) | (1'b1 == ap_CS_fsm_state17) | (1'b1 == ap_CS_fsm_state1) | (1'b1 == ap_CS_fsm_state16) | (1'b1 == ap_CS_fsm_state14) | (1'b1 == ap_CS_fsm_state13) | ((grp_atan2_cordic_float_s_fu_193_ap_done == 1'b0) & (1'b1 == ap_CS_fsm_state7)) | ((grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185_ap_done == 1'b0) & (1'b1 == ap_CS_fsm_state3)) | ((1'b1 == ap_block_state6_on_subcall_done) & (1'b1 == ap_CS_fsm_state6)))) begin
         grp_fu_253_ce = 1'b0;
     end else begin
         grp_fu_253_ce = 1'b1;

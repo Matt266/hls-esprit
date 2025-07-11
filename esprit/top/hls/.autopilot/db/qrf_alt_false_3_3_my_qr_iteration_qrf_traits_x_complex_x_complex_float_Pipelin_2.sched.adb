@@ -2851,7 +2851,7 @@
 				<Obj>
 					<type>3</type>
 					<id>56</id>
-					<name>xlx_merge_loop.col_assign_loop.1_end.exitStub</name>
+					<name>xlx_merge_loop.col_assign_loop.3_end.exitStub</name>
 					<fileName></fileName>
 					<fileDirectory></fileDirectory>
 					<lineNumber>0</lineNumber>

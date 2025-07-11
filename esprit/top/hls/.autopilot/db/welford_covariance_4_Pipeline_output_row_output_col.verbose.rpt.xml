@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'welford_covariance_4_Pipeline_output_row_output_col'" level="0">
-<item name = "Date">Thu Jul 10 10:29:42 2025
+<item name = "Date">Fri Jul 11 15:55:08 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -62,16 +62,16 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="sparsemux_9_2_32_1_1_U186">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
-<column name="sparsemux_9_2_32_1_1_U187">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
-<column name="sparsemux_9_2_32_1_1_U188">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
-<column name="sparsemux_9_2_32_1_1_U189">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
-<column name="sparsemux_9_2_32_1_1_U190">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
-<column name="sparsemux_9_2_32_1_1_U191">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
-<column name="sparsemux_9_2_32_1_1_U192">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
-<column name="sparsemux_9_2_32_1_1_U193">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
-<column name="sparsemux_9_2_32_1_1_U194">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
-<column name="sparsemux_9_2_32_1_1_U195">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U211">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U212">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U213">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U214">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U215">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U216">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U217">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U218">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U219">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U220">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">

@@ -63,10 +63,10 @@ wire    ap_CS_fsm_pp0_stage0;
 wire    ap_enable_reg_pp0_iter0;
 reg    ap_enable_reg_pp0_iter1;
 reg    ap_idle_pp0;
-reg   [0:0] icmp_ln212_reg_201;
+reg   [0:0] icmp_ln212_reg_211;
 reg    ap_block_state2_pp0_stage0_iter1;
 reg    ap_block_pp0_stage0_subdone;
-wire   [0:0] icmp_ln204_fu_104_p2;
+wire   [0:0] icmp_ln204_fu_114_p2;
 reg    ap_condition_exit_pp0_iter0_stage0;
 wire    ap_loop_exit_ready;
 reg    ap_ready_int;
@@ -75,26 +75,26 @@ wire    ap_block_pp0_stage0;
 reg    matrixUinStrm_i_blk_n;
 reg    matrixCovarianceEigvecsStrm_blk_n;
 reg    vectorCovarianceEigvalsStrm_blk_n;
-wire   [0:0] icmp_ln212_fu_150_p2;
+wire   [0:0] icmp_ln212_fu_160_p2;
 reg    ap_block_pp0_stage0_11001;
-reg   [2:0] c_fu_46;
-wire   [2:0] c_7_fu_156_p2;
+reg   [2:0] c_fu_56;
+wire   [2:0] c_7_fu_166_p2;
 wire    ap_loop_init;
 reg   [2:0] ap_sig_allocacmp_c_load;
-reg   [2:0] r_6_fu_50;
-wire   [2:0] select_ln204_1_fu_142_p3;
+reg   [2:0] r_6_fu_60;
+wire   [2:0] select_ln204_1_fu_152_p3;
 reg   [2:0] ap_sig_allocacmp_r_6_load;
-reg   [4:0] indvar_flatten20_fu_54;
-wire   [4:0] add_ln204_fu_110_p2;
+reg   [4:0] indvar_flatten20_fu_64;
+wire   [4:0] add_ln204_fu_120_p2;
 reg   [4:0] ap_sig_allocacmp_indvar_flatten20_load;
 reg    matrixTinStrm_i_read_local;
 reg    matrixUinStrm_i_read_local;
 reg    ap_block_pp0_stage0_01001;
 reg    matrixCovarianceEigvecsStrm_write_local;
 reg    vectorCovarianceEigvalsStrm_write_local;
-wire   [0:0] icmp_ln205_fu_128_p2;
-wire   [2:0] r_fu_122_p2;
-wire   [2:0] select_ln204_fu_134_p3;
+wire   [0:0] icmp_ln205_fu_138_p2;
+wire   [2:0] r_fu_132_p2;
+wire   [2:0] select_ln204_fu_144_p3;
 reg    ap_done_reg;
 wire    ap_continue_int;
 reg    ap_done_int;
@@ -109,9 +109,9 @@ wire    ap_ce_reg;
 initial begin
 #0 ap_CS_fsm = 1'd1;
 #0 ap_enable_reg_pp0_iter1 = 1'b0;
-#0 c_fu_46 = 3'd0;
-#0 r_6_fu_50 = 3'd0;
-#0 indvar_flatten20_fu_54 = 5'd0;
+#0 c_fu_56 = 3'd0;
+#0 r_6_fu_60 = 3'd0;
+#0 indvar_flatten20_fu_64 = 5'd0;
 #0 ap_done_reg = 1'b0;
 end
 
@@ -164,42 +164,42 @@ end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        if (((icmp_ln204_fu_104_p2 == 1'd0) & (ap_enable_reg_pp0_iter0 == 1'b1))) begin
-            c_fu_46 <= c_7_fu_156_p2;
+        if (((icmp_ln204_fu_114_p2 == 1'd0) & (ap_enable_reg_pp0_iter0 == 1'b1))) begin
+            c_fu_56 <= c_7_fu_166_p2;
         end else if ((ap_loop_init == 1'b1)) begin
-            c_fu_46 <= 3'd0;
+            c_fu_56 <= 3'd0;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        if (((icmp_ln204_fu_104_p2 == 1'd0) & (ap_enable_reg_pp0_iter0 == 1'b1))) begin
-            indvar_flatten20_fu_54 <= add_ln204_fu_110_p2;
+        if (((icmp_ln204_fu_114_p2 == 1'd0) & (ap_enable_reg_pp0_iter0 == 1'b1))) begin
+            indvar_flatten20_fu_64 <= add_ln204_fu_120_p2;
         end else if ((ap_loop_init == 1'b1)) begin
-            indvar_flatten20_fu_54 <= 5'd0;
+            indvar_flatten20_fu_64 <= 5'd0;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        if (((icmp_ln204_fu_104_p2 == 1'd0) & (ap_enable_reg_pp0_iter0 == 1'b1))) begin
-            r_6_fu_50 <= select_ln204_1_fu_142_p3;
+        if (((icmp_ln204_fu_114_p2 == 1'd0) & (ap_enable_reg_pp0_iter0 == 1'b1))) begin
+            r_6_fu_60 <= select_ln204_1_fu_152_p3;
         end else if ((ap_loop_init == 1'b1)) begin
-            r_6_fu_50 <= 3'd0;
+            r_6_fu_60 <= 3'd0;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        icmp_ln212_reg_201 <= icmp_ln212_fu_150_p2;
+        icmp_ln212_reg_211 <= icmp_ln212_fu_160_p2;
     end
 end
 
 always @ (*) begin
-    if (((icmp_ln204_fu_104_p2 == 1'd1) & (1'b0 == ap_block_pp0_stage0_subdone) & (ap_enable_reg_pp0_iter0 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+    if (((icmp_ln204_fu_114_p2 == 1'd1) & (1'b0 == ap_block_pp0_stage0_subdone) & (ap_enable_reg_pp0_iter0 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         ap_condition_exit_pp0_iter0_stage0 = 1'b1;
     end else begin
         ap_condition_exit_pp0_iter0_stage0 = 1'b0;
@@ -242,7 +242,7 @@ always @ (*) begin
     if (((ap_loop_init == 1'b1) & (1'b0 == ap_block_pp0_stage0) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         ap_sig_allocacmp_c_load = 3'd0;
     end else begin
-        ap_sig_allocacmp_c_load = c_fu_46;
+        ap_sig_allocacmp_c_load = c_fu_56;
     end
 end
 
@@ -250,7 +250,7 @@ always @ (*) begin
     if (((ap_loop_init == 1'b1) & (1'b0 == ap_block_pp0_stage0) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         ap_sig_allocacmp_indvar_flatten20_load = 5'd0;
     end else begin
-        ap_sig_allocacmp_indvar_flatten20_load = indvar_flatten20_fu_54;
+        ap_sig_allocacmp_indvar_flatten20_load = indvar_flatten20_fu_64;
     end
 end
 
@@ -258,7 +258,7 @@ always @ (*) begin
     if (((ap_loop_init == 1'b1) & (1'b0 == ap_block_pp0_stage0) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         ap_sig_allocacmp_r_6_load = 3'd0;
     end else begin
-        ap_sig_allocacmp_r_6_load = r_6_fu_50;
+        ap_sig_allocacmp_r_6_load = r_6_fu_60;
     end
 end
 
@@ -311,7 +311,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0) & (icmp_ln212_reg_201 == 1'd1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+    if (((1'b0 == ap_block_pp0_stage0) & (icmp_ln212_reg_211 == 1'd1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         vectorCovarianceEigvalsStrm_blk_n = vectorCovarianceEigvalsStrm_full_n;
     end else begin
         vectorCovarianceEigvalsStrm_blk_n = 1'b1;
@@ -319,7 +319,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((1'b0 == ap_block_pp0_stage0_11001) & (icmp_ln212_reg_201 == 1'd1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
+    if (((1'b0 == ap_block_pp0_stage0_11001) & (icmp_ln212_reg_211 == 1'd1) & (ap_enable_reg_pp0_iter1 == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         vectorCovarianceEigvalsStrm_write_local = 1'b1;
     end else begin
         vectorCovarianceEigvalsStrm_write_local = 1'b0;
@@ -337,7 +337,7 @@ always @ (*) begin
     endcase
 end
 
-assign add_ln204_fu_110_p2 = (ap_sig_allocacmp_indvar_flatten20_load + 5'd1);
+assign add_ln204_fu_120_p2 = (ap_sig_allocacmp_indvar_flatten20_load + 5'd1);
 
 assign ap_CS_fsm_pp0_stage0 = ap_CS_fsm[32'd0];
 
@@ -356,7 +356,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    ap_block_state2_pp0_stage0_iter1 = ((matrixCovarianceEigvecsStrm_full_n == 1'b0) | (matrixUinStrm_i_empty_n == 1'b0) | (matrixTinStrm_i_empty_n == 1'b0) | ((icmp_ln212_reg_201 == 1'd1) & (vectorCovarianceEigvalsStrm_full_n == 1'b0)));
+    ap_block_state2_pp0_stage0_iter1 = ((matrixCovarianceEigvecsStrm_full_n == 1'b0) | (matrixUinStrm_i_empty_n == 1'b0) | (matrixTinStrm_i_empty_n == 1'b0) | ((icmp_ln212_reg_211 == 1'd1) & (vectorCovarianceEigvalsStrm_full_n == 1'b0)));
 end
 
 assign ap_done = ap_done_sig;
@@ -369,13 +369,13 @@ assign ap_loop_exit_ready = ap_condition_exit_pp0_iter0_stage0;
 
 assign ap_ready = ap_ready_sig;
 
-assign c_7_fu_156_p2 = (select_ln204_fu_134_p3 + 3'd1);
+assign c_7_fu_166_p2 = (select_ln204_fu_144_p3 + 3'd1);
 
-assign icmp_ln204_fu_104_p2 = ((ap_sig_allocacmp_indvar_flatten20_load == 5'd16) ? 1'b1 : 1'b0);
+assign icmp_ln204_fu_114_p2 = ((ap_sig_allocacmp_indvar_flatten20_load == 5'd16) ? 1'b1 : 1'b0);
 
-assign icmp_ln205_fu_128_p2 = ((ap_sig_allocacmp_c_load == 3'd4) ? 1'b1 : 1'b0);
+assign icmp_ln205_fu_138_p2 = ((ap_sig_allocacmp_c_load == 3'd4) ? 1'b1 : 1'b0);
 
-assign icmp_ln212_fu_150_p2 = ((select_ln204_1_fu_142_p3 == select_ln204_fu_134_p3) ? 1'b1 : 1'b0);
+assign icmp_ln212_fu_160_p2 = ((select_ln204_1_fu_152_p3 == select_ln204_fu_144_p3) ? 1'b1 : 1'b0);
 
 assign matrixCovarianceEigvecsStrm_din = matrixUinStrm_i_dout;
 
@@ -385,11 +385,11 @@ assign matrixTinStrm_i_read = matrixTinStrm_i_read_local;
 
 assign matrixUinStrm_i_read = matrixUinStrm_i_read_local;
 
-assign r_fu_122_p2 = (ap_sig_allocacmp_r_6_load + 3'd1);
+assign r_fu_132_p2 = (ap_sig_allocacmp_r_6_load + 3'd1);
 
-assign select_ln204_1_fu_142_p3 = ((icmp_ln205_fu_128_p2[0:0] == 1'b1) ? r_fu_122_p2 : ap_sig_allocacmp_r_6_load);
+assign select_ln204_1_fu_152_p3 = ((icmp_ln205_fu_138_p2[0:0] == 1'b1) ? r_fu_132_p2 : ap_sig_allocacmp_r_6_load);
 
-assign select_ln204_fu_134_p3 = ((icmp_ln205_fu_128_p2[0:0] == 1'b1) ? 3'd0 : ap_sig_allocacmp_c_load);
+assign select_ln204_fu_144_p3 = ((icmp_ln205_fu_138_p2[0:0] == 1'b1) ? 3'd0 : ap_sig_allocacmp_c_load);
 
 assign vectorCovarianceEigvalsStrm_din = matrixTinStrm_i_dout;
 

@@ -162,7 +162,7 @@
             <Obj>
               <type>0</type>
               <id>4</id>
-              <name>i_6</name>
+              <name>i_8</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>10</lineNumber>
@@ -232,7 +232,7 @@
             <Obj>
               <type>0</type>
               <id>5</id>
-              <name>i_6_write_ln10</name>
+              <name>i_8_write_ln10</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>10</lineNumber>
@@ -1055,7 +1055,7 @@
             <Obj>
               <type>0</type>
               <id>22</id>
-              <name>i_6_write_ln10</name>
+              <name>i_8_write_ln10</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>10</lineNumber>
@@ -2518,7 +2518,7 @@
           </second>
         </item>
         <item>
-          <first>i_6_fu_38</first>
+          <first>i_8_fu_38</first>
           <second>
             <count>5</count>
             <item_version>0</item_version>
@@ -2671,7 +2671,7 @@
           </second>
         </item>
         <item>
-          <first>i_6_fu_38</first>
+          <first>i_8_fu_38</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -3119,7 +3119,7 @@
         </second>
       </item>
       <item>
-        <first>i_6_fu_38</first>
+        <first>i_8_fu_38</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -3316,7 +3316,7 @@
       <count>6</count>
       <item_version>0</item_version>
       <item>
-        <first>i_6_reg_123</first>
+        <first>i_8_reg_123</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations'
 ================================================================
-* Date:           Thu Jul 10 10:28:40 2025
+* Date:           Fri Jul 11 15:54:06 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -110,14 +110,14 @@ ST_1 : Operation 25 [1/1] (0.00ns)   --->   "%cmp60_read = read i1 @_ssdm_op_Rea
 ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%CONFIG_BATCH_CNTS_load_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %CONFIG_BATCH_CNTS_load"   --->   Operation 26 'read' 'CONFIG_BATCH_CNTS_load_read' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%sext_ln785_read = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %sext_ln785"   --->   Operation 27 'read' 'sext_ln785_read' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%sext_ln785_cast = sext i32 %sext_ln785_read"   --->   Operation 28 'sext' 'sext_ln785_cast' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_4, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 29 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 30 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_3, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 30 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_2, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 31 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_1, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 32 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_0, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 33 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_2, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 34 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_1, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 35 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 36 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_4, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 29 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 30 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_3, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 30 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_2, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 31 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_1, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 32 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %rotations_0, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 33 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_2, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 34 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot_1, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 35 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %to_rot, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 36 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 37 [1/1] (0.42ns)   --->   "%store_ln748 = store i33 %sext_ln785_cast, i33 %seq_cnt" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:748]   --->   Operation 37 'store' 'store_ln748' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 38 [1/1] (0.42ns)   --->   "%br_ln0 = br void %for.body49"   --->   Operation 38 'br' 'br_ln0' <Predicate = true> <Delay = 0.42>
 
@@ -414,9 +414,9 @@ ST_21 : Operation 289 [2/5] (17.6ns)   --->   "%tmp_im_29 = fdiv i32 %dc_1, i32 
 ST_21 : Operation 366 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 366 'ret' 'ret_ln0' <Predicate = (!and_ln785)> <Delay = 0.42>
 
 State 22 <SV = 21> <Delay = 20.6>
-ST_22 : Operation 290 [1/1] (0.00ns)   --->   "%specpipeline_ln787 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_6" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:787]   --->   Operation 290 'specpipeline' 'specpipeline_ln787' <Predicate = (and_ln785)> <Delay = 0.00>
+ST_22 : Operation 290 [1/1] (0.00ns)   --->   "%specpipeline_ln787 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_15" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:787]   --->   Operation 290 'specpipeline' 'specpipeline_ln787' <Predicate = (and_ln785)> <Delay = 0.00>
 ST_22 : Operation 291 [1/1] (0.00ns)   --->   "%speclooptripcount_ln786 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 1, i64 1, i64 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:786]   --->   Operation 291 'speclooptripcount' 'speclooptripcount_ln786' <Predicate = (and_ln785)> <Delay = 0.00>
-ST_22 : Operation 292 [1/1] (0.00ns)   --->   "%specloopname_ln785 = specloopname void @_ssdm_op_SpecLoopName, void @empty_1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:785]   --->   Operation 292 'specloopname' 'specloopname_ln785' <Predicate = (and_ln785)> <Delay = 0.00>
+ST_22 : Operation 292 [1/1] (0.00ns)   --->   "%specloopname_ln785 = specloopname void @_ssdm_op_SpecLoopName, void @empty_10" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:785]   --->   Operation 292 'specloopname' 'specloopname_ln785' <Predicate = (and_ln785)> <Delay = 0.00>
 ST_22 : Operation 293 [1/1] (0.00ns)   --->   "%p_045 = zext i1 %px_row1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:788]   --->   Operation 293 'zext' 'p_045' <Predicate = (and_ln785)> <Delay = 0.00>
 ST_22 : Operation 294 [1/1] (0.00ns)   --->   "%p_046 = zext i2 %px_row2" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:789]   --->   Operation 294 'zext' 'p_046' <Predicate = (and_ln785)> <Delay = 0.00>
 ST_22 : Operation 295 [1/1] (0.00ns)   --->   "%p_047 = zext i2 %px_col" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:790]   --->   Operation 295 'zext' 'p_047' <Predicate = (and_ln785)> <Delay = 0.00>
@@ -445,8 +445,8 @@ ST_22 : Operation 317 [1/1] (0.00ns)   --->   "%bitcast_ln260 = bitcast i32 %s_t
 ST_22 : Operation 318 [1/1] (0.00ns)   --->   "%bit_sel = bitselect i1 @_ssdm_op_BitSelect.i1.i32.i32, i32 %bitcast_ln260, i32 31" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:260->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:405->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:796]   --->   Operation 318 'bitselect' 'bit_sel' <Predicate = (and_ln785 & !cmp60_read)> <Delay = 0.00>
 ST_22 : Operation 319 [1/1] (0.28ns)   --->   "%xor_ln260 = xor i1 %bit_sel, i1 1" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:260->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:405->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:796]   --->   Operation 319 'xor' 'xor_ln260' <Predicate = (and_ln785 & !cmp60_read)> <Delay = 0.28> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
 ST_22 : Operation 320 [1/1] (0.00ns)   --->   "%trunc_ln260 = trunc i32 %bitcast_ln260" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:260->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:405->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:796]   --->   Operation 320 'trunc' 'trunc_ln260' <Predicate = (and_ln785 & !cmp60_read)> <Delay = 0.00>
-ST_22 : Operation 321 [1/1] (0.00ns)   --->   "%xor_ln1 = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i1.i31, i1 %xor_ln260, i31 %trunc_ln260" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:260->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:405->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:796]   --->   Operation 321 'bitconcatenate' 'xor_ln1' <Predicate = (and_ln785 & !cmp60_read)> <Delay = 0.00>
-ST_22 : Operation 322 [1/1] (0.00ns)   --->   "%tmp_re = bitcast i32 %xor_ln1" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:260->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:405->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:796]   --->   Operation 322 'bitcast' 'tmp_re' <Predicate = (and_ln785 & !cmp60_read)> <Delay = 0.00>
+ST_22 : Operation 321 [1/1] (0.00ns)   --->   "%xor_ln8 = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i1.i31, i1 %xor_ln260, i31 %trunc_ln260" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:260->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:405->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:796]   --->   Operation 321 'bitconcatenate' 'xor_ln8' <Predicate = (and_ln785 & !cmp60_read)> <Delay = 0.00>
+ST_22 : Operation 322 [1/1] (0.00ns)   --->   "%tmp_re = bitcast i32 %xor_ln8" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:260->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:405->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:796]   --->   Operation 322 'bitcast' 'tmp_re' <Predicate = (and_ln785 & !cmp60_read)> <Delay = 0.00>
 ST_22 : Operation 323 [1/1] (0.42ns)   --->   "%br_ln408 = br void %_ZN2xf6solver10qrf_givensIfEEviN3hls9x_complexIT_EES5_RS5_S6_S6_S6_S6_.exit" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:408->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:796]   --->   Operation 323 'br' 'br_ln408' <Predicate = (and_ln785 & !cmp60_read)> <Delay = 0.42>
 ST_22 : Operation 324 [1/5] (17.6ns)   --->   "%tmp_re_22 = fdiv i32 %dc, i32 %mag_re" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:418->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:796]   --->   Operation 324 'fdiv' 'tmp_re_22' <Predicate = (and_ln785 & cmp60_read & !and_ln414)> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 ST_22 : Operation 325 [1/5] (17.6ns)   --->   "%tmp_im_29 = fdiv i32 %dc_1, i32 %mag_re" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:134->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:418->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:796]   --->   Operation 325 'fdiv' 'tmp_im_29' <Predicate = (and_ln785 & cmp60_read & !and_ln414)> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
@@ -752,7 +752,7 @@ bitcast_ln260                                                              (bitc
 bit_sel                                                                    (bitselect        ) [ 00000000000000000000000]
 xor_ln260                                                                  (xor              ) [ 00000000000000000000000]
 trunc_ln260                                                                (trunc            ) [ 00000000000000000000000]
-xor_ln1                                                                    (bitconcatenate   ) [ 00000000000000000000000]
+xor_ln8                                                                    (bitconcatenate   ) [ 00000000000000000000000]
 tmp_re                                                                     (bitcast          ) [ 00000000000000000000000]
 br_ln408                                                                   (br               ) [ 00000000000000000000000]
 tmp_re_22                                                                  (fdiv             ) [ 00000000000000000000000]
@@ -993,7 +993,7 @@ ret_ln0                                                                    (ret 
 <pin id="41" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_16"/></StgValue>
+<StgValue><ssdm name="empty_38"/></StgValue>
 </bind>
 </comp>
 
@@ -1011,7 +1011,7 @@ ret_ln0                                                                    (ret 
 <pin id="45" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_6"/></StgValue>
+<StgValue><ssdm name="empty_15"/></StgValue>
 </bind>
 </comp>
 
@@ -1290,7 +1290,7 @@ ret_ln0                                                                    (ret 
 <pin id="107" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_1"/></StgValue>
+<StgValue><ssdm name="empty_10"/></StgValue>
 </bind>
 </comp>
 
@@ -4017,7 +4017,7 @@ ret_ln0                                                                    (ret 
 </bind>
 </comp>
 
-<comp id="1467" class="1004" name="xor_ln1_fu_1467">
+<comp id="1467" class="1004" name="xor_ln8_fu_1467">
 <pin_list>
 <pin id="1468" dir="0" index="0" bw="32" slack="0"/>
 <pin id="1469" dir="0" index="1" bw="1" slack="0"/>
@@ -4026,7 +4026,7 @@ ret_ln0                                                                    (ret 
 </pin_list>
 <bind>
 <opcode="bitconcatenate(1004) " fcode="bitconcatenate"/>
-<opset="xor_ln1/22 "/>
+<opset="xor_ln8/22 "/>
 </bind>
 </comp>
 
@@ -5911,7 +5911,7 @@ ret_ln0                                                                    (ret 
 		bit_sel : 3
 		xor_ln260 : 4
 		trunc_ln260 : 3
-		xor_ln1 : 4
+		xor_ln8 : 4
 		tmp_re : 5
 		s_tmp_re_4 : 1
 		s_tmp_im_4 : 1
@@ -6113,7 +6113,7 @@ ret_ln0                                                                    (ret 
 |          |                t_fu_1352                |    0    |    0    |    0    |
 |bitconcatenate|           xor_ln345_1_fu_1397           |    0    |    0    |    0    |
 |          |           xor_ln345_2_fu_1432           |    0    |    0    |    0    |
-|          |             xor_ln1_fu_1467             |    0    |    0    |    0    |
+|          |             xor_ln8_fu_1467             |    0    |    0    |    0    |
 |          |              xor_ln_fu_1502             |    0    |    0    |    0    |
 |          |               p_s_fu_1523               |    0    |    0    |    0    |
 |          |               p_1_fu_1540               |    0    |    0    |    0    |

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_4_s'
 ================================================================
-* Date:           Thu Jul 10 10:29:43 2025
+* Date:           Fri Jul 11 15:55:09 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -82,13 +82,13 @@
     +----------------------------------------------------------------------------------+-----------------------------------------------------------------------+---------+----+------+------+-----+
     |                                     Instance                                     |                                 Module                                | BRAM_18K| DSP|  FF  |  LUT | URAM|
     +----------------------------------------------------------------------------------+-----------------------------------------------------------------------+---------+----+------+------+-----+
-    |faddfsub_32ns_32ns_32_2_full_dsp_1_U233                                           |faddfsub_32ns_32ns_32_2_full_dsp_1                                     |        0|   2|   177|   194|    0|
-    |faddfsub_32ns_32ns_32_2_full_dsp_1_U234                                           |faddfsub_32ns_32ns_32_2_full_dsp_1                                     |        0|   2|   177|   194|    0|
-    |fdiv_32ns_32ns_32_5_no_dsp_1_U235                                                 |fdiv_32ns_32ns_32_5_no_dsp_1                                           |        0|   0|     0|     0|    0|
-    |fdiv_32ns_32ns_32_5_no_dsp_1_U236                                                 |fdiv_32ns_32ns_32_5_no_dsp_1                                           |        0|   0|     0|     0|    0|
-    |fsub_32ns_32ns_32_2_full_dsp_1_U231                                               |fsub_32ns_32ns_32_2_full_dsp_1                                         |        0|   2|   177|   194|    0|
-    |fsub_32ns_32ns_32_2_full_dsp_1_U232                                               |fsub_32ns_32ns_32_2_full_dsp_1                                         |        0|   2|   177|   194|    0|
-    |sitofp_32ns_32_2_no_dsp_1_U230                                                    |sitofp_32ns_32_2_no_dsp_1                                              |        0|   0|     0|     0|    0|
+    |faddfsub_32ns_32ns_32_2_full_dsp_1_U258                                           |faddfsub_32ns_32ns_32_2_full_dsp_1                                     |        0|   2|   177|   194|    0|
+    |faddfsub_32ns_32ns_32_2_full_dsp_1_U259                                           |faddfsub_32ns_32ns_32_2_full_dsp_1                                     |        0|   2|   177|   194|    0|
+    |fdiv_32ns_32ns_32_5_no_dsp_1_U260                                                 |fdiv_32ns_32ns_32_5_no_dsp_1                                           |        0|   0|     0|     0|    0|
+    |fdiv_32ns_32ns_32_5_no_dsp_1_U261                                                 |fdiv_32ns_32ns_32_5_no_dsp_1                                           |        0|   0|     0|     0|    0|
+    |fsub_32ns_32ns_32_2_full_dsp_1_U256                                               |fsub_32ns_32ns_32_2_full_dsp_1                                         |        0|   2|   177|   194|    0|
+    |fsub_32ns_32ns_32_2_full_dsp_1_U257                                               |fsub_32ns_32ns_32_2_full_dsp_1                                         |        0|   2|   177|   194|    0|
+    |sitofp_32ns_32_2_no_dsp_1_U255                                                    |sitofp_32ns_32_2_no_dsp_1                                              |        0|   0|     0|     0|    0|
     |grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386                           |welford_covariance_4_Pipeline_calc_mean_next                           |        0|   0|   727|   340|    0|
     |grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503                    |welford_covariance_4_Pipeline_output_row_output_col                    |        0|   0|    20|   348|    0|
     |grp_welford_covariance_4_Pipeline_read_data_vector_fu_364                         |welford_covariance_4_Pipeline_read_data_vector                         |        0|   0|   264|   143|    0|
@@ -315,6 +315,8 @@
 |start_write                          |  out|    1|  ap_ctrl_hs|  welford_covariance<4>|  return value|
 |p_read                               |   in|   32|     ap_none|                 p_read|        scalar|
 |vectorXStrm_dout                     |   in|   64|     ap_fifo|            vectorXStrm|       pointer|
+|vectorXStrm_num_data_valid           |   in|    3|     ap_fifo|            vectorXStrm|       pointer|
+|vectorXStrm_fifo_cap                 |   in|    3|     ap_fifo|            vectorXStrm|       pointer|
 |vectorXStrm_empty_n                  |   in|    1|     ap_fifo|            vectorXStrm|       pointer|
 |vectorXStrm_read                     |  out|    1|     ap_fifo|            vectorXStrm|       pointer|
 |matrixCovarianceStrm_din             |  out|   64|     ap_fifo|   matrixCovarianceStrm|       pointer|
@@ -449,8 +451,8 @@ ST_1 : Operation 82 [1/1] (0.00ns)   --->   "%R_im_12 = alloca i64 1" [./welford
 ST_1 : Operation 83 [1/1] (0.00ns)   --->   "%R_im_13 = alloca i64 1" [./welford_covariance.hpp:11->./esprit.hpp:51]   --->   Operation 83 'alloca' 'R_im_13' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 84 [1/1] (0.00ns)   --->   "%R_im_14 = alloca i64 1" [./welford_covariance.hpp:11->./esprit.hpp:51]   --->   Operation 84 'alloca' 'R_im_14' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 85 [1/1] (0.00ns)   --->   "%R_im_15 = alloca i64 1" [./welford_covariance.hpp:11->./esprit.hpp:51]   --->   Operation 85 'alloca' 'R_im_15' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 86 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 86 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 87 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorXStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 87 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 86 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 86 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 87 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorXStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 87 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 88 [1/1] (0.00ns)   --->   "%store_ln50 = store i32 0, i32 %R_re" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:50->./welford_covariance.hpp:11->./esprit.hpp:51]   --->   Operation 88 'store' 'store_ln50' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 89 [1/1] (0.00ns)   --->   "%store_ln50 = store i32 0, i32 %R_im" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:50->./welford_covariance.hpp:11->./esprit.hpp:51]   --->   Operation 89 'store' 'store_ln50' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 90 [1/1] (0.00ns)   --->   "%store_ln0 = store i32 0, i32 %R_re_2"   --->   Operation 90 'store' 'store_ln0' <Predicate = true> <Delay = 0.00>
@@ -528,7 +530,7 @@ ST_2 : Operation 159 [1/1] (0.00ns)   --->   "%empty = wait i32 @_ssdm_op_Wait" 
 ST_2 : Operation 160 [2/2] (0.42ns)   --->   "%call_ln0 = call void @welford_covariance<4>_Pipeline_read_data_vector, i32 %mux_case_3175392_i_load, i32 %mux_case_2174386_i_load, i32 %mux_case_1173380_i_load, i32 %mux_case_0172376_i_load, i32 %mux_case_3370_i_load, i32 %mux_case_2364_i_load, i32 %mux_case_1358_i_load, i32 %mux_case_0354_i_load, i64 %vectorXStrm, i32 %mux_case_3175390_i_loc, i32 %mux_case_2174384_i_loc, i32 %mux_case_1173378_i_loc, i32 %mux_case_0172374_i_loc, i32 %mux_case_3368_i_loc, i32 %mux_case_2362_i_loc, i32 %mux_case_1356_i_loc, i32 %mux_case_0352_i_loc"   --->   Operation 160 'call' 'call_ln0' <Predicate = (icmp_ln18)> <Delay = 0.42> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 ST_2 : Operation 161 [1/1] (0.42ns)   --->   "%store_ln18 = store i31 %m_1, i31 %m" [./welford_covariance.hpp:18->./esprit.hpp:51]   --->   Operation 161 'store' 'store_ln18' <Predicate = (icmp_ln18)> <Delay = 0.42>
 ST_2 : Operation 162 [2/2] (9.47ns)   --->   "%conv1_i = sitofp i32 %p_read_1"   --->   Operation 162 'sitofp' 'conv1_i' <Predicate = (!icmp_ln18)> <Delay = 9.47> <CoreInst = "Int2Float">   --->   Core 62 'Int2Float' <Latency = 1> <II = 1> <Delay = 9.47> <FuncUnit> <Opcode : 'uitofp' 'sitofp'> <InPorts = 1> <OutPorts = 1>
-ST_2 : Operation 163 [1/1] (0.00ns)   --->   "%empty_91 = wait i32 @_ssdm_op_Wait"   --->   Operation 163 'wait' 'empty_91' <Predicate = (!icmp_ln18)> <Delay = 0.00>
+ST_2 : Operation 163 [1/1] (0.00ns)   --->   "%empty_103 = wait i32 @_ssdm_op_Wait"   --->   Operation 163 'wait' 'empty_103' <Predicate = (!icmp_ln18)> <Delay = 0.00>
 
 State 3 <SV = 2> <Delay = 9.47>
 ST_3 : Operation 164 [1/2] (1.52ns)   --->   "%call_ln0 = call void @welford_covariance<4>_Pipeline_read_data_vector, i32 %mux_case_3175392_i_load, i32 %mux_case_2174386_i_load, i32 %mux_case_1173380_i_load, i32 %mux_case_0172376_i_load, i32 %mux_case_3370_i_load, i32 %mux_case_2364_i_load, i32 %mux_case_1358_i_load, i32 %mux_case_0354_i_load, i64 %vectorXStrm, i32 %mux_case_3175390_i_loc, i32 %mux_case_2174384_i_loc, i32 %mux_case_1173378_i_loc, i32 %mux_case_0172374_i_loc, i32 %mux_case_3368_i_loc, i32 %mux_case_2362_i_loc, i32 %mux_case_1356_i_loc, i32 %mux_case_0352_i_loc"   --->   Operation 164 'call' 'call_ln0' <Predicate = true> <Delay = 1.52> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
@@ -595,7 +597,7 @@ ST_6 : Operation 218 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 %mux_case_1
 ST_6 : Operation 219 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 %mux_case_0208465_i_loc_load, i32 %mux_case_0208467_i"   --->   Operation 219 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
 
 State 7 <SV = 6> <Delay = 12.6>
-ST_7 : Operation 220 [1/1] (0.00ns)   --->   "%specloopname_ln18 = specloopname void @_ssdm_op_SpecLoopName, void @empty_21" [./welford_covariance.hpp:18->./esprit.hpp:51]   --->   Operation 220 'specloopname' 'specloopname_ln18' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 220 [1/1] (0.00ns)   --->   "%specloopname_ln18 = specloopname void @_ssdm_op_SpecLoopName, void @empty_36" [./welford_covariance.hpp:18->./esprit.hpp:51]   --->   Operation 220 'specloopname' 'specloopname_ln18' <Predicate = true> <Delay = 0.00>
 ST_7 : Operation 221 [1/2] (12.6ns)   --->   "%call_ln0 = call void @welford_covariance<4>_Pipeline_update_variance_row_update_variance_col, i32 %R_re, i32 %R_im, i32 %mux_case_0352_i_loc_load, i32 %mux_case_1356_i_loc_load, i32 %mux_case_2362_i_loc_load, i32 %mux_case_3368_i_loc_load, i32 %mux_case_0172374_i_loc_load, i32 %mux_case_1173378_i_loc_load, i32 %mux_case_2174384_i_loc_load, i32 %mux_case_3175390_i_loc_load, i32 %mux_case_0176396_i_load, i32 %mux_case_1177400_i_load, i32 %mux_case_2178406_i_load, i32 %mux_case_3179412_i_load, i32 %mux_case_0180418_i_load, i32 %mux_case_1181422_i_load, i32 %mux_case_2182428_i_load, i32 %mux_case_3183434_i_load, i32 %R_im_15, i32 %R_im_14, i32 %R_im_13, i32 %R_im_12, i32 %R_im_11, i32 %R_im_10, i32 %R_im_9, i32 %R_im_8, i32 %R_im_7, i32 %R_im_6, i32 %R_im_5, i32 %R_im_4, i32 %R_im_3, i32 %R_im_2, i32 %R_im_1, i32 %R_re_15, i32 %R_re_14, i32 %R_re_13, i32 %R_re_12, i32 %R_re_11, i32 %R_re_10, i32 %R_re_9, i32 %R_re_8, i32 %R_re_7, i32 %R_re_6, i32 %R_re_5, i32 %R_re_4, i32 %R_re_3, i32 %R_re_2, i32 %R_re_1, i32 %mux_case_0208465_i_loc_load, i32 %mux_case_1209470_i_loc_load, i32 %mux_case_2210477_i_loc_load, i32 %mux_case_3211484_i_loc_load, i32 %mux_case_0212491_i_loc_load, i32 %mux_case_1213496_i_loc_load, i32 %mux_case_2214503_i_loc_load, i32 %mux_case_3215510_i_loc_load"   --->   Operation 221 'call' 'call_ln0' <Predicate = true> <Delay = 12.6> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 ST_7 : Operation 222 [1/2] (1.52ns)   --->   "%call_ln0 = call void @welford_covariance<4>_Pipeline_update_mean, i32 %mux_case_0208465_i_loc_load, i32 %mux_case_1209470_i_loc_load, i32 %mux_case_2210477_i_loc_load, i32 %mux_case_3211484_i_loc_load, i32 %mux_case_0212491_i_loc_load, i32 %mux_case_1213496_i_loc_load, i32 %mux_case_2214503_i_loc_load, i32 %mux_case_3215510_i_loc_load, i32 %mux_case_3183434_i, i32 %mux_case_2182428_i, i32 %mux_case_1181422_i, i32 %mux_case_0180418_i, i32 %mux_case_3179412_i, i32 %mux_case_2178406_i, i32 %mux_case_1177400_i, i32 %mux_case_0176396_i"   --->   Operation 222 'call' 'call_ln0' <Predicate = true> <Delay = 1.52> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 ST_7 : Operation 223 [1/1] (0.00ns)   --->   "%br_ln18 = br void %read_data_vector.i" [./welford_covariance.hpp:18->./esprit.hpp:51]   --->   Operation 223 'br' 'br_ln18' <Predicate = true> <Delay = 0.00>
@@ -813,7 +815,7 @@ mux_case_2174386_i_load     (load         ) [ 0001000000]
 mux_case_3175392_i_load     (load         ) [ 0001000000]
 empty                       (wait         ) [ 0000000000]
 store_ln18                  (store        ) [ 0000000000]
-empty_91                    (wait         ) [ 0000000000]
+empty_103                   (wait         ) [ 0000000000]
 call_ln0                    (call         ) [ 0000000000]
 m_1_cast_i                  (zext         ) [ 0000100000]
 mux_case_0176396_i_load     (load         ) [ 0000011100]
@@ -1059,7 +1061,7 @@ ret_ln51                    (ret          ) [ 0000000000]
 <pin id="33" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_16"/></StgValue>
+<StgValue><ssdm name="empty_38"/></StgValue>
 </bind>
 </comp>
 
@@ -1068,7 +1070,7 @@ ret_ln51                    (ret          ) [ 0000000000]
 <pin id="35" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_6"/></StgValue>
+<StgValue><ssdm name="empty_15"/></StgValue>
 </bind>
 </comp>
 
@@ -1158,7 +1160,7 @@ ret_ln51                    (ret          ) [ 0000000000]
 <pin id="55" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_21"/></StgValue>
+<StgValue><ssdm name="empty_36"/></StgValue>
 </bind>
 </comp>
 

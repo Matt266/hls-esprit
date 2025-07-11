@@ -17,6 +17,8 @@ port (
     ap_idle : OUT STD_LOGIC;
     ap_ready : OUT STD_LOGIC;
     vectorDoAsStrm_din : OUT STD_LOGIC_VECTOR (31 downto 0);
+    vectorDoAsStrm_num_data_valid : IN STD_LOGIC_VECTOR (2 downto 0);
+    vectorDoAsStrm_fifo_cap : IN STD_LOGIC_VECTOR (2 downto 0);
     vectorDoAsStrm_full_n : IN STD_LOGIC;
     vectorDoAsStrm_write : OUT STD_LOGIC;
     DoAs_address0 : OUT STD_LOGIC_VECTOR (1 downto 0);

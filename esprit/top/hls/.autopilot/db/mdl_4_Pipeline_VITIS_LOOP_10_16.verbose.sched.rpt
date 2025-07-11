@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'mdl_4_Pipeline_VITIS_LOOP_10_16'
 ================================================================
-* Date:           Thu Jul 10 10:28:28 2025
+* Date:           Fri Jul 11 15:53:56 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -87,11 +87,11 @@ IsGatedGlobalClock: 0
 
 State 1 <SV = 0> <Delay = 1.40>
 ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%sum = alloca i32 1" [./mdl.hpp:9->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 6 'alloca' 'sum' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%i_6 = alloca i32 1" [./mdl.hpp:10->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 7 'alloca' 'i_6' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 8 [1/1] (0.42ns)   --->   "%store_ln10 = store i2 0, i2 %i_6" [./mdl.hpp:10->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 8 'store' 'store_ln10' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%i_8 = alloca i32 1" [./mdl.hpp:10->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 7 'alloca' 'i_8' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.42ns)   --->   "%store_ln10 = store i2 0, i2 %i_8" [./mdl.hpp:10->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 8 'store' 'store_ln10' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 9 [1/1] (0.42ns)   --->   "%store_ln9 = store i32 0, i32 %sum" [./mdl.hpp:9->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 9 'store' 'store_ln9' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%br_ln0 = br void %for.inc.i32.i"   --->   Operation 10 'br' 'br_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%i = load i2 %i_6" [./mdl.hpp:10->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 11 'load' 'i' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%i = load i2 %i_8" [./mdl.hpp:10->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 11 'load' 'i' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 12 [1/1] (0.54ns)   --->   "%icmp_ln10 = icmp_eq  i2 %i, i2 3" [./mdl.hpp:10->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 12 'icmp' 'icmp_ln10' <Predicate = true> <Delay = 0.54> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
 ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 3, i64 3, i64 3"   --->   Operation 13 'speclooptripcount' 'speclooptripcount_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 14 [1/1] (0.54ns)   --->   "%add_ln10 = add i2 %i, i2 1" [./mdl.hpp:10->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 14 'add' 'add_ln10' <Predicate = true> <Delay = 0.54> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
@@ -99,7 +99,7 @@ ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%br_ln10 = br i1 %icmp_ln10, void %
 ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%zext_ln10 = zext i2 %i" [./mdl.hpp:10->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 16 'zext' 'zext_ln10' <Predicate = (!icmp_ln10)> <Delay = 0.00>
 ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%noise_eigvals_1_addr = getelementptr i32 %noise_eigvals_1, i64 0, i64 %zext_ln10" [./mdl.hpp:12->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 17 'getelementptr' 'noise_eigvals_1_addr' <Predicate = (!icmp_ln10)> <Delay = 0.00>
 ST_1 : Operation 18 [2/2] (0.67ns)   --->   "%noise_eigvals_1_load = load i2 %noise_eigvals_1_addr" [./mdl.hpp:12->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 18 'load' 'noise_eigvals_1_load' <Predicate = (!icmp_ln10)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4> <RAM>
-ST_1 : Operation 19 [1/1] (0.42ns)   --->   "%store_ln10 = store i2 %add_ln10, i2 %i_6" [./mdl.hpp:10->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 19 'store' 'store_ln10' <Predicate = (!icmp_ln10)> <Delay = 0.42>
+ST_1 : Operation 19 [1/1] (0.42ns)   --->   "%store_ln10 = store i2 %add_ln10, i2 %i_8" [./mdl.hpp:10->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 19 'store' 'store_ln10' <Predicate = (!icmp_ln10)> <Delay = 0.42>
 
 State 2 <SV = 1> <Delay = 13.3>
 ST_2 : Operation 20 [1/1] (0.00ns)   --->   "%sum_load_2 = load i32 %sum" [./mdl.hpp:12->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 20 'load' 'sum_load_2' <Predicate = true> <Delay = 0.00>
@@ -110,8 +110,8 @@ ST_2 : Operation 29 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_W
 ST_2 : Operation 30 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 30 'ret' 'ret_ln0' <Predicate = (icmp_ln10)> <Delay = 0.42>
 
 State 3 <SV = 2> <Delay = 13.0>
-ST_3 : Operation 23 [1/1] (0.00ns)   --->   "%specpipeline_ln11 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6" [./mdl.hpp:11->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 23 'specpipeline' 'specpipeline_ln11' <Predicate = true> <Delay = 0.00>
-ST_3 : Operation 24 [1/1] (0.00ns)   --->   "%specloopname_ln10 = specloopname void @_ssdm_op_SpecLoopName, void @empty_30" [./mdl.hpp:10->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 24 'specloopname' 'specloopname_ln10' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 23 [1/1] (0.00ns)   --->   "%specpipeline_ln11 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15" [./mdl.hpp:11->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 23 'specpipeline' 'specpipeline_ln11' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 24 [1/1] (0.00ns)   --->   "%specloopname_ln10 = specloopname void @_ssdm_op_SpecLoopName, void @empty_41" [./mdl.hpp:10->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 24 'specloopname' 'specloopname_ln10' <Predicate = true> <Delay = 0.00>
 ST_3 : Operation 25 [1/2] (12.6ns)   --->   "%sum_2 = fadd i32 %sum_load_2, i32 %noise_eigvals_1_load" [./mdl.hpp:12->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 25 'fadd' 'sum_2' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
 ST_3 : Operation 26 [1/1] (0.42ns)   --->   "%store_ln9 = store i32 %sum_2, i32 %sum" [./mdl.hpp:9->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 26 'store' 'store_ln9' <Predicate = true> <Delay = 0.42>
 ST_3 : Operation 27 [1/1] (0.00ns)   --->   "%br_ln10 = br void %for.inc.i32.i" [./mdl.hpp:10->./mdl.hpp:56->./esprit.hpp:53]   --->   Operation 27 'br' 'br_ln10' <Predicate = true> <Delay = 0.00>

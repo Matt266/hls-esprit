@@ -67,7 +67,7 @@ attribute shreg_extract : string;
     signal ap_loop_exit_ready_pp0_iter1_reg : STD_LOGIC;
     signal i_fu_38 : STD_LOGIC_VECTOR (1 downto 0) := "00";
     signal add_ln19_fu_86_p2 : STD_LOGIC_VECTOR (1 downto 0);
-    signal ap_sig_allocacmp_i_8 : STD_LOGIC_VECTOR (1 downto 0);
+    signal ap_sig_allocacmp_i_11 : STD_LOGIC_VECTOR (1 downto 0);
     signal ap_block_pp0_stage0_01001 : BOOLEAN;
     signal noise_eigvals_2_ce0_local : STD_LOGIC;
     signal ap_done_reg : STD_LOGIC := '0';
@@ -237,7 +237,7 @@ begin
                 ap_NS_fsm <= "X";
         end case;
     end process;
-    add_ln19_fu_86_p2 <= std_logic_vector(unsigned(ap_sig_allocacmp_i_8) + unsigned(ap_const_lv2_1));
+    add_ln19_fu_86_p2 <= std_logic_vector(unsigned(ap_sig_allocacmp_i_11) + unsigned(ap_const_lv2_1));
     ap_CS_fsm_pp0_stage0 <= ap_CS_fsm(0);
         ap_block_pp0_stage0 <= not((ap_const_boolean_1 = ap_const_boolean_1));
         ap_block_pp0_stage0_01001 <= not((ap_const_boolean_1 = ap_const_boolean_1));
@@ -299,12 +299,12 @@ begin
     end process;
 
 
-    ap_sig_allocacmp_i_8_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_block_pp0_stage0, ap_loop_init, i_fu_38)
+    ap_sig_allocacmp_i_11_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_block_pp0_stage0, ap_loop_init, i_fu_38)
     begin
         if (((ap_loop_init = ap_const_logic_1) and (ap_const_boolean_0 = ap_block_pp0_stage0) and (ap_const_logic_1 = ap_CS_fsm_pp0_stage0))) then 
-            ap_sig_allocacmp_i_8 <= ap_const_lv2_0;
+            ap_sig_allocacmp_i_11 <= ap_const_lv2_0;
         else 
-            ap_sig_allocacmp_i_8 <= i_fu_38;
+            ap_sig_allocacmp_i_11 <= i_fu_38;
         end if; 
     end process;
 
@@ -321,7 +321,7 @@ begin
     grp_fu_459_p_ce <= ap_const_logic_1;
     grp_fu_459_p_din0 <= ap_sig_allocacmp_product_load_1;
     grp_fu_459_p_din1 <= noise_eigvals_2_q0;
-    icmp_ln19_fu_80_p2 <= "1" when (ap_sig_allocacmp_i_8 = ap_const_lv2_2) else "0";
+    icmp_ln19_fu_80_p2 <= "1" when (ap_sig_allocacmp_i_11 = ap_const_lv2_2) else "0";
     noise_eigvals_2_address0 <= zext_ln19_fu_92_p1(2 - 1 downto 0);
     noise_eigvals_2_ce0 <= noise_eigvals_2_ce0_local;
 
@@ -345,5 +345,5 @@ begin
         end if; 
     end process;
 
-    zext_ln19_fu_92_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(ap_sig_allocacmp_i_8),64));
+    zext_ln19_fu_92_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(ap_sig_allocacmp_i_11),64));
 end behav;

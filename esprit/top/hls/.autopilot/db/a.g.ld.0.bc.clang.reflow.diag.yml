@@ -63,10 +63,109 @@ Args:
   - String:          ''''
 ...
 --- !Passed
+Pass:            reflow-pragma-preprocess
+Name:            PragmaStreamArg
+DebugLoc:        { File: top.cpp, Line: 117, Column: 9 }
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
+Args:            
+  - String:          'The stream pragma on function argument, in '''
+  - Pragma:          call
+    DebugLoc:        { File: top.cpp, Line: 117, Column: 9 }
+  - String:          ''' is unsupported'
+...
+--- !Passed
+Pass:            reflow-pragma-preprocess
+Name:            PragmaStreamArg
+DebugLoc:        { File: top.cpp, Line: 118, Column: 9 }
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
+Args:            
+  - String:          'The stream pragma on function argument, in '''
+  - Pragma:          call
+    DebugLoc:        { File: top.cpp, Line: 118, Column: 9 }
+  - String:          ''' is unsupported'
+...
+--- !Passed
+Pass:            reflow-pragma-preprocess
+Name:            PragmaStreamArg
+DebugLoc:        { File: top.cpp, Line: 119, Column: 9 }
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
+Args:            
+  - String:          'The stream pragma on function argument, in '''
+  - Pragma:          call
+    DebugLoc:        { File: top.cpp, Line: 119, Column: 9 }
+  - String:          ''' is unsupported'
+...
+--- !Passed
+Pass:            reflow-pragma-preprocess
+Name:            PragmaStreamArg
+DebugLoc:        { File: top.cpp, Line: 120, Column: 9 }
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
+Args:            
+  - String:          'The stream pragma on function argument, in '''
+  - Pragma:          call
+    DebugLoc:        { File: top.cpp, Line: 120, Column: 9 }
+  - String:          ''' is unsupported'
+...
+--- !Passed
+Pass:            reflow-pragma-preprocess
+Name:            PragmaStreamArg
+DebugLoc:        { File: top.cpp, Line: 121, Column: 9 }
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
+Args:            
+  - String:          'The stream pragma on function argument, in '''
+  - Pragma:          call
+    DebugLoc:        { File: top.cpp, Line: 121, Column: 9 }
+  - String:          ''' is unsupported'
+...
+--- !Passed
+Pass:            reflow-pragma-preprocess
+Name:            PragmaStreamArg
+DebugLoc:        { File: top.cpp, Line: 122, Column: 9 }
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
+Args:            
+  - String:          'The stream pragma on function argument, in '''
+  - Pragma:          call
+    DebugLoc:        { File: top.cpp, Line: 122, Column: 9 }
+  - String:          ''' is unsupported'
+...
+--- !Passed
+Pass:            reflow-pragma-preprocess
+Name:            PragmaStreamArg
+DebugLoc:        { File: top.cpp, Line: 123, Column: 9 }
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
+Args:            
+  - String:          'The stream pragma on function argument, in '''
+  - Pragma:          call
+    DebugLoc:        { File: top.cpp, Line: 123, Column: 9 }
+  - String:          ''' is unsupported'
+...
+--- !Passed
+Pass:            reflow-pragma-preprocess
+Name:            PragmaStreamArg
+DebugLoc:        { File: top.cpp, Line: 124, Column: 9 }
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
+Args:            
+  - String:          'The stream pragma on function argument, in '''
+  - Pragma:          call
+    DebugLoc:        { File: top.cpp, Line: 124, Column: 9 }
+  - String:          ''' is unsupported'
+...
+--- !Passed
+Pass:            reflow-pragma-preprocess
+Name:            PragmaStreamArg
+DebugLoc:        { File: top.cpp, Line: 107, Column: 9 }
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
+Args:            
+  - String:          'The stream pragma on function argument, in '''
+  - Pragma:          call
+    DebugLoc:        { File: top.cpp, Line: 107, Column: 9 }
+  - String:          ''' is unsupported'
+...
+--- !Passed
 Pass:            reflow-disaggr
 Name:            DisaggrSucc
-DebugLoc:        { File: top.cpp, Line: 7, Column: 0 }
-Function:        _Z3topP13top_axil_argsRN3hls6streamINS1_9x_complexIfEELi0EEERNS2_IfLi0EEERNS2_IiLi0EEE
+DebugLoc:        { File: top.cpp, Line: 92, Column: 0 }
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
 Args:            
   - String:          'Disaggregating variable '''
   - Name:            args
@@ -562,7 +661,7 @@ DebugLoc:        { File: ./esprit_utils.hpp, Line: 78, Column: 25 }
 Function:        _Z12clip_to_zeroILi3EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_f
 Args:            
   - String:          'Duplicating function '''
-  - Name:            'hls::x_complex<float>::imag() (.57)'
+  - Name:            'hls::x_complex<float>::imag() (.60)'
   - String:          ''' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.'
 ...
 --- !Failure
@@ -573,7 +672,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver21back_substitute_recipIfEEvN3hls9x_complexIT_EERS5_
 Args:            
   - String:          'Duplicating function '''
-  - Name:            'hls::x_complex<float>::imag() (.57)'
+  - Name:            'hls::x_complex<float>::imag() (.60)'
   - String:          ''' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.'
 ...
 --- !Failure
@@ -584,7 +683,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver10qrf_givensIfEEviN3hls9x_complexIT_EES5_RS5_S6_S6_S6_S6_
 Args:            
   - String:          'Duplicating function '''
-  - Name:            'hls::x_complex<float>::imag() (.57)'
+  - Name:            'hls::x_complex<float>::imag() (.60)'
   - String:          ''' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.'
 ...
 --- !Failure
@@ -595,7 +694,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver10qrf_givensIfEEviN3hls9x_complexIT_EES5_RS5_S6_S6_S6_S6_
 Args:            
   - String:          'Duplicating function '''
-  - Name:            'hls::x_complex<float>::imag() (.57)'
+  - Name:            'hls::x_complex<float>::imag() (.60)'
   - String:          ''' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.'
 ...
 --- !Failure
@@ -606,7 +705,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver10qrf_givensIfEEviN3hls9x_complexIT_EES5_RS5_S6_S6_S6_S6_
 Args:            
   - String:          'Duplicating function '''
-  - Name:            'hls::x_complex<float>::imag() (.57)'
+  - Name:            'hls::x_complex<float>::imag() (.60)'
   - String:          ''' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.'
 ...
 --- !Failure
@@ -616,7 +715,7 @@ DebugLoc:        { File: ./esprit_utils.hpp, Line: 75, Column: 25 }
 Function:        _Z12clip_to_zeroILi3EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_f
 Args:            
   - String:          'Duplicating function '''
-  - Name:            'hls::x_complex<float>::real() (.60)'
+  - Name:            'hls::x_complex<float>::real() (.63)'
   - String:          ''' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.'
 ...
 --- !Failure
@@ -627,7 +726,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver21back_substitute_recipIfEEvN3hls9x_complexIT_EERS5_
 Args:            
   - String:          'Duplicating function '''
-  - Name:            'hls::x_complex<float>::real() (.60)'
+  - Name:            'hls::x_complex<float>::real() (.63)'
   - String:          ''' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.'
 ...
 --- !Failure
@@ -638,7 +737,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver10qrf_givensIfEEviN3hls9x_complexIT_EES5_RS5_S6_S6_S6_S6_
 Args:            
   - String:          'Duplicating function '''
-  - Name:            'hls::x_complex<float>::real() (.60)'
+  - Name:            'hls::x_complex<float>::real() (.63)'
   - String:          ''' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.'
 ...
 --- !Failure
@@ -649,7 +748,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver10qrf_givensIfEEviN3hls9x_complexIT_EES5_RS5_S6_S6_S6_S6_
 Args:            
   - String:          'Duplicating function '''
-  - Name:            'hls::x_complex<float>::real() (.60)'
+  - Name:            'hls::x_complex<float>::real() (.63)'
   - String:          ''' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.'
 ...
 --- !Failure
@@ -660,7 +759,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver10qrf_givensIfEEviN3hls9x_complexIT_EES5_RS5_S6_S6_S6_S6_
 Args:            
   - String:          'Duplicating function '''
-  - Name:            'hls::x_complex<float>::real() (.60)'
+  - Name:            'hls::x_complex<float>::real() (.63)'
   - String:          ''' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.'
 ...
 --- !Failure
@@ -671,7 +770,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver10qrf_givensIfEEviN3hls9x_complexIT_EES5_RS5_S6_S6_S6_S6_
 Args:            
   - String:          'Duplicating function '''
-  - Name:            'hls::x_complex<float>::real() (.60)'
+  - Name:            'hls::x_complex<float>::real() (.63)'
   - String:          ''' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.'
 ...
 --- !Failure
@@ -682,7 +781,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver10qrf_givensIfEEviN3hls9x_complexIT_EES5_RS5_S6_S6_S6_S6_
 Args:            
   - String:          'Duplicating function '''
-  - Name:            'hls::x_complex<float>::real() (.60)'
+  - Name:            'hls::x_complex<float>::real() (.63)'
   - String:          ''' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.'
 ...
 --- !Failure
@@ -896,6 +995,31 @@ Args:
   - Name:            'hls::x_complex<float>::x_complex(float const&)'
   - String:          ''' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.'
 ...
+--- !Failure
+Pass:            reflow-function-uniquification
+Name:            FunctionUniquification
+DebugLoc:        { File: top.cpp, Line: 78, Column: 20 }
+Function:        _Z13receive_inputhRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_S6_S6_S6_S6_S6_S6_RNS0_INS_9x_complexIfEELi0EEE
+Args:            
+  - String:          'Duplicating function '''
+  - Name:            'hls::x_complex<float>::x_complex(float const&, float const&)'
+  - String:          ''' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.'
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: top.cpp, Line: 63, Column: 0 }
+Function:        _Z13receive_inputhRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_S6_S6_S6_S6_S6_S6_RNS0_INS_9x_complexIfEELi0EEE
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::x_complex<float>::x_complex(float const&, float const&) (.785)'
+    DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
+                       Line: 48, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'receive_input(unsigned char, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<hls::x_complex<float>, 0>&)'
+    DebugLoc:        { File: top.cpp, Line: 63, Column: 0 }
+  - String:          ''''
+...
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
@@ -935,14 +1059,14 @@ Pass:            reflow-inliner
 Name:            Inline
 DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                    Line: 201, Column: 0 }
-Function:        _ZN3hls9x_complexIfEplERKS1_.756
+Function:        _ZN3hls9x_complexIfEplERKS1_.780
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::x_complex<float>::operator+=(hls::x_complex<float> const&) (.106.112)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 177, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'hls::x_complex<float>::operator+(hls::x_complex<float> const&) (.756)'
+  - Caller:          'hls::x_complex<float>::operator+(hls::x_complex<float> const&) (.780)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 201, Column: 0 }
   - String:          ''''
@@ -969,14 +1093,14 @@ Pass:            reflow-inliner
 Name:            Inline
 DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                    Line: 96, Column: 0 }
-Function:        _ZN3hls9x_complexIfEmLERKS1_.91.100.755
+Function:        _ZN3hls9x_complexIfEmLERKS1_.91.100.779
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::x_complex<float>::x_complex(float const&, float const&)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 48, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'hls::x_complex<float>::operator*=(hls::x_complex<float> const&) (.91.100.755)'
+  - Caller:          'hls::x_complex<float>::operator*=(hls::x_complex<float> const&) (.91.100.779)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 96, Column: 0 }
   - String:          ''''
@@ -989,7 +1113,7 @@ DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot
 Function:        _ZN3hls9x_complexIfEmlERKS1_.420
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::operator*=(hls::x_complex<float> const&) (.91.100.755)'
+  - Callee:          'hls::x_complex<float>::operator*=(hls::x_complex<float> const&) (.91.100.779)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 96, Column: 0 }
   - String:          ''' into '''
@@ -1003,14 +1127,14 @@ Pass:            reflow-inliner
 Name:            Inline
 DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                    Line: 155, Column: 0 }
-Function:        _ZN3hls9x_complexIfEdvERKf.67.759
+Function:        _ZN3hls9x_complexIfEdvERKf.67.783
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::x_complex<float>::operator/=(float const&) (.70)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 131, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'hls::x_complex<float>::operator/(float const&) (.67.759)'
+  - Caller:          'hls::x_complex<float>::operator/(float const&) (.67.783)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 155, Column: 0 }
   - String:          ''''
@@ -1022,7 +1146,7 @@ DebugLoc:        { File: ./welford_covariance.hpp, Line: 8, Column: 0 }
 Function:        _Z18welford_covarianceILi4EEviRN3hls6streamINS0_9x_complexIfEELi0EEES5_
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::x_complex(float const&) (.760)'
+  - Callee:          'hls::x_complex<float>::x_complex(float const&) (.784)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 50, Column: 0 }
   - String:          ''' into '''
@@ -1067,7 +1191,7 @@ DebugLoc:        { File: ./welford_covariance.hpp, Line: 8, Column: 0 }
 Function:        _Z18welford_covarianceILi4EEviRN3hls6streamINS0_9x_complexIfEELi0EEES5_
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::operator+(hls::x_complex<float> const&) (.756)'
+  - Callee:          'hls::x_complex<float>::operator+(hls::x_complex<float> const&) (.780)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 201, Column: 0 }
   - String:          ''' into '''
@@ -1112,7 +1236,7 @@ DebugLoc:        { File: ./welford_covariance.hpp, Line: 8, Column: 0 }
 Function:        _Z18welford_covarianceILi4EEviRN3hls6streamINS0_9x_complexIfEELi0EEES5_
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::operator/(float const&) (.67.759)'
+  - Callee:          'hls::x_complex<float>::operator/(float const&) (.67.783)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 155, Column: 0 }
   - String:          ''' into '''
@@ -1295,14 +1419,14 @@ Pass:            reflow-inliner
 Name:            Inline
 DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                    Line: 75, Column: 0 }
-Function:        _ZN3hls9x_complexIfEaSERKf.222.753
+Function:        _ZN3hls9x_complexIfEaSERKf.222.777
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::x_complex<float>::x_complex(float const&, float const&)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 48, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'hls::x_complex<float>::operator=(float const&) (.222.753)'
+  - Caller:          'hls::x_complex<float>::operator=(float const&) (.222.777)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 75, Column: 0 }
   - String:          ''''
@@ -1312,14 +1436,14 @@ Pass:            reflow-inliner
 Name:            Inline
 DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                    Line: 351, Column: 0 }
-Function:        _ZN3hls6x_conjIfEENS_9x_complexIT_EERS3_.750
+Function:        _ZN3hls6x_conjIfEENS_9x_complexIT_EERS3_.774
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::x_complex<float> hls::x_conj<float>(hls::x_complex<float> const&) (.73)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 343, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'hls::x_complex<float> hls::x_conj<float>(hls::x_complex<float>&) (.750)'
+  - Caller:          'hls::x_complex<float> hls::x_conj<float>(hls::x_complex<float>&) (.774)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 351, Column: 0 }
   - String:          ''''
@@ -1383,7 +1507,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver10qrf_givensIfEEviN3hls9x_complexIT_EES5_RS5_S6_S6_S6_S6_
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::real() (.60.752)'
+  - Callee:          'hls::x_complex<float>::real() (.63.776)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 65, Column: 0 }
   - String:          ''' into '''
@@ -1417,7 +1541,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver10qrf_givensIfEEviN3hls9x_complexIT_EES5_RS5_S6_S6_S6_S6_
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::imag() (.57.751)'
+  - Callee:          'hls::x_complex<float>::imag() (.60.775)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 70, Column: 0 }
   - String:          ''' into '''
@@ -1451,7 +1575,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver10qrf_givensIfEEviN3hls9x_complexIT_EES5_RS5_S6_S6_S6_S6_
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::operator=(float const&) (.222.753)'
+  - Callee:          'hls::x_complex<float>::operator=(float const&) (.222.777)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 75, Column: 0 }
   - String:          ''' into '''
@@ -1485,7 +1609,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver10qrf_givensIfEEviN3hls9x_complexIT_EES5_RS5_S6_S6_S6_S6_
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float> hls::x_conj<float>(hls::x_complex<float>&) (.750)'
+  - Callee:          'hls::x_complex<float> hls::x_conj<float>(hls::x_complex<float>&) (.774)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 351, Column: 0 }
   - String:          ''' into '''
@@ -1533,14 +1657,14 @@ Pass:            reflow-inliner
 Name:            Inline
 DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                    Line: 201, Column: 0 }
-Function:        _ZN3hls9x_complexIfEplERKS1_.757
+Function:        _ZN3hls9x_complexIfEplERKS1_.781
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::x_complex<float>::operator+=(hls::x_complex<float> const&) (.106.112)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 177, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'hls::x_complex<float>::operator+(hls::x_complex<float> const&) (.757)'
+  - Caller:          'hls::x_complex<float>::operator+(hls::x_complex<float> const&) (.781)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 201, Column: 0 }
   - String:          ''''
@@ -1570,7 +1694,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver6qrf_vmIN3hls9x_complexIfEEEET_S5_S5_S5_S5_
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::operator+(hls::x_complex<float> const&) (.757)'
+  - Callee:          'hls::x_complex<float>::operator+(hls::x_complex<float> const&) (.781)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 201, Column: 0 }
   - String:          ''' into '''
@@ -1740,7 +1864,7 @@ DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot
 Function:        _ZN3hls9x_complexIfEplERKS1_
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::operator+=(hls::x_complex<float> const&) (.106.112.758)'
+  - Callee:          'hls::x_complex<float>::operator+=(hls::x_complex<float> const&) (.106.112.782)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 177, Column: 0 }
   - String:          ''' into '''
@@ -2068,7 +2192,7 @@ DebugLoc:        { File: ./esprit_utils.hpp, Line: 29, Column: 0 }
 Function:        _Z23partition_least_squaresILi4EEviRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::operator=(float const&) (.222.753)'
+  - Callee:          'hls::x_complex<float>::operator=(float const&) (.222.777)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 75, Column: 0 }
   - String:          ''' into '''
@@ -2184,7 +2308,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver21back_substitute_recipIfEEvN3hls9x_complexIT_EERS5_
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::real() (.60.752)'
+  - Callee:          'hls::x_complex<float>::real() (.63.776)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 65, Column: 0 }
   - String:          ''' into '''
@@ -2201,7 +2325,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver21back_substitute_recipIfEEvN3hls9x_complexIT_EERS5_
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::imag() (.57.751)'
+  - Callee:          'hls::x_complex<float>::imag() (.60.775)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 70, Column: 0 }
   - String:          ''' into '''
@@ -2249,14 +2373,14 @@ Pass:            reflow-inliner
 Name:            Inline
 DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                    Line: 119, Column: 0 }
-Function:        _ZN3hls9x_complexIfEmlERKS1_.420.754
+Function:        _ZN3hls9x_complexIfEmlERKS1_.420.778
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::x_complex<float>::operator*=(hls::x_complex<float> const&) (.91.100)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 96, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'hls::x_complex<float>::operator*(hls::x_complex<float> const&) (.420.754)'
+  - Caller:          'hls::x_complex<float>::operator*(hls::x_complex<float> const&) (.420.778)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 119, Column: 0 }
   - String:          ''''
@@ -2354,7 +2478,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver17backSubstituteAltILi3ENS0_20backSubstituteTraitsILi3EN3hls9x_complexIfEES5_EES5_S5_EEvPAT__KT1_PAT__T2_Ri
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::operator*(hls::x_complex<float> const&) (.420.754)'
+  - Callee:          'hls::x_complex<float>::operator*(hls::x_complex<float> const&) (.420.778)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 119, Column: 0 }
   - String:          ''' into '''
@@ -2371,7 +2495,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver17backSubstituteAltILi3ENS0_20backSubstituteTraitsILi3EN3hls9x_complexIfEES5_EES5_S5_EEvPAT__KT1_PAT__T2_Ri
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::operator+(hls::x_complex<float> const&) (.756)'
+  - Callee:          'hls::x_complex<float>::operator+(hls::x_complex<float> const&) (.780)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 201, Column: 0 }
   - String:          ''' into '''
@@ -2473,7 +2597,7 @@ DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hl
 Function:        _ZN2xf6solver18matrixMultiplyAlt2INS0_11NoTransposeES2_Li3ELi3ELi3ELi3ELi3ELi3ENS0_20matrixMultiplyTraitsIS2_S2_Li3ELi3ELi3ELi3EN3hls9x_complexIfEES6_EES6_S6_EEvPAT2__KT8_PAT4__S9_PAT6__T9_
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::operator+(hls::x_complex<float> const&) (.756)'
+  - Callee:          'hls::x_complex<float>::operator+(hls::x_complex<float> const&) (.780)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 201, Column: 0 }
   - String:          ''' into '''
@@ -2676,7 +2800,7 @@ DebugLoc:        { File: ./esprit_utils.hpp, Line: 71, Column: 0 }
 Function:        _Z12clip_to_zeroILi3EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_f
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::real() (.60.752)'
+  - Callee:          'hls::x_complex<float>::real() (.63.776)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 65, Column: 0 }
   - String:          ''' into '''
@@ -2691,7 +2815,7 @@ DebugLoc:        { File: ./esprit_utils.hpp, Line: 71, Column: 0 }
 Function:        _Z12clip_to_zeroILi3EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_f
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::imag() (.57.751)'
+  - Callee:          'hls::x_complex<float>::imag() (.60.775)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 70, Column: 0 }
   - String:          ''' into '''
@@ -3078,7 +3202,7 @@ DebugLoc:        { File: ./doa_retrieval.hpp, Line: 11, Column: 0 }
 Function:        _Z13retrieve_doasILi3EEvfffRN3hls6streamINS0_9x_complexIfEELi0EEERNS1_IfLi0EEE
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::imag() (.57)'
+  - Callee:          'hls::x_complex<float>::imag() (.60)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 70, Column: 0 }
   - String:          ''' into '''
@@ -3093,7 +3217,7 @@ DebugLoc:        { File: ./doa_retrieval.hpp, Line: 11, Column: 0 }
 Function:        _Z13retrieve_doasILi3EEvfffRN3hls6streamINS0_9x_complexIfEELi0EEERNS1_IfLi0EEE
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::x_complex<float>::real() (.60)'
+  - Callee:          'hls::x_complex<float>::real() (.63)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 65, Column: 0 }
   - String:          ''' into '''
@@ -3330,7 +3454,7 @@ Pass:            reflow-array-partition
 Name:            ArrayXform
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp', 
                    Line: 655, Column: 15 }
-Function:        _ZN2xf6solver14matrixMultiplyINS0_11NoTransposeES2_Li4ELi4ELi4ELi4ELi4ELi4EN3hls9x_complexIfEES5_27my_qr_iteration_mmul_traitsILi4EEEEvRNS3_6streamIT7_Li0EEESB_RNS8_IT8_Li0EEE.761
+Function:        _ZN2xf6solver14matrixMultiplyINS0_11NoTransposeES2_Li4ELi4ELi4ELi4ELi4ELi4EN3hls9x_complexIfEES5_27my_qr_iteration_mmul_traitsILi4EEEEvRNS3_6streamIT7_Li0EEESB_RNS8_IT8_Li0EEE.786
 Args:            
   - String:          'Applying '
   - String:          array_partition
@@ -3349,7 +3473,7 @@ Pass:            reflow-array-partition
 Name:            ArrayXform
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp', 
                    Line: 655, Column: 15 }
-Function:        _ZN2xf6solver14matrixMultiplyINS0_11NoTransposeES2_Li4ELi4ELi4ELi4ELi4ELi4EN3hls9x_complexIfEES5_27my_qr_iteration_mmul_traitsILi4EEEEvRNS3_6streamIT7_Li0EEESB_RNS8_IT8_Li0EEE.761
+Function:        _ZN2xf6solver14matrixMultiplyINS0_11NoTransposeES2_Li4ELi4ELi4ELi4ELi4ELi4EN3hls9x_complexIfEES5_27my_qr_iteration_mmul_traitsILi4EEEEvRNS3_6streamIT7_Li0EEESB_RNS8_IT8_Li0EEE.786
 Args:            
   - String:          'Applying '
   - String:          array_partition
@@ -3368,7 +3492,7 @@ Pass:            reflow-array-partition
 Name:            ArrayXform
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp', 
                    Line: 656, Column: 15 }
-Function:        _ZN2xf6solver14matrixMultiplyINS0_11NoTransposeES2_Li4ELi4ELi4ELi4ELi4ELi4EN3hls9x_complexIfEES5_27my_qr_iteration_mmul_traitsILi4EEEEvRNS3_6streamIT7_Li0EEESB_RNS8_IT8_Li0EEE.761
+Function:        _ZN2xf6solver14matrixMultiplyINS0_11NoTransposeES2_Li4ELi4ELi4ELi4ELi4ELi4EN3hls9x_complexIfEES5_27my_qr_iteration_mmul_traitsILi4EEEEvRNS3_6streamIT7_Li0EEESB_RNS8_IT8_Li0EEE.786
 Args:            
   - String:          'Applying '
   - String:          array_partition
@@ -3387,7 +3511,7 @@ Pass:            reflow-array-partition
 Name:            ArrayXform
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp', 
                    Line: 656, Column: 15 }
-Function:        _ZN2xf6solver14matrixMultiplyINS0_11NoTransposeES2_Li4ELi4ELi4ELi4ELi4ELi4EN3hls9x_complexIfEES5_27my_qr_iteration_mmul_traitsILi4EEEEvRNS3_6streamIT7_Li0EEESB_RNS8_IT8_Li0EEE.761
+Function:        _ZN2xf6solver14matrixMultiplyINS0_11NoTransposeES2_Li4ELi4ELi4ELi4ELi4ELi4EN3hls9x_complexIfEES5_27my_qr_iteration_mmul_traitsILi4EEEEvRNS3_6streamIT7_Li0EEESB_RNS8_IT8_Li0EEE.786
 Args:            
   - String:          'Applying '
   - String:          array_partition
@@ -3724,22 +3848,6 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 71, Column: 40 }
-Function:        _Z12qr_iterationILi3EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_i
-Args:            
-  - String:          'Aggregating '
-  - HwTyName:        'fifo (hls::stream)'
-  - String:          ' variable '''
-  - Name:            matrixTinStrm
-  - String:          ''' with '
-  - AggregateTypeName: 'compact=bit'
-  - String:          ' mode in '
-  - Bitwidth:        '64'
-  - String:          '-bits'
-...
---- !Passed
-Pass:            reflow-aggr
-Name:            AggrSucc
 DebugLoc:        { File: ./esprit.hpp, Line: 44, Column: 37 }
 Function:        _Z6espritILi4EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERifff
 Args:            
@@ -3763,6 +3871,22 @@ Args:
   - HwTyName:        'fifo (hls::stream)'
   - String:          ' variable '''
   - Name:            matrixToutStrm
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '64'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: ./esprit.hpp, Line: 42, Column: 37 }
+Function:        _Z6espritILi4EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERifff
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            matrixPsiStrm
   - String:          ''' with '
   - AggregateTypeName: 'compact=bit'
   - String:          ' mode in '
@@ -3804,13 +3928,29 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: ./esprit.hpp, Line: 42, Column: 37 }
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 71, Column: 40 }
+Function:        _Z12qr_iterationILi3EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_i
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            matrixTinStrm
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '64'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: ./esprit.hpp, Line: 38, Column: 37 }
 Function:        _Z6espritILi4EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERifff
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
   - String:          ' variable '''
-  - Name:            matrixPsiStrm
+  - Name:            matrixLeastSquaresBStrm
   - String:          ''' with '
   - AggregateTypeName: 'compact=bit'
   - String:          ' mode in '
@@ -3837,13 +3977,13 @@ Args:
 Pass:            reflow-aggr
 Name:            AggrSucc
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qr_inverse.hpp', 
-                   Line: 111, Column: 54 }
+                   Line: 107, Column: 54 }
 Function:        _ZN2xf6solver9qrInverseILi3EN3hls9x_complexIfEES4_NS0_15qrInverseTraitsILi3ES4_S4_EEEEvRNS2_6streamIT0_Li0EEERNS7_IT1_Li0EEERi
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
   - String:          ' variable '''
-  - Name:            matrixInverseRStrm
+  - Name:            matrixQStrm
   - String:          ''' with '
   - AggregateTypeName: 'compact=bit'
   - String:          ' mode in '
@@ -3854,13 +3994,13 @@ Args:
 Pass:            reflow-aggr
 Name:            AggrSucc
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qr_inverse.hpp', 
-                   Line: 107, Column: 54 }
+                   Line: 111, Column: 54 }
 Function:        _ZN2xf6solver9qrInverseILi3EN3hls9x_complexIfEES4_NS0_15qrInverseTraitsILi3ES4_S4_EEEEvRNS2_6streamIT0_Li0EEERNS7_IT1_Li0EEERi
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
   - String:          ' variable '''
-  - Name:            matrixQStrm
+  - Name:            matrixInverseRStrm
   - String:          ''' with '
   - AggregateTypeName: 'compact=bit'
   - String:          ' mode in '
@@ -3919,38 +4059,6 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: ./esprit.hpp, Line: 38, Column: 37 }
-Function:        _Z6espritILi4EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERifff
-Args:            
-  - String:          'Aggregating '
-  - HwTyName:        'fifo (hls::stream)'
-  - String:          ' variable '''
-  - Name:            matrixLeastSquaresBStrm
-  - String:          ''' with '
-  - AggregateTypeName: 'compact=bit'
-  - String:          ' mode in '
-  - Bitwidth:        '64'
-  - String:          '-bits'
-...
---- !Passed
-Pass:            reflow-aggr
-Name:            AggrSucc
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 163, Column: 40 }
-Function:        _Z12qr_iterationILi4EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_i
-Args:            
-  - String:          'Aggregating '
-  - HwTyName:        'fifo (hls::stream)'
-  - String:          ' variable '''
-  - Name:            matrixTinStrm
-  - String:          ''' with '
-  - AggregateTypeName: 'compact=bit'
-  - String:          ' mode in '
-  - Bitwidth:        '64'
-  - String:          '-bits'
-...
---- !Passed
-Pass:            reflow-aggr
-Name:            AggrSucc
 DebugLoc:        { File: ./esprit.hpp, Line: 32, Column: 37 }
 Function:        _Z6espritILi4EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERifff
 Args:            
@@ -3983,13 +4091,13 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 167, Column: 37 }
-Function:        _Z12qr_iterationILi4EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_i
+DebugLoc:        { File: ./esprit.hpp, Line: 30, Column: 37 }
+Function:        _Z6espritILi4EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERifff
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
   - String:          ' variable '''
-  - Name:            matrixUinStrm
+  - Name:            matrixCovarianceStrm
   - String:          ''' with '
   - AggregateTypeName: 'compact=bit'
   - String:          ' mode in '
@@ -4063,22 +4171,6 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: ./qr_iteration.hpp, Line: 124, Column: 37 }
-Function:        _Z19qr_single_iterationILi4EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_S5_
-Args:            
-  - String:          'Aggregating '
-  - HwTyName:        'fifo (hls::stream)'
-  - String:          ' variable '''
-  - Name:            matrixQStrm1
-  - String:          ''' with '
-  - AggregateTypeName: 'compact=bit'
-  - String:          ' mode in '
-  - Bitwidth:        '64'
-  - String:          '-bits'
-...
---- !Passed
-Pass:            reflow-aggr
-Name:            AggrSucc
 DebugLoc:        { File: ./qr_iteration.hpp, Line: 130, Column: 37 }
 Function:        _Z19qr_single_iterationILi4EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_S5_
 Args:            
@@ -4095,13 +4187,13 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: ./esprit.hpp, Line: 30, Column: 37 }
-Function:        _Z6espritILi4EEvRK11esprit_argsRN3hls6streamINS3_9x_complexIfEELi0EEERNS4_IfLi0EEERifff
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 167, Column: 37 }
+Function:        _Z12qr_iterationILi4EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_i
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
   - String:          ' variable '''
-  - Name:            matrixCovarianceStrm
+  - Name:            matrixUinStrm
   - String:          ''' with '
   - AggregateTypeName: 'compact=bit'
   - String:          ' mode in '
@@ -4111,14 +4203,13 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
-                   Line: 755, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E26my_qr_iteration_qrf_traitsILi4EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 124, Column: 37 }
+Function:        _Z19qr_single_iterationILi4EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_S5_
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
   - String:          ' variable '''
-  - Name:            rotations_0
+  - Name:            matrixQStrm1
   - String:          ''' with '
   - AggregateTypeName: 'compact=bit'
   - String:          ' mode in '
@@ -4128,14 +4219,13 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
-                   Line: 755, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E26my_qr_iteration_qrf_traitsILi4EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 163, Column: 40 }
+Function:        _Z12qr_iterationILi4EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_i
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
   - String:          ' variable '''
-  - Name:            rotations_1
+  - Name:            matrixTinStrm
   - String:          ''' with '
   - AggregateTypeName: 'compact=bit'
   - String:          ' mode in '
@@ -4145,229 +4235,8 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
-                   Line: 755, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E26my_qr_iteration_qrf_traitsILi4EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
-Args:            
-  - String:          'Aggregating '
-  - HwTyName:        'fifo (hls::stream)'
-  - String:          ' variable '''
-  - Name:            rotations_2
-  - String:          ''' with '
-  - AggregateTypeName: 'compact=bit'
-  - String:          ' mode in '
-  - Bitwidth:        '64'
-  - String:          '-bits'
-...
---- !Passed
-Pass:            reflow-aggr
-Name:            AggrSucc
-DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
-                   Line: 755, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E26my_qr_iteration_qrf_traitsILi4EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
-Args:            
-  - String:          'Aggregating '
-  - HwTyName:        'fifo (hls::stream)'
-  - String:          ' variable '''
-  - Name:            rotations_3
-  - String:          ''' with '
-  - AggregateTypeName: 'compact=bit'
-  - String:          ' mode in '
-  - Bitwidth:        '64'
-  - String:          '-bits'
-...
---- !Passed
-Pass:            reflow-aggr
-Name:            AggrSucc
-DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
-                   Line: 755, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E26my_qr_iteration_qrf_traitsILi4EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
-Args:            
-  - String:          'Aggregating '
-  - HwTyName:        'fifo (hls::stream)'
-  - String:          ' variable '''
-  - Name:            rotations_4
-  - String:          ''' with '
-  - AggregateTypeName: 'compact=bit'
-  - String:          ' mode in '
-  - Bitwidth:        '64'
-  - String:          '-bits'
-...
---- !Passed
-Pass:            reflow-aggr
-Name:            AggrSucc
-DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
-                   Line: 755, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb1ELi3ELi3ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
-Args:            
-  - String:          'Aggregating '
-  - HwTyName:        'fifo (hls::stream)'
-  - String:          ' variable '''
-  - Name:            rotations_0
-  - String:          ''' with '
-  - AggregateTypeName: 'compact=bit'
-  - String:          ' mode in '
-  - Bitwidth:        '64'
-  - String:          '-bits'
-...
---- !Passed
-Pass:            reflow-aggr
-Name:            AggrSucc
-DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
-                   Line: 755, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb1ELi3ELi3ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
-Args:            
-  - String:          'Aggregating '
-  - HwTyName:        'fifo (hls::stream)'
-  - String:          ' variable '''
-  - Name:            rotations_1
-  - String:          ''' with '
-  - AggregateTypeName: 'compact=bit'
-  - String:          ' mode in '
-  - Bitwidth:        '64'
-  - String:          '-bits'
-...
---- !Passed
-Pass:            reflow-aggr
-Name:            AggrSucc
-DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
-                   Line: 755, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb1ELi3ELi3ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
-Args:            
-  - String:          'Aggregating '
-  - HwTyName:        'fifo (hls::stream)'
-  - String:          ' variable '''
-  - Name:            rotations_2
-  - String:          ''' with '
-  - AggregateTypeName: 'compact=bit'
-  - String:          ' mode in '
-  - Bitwidth:        '64'
-  - String:          '-bits'
-...
---- !Passed
-Pass:            reflow-aggr
-Name:            AggrSucc
-DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
-                   Line: 755, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb1ELi3ELi3ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
-Args:            
-  - String:          'Aggregating '
-  - HwTyName:        'fifo (hls::stream)'
-  - String:          ' variable '''
-  - Name:            rotations_3
-  - String:          ''' with '
-  - AggregateTypeName: 'compact=bit'
-  - String:          ' mode in '
-  - Bitwidth:        '64'
-  - String:          '-bits'
-...
---- !Passed
-Pass:            reflow-aggr
-Name:            AggrSucc
-DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
-                   Line: 755, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb1ELi3ELi3ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
-Args:            
-  - String:          'Aggregating '
-  - HwTyName:        'fifo (hls::stream)'
-  - String:          ' variable '''
-  - Name:            rotations_4
-  - String:          ''' with '
-  - AggregateTypeName: 'compact=bit'
-  - String:          ' mode in '
-  - Bitwidth:        '64'
-  - String:          '-bits'
-...
---- !Passed
-Pass:            reflow-aggr
-Name:            AggrSucc
-DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
-                   Line: 755, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi3ELi3E26my_qr_iteration_qrf_traitsILi3EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
-Args:            
-  - String:          'Aggregating '
-  - HwTyName:        'fifo (hls::stream)'
-  - String:          ' variable '''
-  - Name:            rotations_0
-  - String:          ''' with '
-  - AggregateTypeName: 'compact=bit'
-  - String:          ' mode in '
-  - Bitwidth:        '64'
-  - String:          '-bits'
-...
---- !Passed
-Pass:            reflow-aggr
-Name:            AggrSucc
-DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
-                   Line: 755, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi3ELi3E26my_qr_iteration_qrf_traitsILi3EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
-Args:            
-  - String:          'Aggregating '
-  - HwTyName:        'fifo (hls::stream)'
-  - String:          ' variable '''
-  - Name:            rotations_1
-  - String:          ''' with '
-  - AggregateTypeName: 'compact=bit'
-  - String:          ' mode in '
-  - Bitwidth:        '64'
-  - String:          '-bits'
-...
---- !Passed
-Pass:            reflow-aggr
-Name:            AggrSucc
-DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
-                   Line: 755, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi3ELi3E26my_qr_iteration_qrf_traitsILi3EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
-Args:            
-  - String:          'Aggregating '
-  - HwTyName:        'fifo (hls::stream)'
-  - String:          ' variable '''
-  - Name:            rotations_2
-  - String:          ''' with '
-  - AggregateTypeName: 'compact=bit'
-  - String:          ' mode in '
-  - Bitwidth:        '64'
-  - String:          '-bits'
-...
---- !Passed
-Pass:            reflow-aggr
-Name:            AggrSucc
-DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
-                   Line: 755, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi3ELi3E26my_qr_iteration_qrf_traitsILi3EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
-Args:            
-  - String:          'Aggregating '
-  - HwTyName:        'fifo (hls::stream)'
-  - String:          ' variable '''
-  - Name:            rotations_3
-  - String:          ''' with '
-  - AggregateTypeName: 'compact=bit'
-  - String:          ' mode in '
-  - Bitwidth:        '64'
-  - String:          '-bits'
-...
---- !Passed
-Pass:            reflow-aggr
-Name:            AggrSucc
-DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
-                   Line: 755, Column: 29 }
-Function:        _ZN2xf6solver7qrf_altILb0ELi3ELi3E26my_qr_iteration_qrf_traitsILi3EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
-Args:            
-  - String:          'Aggregating '
-  - HwTyName:        'fifo (hls::stream)'
-  - String:          ' variable '''
-  - Name:            rotations_4
-  - String:          ''' with '
-  - AggregateTypeName: 'compact=bit'
-  - String:          ' mode in '
-  - Bitwidth:        '64'
-  - String:          '-bits'
-...
---- !Passed
-Pass:            reflow-aggr
-Name:            AggrSucc
-DebugLoc:        { File: top.cpp, Line: 7, Column: 0 }
-Function:        _Z3topP13top_axil_argsRN3hls6streamINS1_9x_complexIfEELi0EEERNS2_IfLi0EEERNS2_IiLi0EEE
+DebugLoc:        { File: top.cpp, Line: 128, Column: 37 }
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
 Args:            
   - String:          'Aggregating '
   - HwTyName:        'fifo (hls::stream)'
@@ -4379,6 +4248,261 @@ Args:
   - Bitwidth:        '64'
   - String:          '-bits'
 ...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
+                   Line: 755, Column: 29 }
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E26my_qr_iteration_qrf_traitsILi4EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            rotations_0
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '64'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
+                   Line: 755, Column: 29 }
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E26my_qr_iteration_qrf_traitsILi4EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            rotations_1
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '64'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
+                   Line: 755, Column: 29 }
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E26my_qr_iteration_qrf_traitsILi4EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            rotations_2
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '64'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
+                   Line: 755, Column: 29 }
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E26my_qr_iteration_qrf_traitsILi4EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            rotations_3
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '64'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
+                   Line: 755, Column: 29 }
+Function:        _ZN2xf6solver7qrf_altILb0ELi4ELi4E26my_qr_iteration_qrf_traitsILi4EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            rotations_4
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '64'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
+                   Line: 755, Column: 29 }
+Function:        _ZN2xf6solver7qrf_altILb1ELi3ELi3ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            rotations_0
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '64'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
+                   Line: 755, Column: 29 }
+Function:        _ZN2xf6solver7qrf_altILb1ELi3ELi3ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            rotations_1
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '64'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
+                   Line: 755, Column: 29 }
+Function:        _ZN2xf6solver7qrf_altILb1ELi3ELi3ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            rotations_2
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '64'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
+                   Line: 755, Column: 29 }
+Function:        _ZN2xf6solver7qrf_altILb1ELi3ELi3ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            rotations_3
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '64'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
+                   Line: 755, Column: 29 }
+Function:        _ZN2xf6solver7qrf_altILb1ELi3ELi3ENS0_9qrfTraitsEN3hls9x_complexIfEES5_EEvRNS3_6streamIT3_Li0EEERNS6_IT4_Li0EEESC_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            rotations_4
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '64'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
+                   Line: 755, Column: 29 }
+Function:        _ZN2xf6solver7qrf_altILb0ELi3ELi3E26my_qr_iteration_qrf_traitsILi3EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            rotations_0
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '64'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
+                   Line: 755, Column: 29 }
+Function:        _ZN2xf6solver7qrf_altILb0ELi3ELi3E26my_qr_iteration_qrf_traitsILi3EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            rotations_1
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '64'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
+                   Line: 755, Column: 29 }
+Function:        _ZN2xf6solver7qrf_altILb0ELi3ELi3E26my_qr_iteration_qrf_traitsILi3EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            rotations_2
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '64'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
+                   Line: 755, Column: 29 }
+Function:        _ZN2xf6solver7qrf_altILb0ELi3ELi3E26my_qr_iteration_qrf_traitsILi3EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            rotations_3
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '64'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
+                   Line: 755, Column: 29 }
+Function:        _ZN2xf6solver7qrf_altILb0ELi3ELi3E26my_qr_iteration_qrf_traitsILi3EEN3hls9x_complexIfEES6_EEvRNS4_6streamIT3_Li0EEERNS7_IT4_Li0EEESD_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            rotations_4
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '64'
+  - String:          '-bits'
+...
 --- !Missed
 Pass:            reflow-burst-inference
 Name:            CouldNotAnalyzeBoundsPattern
@@ -4462,6 +4586,30 @@ Args:
   - String:          '''('
   - LoopLoc:         './welford_covariance.hpp:9:34'
   - String:          ') . Requires loop in simplify form and with single exit.'
+...
+--- !Passed
+Pass:            reflow-occurrence-inference
+Name:            OccurrenceInference
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 205, Column: 27 }
+Function:        _Z12qr_iterationILi4EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_i
+Args:            
+  - String:          'Occurrence cycles within '''
+  - LoopName:        VITIS_LOOP_205_8
+  - String:          '''('
+  - LoopLoc:         './qr_iteration.hpp:205:27'
+  - String:          ') has been inferred.'
+...
+--- !Passed
+Pass:            reflow-occurrence-inference
+Name:            OccurrenceInference
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 204, Column: 23 }
+Function:        _Z12qr_iterationILi4EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_S5_i
+Args:            
+  - String:          'Occurrence cycles within '''
+  - LoopName:        VITIS_LOOP_204_7
+  - String:          '''('
+  - LoopLoc:         './qr_iteration.hpp:204:23'
+  - String:          ') has been inferred.'
 ...
 --- !Passed
 Pass:            reflow-occurrence-inference
@@ -4485,6 +4633,30 @@ Args:
   - LoopName:        VITIS_LOOP_173_1
   - String:          '''('
   - LoopLoc:         './qr_iteration.hpp:173:20'
+  - String:          ') has been inferred.'
+...
+--- !Passed
+Pass:            reflow-occurrence-inference
+Name:            OccurrenceInference
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 96, Column: 26 }
+Function:        _Z12qr_iterationILi3EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_i
+Args:            
+  - String:          'Occurrence cycles within '''
+  - LoopName:        VITIS_LOOP_96_6
+  - String:          '''('
+  - LoopLoc:         './qr_iteration.hpp:96:26'
+  - String:          ') has been inferred.'
+...
+--- !Passed
+Pass:            reflow-occurrence-inference
+Name:            OccurrenceInference
+DebugLoc:        { File: ./qr_iteration.hpp, Line: 95, Column: 22 }
+Function:        _Z12qr_iterationILi3EEvRN3hls6streamINS0_9x_complexIfEELi0EEES5_i
+Args:            
+  - String:          'Occurrence cycles within '''
+  - LoopName:        VITIS_LOOP_95_5
+  - String:          '''('
+  - LoopLoc:         './qr_iteration.hpp:95:22'
   - String:          ') has been inferred.'
 ...
 --- !HLSReportInfo
@@ -5128,7 +5300,7 @@ Pass:            reflow-auto-array-partition
 Name:            AutoParallelPerformanceDrivenVerbosePassed
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
                    Line: 734, Column: 0 }
-Function:        _Z3topP13top_axil_argsRN3hls6streamINS1_9x_complexIfEELi0EEERNS2_IfLi0EEERNS2_IiLi0EEE
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
 Args:            
   - PragmaType:      array_partition
   - String:          ' '
@@ -5151,7 +5323,7 @@ Pass:            reflow-auto-array-partition
 Name:            AutoArrayXform
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
                    Line: 787, Column: 9 }
-Function:        _Z3topP13top_axil_argsRN3hls6streamINS1_9x_complexIfEELi0EEERNS2_IfLi0EEERNS2_IiLi0EEE
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
 Args:            
   - String:          'Inferring pragma '''
   - PragmaType:      array_partition
@@ -5171,7 +5343,7 @@ Pass:            reflow-auto-array-partition
 Name:            AutoParallelPerformanceDrivenVerbosePassed
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
                    Line: 734, Column: 0 }
-Function:        _Z3topP13top_axil_argsRN3hls6streamINS1_9x_complexIfEELi0EEERNS2_IfLi0EEERNS2_IiLi0EEE
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
 Args:            
   - PragmaType:      array_partition
   - String:          ' '
@@ -5194,7 +5366,7 @@ Pass:            reflow-auto-array-partition
 Name:            AutoArrayXform
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
                    Line: 787, Column: 9 }
-Function:        _Z3topP13top_axil_argsRN3hls6streamINS1_9x_complexIfEELi0EEERNS2_IfLi0EEERNS2_IiLi0EEE
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
 Args:            
   - String:          'Inferring pragma '''
   - PragmaType:      array_partition
@@ -5214,7 +5386,7 @@ Pass:            reflow-auto-array-partition
 Name:            AutoParallelPerformanceDrivenVerbosePassed
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
                    Line: 734, Column: 0 }
-Function:        _Z3topP13top_axil_argsRN3hls6streamINS1_9x_complexIfEELi0EEERNS2_IfLi0EEERNS2_IiLi0EEE
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
 Args:            
   - PragmaType:      array_partition
   - String:          ' '
@@ -5237,7 +5409,7 @@ Pass:            reflow-auto-array-partition
 Name:            AutoArrayXform
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
                    Line: 787, Column: 9 }
-Function:        _Z3topP13top_axil_argsRN3hls6streamINS1_9x_complexIfEELi0EEERNS2_IfLi0EEERNS2_IiLi0EEE
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
 Args:            
   - String:          'Inferring pragma '''
   - PragmaType:      array_partition
@@ -5257,7 +5429,7 @@ Pass:            reflow-array-partition
 Name:            ArrayXform
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
                    Line: 734, Column: 0 }
-Function:        _Z3topP13top_axil_argsRN3hls6streamINS1_9x_complexIfEELi0EEERNS2_IfLi0EEERNS2_IiLi0EEE
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
 Args:            
   - String:          'Applying '
   - String:          array_partition
@@ -5276,7 +5448,7 @@ Pass:            reflow-array-partition
 Name:            ArrayXform
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
                    Line: 734, Column: 0 }
-Function:        _Z3topP13top_axil_argsRN3hls6streamINS1_9x_complexIfEELi0EEERNS2_IfLi0EEERNS2_IiLi0EEE
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
 Args:            
   - String:          'Applying '
   - String:          array_partition
@@ -5295,7 +5467,7 @@ Pass:            reflow-array-partition
 Name:            ArrayXform
 DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp', 
                    Line: 734, Column: 0 }
-Function:        _Z3topP13top_axil_argsRN3hls6streamINS1_9x_complexIfEELi0EEERNS2_IfLi0EEERNS2_IiLi0EEE
+Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
 Args:            
   - String:          'Applying '
   - String:          array_partition

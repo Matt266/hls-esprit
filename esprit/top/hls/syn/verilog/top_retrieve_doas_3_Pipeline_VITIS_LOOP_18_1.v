@@ -77,7 +77,7 @@ reg    Phasors_re_we0_local;
 wire   [31:0] empty_fu_124_p1;
 reg    Phasors_re_ce0_local;
 reg    Phasors_im_we0_local;
-wire   [31:0] empty_92_fu_129_p1;
+wire   [31:0] empty_106_fu_129_p1;
 reg    Phasors_im_ce0_local;
 wire   [31:0] trunc_ln20_fu_110_p1;
 wire   [31:0] trunc_ln20_1_fu_114_p4;
@@ -273,7 +273,7 @@ assign Phasors_im_address0 = zext_ln18_fu_105_p1;
 
 assign Phasors_im_ce0 = Phasors_im_ce0_local;
 
-assign Phasors_im_d0 = empty_92_fu_129_p1;
+assign Phasors_im_d0 = empty_106_fu_129_p1;
 
 assign Phasors_im_we0 = Phasors_im_we0_local;
 
@@ -313,7 +313,7 @@ assign ap_loop_exit_ready = ap_condition_exit_pp0_iter0_stage0;
 
 assign ap_ready = ap_ready_sig;
 
-assign empty_92_fu_129_p1 = trunc_ln20_1_fu_114_p4;
+assign empty_106_fu_129_p1 = trunc_ln20_1_fu_114_p4;
 
 assign empty_fu_124_p1 = trunc_ln20_fu_110_p1;
 

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_4_Pipeline_calc_mean_next'
 ================================================================
-* Date:           Thu Jul 10 10:28:02 2025
+* Date:           Fri Jul 11 15:53:32 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -197,9 +197,9 @@ ST_8 : Operation 116 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_
 ST_8 : Operation 117 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 117 'ret' 'ret_ln0' <Predicate = (icmp_ln24)> <Delay = 0.42>
 
 State 9 <SV = 8> <Delay = 13.0>
-ST_9 : Operation 84 [1/1] (0.00ns)   --->   "%specpipeline_ln25 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6" [./welford_covariance.hpp:25->./esprit.hpp:51]   --->   Operation 84 'specpipeline' 'specpipeline_ln25' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 84 [1/1] (0.00ns)   --->   "%specpipeline_ln25 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15" [./welford_covariance.hpp:25->./esprit.hpp:51]   --->   Operation 84 'specpipeline' 'specpipeline_ln25' <Predicate = true> <Delay = 0.00>
 ST_9 : Operation 85 [1/1] (0.00ns)   --->   "%speclooptripcount_ln24 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4" [./welford_covariance.hpp:24->./esprit.hpp:51]   --->   Operation 85 'speclooptripcount' 'speclooptripcount_ln24' <Predicate = true> <Delay = 0.00>
-ST_9 : Operation 86 [1/1] (0.00ns)   --->   "%specloopname_ln24 = specloopname void @_ssdm_op_SpecLoopName, void @empty_19" [./welford_covariance.hpp:24->./esprit.hpp:51]   --->   Operation 86 'specloopname' 'specloopname_ln24' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 86 [1/1] (0.00ns)   --->   "%specloopname_ln24 = specloopname void @_ssdm_op_SpecLoopName, void @empty_35" [./welford_covariance.hpp:24->./esprit.hpp:51]   --->   Operation 86 'specloopname' 'specloopname_ln24' <Predicate = true> <Delay = 0.00>
 ST_9 : Operation 87 [1/2] (12.6ns)   --->   "%mean_next_re = fadd i32 %tmp_re, i32 %tmp_re_3" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 87 'fadd' 'mean_next_re' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
 ST_9 : Operation 88 [1/2] (12.6ns)   --->   "%mean_next_im = fadd i32 %tmp_im, i32 %tmp_im_3" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 88 'fadd' 'mean_next_im' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
 ST_9 : Operation 89 [1/1] (0.42ns)   --->   "%store_ln181 = store i32 %mean_next_im, i32 %mux_case_2214503_i" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51]   --->   Operation 89 'store' 'store_ln181' <Predicate = (trunc_ln24 == 2)> <Delay = 0.42>
@@ -259,7 +259,7 @@ The critical path consists of the following:
  <State 9>: 13.080ns
 The critical path consists of the following:
 	'fadd' operation 32 bit ('mean_next.im', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51) [97]  (12.653 ns)
-	'store' operation 0 bit ('store_ln181', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51) of variable 'mean_next.im', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51 on local variable 'mux_case_2214503_i' [100]  (0.427 ns)
+	'store' operation 0 bit ('store_ln181', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51) of variable 'mean_next.im', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:26->./esprit.hpp:51 on local variable 'mux_case_3215510_i' [112]  (0.427 ns)
 
 
 ============================================================

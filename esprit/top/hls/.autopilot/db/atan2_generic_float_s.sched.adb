@@ -1909,7 +1909,7 @@
 					<Obj>
 						<type>0</type>
 						<id>39</id>
-						<name>tmp_23</name>
+						<name>tmp_109</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>702</lineNumber>
@@ -2539,7 +2539,7 @@
 					<Obj>
 						<type>0</type>
 						<id>50</id>
-						<name>tmp_24</name>
+						<name>tmp_110</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>702</lineNumber>
@@ -3052,7 +3052,7 @@
 					<Obj>
 						<type>0</type>
 						<id>59</id>
-						<name>tmp_28</name>
+						<name>tmp_111</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>702</lineNumber>
@@ -3167,7 +3167,7 @@
 					<Obj>
 						<type>0</type>
 						<id>61</id>
-						<name>tmp_29</name>
+						<name>tmp_112</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>702</lineNumber>
@@ -4136,7 +4136,7 @@
 					<Obj>
 						<type>0</type>
 						<id>78</id>
-						<name>tmp_30</name>
+						<name>tmp_113</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>702</lineNumber>
@@ -4366,7 +4366,7 @@
 					<Obj>
 						<type>0</type>
 						<id>82</id>
-						<name>tmp_6</name>
+						<name>tmp_31</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>702</lineNumber>
@@ -4540,7 +4540,7 @@
 					<Obj>
 						<type>0</type>
 						<id>85</id>
-						<name>bitcast_ln755</name>
+						<name>bitcast_ln758</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_cordic.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>702</lineNumber>

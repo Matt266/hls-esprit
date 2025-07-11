@@ -40,7 +40,7 @@ newFuncRoot:0 %i = alloca i32 1
 
 <Node id="4" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorCovarianceEigvalsStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+newFuncRoot:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorCovarianceEigvalsStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -85,10 +85,10 @@ newFuncRoot:3 %br_ln43 = br void %for.body.i
 
 <Node id="8" bw="3" op_0_bw="3" op_1_bw="0">
 <![CDATA[
-for.body.i:0 %i_7 = load i3 %i
+for.body.i:0 %i_10 = load i3 %i
 
 ]]></Node>
-<StgValue><ssdm name="i_7"/></StgValue>
+<StgValue><ssdm name="i_10"/></StgValue>
 </operation>
 
 <operation id="10" st_id="1" stage="1" lat="1">
@@ -100,7 +100,7 @@ for.body.i:0 %i_7 = load i3 %i
 
 <Node id="9" bw="1" op_0_bw="3" op_1_bw="3">
 <![CDATA[
-for.body.i:1 %icmp_ln43 = icmp_eq  i3 %i_7, i3 4
+for.body.i:1 %icmp_ln43 = icmp_eq  i3 %i_10, i3 4
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln43"/></StgValue>
@@ -115,7 +115,7 @@ for.body.i:1 %icmp_ln43 = icmp_eq  i3 %i_7, i3 4
 
 <Node id="10" bw="3" op_0_bw="3" op_1_bw="3">
 <![CDATA[
-for.body.i:2 %add_ln43 = add i3 %i_7, i3 1
+for.body.i:2 %add_ln43 = add i3 %i_10, i3 1
 
 ]]></Node>
 <StgValue><ssdm name="add_ln43"/></StgValue>
@@ -180,7 +180,7 @@ VITIS_LOOP_49_2.i.exitStub:0 %ret_ln0 = ret
 
 <Node id="13" bw="64" op_0_bw="3">
 <![CDATA[
-for.body.split.i:0 %zext_ln43 = zext i3 %i_7
+for.body.split.i:0 %zext_ln43 = zext i3 %i_10
 
 ]]></Node>
 <StgValue><ssdm name="zext_ln43"/></StgValue>
@@ -195,7 +195,7 @@ for.body.split.i:0 %zext_ln43 = zext i3 %i_7
 
 <Node id="14" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.body.split.i:1 %specpipeline_ln44 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6
+for.body.split.i:1 %specpipeline_ln44 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln44"/></StgValue>
@@ -225,7 +225,7 @@ for.body.split.i:2 %speclooptripcount_ln43 = speclooptripcount void @_ssdm_op_Sp
 
 <Node id="16" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body.split.i:3 %specloopname_ln43 = specloopname void @_ssdm_op_SpecLoopName, void @empty_29
+for.body.split.i:3 %specloopname_ln43 = specloopname void @_ssdm_op_SpecLoopName, void @empty_48
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln43"/></StgValue>

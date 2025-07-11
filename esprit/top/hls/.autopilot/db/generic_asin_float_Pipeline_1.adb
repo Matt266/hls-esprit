@@ -1568,7 +1568,7 @@
             <Obj>
               <type>0</type>
               <id>34</id>
-              <name>tmp_15</name>
+              <name>tmp_101</name>
               <fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include\etc/hls_cordic_apfixed.h</fileName>
               <fileDirectory>../../../../../../../../../scratch/2024.1/hls_product/545/2024.1/src/shared/hls/clib/hlsmath</fileDirectory>
               <lineNumber>147</lineNumber>
@@ -1600,7 +1600,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>tmp_15_fu_192_p3</rtlName>
+              <rtlName>tmp_101_fu_192_p3</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -3492,7 +3492,7 @@
             <Obj>
               <type>0</type>
               <id>64</id>
-              <name>tmp_41</name>
+              <name>tmp_48</name>
               <fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include\etc/hls_cordic_apfixed.h</fileName>
               <fileDirectory>../../../../../../../../../scratch/2024.1/hls_product/545/2024.1/src/shared/hls/clib/hlsmath</fileDirectory>
               <lineNumber>173</lineNumber>
@@ -3524,7 +3524,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>tmp_41_fu_391_p4</rtlName>
+              <rtlName>tmp_48_fu_391_p4</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -9521,7 +9521,7 @@
         </second>
       </item>
       <item>
-        <first>tmp_15_fu_192</first>
+        <first>tmp_101_fu_192</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -9529,7 +9529,7 @@
         </second>
       </item>
       <item>
-        <first>tmp_41_fu_391</first>
+        <first>tmp_48_fu_391</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>

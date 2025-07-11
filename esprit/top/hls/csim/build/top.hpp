@@ -41,6 +41,17 @@ struct top_axil_args{
     uint8_t invert_channel;
 };
 
+struct top_axis_inputs{
+    hls::stream<fxd_16_1_t> &in1_real;
+    hls::stream<fxd_16_1_t> &in1_imag;
+    hls::stream<fxd_16_1_t> &in2_real;
+    hls::stream<fxd_16_1_t> &in2_imag;
+    hls::stream<fxd_16_1_t> &in3_real;
+    hls::stream<fxd_16_1_t> &in3_imag;
+    hls::stream<fxd_16_1_t> &in4_real;
+    hls::stream<fxd_16_1_t> &in4_imag;
+};
+
 void top(top_axil_args *args, 
         hls::stream<hls::x_complex<float>> &matrixXStrm,
         hls::stream<hls::x_complex<float>> &matrixAStrm,

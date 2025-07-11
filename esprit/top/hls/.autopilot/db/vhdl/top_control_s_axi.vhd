@@ -41,6 +41,8 @@ port (
     args_num_snapshots    :out  STD_LOGIC_VECTOR(31 downto 0);
     args_vec_iters        :out  STD_LOGIC_VECTOR(31 downto 0);
     args_val_iters        :out  STD_LOGIC_VECTOR(31 downto 0);
+    args_axis_packet_size :out  STD_LOGIC_VECTOR(31 downto 0);
+    args_invert_channel   :out  STD_LOGIC_VECTOR(7 downto 0);
     ap_start              :out  STD_LOGIC;
     ap_done               :in   STD_LOGIC;
     ap_ready              :in   STD_LOGIC;
@@ -92,6 +94,13 @@ end entity top_control_s_axi;
 -- 0x3c : Data signal of args_val_iters
 --        bit 31~0 - args_val_iters[31:0] (Read/Write)
 -- 0x40 : reserved
+-- 0x44 : Data signal of args_axis_packet_size
+--        bit 31~0 - args_axis_packet_size[31:0] (Read/Write)
+-- 0x48 : reserved
+-- 0x4c : Data signal of args_invert_channel
+--        bit 7~0 - args_invert_channel[7:0] (Read/Write)
+--        others  - reserved
+-- 0x50 : reserved
 -- (SC = Self Clear, COR = Clear on Read, TOW = Toggle on Write, COH = Clear on Handshake)
 
 architecture behave of top_control_s_axi is
@@ -99,23 +108,27 @@ architecture behave of top_control_s_axi is
     signal wstate  : states := wrreset;
     signal rstate  : states := rdreset;
     signal wnext, rnext: states;
-    constant ADDR_AP_CTRL                   : INTEGER := 16#00#;
-    constant ADDR_GIE                       : INTEGER := 16#04#;
-    constant ADDR_IER                       : INTEGER := 16#08#;
-    constant ADDR_ISR                       : INTEGER := 16#0c#;
-    constant ADDR_AUTO_RESTART_COUNTER_0    : INTEGER := 16#10#;
-    constant ADDR_ARGS_DELTA_DATA_0         : INTEGER := 16#14#;
-    constant ADDR_ARGS_DELTA_CTRL           : INTEGER := 16#18#;
-    constant ADDR_ARGS_FREQUENCY_DATA_0     : INTEGER := 16#1c#;
-    constant ADDR_ARGS_FREQUENCY_CTRL       : INTEGER := 16#20#;
-    constant ADDR_ARGS_C_DATA_0             : INTEGER := 16#24#;
-    constant ADDR_ARGS_C_CTRL               : INTEGER := 16#28#;
-    constant ADDR_ARGS_NUM_SNAPSHOTS_DATA_0 : INTEGER := 16#2c#;
-    constant ADDR_ARGS_NUM_SNAPSHOTS_CTRL   : INTEGER := 16#30#;
-    constant ADDR_ARGS_VEC_ITERS_DATA_0     : INTEGER := 16#34#;
-    constant ADDR_ARGS_VEC_ITERS_CTRL       : INTEGER := 16#38#;
-    constant ADDR_ARGS_VAL_ITERS_DATA_0     : INTEGER := 16#3c#;
-    constant ADDR_ARGS_VAL_ITERS_CTRL       : INTEGER := 16#40#;
+    constant ADDR_AP_CTRL                      : INTEGER := 16#00#;
+    constant ADDR_GIE                          : INTEGER := 16#04#;
+    constant ADDR_IER                          : INTEGER := 16#08#;
+    constant ADDR_ISR                          : INTEGER := 16#0c#;
+    constant ADDR_AUTO_RESTART_COUNTER_0       : INTEGER := 16#10#;
+    constant ADDR_ARGS_DELTA_DATA_0            : INTEGER := 16#14#;
+    constant ADDR_ARGS_DELTA_CTRL              : INTEGER := 16#18#;
+    constant ADDR_ARGS_FREQUENCY_DATA_0        : INTEGER := 16#1c#;
+    constant ADDR_ARGS_FREQUENCY_CTRL          : INTEGER := 16#20#;
+    constant ADDR_ARGS_C_DATA_0                : INTEGER := 16#24#;
+    constant ADDR_ARGS_C_CTRL                  : INTEGER := 16#28#;
+    constant ADDR_ARGS_NUM_SNAPSHOTS_DATA_0    : INTEGER := 16#2c#;
+    constant ADDR_ARGS_NUM_SNAPSHOTS_CTRL      : INTEGER := 16#30#;
+    constant ADDR_ARGS_VEC_ITERS_DATA_0        : INTEGER := 16#34#;
+    constant ADDR_ARGS_VEC_ITERS_CTRL          : INTEGER := 16#38#;
+    constant ADDR_ARGS_VAL_ITERS_DATA_0        : INTEGER := 16#3c#;
+    constant ADDR_ARGS_VAL_ITERS_CTRL          : INTEGER := 16#40#;
+    constant ADDR_ARGS_AXIS_PACKET_SIZE_DATA_0 : INTEGER := 16#44#;
+    constant ADDR_ARGS_AXIS_PACKET_SIZE_CTRL   : INTEGER := 16#48#;
+    constant ADDR_ARGS_INVERT_CHANNEL_DATA_0   : INTEGER := 16#4c#;
+    constant ADDR_ARGS_INVERT_CHANNEL_CTRL     : INTEGER := 16#50#;
     constant ADDR_BITS         : INTEGER := 7;
 
     signal waddr               : UNSIGNED(ADDR_BITS-1 downto 0);
@@ -156,6 +169,8 @@ architecture behave of top_control_s_axi is
     signal int_args_num_snapshots : UNSIGNED(31 downto 0) := (others => '0');
     signal int_args_vec_iters  : UNSIGNED(31 downto 0) := (others => '0');
     signal int_args_val_iters  : UNSIGNED(31 downto 0) := (others => '0');
+    signal int_args_axis_packet_size : UNSIGNED(31 downto 0) := (others => '0');
+    signal int_args_invert_channel : UNSIGNED(7 downto 0) := (others => '0');
 
 
 begin
@@ -299,6 +314,10 @@ begin
                         rdata_data <= RESIZE(int_args_vec_iters(31 downto 0), 32);
                     when ADDR_ARGS_VAL_ITERS_DATA_0 =>
                         rdata_data <= RESIZE(int_args_val_iters(31 downto 0), 32);
+                    when ADDR_ARGS_AXIS_PACKET_SIZE_DATA_0 =>
+                        rdata_data <= RESIZE(int_args_axis_packet_size(31 downto 0), 32);
+                    when ADDR_ARGS_INVERT_CHANNEL_DATA_0 =>
+                        rdata_data <= RESIZE(int_args_invert_channel(7 downto 0), 32);
                     when others =>
                         NULL;
                     end case;
@@ -322,6 +341,8 @@ begin
     args_num_snapshots   <= STD_LOGIC_VECTOR(int_args_num_snapshots);
     args_vec_iters       <= STD_LOGIC_VECTOR(int_args_vec_iters);
     args_val_iters       <= STD_LOGIC_VECTOR(int_args_val_iters);
+    args_axis_packet_size <= STD_LOGIC_VECTOR(int_args_axis_packet_size);
+    args_invert_channel  <= STD_LOGIC_VECTOR(int_args_invert_channel);
 
     process (ACLK)
     begin
@@ -609,6 +630,32 @@ begin
             elsif (ACLK_EN = '1') then
                 if (w_hs = '1' and waddr = ADDR_ARGS_VAL_ITERS_DATA_0) then
                     int_args_val_iters(31 downto 0) <= (UNSIGNED(WDATA(31 downto 0)) and wmask(31 downto 0)) or ((not wmask(31 downto 0)) and int_args_val_iters(31 downto 0));
+                end if;
+            end if;
+        end if;
+    end process;
+
+    process (ACLK)
+    begin
+        if (ACLK'event and ACLK = '1') then
+            if (ARESET = '1') then
+                int_args_axis_packet_size(31 downto 0) <= (others => '0');
+            elsif (ACLK_EN = '1') then
+                if (w_hs = '1' and waddr = ADDR_ARGS_AXIS_PACKET_SIZE_DATA_0) then
+                    int_args_axis_packet_size(31 downto 0) <= (UNSIGNED(WDATA(31 downto 0)) and wmask(31 downto 0)) or ((not wmask(31 downto 0)) and int_args_axis_packet_size(31 downto 0));
+                end if;
+            end if;
+        end if;
+    end process;
+
+    process (ACLK)
+    begin
+        if (ACLK'event and ACLK = '1') then
+            if (ARESET = '1') then
+                int_args_invert_channel(7 downto 0) <= (others => '0');
+            elsif (ACLK_EN = '1') then
+                if (w_hs = '1' and waddr = ADDR_ARGS_INVERT_CHANNEL_DATA_0) then
+                    int_args_invert_channel(7 downto 0) <= (UNSIGNED(WDATA(7 downto 0)) and wmask(7 downto 0)) or ((not wmask(7 downto 0)) and int_args_invert_channel(7 downto 0));
                 end if;
             end if;
         end if;

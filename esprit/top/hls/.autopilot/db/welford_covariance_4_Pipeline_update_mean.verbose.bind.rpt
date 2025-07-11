@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_4_Pipeline_update_mean'
 ================================================================
-* Date:           Thu Jul 10 10:28:04 2025
+* Date:           Fri Jul 11 15:53:34 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -100,9 +100,9 @@ ST_1 : Operation 16 [1/1] (0.67ns)   --->   "%icmp_ln36 = icmp_eq  i3 %n_1, i3 4
 ST_1 : Operation 17 [1/1] (0.67ns)   --->   "%add_ln36 = add i3 %n_1, i3 1" [./welford_covariance.hpp:36->./esprit.hpp:51]   --->   Operation 17 'add' 'add_ln36' <Predicate = true> <Delay = 0.67> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.67> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%br_ln36 = br i1 %icmp_ln36, void %for.inc107.split.i, void %for.inc110.i.exitStub" [./welford_covariance.hpp:36->./esprit.hpp:51]   --->   Operation 18 'br' 'br_ln36' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%trunc_ln36 = trunc i3 %n_1" [./welford_covariance.hpp:36->./esprit.hpp:51]   --->   Operation 19 'trunc' 'trunc_ln36' <Predicate = (!icmp_ln36)> <Delay = 0.00>
-ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%specpipeline_ln37 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6" [./welford_covariance.hpp:37->./esprit.hpp:51]   --->   Operation 20 'specpipeline' 'specpipeline_ln37' <Predicate = (!icmp_ln36)> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%specpipeline_ln37 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15" [./welford_covariance.hpp:37->./esprit.hpp:51]   --->   Operation 20 'specpipeline' 'specpipeline_ln37' <Predicate = (!icmp_ln36)> <Delay = 0.00>
 ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%speclooptripcount_ln36 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4" [./welford_covariance.hpp:36->./esprit.hpp:51]   --->   Operation 21 'speclooptripcount' 'speclooptripcount_ln36' <Predicate = (!icmp_ln36)> <Delay = 0.00>
-ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%specloopname_ln36 = specloopname void @_ssdm_op_SpecLoopName, void @empty_20" [./welford_covariance.hpp:36->./esprit.hpp:51]   --->   Operation 22 'specloopname' 'specloopname_ln36' <Predicate = (!icmp_ln36)> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%specloopname_ln36 = specloopname void @_ssdm_op_SpecLoopName, void @empty_7" [./welford_covariance.hpp:36->./esprit.hpp:51]   --->   Operation 22 'specloopname' 'specloopname_ln36' <Predicate = (!icmp_ln36)> <Delay = 0.00>
 ST_1 : Operation 23 [1/1] (0.52ns)   --->   "%mean_re = sparsemux i32 @_ssdm_op_SparseMux.ap_auto.4float.float.i2, i2 0, i32 %mux_case_0208465_i_reload_read, i2 1, i32 %mux_case_1209470_i_reload_read, i2 2, i32 %mux_case_2210477_i_reload_read, i2 3, i32 %mux_case_3211484_i_reload_read, i32 <undef>, i2 %trunc_ln36" [./welford_covariance.hpp:38->./esprit.hpp:51]   --->   Operation 23 'sparsemux' 'mean_re' <Predicate = (!icmp_ln36)> <Delay = 0.52> <CoreInst = "SparseMux">   --->   Core 144 'SparseMux' <Latency = 0> <II = 1> <Delay = 0.52> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
 ST_1 : Operation 24 [1/1] (0.52ns)   --->   "%mean_im = sparsemux i32 @_ssdm_op_SparseMux.ap_auto.4float.float.i2, i2 0, i32 %mux_case_0212491_i_reload_read, i2 1, i32 %mux_case_1213496_i_reload_read, i2 2, i32 %mux_case_2214503_i_reload_read, i2 3, i32 %mux_case_3215510_i_reload_read, i32 <undef>, i2 %trunc_ln36" [./welford_covariance.hpp:38->./esprit.hpp:51]   --->   Operation 24 'sparsemux' 'mean_im' <Predicate = (!icmp_ln36)> <Delay = 0.52> <CoreInst = "SparseMux">   --->   Core 144 'SparseMux' <Latency = 0> <II = 1> <Delay = 0.52> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
 ST_1 : Operation 25 [1/1] (0.73ns)   --->   "%switch_ln38 = switch i2 %trunc_ln36, void %arrayidx106.148.case.3.i, i2 0, void %for.inc107.split.i.arrayidx106.148.exit.i_crit_edge, i2 1, void %for.inc107.split.i.arrayidx106.148.exit.i_crit_edge18, i2 2, void %arrayidx106.148.case.2.i" [./welford_covariance.hpp:38->./esprit.hpp:51]   --->   Operation 25 'switch' 'switch_ln38' <Predicate = (!icmp_ln36)> <Delay = 0.73>
@@ -419,7 +419,7 @@ ret_ln0                        (ret              ) [ 00]
 <pin id="49" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_6"/></StgValue>
+<StgValue><ssdm name="empty_15"/></StgValue>
 </bind>
 </comp>
 
@@ -455,7 +455,7 @@ ret_ln0                        (ret              ) [ 00]
 <pin id="57" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_20"/></StgValue>
+<StgValue><ssdm name="empty_7"/></StgValue>
 </bind>
 </comp>
 

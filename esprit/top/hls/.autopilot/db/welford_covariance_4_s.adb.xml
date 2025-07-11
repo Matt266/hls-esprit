@@ -1215,7 +1215,7 @@ entry:75 %R_im_15 = alloca i64 1
 
 <Node id="81" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:76 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:76 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -1230,7 +1230,7 @@ entry:76 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %m
 
 <Node id="82" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:77 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorXStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0
+entry:77 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorXStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -2386,10 +2386,10 @@ output_row.loopexit.i:0 %conv1_i = sitofp i32 %p_read_1
 
 <Node id="248" bw="32" op_0_bw="32">
 <![CDATA[
-output_row.loopexit.i:33 %empty_91 = wait i32 @_ssdm_op_Wait
+output_row.loopexit.i:33 %empty_103 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_91"/></StgValue>
+<StgValue><ssdm name="empty_103"/></StgValue>
 </operation>
 </state>
 
@@ -3256,7 +3256,7 @@ read_data_vector.split.i:55 %store_ln0 = store i32 %mux_case_0208465_i_loc_load,
 
 <Node id="172" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-read_data_vector.split.i:24 %specloopname_ln18 = specloopname void @_ssdm_op_SpecLoopName, void @empty_21
+read_data_vector.split.i:24 %specloopname_ln18 = specloopname void @_ssdm_op_SpecLoopName, void @empty_36
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln18"/></StgValue>
@@ -4073,23 +4073,23 @@ output_row.loopexit.i:35 %ret_ln51 = ret
 </dataflow>
 <dataflow id="386" from="matrixCovarianceStrm" to="specinterface_ln0" fromId="273" toId="86">
 </dataflow>
-<dataflow id="388" from="empty_16" to="specinterface_ln0" fromId="387" toId="86">
+<dataflow id="388" from="empty_38" to="specinterface_ln0" fromId="387" toId="86">
 </dataflow>
 <dataflow id="389" from="StgValue_326" to="specinterface_ln0" fromId="326" toId="86">
 </dataflow>
 <dataflow id="390" from="StgValue_326" to="specinterface_ln0" fromId="326" toId="86">
 </dataflow>
-<dataflow id="392" from="empty_6" to="specinterface_ln0" fromId="391" toId="86">
+<dataflow id="392" from="empty_15" to="specinterface_ln0" fromId="391" toId="86">
 </dataflow>
 <dataflow id="393" from="StgValue_326" to="specinterface_ln0" fromId="326" toId="86">
 </dataflow>
 <dataflow id="394" from="StgValue_326" to="specinterface_ln0" fromId="326" toId="86">
 </dataflow>
-<dataflow id="395" from="empty_6" to="specinterface_ln0" fromId="391" toId="86">
+<dataflow id="395" from="empty_15" to="specinterface_ln0" fromId="391" toId="86">
 </dataflow>
-<dataflow id="396" from="empty_6" to="specinterface_ln0" fromId="391" toId="86">
+<dataflow id="396" from="empty_15" to="specinterface_ln0" fromId="391" toId="86">
 </dataflow>
-<dataflow id="397" from="empty_6" to="specinterface_ln0" fromId="391" toId="86">
+<dataflow id="397" from="empty_15" to="specinterface_ln0" fromId="391" toId="86">
 </dataflow>
 <dataflow id="398" from="StgValue_326" to="specinterface_ln0" fromId="326" toId="86">
 </dataflow>
@@ -4099,9 +4099,9 @@ output_row.loopexit.i:35 %ret_ln51 = ret
 </dataflow>
 <dataflow id="401" from="StgValue_326" to="specinterface_ln0" fromId="326" toId="86">
 </dataflow>
-<dataflow id="402" from="empty_6" to="specinterface_ln0" fromId="391" toId="86">
+<dataflow id="402" from="empty_15" to="specinterface_ln0" fromId="391" toId="86">
 </dataflow>
-<dataflow id="403" from="empty_6" to="specinterface_ln0" fromId="391" toId="86">
+<dataflow id="403" from="empty_15" to="specinterface_ln0" fromId="391" toId="86">
 </dataflow>
 <dataflow id="404" from="StgValue_345" to="specinterface_ln0" fromId="345" toId="86">
 </dataflow>
@@ -4113,23 +4113,23 @@ output_row.loopexit.i:35 %ret_ln51 = ret
 </dataflow>
 <dataflow id="408" from="vectorXStrm" to="specinterface_ln0" fromId="272" toId="87">
 </dataflow>
-<dataflow id="409" from="empty_16" to="specinterface_ln0" fromId="387" toId="87">
+<dataflow id="409" from="empty_38" to="specinterface_ln0" fromId="387" toId="87">
 </dataflow>
 <dataflow id="410" from="StgValue_326" to="specinterface_ln0" fromId="326" toId="87">
 </dataflow>
 <dataflow id="411" from="StgValue_326" to="specinterface_ln0" fromId="326" toId="87">
 </dataflow>
-<dataflow id="412" from="empty_6" to="specinterface_ln0" fromId="391" toId="87">
+<dataflow id="412" from="empty_15" to="specinterface_ln0" fromId="391" toId="87">
 </dataflow>
 <dataflow id="413" from="StgValue_326" to="specinterface_ln0" fromId="326" toId="87">
 </dataflow>
 <dataflow id="414" from="StgValue_326" to="specinterface_ln0" fromId="326" toId="87">
 </dataflow>
-<dataflow id="415" from="empty_6" to="specinterface_ln0" fromId="391" toId="87">
+<dataflow id="415" from="empty_15" to="specinterface_ln0" fromId="391" toId="87">
 </dataflow>
-<dataflow id="416" from="empty_6" to="specinterface_ln0" fromId="391" toId="87">
+<dataflow id="416" from="empty_15" to="specinterface_ln0" fromId="391" toId="87">
 </dataflow>
-<dataflow id="417" from="empty_6" to="specinterface_ln0" fromId="391" toId="87">
+<dataflow id="417" from="empty_15" to="specinterface_ln0" fromId="391" toId="87">
 </dataflow>
 <dataflow id="418" from="StgValue_326" to="specinterface_ln0" fromId="326" toId="87">
 </dataflow>
@@ -4139,9 +4139,9 @@ output_row.loopexit.i:35 %ret_ln51 = ret
 </dataflow>
 <dataflow id="421" from="StgValue_326" to="specinterface_ln0" fromId="326" toId="87">
 </dataflow>
-<dataflow id="422" from="empty_6" to="specinterface_ln0" fromId="391" toId="87">
+<dataflow id="422" from="empty_15" to="specinterface_ln0" fromId="391" toId="87">
 </dataflow>
-<dataflow id="423" from="empty_6" to="specinterface_ln0" fromId="391" toId="87">
+<dataflow id="423" from="empty_15" to="specinterface_ln0" fromId="391" toId="87">
 </dataflow>
 <dataflow id="424" from="StgValue_345" to="specinterface_ln0" fromId="345" toId="87">
 </dataflow>
@@ -4451,7 +4451,7 @@ output_row.loopexit.i:35 %ret_ln51 = ret
 </dataflow>
 <dataflow id="582" from="p_read_1" to="conv1_i" fromId="35" toId="162">
 </dataflow>
-<dataflow id="583" from="_ssdm_op_Wait" to="empty_91" fromId="559" toId="163">
+<dataflow id="583" from="_ssdm_op_Wait" to="empty_103" fromId="559" toId="163">
 </dataflow>
 <dataflow id="584" from="welford_covariance<4>_Pipeline_read_data_vector" to="call_ln0" fromId="561" toId="164">
 </dataflow>
@@ -4909,7 +4909,7 @@ output_row.loopexit.i:35 %ret_ln51 = ret
 </dataflow>
 <dataflow id="815" from="_ssdm_op_SpecLoopName" to="specloopname_ln18" fromId="814" toId="220">
 </dataflow>
-<dataflow id="817" from="empty_21" to="specloopname_ln18" fromId="816" toId="220">
+<dataflow id="817" from="empty_36" to="specloopname_ln18" fromId="816" toId="220">
 </dataflow>
 <dataflow id="818" from="welford_covariance<4>_Pipeline_update_variance_row_update_variance_col" to="call_ln0" fromId="722" toId="221">
 </dataflow>

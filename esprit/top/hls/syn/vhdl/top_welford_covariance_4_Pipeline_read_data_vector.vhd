@@ -17,6 +17,8 @@ port (
     ap_idle : OUT STD_LOGIC;
     ap_ready : OUT STD_LOGIC;
     vectorXStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
+    vectorXStrm_num_data_valid : IN STD_LOGIC_VECTOR (2 downto 0);
+    vectorXStrm_fifo_cap : IN STD_LOGIC_VECTOR (2 downto 0);
     vectorXStrm_empty_n : IN STD_LOGIC;
     vectorXStrm_read : OUT STD_LOGIC;
     mux_case_3175392_i : IN STD_LOGIC_VECTOR (31 downto 0);

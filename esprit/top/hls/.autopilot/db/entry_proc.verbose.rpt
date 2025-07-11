@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'entry_proc'
 ================================================================
-* Date:           Thu Jul 10 10:29:36 2025
+* Date:           Fri Jul 11 15:55:04 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -199,12 +199,12 @@ IsGatedGlobalClock: 0
 
 State 1 <SV = 0> <Delay = 1.95>
 ST_1 : Operation 2 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_val_iters_c, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 2 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 3 [1/1] (0.00ns)   --->   "%p_read_9 = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %p_read4"   --->   Operation 3 'read' 'p_read_9' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 3 [1/1] (0.00ns)   --->   "%p_read49 = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %p_read4"   --->   Operation 3 'read' 'p_read49' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%p_read38 = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %p_read3"   --->   Operation 4 'read' 'p_read38' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%p_read27 = read i32 @_ssdm_op_Read.ap_auto.float, i32 %p_read2"   --->   Operation 5 'read' 'p_read27' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%p_read16 = read i32 @_ssdm_op_Read.ap_auto.float, i32 %p_read1"   --->   Operation 6 'read' 'p_read16' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%p_read_10 = read i32 @_ssdm_op_Read.ap_auto.float, i32 %p_read"   --->   Operation 7 'read' 'p_read_10' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 8 [1/1] (1.93ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_fifo.i32P0A, i32 %args_val_iters_c, i32 %p_read_9"   --->   Operation 8 'write' 'write_ln0' <Predicate = true> <Delay = 1.93> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.93> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 8> <FIFO>
+ST_1 : Operation 8 [1/1] (1.93ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_fifo.i32P0A, i32 %args_val_iters_c, i32 %p_read49"   --->   Operation 8 'write' 'write_ln0' <Predicate = true> <Delay = 1.93> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.93> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 8> <FIFO>
 ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_vec_iters_c, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 9 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 10 [1/1] (1.83ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_fifo.i32P0A, i32 %args_vec_iters_c, i32 %p_read38"   --->   Operation 10 'write' 'write_ln0' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 3> <FIFO>
 ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_c_c, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 11 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
@@ -244,7 +244,7 @@ Port [ args_val_iters_c]:  wired=1; compound=1; hidden=0; nouse=0; global=0; sta
 <LifeTime>
 <method=bitvector/>
 specinterface_ln0 (specinterface) [ 00]
-p_read_9          (read         ) [ 00]
+p_read49          (read         ) [ 00]
 p_read38          (read         ) [ 00]
 p_read27          (read         ) [ 00]
 p_read16          (read         ) [ 00]
@@ -462,7 +462,7 @@ ret_ln0           (ret          ) [ 00]
 </bind>
 </comp>
 
-<comp id="44" class="1004" name="p_read_9_read_fu_44">
+<comp id="44" class="1004" name="p_read49_read_fu_44">
 <pin_list>
 <pin id="45" dir="0" index="0" bw="32" slack="0"/>
 <pin id="46" dir="0" index="1" bw="32" slack="0"/>
@@ -470,7 +470,7 @@ ret_ln0           (ret          ) [ 00]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="p_read_9/1 "/>
+<opset="p_read49/1 "/>
 </bind>
 </comp>
 
@@ -675,7 +675,7 @@ ret_ln0           (ret          ) [ 00]
 |----------|------------------------|
 | Operation|     Functional Unit    |
 |----------|------------------------|
-|          |   p_read_9_read_fu_44  |
+|          |   p_read49_read_fu_44  |
 |          |   p_read38_read_fu_50  |
 |   read   |   p_read27_read_fu_56  |
 |          |   p_read16_read_fu_62  |

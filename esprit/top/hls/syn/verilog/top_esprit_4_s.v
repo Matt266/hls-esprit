@@ -373,6 +373,8 @@ top_welford_covariance_4_s welford_covariance_4_U0(
     .start_write(welford_covariance_4_U0_start_write),
     .p_read(p_read3),
     .vectorXStrm_dout(vectorXStrm_dout),
+    .vectorXStrm_num_data_valid(3'd0),
+    .vectorXStrm_fifo_cap(3'd0),
     .vectorXStrm_empty_n(vectorXStrm_empty_n),
     .vectorXStrm_read(welford_covariance_4_U0_vectorXStrm_read),
     .matrixCovarianceStrm_din(welford_covariance_4_U0_matrixCovarianceStrm_din),
@@ -584,6 +586,8 @@ top_retrieve_doas_3_s retrieve_doas_3_U0(
     .matrixPhiStrm_empty_n(matrixPhiStrm_empty_n),
     .matrixPhiStrm_read(retrieve_doas_3_U0_matrixPhiStrm_read),
     .vectorDoAsStrm_din(retrieve_doas_3_U0_vectorDoAsStrm_din),
+    .vectorDoAsStrm_num_data_valid(3'd0),
+    .vectorDoAsStrm_fifo_cap(3'd0),
     .vectorDoAsStrm_full_n(vectorDoAsStrm_full_n),
     .vectorDoAsStrm_write(retrieve_doas_3_U0_vectorDoAsStrm_write)
 );

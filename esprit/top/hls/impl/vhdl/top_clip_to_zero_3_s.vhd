@@ -85,7 +85,7 @@ attribute shreg_extract : string;
     signal icmp_ln75_fu_150_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal or_ln75_fu_162_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal tmp_74_fu_87_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal tmp_11_fu_174_p4 : STD_LOGIC_VECTOR (30 downto 0);
+    signal tmp_37_fu_174_p4 : STD_LOGIC_VECTOR (30 downto 0);
     signal t_18_fu_194_p3 : STD_LOGIC_VECTOR (31 downto 0);
     signal tmp_76_fu_207_p4 : STD_LOGIC_VECTOR (7 downto 0);
     signal tmp_75_fu_184_p4 : STD_LOGIC_VECTOR (22 downto 0);
@@ -143,7 +143,7 @@ attribute shreg_extract : string;
 
 
 begin
-    fcmp_32ns_32ns_1_1_no_dsp_1_U1048 : component top_fcmp_32ns_32ns_1_1_no_dsp_1
+    fcmp_32ns_32ns_1_1_no_dsp_1_U1072 : component top_fcmp_32ns_32ns_1_1_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -156,7 +156,7 @@ begin
         opcode => ap_const_lv5_5,
         dout => tmp_74_fu_87_p2);
 
-    fcmp_32ns_32ns_1_1_no_dsp_1_U1049 : component top_fcmp_32ns_32ns_1_1_no_dsp_1
+    fcmp_32ns_32ns_1_1_no_dsp_1_U1073 : component top_fcmp_32ns_32ns_1_1_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -364,9 +364,9 @@ begin
     select_ln81_fu_241_p3 <= 
         ap_const_lv32_0 when (and_ln75_fu_168_p2(0) = '1') else 
         val_re_fu_105_p1;
-    t_18_fu_194_p3 <= (ap_const_lv1_0 & tmp_11_fu_174_p4);
+    t_18_fu_194_p3 <= (ap_const_lv1_0 & tmp_37_fu_174_p4);
     t_fu_127_p3 <= (ap_const_lv1_0 & trunc_ln313_fu_119_p1);
-    tmp_11_fu_174_p4 <= matrixTempPhiStrm_dout(62 downto 32);
+    tmp_37_fu_174_p4 <= matrixTempPhiStrm_dout(62 downto 32);
     tmp_73_fu_140_p4 <= matrixTempPhiStrm_dout(30 downto 23);
     tmp_74_fu_87_p0 <= t_fu_127_p3;
     tmp_75_fu_184_p4 <= matrixTempPhiStrm_dout(54 downto 32);

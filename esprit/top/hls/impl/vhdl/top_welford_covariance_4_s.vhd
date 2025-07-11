@@ -22,6 +22,8 @@ port (
     start_write : OUT STD_LOGIC;
     p_read : IN STD_LOGIC_VECTOR (31 downto 0);
     vectorXStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
+    vectorXStrm_num_data_valid : IN STD_LOGIC_VECTOR (2 downto 0);
+    vectorXStrm_fifo_cap : IN STD_LOGIC_VECTOR (2 downto 0);
     vectorXStrm_empty_n : IN STD_LOGIC;
     vectorXStrm_read : OUT STD_LOGIC;
     matrixCovarianceStrm_din : OUT STD_LOGIC_VECTOR (63 downto 0);
@@ -64,6 +66,7 @@ architecture behav of top_welford_covariance_4_s is
     constant ap_const_lv31_0 : STD_LOGIC_VECTOR (30 downto 0) := "0000000000000000000000000000000";
     constant ap_const_lv31_1 : STD_LOGIC_VECTOR (30 downto 0) := "0000000000000000000000000000001";
     constant ap_const_lv1_0 : STD_LOGIC_VECTOR (0 downto 0) := "0";
+    constant ap_const_lv3_0 : STD_LOGIC_VECTOR (2 downto 0) := "000";
     constant ap_const_lv5_0 : STD_LOGIC_VECTOR (4 downto 0) := "00000";
 
 attribute shreg_extract : string;
@@ -401,6 +404,8 @@ attribute shreg_extract : string;
         ap_idle : OUT STD_LOGIC;
         ap_ready : OUT STD_LOGIC;
         vectorXStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
+        vectorXStrm_num_data_valid : IN STD_LOGIC_VECTOR (2 downto 0);
+        vectorXStrm_fifo_cap : IN STD_LOGIC_VECTOR (2 downto 0);
         vectorXStrm_empty_n : IN STD_LOGIC;
         vectorXStrm_read : OUT STD_LOGIC;
         mux_case_3175392_i : IN STD_LOGIC_VECTOR (31 downto 0);
@@ -831,6 +836,8 @@ begin
         ap_idle => grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_idle,
         ap_ready => grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_ready,
         vectorXStrm_dout => vectorXStrm_dout,
+        vectorXStrm_num_data_valid => ap_const_lv3_0,
+        vectorXStrm_fifo_cap => ap_const_lv3_0,
         vectorXStrm_empty_n => vectorXStrm_empty_n,
         vectorXStrm_read => grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_vectorXStrm_read,
         mux_case_3175392_i => mux_case_3175392_i_fu_90,
@@ -1173,7 +1180,7 @@ begin
         grp_fu_2007_p_dout0 => grp_fu_2007_p2,
         grp_fu_2007_p_ce => grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2007_p_ce);
 
-    sitofp_32ns_32_2_no_dsp_1_U230 : component top_sitofp_32ns_32_2_no_dsp_1
+    sitofp_32ns_32_2_no_dsp_1_U255 : component top_sitofp_32ns_32_2_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -1186,7 +1193,7 @@ begin
         ce => grp_fu_542_ce,
         dout => grp_fu_542_p1);
 
-    fsub_32ns_32ns_32_2_full_dsp_1_U231 : component top_fsub_32ns_32ns_32_2_full_dsp_1
+    fsub_32ns_32ns_32_2_full_dsp_1_U256 : component top_fsub_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -1201,7 +1208,7 @@ begin
         ce => grp_fu_1987_ce,
         dout => grp_fu_1987_p2);
 
-    fsub_32ns_32ns_32_2_full_dsp_1_U232 : component top_fsub_32ns_32ns_32_2_full_dsp_1
+    fsub_32ns_32ns_32_2_full_dsp_1_U257 : component top_fsub_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -1216,7 +1223,7 @@ begin
         ce => grp_fu_1991_ce,
         dout => grp_fu_1991_p2);
 
-    faddfsub_32ns_32ns_32_2_full_dsp_1_U233 : component top_faddfsub_32ns_32ns_32_2_full_dsp_1
+    faddfsub_32ns_32ns_32_2_full_dsp_1_U258 : component top_faddfsub_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -1232,7 +1239,7 @@ begin
         ce => grp_fu_1995_ce,
         dout => grp_fu_1995_p2);
 
-    faddfsub_32ns_32ns_32_2_full_dsp_1_U234 : component top_faddfsub_32ns_32ns_32_2_full_dsp_1
+    faddfsub_32ns_32ns_32_2_full_dsp_1_U259 : component top_faddfsub_32ns_32ns_32_2_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -1248,7 +1255,7 @@ begin
         ce => grp_fu_1999_ce,
         dout => grp_fu_1999_p2);
 
-    fdiv_32ns_32ns_32_5_no_dsp_1_U235 : component top_fdiv_32ns_32ns_32_5_no_dsp_1
+    fdiv_32ns_32ns_32_5_no_dsp_1_U260 : component top_fdiv_32ns_32ns_32_5_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 5,
@@ -1263,7 +1270,7 @@ begin
         ce => grp_fu_2003_ce,
         dout => grp_fu_2003_p2);
 
-    fdiv_32ns_32ns_32_5_no_dsp_1_U236 : component top_fdiv_32ns_32ns_32_5_no_dsp_1
+    fdiv_32ns_32ns_32_5_no_dsp_1_U261 : component top_fdiv_32ns_32ns_32_5_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 5,

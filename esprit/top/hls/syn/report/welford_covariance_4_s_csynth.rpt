@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_4_s'
 ================================================================
-* Date:           Thu Jul 10 10:29:43 2025
+* Date:           Fri Jul 11 15:55:09 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -82,13 +82,13 @@
     +----------------------------------------------------------------------------------+-----------------------------------------------------------------------+---------+----+------+------+-----+
     |                                     Instance                                     |                                 Module                                | BRAM_18K| DSP|  FF  |  LUT | URAM|
     +----------------------------------------------------------------------------------+-----------------------------------------------------------------------+---------+----+------+------+-----+
-    |faddfsub_32ns_32ns_32_2_full_dsp_1_U233                                           |faddfsub_32ns_32ns_32_2_full_dsp_1                                     |        0|   2|   177|   194|    0|
-    |faddfsub_32ns_32ns_32_2_full_dsp_1_U234                                           |faddfsub_32ns_32ns_32_2_full_dsp_1                                     |        0|   2|   177|   194|    0|
-    |fdiv_32ns_32ns_32_5_no_dsp_1_U235                                                 |fdiv_32ns_32ns_32_5_no_dsp_1                                           |        0|   0|     0|     0|    0|
-    |fdiv_32ns_32ns_32_5_no_dsp_1_U236                                                 |fdiv_32ns_32ns_32_5_no_dsp_1                                           |        0|   0|     0|     0|    0|
-    |fsub_32ns_32ns_32_2_full_dsp_1_U231                                               |fsub_32ns_32ns_32_2_full_dsp_1                                         |        0|   2|   177|   194|    0|
-    |fsub_32ns_32ns_32_2_full_dsp_1_U232                                               |fsub_32ns_32ns_32_2_full_dsp_1                                         |        0|   2|   177|   194|    0|
-    |sitofp_32ns_32_2_no_dsp_1_U230                                                    |sitofp_32ns_32_2_no_dsp_1                                              |        0|   0|     0|     0|    0|
+    |faddfsub_32ns_32ns_32_2_full_dsp_1_U258                                           |faddfsub_32ns_32ns_32_2_full_dsp_1                                     |        0|   2|   177|   194|    0|
+    |faddfsub_32ns_32ns_32_2_full_dsp_1_U259                                           |faddfsub_32ns_32ns_32_2_full_dsp_1                                     |        0|   2|   177|   194|    0|
+    |fdiv_32ns_32ns_32_5_no_dsp_1_U260                                                 |fdiv_32ns_32ns_32_5_no_dsp_1                                           |        0|   0|     0|     0|    0|
+    |fdiv_32ns_32ns_32_5_no_dsp_1_U261                                                 |fdiv_32ns_32ns_32_5_no_dsp_1                                           |        0|   0|     0|     0|    0|
+    |fsub_32ns_32ns_32_2_full_dsp_1_U256                                               |fsub_32ns_32ns_32_2_full_dsp_1                                         |        0|   2|   177|   194|    0|
+    |fsub_32ns_32ns_32_2_full_dsp_1_U257                                               |fsub_32ns_32ns_32_2_full_dsp_1                                         |        0|   2|   177|   194|    0|
+    |sitofp_32ns_32_2_no_dsp_1_U255                                                    |sitofp_32ns_32_2_no_dsp_1                                              |        0|   0|     0|     0|    0|
     |grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386                           |welford_covariance_4_Pipeline_calc_mean_next                           |        0|   0|   727|   340|    0|
     |grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503                    |welford_covariance_4_Pipeline_output_row_output_col                    |        0|   0|    20|   348|    0|
     |grp_welford_covariance_4_Pipeline_read_data_vector_fu_364                         |welford_covariance_4_Pipeline_read_data_vector                         |        0|   0|   264|   143|    0|
@@ -315,6 +315,8 @@
 |start_write                          |  out|    1|  ap_ctrl_hs|  welford_covariance<4>|  return value|
 |p_read                               |   in|   32|     ap_none|                 p_read|        scalar|
 |vectorXStrm_dout                     |   in|   64|     ap_fifo|            vectorXStrm|       pointer|
+|vectorXStrm_num_data_valid           |   in|    3|     ap_fifo|            vectorXStrm|       pointer|
+|vectorXStrm_fifo_cap                 |   in|    3|     ap_fifo|            vectorXStrm|       pointer|
 |vectorXStrm_empty_n                  |   in|    1|     ap_fifo|            vectorXStrm|       pointer|
 |vectorXStrm_read                     |  out|    1|     ap_fifo|            vectorXStrm|       pointer|
 |matrixCovarianceStrm_din             |  out|   64|     ap_fifo|   matrixCovarianceStrm|       pointer|

@@ -1,11 +1,19 @@
 set SynModuleInfo {
+  {SRCNAME entry_proc18 MODELNAME entry_proc18 RTLNAME top_entry_proc18}
   {SRCNAME Block_entry.split_proc MODELNAME Block_entry_split_proc RTLNAME top_Block_entry_split_proc}
-  {SRCNAME entry_proc MODELNAME entry_proc RTLNAME top_entry_proc}
-  {SRCNAME welford_covariance<4>_Pipeline_read_data_vector MODELNAME welford_covariance_4_Pipeline_read_data_vector RTLNAME top_welford_covariance_4_Pipeline_read_data_vector
+  {SRCNAME receive_input_Pipeline_VITIS_LOOP_76_1 MODELNAME receive_input_Pipeline_VITIS_LOOP_76_1 RTLNAME top_receive_input_Pipeline_VITIS_LOOP_76_1
     SUBMODULES {
       {MODELNAME top_flow_control_loop_pipe_sequential_init RTLNAME top_flow_control_loop_pipe_sequential_init BINDTYPE interface TYPE internal_upc_flow_control INSTNAME top_flow_control_loop_pipe_sequential_init_U}
     }
   }
+  {SRCNAME receive_input MODELNAME receive_input RTLNAME top_receive_input
+    SUBMODULES {
+      {MODELNAME top_receive_input_in_real_RAM_AUTO_1R1W RTLNAME top_receive_input_in_real_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
+      {MODELNAME top_regslice_both RTLNAME top_regslice_both BINDTYPE interface TYPE adapter IMPL reg_slice}
+    }
+  }
+  {SRCNAME entry_proc MODELNAME entry_proc RTLNAME top_entry_proc}
+  {SRCNAME welford_covariance<4>_Pipeline_read_data_vector MODELNAME welford_covariance_4_Pipeline_read_data_vector RTLNAME top_welford_covariance_4_Pipeline_read_data_vector}
   {SRCNAME welford_covariance<4>_Pipeline_calc_mean_next MODELNAME welford_covariance_4_Pipeline_calc_mean_next RTLNAME top_welford_covariance_4_Pipeline_calc_mean_next
     SUBMODULES {
       {MODELNAME top_sparsemux_9_2_32_1_1 RTLNAME top_sparsemux_9_2_32_1_1 BINDTYPE op TYPE sparsemux IMPL auto}
@@ -143,7 +151,6 @@ set SynModuleInfo {
       {MODELNAME top_dadd_64ns_64ns_64_2_full_dsp_1 RTLNAME top_dadd_64ns_64ns_64_2_full_dsp_1 BINDTYPE op TYPE dadd IMPL fulldsp LATENCY 1 ALLOW_PRAGMA 1}
       {MODELNAME top_dmul_64ns_64ns_64_2_max_dsp_1 RTLNAME top_dmul_64ns_64ns_64_2_max_dsp_1 BINDTYPE op TYPE dmul IMPL maxdsp LATENCY 1 ALLOW_PRAGMA 1}
       {MODELNAME top_mdl_4_s_eigvals_RAM_AUTO_1R1W RTLNAME top_mdl_4_s_eigvals_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
-      {MODELNAME top_mdl_4_s_noise_eigvals_0_RAM_AUTO_1R1W RTLNAME top_mdl_4_s_noise_eigvals_0_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
       {MODELNAME top_mdl_4_s_mdl_costs_RAM_AUTO_1R1W RTLNAME top_mdl_4_s_mdl_costs_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
     }
   }
@@ -333,15 +340,26 @@ set SynModuleInfo {
       {MODELNAME top_start_for_clip_to_zero_3_U0 RTLNAME top_start_for_clip_to_zero_3_U0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME start_for_clip_to_zero_3_U0_U}
     }
   }
-  {SRCNAME Block_entry.split.split.split_proc9 MODELNAME Block_entry_split_split_split_proc9 RTLNAME top_Block_entry_split_split_split_proc9}
+  {SRCNAME package_output<4>_Pipeline_VITIS_LOOP_25_1 MODELNAME package_output_4_Pipeline_VITIS_LOOP_25_1 RTLNAME top_package_output_4_Pipeline_VITIS_LOOP_25_1}
+  {SRCNAME package_output<4>_Pipeline_VITIS_LOOP_47_2 MODELNAME package_output_4_Pipeline_VITIS_LOOP_47_2 RTLNAME top_package_output_4_Pipeline_VITIS_LOOP_47_2}
+  {SRCNAME package_output<4> MODELNAME package_output_4_s RTLNAME top_package_output_4_s
+    SUBMODULES {
+      {MODELNAME top_package_output_4_s_packet_data_RAM_AUTO_1R1W RTLNAME top_package_output_4_s_packet_data_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
+      {MODELNAME top_package_output_4_s_packet_last_RAM_AUTO_1R1W RTLNAME top_package_output_4_s_packet_last_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
+    }
+  }
   {SRCNAME top MODELNAME top RTLNAME top IS_TOP 1
     SUBMODULES {
-      {MODELNAME top_fifo_w32_d2_S_x0 RTLNAME top_fifo_w32_d2_S_x0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME internal_args_Delta_channel_U}
-      {MODELNAME top_fifo_w32_d2_S_x0 RTLNAME top_fifo_w32_d2_S_x0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME internal_args_frequency_channel_U}
-      {MODELNAME top_fifo_w32_d2_S_x0 RTLNAME top_fifo_w32_d2_S_x0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME internal_args_c_channel_U}
-      {MODELNAME top_fifo_w32_d2_S_x0 RTLNAME top_fifo_w32_d2_S_x0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME internal_args_num_snapshots_channel_U}
-      {MODELNAME top_fifo_w32_d2_S_x0 RTLNAME top_fifo_w32_d2_S_x0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME internal_args_vec_iters_channel_U}
-      {MODELNAME top_fifo_w32_d2_S_x0 RTLNAME top_fifo_w32_d2_S_x0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME internal_args_val_iters_channel_U}
+      {MODELNAME top_fifo_w32_d5_S RTLNAME top_fifo_w32_d5_S BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME args_axis_packet_size_c_U}
+      {MODELNAME top_fifo_w8_d2_S RTLNAME top_fifo_w8_d2_S BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME args_invert_channel_load_loc_channel_U}
+      {MODELNAME top_fifo_w32_d3_S_x RTLNAME top_fifo_w32_d3_S_x BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME internal_args_Delta_channel_U}
+      {MODELNAME top_fifo_w32_d3_S_x RTLNAME top_fifo_w32_d3_S_x BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME internal_args_frequency_channel_U}
+      {MODELNAME top_fifo_w32_d3_S_x RTLNAME top_fifo_w32_d3_S_x BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME internal_args_c_channel_U}
+      {MODELNAME top_fifo_w32_d3_S_x RTLNAME top_fifo_w32_d3_S_x BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME internal_args_num_snapshots_channel_U}
+      {MODELNAME top_fifo_w32_d3_S_x RTLNAME top_fifo_w32_d3_S_x BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME internal_args_vec_iters_channel_U}
+      {MODELNAME top_fifo_w32_d3_S_x RTLNAME top_fifo_w32_d3_S_x BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME internal_args_val_iters_channel_U}
+      {MODELNAME top_fifo_w64_d4_S_x RTLNAME top_fifo_w64_d4_S_x BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME vectorXStrm_U}
+      {MODELNAME top_fifo_w32_d3_S_x RTLNAME top_fifo_w32_d3_S_x BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME vectorDoAsStrm_U}
       {MODELNAME top_fifo_w32_d2_S_x0 RTLNAME top_fifo_w32_d2_S_x0 BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME numberSources_U}
       {MODELNAME top_control_s_axi RTLNAME top_control_s_axi BINDTYPE interface TYPE interface_s_axilite}
     }

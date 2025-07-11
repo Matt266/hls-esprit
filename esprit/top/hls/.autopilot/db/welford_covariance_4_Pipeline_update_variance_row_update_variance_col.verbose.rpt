@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_4_Pipeline_update_variance_row_update_variance_col'
 ================================================================
-* Date:           Thu Jul 10 10:29:39 2025
+* Date:           Fri Jul 11 15:55:06 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -70,38 +70,38 @@
 
 + Detail: 
     * Instance: 
-    +------------------------------------+--------------------------------+---------+----+-----+-----+-----+
-    |              Instance              |             Module             | BRAM_18K| DSP|  FF | LUT | URAM|
-    +------------------------------------+--------------------------------+---------+----+-----+-----+-----+
-    |fadd_32ns_32ns_32_2_full_dsp_1_U83  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
-    |fadd_32ns_32ns_32_2_full_dsp_1_U84  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
-    |fadd_32ns_32ns_32_2_full_dsp_1_U85  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U86   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U87   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U88   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_2_max_dsp_1_U89   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fsub_32ns_32ns_32_2_full_dsp_1_U82  |fsub_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
-    |sparsemux_9_2_32_1_1_U90            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U91            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U92            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U93            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U94            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U95            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U96            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U97            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U98            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U99            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U100           |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U101           |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U102           |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U103           |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U104           |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U105           |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U106           |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    |sparsemux_9_2_32_1_1_U107           |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
-    +------------------------------------+--------------------------------+---------+----+-----+-----+-----+
-    |Total                               |                                |        0|  20| 1220| 1676|    0|
-    +------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+    |               Instance              |             Module             | BRAM_18K| DSP|  FF | LUT | URAM|
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+    |fadd_32ns_32ns_32_2_full_dsp_1_U108  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fadd_32ns_32ns_32_2_full_dsp_1_U109  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fadd_32ns_32ns_32_2_full_dsp_1_U110  |fadd_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U111   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U112   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U113   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_2_max_dsp_1_U114   |fmul_32ns_32ns_32_2_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fsub_32ns_32ns_32_2_full_dsp_1_U107  |fsub_32ns_32ns_32_2_full_dsp_1  |        0|   2|  177|  194|    0|
+    |sparsemux_9_2_32_1_1_U115            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U116            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U117            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U118            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U119            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U120            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U121            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U122            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U123            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U124            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U125            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U126            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U127            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U128            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U129            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U130            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U131            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    |sparsemux_9_2_32_1_1_U132            |sparsemux_9_2_32_1_1            |        0|   0|    0|   20|    0|
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
+    |Total                                |                                |        0|  20| 1220| 1676|    0|
+    +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
 
     * DSP: 
     N/A
@@ -552,7 +552,7 @@ ST_4 : Operation 196 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation
 State 5 <SV = 4> <Delay = 12.6>
 ST_5 : Operation 143 [1/1] (0.00ns)   --->   "%specloopname_ln0 = specloopname void @_ssdm_op_SpecLoopName, void @update_variance_row_update_variance_col_str"   --->   Operation 143 'specloopname' 'specloopname_ln0' <Predicate = true> <Delay = 0.00>
 ST_5 : Operation 144 [1/1] (0.00ns)   --->   "%speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 16, i64 16, i64 16"   --->   Operation 144 'speclooptripcount' 'speclooptripcount_ln0' <Predicate = true> <Delay = 0.00>
-ST_5 : Operation 145 [1/1] (0.00ns)   --->   "%specpipeline_ln31 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6" [./welford_covariance.hpp:31->./esprit.hpp:51]   --->   Operation 145 'specpipeline' 'specpipeline_ln31' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 145 [1/1] (0.00ns)   --->   "%specpipeline_ln31 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15" [./welford_covariance.hpp:31->./esprit.hpp:51]   --->   Operation 145 'specpipeline' 'specpipeline_ln31' <Predicate = true> <Delay = 0.00>
 ST_5 : Operation 146 [1/2] (12.6ns)   --->   "%R_re_16 = fadd i32 %tmp_re, i32 %tmp5_re" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:32->./esprit.hpp:51]   --->   Operation 146 'fadd' 'R_re_16' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
 ST_5 : Operation 147 [1/2] (12.6ns)   --->   "%R_im_16 = fadd i32 %tmp_im, i32 %tmp5_im" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->./welford_covariance.hpp:32->./esprit.hpp:51]   --->   Operation 147 'fadd' 'R_im_16' <Predicate = true> <Delay = 12.6> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 1> <II = 1> <Delay = 12.6> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
 ST_5 : Operation 148 [1/1] (0.00ns)   --->   "%write_ln32 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %R_re_10, i32 %R_re_16" [./welford_covariance.hpp:32->./esprit.hpp:51]   --->   Operation 148 'write' 'write_ln32' <Predicate = (trunc_ln29 == 2 & trunc_ln30 == 2)> <Delay = 0.00>
@@ -1603,7 +1603,7 @@ ret_ln0                        (ret              ) [ 000000]
 <pin id="165" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_6"/></StgValue>
+<StgValue><ssdm name="empty_15"/></StgValue>
 </bind>
 </comp>
 

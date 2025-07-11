@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_4_Pipeline_output_row_output_col'
 ================================================================
-* Date:           Thu Jul 10 10:28:04 2025
+* Date:           Fri Jul 11 15:53:35 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -91,7 +91,7 @@ State 1 <SV = 0> <Delay = 19.9>
 ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%c = alloca i32 1" [./welford_covariance.hpp:43->./esprit.hpp:51]   --->   Operation 8 'alloca' 'c' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%r = alloca i32 1" [./welford_covariance.hpp:42->./esprit.hpp:51]   --->   Operation 9 'alloca' 'r' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%indvar_flatten6 = alloca i32 1"   --->   Operation 10 'alloca' 'indvar_flatten6' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceStrm, void @empty_16, i32 0, i32 0, void @empty_6, i32 0, i32 0, void @empty_6, void @empty_6, void @empty_6, i32 0, i32 0, i32 0, i32 0, void @empty_6, void @empty_6, i32 4294967295, i32 0, i32 0"   --->   Operation 11 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceStrm, void @empty_38, i32 0, i32 0, void @empty_15, i32 0, i32 0, void @empty_15, void @empty_15, void @empty_15, i32 0, i32 0, i32 0, i32 0, void @empty_15, void @empty_15, i32 4294967295, i32 0, i32 0"   --->   Operation 11 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%conv1_i_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %conv1_i"   --->   Operation 12 'read' 'conv1_i_read' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%R_im_15_load_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %R_im_15_load"   --->   Operation 13 'read' 'R_im_15_load_read' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%R_im_14_load_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %R_im_14_load"   --->   Operation 14 'read' 'R_im_14_load_read' <Predicate = true> <Delay = 0.00>
@@ -174,7 +174,7 @@ ST_4 : Operation 93 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 
 State 5 <SV = 4> <Delay = 19.6>
 ST_5 : Operation 83 [1/1] (0.00ns)   --->   "%specloopname_ln0 = specloopname void @_ssdm_op_SpecLoopName, void @output_row_output_col_str"   --->   Operation 83 'specloopname' 'specloopname_ln0' <Predicate = true> <Delay = 0.00>
 ST_5 : Operation 84 [1/1] (0.00ns)   --->   "%speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 16, i64 16, i64 16"   --->   Operation 84 'speclooptripcount' 'speclooptripcount_ln0' <Predicate = true> <Delay = 0.00>
-ST_5 : Operation 85 [1/1] (0.00ns)   --->   "%specpipeline_ln44 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_6" [./welford_covariance.hpp:44->./esprit.hpp:51]   --->   Operation 85 'specpipeline' 'specpipeline_ln44' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 85 [1/1] (0.00ns)   --->   "%specpipeline_ln44 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_15" [./welford_covariance.hpp:44->./esprit.hpp:51]   --->   Operation 85 'specpipeline' 'specpipeline_ln44' <Predicate = true> <Delay = 0.00>
 ST_5 : Operation 86 [1/5] (17.6ns)   --->   "%tmp_re_2 = fdiv i32 %tmp_re_1, i32 %conv1_i_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:45->./esprit.hpp:51]   --->   Operation 86 'fdiv' 'tmp_re_2' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 ST_5 : Operation 87 [1/5] (17.6ns)   --->   "%tmp_im_2 = fdiv i32 %tmp_im_1, i32 %conv1_i_read" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:134->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:45->./esprit.hpp:51]   --->   Operation 87 'fdiv' 'tmp_im_2' <Predicate = true> <Delay = 17.6> <CoreInst = "FDiv">   --->   Core 20 'FDiv' <Latency = 4> <II = 1> <Delay = 17.6> <FuncUnit> <Opcode : 'fdiv' 'frem'> <InPorts = 2> <OutPorts = 1>
 ST_5 : Operation 88 [1/1] (0.00ns)   --->   "%bitcast_ln45 = bitcast i32 %tmp_re_2" [./welford_covariance.hpp:45->./esprit.hpp:51]   --->   Operation 88 'bitcast' 'bitcast_ln45' <Predicate = true> <Delay = 0.00>
@@ -195,7 +195,7 @@ The critical path consists of the following:
 	'load' operation 3 bit ('c_load', ./welford_covariance.hpp:43->./esprit.hpp:51) on local variable 'c', ./welford_covariance.hpp:43->./esprit.hpp:51 [82]  (0.000 ns)
 	'icmp' operation 1 bit ('icmp_ln43', ./welford_covariance.hpp:43->./esprit.hpp:51) [87]  (0.673 ns)
 	'select' operation 3 bit ('select_ln42', ./welford_covariance.hpp:42->./esprit.hpp:51) [88]  (0.208 ns)
-	'sparsemux' operation 32 bit ('tmp_i', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:156->./welford_covariance.hpp:45->./esprit.hpp:51) [93]  (0.525 ns)
+	'sparsemux' operation 32 bit ('tmp_32_i', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:156->./welford_covariance.hpp:45->./esprit.hpp:51) [95]  (0.525 ns)
 	'sparsemux' operation 32 bit ('tmp.re', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:156->./welford_covariance.hpp:45->./esprit.hpp:51) [97]  (0.525 ns)
 	'fdiv' operation 32 bit ('tmp.re', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->./welford_covariance.hpp:45->./esprit.hpp:51) [103]  (17.621 ns)
 

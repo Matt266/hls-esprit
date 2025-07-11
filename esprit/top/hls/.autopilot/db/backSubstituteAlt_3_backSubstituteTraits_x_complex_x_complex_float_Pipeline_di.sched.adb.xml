@@ -94,10 +94,10 @@ newFuncRoot:2 %br_ln0 = br void %for.body
 
 <Node id="8" bw="2" op_0_bw="2" op_1_bw="0">
 <![CDATA[
-for.body:0 %i_9 = load i2 %i
+for.body:0 %i_12 = load i2 %i
 
 ]]></Node>
-<StgValue><ssdm name="i_9"/></StgValue>
+<StgValue><ssdm name="i_12"/></StgValue>
 </operation>
 
 <operation id="13" st_id="1" stage="1" lat="1">
@@ -109,7 +109,7 @@ for.body:0 %i_9 = load i2 %i
 
 <Node id="9" bw="1" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-for.body:1 %icmp_ln286 = icmp_eq  i2 %i_9, i2 3
+for.body:1 %icmp_ln286 = icmp_eq  i2 %i_12, i2 3
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln286"/></StgValue>
@@ -124,7 +124,7 @@ for.body:1 %icmp_ln286 = icmp_eq  i2 %i_9, i2 3
 
 <Node id="10" bw="2" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-for.body:2 %add_ln286 = add i2 %i_9, i2 1
+for.body:2 %add_ln286 = add i2 %i_12, i2 1
 
 ]]></Node>
 <StgValue><ssdm name="add_ln286"/></StgValue>
@@ -155,7 +155,7 @@ for.body:3 %br_ln286 = br i1 %icmp_ln286, void %for.body.split, void %a_row_loop
 
 <Node id="13" bw="64" op_0_bw="2">
 <![CDATA[
-for.body.split:0 %zext_ln286 = zext i2 %i_9
+for.body.split:0 %zext_ln286 = zext i2 %i_12
 
 ]]></Node>
 <StgValue><ssdm name="zext_ln286"/></StgValue>
@@ -171,10 +171,10 @@ for.body.split:0 %zext_ln286 = zext i2 %i_9
 
 <Node id="14" bw="4" op_0_bw="4" op_1_bw="2" op_2_bw="2">
 <![CDATA[
-for.body.split:1 %tmp_42 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %i_9, i2 0
+for.body.split:1 %tmp_49 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, i2 %i_12, i2 0
 
 ]]></Node>
-<StgValue><ssdm name="tmp_42"/></StgValue>
+<StgValue><ssdm name="tmp_49"/></StgValue>
 </operation>
 
 <operation id="18" st_id="1" stage="1" lat="1">
@@ -187,7 +187,7 @@ for.body.split:1 %tmp_42 = bitconcatenate i4 @_ssdm_op_BitConcatenate.i4.i2.i2, 
 
 <Node id="15" bw="64" op_0_bw="4">
 <![CDATA[
-for.body.split:2 %zext_ln288 = zext i4 %tmp_42
+for.body.split:2 %zext_ln288 = zext i4 %tmp_49
 
 ]]></Node>
 <StgValue><ssdm name="zext_ln288"/></StgValue>
@@ -388,7 +388,7 @@ a_row_loop.preheader.exitStub:0 %ret_ln0 = ret
 
 <Node id="17" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.body.split:4 %specpipeline_ln287 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_6
+for.body.split:4 %specpipeline_ln287 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_15
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln287"/></StgValue>
@@ -418,7 +418,7 @@ for.body.split:5 %speclooptripcount_ln286 = speclooptripcount void @_ssdm_op_Spe
 
 <Node id="19" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body.split:6 %specloopname_ln286 = specloopname void @_ssdm_op_SpecLoopName, void @empty_36
+for.body.split:6 %specloopname_ln286 = specloopname void @_ssdm_op_SpecLoopName, void @empty_45
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln286"/></StgValue>

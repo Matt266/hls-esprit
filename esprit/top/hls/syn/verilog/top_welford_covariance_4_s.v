@@ -19,6 +19,8 @@ module top_welford_covariance_4_s (
         start_write,
         p_read,
         vectorXStrm_dout,
+        vectorXStrm_num_data_valid,
+        vectorXStrm_fifo_cap,
         vectorXStrm_empty_n,
         vectorXStrm_read,
         matrixCovarianceStrm_din,
@@ -55,6 +57,8 @@ output   start_out;
 output   start_write;
 input  [31:0] p_read;
 input  [63:0] vectorXStrm_dout;
+input  [2:0] vectorXStrm_num_data_valid;
+input  [2:0] vectorXStrm_fifo_cap;
 input   vectorXStrm_empty_n;
 output   vectorXStrm_read;
 output  [63:0] matrixCovarianceStrm_din;
@@ -465,6 +469,8 @@ top_welford_covariance_4_Pipeline_read_data_vector grp_welford_covariance_4_Pipe
     .ap_idle(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_idle),
     .ap_ready(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_ap_ready),
     .vectorXStrm_dout(vectorXStrm_dout),
+    .vectorXStrm_num_data_valid(3'd0),
+    .vectorXStrm_fifo_cap(3'd0),
     .vectorXStrm_empty_n(vectorXStrm_empty_n),
     .vectorXStrm_read(grp_welford_covariance_4_Pipeline_read_data_vector_fu_364_vectorXStrm_read),
     .mux_case_3175392_i(mux_case_3175392_i_fu_90),
@@ -813,7 +819,7 @@ top_sitofp_32ns_32_2_no_dsp_1 #(
     .NUM_STAGE( 2 ),
     .din0_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-sitofp_32ns_32_2_no_dsp_1_U230(
+sitofp_32ns_32_2_no_dsp_1_U255(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_542_p0),
@@ -827,7 +833,7 @@ top_fsub_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fsub_32ns_32ns_32_2_full_dsp_1_U231(
+fsub_32ns_32ns_32_2_full_dsp_1_U256(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_1987_p0),
@@ -842,7 +848,7 @@ top_fsub_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fsub_32ns_32ns_32_2_full_dsp_1_U232(
+fsub_32ns_32ns_32_2_full_dsp_1_U257(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_1991_p0),
@@ -857,7 +863,7 @@ top_faddfsub_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-faddfsub_32ns_32ns_32_2_full_dsp_1_U233(
+faddfsub_32ns_32ns_32_2_full_dsp_1_U258(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_1995_p0),
@@ -873,7 +879,7 @@ top_faddfsub_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-faddfsub_32ns_32ns_32_2_full_dsp_1_U234(
+faddfsub_32ns_32ns_32_2_full_dsp_1_U259(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_1999_p0),
@@ -889,7 +895,7 @@ top_fdiv_32ns_32ns_32_5_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fdiv_32ns_32ns_32_5_no_dsp_1_U235(
+fdiv_32ns_32ns_32_5_no_dsp_1_U260(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_2003_p0),
@@ -904,7 +910,7 @@ top_fdiv_32ns_32ns_32_5_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fdiv_32ns_32ns_32_5_no_dsp_1_U236(
+fdiv_32ns_32ns_32_5_no_dsp_1_U261(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_2007_p0),

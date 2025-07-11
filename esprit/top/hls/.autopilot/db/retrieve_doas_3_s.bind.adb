@@ -609,7 +609,7 @@
 					<Obj>
 						<type>0</type>
 						<id>21</id>
-						<name>empty_93</name>
+						<name>empty_107</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -1952,7 +1952,7 @@
 					<Obj>
 						<type>0</type>
 						<id>41</id>
-						<name>tmp_i_94</name>
+						<name>tmp_i_108</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>38</lineNumber>
@@ -2936,7 +2936,7 @@
 					<Obj>
 						<type>0</type>
 						<id>55</id>
-						<name>empty_95</name>
+						<name>empty_109</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -6459,7 +6459,7 @@
 			</second>
 		</item>
 		<item>
-			<first>tmp_i_94_reg_375</first>
+			<first>tmp_i_108_reg_375</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>

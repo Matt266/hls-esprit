@@ -416,7 +416,7 @@
             <Obj>
               <type>0</type>
               <id>9</id>
-              <name>i_8</name>
+              <name>i_11</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>19</lineNumber>
@@ -2464,7 +2464,7 @@
           </second>
         </item>
         <item>
-          <first>ap_sig_allocacmp_i_8</first>
+          <first>ap_sig_allocacmp_i_11</first>
           <second>
             <count>5</count>
             <item_version>0</item_version>
@@ -3176,7 +3176,7 @@
       <count>8</count>
       <item_version>0</item_version>
       <item>
-        <first>i_8_load_fu_77</first>
+        <first>i_11_load_fu_77</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>

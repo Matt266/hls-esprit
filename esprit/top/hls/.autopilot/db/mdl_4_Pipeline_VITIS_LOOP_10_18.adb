@@ -162,7 +162,7 @@
             <Obj>
               <type>0</type>
               <id>4</id>
-              <name>i_8</name>
+              <name>i_10</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>10</lineNumber>
@@ -232,7 +232,7 @@
             <Obj>
               <type>0</type>
               <id>5</id>
-              <name>i_8_write_ln10</name>
+              <name>i_10_write_ln10</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>10</lineNumber>
@@ -1023,7 +1023,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>sum</originalName>
-              <rtlName>fadd_32ns_32ns_32_2_full_dsp_1_U547</rtlName>
+              <rtlName>fadd_32ns_32ns_32_2_full_dsp_1_U572</rtlName>
               <control>auto</control>
               <opType>fadd</opType>
               <implIndex>fulldsp</implIndex>
@@ -1055,7 +1055,7 @@
             <Obj>
               <type>0</type>
               <id>22</id>
-              <name>i_8_write_ln10</name>
+              <name>i_10_write_ln10</name>
               <fileName>./mdl.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>10</lineNumber>
@@ -2318,7 +2318,7 @@
         <count>2</count>
         <item_version>0</item_version>
         <item class_id="36" tracking_level="0" version="0">
-          <first>fadd_32ns_32ns_32_2_full_dsp_1_U547 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U572 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
           <second class_id="37" tracking_level="0" version="0">
             <count>3</count>
             <item_version>0</item_version>
@@ -2537,7 +2537,7 @@
           </second>
         </item>
         <item>
-          <first>i_8_fu_38</first>
+          <first>i_10_fu_38</first>
           <second>
             <count>5</count>
             <item_version>0</item_version>
@@ -2690,7 +2690,7 @@
           </second>
         </item>
         <item>
-          <first>i_8_fu_38</first>
+          <first>i_10_fu_38</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -2751,7 +2751,7 @@
         <count>2</count>
         <item_version>0</item_version>
         <item>
-          <first>fadd_32ns_32ns_32_2_full_dsp_1_U547</first>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U572</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -2769,7 +2769,7 @@
         <count>1</count>
         <item_version>0</item_version>
         <item class_id="40" tracking_level="0" version="0">
-          <first>fadd_32ns_32ns_32_2_full_dsp_1_U547 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
+          <first>fadd_32ns_32ns_32_2_full_dsp_1_U572 (fadd_32ns_32ns_32_2_full_dsp_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -3153,7 +3153,7 @@
         </second>
       </item>
       <item>
-        <first>i_8_fu_38</first>
+        <first>i_10_fu_38</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -3350,7 +3350,7 @@
       <count>6</count>
       <item_version>0</item_version>
       <item>
-        <first>i_8_reg_123</first>
+        <first>i_10_reg_123</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>

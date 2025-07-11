@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'pow_generic_float_s'" level="0">
-<item name = "Date">Thu Jul 10 10:30:12 2025
+<item name = "Date">Fri Jul 11 15:55:33 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -61,23 +61,23 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="mul_10s_36s_36_1_0_U509">mul_10s_36s_36_1_0, 0, 2, 0, 24, 0</column>
-<column name="mul_18ns_18ns_36_1_0_U516">mul_18ns_18ns_36_1_0, 0, 1, 0, 5, 0</column>
-<column name="mul_23ns_23ns_46_1_0_U510">mul_23ns_23ns_46_1_0, 0, 2, 0, 31, 0</column>
-<column name="mul_25ns_6ns_31_1_0_U512">mul_25ns_6ns_31_1_0, 0, 1, 0, 50, 0</column>
-<column name="mul_39ns_4ns_43_1_0_U513">mul_39ns_4ns_43_1_0, 0, 0, 0, 27, 0</column>
-<column name="mul_42s_25s_66_1_0_U511">mul_42s_25s_66_1_0, 0, 3, 0, 22, 0</column>
-<column name="mul_6ns_41ns_47_1_0_U506">mul_6ns_41ns_47_1_0, 0, 2, 0, 25, 0</column>
-<column name="mul_6ns_44ns_50_1_0_U507">mul_6ns_44ns_50_1_0, 0, 2, 0, 16, 0</column>
-<column name="mul_9s_45ns_52_1_0_U508">mul_9s_45ns_52_1_0, 0, 3, 0, 16, 0</column>
-<column name="sparsemux_19_8_32_1_0_U517">sparsemux_19_8_32_1_0, 0, 0, 0, 43, 0</column>
-<column name="sparsemux_7_2_1_1_0_U514">sparsemux_7_2_1_1_0, 0, 0, 0, 9, 0</column>
-<column name="sparsemux_7_2_1_1_0_U515">sparsemux_7_2_1_1_0, 0, 0, 0, 9, 0</column>
+<column name="mul_10s_36s_36_1_0_U534">mul_10s_36s_36_1_0, 0, 2, 0, 24, 0</column>
+<column name="mul_18ns_18ns_36_1_0_U541">mul_18ns_18ns_36_1_0, 0, 1, 0, 5, 0</column>
+<column name="mul_23ns_23ns_46_1_0_U535">mul_23ns_23ns_46_1_0, 0, 2, 0, 31, 0</column>
+<column name="mul_25ns_6ns_31_1_0_U537">mul_25ns_6ns_31_1_0, 0, 1, 0, 50, 0</column>
+<column name="mul_39ns_4ns_43_1_0_U538">mul_39ns_4ns_43_1_0, 0, 0, 0, 27, 0</column>
+<column name="mul_42s_25s_66_1_0_U536">mul_42s_25s_66_1_0, 0, 3, 0, 22, 0</column>
+<column name="mul_6ns_41ns_47_1_0_U531">mul_6ns_41ns_47_1_0, 0, 2, 0, 25, 0</column>
+<column name="mul_6ns_44ns_50_1_0_U532">mul_6ns_44ns_50_1_0, 0, 2, 0, 16, 0</column>
+<column name="mul_9s_45ns_52_1_0_U533">mul_9s_45ns_52_1_0, 0, 3, 0, 16, 0</column>
+<column name="sparsemux_19_8_32_1_0_U542">sparsemux_19_8_32_1_0, 0, 0, 0, 43, 0</column>
+<column name="sparsemux_7_2_1_1_0_U539">sparsemux_7_2_1_1_0, 0, 0, 0, 9, 0</column>
+<column name="sparsemux_7_2_1_1_0_U540">sparsemux_7_2_1_1_0, 0, 0, 0, 9, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
 <keys size="3">Instance, Module, Expression</keys>
-<column name="mac_muladd_13s_12ns_16s_25_4_0_U518">mac_muladd_13s_12ns_16s_25_4_0, i0 * i1 + i2</column>
+<column name="mac_muladd_13s_12ns_16s_25_4_0_U543">mac_muladd_13s_12ns_16s_25_4_0, i0 * i1 + i2</column>
 </table>
 </item>
 <item name = "Memory"><table name="" hasTotal="1">
@@ -262,11 +262,11 @@
 <column name="or_ln378_1_reg_2361">1, 0, 1, 0</column>
 <column name="r_exp_reg_2430">10, 0, 10, 0</column>
 <column name="r_sign_reg_2379">1, 0, 1, 0</column>
-<column name="tmp_10_reg_2404">1, 0, 1, 0</column>
-<column name="tmp_10_reg_2404_pp0_iter3_reg">1, 0, 1, 0</column>
-<column name="tmp_14_reg_2419">1, 0, 1, 0</column>
-<column name="tmp_7_reg_2307">1, 0, 1, 0</column>
-<column name="tmp_7_reg_2307_pp0_iter1_reg">1, 0, 1, 0</column>
+<column name="tmp_100_reg_2419">1, 0, 1, 0</column>
+<column name="tmp_93_reg_2307">1, 0, 1, 0</column>
+<column name="tmp_93_reg_2307_pp0_iter1_reg">1, 0, 1, 0</column>
+<column name="tmp_96_reg_2404">1, 0, 1, 0</column>
+<column name="tmp_96_reg_2404_pp0_iter3_reg">1, 0, 1, 0</column>
 <column name="tmp_reg_2300">1, 0, 1, 0</column>
 <column name="tmp_reg_2300_pp0_iter1_reg">1, 0, 1, 0</column>
 <column name="trunc_ln522_1_reg_2350">40, 0, 40, 0</column>
@@ -279,7 +279,7 @@
 <column name="m_fix_reg_2399">64, 32, 27, 0</column>
 <column name="or_ln378_1_reg_2361">64, 32, 1, 0</column>
 <column name="r_sign_reg_2379">64, 32, 1, 0</column>
-<column name="tmp_14_reg_2419">64, 32, 1, 0</column>
+<column name="tmp_100_reg_2419">64, 32, 1, 0</column>
 <column name="x_is_n1_reg_2355">64, 32, 1, 0</column>
 </table>
 </item>

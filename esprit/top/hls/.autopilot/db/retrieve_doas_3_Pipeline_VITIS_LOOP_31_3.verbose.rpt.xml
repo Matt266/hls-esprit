@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'retrieve_doas_3_Pipeline_VITIS_LOOP_31_3'" level="0">
-<item name = "Date">Thu Jul 10 10:31:22 2025
+<item name = "Date">Fri Jul 11 15:56:28 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">40.00 ns, 2.313 ns, 10.80 ns</column>
+<column name="ap_clk">40.00 ns, 2.515 ns, 10.80 ns</column>
 </table>
 </item>
 </section>
@@ -115,6 +115,8 @@
 <column name="ap_idle">out, 1, ap_ctrl_hs, retrieve_doas&lt;3&gt;_Pipeline_VITIS_LOOP_31_3, return value</column>
 <column name="ap_ready">out, 1, ap_ctrl_hs, retrieve_doas&lt;3&gt;_Pipeline_VITIS_LOOP_31_3, return value</column>
 <column name="vectorDoAsStrm_din">out, 32, ap_fifo, vectorDoAsStrm, pointer</column>
+<column name="vectorDoAsStrm_num_data_valid">in, 3, ap_fifo, vectorDoAsStrm, pointer</column>
+<column name="vectorDoAsStrm_fifo_cap">in, 3, ap_fifo, vectorDoAsStrm, pointer</column>
 <column name="vectorDoAsStrm_full_n">in, 1, ap_fifo, vectorDoAsStrm, pointer</column>
 <column name="vectorDoAsStrm_write">out, 1, ap_fifo, vectorDoAsStrm, pointer</column>
 <column name="DoAs_address0">out, 2, ap_memory, DoAs, array</column>

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_4_Pipeline_read_data_vector'
 ================================================================
-* Date:           Thu Jul 10 10:29:37 2025
+* Date:           Fri Jul 11 15:55:04 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+----------+------------+
     |  Clock |  Target  | Estimated| Uncertainty|
     +--------+----------+----------+------------+
-    |ap_clk  |  40.00 ns|  2.063 ns|    10.80 ns|
+    |ap_clk  |  40.00 ns|  2.265 ns|    10.80 ns|
     +--------+----------+----------+------------+
 
 + Latency: 
@@ -151,6 +151,8 @@
 |ap_idle                        |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_read_data_vector|  return value|
 |ap_ready                       |  out|    1|  ap_ctrl_hs|  welford_covariance<4>_Pipeline_read_data_vector|  return value|
 |vectorXStrm_dout               |   in|   64|     ap_fifo|                                      vectorXStrm|       pointer|
+|vectorXStrm_num_data_valid     |   in|    3|     ap_fifo|                                      vectorXStrm|       pointer|
+|vectorXStrm_fifo_cap           |   in|    3|     ap_fifo|                                      vectorXStrm|       pointer|
 |vectorXStrm_empty_n            |   in|    1|     ap_fifo|                                      vectorXStrm|       pointer|
 |vectorXStrm_read               |  out|    1|     ap_fifo|                                      vectorXStrm|       pointer|
 |mux_case_3175392_i             |   in|   32|     ap_none|                               mux_case_3175392_i|        scalar|

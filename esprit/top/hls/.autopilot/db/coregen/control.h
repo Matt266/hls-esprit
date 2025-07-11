@@ -38,21 +38,32 @@
 // 0x3c : Data signal of args_val_iters
 //        bit 31~0 - args_val_iters[31:0] (Read/Write)
 // 0x40 : reserved
+// 0x44 : Data signal of args_axis_packet_size
+//        bit 31~0 - args_axis_packet_size[31:0] (Read/Write)
+// 0x48 : reserved
+// 0x4c : Data signal of args_invert_channel
+//        bit 7~0 - args_invert_channel[7:0] (Read/Write)
+//        others  - reserved
+// 0x50 : reserved
 // (SC = Self Clear, COR = Clear on Read, TOW = Toggle on Write, COH = Clear on Handshake)
 
-#define CONTROL_ADDR_AP_CTRL                 0x00
-#define CONTROL_ADDR_GIE                     0x04
-#define CONTROL_ADDR_IER                     0x08
-#define CONTROL_ADDR_ISR                     0x0c
-#define CONTROL_ADDR_ARGS_DELTA_DATA         0x14
-#define CONTROL_BITS_ARGS_DELTA_DATA         32
-#define CONTROL_ADDR_ARGS_FREQUENCY_DATA     0x1c
-#define CONTROL_BITS_ARGS_FREQUENCY_DATA     32
-#define CONTROL_ADDR_ARGS_C_DATA             0x24
-#define CONTROL_BITS_ARGS_C_DATA             32
-#define CONTROL_ADDR_ARGS_NUM_SNAPSHOTS_DATA 0x2c
-#define CONTROL_BITS_ARGS_NUM_SNAPSHOTS_DATA 32
-#define CONTROL_ADDR_ARGS_VEC_ITERS_DATA     0x34
-#define CONTROL_BITS_ARGS_VEC_ITERS_DATA     32
-#define CONTROL_ADDR_ARGS_VAL_ITERS_DATA     0x3c
-#define CONTROL_BITS_ARGS_VAL_ITERS_DATA     32
+#define CONTROL_ADDR_AP_CTRL                    0x00
+#define CONTROL_ADDR_GIE                        0x04
+#define CONTROL_ADDR_IER                        0x08
+#define CONTROL_ADDR_ISR                        0x0c
+#define CONTROL_ADDR_ARGS_DELTA_DATA            0x14
+#define CONTROL_BITS_ARGS_DELTA_DATA            32
+#define CONTROL_ADDR_ARGS_FREQUENCY_DATA        0x1c
+#define CONTROL_BITS_ARGS_FREQUENCY_DATA        32
+#define CONTROL_ADDR_ARGS_C_DATA                0x24
+#define CONTROL_BITS_ARGS_C_DATA                32
+#define CONTROL_ADDR_ARGS_NUM_SNAPSHOTS_DATA    0x2c
+#define CONTROL_BITS_ARGS_NUM_SNAPSHOTS_DATA    32
+#define CONTROL_ADDR_ARGS_VEC_ITERS_DATA        0x34
+#define CONTROL_BITS_ARGS_VEC_ITERS_DATA        32
+#define CONTROL_ADDR_ARGS_VAL_ITERS_DATA        0x3c
+#define CONTROL_BITS_ARGS_VAL_ITERS_DATA        32
+#define CONTROL_ADDR_ARGS_AXIS_PACKET_SIZE_DATA 0x44
+#define CONTROL_BITS_ARGS_AXIS_PACKET_SIZE_DATA 32
+#define CONTROL_ADDR_ARGS_INVERT_CHANNEL_DATA   0x4c
+#define CONTROL_BITS_ARGS_INVERT_CHANNEL_DATA   8

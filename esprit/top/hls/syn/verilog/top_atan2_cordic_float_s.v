@@ -65,8 +65,8 @@ wire   [0:0] icmp_ln737_fu_291_p2;
 reg   [0:0] icmp_ln737_reg_572;
 wire   [0:0] and_ln737_fu_297_p2;
 reg   [0:0] and_ln737_reg_576;
-wire   [1:0] tmp_8_fu_303_p3;
-reg   [1:0] tmp_8_reg_580;
+wire   [1:0] tmp_33_fu_303_p3;
+reg   [1:0] tmp_33_reg_580;
 wire   [0:0] and_ln18_2_fu_311_p2;
 reg   [0:0] and_ln18_2_reg_584;
 wire   [0:0] and_ln18_3_fu_317_p2;
@@ -147,7 +147,7 @@ wire   [31:0] bitcast_ln793_fu_399_p1;
 wire   [0:0] bit_sel_fu_403_p3;
 wire   [0:0] xor_ln793_fu_411_p2;
 wire   [30:0] trunc_ln793_fu_417_p1;
-wire   [31:0] xor_ln4_fu_421_p3;
+wire   [31:0] xor_ln2_fu_421_p3;
 wire   [31:0] bitcast_ln797_fu_434_p1;
 wire   [0:0] bit_sel1_fu_438_p3;
 wire   [0:0] xor_ln797_fu_446_p2;
@@ -204,7 +204,7 @@ top_fsub_32ns_32ns_32_2_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fsub_32ns_32ns_32_2_full_dsp_1_U1062(
+fsub_32ns_32ns_32_2_full_dsp_1_U1086(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_166_p0),
@@ -219,7 +219,7 @@ top_fcmp_32ns_32ns_1_1_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 1 ))
-fcmp_32ns_32ns_1_1_no_dsp_1_U1063(
+fcmp_32ns_32ns_1_1_no_dsp_1_U1087(
     .din0(tmp_80_fu_175_p0),
     .din1(tmp_80_fu_175_p1),
     .opcode(5'd2),
@@ -273,29 +273,29 @@ always @ (posedge ap_clk) begin
         UnifiedRetVal_reg_94 <= 32'd2147483647;
     end else if ((1'b1 == ap_CS_fsm_state9)) begin
         UnifiedRetVal_reg_94 <= select_ln780_fu_469_p3;
-    end else if (((tmp_8_fu_303_p3 == 2'd0) & (icmp_ln737_fu_291_p2 == 1'd0) & (icmp_ln733_fu_279_p2 == 1'd0) & (ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'd1 == and_ln18_2_fu_311_p2) & (1'd0 == and_ln18_3_fu_317_p2) & (1'd0 == and_ln737_fu_297_p2) & (1'd0 == and_ln733_fu_285_p2) & (1'd0 == and_ln18_1_fu_273_p2) & (1'd0 == and_ln18_fu_249_p2))) begin
+    end else if (((tmp_33_fu_303_p3 == 2'd0) & (icmp_ln737_fu_291_p2 == 1'd0) & (icmp_ln733_fu_279_p2 == 1'd0) & (ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'd1 == and_ln18_2_fu_311_p2) & (1'd0 == and_ln18_3_fu_317_p2) & (1'd0 == and_ln737_fu_297_p2) & (1'd0 == and_ln733_fu_285_p2) & (1'd0 == and_ln18_1_fu_273_p2) & (1'd0 == and_ln18_fu_249_p2))) begin
         UnifiedRetVal_reg_94 <= 32'd0;
-    end else if (((tmp_8_fu_303_p3 == 2'd0) & (icmp_ln737_fu_291_p2 == 1'd0) & (icmp_ln733_fu_279_p2 == 1'd0) & (ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'd1 == and_ln18_3_fu_317_p2) & (1'd1 == and_ln18_2_fu_311_p2) & (1'd0 == and_ln737_fu_297_p2) & (1'd0 == and_ln733_fu_285_p2) & (1'd0 == and_ln18_1_fu_273_p2) & (1'd0 == and_ln18_fu_249_p2))) begin
+    end else if (((tmp_33_fu_303_p3 == 2'd0) & (icmp_ln737_fu_291_p2 == 1'd0) & (icmp_ln733_fu_279_p2 == 1'd0) & (ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'd1 == and_ln18_3_fu_317_p2) & (1'd1 == and_ln18_2_fu_311_p2) & (1'd0 == and_ln737_fu_297_p2) & (1'd0 == and_ln733_fu_285_p2) & (1'd0 == and_ln18_1_fu_273_p2) & (1'd0 == and_ln18_fu_249_p2))) begin
         UnifiedRetVal_reg_94 <= 32'd1061752795;
-    end else if (((tmp_8_reg_580 == 2'd2) & (icmp_ln737_reg_572 == 1'd0) & (icmp_ln733_reg_564 == 1'd0) & (1'b1 == ap_CS_fsm_state8) & (1'd0 == and_ln18_3_reg_588) & (1'd0 == and_ln18_2_reg_584) & (1'd0 == and_ln737_reg_576) & (1'd0 == and_ln733_reg_568) & (1'd0 == and_ln18_1_reg_560) & (1'd0 == and_ln18_reg_556))) begin
+    end else if (((tmp_33_reg_580 == 2'd2) & (icmp_ln737_reg_572 == 1'd0) & (icmp_ln733_reg_564 == 1'd0) & (1'b1 == ap_CS_fsm_state8) & (1'd0 == and_ln18_3_reg_588) & (1'd0 == and_ln18_2_reg_584) & (1'd0 == and_ln737_reg_576) & (1'd0 == and_ln733_reg_568) & (1'd0 == and_ln18_1_reg_560) & (1'd0 == and_ln18_reg_556))) begin
         UnifiedRetVal_reg_94 <= grp_fu_166_p2;
-    end else if (((tmp_8_reg_580 == 2'd0) & (icmp_ln737_reg_572 == 1'd0) & (icmp_ln733_reg_564 == 1'd0) & (1'b1 == ap_CS_fsm_state8) & (1'd0 == and_ln18_3_reg_588) & (1'd0 == and_ln18_2_reg_584) & (1'd0 == and_ln737_reg_576) & (1'd0 == and_ln733_reg_568) & (1'd0 == and_ln18_1_reg_560) & (1'd0 == and_ln18_reg_556))) begin
+    end else if (((tmp_33_reg_580 == 2'd0) & (icmp_ln737_reg_572 == 1'd0) & (icmp_ln733_reg_564 == 1'd0) & (1'b1 == ap_CS_fsm_state8) & (1'd0 == and_ln18_3_reg_588) & (1'd0 == and_ln18_2_reg_584) & (1'd0 == and_ln737_reg_576) & (1'd0 == and_ln733_reg_568) & (1'd0 == and_ln18_1_reg_560) & (1'd0 == and_ln18_reg_556))) begin
         UnifiedRetVal_reg_94 <= c_reg_80;
-    end else if (((tmp_8_reg_580 == 2'd1) & (icmp_ln737_reg_572 == 1'd0) & (icmp_ln733_reg_564 == 1'd0) & (1'b1 == ap_CS_fsm_state8) & (1'd0 == and_ln18_3_reg_588) & (1'd0 == and_ln18_2_reg_584) & (1'd0 == and_ln737_reg_576) & (1'd0 == and_ln733_reg_568) & (1'd0 == and_ln18_1_reg_560) & (1'd0 == and_ln18_reg_556))) begin
+    end else if (((tmp_33_reg_580 == 2'd1) & (icmp_ln737_reg_572 == 1'd0) & (icmp_ln733_reg_564 == 1'd0) & (1'b1 == ap_CS_fsm_state8) & (1'd0 == and_ln18_3_reg_588) & (1'd0 == and_ln18_2_reg_584) & (1'd0 == and_ln737_reg_576) & (1'd0 == and_ln733_reg_568) & (1'd0 == and_ln18_1_reg_560) & (1'd0 == and_ln18_reg_556))) begin
         UnifiedRetVal_reg_94 <= bitcast_ln793_1_fu_429_p1;
-    end else if (((tmp_8_reg_580 == 2'd3) & (icmp_ln737_reg_572 == 1'd0) & (icmp_ln733_reg_564 == 1'd0) & (1'b1 == ap_CS_fsm_state8) & (1'd0 == and_ln18_3_reg_588) & (1'd0 == and_ln18_2_reg_584) & (1'd0 == and_ln737_reg_576) & (1'd0 == and_ln733_reg_568) & (1'd0 == and_ln18_1_reg_560) & (1'd0 == and_ln18_reg_556))) begin
+    end else if (((tmp_33_reg_580 == 2'd3) & (icmp_ln737_reg_572 == 1'd0) & (icmp_ln733_reg_564 == 1'd0) & (1'b1 == ap_CS_fsm_state8) & (1'd0 == and_ln18_3_reg_588) & (1'd0 == and_ln18_2_reg_584) & (1'd0 == and_ln737_reg_576) & (1'd0 == and_ln733_reg_568) & (1'd0 == and_ln18_1_reg_560) & (1'd0 == and_ln18_reg_556))) begin
         UnifiedRetVal_reg_94 <= bitcast_ln797_1_fu_464_p1;
-    end else if (((tmp_8_fu_303_p3 == 2'd1) & (icmp_ln737_fu_291_p2 == 1'd0) & (icmp_ln733_fu_279_p2 == 1'd0) & (ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'd1 == and_ln18_2_fu_311_p2) & (1'd0 == and_ln18_3_fu_317_p2) & (1'd0 == and_ln737_fu_297_p2) & (1'd0 == and_ln733_fu_285_p2) & (1'd0 == and_ln18_1_fu_273_p2) & (1'd0 == and_ln18_fu_249_p2))) begin
+    end else if (((tmp_33_fu_303_p3 == 2'd1) & (icmp_ln737_fu_291_p2 == 1'd0) & (icmp_ln733_fu_279_p2 == 1'd0) & (ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'd1 == and_ln18_2_fu_311_p2) & (1'd0 == and_ln18_3_fu_317_p2) & (1'd0 == and_ln737_fu_297_p2) & (1'd0 == and_ln733_fu_285_p2) & (1'd0 == and_ln18_1_fu_273_p2) & (1'd0 == and_ln18_fu_249_p2))) begin
         UnifiedRetVal_reg_94 <= 32'd2147483648;
-    end else if (((tmp_8_fu_303_p3 == 2'd2) & (icmp_ln737_fu_291_p2 == 1'd0) & (icmp_ln733_fu_279_p2 == 1'd0) & (ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'd1 == and_ln18_2_fu_311_p2) & (1'd0 == and_ln18_3_fu_317_p2) & (1'd0 == and_ln737_fu_297_p2) & (1'd0 == and_ln733_fu_285_p2) & (1'd0 == and_ln18_1_fu_273_p2) & (1'd0 == and_ln18_fu_249_p2))) begin
+    end else if (((tmp_33_fu_303_p3 == 2'd2) & (icmp_ln737_fu_291_p2 == 1'd0) & (icmp_ln733_fu_279_p2 == 1'd0) & (ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'd1 == and_ln18_2_fu_311_p2) & (1'd0 == and_ln18_3_fu_317_p2) & (1'd0 == and_ln737_fu_297_p2) & (1'd0 == and_ln733_fu_285_p2) & (1'd0 == and_ln18_1_fu_273_p2) & (1'd0 == and_ln18_fu_249_p2))) begin
         UnifiedRetVal_reg_94 <= 32'd1078530011;
-    end else if (((tmp_8_fu_303_p3 == 2'd3) & (icmp_ln737_fu_291_p2 == 1'd0) & (icmp_ln733_fu_279_p2 == 1'd0) & (ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'd1 == and_ln18_2_fu_311_p2) & (1'd0 == and_ln18_3_fu_317_p2) & (1'd0 == and_ln737_fu_297_p2) & (1'd0 == and_ln733_fu_285_p2) & (1'd0 == and_ln18_1_fu_273_p2) & (1'd0 == and_ln18_fu_249_p2))) begin
+    end else if (((tmp_33_fu_303_p3 == 2'd3) & (icmp_ln737_fu_291_p2 == 1'd0) & (icmp_ln733_fu_279_p2 == 1'd0) & (ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'd1 == and_ln18_2_fu_311_p2) & (1'd0 == and_ln18_3_fu_317_p2) & (1'd0 == and_ln737_fu_297_p2) & (1'd0 == and_ln733_fu_285_p2) & (1'd0 == and_ln18_1_fu_273_p2) & (1'd0 == and_ln18_fu_249_p2))) begin
         UnifiedRetVal_reg_94 <= 32'd3226013659;
-    end else if (((tmp_8_fu_303_p3 == 2'd1) & (icmp_ln737_fu_291_p2 == 1'd0) & (icmp_ln733_fu_279_p2 == 1'd0) & (ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'd1 == and_ln18_3_fu_317_p2) & (1'd1 == and_ln18_2_fu_311_p2) & (1'd0 == and_ln737_fu_297_p2) & (1'd0 == and_ln733_fu_285_p2) & (1'd0 == and_ln18_1_fu_273_p2) & (1'd0 == and_ln18_fu_249_p2))) begin
+    end else if (((tmp_33_fu_303_p3 == 2'd1) & (icmp_ln737_fu_291_p2 == 1'd0) & (icmp_ln733_fu_279_p2 == 1'd0) & (ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'd1 == and_ln18_3_fu_317_p2) & (1'd1 == and_ln18_2_fu_311_p2) & (1'd0 == and_ln737_fu_297_p2) & (1'd0 == and_ln733_fu_285_p2) & (1'd0 == and_ln18_1_fu_273_p2) & (1'd0 == and_ln18_fu_249_p2))) begin
         UnifiedRetVal_reg_94 <= 32'd3209236443;
-    end else if (((tmp_8_fu_303_p3 == 2'd2) & (icmp_ln737_fu_291_p2 == 1'd0) & (icmp_ln733_fu_279_p2 == 1'd0) & (ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'd1 == and_ln18_3_fu_317_p2) & (1'd1 == and_ln18_2_fu_311_p2) & (1'd0 == and_ln737_fu_297_p2) & (1'd0 == and_ln733_fu_285_p2) & (1'd0 == and_ln18_1_fu_273_p2) & (1'd0 == and_ln18_fu_249_p2))) begin
+    end else if (((tmp_33_fu_303_p3 == 2'd2) & (icmp_ln737_fu_291_p2 == 1'd0) & (icmp_ln733_fu_279_p2 == 1'd0) & (ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'd1 == and_ln18_3_fu_317_p2) & (1'd1 == and_ln18_2_fu_311_p2) & (1'd0 == and_ln737_fu_297_p2) & (1'd0 == and_ln733_fu_285_p2) & (1'd0 == and_ln18_1_fu_273_p2) & (1'd0 == and_ln18_fu_249_p2))) begin
         UnifiedRetVal_reg_94 <= 32'd1075235812;
-    end else if (((tmp_8_fu_303_p3 == 2'd3) & (icmp_ln737_fu_291_p2 == 1'd0) & (icmp_ln733_fu_279_p2 == 1'd0) & (ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'd1 == and_ln18_3_fu_317_p2) & (1'd1 == and_ln18_2_fu_311_p2) & (1'd0 == and_ln737_fu_297_p2) & (1'd0 == and_ln733_fu_285_p2) & (1'd0 == and_ln18_1_fu_273_p2) & (1'd0 == and_ln18_fu_249_p2))) begin
+    end else if (((tmp_33_fu_303_p3 == 2'd3) & (icmp_ln737_fu_291_p2 == 1'd0) & (icmp_ln733_fu_279_p2 == 1'd0) & (ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'd1 == and_ln18_3_fu_317_p2) & (1'd1 == and_ln18_2_fu_311_p2) & (1'd0 == and_ln737_fu_297_p2) & (1'd0 == and_ln733_fu_285_p2) & (1'd0 == and_ln18_1_fu_273_p2) & (1'd0 == and_ln18_fu_249_p2))) begin
         UnifiedRetVal_reg_94 <= 32'd3222719460;
     end
 end
@@ -325,7 +325,7 @@ always @ (posedge ap_clk) begin
         icmp_ln715_reg_604 <= icmp_ln715_fu_357_p2;
         icmp_ln733_reg_564 <= icmp_ln733_fu_279_p2;
         icmp_ln737_reg_572 <= icmp_ln737_fu_291_p2;
-        tmp_8_reg_580 <= tmp_8_fu_303_p3;
+        tmp_33_reg_580 <= tmp_33_fu_303_p3;
     end
 end
 
@@ -401,13 +401,13 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_condition_584)) begin
-        if ((tmp_8_reg_580 == 2'd2)) begin
+        if ((tmp_33_reg_580 == 2'd2)) begin
             ap_phi_mux_UnifiedRetVal_phi_fu_106_p40 = grp_fu_166_p2;
-        end else if ((tmp_8_reg_580 == 2'd0)) begin
+        end else if ((tmp_33_reg_580 == 2'd0)) begin
             ap_phi_mux_UnifiedRetVal_phi_fu_106_p40 = c_reg_80;
-        end else if ((tmp_8_reg_580 == 2'd1)) begin
+        end else if ((tmp_33_reg_580 == 2'd1)) begin
             ap_phi_mux_UnifiedRetVal_phi_fu_106_p40 = bitcast_ln793_1_fu_429_p1;
-        end else if ((tmp_8_reg_580 == 2'd3)) begin
+        end else if ((tmp_33_reg_580 == 2'd3)) begin
             ap_phi_mux_UnifiedRetVal_phi_fu_106_p40 = bitcast_ln797_1_fu_464_p1;
         end else begin
             ap_phi_mux_UnifiedRetVal_phi_fu_106_p40 = UnifiedRetVal_reg_94;
@@ -636,7 +636,7 @@ assign bitcast_ln327_9_fu_505_p1 = t_21_fu_498_p3;
 
 assign bitcast_ln327_fu_538_p1 = t_fu_531_p3;
 
-assign bitcast_ln793_1_fu_429_p1 = xor_ln4_fu_421_p3;
+assign bitcast_ln793_1_fu_429_p1 = xor_ln2_fu_421_p3;
 
 assign bitcast_ln793_fu_399_p1 = c_reg_80;
 
@@ -702,11 +702,11 @@ assign t_25_fu_344_p3 = {{1'd0}, {trunc_ln313_10_fu_340_p1}};
 
 assign t_fu_531_p3 = {{fpsy_sign_reg_545}, {31'd1078530011}};
 
+assign tmp_33_fu_303_p3 = {{fpsx_sign_fu_183_p3}, {fpsy_sign_fu_209_p3}};
+
 assign tmp_80_fu_175_p0 = t_24_fu_327_p3;
 
 assign tmp_80_fu_175_p1 = t_25_fu_344_p3;
-
-assign tmp_8_fu_303_p3 = {{fpsx_sign_fu_183_p3}, {fpsy_sign_fu_209_p3}};
 
 assign trunc_ln313_10_fu_340_p1 = data_fu_179_p1[30:0];
 
@@ -720,7 +720,7 @@ assign xor_ln18_2_fu_267_p2 = (icmp_ln18_5_fu_261_p2 ^ 1'd1);
 
 assign xor_ln18_fu_243_p2 = (icmp_ln18_3_fu_237_p2 ^ 1'd1);
 
-assign xor_ln4_fu_421_p3 = {{xor_ln793_fu_411_p2}, {trunc_ln793_fu_417_p1}};
+assign xor_ln2_fu_421_p3 = {{xor_ln793_fu_411_p2}, {trunc_ln793_fu_417_p1}};
 
 assign xor_ln793_fu_411_p2 = (bit_sel_fu_403_p3 ^ 1'd1);
 

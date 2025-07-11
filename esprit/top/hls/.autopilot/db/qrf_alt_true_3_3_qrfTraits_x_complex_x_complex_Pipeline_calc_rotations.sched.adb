@@ -12830,7 +12830,7 @@
 					<Obj>
 						<type>0</type>
 						<id>209</id>
-						<name>xor_ln1</name>
+						<name>xor_ln8</name>
 						<fileName>C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>260</lineNumber>

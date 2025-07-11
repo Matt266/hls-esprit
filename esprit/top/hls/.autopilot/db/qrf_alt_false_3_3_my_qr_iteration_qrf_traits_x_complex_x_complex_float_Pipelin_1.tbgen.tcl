@@ -20,7 +20,7 @@ dict set ap_memory_interface_dict r_i_im { MEM_WIDTH 32 MEM_SIZE 36 MASTER_TYPE 
 dict set ap_memory_interface_dict q_i_re { MEM_WIDTH 32 MEM_SIZE 36 MASTER_TYPE BRAM_CTRL MEM_ADDRESS_MODE WORD_ADDRESS PACKAGE_IO port READ_LATENCY 0 }
 dict set ap_memory_interface_dict q_i_im { MEM_WIDTH 32 MEM_SIZE 36 MASTER_TYPE BRAM_CTRL MEM_ADDRESS_MODE WORD_ADDRESS PACKAGE_IO port READ_LATENCY 0 }
 set C_modelArgList {
-	{ empty_42 int 4 regular  }
+	{ empty_51 int 4 regular  }
 	{ r_i_re float 32 regular {array 9 { 0 3 } 0 1 }  }
 	{ r_i_im float 32 regular {array 9 { 0 3 } 0 1 }  }
 	{ matrixTinStrm int 64 regular {fifo 0 volatile }  }
@@ -33,7 +33,7 @@ set hasAXIMCache 0
 set hasAXIML2Cache 0
 set AXIMCacheInstDict [dict create]
 set C_modelArgMapList {[ 
-	{ "Name" : "empty_42", "interface" : "wire", "bitwidth" : 4, "direction" : "READONLY"} , 
+	{ "Name" : "empty_51", "interface" : "wire", "bitwidth" : 4, "direction" : "READONLY"} , 
  	{ "Name" : "r_i_re", "interface" : "memory", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
  	{ "Name" : "r_i_im", "interface" : "memory", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
  	{ "Name" : "matrixTinStrm", "interface" : "fifo", "bitwidth" : 64, "direction" : "READONLY"} , 
@@ -53,7 +53,7 @@ set portList {
 	{ matrixTinStrm_dout sc_in sc_lv 64 signal 3 } 
 	{ matrixTinStrm_empty_n sc_in sc_logic 1 signal 3 } 
 	{ matrixTinStrm_read sc_out sc_logic 1 signal 3 } 
-	{ empty_42 sc_in sc_lv 4 signal 0 } 
+	{ empty_51 sc_in sc_lv 4 signal 0 } 
 	{ r_i_re_address0 sc_out sc_lv 4 signal 1 } 
 	{ r_i_re_ce0 sc_out sc_logic 1 signal 1 } 
 	{ r_i_re_we0 sc_out sc_logic 1 signal 1 } 
@@ -83,7 +83,7 @@ set NewPortList {[
  	{ "name": "matrixTinStrm_dout", "direction": "in", "datatype": "sc_lv", "bitwidth":64, "type": "signal", "bundle":{"name": "matrixTinStrm", "role": "dout" }} , 
  	{ "name": "matrixTinStrm_empty_n", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "matrixTinStrm", "role": "empty_n" }} , 
  	{ "name": "matrixTinStrm_read", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "matrixTinStrm", "role": "read" }} , 
- 	{ "name": "empty_42", "direction": "in", "datatype": "sc_lv", "bitwidth":4, "type": "signal", "bundle":{"name": "empty_42", "role": "default" }} , 
+ 	{ "name": "empty_51", "direction": "in", "datatype": "sc_lv", "bitwidth":4, "type": "signal", "bundle":{"name": "empty_51", "role": "default" }} , 
  	{ "name": "r_i_re_address0", "direction": "out", "datatype": "sc_lv", "bitwidth":4, "type": "signal", "bundle":{"name": "r_i_re", "role": "address0" }} , 
  	{ "name": "r_i_re_ce0", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "r_i_re", "role": "ce0" }} , 
  	{ "name": "r_i_re_we0", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "r_i_re", "role": "we0" }} , 
@@ -119,7 +119,7 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "empty_42", "Type" : "None", "Direction" : "I"},
+			{"Name" : "empty_51", "Type" : "None", "Direction" : "I"},
 			{"Name" : "r_i_re", "Type" : "Memory", "Direction" : "O"},
 			{"Name" : "r_i_im", "Type" : "Memory", "Direction" : "O"},
 			{"Name" : "matrixTinStrm", "Type" : "Fifo", "Direction" : "I",
@@ -137,7 +137,7 @@ set RtlHierarchyInfo {[
 
 set ArgLastReadFirstWriteLatency {
 	qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1 {
-		empty_42 {Type I LastRead 0 FirstWrite -1}
+		empty_51 {Type I LastRead 0 FirstWrite -1}
 		r_i_re {Type O LastRead -1 FirstWrite 1}
 		r_i_im {Type O LastRead -1 FirstWrite 1}
 		matrixTinStrm {Type I LastRead 1 FirstWrite -1}
@@ -158,7 +158,7 @@ set PipelineEnableSignalInfo {[
 ]}
 
 set Spec2ImplPortList { 
-	empty_42 { ap_none {  { empty_42 in_data 0 4 } } }
+	empty_51 { ap_none {  { empty_51 in_data 0 4 } } }
 	r_i_re { ap_memory {  { r_i_re_address0 mem_address 1 4 }  { r_i_re_ce0 mem_ce 1 1 }  { r_i_re_we0 mem_we 1 1 }  { r_i_re_d0 mem_din 1 32 } } }
 	r_i_im { ap_memory {  { r_i_im_address0 mem_address 1 4 }  { r_i_im_ce0 mem_ce 1 1 }  { r_i_im_we0 mem_we 1 1 }  { r_i_im_d0 mem_din 1 32 } } }
 	matrixTinStrm { ap_fifo {  { matrixTinStrm_dout fifo_data_in 0 64 }  { matrixTinStrm_empty_n fifo_status 0 1 }  { matrixTinStrm_read fifo_port_we 1 1 } } }
