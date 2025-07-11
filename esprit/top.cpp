@@ -71,7 +71,6 @@ void top(top_axil_args *args,
 
     hls::stream<hls::x_complex<float>> vectorXStrm;
     #pragma HLS STREAM variable = vectorXStrm depth = N
-
     hls::stream<float> vectorDoAsStrm;
     #pragma HLS STREAM variable = vectorDoAsStrm depth = N-1
 

@@ -1,16 +1,16 @@
-INFO: [vitis-run 60-1548] Creating build summary session with primary output C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top\top.hlsrun_csim_summary, at 07/11/25 10:12:06
+INFO: [vitis-run 60-1548] Creating build summary session with primary output C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top\top.hlsrun_csim_summary, at 07/11/25 11:09:34
 INFO: [vitis-run 82-31] Launching vitis_hls: vitis_hls -nolog -run csim -work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top -config C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg -cmdlineconfig C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/config.cmdline
 
 ****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2024.1 (64-bit)
   **** SW Build 5069499 on May 21 2024
   **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
   **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
-  **** Start of session at: Fri Jul 11 10:12:10 2025
+  **** Start of session at: Fri Jul 11 11:09:37 2025
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 
 source C:/Xilinx/Vitis_HLS/2024.1/scripts/vitis_hls/hls.tcl -notrace
-INFO: [HLS 200-10] For user 'matt' on host 'laptop-matt' (Windows NT_amd64 version 10.0) on Fri Jul 11 10:12:15 +0200 2025
+INFO: [HLS 200-10] For user 'matt' on host 'laptop-matt' (Windows NT_amd64 version 10.0) on Fri Jul 11 11:09:38 +0200 2025
 INFO: [HLS 200-10] In directory 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit'
 INFO: [HLS 200-2005] Using work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top 
 INFO: [HLS 200-1505] Using default flow_target 'vivado'
@@ -245,40 +245,78 @@ Covariance Return Value: 0
 EVD Return Value: 0
 Least Squares Return Value: 0
 DoA Retrieval Return Value: 0
+MDL Cost:
+  1922.73083  618.142944  90.4024124  49.7168617
+Minimum Index:
+           3
+MDL Cost:
+    2455.823  541.102783    40.82127  49.7168617
+Minimum Index:
+           2
+MDL Cost:
+  3039.82056  27.7456417  41.4018822  49.7168617
+Minimum Index:
+           1
 MDL Return Value: 0
+MDL Cost:
+  16.7771778  30.5416222  42.6746101  49.7169228
+Minimum Index:
+           0
 ESPRIT Test '0' Debug
 Expected Values
            0           0           0
 Got Values
            0           0           0
+Estimated Number Sources: 
+           0
+MDL Cost:
+  2991.76807  31.5568428  42.0358315  49.7169228
+Minimum Index:
+           1
 ESPRIT Test '1' Debug
 Expected Values
  -20.2934685           0           0
 Got Values
  -20.2956848           0           0
+Estimated Number Sources: 
+           1
+MDL Cost:
+  2739.22656  394.804535  42.9645386  49.7168617
+Minimum Index:
+           2
 ESPRIT Test '2' Debug
 Expected Values
  -34.0218887  -20.571228           0
 Got Values
  -34.0338173 -20.5673695           0
-ESPRIT Test '3' Failed!
-Expected: -34.5127525
-Got:      0
-ESPRIT Test '3' Failed!
-Expected: -10.5030212
-Got:      0
-ESPRIT Test '3' Failed!
-Expected: 9.80630207
-Got:      0
+Estimated Number Sources: 
+           2
+MDL Cost:
+  3.10730386  24.8591461  40.3949509  49.7168617
+Minimum Index:
+           0
 ESPRIT Test '3' Debug
 Expected Values
  -34.5127525 -10.5030212  9.80630207
 Got Values
            0           0           0
-ESPRIT Return Value: 4
+Estimated Number Sources: 
+           0
+MDL Cost:
+  1267.35315  851.815613  268.601685  49.7169228
+Minimum Index:
+           3
+ESPRIT Test '4' Debug
+Expected Values
+ -34.3972816 -20.9509602  4.15716696
+Got Values
+ -34.5767021 -20.9355297  4.13117647
+Estimated Number Sources: 
+           3
+ESPRIT Return Value: 0
+Finished All Test Cases!
 INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 2000
-@E Simulation failed: Function 'main' returns nonzero value '64'.
-ERROR: [SIM 211-100] 'csim_design' failed: nonzero return value.
+INFO: [SIM 211-1] CSim done with 0 errors.
 INFO: [SIM 211-3] *************** CSIM finish ***************
-ERROR: 4
-INFO: [HLS 200-112] Total CPU user time: 4 seconds. Total CPU system time: 3 seconds. Total elapsed time: 94.638 seconds; peak allocated memory: 232.867 MB.
+INFO: [HLS 200-112] Total CPU user time: 4 seconds. Total CPU system time: 2 seconds. Total elapsed time: 72.975 seconds; peak allocated memory: 232.035 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 1m 18s
