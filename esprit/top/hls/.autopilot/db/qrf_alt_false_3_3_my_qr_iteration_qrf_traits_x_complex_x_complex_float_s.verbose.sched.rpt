@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s'
 ================================================================
-* Date:           Sat Jul 12 08:52:03 2025
+* Date:           Sat Jul 12 09:12:15 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -294,8 +294,8 @@ The critical path consists of the following:
 The critical path consists of the following:
 	'phi' operation 1 bit ('px_cnt', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:809) [84]  (0.000 ns)
 	'and' operation 1 bit ('and_ln809', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:809) [85]  (0.287 ns)
-	fifo read operation ('rot_row2', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:817) on port 'to_rot', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:746 (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:817) [114]  (1.838 ns)
-	'sub' operation 4 bit ('sub_ln842_2', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:842) [123]  (0.797 ns)
+	fifo read operation ('rot_row1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:816) on port 'to_rot', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:746 (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:816) [113]  (1.838 ns)
+	'sub' operation 4 bit ('sub_ln842', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:842) [119]  (0.797 ns)
 	'call' operation 0 bit ('call_ln842', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:842) to 'qrf_alt<false,3,3,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin' [124]  (1.693 ns)
 
  <State 9>: 0.000ns

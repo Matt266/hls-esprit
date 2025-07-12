@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'package_output_4_Pipeline_VITIS_LOOP_25_1'
 ================================================================
-* Date:           Sat Jul 12 08:52:17 2025
+* Date:           Sat Jul 12 09:12:31 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -118,7 +118,8 @@ Target clock period: 10.000ns, clock uncertainty: 2.700ns.
 The critical path consists of the following:
 	'store' operation 0 bit ('store_ln25', top.cpp:25->top.cpp:128) of constant 0 on local variable 'i', top.cpp:25->top.cpp:128 [6]  (0.427 ns)
 	'load' operation 2 bit ('i', top.cpp:28->top.cpp:128) on local variable 'i', top.cpp:25->top.cpp:128 [9]  (0.000 ns)
-	'icmp' operation 1 bit ('icmp_ln25', top.cpp:25->top.cpp:128) [10]  (0.548 ns)
+	'add' operation 2 bit ('add_ln28', top.cpp:28->top.cpp:128) [11]  (0.548 ns)
+	'getelementptr' operation 2 bit ('packet_last_addr', top.cpp:29->top.cpp:128) [21]  (0.000 ns)
 	'store' operation 0 bit ('store_ln29', top.cpp:29->top.cpp:128) of constant 0 on array 'packet_last' [22]  (0.677 ns)
 
  <State 2>: 2.515ns

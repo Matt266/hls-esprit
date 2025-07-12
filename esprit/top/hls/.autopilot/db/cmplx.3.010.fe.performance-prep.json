@@ -1,7 +1,7 @@
 {
   "0": {
     "basicblocks": 1,
-    "calls": "4 7 38",
+    "calls": "36 28 14",
     "file": "top.cpp",
     "fileloc": 82,
     "instructions": 53,
@@ -16,8 +16,17 @@
     "total_instructions": 10742
   },
   "1": {
+    "basicblocks": 1,
+    "calls": "39 7 20 42",
+    "file": "qr_iteration.hpp",
+    "fileloc": 121,
+    "instructions": 17,
+    "name": "qr_single_iteration<4>",
+    "total_instructions": 1472
+  },
+  "10": {
     "basicblocks": 19,
-    "calls": "3 3 3 3 3",
+    "calls": "4 4 4 4 4",
     "file": "qrf.hpp",
     "fileloc": 376,
     "instructions": 133,
@@ -27,379 +36,46 @@
     },
     "total_instructions": 173
   },
-  "10": {
-    "basicblocks": 19,
-    "calls": "43",
-    "file": "qr_iteration.hpp",
-    "fileloc": 69,
-    "instructions": 63,
-    "name": "qr_iteration<3>",
-    "total_instructions": 1129
-  },
   "11": {
-    "basicblocks": 3,
-    "calls": "",
-    "file": "esprit_utils.hpp",
-    "fileloc": 71,
-    "instructions": 32,
-    "name": "clip_to_zero<3>",
-    "total_instructions": 49
-  },
-  "12": {
-    "basicblocks": 1,
-    "calls": "6 15 40 13",
-    "file": "qr_iteration.hpp",
-    "fileloc": 121,
-    "instructions": 17,
-    "name": "qr_single_iteration<4>",
-    "total_instructions": 1472
-  },
-  "13": {
-    "basicblocks": 23,
-    "calls": "24",
-    "file": "matrix_multiply.hpp",
-    "fileloc": 652,
-    "instructions": 168,
-    "loads": {
-      "L": 2
-    },
-    "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_mmul_traits<4> >",
-    "stores": {
-      "L": 16
-    },
-    "total_instructions": 324
-  },
-  "14": {
     "basicblocks": 5,
-    "calls": "9 9 9",
-    "file": "doa_retrieval.hpp",
-    "fileloc": 11,
-    "instructions": 58,
-    "loads": {
-      "L": 7
-    },
-    "name": "retrieve_doas<3>",
-    "stores": {
-      "L": 5
-    },
-    "total_instructions": 2535
-  },
-  "15": {
-    "basicblocks": 5,
-    "calls": "",
-    "file": "qr_iteration.hpp",
-    "fileloc": 108,
-    "instructions": 20,
-    "name": "copy_matrxStrm<4>",
-    "total_instructions": 37
-  },
-  "16": {
-    "basicblocks": 1,
-    "calls": "17",
-    "file": "qrf.hpp",
-    "fileloc": 890,
-    "instructions": 2,
-    "name": "qrf<true, 3, 3, hls::x_complex<float>, hls::x_complex<float>, xf::solver::qrfTraits>",
-    "total_instructions": 769
-  },
-  "17": {
-    "basicblocks": 28,
-    "calls": "1 23 2 2",
-    "file": "qrf.hpp",
-    "fileloc": 725,
-    "instructions": 354,
-    "loads": {
-      "G": 4,
-      "L": 25
-    },
-    "name": "qrf_alt<true, 3, 3, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >",
-    "stores": {
-      "L": 19
-    },
-    "total_instructions": 767
-  },
-  "18": {
-    "basicblocks": 21,
-    "calls": "33",
-    "file": "matrix_multiply.hpp",
-    "fileloc": 652,
-    "instructions": 140,
-    "loads": {
-      "L": 2
-    },
-    "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, 3, 3, hls::x_complex<float>, hls::x_complex<float>, my_least_squares_mmul_traits<3> >",
-    "stores": {
-      "L": 12
-    },
-    "total_instructions": 270
-  },
-  "19": {
-    "basicblocks": 87,
-    "calls": "",
-    "file": "welford_covariance.hpp",
-    "fileloc": 8,
-    "instructions": 648,
-    "loads": {
-      "L": 64
-    },
-    "name": "welford_covariance<4>",
-    "stores": {
-      "L": 64
-    },
-    "total_instructions": 665
-  },
-  "2": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "qrf.hpp",
-    "fileloc": 144,
-    "instructions": 17,
-    "name": "qrf_vm<hls::x_complex<float> >",
-    "stores": {
-      "L": 2
-    },
-    "total_instructions": 17
-  },
-  "20": {
-    "basicblocks": 26,
-    "calls": "12",
-    "file": "qr_iteration.hpp",
-    "fileloc": 161,
-    "instructions": 99,
-    "name": "qr_iteration<4>",
-    "total_instructions": 1623
-  },
-  "21": {
-    "basicblocks": 1,
-    "calls": "26",
-    "file": "qrf.hpp",
-    "fileloc": 890,
-    "instructions": 2,
-    "name": "qrf<false, 3, 3, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_qrf_traits<3> >",
-    "total_instructions": 770
-  },
-  "22": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "hls_copysign.h",
-    "fileloc": 10,
-    "instructions": 11,
-    "name": "generic_copysign<float>",
-    "total_instructions": 11
-  },
-  "23": {
-    "basicblocks": 7,
-    "calls": "2 2",
-    "file": "qrf.hpp",
-    "fileloc": 160,
-    "instructions": 61,
-    "loads": {
-      "L": 16
-    },
-    "name": "qrf_mm_or_mag<hls::x_complex<float> >",
-    "stores": {
-      "L": 10
-    },
-    "total_instructions": 95
-  },
-  "24": {
-    "basicblocks": 5,
-    "calls": "37 37 37 37",
-    "file": "matrix_multiply.hpp",
-    "fileloc": 407,
-    "instructions": 95,
-    "loads": {
-      "L": 24
-    },
-    "name": "matrixMultiplyAddTree<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, my_qr_iteration_mmul_traits<4>, hls::x_complex<float>, hls::x_complex<float> >",
-    "stores": {
-      "L": 2
-    },
-    "total_instructions": 131
-  },
-  "25": {
-    "basicblocks": 21,
-    "calls": "42",
-    "file": "matrix_multiply.hpp",
-    "fileloc": 652,
-    "instructions": 140,
-    "loads": {
-      "L": 2
-    },
-    "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, 3, 3, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_mmul_traits<3> >",
-    "stores": {
-      "L": 12
-    },
-    "total_instructions": 270
-  },
-  "26": {
-    "basicblocks": 28,
-    "calls": "1 23 2 2",
-    "file": "qrf.hpp",
-    "fileloc": 725,
-    "instructions": 355,
-    "loads": {
-      "G": 4,
-      "L": 25
-    },
-    "name": "qrf_alt<false, 3, 3, my_qr_iteration_qrf_traits<3>, hls::x_complex<float>, hls::x_complex<float> >",
-    "stores": {
-      "L": 19
-    },
-    "total_instructions": 768
-  },
-  "27": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "x_hls_utils.h",
-    "fileloc": 346,
-    "instructions": 6,
-    "name": "to_ieee",
-    "total_instructions": 6
-  },
-  "28": {
-    "basicblocks": 7,
-    "calls": "35",
-    "file": "mdl.hpp",
-    "fileloc": 82,
-    "instructions": 47,
-    "loads": {
-      "L": 4
-    },
-    "name": "mdl<4>",
-    "stores": {
-      "L": 1
-    },
-    "total_instructions": 2007
-  },
-  "29": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "esprit.hpp",
-    "fileloc": 23,
-    "instructions": 2,
-    "name": "output_number_sources",
-    "stores": {
-      "L": 1
-    },
-    "total_instructions": 2
-  },
-  "3": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "absfloat.cpp",
-    "fileloc": 6,
-    "instructions": 8,
-    "name": "abs",
-    "total_instructions": 8
-  },
-  "30": {
-    "basicblocks": 1,
-    "calls": "44 18",
-    "file": "least_squares.hpp",
-    "fileloc": 56,
-    "instructions": 7,
-    "name": "least_squares<3>",
-    "total_instructions": 1414
-  },
-  "31": {
-    "basicblocks": 31,
-    "calls": "27 27 27 27 27 27 27 27 27",
-    "file": "hls_pow.h",
-    "fileloc": 291,
-    "instructions": 408,
-    "loads": {
-      "G": 7
-    },
-    "name": "pow_generic<float>",
-    "total_instructions": 462
-  },
-  "32": {
-    "basicblocks": 22,
-    "calls": "",
-    "file": "back_substitute.hpp",
-    "fileloc": 268,
-    "instructions": 123,
-    "loads": {
-      "L": 11
-    },
-    "name": "backSubstituteAlt<3, xf::solver::backSubstituteTraits<3, hls::x_complex<float>, hls::x_complex<float> >, hls::x_complex<float>, hls::x_complex<float> >",
-    "stores": {
-      "L": 12
-    },
-    "total_instructions": 123
-  },
-  "33": {
-    "basicblocks": 5,
-    "calls": "37 37 37",
+    "calls": "6 6 6",
     "file": "matrix_multiply.hpp",
     "fileloc": 407,
     "instructions": 78,
     "loads": {
       "L": 18
     },
-    "name": "matrixMultiplyAddTree<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, 3, 3, my_least_squares_mmul_traits<3>, hls::x_complex<float>, hls::x_complex<float> >",
+    "name": "matrixMultiplyAddTree<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, 3, 3, my_qr_iteration_mmul_traits<3>, hls::x_complex<float>, hls::x_complex<float> >",
     "stores": {
       "L": 2
     },
     "total_instructions": 105
   },
-  "34": {
-    "basicblocks": 28,
-    "calls": "1 23 2 2",
-    "file": "qrf.hpp",
-    "fileloc": 725,
-    "instructions": 355,
-    "loads": {
-      "G": 4,
-      "L": 25
-    },
-    "name": "qrf_alt<false, 4, 4, my_qr_iteration_qrf_traits<4>, hls::x_complex<float>, hls::x_complex<float> >",
-    "stores": {
-      "L": 19
-    },
-    "total_instructions": 768
-  },
-  "35": {
+  "12": {
     "basicblocks": 13,
-    "calls": "31 31 31 31",
-    "file": "mdl.hpp",
-    "fileloc": 72,
-    "instructions": 104,
-    "name": "unrolled_mdl_cost_impl<4, 0, 1, 2, 3>",
+    "calls": "31",
+    "file": "matrix_multiply.hpp",
+    "fileloc": 652,
+    "instructions": 74,
+    "loads": {
+      "L": 2
+    },
+    "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, 3, 3, hls::x_complex<float>, hls::x_complex<float>, xf::solver::matrixMultiplyTraits<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, hls::x_complex<float>, hls::x_complex<float> > >",
     "stores": {
       "L": 4
     },
-    "total_instructions": 1952
+    "total_instructions": 173
   },
-  "36": {
-    "basicblocks": 9,
-    "calls": "32",
-    "file": "back_substitute.hpp",
-    "fileloc": 377,
-    "instructions": 42,
-    "loads": {
-      "L": 2
-    },
-    "name": "backSubstitute<3, hls::x_complex<float>, hls::x_complex<float>, xf::solver::backSubstituteTraits<3, hls::x_complex<float>, hls::x_complex<float> > >",
-    "stores": {
-      "L": 2
-    },
-    "total_instructions": 182
-  },
-  "37": {
-    "basicblocks": 1,
+  "13": {
+    "basicblocks": 5,
     "calls": "",
-    "file": "hls_x_complex.h",
-    "fileloc": 119,
-    "instructions": 9,
-    "name": "operator*",
-    "stores": {
-      "L": 2
-    },
-    "total_instructions": 9
+    "file": "esprit_utils.hpp",
+    "fileloc": 9,
+    "instructions": 22,
+    "name": "diagonal_loading<3>",
+    "total_instructions": 39
   },
-  "38": {
+  "14": {
     "basicblocks": 11,
     "calls": "",
     "file": "top.cpp",
@@ -416,7 +92,197 @@
     },
     "total_instructions": 60
   },
-  "39": {
+  "15": {
+    "basicblocks": 7,
+    "calls": "43",
+    "file": "mdl.hpp",
+    "fileloc": 82,
+    "instructions": 47,
+    "loads": {
+      "L": 4
+    },
+    "name": "mdl<4>",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 2007
+  },
+  "16": {
+    "basicblocks": 7,
+    "calls": "9 9",
+    "file": "qrf.hpp",
+    "fileloc": 160,
+    "instructions": 61,
+    "loads": {
+      "L": 16
+    },
+    "name": "qrf_mm_or_mag<hls::x_complex<float> >",
+    "stores": {
+      "L": 10
+    },
+    "total_instructions": 95
+  },
+  "17": {
+    "basicblocks": 22,
+    "calls": "",
+    "file": "back_substitute.hpp",
+    "fileloc": 268,
+    "instructions": 123,
+    "loads": {
+      "L": 11
+    },
+    "name": "backSubstituteAlt<3, xf::solver::backSubstituteTraits<3, hls::x_complex<float>, hls::x_complex<float> >, hls::x_complex<float>, hls::x_complex<float> >",
+    "stores": {
+      "L": 12
+    },
+    "total_instructions": 123
+  },
+  "18": {
+    "basicblocks": 31,
+    "calls": "32 32 32 32 32 32 32 32 32",
+    "file": "hls_pow.h",
+    "fileloc": 291,
+    "instructions": 408,
+    "loads": {
+      "G": 7
+    },
+    "name": "pow_generic<float>",
+    "total_instructions": 462
+  },
+  "19": {
+    "basicblocks": 5,
+    "calls": "6 6 6 6",
+    "file": "matrix_multiply.hpp",
+    "fileloc": 407,
+    "instructions": 95,
+    "loads": {
+      "L": 24
+    },
+    "name": "matrixMultiplyAddTree<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, my_qr_iteration_mmul_traits<4>, hls::x_complex<float>, hls::x_complex<float> >",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 131
+  },
+  "2": {
+    "basicblocks": 5,
+    "calls": "6 6 6",
+    "file": "matrix_multiply.hpp",
+    "fileloc": 407,
+    "instructions": 78,
+    "loads": {
+      "L": 18
+    },
+    "name": "matrixMultiplyAddTree<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, 3, 3, my_least_squares_mmul_traits<3>, hls::x_complex<float>, hls::x_complex<float> >",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 105
+  },
+  "20": {
+    "basicblocks": 23,
+    "calls": "19",
+    "file": "matrix_multiply.hpp",
+    "fileloc": 652,
+    "instructions": 168,
+    "loads": {
+      "L": 2
+    },
+    "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_mmul_traits<4> >",
+    "stores": {
+      "L": 16
+    },
+    "total_instructions": 324
+  },
+  "21": {
+    "basicblocks": 3,
+    "calls": "",
+    "file": "esprit_utils.hpp",
+    "fileloc": 71,
+    "instructions": 32,
+    "name": "clip_to_zero<3>",
+    "total_instructions": 49
+  },
+  "22": {
+    "basicblocks": 1,
+    "calls": "38",
+    "file": "qrf.hpp",
+    "fileloc": 890,
+    "instructions": 2,
+    "name": "qrf<false, 3, 3, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_qrf_traits<3> >",
+    "total_instructions": 770
+  },
+  "23": {
+    "basicblocks": 28,
+    "calls": "10 16 9 9",
+    "file": "qrf.hpp",
+    "fileloc": 725,
+    "instructions": 354,
+    "loads": {
+      "G": 4,
+      "L": 25
+    },
+    "name": "qrf_alt<true, 3, 3, xf::solver::qrfTraits, hls::x_complex<float>, hls::x_complex<float> >",
+    "stores": {
+      "L": 19
+    },
+    "total_instructions": 767
+  },
+  "24": {
+    "basicblocks": 26,
+    "calls": "1",
+    "file": "qr_iteration.hpp",
+    "fileloc": 161,
+    "instructions": 99,
+    "name": "qr_iteration<4>",
+    "total_instructions": 1623
+  },
+  "25": {
+    "basicblocks": 1,
+    "calls": "23",
+    "file": "qrf.hpp",
+    "fileloc": 890,
+    "instructions": 2,
+    "name": "qrf<true, 3, 3, hls::x_complex<float>, hls::x_complex<float>, xf::solver::qrfTraits>",
+    "total_instructions": 769
+  },
+  "26": {
+    "basicblocks": 21,
+    "calls": "2",
+    "file": "matrix_multiply.hpp",
+    "fileloc": 652,
+    "instructions": 140,
+    "loads": {
+      "L": 2
+    },
+    "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, 3, 3, hls::x_complex<float>, hls::x_complex<float>, my_least_squares_mmul_traits<3> >",
+    "stores": {
+      "L": 12
+    },
+    "total_instructions": 270
+  },
+  "27": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_copysign.h",
+    "fileloc": 10,
+    "instructions": 11,
+    "name": "generic_copysign<float>",
+    "total_instructions": 11
+  },
+  "28": {
+    "basicblocks": 1,
+    "calls": "3 24 15 29 13 34 30 21 35 37",
+    "file": "esprit.hpp",
+    "fileloc": 28,
+    "instructions": 46,
+    "loads": {
+      "L": 7
+    },
+    "name": "esprit<4>",
+    "total_instructions": 9620
+  },
+  "29": {
     "basicblocks": 15,
     "calls": "",
     "file": "esprit_utils.hpp",
@@ -431,37 +297,31 @@
     },
     "total_instructions": 111
   },
-  "4": {
-    "basicblocks": 163,
+  "3": {
+    "basicblocks": 87,
     "calls": "",
-    "file": "top.cpp",
-    "fileloc": 53,
-    "instructions": 1000,
+    "file": "welford_covariance.hpp",
+    "fileloc": 8,
+    "instructions": 648,
     "loads": {
-      "L": 2
+      "L": 64
     },
-    "name": "receive_input",
+    "name": "welford_covariance<4>",
     "stores": {
-      "L": 8
+      "L": 64
     },
-    "total_instructions": 1009
+    "total_instructions": 665
   },
-  "40": {
-    "basicblocks": 23,
-    "calls": "24",
-    "file": "matrix_multiply.hpp",
-    "fileloc": 652,
-    "instructions": 168,
-    "loads": {
-      "L": 2
-    },
-    "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_mmul_traits<4> >",
-    "stores": {
-      "L": 16
-    },
-    "total_instructions": 324
+  "30": {
+    "basicblocks": 19,
+    "calls": "44",
+    "file": "qr_iteration.hpp",
+    "fileloc": 69,
+    "instructions": 63,
+    "name": "qr_iteration<3>",
+    "total_instructions": 1129
   },
-  "41": {
+  "31": {
     "basicblocks": 12,
     "calls": "",
     "file": "matrix_multiply.hpp",
@@ -476,85 +336,16 @@
     },
     "total_instructions": 74
   },
-  "42": {
-    "basicblocks": 5,
-    "calls": "37 37 37",
-    "file": "matrix_multiply.hpp",
-    "fileloc": 407,
-    "instructions": 78,
-    "loads": {
-      "L": 18
-    },
-    "name": "matrixMultiplyAddTree<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, 3, 3, my_qr_iteration_mmul_traits<3>, hls::x_complex<float>, hls::x_complex<float> >",
-    "stores": {
-      "L": 2
-    },
-    "total_instructions": 105
-  },
-  "43": {
+  "32": {
     "basicblocks": 1,
-    "calls": "21 25",
-    "file": "qr_iteration.hpp",
-    "fileloc": 43,
-    "instructions": 9,
-    "name": "qr_single_iteration<3>",
-    "total_instructions": 1049
-  },
-  "44": {
-    "basicblocks": 1,
-    "calls": "16 36 5",
-    "file": "qr_inverse.hpp",
-    "fileloc": 104,
-    "instructions": 13,
-    "name": "qrInverse<3, hls::x_complex<float>, hls::x_complex<float>, xf::solver::qrInverseTraits<3, hls::x_complex<float>, hls::x_complex<float> > >",
-    "total_instructions": 1137
-  },
-  "5": {
-    "basicblocks": 13,
-    "calls": "41",
-    "file": "matrix_multiply.hpp",
-    "fileloc": 652,
-    "instructions": 74,
-    "loads": {
-      "L": 2
-    },
-    "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, 3, 3, hls::x_complex<float>, hls::x_complex<float>, xf::solver::matrixMultiplyTraits<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, hls::x_complex<float>, hls::x_complex<float> > >",
-    "stores": {
-      "L": 4
-    },
-    "total_instructions": 173
-  },
-  "6": {
-    "basicblocks": 1,
-    "calls": "34",
-    "file": "qrf.hpp",
-    "fileloc": 890,
-    "instructions": 2,
-    "name": "qrf<false, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_qrf_traits<4> >",
-    "total_instructions": 770
-  },
-  "7": {
-    "basicblocks": 1,
-    "calls": "19 20 28 39 8 30 10 11 14 29",
-    "file": "esprit.hpp",
-    "fileloc": 28,
-    "instructions": 46,
-    "loads": {
-      "L": 7
-    },
-    "name": "esprit<4>",
-    "total_instructions": 9620
-  },
-  "8": {
-    "basicblocks": 5,
     "calls": "",
-    "file": "esprit_utils.hpp",
-    "fileloc": 9,
-    "instructions": 22,
-    "name": "diagonal_loading<3>",
-    "total_instructions": 39
+    "file": "x_hls_utils.h",
+    "fileloc": 346,
+    "instructions": 6,
+    "name": "to_ieee",
+    "total_instructions": 6
   },
-  "9": {
+  "33": {
     "basicblocks": 26,
     "calls": "",
     "file": "hls_asin_acos.h",
@@ -565,5 +356,214 @@
     },
     "name": "generic_asin<float>",
     "total_instructions": 178
+  },
+  "34": {
+    "basicblocks": 1,
+    "calls": "5 26",
+    "file": "least_squares.hpp",
+    "fileloc": 56,
+    "instructions": 7,
+    "name": "least_squares<3>",
+    "total_instructions": 1414
+  },
+  "35": {
+    "basicblocks": 5,
+    "calls": "33 33 33",
+    "file": "doa_retrieval.hpp",
+    "fileloc": 11,
+    "instructions": 58,
+    "loads": {
+      "L": 7
+    },
+    "name": "retrieve_doas<3>",
+    "stores": {
+      "L": 5
+    },
+    "total_instructions": 2535
+  },
+  "36": {
+    "basicblocks": 163,
+    "calls": "",
+    "file": "top.cpp",
+    "fileloc": 53,
+    "instructions": 1000,
+    "loads": {
+      "L": 2
+    },
+    "name": "receive_input",
+    "stores": {
+      "L": 8
+    },
+    "total_instructions": 1009
+  },
+  "37": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "esprit.hpp",
+    "fileloc": 23,
+    "instructions": 2,
+    "name": "output_number_sources",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 2
+  },
+  "38": {
+    "basicblocks": 28,
+    "calls": "10 16 9 9",
+    "file": "qrf.hpp",
+    "fileloc": 725,
+    "instructions": 355,
+    "loads": {
+      "G": 4,
+      "L": 25
+    },
+    "name": "qrf_alt<false, 3, 3, my_qr_iteration_qrf_traits<3>, hls::x_complex<float>, hls::x_complex<float> >",
+    "stores": {
+      "L": 19
+    },
+    "total_instructions": 768
+  },
+  "39": {
+    "basicblocks": 1,
+    "calls": "8",
+    "file": "qrf.hpp",
+    "fileloc": 890,
+    "instructions": 2,
+    "name": "qrf<false, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_qrf_traits<4> >",
+    "total_instructions": 770
+  },
+  "4": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "absfloat.cpp",
+    "fileloc": 6,
+    "instructions": 8,
+    "name": "abs",
+    "total_instructions": 8
+  },
+  "40": {
+    "basicblocks": 21,
+    "calls": "11",
+    "file": "matrix_multiply.hpp",
+    "fileloc": 652,
+    "instructions": 140,
+    "loads": {
+      "L": 2
+    },
+    "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 3, 3, 3, 3, 3, 3, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_mmul_traits<3> >",
+    "stores": {
+      "L": 12
+    },
+    "total_instructions": 270
+  },
+  "41": {
+    "basicblocks": 9,
+    "calls": "17",
+    "file": "back_substitute.hpp",
+    "fileloc": 377,
+    "instructions": 42,
+    "loads": {
+      "L": 2
+    },
+    "name": "backSubstitute<3, hls::x_complex<float>, hls::x_complex<float>, xf::solver::backSubstituteTraits<3, hls::x_complex<float>, hls::x_complex<float> > >",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 182
+  },
+  "42": {
+    "basicblocks": 23,
+    "calls": "19",
+    "file": "matrix_multiply.hpp",
+    "fileloc": 652,
+    "instructions": 168,
+    "loads": {
+      "L": 2
+    },
+    "name": "matrixMultiply<xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, hls::x_complex<float>, hls::x_complex<float>, my_qr_iteration_mmul_traits<4> >",
+    "stores": {
+      "L": 16
+    },
+    "total_instructions": 324
+  },
+  "43": {
+    "basicblocks": 13,
+    "calls": "18 18 18 18",
+    "file": "mdl.hpp",
+    "fileloc": 72,
+    "instructions": 104,
+    "name": "unrolled_mdl_cost_impl<4, 0, 1, 2, 3>",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 1952
+  },
+  "44": {
+    "basicblocks": 1,
+    "calls": "22 40",
+    "file": "qr_iteration.hpp",
+    "fileloc": 43,
+    "instructions": 9,
+    "name": "qr_single_iteration<3>",
+    "total_instructions": 1049
+  },
+  "5": {
+    "basicblocks": 1,
+    "calls": "25 41 12",
+    "file": "qr_inverse.hpp",
+    "fileloc": 104,
+    "instructions": 13,
+    "name": "qrInverse<3, hls::x_complex<float>, hls::x_complex<float>, xf::solver::qrInverseTraits<3, hls::x_complex<float>, hls::x_complex<float> > >",
+    "total_instructions": 1137
+  },
+  "6": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_x_complex.h",
+    "fileloc": 119,
+    "instructions": 9,
+    "name": "operator*",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 9
+  },
+  "7": {
+    "basicblocks": 5,
+    "calls": "",
+    "file": "qr_iteration.hpp",
+    "fileloc": 108,
+    "instructions": 20,
+    "name": "copy_matrxStrm<4>",
+    "total_instructions": 37
+  },
+  "8": {
+    "basicblocks": 28,
+    "calls": "10 16 9 9",
+    "file": "qrf.hpp",
+    "fileloc": 725,
+    "instructions": 355,
+    "loads": {
+      "G": 4,
+      "L": 25
+    },
+    "name": "qrf_alt<false, 4, 4, my_qr_iteration_qrf_traits<4>, hls::x_complex<float>, hls::x_complex<float> >",
+    "stores": {
+      "L": 19
+    },
+    "total_instructions": 768
+  },
+  "9": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "qrf.hpp",
+    "fileloc": 144,
+    "instructions": 17,
+    "name": "qrf_vm<hls::x_complex<float> >",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 17
   }
 }

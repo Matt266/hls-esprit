@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'copy_matrxStrm_4_s'
 ================================================================
-* Date:           Sat Jul 12 08:51:28 2025
+* Date:           Sat Jul 12 09:11:32 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -117,7 +117,7 @@ Target clock period: 10.000ns, clock uncertainty: 2.700ns.
 The critical path consists of the following:
 	'store' operation 0 bit ('store_ln0') of constant 0 on local variable 'indvar_flatten' [8]  (0.427 ns)
 	'load' operation 5 bit ('indvar_flatten_load', ./qr_iteration.hpp:109) on local variable 'indvar_flatten' [11]  (0.000 ns)
-	'add' operation 5 bit ('add_ln109', ./qr_iteration.hpp:109) [13]  (0.789 ns)
+	'icmp' operation 1 bit ('icmp_ln109', ./qr_iteration.hpp:109) [12]  (0.789 ns)
 	'store' operation 0 bit ('store_ln109', ./qr_iteration.hpp:109) of variable 'add_ln109', ./qr_iteration.hpp:109 on local variable 'indvar_flatten' [22]  (0.427 ns)
 
  <State 2>: 4.088ns

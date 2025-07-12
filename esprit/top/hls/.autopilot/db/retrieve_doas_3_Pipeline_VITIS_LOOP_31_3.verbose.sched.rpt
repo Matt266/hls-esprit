@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'retrieve_doas_3_Pipeline_VITIS_LOOP_31_3'
 ================================================================
-* Date:           Sat Jul 12 08:52:15 2025
+* Date:           Sat Jul 12 09:12:28 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -118,7 +118,7 @@ Target clock period: 10.000ns, clock uncertainty: 2.700ns.
 The critical path consists of the following:
 	'store' operation 0 bit ('store_ln31', ./doa_retrieval.hpp:31->./esprit.hpp:59) of constant 0 on local variable 'i', ./doa_retrieval.hpp:31->./esprit.hpp:59 [5]  (0.427 ns)
 	'load' operation 2 bit ('i', ./doa_retrieval.hpp:31->./esprit.hpp:59) on local variable 'i', ./doa_retrieval.hpp:31->./esprit.hpp:59 [8]  (0.000 ns)
-	'icmp' operation 1 bit ('icmp_ln31', ./doa_retrieval.hpp:31->./esprit.hpp:59) [9]  (0.548 ns)
+	'add' operation 2 bit ('add_ln31', ./doa_retrieval.hpp:31->./esprit.hpp:59) [10]  (0.548 ns)
 	'store' operation 0 bit ('store_ln31', ./doa_retrieval.hpp:31->./esprit.hpp:59) of variable 'add_ln31', ./doa_retrieval.hpp:31->./esprit.hpp:59 on local variable 'i', ./doa_retrieval.hpp:31->./esprit.hpp:59 [21]  (0.427 ns)
 
  <State 2>: 2.515ns

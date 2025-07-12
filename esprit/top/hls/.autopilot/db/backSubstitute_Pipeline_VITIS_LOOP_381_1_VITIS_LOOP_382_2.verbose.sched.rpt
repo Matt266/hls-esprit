@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'backSubstitute_Pipeline_VITIS_LOOP_381_1_VITIS_LOOP_382_2'
 ================================================================
-* Date:           Sat Jul 12 08:51:50 2025
+* Date:           Sat Jul 12 09:11:56 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -140,7 +140,7 @@ Target clock period: 10.000ns, clock uncertainty: 2.700ns.
 The critical path consists of the following:
 	'store' operation 0 bit ('store_ln0') of constant 0 on local variable 'indvar_flatten' [8]  (0.427 ns)
 	'load' operation 4 bit ('indvar_flatten_load', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:381) on local variable 'indvar_flatten' [13]  (0.000 ns)
-	'add' operation 4 bit ('add_ln381_1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:381) [15]  (0.797 ns)
+	'icmp' operation 1 bit ('icmp_ln381', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:381) [14]  (0.797 ns)
 	'store' operation 0 bit ('store_ln381', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:381) of variable 'add_ln381_1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp:381 on local variable 'indvar_flatten' [43]  (0.427 ns)
 
  <State 2>: 2.721ns

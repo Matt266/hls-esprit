@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'mdl_4_Pipeline_VITIS_LOOP_88_1'
 ================================================================
-* Date:           Sat Jul 12 08:51:37 2025
+* Date:           Sat Jul 12 09:11:41 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -150,7 +150,7 @@ The critical path consists of the following:
 	'fcmp' operation 1 bit ('tmp_71', ./mdl.hpp:91->./esprit.hpp:53) [27]  (2.782 ns)
 	'and' operation 1 bit ('and_ln91', ./mdl.hpp:91->./esprit.hpp:53) [28]  (0.000 ns)
 	'select' operation 32 bit ('select_ln91', ./mdl.hpp:91->./esprit.hpp:53) [29]  (0.449 ns)
-	'store' operation 0 bit ('store_ln91', ./mdl.hpp:91->./esprit.hpp:53) of variable 'select_ln91', ./mdl.hpp:91->./esprit.hpp:53 on local variable 'cond3_i8' [33]  (0.000 ns)
+	'store' operation 0 bit ('store_ln91', ./mdl.hpp:91->./esprit.hpp:53) of variable 'select_ln91', ./mdl.hpp:91->./esprit.hpp:53 on local variable 'cond9_i2' [42]  (0.000 ns)
 
 
 ============================================================

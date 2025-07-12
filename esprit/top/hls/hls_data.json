@@ -233,7 +233,7 @@
     "Name": "esprit",
     "Version": "1.0",
     "DisplayName": "esprit",
-    "Revision": "2114167554",
+    "Revision": "2114167574",
     "Description": "ESPRIT DoA Estimator for Fixed-size ULAs",
     "Taxonomy": "\/VITIS_HLS_IP",
     "AutoFamilySupport": "",
@@ -6887,7 +6887,7 @@
   "GenerateBdFiles": "0",
   "GenData": {
     "DataVersion": "0.2",
-    "Time": "2025-07-12 08:54:13 +0200",
+    "Time": "2025-07-12 09:14:34 +0200",
     "ToolName": "vitis_hls",
     "ToolVersion": "2024.1"
   }

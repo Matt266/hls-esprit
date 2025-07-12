@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'matrixMultiply_4_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4'
 ================================================================
-* Date:           Sat Jul 12 08:51:57 2025
+* Date:           Sat Jul 12 09:12:06 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -147,13 +147,13 @@ Target clock period: 10.000ns, clock uncertainty: 2.700ns.
 The critical path consists of the following:
 	'store' operation 0 bit ('store_ln0') of constant 0 on local variable 'indvar_flatten6' [12]  (0.427 ns)
 	'load' operation 4 bit ('indvar_flatten6_load', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:665) on local variable 'indvar_flatten6' [17]  (0.000 ns)
-	'add' operation 4 bit ('add_ln665_1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:665) [19]  (0.797 ns)
+	'icmp' operation 1 bit ('icmp_ln665', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:665) [18]  (0.797 ns)
 	'store' operation 0 bit ('store_ln665', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:665) of variable 'add_ln665_1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:665 on local variable 'indvar_flatten6' [58]  (0.427 ns)
 
  <State 2>: 2.622ns
 The critical path consists of the following:
 	fifo read operation ('matrixLeastSquaresBStrm_read', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:668) on port 'matrixLeastSquaresBStrm' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:668) [38]  (1.945 ns)
-	'store' operation 0 bit ('store_ln668', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:668) of variable 'empty_186', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:668 on array 'B_re_2' [53]  (0.677 ns)
+	'store' operation 0 bit ('store_ln668', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:668) of variable 'empty_186', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:668 on array 'B_re_1' [45]  (0.677 ns)
 
 
 ============================================================
