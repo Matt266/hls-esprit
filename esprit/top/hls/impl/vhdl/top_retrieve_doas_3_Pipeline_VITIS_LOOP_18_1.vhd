@@ -64,19 +64,19 @@ attribute shreg_extract : string;
     signal ap_ready_int : STD_LOGIC;
     signal matrixPhiStrm_blk_n : STD_LOGIC;
     signal ap_block_pp0_stage0 : BOOLEAN;
-    signal i_2_reg_141 : STD_LOGIC_VECTOR (1 downto 0);
+    signal i_6_reg_141 : STD_LOGIC_VECTOR (1 downto 0);
     signal ap_block_pp0_stage0_11001 : BOOLEAN;
     signal zext_ln18_fu_105_p1 : STD_LOGIC_VECTOR (63 downto 0);
     signal i_fu_44 : STD_LOGIC_VECTOR (1 downto 0) := "00";
     signal add_ln18_fu_94_p2 : STD_LOGIC_VECTOR (1 downto 0);
     signal ap_loop_init : STD_LOGIC;
-    signal ap_sig_allocacmp_i_2 : STD_LOGIC_VECTOR (1 downto 0);
+    signal ap_sig_allocacmp_i_6 : STD_LOGIC_VECTOR (1 downto 0);
     signal matrixPhiStrm_read_local : STD_LOGIC;
     signal Phasors_re_we0_local : STD_LOGIC;
     signal empty_fu_124_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal Phasors_re_ce0_local : STD_LOGIC;
     signal Phasors_im_we0_local : STD_LOGIC;
-    signal empty_103_fu_129_p1 : STD_LOGIC_VECTOR (31 downto 0);
+    signal empty_105_fu_129_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal Phasors_im_ce0_local : STD_LOGIC;
     signal trunc_ln20_fu_110_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal trunc_ln20_1_fu_114_p4 : STD_LOGIC_VECTOR (31 downto 0);
@@ -188,7 +188,7 @@ begin
     begin
         if (ap_clk'event and ap_clk = '1') then
             if (((ap_const_boolean_0 = ap_block_pp0_stage0_11001) and (ap_const_logic_1 = ap_CS_fsm_pp0_stage0))) then
-                i_2_reg_141 <= ap_sig_allocacmp_i_2;
+                i_6_reg_141 <= ap_sig_allocacmp_i_6;
             end if;
         end if;
     end process;
@@ -214,7 +214,7 @@ begin
         end if; 
     end process;
 
-    Phasors_im_d0 <= empty_103_fu_129_p1;
+    Phasors_im_d0 <= empty_105_fu_129_p1;
     Phasors_im_we0 <= Phasors_im_we0_local;
 
     Phasors_im_we0_local_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, ap_block_pp0_stage0_11001)
@@ -250,7 +250,7 @@ begin
         end if; 
     end process;
 
-    add_ln18_fu_94_p2 <= std_logic_vector(unsigned(ap_sig_allocacmp_i_2) + unsigned(ap_const_lv2_1));
+    add_ln18_fu_94_p2 <= std_logic_vector(unsigned(ap_sig_allocacmp_i_6) + unsigned(ap_const_lv2_1));
     ap_CS_fsm_pp0_stage0 <= ap_CS_fsm(0);
         ap_block_pp0_stage0 <= not((ap_const_boolean_1 = ap_const_boolean_1));
 
@@ -327,18 +327,18 @@ begin
     end process;
 
 
-    ap_sig_allocacmp_i_2_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_block_pp0_stage0, i_fu_44, ap_loop_init)
+    ap_sig_allocacmp_i_6_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_block_pp0_stage0, i_fu_44, ap_loop_init)
     begin
         if (((ap_loop_init = ap_const_logic_1) and (ap_const_boolean_0 = ap_block_pp0_stage0) and (ap_const_logic_1 = ap_CS_fsm_pp0_stage0))) then 
-            ap_sig_allocacmp_i_2 <= ap_const_lv2_0;
+            ap_sig_allocacmp_i_6 <= ap_const_lv2_0;
         else 
-            ap_sig_allocacmp_i_2 <= i_fu_44;
+            ap_sig_allocacmp_i_6 <= i_fu_44;
         end if; 
     end process;
 
-    empty_103_fu_129_p1 <= trunc_ln20_1_fu_114_p4;
+    empty_105_fu_129_p1 <= trunc_ln20_1_fu_114_p4;
     empty_fu_124_p1 <= trunc_ln20_fu_110_p1;
-    icmp_ln18_fu_88_p2 <= "1" when (ap_sig_allocacmp_i_2 = ap_const_lv2_3) else "0";
+    icmp_ln18_fu_88_p2 <= "1" when (ap_sig_allocacmp_i_6 = ap_const_lv2_3) else "0";
 
     matrixPhiStrm_blk_n_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, matrixPhiStrm_empty_n, ap_block_pp0_stage0)
     begin
@@ -362,5 +362,5 @@ begin
 
     trunc_ln20_1_fu_114_p4 <= matrixPhiStrm_dout(63 downto 32);
     trunc_ln20_fu_110_p1 <= matrixPhiStrm_dout(32 - 1 downto 0);
-    zext_ln18_fu_105_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(i_2_reg_141),64));
+    zext_ln18_fu_105_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(i_6_reg_141),64));
 end behav;

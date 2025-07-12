@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qr_iteration_4_s'" level="0">
-<item name = "Date">Fri Jul 11 20:47:42 2025
+<item name = "Date">Sat Jul 12 08:52:44 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">20.00 ns, 13.330 ns, 5.40 ns</column>
+<column name="ap_clk">10.00 ns, 7.114 ns, 2.70 ns</column>
 </table>
 </item>
 </section>
@@ -31,16 +31,16 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_94">qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2, 18, 18, 0.360 us, 0.360 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_99">qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4, 18, 18, 0.360 us, 0.360 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_qr_single_iteration_4_s_fu_106">qr_single_iteration_4_s, 248, 503, 4.960 us, 10.060 us, 249, 504, dataflow</column>
-<column name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8_fu_122">qr_iteration_4_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8, 18, 18, 0.360 us, 0.360 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6_fu_132">qr_iteration_4_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6, 18, 18, 0.360 us, 0.360 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2_fu_94">qr_iteration_4_Pipeline_VITIS_LOOP_173_1_VITIS_LOOP_174_2, 18, 18, 0.180 us, 0.180 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_99">qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4, 18, 18, 0.180 us, 0.180 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_qr_single_iteration_4_s_fu_106">qr_single_iteration_4_s, 328, 663, 3.280 us, 6.630 us, 329, 664, dataflow</column>
+<column name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8_fu_122">qr_iteration_4_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8, 18, 18, 0.180 us, 0.180 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6_fu_132">qr_iteration_4_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6, 18, 18, 0.180 us, 0.180 us, 17, 17, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- iteration_loop">?, ?, 270 ~ 525, -, -, ?, no</column>
+<column name="- iteration_loop">?, ?, 350 ~ 685, -, -, ?, no</column>
 </table>
 </item>
 </section>
@@ -55,12 +55,12 @@
 <column name="DSP">-, -, -, -, -</column>
 <column name="Expression">-, -, 0, 82, -</column>
 <column name="FIFO">-, -, 396, 268, -</column>
-<column name="Instance">0, 188, 27142, 20815, 0</column>
+<column name="Instance">0, 188, 35052, 21719, 0</column>
 <column name="Memory">-, -, -, -, -</column>
 <column name="Multiplexer">-, -, 0, 229, -</column>
 <column name="Register">-, -, 84, -, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
-<specialColumn name="Utilization (%)">0, 4, 3, 5, 0</specialColumn>
+<specialColumn name="Utilization (%)">0, 4, 4, 5, 0</specialColumn>
 </table>
 </item>
 <item name = "Detail">
@@ -71,7 +71,7 @@
 <column name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_99">qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4, 0, 0, 8, 85, 0</column>
 <column name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6_fu_132">qr_iteration_4_Pipeline_VITIS_LOOP_195_5_VITIS_LOOP_196_6, 0, 0, 8, 103, 0</column>
 <column name="grp_qr_iteration_4_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8_fu_122">qr_iteration_4_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8, 0, 0, 15, 187, 0</column>
-<column name="grp_qr_single_iteration_4_s_fu_106">qr_single_iteration_4_s, 0, 188, 27096, 20264, 0</column>
+<column name="grp_qr_single_iteration_4_s_fu_106">qr_single_iteration_4_s, 0, 188, 35006, 21168, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -92,7 +92,7 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="i_6_fu_153_p2">+, 0, 0, 39, 32, 1</column>
+<column name="i_11_fu_153_p2">+, 0, 0, 39, 32, 1</column>
 <column name="icmp_ln191_fu_148_p2">icmp, 0, 0, 39, 32, 32</column>
 <column name="ap_block_state1">or, 0, 0, 2, 1, 1</column>
 <column name="ap_sync_grp_qr_single_iteration_4_s_fu_106_ap_ready">or, 0, 0, 2, 1, 1</column>

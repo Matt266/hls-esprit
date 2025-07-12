@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'matrixMultiply_1'
 ================================================================
-* Date:           Fri Jul 11 20:47:39 2025
+* Date:           Sat Jul 12 08:52:41 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -17,11 +17,11 @@
 ================================================================
 + Timing: 
     * Summary: 
-    +--------+----------+-----------+------------+
-    |  Clock |  Target  | Estimated | Uncertainty|
-    +--------+----------+-----------+------------+
-    |ap_clk  |  20.00 ns|  13.330 ns|     5.40 ns|
-    +--------+----------+-----------+------------+
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.114 ns|     2.70 ns|
+    +--------+----------+----------+------------+
 
 + Latency: 
     * Summary: 
@@ -29,7 +29,7 @@
     |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
     |   min   |   max   |    min   |    max   | min | max |   Type  |
     +---------+---------+----------+----------+-----+-----+---------+
-    |       87|       87|  1.740 us|  1.740 us|   87|   87|       no|
+    |       95|       95|  0.950 us|  0.950 us|   95|   95|       no|
     +---------+---------+----------+----------+-----+-----+---------+
 
     + Detail: 
@@ -38,10 +38,10 @@
         |                                                                        |                                                             |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
         |                                Instance                                |                            Module                           |   min   |   max   |    min   |    max   | min | max |                      Type                     |
         +------------------------------------------------------------------------+-------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-        |grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100  |matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2  |       18|       18|  0.360 us|  0.360 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122  |matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4  |       18|       18|  0.360 us|  0.360 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_matrixMultiplyAddTree_fu_136                                        |matrixMultiplyAddTree                                        |       25|       25|  0.500 us|  0.500 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158  |matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6  |       18|       18|  0.360 us|  0.360 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100  |matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2  |       18|       18|  0.180 us|  0.180 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122  |matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4  |       18|       18|  0.180 us|  0.180 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_matrixMultiplyAddTree_fu_136                                        |matrixMultiplyAddTree                                        |       33|       33|  0.330 us|  0.330 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158  |matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6  |       18|       18|  0.180 us|  0.180 us|   17|   17|  loop auto-rewind stp(delay=0 clock cycles(s))|
         +------------------------------------------------------------------------+-------------------------------------------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
 
         * Loop: 
@@ -59,12 +59,12 @@
 |DSP              |        -|     -|       -|       -|    -|
 |Expression       |        -|     -|       0|       2|    -|
 |FIFO             |        -|     -|       -|       -|    -|
-|Instance         |        -|    76|    5560|    5477|    -|
+|Instance         |        -|    76|    6788|    5757|    -|
 |Memory           |        0|     -|     576|      48|    0|
 |Multiplexer      |        -|     -|       0|     756|    -|
 |Register         |        -|     -|      14|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|    76|    6150|    6283|    0|
+|Total            |        0|    76|    7378|    6563|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
@@ -76,12 +76,12 @@
     +------------------------------------------------------------------------+-------------------------------------------------------------+---------+----+------+------+-----+
     |                                Instance                                |                            Module                           | BRAM_18K| DSP|  FF  |  LUT | URAM|
     +------------------------------------------------------------------------+-------------------------------------------------------------+---------+----+------+------+-----+
-    |grp_matrixMultiplyAddTree_fu_136                                        |matrixMultiplyAddTree                                        |        0|  76|  5518|  5057|    0|
+    |grp_matrixMultiplyAddTree_fu_136                                        |matrixMultiplyAddTree                                        |        0|  76|  6746|  5337|    0|
     |grp_matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100  |matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2  |        0|   0|    14|   130|    0|
     |grp_matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122  |matrixMultiply_1_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4  |        0|   0|    14|   130|    0|
     |grp_matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_158  |matrixMultiply_1_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6  |        0|   0|    14|   160|    0|
     +------------------------------------------------------------------------+-------------------------------------------------------------+---------+----+------+------+-----+
-    |Total                                                                   |                                                             |        0|  76|  5560|  5477|    0|
+    |Total                                                                   |                                                             |        0|  76|  6788|  5757|    0|
     +------------------------------------------------------------------------+-------------------------------------------------------------+---------+----+------+------+-----+
 
     * DSP: 
@@ -91,24 +91,24 @@
     +----------+-------------------------------------+---------+----+----+-----+------+-----+------+-------------+
     |  Memory  |                Module               | BRAM_18K| FF | LUT| URAM| Words| Bits| Banks| W*Bits*Banks|
     +----------+-------------------------------------+---------+----+----+-----+------+-----+------+-------------+
-    |A_re_U    |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
-    |A_re_1_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
-    |A_re_2_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
-    |A_re_3_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
-    |A_im_U    |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
-    |A_im_1_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
-    |A_im_2_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
-    |A_im_3_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
-    |B_re_U    |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
-    |B_re_1_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
-    |B_re_2_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
-    |B_re_3_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
-    |B_im_U    |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
-    |B_im_1_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
-    |B_im_2_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
-    |B_im_3_U  |matrixMultiply_1_A_re_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
     |C_re_U    |matrixMultiply_1_C_re_RAM_AUTO_1R1W  |        0|  32|   8|    0|    16|   32|     1|          512|
     |C_im_U    |matrixMultiply_1_C_re_RAM_AUTO_1R1W  |        0|  32|   8|    0|    16|   32|     1|          512|
+    |A_re_U    |receive_input_in_real_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |A_re_1_U  |receive_input_in_real_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |A_re_2_U  |receive_input_in_real_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |A_re_3_U  |receive_input_in_real_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |A_im_U    |receive_input_in_real_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |A_im_1_U  |receive_input_in_real_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |A_im_2_U  |receive_input_in_real_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |A_im_3_U  |receive_input_in_real_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |B_re_U    |receive_input_in_real_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |B_re_1_U  |receive_input_in_real_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |B_re_2_U  |receive_input_in_real_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |B_re_3_U  |receive_input_in_real_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |B_im_U    |receive_input_in_real_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |B_im_1_U  |receive_input_in_real_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |B_im_2_U  |receive_input_in_real_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
+    |B_im_3_U  |receive_input_in_real_RAM_AUTO_1R1W  |        0|  32|   2|    0|     4|   32|     1|          128|
     +----------+-------------------------------------+---------+----+----+-----+------+-----+------+-------------+
     |Total     |                                     |        0| 576|  48|    0|    96|  576|    18|         3072|
     +----------+-------------------------------------+---------+----+----+-----+------+-----+------+-------------+

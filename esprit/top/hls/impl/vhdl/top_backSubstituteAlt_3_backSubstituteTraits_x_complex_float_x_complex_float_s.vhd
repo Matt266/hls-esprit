@@ -161,7 +161,7 @@ attribute shreg_extract : string;
     signal p_shl_fu_170_p3 : STD_LOGIC_VECTOR (3 downto 0);
     signal i_1_cast_fu_167_p1 : STD_LOGIC_VECTOR (3 downto 0);
     signal j_cast_fu_203_p1 : STD_LOGIC_VECTOR (3 downto 0);
-    signal empty_231_fu_207_p2 : STD_LOGIC_VECTOR (3 downto 0);
+    signal empty_232_fu_207_p2 : STD_LOGIC_VECTOR (3 downto 0);
     signal ap_NS_fsm : STD_LOGIC_VECTOR (6 downto 0);
     signal ap_ST_fsm_state1_blk : STD_LOGIC;
     signal ap_ST_fsm_state2_blk : STD_LOGIC;
@@ -705,7 +705,7 @@ begin
         end if; 
     end process;
 
-    empty_231_fu_207_p2 <= std_logic_vector(unsigned(empty_reg_265) + unsigned(j_cast_fu_203_p1));
+    empty_232_fu_207_p2 <= std_logic_vector(unsigned(empty_reg_265) + unsigned(j_cast_fu_203_p1));
     empty_fu_177_p2 <= std_logic_vector(unsigned(p_shl_fu_170_p3) - unsigned(i_1_cast_fu_167_p1));
     grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120_ap_start <= grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_b_s_fu_120_ap_start_reg;
     grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_di_fu_110_ap_start <= grp_backSubstituteAlt_3_backSubstituteTraits_x_complex_x_complex_float_Pipeline_di_fu_110_ap_start_reg;
@@ -714,7 +714,7 @@ begin
     icmp_ln299_fu_191_p2 <= "1" when (j_reg_98 = ap_const_lv2_3) else "0";
     icmp_ln300_fu_218_p2 <= "1" when (unsigned(j_reg_98) < unsigned(i_1_fu_36)) else "0";
     j_cast_fu_203_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(j_reg_98),4));
-    p_cast_fu_212_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(empty_231_fu_207_p2),64));
+    p_cast_fu_212_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(empty_232_fu_207_p2),64));
     p_shl_fu_170_p3 <= (i_1_fu_36 & ap_const_lv2_0);
     zext_ln295_fu_161_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(i_1_fu_36),64));
 end behav;

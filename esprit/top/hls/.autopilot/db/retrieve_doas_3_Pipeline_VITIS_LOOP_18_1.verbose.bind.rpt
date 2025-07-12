@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'retrieve_doas_3_Pipeline_VITIS_LOOP_18_1'
 ================================================================
-* Date:           Fri Jul 11 20:46:59 2025
+* Date:           Sat Jul 12 08:52:11 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,17 +20,17 @@
     +--------+----------+----------+------------+
     |  Clock |  Target  | Estimated| Uncertainty|
     +--------+----------+----------+------------+
-    |ap_clk  |  20.00 ns|  2.622 ns|     5.40 ns|
+    |ap_clk  |  10.00 ns|  2.622 ns|     2.70 ns|
     +--------+----------+----------+------------+
 
 + Latency: 
     * Summary: 
-    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-    |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
-    |   min   |   max   |    min   |    max   | min | max |                      Type                     |
-    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-    |        5|        5|  0.100 us|  0.100 us|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
-    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+    +---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
+    |  Latency (cycles) |   Latency (absolute)  |  Interval |                    Pipeline                   |
+    |   min   |   max   |    min    |    max    | min | max |                      Type                     |
+    +---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
+    |        5|        5|  50.000 ns|  50.000 ns|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
+    +---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
 
     + Detail: 
         * Instance: 
@@ -86,30 +86,30 @@ IsGatedGlobalClock: 0
 
 State 1 <SV = 0> <Delay = 1.40>
 ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%i = alloca i32 1" [./doa_retrieval.hpp:18->./esprit.hpp:59]   --->   Operation 5 'alloca' 'i' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPhiStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 6 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPhiStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 6 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 7 [1/1] (0.42ns)   --->   "%store_ln18 = store i2 0, i2 %i" [./doa_retrieval.hpp:18->./esprit.hpp:59]   --->   Operation 7 'store' 'store_ln18' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%br_ln18 = br void %for.inc.i" [./doa_retrieval.hpp:18->./esprit.hpp:59]   --->   Operation 8 'br' 'br_ln18' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%i_2 = load i2 %i" [./doa_retrieval.hpp:18->./esprit.hpp:59]   --->   Operation 9 'load' 'i_2' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 10 [1/1] (0.54ns)   --->   "%icmp_ln18 = icmp_eq  i2 %i_2, i2 3" [./doa_retrieval.hpp:18->./esprit.hpp:59]   --->   Operation 10 'icmp' 'icmp_ln18' <Predicate = true> <Delay = 0.54> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 11 [1/1] (0.54ns)   --->   "%add_ln18 = add i2 %i_2, i2 1" [./doa_retrieval.hpp:18->./esprit.hpp:59]   --->   Operation 11 'add' 'add_ln18' <Predicate = true> <Delay = 0.54> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%i_6 = load i2 %i" [./doa_retrieval.hpp:18->./esprit.hpp:59]   --->   Operation 9 'load' 'i_6' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.54ns)   --->   "%icmp_ln18 = icmp_eq  i2 %i_6, i2 3" [./doa_retrieval.hpp:18->./esprit.hpp:59]   --->   Operation 10 'icmp' 'icmp_ln18' <Predicate = true> <Delay = 0.54> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 11 [1/1] (0.54ns)   --->   "%add_ln18 = add i2 %i_6, i2 1" [./doa_retrieval.hpp:18->./esprit.hpp:59]   --->   Operation 11 'add' 'add_ln18' <Predicate = true> <Delay = 0.54> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%br_ln18 = br i1 %icmp_ln18, void %for.inc.split.i, void %for.end.i.exitStub" [./doa_retrieval.hpp:18->./esprit.hpp:59]   --->   Operation 12 'br' 'br_ln18' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 13 [1/1] (0.42ns)   --->   "%store_ln18 = store i2 %add_ln18, i2 %i" [./doa_retrieval.hpp:18->./esprit.hpp:59]   --->   Operation 13 'store' 'store_ln18' <Predicate = (!icmp_ln18)> <Delay = 0.42>
 ST_1 : Operation 28 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 28 'ret' 'ret_ln0' <Predicate = (icmp_ln18)> <Delay = 0.42>
 
 State 2 <SV = 1> <Delay = 2.62>
-ST_2 : Operation 14 [1/1] (0.00ns)   --->   "%zext_ln18 = zext i2 %i_2" [./doa_retrieval.hpp:18->./esprit.hpp:59]   --->   Operation 14 'zext' 'zext_ln18' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 15 [1/1] (0.00ns)   --->   "%specpipeline_ln19 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_10" [./doa_retrieval.hpp:19->./esprit.hpp:59]   --->   Operation 15 'specpipeline' 'specpipeline_ln19' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 14 [1/1] (0.00ns)   --->   "%zext_ln18 = zext i2 %i_6" [./doa_retrieval.hpp:18->./esprit.hpp:59]   --->   Operation 14 'zext' 'zext_ln18' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 15 [1/1] (0.00ns)   --->   "%specpipeline_ln19 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14" [./doa_retrieval.hpp:19->./esprit.hpp:59]   --->   Operation 15 'specpipeline' 'specpipeline_ln19' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 16 [1/1] (0.00ns)   --->   "%speclooptripcount_ln18 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 3, i64 3, i64 3" [./doa_retrieval.hpp:18->./esprit.hpp:59]   --->   Operation 16 'speclooptripcount' 'speclooptripcount_ln18' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 17 [1/1] (0.00ns)   --->   "%specloopname_ln18 = specloopname void @_ssdm_op_SpecLoopName, void @empty_9" [./doa_retrieval.hpp:18->./esprit.hpp:59]   --->   Operation 17 'specloopname' 'specloopname_ln18' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 17 [1/1] (0.00ns)   --->   "%specloopname_ln18 = specloopname void @_ssdm_op_SpecLoopName, void @empty_12" [./doa_retrieval.hpp:18->./esprit.hpp:59]   --->   Operation 17 'specloopname' 'specloopname_ln18' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 18 [1/1] (1.94ns)   --->   "%matrixPhiStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %matrixPhiStrm" [./doa_retrieval.hpp:20->./esprit.hpp:59]   --->   Operation 18 'read' 'matrixPhiStrm_read' <Predicate = true> <Delay = 1.94> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.94> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 9> <FIFO>
 ST_2 : Operation 19 [1/1] (0.00ns)   --->   "%trunc_ln20 = trunc i64 %matrixPhiStrm_read" [./doa_retrieval.hpp:20->./esprit.hpp:59]   --->   Operation 19 'trunc' 'trunc_ln20' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 20 [1/1] (0.00ns)   --->   "%trunc_ln20_1 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %matrixPhiStrm_read, i32 32, i32 63" [./doa_retrieval.hpp:20->./esprit.hpp:59]   --->   Operation 20 'partselect' 'trunc_ln20_1' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 21 [1/1] (0.00ns)   --->   "%empty = bitcast i32 %trunc_ln20" [./doa_retrieval.hpp:20->./esprit.hpp:59]   --->   Operation 21 'bitcast' 'empty' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 22 [1/1] (0.00ns)   --->   "%empty_103 = bitcast i32 %trunc_ln20_1" [./doa_retrieval.hpp:20->./esprit.hpp:59]   --->   Operation 22 'bitcast' 'empty_103' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 22 [1/1] (0.00ns)   --->   "%empty_105 = bitcast i32 %trunc_ln20_1" [./doa_retrieval.hpp:20->./esprit.hpp:59]   --->   Operation 22 'bitcast' 'empty_105' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 23 [1/1] (0.00ns)   --->   "%Phasors_re_addr = getelementptr i32 %Phasors_re, i64 0, i64 %zext_ln18" [./doa_retrieval.hpp:20->./esprit.hpp:59]   --->   Operation 23 'getelementptr' 'Phasors_re_addr' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 24 [1/1] (0.00ns)   --->   "%Phasors_im_addr = getelementptr i32 %Phasors_im, i64 0, i64 %zext_ln18" [./doa_retrieval.hpp:20->./esprit.hpp:59]   --->   Operation 24 'getelementptr' 'Phasors_im_addr' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 25 [1/1] (0.67ns)   --->   "%store_ln20 = store i32 %empty, i2 %Phasors_re_addr" [./doa_retrieval.hpp:20->./esprit.hpp:59]   --->   Operation 25 'store' 'store_ln20' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_2 : Operation 26 [1/1] (0.67ns)   --->   "%store_ln20 = store i32 %empty_103, i2 %Phasors_im_addr" [./doa_retrieval.hpp:20->./esprit.hpp:59]   --->   Operation 26 'store' 'store_ln20' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+ST_2 : Operation 26 [1/1] (0.67ns)   --->   "%store_ln20 = store i32 %empty_105, i2 %Phasors_im_addr" [./doa_retrieval.hpp:20->./esprit.hpp:59]   --->   Operation 26 'store' 'store_ln20' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
 ST_2 : Operation 27 [1/1] (0.00ns)   --->   "%br_ln18 = br void %for.inc.i" [./doa_retrieval.hpp:18->./esprit.hpp:59]   --->   Operation 27 'br' 'br_ln18' <Predicate = true> <Delay = 0.00>
 
 
@@ -137,7 +137,7 @@ i                      (alloca           ) [ 010]
 specinterface_ln0      (specinterface    ) [ 000]
 store_ln18             (store            ) [ 000]
 br_ln18                (br               ) [ 000]
-i_2                    (load             ) [ 011]
+i_6                    (load             ) [ 011]
 icmp_ln18              (icmp             ) [ 010]
 add_ln18               (add              ) [ 000]
 br_ln18                (br               ) [ 000]
@@ -150,7 +150,7 @@ matrixPhiStrm_read     (read             ) [ 000]
 trunc_ln20             (trunc            ) [ 000]
 trunc_ln20_1           (partselect       ) [ 000]
 empty                  (bitcast          ) [ 000]
-empty_103              (bitcast          ) [ 000]
+empty_105              (bitcast          ) [ 000]
 Phasors_re_addr        (getelementptr    ) [ 000]
 Phasors_im_addr        (getelementptr    ) [ 000]
 store_ln20             (store            ) [ 000]
@@ -214,7 +214,7 @@ ret_ln0                (ret              ) [ 000]
 <pin id="11" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_24"/></StgValue>
+<StgValue><ssdm name="empty_28"/></StgValue>
 </bind>
 </comp>
 
@@ -232,7 +232,7 @@ ret_ln0                (ret              ) [ 000]
 <pin id="15" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_10"/></StgValue>
+<StgValue><ssdm name="empty_14"/></StgValue>
 </bind>
 </comp>
 
@@ -313,7 +313,7 @@ ret_ln0                (ret              ) [ 000]
 <pin id="33" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_9"/></StgValue>
+<StgValue><ssdm name="empty_12"/></StgValue>
 </bind>
 </comp>
 
@@ -449,14 +449,14 @@ ret_ln0                (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="85" class="1004" name="i_2_load_fu_85">
+<comp id="85" class="1004" name="i_6_load_fu_85">
 <pin_list>
 <pin id="86" dir="0" index="0" bw="2" slack="0"/>
 <pin id="87" dir="1" index="1" bw="2" slack="0"/>
 </pin_list>
 <bind>
 <opcode="load(27) " fcode="load"/>
-<opset="i_2/1 "/>
+<opset="i_6/1 "/>
 </bind>
 </comp>
 
@@ -543,14 +543,14 @@ ret_ln0                (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="129" class="1004" name="empty_103_fu_129">
+<comp id="129" class="1004" name="empty_105_fu_129">
 <pin_list>
 <pin id="130" dir="0" index="0" bw="32" slack="0"/>
 <pin id="131" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="bitcast(44) " fcode="bitcast"/>
-<opset="empty_103/2 "/>
+<opset="empty_105/2 "/>
 </bind>
 </comp>
 
@@ -564,13 +564,13 @@ ret_ln0                (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="141" class="1005" name="i_2_reg_141">
+<comp id="141" class="1005" name="i_6_reg_141">
 <pin_list>
 <pin id="142" dir="0" index="0" bw="2" slack="1"/>
 <pin id="143" dir="1" index="1" bw="2" slack="1"/>
 </pin_list>
 <bind>
-<opset="i_2 "/>
+<opset="i_6 "/>
 </bind>
 </comp>
 
@@ -655,14 +655,14 @@ ret_ln0                (ret              ) [ 000]
   - Chain level:
 	State 1
 		store_ln18 : 1
-		i_2 : 1
+		i_6 : 1
 		icmp_ln18 : 2
 		add_ln18 : 2
 		br_ln18 : 3
 		store_ln18 : 3
 	State 2
 		empty : 1
-		empty_103 : 1
+		empty_105 : 1
 		Phasors_re_addr : 1
 		Phasors_im_addr : 1
 		store_ln20 : 2
@@ -699,7 +699,7 @@ N/A
 +-----------+--------+
 |           |   FF   |
 +-----------+--------+
-|i_2_reg_141|    2   |
+|i_6_reg_141|    2   |
 | i_reg_134 |    2   |
 +-----------+--------+
 |   Total   |    4   |

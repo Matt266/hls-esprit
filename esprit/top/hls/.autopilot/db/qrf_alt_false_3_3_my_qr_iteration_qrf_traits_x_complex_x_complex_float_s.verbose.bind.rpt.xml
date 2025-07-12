@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s'" level="0">
-<item name = "Date">Fri Jul 11 20:46:48 2025
+<item name = "Date">Sat Jul 12 08:52:04 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">20.00 ns, 13.330 ns, 5.40 ns</column>
+<column name="ap_clk">10.00 ns, 7.114 ns, 2.70 ns</column>
 </table>
 </item>
 </section>
@@ -24,24 +24,24 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">189, 273, 3.780 us, 5.460 us, 189, 273, no</column>
+<column name="">253, 369, 2.530 us, 3.690 us, 253, 369, no</column>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236">qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1, 5, 5, 0.100 us, 0.100 us, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249">qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3, 31, 31, 0.620 us, 0.620 us, 2, 2, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273">qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin, 19, 19, 0.380 us, 0.380 us, 16, 16, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295">qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2, 5, 5, 0.100 us, 0.100 us, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236">qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1, 5, 5, 50.000 ns, 50.000 ns, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249">qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3, 47, 47, 0.470 us, 0.470 us, 2, 2, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273">qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin, 27, 27, 0.270 us, 0.270 us, 16, 16, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295">qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2, 5, 5, 50.000 ns, 50.000 ns, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
 <column name="- row_copy">21, 21, 7, -, -, 3, no</column>
-<column name="- px">144, 228, 36 ~ 57, -, -, 4, no</column>
-<column name=" + rotate">0, 21, 21, -, -, 0 ~ 1, no</column>
+<column name="- px">208, 324, 52 ~ 81, -, -, 4, no</column>
+<column name=" + rotate">0, 29, 29, -, -, 0 ~ 1, no</column>
 <column name="- row_assign_loop">21, 21, 7, -, -, 3, no</column>
 </table>
 </item>

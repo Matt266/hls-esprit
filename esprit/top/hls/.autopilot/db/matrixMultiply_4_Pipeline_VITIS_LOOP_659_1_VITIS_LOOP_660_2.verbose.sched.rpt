@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'matrixMultiply_4_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2'
 ================================================================
-* Date:           Fri Jul 11 20:46:38 2025
+* Date:           Sat Jul 12 08:51:57 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,7 +20,7 @@
     +--------+----------+----------+------------+
     |  Clock |  Target  | Estimated| Uncertainty|
     +--------+----------+----------+------------+
-    |ap_clk  |  20.00 ns|  2.622 ns|     5.40 ns|
+    |ap_clk  |  10.00 ns|  2.622 ns|     2.70 ns|
     +--------+----------+----------+------------+
 
 + Latency: 
@@ -29,7 +29,7 @@
     |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
     |   min   |   max   |    min   |    max   | min | max |                      Type                     |
     +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-    |       11|       11|  0.220 us|  0.220 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
+    |       11|       11|  0.110 us|  0.110 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
     +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
 
     + Detail: 
@@ -88,7 +88,7 @@ State 1 <SV = 0> <Delay = 1.65>
 ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%c = alloca i32 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:660]   --->   Operation 5 'alloca' 'c' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%r = alloca i32 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:659]   --->   Operation 6 'alloca' 'r' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%indvar_flatten = alloca i32 1"   --->   Operation 7 'alloca' 'indvar_flatten' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseAStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 8 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseAStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 8 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 9 [1/1] (0.42ns)   --->   "%store_ln0 = store i4 0, i4 %indvar_flatten"   --->   Operation 9 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 10 [1/1] (0.42ns)   --->   "%store_ln659 = store i2 0, i2 %r" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:659]   --->   Operation 10 'store' 'store_ln659' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 11 [1/1] (0.42ns)   --->   "%store_ln660 = store i2 0, i2 %c" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:660]   --->   Operation 11 'store' 'store_ln660' <Predicate = true> <Delay = 0.42>
@@ -116,21 +116,21 @@ ST_2 : Operation 29 [1/1] (0.00ns)   --->   "%A_re_2_addr = getelementptr i32 %A
 ST_2 : Operation 30 [1/1] (0.00ns)   --->   "%A_im_addr = getelementptr i32 %A_im, i64 0, i64 %zext_ln659" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:659]   --->   Operation 30 'getelementptr' 'A_im_addr' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 31 [1/1] (0.00ns)   --->   "%A_im_1_addr = getelementptr i32 %A_im_1, i64 0, i64 %zext_ln659" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:659]   --->   Operation 31 'getelementptr' 'A_im_1_addr' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 32 [1/1] (0.00ns)   --->   "%A_im_2_addr = getelementptr i32 %A_im_2, i64 0, i64 %zext_ln659" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:659]   --->   Operation 32 'getelementptr' 'A_im_2_addr' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 33 [1/1] (0.00ns)   --->   "%specpipeline_ln661 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_10" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:661]   --->   Operation 33 'specpipeline' 'specpipeline_ln661' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 33 [1/1] (0.00ns)   --->   "%specpipeline_ln661 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:661]   --->   Operation 33 'specpipeline' 'specpipeline_ln661' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 34 [1/1] (1.94ns)   --->   "%matrixInverseAStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %matrixInverseAStrm" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 34 'read' 'matrixInverseAStrm_read' <Predicate = true> <Delay = 1.94> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.94> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 9> <FIFO>
 ST_2 : Operation 35 [1/1] (0.00ns)   --->   "%trunc_ln662 = trunc i64 %matrixInverseAStrm_read" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 35 'trunc' 'trunc_ln662' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 36 [1/1] (0.00ns)   --->   "%trunc_ln662_5 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %matrixInverseAStrm_read, i32 32, i32 63" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 36 'partselect' 'trunc_ln662_5' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 37 [1/1] (0.00ns)   --->   "%empty = bitcast i32 %trunc_ln662" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 37 'bitcast' 'empty' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 38 [1/1] (0.00ns)   --->   "%empty_187 = bitcast i32 %trunc_ln662_5" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 38 'bitcast' 'empty_187' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 38 [1/1] (0.00ns)   --->   "%empty_188 = bitcast i32 %trunc_ln662_5" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 38 'bitcast' 'empty_188' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 39 [1/1] (0.73ns)   --->   "%switch_ln662 = switch i2 %select_ln659, void %arrayidx63.111.case.2, i2 0, void %arrayidx63.111.case.0, i2 1, void %arrayidx63.111.case.1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 39 'switch' 'switch_ln662' <Predicate = true> <Delay = 0.73>
 ST_2 : Operation 40 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty, i2 %A_re_1_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 40 'store' 'store_ln662' <Predicate = (select_ln659 == 1)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_2 : Operation 41 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty_187, i2 %A_im_1_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 41 'store' 'store_ln662' <Predicate = (select_ln659 == 1)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+ST_2 : Operation 41 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty_188, i2 %A_im_1_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 41 'store' 'store_ln662' <Predicate = (select_ln659 == 1)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
 ST_2 : Operation 42 [1/1] (0.00ns)   --->   "%br_ln662 = br void %arrayidx63.111.exit" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 42 'br' 'br_ln662' <Predicate = (select_ln659 == 1)> <Delay = 0.00>
 ST_2 : Operation 43 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty, i2 %A_re_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 43 'store' 'store_ln662' <Predicate = (select_ln659 == 0)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_2 : Operation 44 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty_187, i2 %A_im_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 44 'store' 'store_ln662' <Predicate = (select_ln659 == 0)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+ST_2 : Operation 44 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty_188, i2 %A_im_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 44 'store' 'store_ln662' <Predicate = (select_ln659 == 0)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
 ST_2 : Operation 45 [1/1] (0.00ns)   --->   "%br_ln662 = br void %arrayidx63.111.exit" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 45 'br' 'br_ln662' <Predicate = (select_ln659 == 0)> <Delay = 0.00>
 ST_2 : Operation 46 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty, i2 %A_re_2_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 46 'store' 'store_ln662' <Predicate = (select_ln659 != 0 & select_ln659 != 1)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
-ST_2 : Operation 47 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty_187, i2 %A_im_2_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 47 'store' 'store_ln662' <Predicate = (select_ln659 != 0 & select_ln659 != 1)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
+ST_2 : Operation 47 [1/1] (0.67ns)   --->   "%store_ln662 = store i32 %empty_188, i2 %A_im_2_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 47 'store' 'store_ln662' <Predicate = (select_ln659 != 0 & select_ln659 != 1)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 3> <RAM>
 ST_2 : Operation 48 [1/1] (0.00ns)   --->   "%br_ln662 = br void %arrayidx63.111.exit" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662]   --->   Operation 48 'br' 'br_ln662' <Predicate = (select_ln659 != 0 & select_ln659 != 1)> <Delay = 0.00>
 ST_2 : Operation 49 [1/1] (0.54ns)   --->   "%add_ln660 = add i2 %select_ln659, i2 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:660]   --->   Operation 49 'add' 'add_ln660' <Predicate = true> <Delay = 0.54> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_2 : Operation 50 [1/1] (0.42ns)   --->   "%store_ln659 = store i2 %select_ln659_1, i2 %r" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:659]   --->   Operation 50 'store' 'store_ln659' <Predicate = true> <Delay = 0.42>
@@ -141,19 +141,19 @@ ST_2 : Operation 52 [1/1] (0.00ns)   --->   "%br_ln660 = br void %for.inc" [C:/U
 ============================================================
 + Verbose Summary: Timing violations
 ============================================================
-Target clock period: 20.000ns, clock uncertainty: 5.400ns.
+Target clock period: 10.000ns, clock uncertainty: 2.700ns.
 
  <State 1>: 1.651ns
 The critical path consists of the following:
 	'store' operation 0 bit ('store_ln0') of constant 0 on local variable 'indvar_flatten' [12]  (0.427 ns)
 	'load' operation 4 bit ('indvar_flatten_load', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:659) on local variable 'indvar_flatten' [17]  (0.000 ns)
-	'add' operation 4 bit ('add_ln659_1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:659) [19]  (0.797 ns)
+	'icmp' operation 1 bit ('icmp_ln659', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:659) [18]  (0.797 ns)
 	'store' operation 0 bit ('store_ln659', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:659) of variable 'add_ln659_1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:659 on local variable 'indvar_flatten' [58]  (0.427 ns)
 
  <State 2>: 2.622ns
 The critical path consists of the following:
 	fifo read operation ('matrixInverseAStrm_read', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662) on port 'matrixInverseAStrm' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662) [38]  (1.945 ns)
-	'store' operation 0 bit ('store_ln662', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662) of variable 'empty', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662 on array 'A_re' [49]  (0.677 ns)
+	'store' operation 0 bit ('store_ln662', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662) of variable 'empty', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662 on array 'A_re_1' [45]  (0.677 ns)
 
 
 ============================================================

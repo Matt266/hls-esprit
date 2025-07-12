@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'esprit_4_s'
 ================================================================
-* Date:           Fri Jul 11 20:48:40 2025
+* Date:           Sat Jul 12 08:53:43 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -17,11 +17,11 @@
 ================================================================
 + Timing: 
     * Summary: 
-    +--------+----------+-----------+------------+
-    |  Clock |  Target  | Estimated | Uncertainty|
-    +--------+----------+-----------+------------+
-    |ap_clk  |  20.00 ns|  14.598 ns|     5.40 ns|
-    +--------+----------+-----------+------------+
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.232 ns|     2.70 ns|
+    +--------+----------+----------+------------+
 
 + Latency: 
     * Summary: 
@@ -34,22 +34,22 @@
 
     + Detail: 
         * Instance: 
-        +------------------------------+-----------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-        |                              |                             |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
-        |           Instance           |            Module           |   min   |   max   |    min   |    max   | min | max |                      Type                     |
-        +------------------------------+-----------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-        |entry_proc_U0                 |entry_proc                   |        0|        0|      0 ns|      0 ns|    0|    0|                                             no|
-        |welford_covariance_4_U0       |welford_covariance_4_s       |        ?|        ?|         ?|         ?|    ?|    ?|                                             no|
-        |qr_iteration_4_U0             |qr_iteration_4_s             |        ?|        ?|         ?|         ?|    ?|    ?|                                             no|
-        |mdl_4_U0                      |mdl_4_s                      |       43|       43|  0.860 us|  0.860 us|   43|   43|                                             no|
-        |partition_least_squares_4_U0  |partition_least_squares_4_s  |       46|       46|  0.920 us|  0.920 us|   46|   46|                                             no|
-        |output_number_sources_U0      |output_number_sources        |        0|        0|      0 ns|      0 ns|    0|    0|                                             no|
-        |diagonal_loading_3_U0         |diagonal_loading_3_s         |       12|       12|  0.240 us|  0.240 us|    9|    9|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |least_squares_3_U0            |least_squares_3_s            |      190|      274|  3.800 us|  5.480 us|  191|  275|                                       dataflow|
-        |qr_iteration_3_U0             |qr_iteration_3_s             |        ?|        ?|         ?|         ?|    ?|    ?|                                             no|
-        |clip_to_zero_3_U0             |clip_to_zero_3_s             |        5|        5|  0.100 us|  0.100 us|    3|    3|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |retrieve_doas_3_U0            |retrieve_doas_3_s            |       39|      261|  0.780 us|  5.220 us|   39|  261|                                             no|
-        +------------------------------+-----------------------------+---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+        +------------------------------+-----------------------------+---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
+        |                              |                             |  Latency (cycles) |   Latency (absolute)  |  Interval |                    Pipeline                   |
+        |           Instance           |            Module           |   min   |   max   |    min    |    max    | min | max |                      Type                     |
+        +------------------------------+-----------------------------+---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
+        |entry_proc_U0                 |entry_proc                   |        0|        0|       0 ns|       0 ns|    0|    0|                                             no|
+        |welford_covariance_4_U0       |welford_covariance_4_s       |        ?|        ?|          ?|          ?|    ?|    ?|                                             no|
+        |qr_iteration_4_U0             |qr_iteration_4_s             |        ?|        ?|          ?|          ?|    ?|    ?|                                             no|
+        |mdl_4_U0                      |mdl_4_s                      |       79|       79|   0.790 us|   0.790 us|   79|   79|                                             no|
+        |partition_least_squares_4_U0  |partition_least_squares_4_s  |       46|       46|   0.460 us|   0.460 us|   46|   46|                                             no|
+        |output_number_sources_U0      |output_number_sources        |        0|        0|       0 ns|       0 ns|    0|    0|                                             no|
+        |diagonal_loading_3_U0         |diagonal_loading_3_s         |       15|       15|   0.150 us|   0.150 us|    9|    9|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |least_squares_3_U0            |least_squares_3_s            |      254|      370|   2.540 us|   3.700 us|  255|  371|                                       dataflow|
+        |qr_iteration_3_U0             |qr_iteration_3_s             |        ?|        ?|          ?|          ?|    ?|    ?|                                             no|
+        |clip_to_zero_3_U0             |clip_to_zero_3_s             |        5|        5|  50.000 ns|  50.000 ns|    3|    3|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |retrieve_doas_3_U0            |retrieve_doas_3_s            |       51|      293|   0.510 us|   2.930 us|   51|  293|                                             no|
+        +------------------------------+-----------------------------+---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
 
         * Loop: 
         N/A
@@ -66,16 +66,16 @@
 |DSP              |        -|     -|       -|       -|    -|
 |Expression       |        -|     -|       0|      30|    -|
 |FIFO             |        -|     -|    1683|    1129|    -|
-|Instance         |       37|   613|   90944|   94374|    0|
+|Instance         |       37|   613|  117923|   98727|    0|
 |Memory           |        -|     -|       -|       -|    -|
 |Multiplexer      |        -|     -|       0|      36|    -|
 |Register         |        -|     -|       4|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |       37|   613|   92631|   95569|    0|
+|Total            |       37|   613|  119610|   99922|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
-|Utilization (%)  |        1|    14|      10|      22|    0|
+|Utilization (%)  |        1|    14|      14|      23|    0|
 +-----------------+---------+------+--------+--------+-----+
 
 + Detail: 
@@ -83,19 +83,19 @@
     +------------------------------+-----------------------------+---------+-----+-------+-------+-----+
     |           Instance           |            Module           | BRAM_18K| DSP |   FF  |  LUT  | URAM|
     +------------------------------+-----------------------------+---------+-----+-------+-------+-----+
-    |clip_to_zero_3_U0             |clip_to_zero_3_s             |        0|    0|     70|    245|    0|
-    |diagonal_loading_3_U0         |diagonal_loading_3_s         |        0|    2|    322|    399|    0|
+    |clip_to_zero_3_U0             |clip_to_zero_3_s             |        0|    0|     74|    245|    0|
+    |diagonal_loading_3_U0         |diagonal_loading_3_s         |        0|    2|    570|    515|    0|
     |entry_proc_U0                 |entry_proc                   |        0|    0|      3|     65|    0|
-    |least_squares_3_U0            |least_squares_3_s            |        0|  132|  24351|  17687|    0|
-    |mdl_4_U0                      |mdl_4_s                      |       21|  161|   9904|  19749|    0|
+    |least_squares_3_U0            |least_squares_3_s            |        0|  132|  32017|  18647|    0|
+    |mdl_4_U0                      |mdl_4_s                      |       21|  161|  13491|  21143|    0|
     |output_number_sources_U0      |output_number_sources        |        0|    0|      4|     20|    0|
     |partition_least_squares_4_U0  |partition_least_squares_4_s  |        0|    0|    308|    957|    0|
-    |qr_iteration_3_U0             |qr_iteration_3_s             |        0|   92|  19493|  12969|    0|
-    |qr_iteration_4_U0             |qr_iteration_4_s             |        0|  188|  27622|  21394|    0|
-    |retrieve_doas_3_U0            |retrieve_doas_3_s            |       16|   10|   3121|  15970|    0|
-    |welford_covariance_4_U0       |welford_covariance_4_s       |        0|   28|   5746|   4919|    0|
+    |qr_iteration_3_U0             |qr_iteration_3_s             |        0|   92|  25971|  13577|    0|
+    |qr_iteration_4_U0             |qr_iteration_4_s             |        0|  188|  35532|  22298|    0|
+    |retrieve_doas_3_U0            |retrieve_doas_3_s            |       16|   10|   3635|  16175|    0|
+    |welford_covariance_4_U0       |welford_covariance_4_s       |        0|   28|   6318|   5085|    0|
     +------------------------------+-----------------------------+---------+-----+-------+-------+-----+
-    |Total                         |                             |       37|  613|  90944|  94374|    0|
+    |Total                         |                             |       37|  613| 117923|  98727|    0|
     +------------------------------+-----------------------------+---------+-----+-------+-------+-----+
 
     * DSP: 

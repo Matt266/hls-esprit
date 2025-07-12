@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu48dr-ffvg1517-2-e</Part>
 <TopModelName>backSubstitute_3_x_complex_x_complex_backSubstituteTraits_s</TopModelName>
-<TargetClockPeriod>20.00</TargetClockPeriod>
-<ClockUncertainty>5.40</ClockUncertainty>
+<TargetClockPeriod>10.00</TargetClockPeriod>
+<ClockUncertainty>2.70</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -18,18 +18,18 @@
 <PipelineType>no</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>13.754</EstimatedClockPeriod>
+<EstimatedClockPeriod>7.057</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>66</Best-caseLatency>
-<Average-caseLatency>120</Average-caseLatency>
-<Worst-caseLatency>165</Worst-caseLatency>
-<Best-caseRealTimeLatency>1.320 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>2.400 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>3.300 us</Worst-caseRealTimeLatency>
-<Interval-min>66</Interval-min>
-<Interval-max>165</Interval-max>
+<Best-caseLatency>71</Best-caseLatency>
+<Average-caseLatency>152</Average-caseLatency>
+<Worst-caseLatency>233</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.710 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>1.520 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>2.330 us</Worst-caseRealTimeLatency>
+<Interval-min>71</Interval-min>
+<Interval-max>233</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
@@ -42,8 +42,8 @@
 <Resources>
 <BRAM_18K>0</BRAM_18K>
 <DSP>20</DSP>
-<FF>2993</FF>
-<LUT>2869</LUT>
+<FF>3601</FF>
+<LUT>3013</LUT>
 <URAM>0</URAM>
 </Resources>
 <AvailableResources>

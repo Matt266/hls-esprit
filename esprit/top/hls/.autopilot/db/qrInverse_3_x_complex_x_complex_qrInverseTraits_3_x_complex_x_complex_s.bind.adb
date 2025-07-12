@@ -802,8 +802,8 @@
 			<mDepth>-1</mDepth>
 			<mMinTripCount>-1</mMinTripCount>
 			<mMaxTripCount>-1</mMaxTripCount>
-			<mMinLatency>190</mMinLatency>
-			<mMaxLatency>274</mMaxLatency>
+			<mMinLatency>254</mMinLatency>
+			<mMaxLatency>370</mMaxLatency>
 			<mIsDfPipe>1</mIsDfPipe>
 			<mDfPipe class_id="23" tracking_level="1" version="0" object_id="_38">
 				<port_list class_id="24" tracking_level="0" version="0">

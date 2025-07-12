@@ -25,10 +25,10 @@
 
 <Node id="5" bw="3" op_0_bw="32">
 <![CDATA[
-newFuncRoot:0 %i_5 = alloca i32 1
+newFuncRoot:0 %i_10 = alloca i32 1
 
 ]]></Node>
-<StgValue><ssdm name="i_5"/></StgValue>
+<StgValue><ssdm name="i_10"/></StgValue>
 </operation>
 
 <operation id="6" st_id="1" stage="1" lat="1">
@@ -40,7 +40,7 @@ newFuncRoot:0 %i_5 = alloca i32 1
 
 <Node id="6" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="1" op_3_bw="1" op_4_bw="1" op_5_bw="1" op_6_bw="1" op_7_bw="1" op_8_bw="0">
 <![CDATA[
-newFuncRoot:1 %specaxissidechannel_ln0 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i32 %outStrm_V_data_V, i1 0, i1 0, i1 0, i1 %outStrm_V_last_V, i1 0, i1 0, void @empty_25
+newFuncRoot:1 %specaxissidechannel_ln0 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i32 %outStrm_V_data_V, i1 0, i1 0, i1 0, i1 %outStrm_V_last_V, i1 0, i1 0, void @empty_30
 
 ]]></Node>
 <StgValue><ssdm name="specaxissidechannel_ln0"/></StgValue>
@@ -55,7 +55,7 @@ newFuncRoot:1 %specaxissidechannel_ln0 = specaxissidechannel void @_ssdm_op_Spec
 
 <Node id="7" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="1" op_3_bw="0" op_4_bw="32" op_5_bw="32" op_6_bw="0" op_7_bw="32" op_8_bw="32" op_9_bw="0" op_10_bw="0" op_11_bw="0" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="32" op_16_bw="0" op_17_bw="0" op_18_bw="32" op_19_bw="32" op_20_bw="32">
 <![CDATA[
-newFuncRoot:2 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %outStrm_V_data_V, i1 %outStrm_V_last_V, void @empty_36, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
+newFuncRoot:2 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %outStrm_V_data_V, i1 %outStrm_V_last_V, void @empty_40, i32 0, i32 0, void @empty_18, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -70,7 +70,7 @@ newFuncRoot:2 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i
 
 <Node id="8" bw="0" op_0_bw="3" op_1_bw="3">
 <![CDATA[
-newFuncRoot:3 %store_ln47 = store i3 0, i3 %i_5
+newFuncRoot:3 %store_ln47 = store i3 0, i3 %i_10
 
 ]]></Node>
 <StgValue><ssdm name="store_ln47"/></StgValue>
@@ -100,7 +100,7 @@ newFuncRoot:4 %br_ln0 = br void %for.inc32.i
 
 <Node id="11" bw="3" op_0_bw="3" op_1_bw="0">
 <![CDATA[
-for.inc32.i:0 %i = load i3 %i_5
+for.inc32.i:0 %i = load i3 %i_10
 
 ]]></Node>
 <StgValue><ssdm name="i"/></StgValue>
@@ -241,7 +241,7 @@ for.inc32.split.i:7 %packet_last_load = load i2 %packet_last_addr
 
 <Node id="25" bw="0" op_0_bw="3" op_1_bw="3" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-for.inc32.split.i:9 %store_ln47 = store i3 %add_ln47, i3 %i_5
+for.inc32.split.i:9 %store_ln47 = store i3 %add_ln47, i3 %i_10
 
 ]]></Node>
 <StgValue><ssdm name="store_ln47"/></StgValue>
@@ -275,7 +275,7 @@ package_output<4>.exit.exitStub:0 %ret_ln0 = ret
 
 <Node id="17" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc32.split.i:1 %specpipeline_ln48 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_10
+for.inc32.split.i:1 %specpipeline_ln48 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln48"/></StgValue>
@@ -305,7 +305,7 @@ for.inc32.split.i:2 %speclooptripcount_ln47 = speclooptripcount void @_ssdm_op_S
 
 <Node id="19" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.inc32.split.i:3 %specloopname_ln47 = specloopname void @_ssdm_op_SpecLoopName, void @empty_40
+for.inc32.split.i:3 %specloopname_ln47 = specloopname void @_ssdm_op_SpecLoopName, void @empty_45
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln47"/></StgValue>

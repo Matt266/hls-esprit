@@ -9,7 +9,7 @@ template<int N>
 inline float arithmetic_mean(const float array[N]){
     float sum = 0;
     for(int i = 0; i < N; i++){
-    #pragma HLS UNROLL
+    #pragma HLS PIPELINE II=5
         sum += array[i];
     }
     return sum/N;
@@ -19,7 +19,7 @@ template<int N>
 inline float geometric_mean(const float array[N]){
     float product = 1;
     for(int i = 0; i < N; i++){
-    #pragma HLS UNROLL
+    #pragma HLS PIPELINE II=5
         product *= array[i];
     }
     return hls::powf(product, 1.0/N);

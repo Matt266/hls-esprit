@@ -4584,7 +4584,7 @@
         <item class_id_reference="36" object_id="_336">
           <id>6</id>
           <operations>
-            <count>4</count>
+            <count>5</count>
             <item_version>0</item_version>
             <item class_id_reference="38" object_id="_337">
               <id>88</id>
@@ -4606,22 +4606,22 @@
               <stage>2</stage>
               <latency>2</latency>
             </item>
-          </operations>
-        </item>
-        <item class_id_reference="36" object_id="_341">
-          <id>7</id>
-          <operations>
-            <count>2</count>
-            <item_version>0</item_version>
-            <item class_id_reference="38" object_id="_342">
-              <id>91</id>
-              <stage>1</stage>
-              <latency>2</latency>
-            </item>
-            <item class_id_reference="38" object_id="_343">
+            <item class_id_reference="38" object_id="_341">
               <id>97</id>
               <stage>1</stage>
               <latency>1</latency>
+            </item>
+          </operations>
+        </item>
+        <item class_id_reference="36" object_id="_342">
+          <id>7</id>
+          <operations>
+            <count>1</count>
+            <item_version>0</item_version>
+            <item class_id_reference="38" object_id="_343">
+              <id>91</id>
+              <stage>1</stage>
+              <latency>2</latency>
             </item>
           </operations>
         </item>
@@ -5172,7 +5172,7 @@
             <item_version>0</item_version>
             <item class_id="48" tracking_level="0" version="0">
               <first>FF</first>
-              <second>70</second>
+              <second>74</second>
             </item>
             <item>
               <first>LUT</first>
@@ -5191,11 +5191,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>322</second>
+              <second>570</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>399</second>
+              <second>515</second>
             </item>
           </second>
         </item>
@@ -5229,11 +5229,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>24351</second>
+              <second>32017</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>17687</second>
+              <second>18647</second>
             </item>
             <item>
               <first>URAM</first>
@@ -5256,11 +5256,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>9904</second>
+              <second>13491</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>19749</second>
+              <second>21143</second>
             </item>
           </second>
         </item>
@@ -5317,11 +5317,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>19493</second>
+              <second>25971</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>12969</second>
+              <second>13577</second>
             </item>
             <item>
               <first>URAM</first>
@@ -5344,11 +5344,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>27622</second>
+              <second>35532</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>21394</second>
+              <second>22298</second>
             </item>
             <item>
               <first>URAM</first>
@@ -5371,11 +5371,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>3121</second>
+              <second>3635</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>15970</second>
+              <second>16175</second>
             </item>
             <item>
               <first>URAM</first>
@@ -5443,11 +5443,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>5746</second>
+              <second>6318</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>4919</second>
+              <second>5085</second>
             </item>
           </second>
         </item>
@@ -7068,7 +7068,7 @@
       <item>
         <first>97</first>
         <second>
-          <first>6</first>
+          <first>5</first>
           <second>0</second>
         </second>
       </item>
@@ -7460,7 +7460,7 @@
         </second>
       </item>
       <item>
-        <first>388</first>
+        <first>389</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7584,7 +7584,7 @@
         </second>
       </item>
       <item>
-        <first>number_sources_c1_channel_fu_388</first>
+        <first>number_sources_c1_channel_fu_389</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8001,10 +8001,10 @@
       </item>
     </dp_mem_port_nodes>
     <dp_reg_nodes>
-      <count>18</count>
+      <count>17</count>
       <item_version>0</item_version>
       <item>
-        <first>393</first>
+        <first>394</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8012,7 +8012,7 @@
         </second>
       </item>
       <item>
-        <first>398</first>
+        <first>399</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8020,7 +8020,7 @@
         </second>
       </item>
       <item>
-        <first>404</first>
+        <first>405</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8028,7 +8028,7 @@
         </second>
       </item>
       <item>
-        <first>410</first>
+        <first>411</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8036,7 +8036,7 @@
         </second>
       </item>
       <item>
-        <first>416</first>
+        <first>417</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8044,7 +8044,7 @@
         </second>
       </item>
       <item>
-        <first>422</first>
+        <first>423</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8052,7 +8052,7 @@
         </second>
       </item>
       <item>
-        <first>428</first>
+        <first>429</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8060,7 +8060,7 @@
         </second>
       </item>
       <item>
-        <first>434</first>
+        <first>435</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8068,7 +8068,7 @@
         </second>
       </item>
       <item>
-        <first>440</first>
+        <first>441</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8076,7 +8076,7 @@
         </second>
       </item>
       <item>
-        <first>446</first>
+        <first>447</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8084,7 +8084,7 @@
         </second>
       </item>
       <item>
-        <first>452</first>
+        <first>453</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8092,7 +8092,7 @@
         </second>
       </item>
       <item>
-        <first>458</first>
+        <first>459</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8100,7 +8100,7 @@
         </second>
       </item>
       <item>
-        <first>464</first>
+        <first>465</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8108,7 +8108,7 @@
         </second>
       </item>
       <item>
-        <first>470</first>
+        <first>471</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8116,7 +8116,7 @@
         </second>
       </item>
       <item>
-        <first>476</first>
+        <first>477</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8124,7 +8124,7 @@
         </second>
       </item>
       <item>
-        <first>482</first>
+        <first>483</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8132,15 +8132,7 @@
         </second>
       </item>
       <item>
-        <first>488</first>
-        <second>
-          <count>1</count>
-          <item_version>0</item_version>
-          <item>89</item>
-        </second>
-      </item>
-      <item>
-        <first>493</first>
+        <first>489</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8149,10 +8141,10 @@
       </item>
     </dp_reg_nodes>
     <dp_regname_nodes>
-      <count>18</count>
+      <count>17</count>
       <item_version>0</item_version>
       <item>
-        <first>args_Delta_c_reg_428</first>
+        <first>args_Delta_c_reg_429</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8160,7 +8152,7 @@
         </second>
       </item>
       <item>
-        <first>args_c_c_reg_416</first>
+        <first>args_c_c_reg_417</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8168,7 +8160,7 @@
         </second>
       </item>
       <item>
-        <first>args_frequency_c_reg_422</first>
+        <first>args_frequency_c_reg_423</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8176,7 +8168,7 @@
         </second>
       </item>
       <item>
-        <first>args_num_snapshots_c_reg_410</first>
+        <first>args_num_snapshots_c_reg_411</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8184,7 +8176,7 @@
         </second>
       </item>
       <item>
-        <first>args_val_iters_c_reg_398</first>
+        <first>args_val_iters_c_reg_399</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8192,7 +8184,7 @@
         </second>
       </item>
       <item>
-        <first>args_vec_iters_c_reg_404</first>
+        <first>args_vec_iters_c_reg_405</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8200,7 +8192,7 @@
         </second>
       </item>
       <item>
-        <first>matrixCovarianceEigvecsStrm_reg_440</first>
+        <first>matrixCovarianceEigvecsStrm_reg_441</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8208,7 +8200,7 @@
         </second>
       </item>
       <item>
-        <first>matrixCovarianceStrm_reg_434</first>
+        <first>matrixCovarianceStrm_reg_435</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8216,7 +8208,7 @@
         </second>
       </item>
       <item>
-        <first>matrixLeastSquaresAStrm_reg_464</first>
+        <first>matrixLeastSquaresAStrm_reg_465</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8224,7 +8216,7 @@
         </second>
       </item>
       <item>
-        <first>matrixLeastSquaresBStrm_reg_458</first>
+        <first>matrixLeastSquaresBStrm_reg_459</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8232,7 +8224,7 @@
         </second>
       </item>
       <item>
-        <first>matrixPhiStrm_reg_482</first>
+        <first>matrixPhiStrm_reg_483</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8240,7 +8232,7 @@
         </second>
       </item>
       <item>
-        <first>matrixPsiStrm_reg_470</first>
+        <first>matrixPsiStrm_reg_471</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8248,7 +8240,7 @@
         </second>
       </item>
       <item>
-        <first>matrixTempLeastSquaresAStrm_reg_452</first>
+        <first>matrixTempLeastSquaresAStrm_reg_453</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8256,7 +8248,7 @@
         </second>
       </item>
       <item>
-        <first>matrixTempPhiStrm_reg_476</first>
+        <first>matrixTempPhiStrm_reg_477</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8264,7 +8256,7 @@
         </second>
       </item>
       <item>
-        <first>number_sources_c1_channel_reg_493</first>
+        <first>number_sources_c1_channel_reg_489</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8272,15 +8264,7 @@
         </second>
       </item>
       <item>
-        <first>number_sources_c_channel_reg_488</first>
-        <second>
-          <count>1</count>
-          <item_version>0</item_version>
-          <item>89</item>
-        </second>
-      </item>
-      <item>
-        <first>p_read_7_reg_393</first>
+        <first>p_read_7_reg_394</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8288,7 +8272,7 @@
         </second>
       </item>
       <item>
-        <first>vectorCovarianceEigvalsStrm_reg_446</first>
+        <first>vectorCovarianceEigvalsStrm_reg_447</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>

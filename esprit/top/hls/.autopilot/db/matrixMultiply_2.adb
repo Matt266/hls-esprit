@@ -552,7 +552,7 @@
             <Obj>
               <type>0</type>
               <id>15</id>
-              <name>empty_201</name>
+              <name>empty_202</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -596,7 +596,7 @@
             <Obj>
               <type>0</type>
               <id>16</id>
-              <name>empty_202</name>
+              <name>empty_203</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -685,7 +685,7 @@
             <Obj>
               <type>0</type>
               <id>18</id>
-              <name>empty_203</name>
+              <name>empty_204</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -802,7 +802,7 @@
             <Obj>
               <type>0</type>
               <id>20</id>
-              <name>empty_204</name>
+              <name>empty_205</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -1467,8 +1467,8 @@
         <mDepth>-1</mDepth>
         <mMinTripCount>-1</mMinTripCount>
         <mMaxTripCount>-1</mMaxTripCount>
-        <mMinLatency>75</mMinLatency>
-        <mMaxLatency>75</mMaxLatency>
+        <mMinLatency>81</mMinLatency>
+        <mMaxLatency>81</mMaxLatency>
         <mIsDfPipe>0</mIsDfPipe>
         <mDfPipe class_id="-1"/>
       </item>
@@ -1800,11 +1800,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>1734</second>
+              <second>2314</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>1652</second>
+              <second>1860</second>
             </item>
             <item>
               <first>URAM</first>

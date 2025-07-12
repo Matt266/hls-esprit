@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'mdl_4_Pipeline_VITIS_LOOP_88_1'
 ================================================================
-* Date:           Fri Jul 11 20:47:42 2025
+* Date:           Sat Jul 12 08:52:44 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -17,20 +17,20 @@
 ================================================================
 + Timing: 
     * Summary: 
-    +--------+----------+-----------+------------+
-    |  Clock |  Target  | Estimated | Uncertainty|
-    +--------+----------+-----------+------------+
-    |ap_clk  |  20.00 ns|  13.877 ns|     5.40 ns|
-    +--------+----------+-----------+------------+
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  4.620 ns|     2.70 ns|
+    +--------+----------+----------+------------+
 
 + Latency: 
     * Summary: 
-    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-    |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
-    |   min   |   max   |    min   |    max   | min | max |                      Type                     |
-    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-    |        5|        5|  0.100 us|  0.100 us|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
-    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+    +---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
+    |  Latency (cycles) |   Latency (absolute)  |  Interval |                    Pipeline                   |
+    |   min   |   max   |    min    |    max    | min | max |                      Type                     |
+    +---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
+    |        6|        6|  60.000 ns|  60.000 ns|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
+    +---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
 
     + Detail: 
         * Instance: 
@@ -41,7 +41,7 @@
         |                   |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
         |     Loop Name     |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
         +-------------------+---------+---------+----------+-----------+-----------+------+----------+
-        |- VITIS_LOOP_88_1  |        3|        3|         1|          1|          1|     4|       yes|
+        |- VITIS_LOOP_88_1  |        4|        4|         2|          1|          1|     4|       yes|
         +-------------------+---------+---------+----------+-----------+-----------+------+----------+
 
 
@@ -54,14 +54,14 @@
 |       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
 +-----------------+---------+------+--------+--------+-----+
 |DSP              |        -|     -|       -|       -|    -|
-|Expression       |        -|     -|       0|     101|    -|
+|Expression       |        -|     -|       0|     103|    -|
 |FIFO             |        -|     -|       -|       -|    -|
 |Instance         |        -|     -|       -|       -|    -|
 |Memory           |        -|     -|       -|       -|    -|
-|Multiplexer      |        -|     -|       0|      36|    -|
-|Register         |        -|     -|     132|       -|    -|
+|Multiplexer      |        -|     -|       0|      45|    -|
+|Register         |        -|     -|     171|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|     0|     132|     137|    0|
+|Total            |        0|     0|     171|     148|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
@@ -70,13 +70,7 @@
 
 + Detail: 
     * Instance: 
-    +----------------------------------+-----------------------------+---------+----+---+----+-----+
-    |             Instance             |            Module           | BRAM_18K| DSP| FF| LUT| URAM|
-    +----------------------------------+-----------------------------+---------+----+---+----+-----+
-    |fcmp_32ns_32ns_1_1_no_dsp_1_U522  |fcmp_32ns_32ns_1_1_no_dsp_1  |        0|   0|  0|   0|    0|
-    +----------------------------------+-----------------------------+---------+----+---+----+-----+
-    |Total                             |                             |        0|   0|  0|   0|    0|
-    +----------------------------------+-----------------------------+---------+----+---+----+-----+
+    N/A
 
     * DSP: 
     N/A
@@ -88,47 +82,56 @@
     N/A
 
     * Expression: 
-    +----------------------------------+----------+----+---+----+------------+------------+
-    |           Variable Name          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
-    +----------------------------------+----------+----+---+----+------------+------------+
-    |i_fu_178_p2                       |         +|   0|  0|   9|           2|           1|
-    |and_ln91_fu_164_p2                |       and|   0|  0|   2|           1|           1|
-    |icmp_ln88_fu_204_p2               |      icmp|   0|  0|   9|           2|           2|
-    |icmp_ln91_1_fu_146_p2             |      icmp|   0|  0|  15|           8|           2|
-    |icmp_ln91_2_fu_152_p2             |      icmp|   0|  0|  30|          23|           1|
-    |ap_block_state1_pp0_stage0_iter0  |        or|   0|  0|   2|           1|           1|
-    |or_ln91_fu_158_p2                 |        or|   0|  0|   2|           1|           1|
-    |select_ln91_fu_170_p3             |    select|   0|  0|  32|           1|          32|
-    +----------------------------------+----------+----+---+----+------------+------------+
-    |Total                             |          |   0|  0| 101|          39|          41|
-    +----------------------------------+----------+----+---+----+------------+------------+
+    +---------------------------+----------+----+---+----+------------+------------+
+    |       Variable Name       | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +---------------------------+----------+----+---+----+------------+------------+
+    |i_fu_158_p2                |         +|   0|  0|   9|           2|           1|
+    |and_ln91_fu_179_p2         |       and|   0|  0|   2|           1|           1|
+    |ap_block_pp0_stage0_00001  |       and|   0|  0|   2|           1|           1|
+    |icmp_ln88_fu_164_p2        |      icmp|   0|  0|   9|           2|           2|
+    |icmp_ln91_1_fu_146_p2      |      icmp|   0|  0|  15|           8|           2|
+    |icmp_ln91_2_fu_152_p2      |      icmp|   0|  0|  30|          23|           1|
+    |or_ln91_fu_175_p2          |        or|   0|  0|   2|           1|           1|
+    |select_ln91_fu_185_p3      |    select|   0|  0|  32|           1|          32|
+    |ap_enable_pp0              |       xor|   0|  0|   2|           1|           2|
+    +---------------------------+----------+----+---+----+------------+------------+
+    |Total                      |          |   0|  0| 103|          40|          43|
+    +---------------------------+----------+----+---+----+------------+------------+
 
     * Multiplexer: 
     +-----------------------------------+----+-----------+-----+-----------+
     |                Name               | LUT| Input Size| Bits| Total Bits|
     +-----------------------------------+----+-----------+-----+-----------+
     |ap_done_int                        |   9|          2|    1|          2|
+    |ap_loop_exit_ready_pp0_iter1_reg   |   9|          2|    1|          2|
     |ap_sig_allocacmp_i9_load           |   9|          2|    2|          4|
     |i9_fu_56                           |   9|          2|    2|          4|
     |vectorCovarianceEigvalsStrm_blk_n  |   9|          2|    1|          2|
     +-----------------------------------+----+-----------+-----+-----------+
-    |Total                              |  36|          8|    6|         12|
+    |Total                              |  45|         10|    7|         14|
     +-----------------------------------+----+-----------+-----+-----------+
 
     * Register: 
-    +------------------+----+----+-----+-----------+
-    |       Name       | FF | LUT| Bits| Const Bits|
-    +------------------+----+----+-----+-----------+
-    |ap_CS_fsm         |   1|   0|    1|          0|
-    |ap_done_reg       |   1|   0|    1|          0|
-    |i9_fu_56          |   2|   0|    2|          0|
-    |product4_fu_64    |  32|   0|   32|          0|
-    |product_46_fu_68  |  32|   0|   32|          0|
-    |product_78_fu_72  |  32|   0|   32|          0|
-    |product_92_fu_60  |  32|   0|   32|          0|
-    +------------------+----+----+-----+-----------+
-    |Total             | 132|   0|  132|          0|
-    +------------------+----+----+-----+-----------+
+    +----------------------------------+----+----+-----+-----------+
+    |               Name               | FF | LUT| Bits| Const Bits|
+    +----------------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                         |   1|   0|    1|          0|
+    |ap_done_reg                       |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1           |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter1_reg  |   1|   0|    1|          0|
+    |cond3_i8_fu_72                    |  32|   0|   32|          0|
+    |cond5_i6_fu_68                    |  32|   0|   32|          0|
+    |cond7_i4_fu_64                    |  32|   0|   32|          0|
+    |cond9_i2_fu_60                    |  32|   0|   32|          0|
+    |eigval_reg_263                    |  32|   0|   32|          0|
+    |i9_fu_56                          |   2|   0|    2|          0|
+    |i9_load_reg_259                   |   2|   0|    2|          0|
+    |icmp_ln88_reg_279                 |   1|   0|    1|          0|
+    |icmp_ln91_1_reg_269               |   1|   0|    1|          0|
+    |icmp_ln91_2_reg_274               |   1|   0|    1|          0|
+    +----------------------------------+----+----+-----+-----------+
+    |Total                             | 171|   0|  171|          0|
+    +----------------------------------+----+----+-----+-----------+
 
 
 
@@ -145,6 +148,11 @@
 |ap_done                                     |  out|    1|  ap_ctrl_hs|  mdl<4>_Pipeline_VITIS_LOOP_88_1|  return value|
 |ap_idle                                     |  out|    1|  ap_ctrl_hs|  mdl<4>_Pipeline_VITIS_LOOP_88_1|  return value|
 |ap_ready                                    |  out|    1|  ap_ctrl_hs|  mdl<4>_Pipeline_VITIS_LOOP_88_1|  return value|
+|grp_fu_127_p_din0                           |  out|   32|  ap_ctrl_hs|  mdl<4>_Pipeline_VITIS_LOOP_88_1|  return value|
+|grp_fu_127_p_din1                           |  out|   32|  ap_ctrl_hs|  mdl<4>_Pipeline_VITIS_LOOP_88_1|  return value|
+|grp_fu_127_p_opcode                         |  out|    5|  ap_ctrl_hs|  mdl<4>_Pipeline_VITIS_LOOP_88_1|  return value|
+|grp_fu_127_p_dout0                          |   in|    1|  ap_ctrl_hs|  mdl<4>_Pipeline_VITIS_LOOP_88_1|  return value|
+|grp_fu_127_p_ce                             |  out|    1|  ap_ctrl_hs|  mdl<4>_Pipeline_VITIS_LOOP_88_1|  return value|
 |vectorCovarianceEigvalsStrm_dout            |   in|   64|     ap_fifo|      vectorCovarianceEigvalsStrm|       pointer|
 |vectorCovarianceEigvalsStrm_num_data_valid  |   in|    3|     ap_fifo|      vectorCovarianceEigvalsStrm|       pointer|
 |vectorCovarianceEigvalsStrm_fifo_cap        |   in|    3|     ap_fifo|      vectorCovarianceEigvalsStrm|       pointer|
@@ -183,68 +191,72 @@ HasImplIP: 0
 IsGatedGlobalClock: 0
 
 + Individual pipeline summary: 
-  * Pipeline-0: initiation interval (II) = 1, depth = 1
+  * Pipeline-0: initiation interval (II) = 1, depth = 2
 
 
 ============================================================
 + Verbose Summary: Schedule
 ============================================================
-* Number of FSM states : 1
+* Number of FSM states : 2
 * Pipeline : 1
-  Pipeline-0 : II = 1, D = 1, States = { 1 }
+  Pipeline-0 : II = 1, D = 2, States = { 1 2 }
 * Dataflow Pipeline: 0
 
 * FSM state transitions: 
-1 --> 
+1 --> 2 
+2 --> 
 
 * FSM state operations: 
 
-State 1 <SV = 0> <Delay = 13.8>
-ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%i9 = alloca i32 1"   --->   Operation 4 'alloca' 'i9' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%product_92 = alloca i32 1"   --->   Operation 5 'alloca' 'product_92' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%product4 = alloca i32 1"   --->   Operation 6 'alloca' 'product4' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%product_46 = alloca i32 1"   --->   Operation 7 'alloca' 'product_46' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%product_78 = alloca i32 1"   --->   Operation 8 'alloca' 'product_78' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorCovarianceEigvalsStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0"   --->   Operation 9 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 10 [1/1] (0.42ns)   --->   "%store_ln0 = store i2 0, i2 %i9"   --->   Operation 10 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%br_ln88 = br void %for.body.split.i" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 11 'br' 'br_ln88' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%i9_load = load i2 %i9" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 12 'load' 'i9_load' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%specpipeline_ln89 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_10" [./mdl.hpp:89->./esprit.hpp:53]   --->   Operation 13 'specpipeline' 'specpipeline_ln89' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%speclooptripcount_ln88 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 14 'speclooptripcount' 'speclooptripcount_ln88' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%specloopname_ln88 = specloopname void @_ssdm_op_SpecLoopName, void @empty_38" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 15 'specloopname' 'specloopname_ln88' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 16 [1/1] (1.83ns)   --->   "%vectorCovarianceEigvalsStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %vectorCovarianceEigvalsStrm" [./mdl.hpp:90->./esprit.hpp:53]   --->   Operation 16 'read' 'vectorCovarianceEigvalsStrm_read' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 4> <FIFO>
-ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%trunc_ln90 = trunc i64 %vectorCovarianceEigvalsStrm_read" [./mdl.hpp:90->./esprit.hpp:53]   --->   Operation 17 'trunc' 'trunc_ln90' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%eigval = bitcast i32 %trunc_ln90" [./mdl.hpp:90->./esprit.hpp:53]   --->   Operation 18 'bitcast' 'eigval' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%tmp_s = partselect i8 @_ssdm_op_PartSelect.i8.i64.i32.i32, i64 %vectorCovarianceEigvalsStrm_read, i32 23, i32 30" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 19 'partselect' 'tmp_s' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%trunc_ln91 = trunc i64 %vectorCovarianceEigvalsStrm_read" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 20 'trunc' 'trunc_ln91' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 21 [1/1] (0.76ns)   --->   "%icmp_ln91_1 = icmp_ne  i8 %tmp_s, i8 255" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 21 'icmp' 'icmp_ln91_1' <Predicate = true> <Delay = 0.76> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.76> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 22 [1/1] (0.92ns)   --->   "%icmp_ln91_2 = icmp_eq  i23 %trunc_ln91, i23 0" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 22 'icmp' 'icmp_ln91_2' <Predicate = true> <Delay = 0.92> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.92> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 23 [1/1] (0.00ns) (grouped into LUT with out node select_ln91)   --->   "%or_ln91 = or i1 %icmp_ln91_2, i1 %icmp_ln91_1" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 23 'or' 'or_ln91' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 24 [1/1] (11.5ns)   --->   "%tmp_71 = fcmp_ogt  i32 %eigval, i32 1e-06" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 24 'fcmp' 'tmp_71' <Predicate = true> <Delay = 11.5> <CoreInst = "FCompare">   --->   Core 19 'FCompare' <Latency = 0> <II = 1> <Delay = 11.5> <FuncUnit> <Opcode : 'fcmp'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 25 [1/1] (0.00ns) (grouped into LUT with out node select_ln91)   --->   "%and_ln91 = and i1 %or_ln91, i1 %tmp_71" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 25 'and' 'and_ln91' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 26 [1/1] (0.44ns) (out node of the LUT)   --->   "%select_ln91 = select i1 %and_ln91, i32 %eigval, i32 1e-06" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 26 'select' 'select_ln91' <Predicate = true> <Delay = 0.44> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.44> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
-ST_1 : Operation 27 [1/1] (0.54ns)   --->   "%i = add i2 %i9_load, i2 1" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 27 'add' 'i' <Predicate = true> <Delay = 0.54> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 28 [1/1] (0.73ns)   --->   "%switch_ln91 = switch i2 %i9_load, void %arrayidx.case.3.i, i2 0, void %for.body.split.i.arrayidx.exit.i_crit_edge4, i2 1, void %arrayidx.case.1.i, i2 2, void %for.body.split.i.arrayidx.exit.i_crit_edge" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 28 'switch' 'switch_ln91' <Predicate = true> <Delay = 0.73>
-ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%store_ln91 = store i32 %select_ln91, i32 %product_78" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 29 'store' 'store_ln91' <Predicate = (i9_load == 2)> <Delay = 0.00>
-ST_1 : Operation 30 [1/1] (0.00ns)   --->   "%br_ln91 = br void %arrayidx.exit.i" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 30 'br' 'br_ln91' <Predicate = (i9_load == 2)> <Delay = 0.00>
-ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%store_ln91 = store i32 %select_ln91, i32 %product_46" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 31 'store' 'store_ln91' <Predicate = (i9_load == 1)> <Delay = 0.00>
-ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%br_ln91 = br void %arrayidx.exit.i" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 32 'br' 'br_ln91' <Predicate = (i9_load == 1)> <Delay = 0.00>
-ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%store_ln91 = store i32 %select_ln91, i32 %product4" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 33 'store' 'store_ln91' <Predicate = (i9_load == 0)> <Delay = 0.00>
-ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%br_ln91 = br void %arrayidx.exit.i" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 34 'br' 'br_ln91' <Predicate = (i9_load == 0)> <Delay = 0.00>
-ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%store_ln91 = store i32 %select_ln91, i32 %product_92" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 35 'store' 'store_ln91' <Predicate = (i9_load == 3)> <Delay = 0.00>
-ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%br_ln91 = br void %arrayidx.exit.i" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 36 'br' 'br_ln91' <Predicate = (i9_load == 3)> <Delay = 0.00>
-ST_1 : Operation 37 [1/1] (0.54ns)   --->   "%icmp_ln88 = icmp_eq  i2 %i9_load, i2 3" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 37 'icmp' 'icmp_ln88' <Predicate = true> <Delay = 0.54> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 38 [1/1] (0.42ns)   --->   "%store_ln88 = store i2 %i, i2 %i9" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 38 'store' 'store_ln88' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 39 [1/1] (0.00ns)   --->   "%br_ln88 = br i1 %icmp_ln88, void %for.body.split.i, void %mdl<4>.exit.exitStub" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 39 'br' 'br_ln88' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 40 [1/1] (0.00ns)   --->   "%product_92_load = load i32 %product_92"   --->   Operation 40 'load' 'product_92_load' <Predicate = (icmp_ln88)> <Delay = 0.00>
-ST_1 : Operation 41 [1/1] (0.00ns)   --->   "%product4_load = load i32 %product4"   --->   Operation 41 'load' 'product4_load' <Predicate = (icmp_ln88)> <Delay = 0.00>
-ST_1 : Operation 42 [1/1] (0.00ns)   --->   "%product_46_load = load i32 %product_46"   --->   Operation 42 'load' 'product_46_load' <Predicate = (icmp_ln88)> <Delay = 0.00>
-ST_1 : Operation 43 [1/1] (0.00ns)   --->   "%product_78_load = load i32 %product_78"   --->   Operation 43 'load' 'product_78_load' <Predicate = (icmp_ln88)> <Delay = 0.00>
-ST_1 : Operation 44 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %eigvals_3_out, i32 %product_92_load"   --->   Operation 44 'write' 'write_ln0' <Predicate = (icmp_ln88)> <Delay = 0.00>
-ST_1 : Operation 45 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %eigvals_2_out, i32 %product4_load"   --->   Operation 45 'write' 'write_ln0' <Predicate = (icmp_ln88)> <Delay = 0.00>
-ST_1 : Operation 46 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %eigvals_1_out, i32 %product_46_load"   --->   Operation 46 'write' 'write_ln0' <Predicate = (icmp_ln88)> <Delay = 0.00>
-ST_1 : Operation 47 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %eigvals_out, i32 %product_78_load"   --->   Operation 47 'write' 'write_ln0' <Predicate = (icmp_ln88)> <Delay = 0.00>
-ST_1 : Operation 48 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 48 'ret' 'ret_ln0' <Predicate = (icmp_ln88)> <Delay = 0.42>
+State 1 <SV = 0> <Delay = 4.62>
+ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%i9 = alloca i32 1"   --->   Operation 5 'alloca' 'i9' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%cond9_i2 = alloca i32 1"   --->   Operation 6 'alloca' 'cond9_i2' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%cond7_i4 = alloca i32 1"   --->   Operation 7 'alloca' 'cond7_i4' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%cond5_i6 = alloca i32 1"   --->   Operation 8 'alloca' 'cond5_i6' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%cond3_i8 = alloca i32 1"   --->   Operation 9 'alloca' 'cond3_i8' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorCovarianceEigvalsStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 10 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.42ns)   --->   "%store_ln0 = store i2 0, i2 %i9"   --->   Operation 11 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%br_ln88 = br void %for.body.split.i" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 12 'br' 'br_ln88' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%i9_load = load i2 %i9" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 13 'load' 'i9_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (1.83ns)   --->   "%vectorCovarianceEigvalsStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %vectorCovarianceEigvalsStrm" [./mdl.hpp:90->./esprit.hpp:53]   --->   Operation 14 'read' 'vectorCovarianceEigvalsStrm_read' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 4> <FIFO>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%trunc_ln90 = trunc i64 %vectorCovarianceEigvalsStrm_read" [./mdl.hpp:90->./esprit.hpp:53]   --->   Operation 15 'trunc' 'trunc_ln90' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%eigval = bitcast i32 %trunc_ln90" [./mdl.hpp:90->./esprit.hpp:53]   --->   Operation 16 'bitcast' 'eigval' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%tmp_s = partselect i8 @_ssdm_op_PartSelect.i8.i64.i32.i32, i64 %vectorCovarianceEigvalsStrm_read, i32 23, i32 30" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 17 'partselect' 'tmp_s' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%trunc_ln91 = trunc i64 %vectorCovarianceEigvalsStrm_read" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 18 'trunc' 'trunc_ln91' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.76ns)   --->   "%icmp_ln91_1 = icmp_ne  i8 %tmp_s, i8 255" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 19 'icmp' 'icmp_ln91_1' <Predicate = true> <Delay = 0.76> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.76> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 20 [1/1] (0.92ns)   --->   "%icmp_ln91_2 = icmp_eq  i23 %trunc_ln91, i23 0" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 20 'icmp' 'icmp_ln91_2' <Predicate = true> <Delay = 0.92> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.92> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 21 [2/2] (2.78ns)   --->   "%tmp_71 = fcmp_ogt  i32 %eigval, i32 1e-06" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 21 'fcmp' 'tmp_71' <Predicate = true> <Delay = 2.78> <CoreInst = "FCompare">   --->   Core 19 'FCompare' <Latency = 1> <II = 1> <Delay = 2.78> <FuncUnit> <Opcode : 'fcmp'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 22 [1/1] (0.54ns)   --->   "%i = add i2 %i9_load, i2 1" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 22 'add' 'i' <Predicate = true> <Delay = 0.54> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 23 [1/1] (0.73ns)   --->   "%switch_ln91 = switch i2 %i9_load, void %arrayidx.case.3.i, i2 0, void %for.body.split.i.arrayidx.exit.i_crit_edge4, i2 1, void %arrayidx.case.1.i, i2 2, void %for.body.split.i.arrayidx.exit.i_crit_edge" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 23 'switch' 'switch_ln91' <Predicate = true> <Delay = 0.73>
+ST_1 : Operation 24 [1/1] (0.54ns)   --->   "%icmp_ln88 = icmp_eq  i2 %i9_load, i2 3" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 24 'icmp' 'icmp_ln88' <Predicate = true> <Delay = 0.54> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 25 [1/1] (0.42ns)   --->   "%store_ln88 = store i2 %i, i2 %i9" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 25 'store' 'store_ln88' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%br_ln88 = br i1 %icmp_ln88, void %for.body.split.i, void %mdl<4>.exit.exitStub" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 26 'br' 'br_ln88' <Predicate = true> <Delay = 0.00>
+
+State 2 <SV = 1> <Delay = 3.23>
+ST_2 : Operation 27 [1/1] (0.00ns)   --->   "%specpipeline_ln89 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14" [./mdl.hpp:89->./esprit.hpp:53]   --->   Operation 27 'specpipeline' 'specpipeline_ln89' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 28 [1/1] (0.00ns)   --->   "%speclooptripcount_ln88 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 28 'speclooptripcount' 'speclooptripcount_ln88' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 29 [1/1] (0.00ns)   --->   "%specloopname_ln88 = specloopname void @_ssdm_op_SpecLoopName, void @empty_42" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 29 'specloopname' 'specloopname_ln88' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 30 [1/1] (0.00ns) (grouped into LUT with out node select_ln91)   --->   "%or_ln91 = or i1 %icmp_ln91_2, i1 %icmp_ln91_1" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 30 'or' 'or_ln91' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 31 [1/2] (2.78ns)   --->   "%tmp_71 = fcmp_ogt  i32 %eigval, i32 1e-06" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 31 'fcmp' 'tmp_71' <Predicate = true> <Delay = 2.78> <CoreInst = "FCompare">   --->   Core 19 'FCompare' <Latency = 1> <II = 1> <Delay = 2.78> <FuncUnit> <Opcode : 'fcmp'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 32 [1/1] (0.00ns) (grouped into LUT with out node select_ln91)   --->   "%and_ln91 = and i1 %or_ln91, i1 %tmp_71" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 32 'and' 'and_ln91' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 33 [1/1] (0.44ns) (out node of the LUT)   --->   "%select_ln91 = select i1 %and_ln91, i32 %eigval, i32 1e-06" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 33 'select' 'select_ln91' <Predicate = true> <Delay = 0.44> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.44> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_2 : Operation 34 [1/1] (0.00ns)   --->   "%store_ln91 = store i32 %select_ln91, i32 %cond3_i8" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 34 'store' 'store_ln91' <Predicate = (i9_load == 2)> <Delay = 0.00>
+ST_2 : Operation 35 [1/1] (0.00ns)   --->   "%br_ln91 = br void %arrayidx.exit.i" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 35 'br' 'br_ln91' <Predicate = (i9_load == 2)> <Delay = 0.00>
+ST_2 : Operation 36 [1/1] (0.00ns)   --->   "%store_ln91 = store i32 %select_ln91, i32 %cond5_i6" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 36 'store' 'store_ln91' <Predicate = (i9_load == 1)> <Delay = 0.00>
+ST_2 : Operation 37 [1/1] (0.00ns)   --->   "%br_ln91 = br void %arrayidx.exit.i" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 37 'br' 'br_ln91' <Predicate = (i9_load == 1)> <Delay = 0.00>
+ST_2 : Operation 38 [1/1] (0.00ns)   --->   "%store_ln91 = store i32 %select_ln91, i32 %cond7_i4" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 38 'store' 'store_ln91' <Predicate = (i9_load == 0)> <Delay = 0.00>
+ST_2 : Operation 39 [1/1] (0.00ns)   --->   "%br_ln91 = br void %arrayidx.exit.i" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 39 'br' 'br_ln91' <Predicate = (i9_load == 0)> <Delay = 0.00>
+ST_2 : Operation 40 [1/1] (0.00ns)   --->   "%store_ln91 = store i32 %select_ln91, i32 %cond9_i2" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 40 'store' 'store_ln91' <Predicate = (i9_load == 3)> <Delay = 0.00>
+ST_2 : Operation 41 [1/1] (0.00ns)   --->   "%br_ln91 = br void %arrayidx.exit.i" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 41 'br' 'br_ln91' <Predicate = (i9_load == 3)> <Delay = 0.00>
+ST_2 : Operation 42 [1/1] (0.00ns)   --->   "%cond9_i2_load = load i32 %cond9_i2"   --->   Operation 42 'load' 'cond9_i2_load' <Predicate = (icmp_ln88)> <Delay = 0.00>
+ST_2 : Operation 43 [1/1] (0.00ns)   --->   "%cond7_i4_load = load i32 %cond7_i4"   --->   Operation 43 'load' 'cond7_i4_load' <Predicate = (icmp_ln88)> <Delay = 0.00>
+ST_2 : Operation 44 [1/1] (0.00ns)   --->   "%cond5_i6_load = load i32 %cond5_i6"   --->   Operation 44 'load' 'cond5_i6_load' <Predicate = (icmp_ln88)> <Delay = 0.00>
+ST_2 : Operation 45 [1/1] (0.00ns)   --->   "%cond3_i8_load = load i32 %cond3_i8"   --->   Operation 45 'load' 'cond3_i8_load' <Predicate = (icmp_ln88)> <Delay = 0.00>
+ST_2 : Operation 46 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %eigvals_3_out, i32 %cond9_i2_load"   --->   Operation 46 'write' 'write_ln0' <Predicate = (icmp_ln88)> <Delay = 0.00>
+ST_2 : Operation 47 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %eigvals_2_out, i32 %cond7_i4_load"   --->   Operation 47 'write' 'write_ln0' <Predicate = (icmp_ln88)> <Delay = 0.00>
+ST_2 : Operation 48 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %eigvals_1_out, i32 %cond5_i6_load"   --->   Operation 48 'write' 'write_ln0' <Predicate = (icmp_ln88)> <Delay = 0.00>
+ST_2 : Operation 49 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.floatP0A, i32 %eigvals_out, i32 %cond3_i8_load"   --->   Operation 49 'write' 'write_ln0' <Predicate = (icmp_ln88)> <Delay = 0.00>
+ST_2 : Operation 50 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 50 'ret' 'ret_ln0' <Predicate = (icmp_ln88)> <Delay = 0.42>
 
 
 ============================================================
@@ -269,51 +281,51 @@ Port [ eigvals_out]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0
 
 <LifeTime>
 <method=bitvector/>
-i9                               (alloca           ) [ 01]
-product_92                       (alloca           ) [ 01]
-product4                         (alloca           ) [ 01]
-product_46                       (alloca           ) [ 01]
-product_78                       (alloca           ) [ 01]
-specinterface_ln0                (specinterface    ) [ 00]
-store_ln0                        (store            ) [ 00]
-br_ln88                          (br               ) [ 00]
-i9_load                          (load             ) [ 01]
-specpipeline_ln89                (specpipeline     ) [ 00]
-speclooptripcount_ln88           (speclooptripcount) [ 00]
-specloopname_ln88                (specloopname     ) [ 00]
-vectorCovarianceEigvalsStrm_read (read             ) [ 00]
-trunc_ln90                       (trunc            ) [ 00]
-eigval                           (bitcast          ) [ 00]
-tmp_s                            (partselect       ) [ 00]
-trunc_ln91                       (trunc            ) [ 00]
-icmp_ln91_1                      (icmp             ) [ 00]
-icmp_ln91_2                      (icmp             ) [ 00]
-or_ln91                          (or               ) [ 00]
-tmp_71                           (fcmp             ) [ 00]
-and_ln91                         (and              ) [ 00]
-select_ln91                      (select           ) [ 00]
-i                                (add              ) [ 00]
-switch_ln91                      (switch           ) [ 00]
-store_ln91                       (store            ) [ 00]
-br_ln91                          (br               ) [ 00]
-store_ln91                       (store            ) [ 00]
-br_ln91                          (br               ) [ 00]
-store_ln91                       (store            ) [ 00]
-br_ln91                          (br               ) [ 00]
-store_ln91                       (store            ) [ 00]
-br_ln91                          (br               ) [ 00]
-icmp_ln88                        (icmp             ) [ 01]
-store_ln88                       (store            ) [ 00]
-br_ln88                          (br               ) [ 00]
-product_92_load                  (load             ) [ 00]
-product4_load                    (load             ) [ 00]
-product_46_load                  (load             ) [ 00]
-product_78_load                  (load             ) [ 00]
-write_ln0                        (write            ) [ 00]
-write_ln0                        (write            ) [ 00]
-write_ln0                        (write            ) [ 00]
-write_ln0                        (write            ) [ 00]
-ret_ln0                          (ret              ) [ 00]
+i9                               (alloca           ) [ 010]
+cond9_i2                         (alloca           ) [ 011]
+cond7_i4                         (alloca           ) [ 011]
+cond5_i6                         (alloca           ) [ 011]
+cond3_i8                         (alloca           ) [ 011]
+specinterface_ln0                (specinterface    ) [ 000]
+store_ln0                        (store            ) [ 000]
+br_ln88                          (br               ) [ 000]
+i9_load                          (load             ) [ 011]
+vectorCovarianceEigvalsStrm_read (read             ) [ 000]
+trunc_ln90                       (trunc            ) [ 000]
+eigval                           (bitcast          ) [ 011]
+tmp_s                            (partselect       ) [ 000]
+trunc_ln91                       (trunc            ) [ 000]
+icmp_ln91_1                      (icmp             ) [ 011]
+icmp_ln91_2                      (icmp             ) [ 011]
+i                                (add              ) [ 000]
+switch_ln91                      (switch           ) [ 000]
+icmp_ln88                        (icmp             ) [ 011]
+store_ln88                       (store            ) [ 000]
+br_ln88                          (br               ) [ 000]
+specpipeline_ln89                (specpipeline     ) [ 000]
+speclooptripcount_ln88           (speclooptripcount) [ 000]
+specloopname_ln88                (specloopname     ) [ 000]
+or_ln91                          (or               ) [ 000]
+tmp_71                           (fcmp             ) [ 000]
+and_ln91                         (and              ) [ 000]
+select_ln91                      (select           ) [ 000]
+store_ln91                       (store            ) [ 000]
+br_ln91                          (br               ) [ 000]
+store_ln91                       (store            ) [ 000]
+br_ln91                          (br               ) [ 000]
+store_ln91                       (store            ) [ 000]
+br_ln91                          (br               ) [ 000]
+store_ln91                       (store            ) [ 000]
+br_ln91                          (br               ) [ 000]
+cond9_i2_load                    (load             ) [ 000]
+cond7_i4_load                    (load             ) [ 000]
+cond5_i6_load                    (load             ) [ 000]
+cond3_i8_load                    (load             ) [ 000]
+write_ln0                        (write            ) [ 000]
+write_ln0                        (write            ) [ 000]
+write_ln0                        (write            ) [ 000]
+write_ln0                        (write            ) [ 000]
+ret_ln0                          (ret              ) [ 000]
 </LifeTime>
 
 <model>
@@ -387,7 +399,7 @@ ret_ln0                          (ret              ) [ 00]
 <pin id="15" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_24"/></StgValue>
+<StgValue><ssdm name="empty_28"/></StgValue>
 </bind>
 </comp>
 
@@ -405,7 +417,7 @@ ret_ln0                          (ret              ) [ 00]
 <pin id="19" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_10"/></StgValue>
+<StgValue><ssdm name="empty_14"/></StgValue>
 </bind>
 </comp>
 
@@ -429,25 +441,25 @@ ret_ln0                          (ret              ) [ 00]
 
 <comp id="24" class="1001" name="const_24">
 <pin_list>
-<pin id="25" dir="1" index="0" bw="1" slack="2147483647"/>
+<pin id="25" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="_ssdm_op_SpecPipeline"/></StgValue>
+<StgValue><ssdm name="_ssdm_op_Read.ap_fifo.volatile.i64P0A"/></StgValue>
 </bind>
 </comp>
 
 <comp id="26" class="1001" name="const_26">
 <pin_list>
-<pin id="27" dir="1" index="0" bw="1" slack="2147483647"/>
+<pin id="27" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="_ssdm_op_SpecLoopTripCount"/></StgValue>
+<StgValue><ssdm name="_ssdm_op_PartSelect.i8.i64.i32.i32"/></StgValue>
 </bind>
 </comp>
 
 <comp id="28" class="1001" name="const_28">
 <pin_list>
-<pin id="29" dir="1" index="0" bw="1" slack="2147483647"/>
+<pin id="29" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
 <StgValue><ssdm name=""/></StgValue>
@@ -456,19 +468,19 @@ ret_ln0                          (ret              ) [ 00]
 
 <comp id="30" class="1001" name="const_30">
 <pin_list>
-<pin id="31" dir="1" index="0" bw="1" slack="2147483647"/>
+<pin id="31" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="_ssdm_op_SpecLoopName"/></StgValue>
+<StgValue><ssdm name=""/></StgValue>
 </bind>
 </comp>
 
 <comp id="32" class="1001" name="const_32">
 <pin_list>
-<pin id="33" dir="1" index="0" bw="1" slack="2147483647"/>
+<pin id="33" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_38"/></StgValue>
+<StgValue><ssdm name=""/></StgValue>
 </bind>
 </comp>
 
@@ -477,7 +489,7 @@ ret_ln0                          (ret              ) [ 00]
 <pin id="35" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="_ssdm_op_Read.ap_fifo.volatile.i64P0A"/></StgValue>
+<StgValue><ssdm name=""/></StgValue>
 </bind>
 </comp>
 
@@ -486,7 +498,7 @@ ret_ln0                          (ret              ) [ 00]
 <pin id="37" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="_ssdm_op_PartSelect.i8.i64.i32.i32"/></StgValue>
+<StgValue><ssdm name=""/></StgValue>
 </bind>
 </comp>
 
@@ -501,7 +513,7 @@ ret_ln0                          (ret              ) [ 00]
 
 <comp id="40" class="1001" name="const_40">
 <pin_list>
-<pin id="41" dir="1" index="0" bw="1" slack="0"/>
+<pin id="41" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
 <StgValue><ssdm name=""/></StgValue>
@@ -519,25 +531,25 @@ ret_ln0                          (ret              ) [ 00]
 
 <comp id="44" class="1001" name="const_44">
 <pin_list>
-<pin id="45" dir="1" index="0" bw="1" slack="0"/>
+<pin id="45" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name=""/></StgValue>
+<StgValue><ssdm name="_ssdm_op_SpecPipeline"/></StgValue>
 </bind>
 </comp>
 
 <comp id="46" class="1001" name="const_46">
 <pin_list>
-<pin id="47" dir="1" index="0" bw="1" slack="0"/>
+<pin id="47" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name=""/></StgValue>
+<StgValue><ssdm name="_ssdm_op_SpecLoopTripCount"/></StgValue>
 </bind>
 </comp>
 
 <comp id="48" class="1001" name="const_48">
 <pin_list>
-<pin id="49" dir="1" index="0" bw="1" slack="0"/>
+<pin id="49" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
 <StgValue><ssdm name=""/></StgValue>
@@ -549,16 +561,16 @@ ret_ln0                          (ret              ) [ 00]
 <pin id="51" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name=""/></StgValue>
+<StgValue><ssdm name="_ssdm_op_SpecLoopName"/></StgValue>
 </bind>
 </comp>
 
 <comp id="52" class="1001" name="const_52">
 <pin_list>
-<pin id="53" dir="1" index="0" bw="1" slack="0"/>
+<pin id="53" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name=""/></StgValue>
+<StgValue><ssdm name="empty_42"/></StgValue>
 </bind>
 </comp>
 
@@ -582,47 +594,47 @@ ret_ln0                          (ret              ) [ 00]
 </bind>
 </comp>
 
-<comp id="60" class="1004" name="product_92_fu_60">
+<comp id="60" class="1004" name="cond9_i2_fu_60">
 <pin_list>
 <pin id="61" dir="0" index="0" bw="1" slack="0"/>
-<pin id="62" dir="1" index="1" bw="32" slack="0"/>
+<pin id="62" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opcode="alloca(26) " fcode="alloca"/>
-<opset="product_92/1 "/>
+<opset="cond9_i2/1 "/>
 </bind>
 </comp>
 
-<comp id="64" class="1004" name="product4_fu_64">
+<comp id="64" class="1004" name="cond7_i4_fu_64">
 <pin_list>
 <pin id="65" dir="0" index="0" bw="1" slack="0"/>
-<pin id="66" dir="1" index="1" bw="32" slack="0"/>
+<pin id="66" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opcode="alloca(26) " fcode="alloca"/>
-<opset="product4/1 "/>
+<opset="cond7_i4/1 "/>
 </bind>
 </comp>
 
-<comp id="68" class="1004" name="product_46_fu_68">
+<comp id="68" class="1004" name="cond5_i6_fu_68">
 <pin_list>
 <pin id="69" dir="0" index="0" bw="1" slack="0"/>
-<pin id="70" dir="1" index="1" bw="32" slack="0"/>
+<pin id="70" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opcode="alloca(26) " fcode="alloca"/>
-<opset="product_46/1 "/>
+<opset="cond5_i6/1 "/>
 </bind>
 </comp>
 
-<comp id="72" class="1004" name="product_78_fu_72">
+<comp id="72" class="1004" name="cond3_i8_fu_72">
 <pin_list>
 <pin id="73" dir="0" index="0" bw="1" slack="0"/>
-<pin id="74" dir="1" index="1" bw="32" slack="0"/>
+<pin id="74" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
 <opcode="alloca(26) " fcode="alloca"/>
-<opset="product_78/1 "/>
+<opset="cond3_i8/1 "/>
 </bind>
 </comp>
 
@@ -647,7 +659,7 @@ ret_ln0                          (ret              ) [ 00]
 </pin_list>
 <bind>
 <opcode="write(1151) " fcode="write"/>
-<opset="write_ln0/1 "/>
+<opset="write_ln0/2 "/>
 </bind>
 </comp>
 
@@ -660,7 +672,7 @@ ret_ln0                          (ret              ) [ 00]
 </pin_list>
 <bind>
 <opcode="write(1151) " fcode="write"/>
-<opset="write_ln0/1 "/>
+<opset="write_ln0/2 "/>
 </bind>
 </comp>
 
@@ -673,7 +685,7 @@ ret_ln0                          (ret              ) [ 00]
 </pin_list>
 <bind>
 <opcode="write(1151) " fcode="write"/>
-<opset="write_ln0/1 "/>
+<opset="write_ln0/2 "/>
 </bind>
 </comp>
 
@@ -686,11 +698,11 @@ ret_ln0                          (ret              ) [ 00]
 </pin_list>
 <bind>
 <opcode="write(1151) " fcode="write"/>
-<opset="write_ln0/1 "/>
+<opset="write_ln0/2 "/>
 </bind>
 </comp>
 
-<comp id="110" class="1004" name="tmp_71_fu_110">
+<comp id="110" class="1004" name="grp_fu_110">
 <pin_list>
 <pin id="111" dir="0" index="0" bw="32" slack="0"/>
 <pin id="112" dir="0" index="1" bw="32" slack="0"/>
@@ -776,7 +788,7 @@ ret_ln0                          (ret              ) [ 00]
 <pin_list>
 <pin id="147" dir="0" index="0" bw="8" slack="0"/>
 <pin id="148" dir="0" index="1" bw="8" slack="0"/>
-<pin id="149" dir="1" index="2" bw="1" slack="0"/>
+<pin id="149" dir="1" index="2" bw="1" slack="1"/>
 </pin_list>
 <bind>
 <opcode="icmp(45) " fcode="icmp"/>
@@ -788,7 +800,7 @@ ret_ln0                          (ret              ) [ 00]
 <pin_list>
 <pin id="153" dir="0" index="0" bw="23" slack="0"/>
 <pin id="154" dir="0" index="1" bw="23" slack="0"/>
-<pin id="155" dir="1" index="2" bw="1" slack="0"/>
+<pin id="155" dir="1" index="2" bw="1" slack="1"/>
 </pin_list>
 <bind>
 <opcode="icmp(45) " fcode="icmp"/>
@@ -796,48 +808,11 @@ ret_ln0                          (ret              ) [ 00]
 </bind>
 </comp>
 
-<comp id="158" class="1004" name="or_ln91_fu_158">
+<comp id="158" class="1004" name="i_fu_158">
 <pin_list>
-<pin id="159" dir="0" index="0" bw="1" slack="0"/>
+<pin id="159" dir="0" index="0" bw="2" slack="0"/>
 <pin id="160" dir="0" index="1" bw="1" slack="0"/>
-<pin id="161" dir="1" index="2" bw="1" slack="0"/>
-</pin_list>
-<bind>
-<opcode="or(24) " fcode="or"/>
-<opset="or_ln91/1 "/>
-</bind>
-</comp>
-
-<comp id="164" class="1004" name="and_ln91_fu_164">
-<pin_list>
-<pin id="165" dir="0" index="0" bw="1" slack="0"/>
-<pin id="166" dir="0" index="1" bw="1" slack="0"/>
-<pin id="167" dir="1" index="2" bw="1" slack="0"/>
-</pin_list>
-<bind>
-<opcode="and(23) " fcode="and"/>
-<opset="and_ln91/1 "/>
-</bind>
-</comp>
-
-<comp id="170" class="1004" name="select_ln91_fu_170">
-<pin_list>
-<pin id="171" dir="0" index="0" bw="1" slack="0"/>
-<pin id="172" dir="0" index="1" bw="32" slack="0"/>
-<pin id="173" dir="0" index="2" bw="32" slack="0"/>
-<pin id="174" dir="1" index="3" bw="32" slack="0"/>
-</pin_list>
-<bind>
-<opcode="select(49) " fcode="select"/>
-<opset="select_ln91/1 "/>
-</bind>
-</comp>
-
-<comp id="178" class="1004" name="i_fu_178">
-<pin_list>
-<pin id="179" dir="0" index="0" bw="2" slack="0"/>
-<pin id="180" dir="0" index="1" bw="1" slack="0"/>
-<pin id="181" dir="1" index="2" bw="2" slack="0"/>
+<pin id="161" dir="1" index="2" bw="2" slack="0"/>
 </pin_list>
 <bind>
 <opcode="add(8) " fcode="add"/>
@@ -845,59 +820,11 @@ ret_ln0                          (ret              ) [ 00]
 </bind>
 </comp>
 
-<comp id="184" class="1004" name="store_ln91_store_fu_184">
+<comp id="164" class="1004" name="icmp_ln88_fu_164">
 <pin_list>
-<pin id="185" dir="0" index="0" bw="32" slack="0"/>
-<pin id="186" dir="0" index="1" bw="32" slack="0"/>
-<pin id="187" dir="1" index="2" bw="0" slack="2147483647"/>
-</pin_list>
-<bind>
-<opcode="store(28) " fcode="store"/>
-<opset="store_ln91/1 "/>
-</bind>
-</comp>
-
-<comp id="189" class="1004" name="store_ln91_store_fu_189">
-<pin_list>
-<pin id="190" dir="0" index="0" bw="32" slack="0"/>
-<pin id="191" dir="0" index="1" bw="32" slack="0"/>
-<pin id="192" dir="1" index="2" bw="0" slack="2147483647"/>
-</pin_list>
-<bind>
-<opcode="store(28) " fcode="store"/>
-<opset="store_ln91/1 "/>
-</bind>
-</comp>
-
-<comp id="194" class="1004" name="store_ln91_store_fu_194">
-<pin_list>
-<pin id="195" dir="0" index="0" bw="32" slack="0"/>
-<pin id="196" dir="0" index="1" bw="32" slack="0"/>
-<pin id="197" dir="1" index="2" bw="0" slack="2147483647"/>
-</pin_list>
-<bind>
-<opcode="store(28) " fcode="store"/>
-<opset="store_ln91/1 "/>
-</bind>
-</comp>
-
-<comp id="199" class="1004" name="store_ln91_store_fu_199">
-<pin_list>
-<pin id="200" dir="0" index="0" bw="32" slack="0"/>
-<pin id="201" dir="0" index="1" bw="32" slack="0"/>
-<pin id="202" dir="1" index="2" bw="0" slack="2147483647"/>
-</pin_list>
-<bind>
-<opcode="store(28) " fcode="store"/>
-<opset="store_ln91/1 "/>
-</bind>
-</comp>
-
-<comp id="204" class="1004" name="icmp_ln88_fu_204">
-<pin_list>
-<pin id="205" dir="0" index="0" bw="2" slack="0"/>
-<pin id="206" dir="0" index="1" bw="2" slack="0"/>
-<pin id="207" dir="1" index="2" bw="1" slack="2147483647"/>
+<pin id="165" dir="0" index="0" bw="2" slack="0"/>
+<pin id="166" dir="0" index="1" bw="2" slack="0"/>
+<pin id="167" dir="1" index="2" bw="1" slack="1"/>
 </pin_list>
 <bind>
 <opcode="icmp(45) " fcode="icmp"/>
@@ -905,11 +832,11 @@ ret_ln0                          (ret              ) [ 00]
 </bind>
 </comp>
 
-<comp id="210" class="1004" name="store_ln88_store_fu_210">
+<comp id="170" class="1004" name="store_ln88_store_fu_170">
 <pin_list>
-<pin id="211" dir="0" index="0" bw="2" slack="0"/>
-<pin id="212" dir="0" index="1" bw="2" slack="0"/>
-<pin id="213" dir="1" index="2" bw="0" slack="2147483647"/>
+<pin id="171" dir="0" index="0" bw="2" slack="0"/>
+<pin id="172" dir="0" index="1" bw="2" slack="0"/>
+<pin id="173" dir="1" index="2" bw="0" slack="2147483647"/>
 </pin_list>
 <bind>
 <opcode="store(28) " fcode="store"/>
@@ -917,97 +844,232 @@ ret_ln0                          (ret              ) [ 00]
 </bind>
 </comp>
 
-<comp id="215" class="1004" name="product_92_load_load_fu_215">
+<comp id="175" class="1004" name="or_ln91_fu_175">
 <pin_list>
-<pin id="216" dir="0" index="0" bw="32" slack="0"/>
-<pin id="217" dir="1" index="1" bw="32" slack="0"/>
+<pin id="176" dir="0" index="0" bw="1" slack="1"/>
+<pin id="177" dir="0" index="1" bw="1" slack="1"/>
+<pin id="178" dir="1" index="2" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<opcode="load(27) " fcode="load"/>
-<opset="product_92_load/1 "/>
+<opcode="or(24) " fcode="or"/>
+<opset="or_ln91/2 "/>
 </bind>
 </comp>
 
-<comp id="219" class="1004" name="product4_load_load_fu_219">
+<comp id="179" class="1004" name="and_ln91_fu_179">
 <pin_list>
-<pin id="220" dir="0" index="0" bw="32" slack="0"/>
-<pin id="221" dir="1" index="1" bw="32" slack="0"/>
+<pin id="180" dir="0" index="0" bw="1" slack="0"/>
+<pin id="181" dir="0" index="1" bw="1" slack="0"/>
+<pin id="182" dir="1" index="2" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<opcode="load(27) " fcode="load"/>
-<opset="product4_load/1 "/>
+<opcode="and(23) " fcode="and"/>
+<opset="and_ln91/2 "/>
 </bind>
 </comp>
 
-<comp id="223" class="1004" name="product_46_load_load_fu_223">
+<comp id="185" class="1004" name="select_ln91_fu_185">
 <pin_list>
-<pin id="224" dir="0" index="0" bw="32" slack="0"/>
-<pin id="225" dir="1" index="1" bw="32" slack="0"/>
+<pin id="186" dir="0" index="0" bw="1" slack="0"/>
+<pin id="187" dir="0" index="1" bw="32" slack="1"/>
+<pin id="188" dir="0" index="2" bw="32" slack="0"/>
+<pin id="189" dir="1" index="3" bw="32" slack="0"/>
 </pin_list>
 <bind>
-<opcode="load(27) " fcode="load"/>
-<opset="product_46_load/1 "/>
+<opcode="select(49) " fcode="select"/>
+<opset="select_ln91/2 "/>
 </bind>
 </comp>
 
-<comp id="227" class="1004" name="product_78_load_load_fu_227">
+<comp id="192" class="1004" name="store_ln91_store_fu_192">
 <pin_list>
-<pin id="228" dir="0" index="0" bw="32" slack="0"/>
-<pin id="229" dir="1" index="1" bw="32" slack="0"/>
+<pin id="193" dir="0" index="0" bw="32" slack="0"/>
+<pin id="194" dir="0" index="1" bw="32" slack="1"/>
+<pin id="195" dir="1" index="2" bw="0" slack="2147483647"/>
 </pin_list>
 <bind>
-<opcode="load(27) " fcode="load"/>
-<opset="product_78_load/1 "/>
+<opcode="store(28) " fcode="store"/>
+<opset="store_ln91/2 "/>
 </bind>
 </comp>
 
-<comp id="231" class="1005" name="i9_reg_231">
+<comp id="197" class="1004" name="store_ln91_store_fu_197">
 <pin_list>
-<pin id="232" dir="0" index="0" bw="2" slack="0"/>
-<pin id="233" dir="1" index="1" bw="2" slack="0"/>
+<pin id="198" dir="0" index="0" bw="32" slack="0"/>
+<pin id="199" dir="0" index="1" bw="32" slack="1"/>
+<pin id="200" dir="1" index="2" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="store(28) " fcode="store"/>
+<opset="store_ln91/2 "/>
+</bind>
+</comp>
+
+<comp id="202" class="1004" name="store_ln91_store_fu_202">
+<pin_list>
+<pin id="203" dir="0" index="0" bw="32" slack="0"/>
+<pin id="204" dir="0" index="1" bw="32" slack="1"/>
+<pin id="205" dir="1" index="2" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="store(28) " fcode="store"/>
+<opset="store_ln91/2 "/>
+</bind>
+</comp>
+
+<comp id="207" class="1004" name="store_ln91_store_fu_207">
+<pin_list>
+<pin id="208" dir="0" index="0" bw="32" slack="0"/>
+<pin id="209" dir="0" index="1" bw="32" slack="1"/>
+<pin id="210" dir="1" index="2" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="store(28) " fcode="store"/>
+<opset="store_ln91/2 "/>
+</bind>
+</comp>
+
+<comp id="212" class="1004" name="cond9_i2_load_load_fu_212">
+<pin_list>
+<pin id="213" dir="0" index="0" bw="32" slack="1"/>
+<pin id="214" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="cond9_i2_load/2 "/>
+</bind>
+</comp>
+
+<comp id="216" class="1004" name="cond7_i4_load_load_fu_216">
+<pin_list>
+<pin id="217" dir="0" index="0" bw="32" slack="1"/>
+<pin id="218" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="cond7_i4_load/2 "/>
+</bind>
+</comp>
+
+<comp id="220" class="1004" name="cond5_i6_load_load_fu_220">
+<pin_list>
+<pin id="221" dir="0" index="0" bw="32" slack="1"/>
+<pin id="222" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="cond5_i6_load/2 "/>
+</bind>
+</comp>
+
+<comp id="224" class="1004" name="cond3_i8_load_load_fu_224">
+<pin_list>
+<pin id="225" dir="0" index="0" bw="32" slack="1"/>
+<pin id="226" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="cond3_i8_load/2 "/>
+</bind>
+</comp>
+
+<comp id="228" class="1005" name="i9_reg_228">
+<pin_list>
+<pin id="229" dir="0" index="0" bw="2" slack="0"/>
+<pin id="230" dir="1" index="1" bw="2" slack="0"/>
 </pin_list>
 <bind>
 <opset="i9 "/>
 </bind>
 </comp>
 
-<comp id="238" class="1005" name="product_92_reg_238">
+<comp id="235" class="1005" name="cond9_i2_reg_235">
 <pin_list>
-<pin id="239" dir="0" index="0" bw="32" slack="0"/>
-<pin id="240" dir="1" index="1" bw="32" slack="0"/>
+<pin id="236" dir="0" index="0" bw="32" slack="1"/>
+<pin id="237" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
-<opset="product_92 "/>
+<opset="cond9_i2 "/>
 </bind>
 </comp>
 
-<comp id="244" class="1005" name="product4_reg_244">
+<comp id="241" class="1005" name="cond7_i4_reg_241">
 <pin_list>
-<pin id="245" dir="0" index="0" bw="32" slack="0"/>
-<pin id="246" dir="1" index="1" bw="32" slack="0"/>
+<pin id="242" dir="0" index="0" bw="32" slack="1"/>
+<pin id="243" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
-<opset="product4 "/>
+<opset="cond7_i4 "/>
 </bind>
 </comp>
 
-<comp id="250" class="1005" name="product_46_reg_250">
+<comp id="247" class="1005" name="cond5_i6_reg_247">
 <pin_list>
-<pin id="251" dir="0" index="0" bw="32" slack="0"/>
-<pin id="252" dir="1" index="1" bw="32" slack="0"/>
+<pin id="248" dir="0" index="0" bw="32" slack="1"/>
+<pin id="249" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
-<opset="product_46 "/>
+<opset="cond5_i6 "/>
 </bind>
 </comp>
 
-<comp id="256" class="1005" name="product_78_reg_256">
+<comp id="253" class="1005" name="cond3_i8_reg_253">
 <pin_list>
-<pin id="257" dir="0" index="0" bw="32" slack="0"/>
-<pin id="258" dir="1" index="1" bw="32" slack="0"/>
+<pin id="254" dir="0" index="0" bw="32" slack="1"/>
+<pin id="255" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
-<opset="product_78 "/>
+<opset="cond3_i8 "/>
+</bind>
+</comp>
+
+<comp id="259" class="1005" name="i9_load_reg_259">
+<pin_list>
+<pin id="260" dir="0" index="0" bw="2" slack="1"/>
+<pin id="261" dir="1" index="1" bw="2" slack="2147483647"/>
+</pin_list>
+<bind>
+<opset="i9_load "/>
+</bind>
+</comp>
+
+<comp id="263" class="1005" name="eigval_reg_263">
+<pin_list>
+<pin id="264" dir="0" index="0" bw="32" slack="1"/>
+<pin id="265" dir="1" index="1" bw="32" slack="1"/>
+</pin_list>
+<bind>
+<opset="eigval "/>
+</bind>
+</comp>
+
+<comp id="269" class="1005" name="icmp_ln91_1_reg_269">
+<pin_list>
+<pin id="270" dir="0" index="0" bw="1" slack="1"/>
+<pin id="271" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opset="icmp_ln91_1 "/>
+</bind>
+</comp>
+
+<comp id="274" class="1005" name="icmp_ln91_2_reg_274">
+<pin_list>
+<pin id="275" dir="0" index="0" bw="1" slack="1"/>
+<pin id="276" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opset="icmp_ln91_2 "/>
+</bind>
+</comp>
+
+<comp id="279" class="1005" name="icmp_ln88_reg_279">
+<pin_list>
+<pin id="280" dir="0" index="0" bw="1" slack="1"/>
+<pin id="281" dir="1" index="1" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<opset="icmp_ln88 "/>
 </bind>
 </comp>
 
@@ -1024,7 +1086,7 @@ ret_ln0                          (ret              ) [ 00]
 
 <net id="75"><net_src comp="10" pin="0"/><net_sink comp="72" pin=0"/></net>
 
-<net id="80"><net_src comp="34" pin="0"/><net_sink comp="76" pin=0"/></net>
+<net id="80"><net_src comp="24" pin="0"/><net_sink comp="76" pin=0"/></net>
 
 <net id="81"><net_src comp="0" pin="0"/><net_sink comp="76" pin=1"/></net>
 
@@ -1044,7 +1106,7 @@ ret_ln0                          (ret              ) [ 00]
 
 <net id="109"><net_src comp="8" pin="0"/><net_sink comp="103" pin=1"/></net>
 
-<net id="114"><net_src comp="46" pin="0"/><net_sink comp="110" pin=1"/></net>
+<net id="114"><net_src comp="36" pin="0"/><net_sink comp="110" pin=1"/></net>
 
 <net id="119"><net_src comp="22" pin="0"/><net_sink comp="115" pin=0"/></net>
 
@@ -1054,95 +1116,107 @@ ret_ln0                          (ret              ) [ 00]
 
 <net id="131"><net_src comp="127" pin="1"/><net_sink comp="110" pin=0"/></net>
 
-<net id="138"><net_src comp="36" pin="0"/><net_sink comp="132" pin=0"/></net>
+<net id="138"><net_src comp="26" pin="0"/><net_sink comp="132" pin=0"/></net>
 
 <net id="139"><net_src comp="76" pin="2"/><net_sink comp="132" pin=1"/></net>
 
-<net id="140"><net_src comp="38" pin="0"/><net_sink comp="132" pin=2"/></net>
+<net id="140"><net_src comp="28" pin="0"/><net_sink comp="132" pin=2"/></net>
 
-<net id="141"><net_src comp="40" pin="0"/><net_sink comp="132" pin=3"/></net>
+<net id="141"><net_src comp="30" pin="0"/><net_sink comp="132" pin=3"/></net>
 
 <net id="145"><net_src comp="76" pin="2"/><net_sink comp="142" pin=0"/></net>
 
 <net id="150"><net_src comp="132" pin="4"/><net_sink comp="146" pin=0"/></net>
 
-<net id="151"><net_src comp="42" pin="0"/><net_sink comp="146" pin=1"/></net>
+<net id="151"><net_src comp="32" pin="0"/><net_sink comp="146" pin=1"/></net>
 
 <net id="156"><net_src comp="142" pin="1"/><net_sink comp="152" pin=0"/></net>
 
-<net id="157"><net_src comp="44" pin="0"/><net_sink comp="152" pin=1"/></net>
+<net id="157"><net_src comp="34" pin="0"/><net_sink comp="152" pin=1"/></net>
 
-<net id="162"><net_src comp="152" pin="2"/><net_sink comp="158" pin=0"/></net>
+<net id="162"><net_src comp="120" pin="1"/><net_sink comp="158" pin=0"/></net>
 
-<net id="163"><net_src comp="146" pin="2"/><net_sink comp="158" pin=1"/></net>
+<net id="163"><net_src comp="38" pin="0"/><net_sink comp="158" pin=1"/></net>
 
-<net id="168"><net_src comp="158" pin="2"/><net_sink comp="164" pin=0"/></net>
+<net id="168"><net_src comp="120" pin="1"/><net_sink comp="164" pin=0"/></net>
 
-<net id="169"><net_src comp="110" pin="2"/><net_sink comp="164" pin=1"/></net>
+<net id="169"><net_src comp="42" pin="0"/><net_sink comp="164" pin=1"/></net>
 
-<net id="175"><net_src comp="164" pin="2"/><net_sink comp="170" pin=0"/></net>
+<net id="174"><net_src comp="158" pin="2"/><net_sink comp="170" pin=0"/></net>
 
-<net id="176"><net_src comp="127" pin="1"/><net_sink comp="170" pin=1"/></net>
+<net id="183"><net_src comp="175" pin="2"/><net_sink comp="179" pin=0"/></net>
 
-<net id="177"><net_src comp="46" pin="0"/><net_sink comp="170" pin=2"/></net>
+<net id="184"><net_src comp="110" pin="2"/><net_sink comp="179" pin=1"/></net>
 
-<net id="182"><net_src comp="120" pin="1"/><net_sink comp="178" pin=0"/></net>
+<net id="190"><net_src comp="179" pin="2"/><net_sink comp="185" pin=0"/></net>
 
-<net id="183"><net_src comp="48" pin="0"/><net_sink comp="178" pin=1"/></net>
+<net id="191"><net_src comp="36" pin="0"/><net_sink comp="185" pin=2"/></net>
 
-<net id="188"><net_src comp="170" pin="3"/><net_sink comp="184" pin=0"/></net>
+<net id="196"><net_src comp="185" pin="3"/><net_sink comp="192" pin=0"/></net>
 
-<net id="193"><net_src comp="170" pin="3"/><net_sink comp="189" pin=0"/></net>
+<net id="201"><net_src comp="185" pin="3"/><net_sink comp="197" pin=0"/></net>
 
-<net id="198"><net_src comp="170" pin="3"/><net_sink comp="194" pin=0"/></net>
+<net id="206"><net_src comp="185" pin="3"/><net_sink comp="202" pin=0"/></net>
 
-<net id="203"><net_src comp="170" pin="3"/><net_sink comp="199" pin=0"/></net>
+<net id="211"><net_src comp="185" pin="3"/><net_sink comp="207" pin=0"/></net>
 
-<net id="208"><net_src comp="120" pin="1"/><net_sink comp="204" pin=0"/></net>
+<net id="215"><net_src comp="212" pin="1"/><net_sink comp="82" pin=2"/></net>
 
-<net id="209"><net_src comp="52" pin="0"/><net_sink comp="204" pin=1"/></net>
+<net id="219"><net_src comp="216" pin="1"/><net_sink comp="89" pin=2"/></net>
 
-<net id="214"><net_src comp="178" pin="2"/><net_sink comp="210" pin=0"/></net>
+<net id="223"><net_src comp="220" pin="1"/><net_sink comp="96" pin=2"/></net>
 
-<net id="218"><net_src comp="215" pin="1"/><net_sink comp="82" pin=2"/></net>
+<net id="227"><net_src comp="224" pin="1"/><net_sink comp="103" pin=2"/></net>
 
-<net id="222"><net_src comp="219" pin="1"/><net_sink comp="89" pin=2"/></net>
+<net id="231"><net_src comp="56" pin="1"/><net_sink comp="228" pin=0"/></net>
 
-<net id="226"><net_src comp="223" pin="1"/><net_sink comp="96" pin=2"/></net>
+<net id="232"><net_src comp="228" pin="1"/><net_sink comp="115" pin=1"/></net>
 
-<net id="230"><net_src comp="227" pin="1"/><net_sink comp="103" pin=2"/></net>
+<net id="233"><net_src comp="228" pin="1"/><net_sink comp="120" pin=0"/></net>
 
-<net id="234"><net_src comp="56" pin="1"/><net_sink comp="231" pin=0"/></net>
+<net id="234"><net_src comp="228" pin="1"/><net_sink comp="170" pin=1"/></net>
 
-<net id="235"><net_src comp="231" pin="1"/><net_sink comp="115" pin=1"/></net>
+<net id="238"><net_src comp="60" pin="1"/><net_sink comp="235" pin=0"/></net>
 
-<net id="236"><net_src comp="231" pin="1"/><net_sink comp="120" pin=0"/></net>
+<net id="239"><net_src comp="235" pin="1"/><net_sink comp="207" pin=1"/></net>
 
-<net id="237"><net_src comp="231" pin="1"/><net_sink comp="210" pin=1"/></net>
+<net id="240"><net_src comp="235" pin="1"/><net_sink comp="212" pin=0"/></net>
 
-<net id="241"><net_src comp="60" pin="1"/><net_sink comp="238" pin=0"/></net>
+<net id="244"><net_src comp="64" pin="1"/><net_sink comp="241" pin=0"/></net>
 
-<net id="242"><net_src comp="238" pin="1"/><net_sink comp="199" pin=1"/></net>
+<net id="245"><net_src comp="241" pin="1"/><net_sink comp="202" pin=1"/></net>
 
-<net id="243"><net_src comp="238" pin="1"/><net_sink comp="215" pin=0"/></net>
+<net id="246"><net_src comp="241" pin="1"/><net_sink comp="216" pin=0"/></net>
 
-<net id="247"><net_src comp="64" pin="1"/><net_sink comp="244" pin=0"/></net>
+<net id="250"><net_src comp="68" pin="1"/><net_sink comp="247" pin=0"/></net>
 
-<net id="248"><net_src comp="244" pin="1"/><net_sink comp="194" pin=1"/></net>
+<net id="251"><net_src comp="247" pin="1"/><net_sink comp="197" pin=1"/></net>
 
-<net id="249"><net_src comp="244" pin="1"/><net_sink comp="219" pin=0"/></net>
+<net id="252"><net_src comp="247" pin="1"/><net_sink comp="220" pin=0"/></net>
 
-<net id="253"><net_src comp="68" pin="1"/><net_sink comp="250" pin=0"/></net>
+<net id="256"><net_src comp="72" pin="1"/><net_sink comp="253" pin=0"/></net>
 
-<net id="254"><net_src comp="250" pin="1"/><net_sink comp="189" pin=1"/></net>
+<net id="257"><net_src comp="253" pin="1"/><net_sink comp="192" pin=1"/></net>
 
-<net id="255"><net_src comp="250" pin="1"/><net_sink comp="223" pin=0"/></net>
+<net id="258"><net_src comp="253" pin="1"/><net_sink comp="224" pin=0"/></net>
 
-<net id="259"><net_src comp="72" pin="1"/><net_sink comp="256" pin=0"/></net>
+<net id="262"><net_src comp="120" pin="1"/><net_sink comp="259" pin=0"/></net>
 
-<net id="260"><net_src comp="256" pin="1"/><net_sink comp="184" pin=1"/></net>
+<net id="266"><net_src comp="127" pin="1"/><net_sink comp="263" pin=0"/></net>
 
-<net id="261"><net_src comp="256" pin="1"/><net_sink comp="227" pin=0"/></net>
+<net id="267"><net_src comp="263" pin="1"/><net_sink comp="110" pin=0"/></net>
+
+<net id="268"><net_src comp="263" pin="1"/><net_sink comp="185" pin=1"/></net>
+
+<net id="272"><net_src comp="146" pin="2"/><net_sink comp="269" pin=0"/></net>
+
+<net id="273"><net_src comp="269" pin="1"/><net_sink comp="175" pin=1"/></net>
+
+<net id="277"><net_src comp="152" pin="2"/><net_sink comp="274" pin=0"/></net>
+
+<net id="278"><net_src comp="274" pin="1"/><net_sink comp="175" pin=0"/></net>
+
+<net id="282"><net_src comp="164" pin="2"/><net_sink comp="279" pin=0"/></net>
 
 </net_list>
 
@@ -1152,10 +1226,10 @@ ret_ln0                          (ret              ) [ 00]
 * FSMD analyzer results:
   - Output states:
 	Port: vectorCovarianceEigvalsStrm | {}
-	Port: eigvals_3_out | {1 }
-	Port: eigvals_2_out | {1 }
-	Port: eigvals_1_out | {1 }
-	Port: eigvals_out | {1 }
+	Port: eigvals_3_out | {2 }
+	Port: eigvals_2_out | {2 }
+	Port: eigvals_1_out | {2 }
+	Port: eigvals_out | {2 }
  - Input state : 
 	Port: mdl<4>_Pipeline_VITIS_LOOP_88_1 : vectorCovarianceEigvalsStrm | {1 }
   - Chain level:
@@ -1165,27 +1239,23 @@ ret_ln0                          (ret              ) [ 00]
 		eigval : 1
 		icmp_ln91_1 : 1
 		icmp_ln91_2 : 1
-		or_ln91 : 2
 		tmp_71 : 2
-		and_ln91 : 2
-		select_ln91 : 2
 		i : 2
 		switch_ln91 : 2
-		store_ln91 : 3
-		store_ln91 : 3
-		store_ln91 : 3
-		store_ln91 : 3
 		icmp_ln88 : 2
 		store_ln88 : 3
 		br_ln88 : 3
-		product_92_load : 1
-		product4_load : 1
-		product_46_load : 1
-		product_78_load : 1
-		write_ln0 : 2
-		write_ln0 : 2
-		write_ln0 : 2
-		write_ln0 : 2
+	State 2
+		and_ln91 : 1
+		select_ln91 : 1
+		store_ln91 : 2
+		store_ln91 : 2
+		store_ln91 : 2
+		store_ln91 : 2
+		write_ln0 : 1
+		write_ln0 : 1
+		write_ln0 : 1
+		write_ln0 : 1
 
 
 ============================================================
@@ -1198,15 +1268,15 @@ ret_ln0                          (ret              ) [ 00]
 |----------|---------------------------------------------|---------|---------|
 |          |              icmp_ln91_1_fu_146             |    0    |    15   |
 |   icmp   |              icmp_ln91_2_fu_152             |    0    |    30   |
-|          |               icmp_ln88_fu_204              |    0    |    9    |
+|          |               icmp_ln88_fu_164              |    0    |    9    |
 |----------|---------------------------------------------|---------|---------|
-|  select  |              select_ln91_fu_170             |    0    |    32   |
+|  select  |              select_ln91_fu_185             |    0    |    32   |
 |----------|---------------------------------------------|---------|---------|
-|    add   |                   i_fu_178                  |    0    |    9    |
+|    add   |                   i_fu_158                  |    0    |    9    |
 |----------|---------------------------------------------|---------|---------|
-|    or    |                or_ln91_fu_158               |    0    |    2    |
+|    or    |                or_ln91_fu_175               |    0    |    2    |
 |----------|---------------------------------------------|---------|---------|
-|    and   |               and_ln91_fu_164               |    0    |    2    |
+|    and   |               and_ln91_fu_179               |    0    |    2    |
 |----------|---------------------------------------------|---------|---------|
 |   read   | vectorCovarianceEigvalsStrm_read_read_fu_76 |    0    |    0    |
 |----------|---------------------------------------------|---------|---------|
@@ -1215,7 +1285,7 @@ ret_ln0                          (ret              ) [ 00]
 |          |            write_ln0_write_fu_96            |    0    |    0    |
 |          |            write_ln0_write_fu_103           |    0    |    0    |
 |----------|---------------------------------------------|---------|---------|
-|   fcmp   |                tmp_71_fu_110                |    0    |    0    |
+|   fcmp   |                  grp_fu_110                 |    0    |    0    |
 |----------|---------------------------------------------|---------|---------|
 |   trunc  |              trunc_ln90_fu_123              |    0    |    0    |
 |          |              trunc_ln91_fu_142              |    0    |    0    |
@@ -1229,35 +1299,42 @@ Memories:
 N/A
 
 * Register list:
-+------------------+--------+
-|                  |   FF   |
-+------------------+--------+
-|    i9_reg_231    |    2   |
-| product4_reg_244 |   32   |
-|product_46_reg_250|   32   |
-|product_78_reg_256|   32   |
-|product_92_reg_238|   32   |
-+------------------+--------+
-|       Total      |   130  |
-+------------------+--------+
++-------------------+--------+
+|                   |   FF   |
++-------------------+--------+
+|  cond3_i8_reg_253 |   32   |
+|  cond5_i6_reg_247 |   32   |
+|  cond7_i4_reg_241 |   32   |
+|  cond9_i2_reg_235 |   32   |
+|   eigval_reg_263  |   32   |
+|  i9_load_reg_259  |    2   |
+|     i9_reg_228    |    2   |
+| icmp_ln88_reg_279 |    1   |
+|icmp_ln91_1_reg_269|    1   |
+|icmp_ln91_2_reg_274|    1   |
++-------------------+--------+
+|       Total       |   167  |
++-------------------+--------+
 
 * Multiplexer (MUX) list: 
-|--------|------|------|------|--------|
-|  Comp  |  Pin | Size |  BW  | S x BW |
-|--------|------|------|------|--------|
-|  Total |      |      |      |    0   |
-|--------|------|------|------|--------|
+|------------|------|------|------|--------||---------||---------||---------|
+|    Comp    |  Pin | Size |  BW  | S x BW ||  Delay  ||    FF   ||   LUT   |
+|------------|------|------|------|--------||---------||---------||---------|
+| grp_fu_110 |  p0  |   2  |  32  |   64   ||    0    ||    9    |
+|------------|------|------|------|--------||---------||---------||---------|
+|    Total   |      |      |      |   64   ||  0.427  ||    0    ||    9    |
+|------------|------|------|------|--------||---------||---------||---------|
 
 
 
 * Summary:
-+-----------+--------+--------+
-|           |   FF   |   LUT  |
-+-----------+--------+--------+
-|  Function |    0   |   99   |
-|   Memory  |    -   |    -   |
-|Multiplexer|    -   |    -   |
-|  Register |   130  |    -   |
-+-----------+--------+--------+
-|   Total   |   130  |   99   |
-+-----------+--------+--------+
++-----------+--------+--------+--------+
+|           |  Delay |   FF   |   LUT  |
++-----------+--------+--------+--------+
+|  Function |    -   |    0   |   99   |
+|   Memory  |    -   |    -   |    -   |
+|Multiplexer|    0   |    0   |    9   |
+|  Register |    -   |   167  |    -   |
++-----------+--------+--------+--------+
+|   Total   |    0   |   167  |   108  |
++-----------+--------+--------+--------+

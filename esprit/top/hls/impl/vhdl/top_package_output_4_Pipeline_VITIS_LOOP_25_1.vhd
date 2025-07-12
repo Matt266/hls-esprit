@@ -68,7 +68,7 @@ attribute shreg_extract : string;
     signal i_fu_40 : STD_LOGIC_VECTOR (1 downto 0) := "00";
     signal add_ln28_fu_92_p2 : STD_LOGIC_VECTOR (1 downto 0);
     signal ap_loop_init : STD_LOGIC;
-    signal ap_sig_allocacmp_i_9 : STD_LOGIC_VECTOR (1 downto 0);
+    signal ap_sig_allocacmp_i_14 : STD_LOGIC_VECTOR (1 downto 0);
     signal vectorDoAsStrm_read_local : STD_LOGIC;
     signal packet_last_we0_local : STD_LOGIC;
     signal packet_last_ce0_local : STD_LOGIC;
@@ -197,7 +197,7 @@ begin
                 ap_NS_fsm <= "X";
         end case;
     end process;
-    add_ln28_fu_92_p2 <= std_logic_vector(unsigned(ap_sig_allocacmp_i_9) + unsigned(ap_const_lv2_1));
+    add_ln28_fu_92_p2 <= std_logic_vector(unsigned(ap_sig_allocacmp_i_14) + unsigned(ap_const_lv2_1));
     ap_CS_fsm_pp0_stage0 <= ap_CS_fsm(0);
         ap_block_pp0_stage0 <= not((ap_const_boolean_1 = ap_const_boolean_1));
 
@@ -274,16 +274,16 @@ begin
     end process;
 
 
-    ap_sig_allocacmp_i_9_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_block_pp0_stage0, i_fu_40, ap_loop_init)
+    ap_sig_allocacmp_i_14_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_block_pp0_stage0, i_fu_40, ap_loop_init)
     begin
         if (((ap_loop_init = ap_const_logic_1) and (ap_const_boolean_0 = ap_block_pp0_stage0) and (ap_const_logic_1 = ap_CS_fsm_pp0_stage0))) then 
-            ap_sig_allocacmp_i_9 <= ap_const_lv2_0;
+            ap_sig_allocacmp_i_14 <= ap_const_lv2_0;
         else 
-            ap_sig_allocacmp_i_9 <= i_fu_40;
+            ap_sig_allocacmp_i_14 <= i_fu_40;
         end if; 
     end process;
 
-    icmp_ln25_fu_86_p2 <= "1" when (ap_sig_allocacmp_i_9 = ap_const_lv2_3) else "0";
+    icmp_ln25_fu_86_p2 <= "1" when (ap_sig_allocacmp_i_14 = ap_const_lv2_3) else "0";
     packet_data_address0 <= zext_ln28_reg_118(2 - 1 downto 0);
     packet_data_ce0 <= packet_data_ce0_local;
 

@@ -70,7 +70,7 @@ newFuncRoot:2 %indvar_flatten = alloca i32 1
 
 <Node id="7" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceEigvecsStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
+newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceEigvecsStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -465,7 +465,7 @@ for.inc7.i:14 %matrixEigvecs_im_addr = getelementptr i32 %matrixEigvecs_im, i64 
 
 <Node id="33" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc7.i:15 %specpipeline_ln36 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_10
+for.inc7.i:15 %specpipeline_ln36 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln36"/></StgValue>
@@ -540,10 +540,10 @@ for.inc7.i:19 %empty = bitcast i32 %trunc_ln37_2
 
 <Node id="38" bw="32" op_0_bw="32">
 <![CDATA[
-for.inc7.i:20 %empty_174 = bitcast i32 %trunc_ln37_1
+for.inc7.i:20 %empty_176 = bitcast i32 %trunc_ln37_1
 
 ]]></Node>
-<StgValue><ssdm name="empty_174"/></StgValue>
+<StgValue><ssdm name="empty_176"/></StgValue>
 </operation>
 
 <operation id="39" st_id="2" stage="1" lat="1">
@@ -570,7 +570,7 @@ for.inc7.i:21 %store_ln37 = store i32 %empty, i4 %matrixEigvecs_re_addr
 
 <Node id="40" bw="0" op_0_bw="32" op_1_bw="4">
 <![CDATA[
-for.inc7.i:22 %store_ln37 = store i32 %empty_174, i4 %matrixEigvecs_im_addr
+for.inc7.i:22 %store_ln37 = store i32 %empty_176, i4 %matrixEigvecs_im_addr
 
 ]]></Node>
 <StgValue><ssdm name="store_ln37"/></StgValue>

@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu48dr-ffvg1517-2-e</Part>
 <TopModelName>welford_covariance_4_s</TopModelName>
-<TargetClockPeriod>20.00</TargetClockPeriod>
-<ClockUncertainty>5.40</ClockUncertainty>
+<TargetClockPeriod>10.00</TargetClockPeriod>
+<ClockUncertainty>2.70</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -18,7 +18,7 @@
 <PipelineType>no</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>14.486</EstimatedClockPeriod>
+<EstimatedClockPeriod>7.057</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
@@ -33,11 +33,11 @@
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
 <accumulate_variance>
-<Slack>14.60</Slack>
+<Slack>7.30</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
 <AbsoluteTimeLatency>undef</AbsoluteTimeLatency>
-<IterationLatency>50</IterationLatency>
+<IterationLatency>67</IterationLatency>
 <InstanceList>
 </InstanceList>
 </accumulate_variance>
@@ -60,8 +60,8 @@
 <AreaEstimates>
 <Resources>
 <DSP>28</DSP>
-<FF>5746</FF>
-<LUT>4919</LUT>
+<FF>6318</FF>
+<LUT>5085</LUT>
 <BRAM_18K>0</BRAM_18K>
 <URAM>0</URAM>
 </Resources>

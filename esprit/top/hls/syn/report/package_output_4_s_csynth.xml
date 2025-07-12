@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu48dr-ffvg1517-2-e</Part>
 <TopModelName>package_output_4_s</TopModelName>
-<TargetClockPeriod>20.00</TargetClockPeriod>
-<ClockUncertainty>5.40</ClockUncertainty>
+<TargetClockPeriod>10.00</TargetClockPeriod>
+<ClockUncertainty>2.70</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -25,9 +25,9 @@
 <Best-caseLatency>17</Best-caseLatency>
 <Average-caseLatency>17</Average-caseLatency>
 <Worst-caseLatency>17</Worst-caseLatency>
-<Best-caseRealTimeLatency>0.340 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>0.340 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>0.340 us</Worst-caseRealTimeLatency>
+<Best-caseRealTimeLatency>0.170 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.170 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.170 us</Worst-caseRealTimeLatency>
 <Interval-min>17</Interval-min>
 <Interval-max>17</Interval-max>
 </SummaryOfOverallLatency>

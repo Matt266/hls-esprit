@@ -1629,7 +1629,7 @@
             <Obj>
               <type>0</type>
               <id>37</id>
-              <name>empty_231</name>
+              <name>empty_232</name>
               <fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>295</lineNumber>
@@ -1654,7 +1654,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>empty_231_fu_207_p2</rtlName>
+              <rtlName>empty_232_fu_207_p2</rtlName>
               <control>auto</control>
               <opType>add</opType>
               <implIndex>fabric</implIndex>
@@ -3734,8 +3734,8 @@
         <mDepth>-1</mDepth>
         <mMinTripCount>-1</mMinTripCount>
         <mMaxTripCount>-1</mMaxTripCount>
-        <mMinLatency>39</mMinLatency>
-        <mMaxLatency>138</mMaxLatency>
+        <mMinLatency>44</mMinLatency>
+        <mMaxLatency>206</mMaxLatency>
         <mIsDfPipe>0</mIsDfPipe>
         <mDfPipe class_id="-1"/>
       </item>
@@ -3757,8 +3757,8 @@
         <mDepth>-1</mDepth>
         <mMinTripCount>-1</mMinTripCount>
         <mMaxTripCount>-1</mMaxTripCount>
-        <mMinLatency>11</mMinLatency>
-        <mMaxLatency>11</mMaxLatency>
+        <mMinLatency>16</mMinLatency>
+        <mMaxLatency>16</mMaxLatency>
         <mIsDfPipe>0</mIsDfPipe>
         <mDfPipe class_id="-1"/>
       </item>
@@ -3783,7 +3783,7 @@
         <mMinTripCount>3</mMinTripCount>
         <mMaxTripCount>3</mMaxTripCount>
         <mMinLatency>27</mMinLatency>
-        <mMaxLatency>126</mMaxLatency>
+        <mMaxLatency>189</mMaxLatency>
         <mIsDfPipe>0</mIsDfPipe>
         <mDfPipe class_id="-1"/>
       </item>
@@ -3833,7 +3833,7 @@
         <mMinTripCount>3</mMinTripCount>
         <mMaxTripCount>3</mMaxTripCount>
         <mMinLatency>6</mMinLatency>
-        <mMaxLatency>39</mMaxLatency>
+        <mMaxLatency>60</mMaxLatency>
         <mIsDfPipe>0</mIsDfPipe>
         <mDfPipe class_id="-1"/>
       </item>
@@ -4394,11 +4394,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>2407</second>
+              <second>2941</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>2004</second>
+              <second>2148</second>
             </item>
             <item>
               <first>URAM</first>
@@ -4413,7 +4413,7 @@
             <item_version>0</item_version>
             <item>
               <first>FF</first>
-              <second>81</second>
+              <second>155</second>
             </item>
             <item>
               <first>LUT</first>
@@ -4518,7 +4518,7 @@
           </second>
         </item>
         <item>
-          <first>empty_231_fu_207_p2 ( + ) </first>
+          <first>empty_232_fu_207_p2 ( + ) </first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -5413,7 +5413,7 @@
           </second>
         </item>
         <item>
-          <first>empty_231_fu_207_p2 ( + ) </first>
+          <first>empty_232_fu_207_p2 ( + ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -6198,7 +6198,7 @@
         </second>
       </item>
       <item>
-        <first>empty_231_fu_207</first>
+        <first>empty_232_fu_207</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>

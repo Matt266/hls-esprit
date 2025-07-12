@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_s'" level="0">
-<item name = "Date">Fri Jul 11 20:46:05 2025
+<item name = "Date">Sat Jul 12 08:51:27 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">20.00 ns, 13.330 ns, 5.40 ns</column>
+<column name="ap_clk">10.00 ns, 7.114 ns, 2.70 ns</column>
 </table>
 </item>
 </section>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">248, 503, 4.960 us, 10.060 us, 248, 503, no</column>
+<column name="">328, 663, 3.280 us, 6.630 us, 328, 663, no</column>
 </table>
 </item>
 <item name = "Detail">

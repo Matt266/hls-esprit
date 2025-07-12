@@ -75,8 +75,8 @@ reg   [1:0] r_6_reg_673;
 wire    ap_CS_fsm_state2;
 wire   [3:0] p_shl4_fu_334_p3;
 reg   [3:0] p_shl4_reg_681;
-wire   [3:0] empty_148_fu_343_p2;
-reg   [3:0] empty_148_reg_686;
+wire   [3:0] empty_150_fu_343_p2;
+reg   [3:0] empty_150_reg_686;
 wire   [2:0] add_ln783_fu_374_p2;
 reg   [2:0] add_ln783_reg_708;
 wire    ap_CS_fsm_state4;
@@ -104,8 +104,8 @@ wire   [31:0] G_delay_re_9_fu_505_p1;
 reg   [31:0] G_delay_re_9_reg_780;
 wire   [31:0] G_delay_im_9_fu_510_p1;
 reg   [31:0] G_delay_im_9_reg_785;
-wire   [31:0] empty_152_fu_519_p1;
-reg   [31:0] empty_152_reg_790;
+wire   [31:0] empty_154_fu_519_p1;
+reg   [31:0] empty_154_reg_790;
 reg   [31:0] rot_col_reg_795;
 wire   [3:0] sub_ln842_fu_540_p2;
 reg   [3:0] sub_ln842_reg_800;
@@ -204,7 +204,7 @@ wire   [0:0] grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_comple
 wire    grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_823_p_ce;
 wire   [31:0] grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_827_p_din0;
 wire   [31:0] grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_827_p_din1;
-wire   [1:0] grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_827_p_opcode;
+wire   [0:0] grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_827_p_opcode;
 wire    grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_827_p_ce;
 wire   [31:0] grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_831_p_din0;
 wire   [31:0] grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_831_p_din1;
@@ -389,6 +389,7 @@ reg    grp_fu_823_ce;
 wire   [31:0] grp_fu_827_p2;
 reg   [31:0] grp_fu_827_p0;
 reg   [31:0] grp_fu_827_p1;
+reg   [1:0] grp_fu_827_opcode;
 reg    grp_fu_827_ce;
 wire   [31:0] grp_fu_831_p2;
 reg   [31:0] grp_fu_831_p0;
@@ -536,7 +537,7 @@ top_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipel
     .matrixTinStrm_dout(matrixTinStrm_dout),
     .matrixTinStrm_empty_n(matrixTinStrm_empty_n),
     .matrixTinStrm_read(grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236_matrixTinStrm_read),
-    .empty_48(empty_148_reg_686),
+    .empty_50(empty_150_reg_686),
     .r_i_re_address0(grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236_r_i_re_address0),
     .r_i_re_ce0(grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236_r_i_re_ce0),
     .r_i_re_we0(grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236_r_i_re_we0),
@@ -694,7 +695,7 @@ top_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipel
     .r_i_im_d1(grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273_r_i_im_d1),
     .r_i_im_q1(r_i_im_q1),
     .rot_col(rot_col_reg_795),
-    .empty(empty_152_reg_790),
+    .empty(empty_154_reg_790),
     .cmp60(cmp60_reg_718),
     .grp_fu_823_p_din0(grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273_grp_fu_823_p_din0),
     .grp_fu_823_p_din1(grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273_grp_fu_823_p_din1),
@@ -762,13 +763,13 @@ top_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipel
     .r_i_im_q0(r_i_im_q0)
 );
 
-top_faddfsub_32ns_32ns_32_2_full_dsp_1 #(
+top_faddfsub_32ns_32ns_32_4_full_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 4 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-faddfsub_32ns_32ns_32_2_full_dsp_1_U968(
+faddfsub_32ns_32ns_32_4_full_dsp_1_U1003(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_823_p0),
@@ -778,28 +779,29 @@ faddfsub_32ns_32ns_32_2_full_dsp_1_U968(
     .dout(grp_fu_823_p2)
 );
 
-top_fadd_32ns_32ns_32_2_full_dsp_1 #(
+top_faddfsub_32ns_32ns_32_4_full_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 4 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fadd_32ns_32ns_32_2_full_dsp_1_U969(
+faddfsub_32ns_32ns_32_4_full_dsp_1_U1004(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_827_p0),
     .din1(grp_fu_827_p1),
+    .opcode(grp_fu_827_opcode),
     .ce(grp_fu_827_ce),
     .dout(grp_fu_827_p2)
 );
 
-top_faddfsub_32ns_32ns_32_2_full_dsp_1 #(
+top_faddfsub_32ns_32ns_32_4_full_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 4 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-faddfsub_32ns_32ns_32_2_full_dsp_1_U970(
+faddfsub_32ns_32ns_32_4_full_dsp_1_U1005(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_831_p0),
@@ -809,13 +811,13 @@ faddfsub_32ns_32ns_32_2_full_dsp_1_U970(
     .dout(grp_fu_831_p2)
 );
 
-top_fmul_32ns_32ns_32_2_max_dsp_1 #(
+top_fmul_32ns_32ns_32_3_max_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 3 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U971(
+fmul_32ns_32ns_32_3_max_dsp_1_U1006(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_835_p0),
@@ -824,13 +826,13 @@ fmul_32ns_32ns_32_2_max_dsp_1_U971(
     .dout(grp_fu_835_p2)
 );
 
-top_fmul_32ns_32ns_32_2_max_dsp_1 #(
+top_fmul_32ns_32ns_32_3_max_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 3 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U972(
+fmul_32ns_32ns_32_3_max_dsp_1_U1007(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_839_p0),
@@ -839,13 +841,13 @@ fmul_32ns_32ns_32_2_max_dsp_1_U972(
     .dout(grp_fu_839_p2)
 );
 
-top_fmul_32ns_32ns_32_2_max_dsp_1 #(
+top_fmul_32ns_32ns_32_3_max_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 3 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U973(
+fmul_32ns_32ns_32_3_max_dsp_1_U1008(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_843_p0),
@@ -854,13 +856,13 @@ fmul_32ns_32ns_32_2_max_dsp_1_U973(
     .dout(grp_fu_843_p2)
 );
 
-top_fmul_32ns_32ns_32_2_max_dsp_1 #(
+top_fmul_32ns_32ns_32_3_max_dsp_1 #(
     .ID( 1 ),
-    .NUM_STAGE( 2 ),
+    .NUM_STAGE( 3 ),
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_2_max_dsp_1_U974(
+fmul_32ns_32ns_32_3_max_dsp_1_U1009(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_847_p0),
@@ -1085,7 +1087,7 @@ always @ (posedge ap_clk) begin
         G_delay_re_8_reg_770 <= G_delay_re_8_fu_481_p1;
         G_delay_re_9_reg_780 <= G_delay_re_9_fu_505_p1;
         G_delay_re_reg_750 <= G_delay_re_fu_433_p1;
-        empty_152_reg_790 <= empty_152_fu_519_p1;
+        empty_154_reg_790 <= empty_154_fu_519_p1;
         rot_col_reg_795 <= to_rot_2_dout;
         sub_ln842_2_reg_805 <= sub_ln842_2_fu_563_p2;
         sub_ln842_reg_800 <= sub_ln842_fu_540_p2;
@@ -1101,7 +1103,7 @@ end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state2)) begin
-        empty_148_reg_686 <= empty_148_fu_343_p2;
+        empty_150_reg_686 <= empty_150_fu_343_p2;
         p_shl4_reg_681[3 : 2] <= p_shl4_fu_334_p3[3 : 2];
         r_6_reg_673 <= r_fu_106;
     end
@@ -1257,6 +1259,16 @@ always @ (*) begin
         grp_fu_827_ce = grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_827_p_ce;
     end else begin
         grp_fu_827_ce = 1'b1;
+    end
+end
+
+always @ (*) begin
+    if ((1'b1 == ap_CS_fsm_state9)) begin
+        grp_fu_827_opcode = grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273_grp_fu_827_p_opcode;
+    end else if ((1'b1 == ap_CS_fsm_state6)) begin
+        grp_fu_827_opcode = grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_827_p_opcode;
+    end else begin
+        grp_fu_827_opcode = 'bx;
     end
 end
 
@@ -2003,9 +2015,9 @@ end
 
 assign cmp60_fu_385_p2 = ((batch_num_fu_162 == 3'd3) ? 1'b1 : 1'b0);
 
-assign empty_148_fu_343_p2 = (p_shl4_fu_334_p3 - r_cast_fu_330_p1);
+assign empty_150_fu_343_p2 = (p_shl4_fu_334_p3 - r_cast_fu_330_p1);
 
-assign empty_152_fu_519_p1 = trunc_ln815_fu_515_p1;
+assign empty_154_fu_519_p1 = trunc_ln815_fu_515_p1;
 
 assign grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236_ap_start = grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236_ap_start_reg;
 

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i'
 ================================================================
-* Date:           Fri Jul 11 20:47:52 2025
+* Date:           Sat Jul 12 08:52:56 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -20,17 +20,17 @@
     +--------+----------+----------+------------+
     |  Clock |  Target  | Estimated| Uncertainty|
     +--------+----------+----------+------------+
-    |ap_clk  |  20.00 ns|  2.622 ns|     5.40 ns|
+    |ap_clk  |  10.00 ns|  2.622 ns|     2.70 ns|
     +--------+----------+----------+------------+
 
 + Latency: 
     * Summary: 
-    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-    |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                   |
-    |   min   |   max   |    min   |    max   | min | max |                      Type                     |
-    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
-    |        5|        5|  0.100 us|  0.100 us|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
-    +---------+---------+----------+----------+-----+-----+-----------------------------------------------+
+    +---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
+    |  Latency (cycles) |   Latency (absolute)  |  Interval |                    Pipeline                   |
+    |   min   |   max   |    min    |    max    | min | max |                      Type                     |
+    +---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
+    |        5|        5|  50.000 ns|  50.000 ns|    4|    4|  loop auto-rewind stp(delay=0 clock cycles(s))|
+    +---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
 
     + Detail: 
         * Instance: 
@@ -145,7 +145,7 @@
 |matrixLeastSquaresAStrm_fifo_cap        |   in|    5|     ap_fifo|                                                 matrixLeastSquaresAStrm|       pointer|
 |matrixLeastSquaresAStrm_empty_n         |   in|    1|     ap_fifo|                                                 matrixLeastSquaresAStrm|       pointer|
 |matrixLeastSquaresAStrm_read            |  out|    1|     ap_fifo|                                                 matrixLeastSquaresAStrm|       pointer|
-|empty_46                                |   in|    4|     ap_none|                                                                empty_46|        scalar|
+|empty_48                                |   in|    4|     ap_none|                                                                empty_48|        scalar|
 |r_i_re_address0                         |  out|    4|   ap_memory|                                                                  r_i_re|         array|
 |r_i_re_ce0                              |  out|    1|   ap_memory|                                                                  r_i_re|         array|
 |r_i_re_we0                              |  out|    1|   ap_memory|                                                                  r_i_re|         array|

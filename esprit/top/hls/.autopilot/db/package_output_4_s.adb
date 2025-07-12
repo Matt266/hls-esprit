@@ -283,7 +283,7 @@
               <isStorage>1</isStorage>
               <storageDepth>4</storageDepth>
               <coreId>82</coreId>
-              <rtlModuleName>top_package_output_4_s_packet_data_RAM_AUTO_1R1W</rtlModuleName>
+              <rtlModuleName>top_receive_input_in_real_RAM_AUTO_1R1W</rtlModuleName>
             </Obj>
             <bitwidth>32</bitwidth>
           </Value>
@@ -832,7 +832,7 @@
             <Obj>
               <type>0</type>
               <id>22</id>
-              <name>empty_177</name>
+              <name>empty_179</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -1859,7 +1859,7 @@
             <Obj>
               <type>0</type>
               <id>45</id>
-              <name>empty_178</name>
+              <name>empty_180</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>

@@ -70,7 +70,7 @@ newFuncRoot:2 %indvar_flatten = alloca i32 1
 
 <Node id="11" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseAStrm, void @empty_24, i32 0, i32 0, void @empty_10, i32 0, i32 0, void @empty_10, void @empty_10, void @empty_10, i32 0, i32 0, i32 0, i32 0, void @empty_10, void @empty_10, i32 4294967295, i32 0, i32 0
+newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixInverseAStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -465,7 +465,7 @@ for.inc7:14 %A_im_2_addr = getelementptr i32 %A_im_2, i64 0, i64 %zext_ln659
 
 <Node id="37" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc7:15 %specpipeline_ln661 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_10
+for.inc7:15 %specpipeline_ln661 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln661"/></StgValue>
@@ -540,10 +540,10 @@ for.inc7:19 %empty = bitcast i32 %trunc_ln662
 
 <Node id="42" bw="32" op_0_bw="32">
 <![CDATA[
-for.inc7:20 %empty_187 = bitcast i32 %trunc_ln662_5
+for.inc7:20 %empty_188 = bitcast i32 %trunc_ln662_5
 
 ]]></Node>
-<StgValue><ssdm name="empty_187"/></StgValue>
+<StgValue><ssdm name="empty_188"/></StgValue>
 </operation>
 
 <operation id="39" st_id="2" stage="1" lat="1">
@@ -587,7 +587,7 @@ arrayidx63.111.case.1:0 %store_ln662 = store i32 %empty, i2 %A_re_1_addr
 
 <Node id="46" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-arrayidx63.111.case.1:1 %store_ln662 = store i32 %empty_187, i2 %A_im_1_addr
+arrayidx63.111.case.1:1 %store_ln662 = store i32 %empty_188, i2 %A_im_1_addr
 
 ]]></Node>
 <StgValue><ssdm name="store_ln662"/></StgValue>
@@ -635,7 +635,7 @@ arrayidx63.111.case.0:0 %store_ln662 = store i32 %empty, i2 %A_re_addr
 
 <Node id="50" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-arrayidx63.111.case.0:1 %store_ln662 = store i32 %empty_187, i2 %A_im_addr
+arrayidx63.111.case.0:1 %store_ln662 = store i32 %empty_188, i2 %A_im_addr
 
 ]]></Node>
 <StgValue><ssdm name="store_ln662"/></StgValue>
@@ -685,7 +685,7 @@ arrayidx63.111.case.2:0 %store_ln662 = store i32 %empty, i2 %A_re_2_addr
 
 <Node id="54" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-arrayidx63.111.case.2:1 %store_ln662 = store i32 %empty_187, i2 %A_im_2_addr
+arrayidx63.111.case.2:1 %store_ln662 = store i32 %empty_188, i2 %A_im_2_addr
 
 ]]></Node>
 <StgValue><ssdm name="store_ln662"/></StgValue>

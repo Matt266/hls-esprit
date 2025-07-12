@@ -479,7 +479,7 @@ attribute shreg_extract : string;
     end component;
 
 
-    component top_matrixMultiply_A_re_RAM_AUTO_1R1W IS
+    component top_receive_input_in_real_RAM_AUTO_1R1W IS
     generic (
         DataWidth : INTEGER;
         AddressRange : INTEGER;
@@ -513,7 +513,7 @@ attribute shreg_extract : string;
 
 
 begin
-    A_re_U : component top_matrixMultiply_A_re_RAM_AUTO_1R1W
+    A_re_U : component top_receive_input_in_real_RAM_AUTO_1R1W
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -527,7 +527,7 @@ begin
         d0 => grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_d0,
         q0 => A_re_q0);
 
-    A_re_1_U : component top_matrixMultiply_A_re_RAM_AUTO_1R1W
+    A_re_1_U : component top_receive_input_in_real_RAM_AUTO_1R1W
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -541,7 +541,7 @@ begin
         d0 => grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_1_d0,
         q0 => A_re_1_q0);
 
-    A_re_2_U : component top_matrixMultiply_A_re_RAM_AUTO_1R1W
+    A_re_2_U : component top_receive_input_in_real_RAM_AUTO_1R1W
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -555,7 +555,7 @@ begin
         d0 => grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_2_d0,
         q0 => A_re_2_q0);
 
-    A_re_3_U : component top_matrixMultiply_A_re_RAM_AUTO_1R1W
+    A_re_3_U : component top_receive_input_in_real_RAM_AUTO_1R1W
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -569,7 +569,7 @@ begin
         d0 => grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_re_3_d0,
         q0 => A_re_3_q0);
 
-    A_im_U : component top_matrixMultiply_A_re_RAM_AUTO_1R1W
+    A_im_U : component top_receive_input_in_real_RAM_AUTO_1R1W
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -583,7 +583,7 @@ begin
         d0 => grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_im_d0,
         q0 => A_im_q0);
 
-    A_im_1_U : component top_matrixMultiply_A_re_RAM_AUTO_1R1W
+    A_im_1_U : component top_receive_input_in_real_RAM_AUTO_1R1W
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -597,7 +597,7 @@ begin
         d0 => grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_im_1_d0,
         q0 => A_im_1_q0);
 
-    A_im_2_U : component top_matrixMultiply_A_re_RAM_AUTO_1R1W
+    A_im_2_U : component top_receive_input_in_real_RAM_AUTO_1R1W
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -611,7 +611,7 @@ begin
         d0 => grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_im_2_d0,
         q0 => A_im_2_q0);
 
-    A_im_3_U : component top_matrixMultiply_A_re_RAM_AUTO_1R1W
+    A_im_3_U : component top_receive_input_in_real_RAM_AUTO_1R1W
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -625,7 +625,7 @@ begin
         d0 => grp_matrixMultiply_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_100_A_im_3_d0,
         q0 => A_im_3_q0);
 
-    B_re_U : component top_matrixMultiply_A_re_RAM_AUTO_1R1W
+    B_re_U : component top_receive_input_in_real_RAM_AUTO_1R1W
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -639,7 +639,7 @@ begin
         d0 => grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_re_d0,
         q0 => B_re_q0);
 
-    B_re_1_U : component top_matrixMultiply_A_re_RAM_AUTO_1R1W
+    B_re_1_U : component top_receive_input_in_real_RAM_AUTO_1R1W
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -653,7 +653,7 @@ begin
         d0 => grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_re_1_d0,
         q0 => B_re_1_q0);
 
-    B_re_2_U : component top_matrixMultiply_A_re_RAM_AUTO_1R1W
+    B_re_2_U : component top_receive_input_in_real_RAM_AUTO_1R1W
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -667,7 +667,7 @@ begin
         d0 => grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_re_2_d0,
         q0 => B_re_2_q0);
 
-    B_re_3_U : component top_matrixMultiply_A_re_RAM_AUTO_1R1W
+    B_re_3_U : component top_receive_input_in_real_RAM_AUTO_1R1W
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -681,7 +681,7 @@ begin
         d0 => grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_re_3_d0,
         q0 => B_re_3_q0);
 
-    B_im_U : component top_matrixMultiply_A_re_RAM_AUTO_1R1W
+    B_im_U : component top_receive_input_in_real_RAM_AUTO_1R1W
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -695,7 +695,7 @@ begin
         d0 => grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_d0,
         q0 => B_im_q0);
 
-    B_im_1_U : component top_matrixMultiply_A_re_RAM_AUTO_1R1W
+    B_im_1_U : component top_receive_input_in_real_RAM_AUTO_1R1W
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -709,7 +709,7 @@ begin
         d0 => grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_1_d0,
         q0 => B_im_1_q0);
 
-    B_im_2_U : component top_matrixMultiply_A_re_RAM_AUTO_1R1W
+    B_im_2_U : component top_receive_input_in_real_RAM_AUTO_1R1W
     generic map (
         DataWidth => 32,
         AddressRange => 4,
@@ -723,7 +723,7 @@ begin
         d0 => grp_matrixMultiply_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_122_B_im_2_d0,
         q0 => B_im_2_q0);
 
-    B_im_3_U : component top_matrixMultiply_A_re_RAM_AUTO_1R1W
+    B_im_3_U : component top_receive_input_in_real_RAM_AUTO_1R1W
     generic map (
         DataWidth => 32,
         AddressRange => 4,

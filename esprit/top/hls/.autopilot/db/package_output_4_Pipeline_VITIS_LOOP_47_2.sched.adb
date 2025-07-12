@@ -164,7 +164,7 @@
 					<Obj>
 						<type>0</type>
 						<id>5</id>
-						<name>i_5</name>
+						<name>i_10</name>
 						<fileName>top.cpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>47</lineNumber>
@@ -227,7 +227,7 @@
 					<Obj>
 						<type>0</type>
 						<id>8</id>
-						<name>i_5_write_ln47</name>
+						<name>i_10_write_ln47</name>
 						<fileName>top.cpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>47</lineNumber>
@@ -976,7 +976,7 @@
 					<Obj>
 						<type>0</type>
 						<id>25</id>
-						<name>i_5_write_ln47</name>
+						<name>i_10_write_ln47</name>
 						<fileName>top.cpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>47</lineNumber>

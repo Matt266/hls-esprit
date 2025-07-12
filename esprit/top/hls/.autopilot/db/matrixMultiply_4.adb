@@ -1004,7 +1004,7 @@
             <Obj>
               <type>0</type>
               <id>23</id>
-              <name>empty_188</name>
+              <name>empty_189</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -1048,7 +1048,7 @@
             <Obj>
               <type>0</type>
               <id>24</id>
-              <name>empty_189</name>
+              <name>empty_190</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -1141,7 +1141,7 @@
             <Obj>
               <type>0</type>
               <id>26</id>
-              <name>empty_190</name>
+              <name>empty_191</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -1266,7 +1266,7 @@
             <Obj>
               <type>0</type>
               <id>28</id>
-              <name>empty_191</name>
+              <name>empty_192</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -2107,8 +2107,8 @@
         <mDepth>-1</mDepth>
         <mMinTripCount>-1</mMinTripCount>
         <mMaxTripCount>-1</mMaxTripCount>
-        <mMinLatency>59</mMinLatency>
-        <mMaxLatency>59</mMaxLatency>
+        <mMinLatency>67</mMinLatency>
+        <mMaxLatency>67</mMaxLatency>
         <mIsDfPipe>0</mIsDfPipe>
         <mDfPipe class_id="-1"/>
       </item>
@@ -2476,11 +2476,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>4111</second>
+              <second>5135</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>3767</second>
+              <second>4031</second>
             </item>
           </second>
         </item>

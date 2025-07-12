@@ -85,8 +85,8 @@ attribute shreg_extract : string;
     attribute fsm_encoding of ap_CS_fsm_state2 : signal is "none";
     signal p_shl4_fu_334_p3 : STD_LOGIC_VECTOR (3 downto 0);
     signal p_shl4_reg_681 : STD_LOGIC_VECTOR (3 downto 0);
-    signal empty_148_fu_343_p2 : STD_LOGIC_VECTOR (3 downto 0);
-    signal empty_148_reg_686 : STD_LOGIC_VECTOR (3 downto 0);
+    signal empty_150_fu_343_p2 : STD_LOGIC_VECTOR (3 downto 0);
+    signal empty_150_reg_686 : STD_LOGIC_VECTOR (3 downto 0);
     signal add_ln783_fu_374_p2 : STD_LOGIC_VECTOR (2 downto 0);
     signal add_ln783_reg_708 : STD_LOGIC_VECTOR (2 downto 0);
     signal ap_CS_fsm_state4 : STD_LOGIC;
@@ -118,8 +118,8 @@ attribute shreg_extract : string;
     signal G_delay_re_9_reg_780 : STD_LOGIC_VECTOR (31 downto 0);
     signal G_delay_im_9_fu_510_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal G_delay_im_9_reg_785 : STD_LOGIC_VECTOR (31 downto 0);
-    signal empty_152_fu_519_p1 : STD_LOGIC_VECTOR (31 downto 0);
-    signal empty_152_reg_790 : STD_LOGIC_VECTOR (31 downto 0);
+    signal empty_154_fu_519_p1 : STD_LOGIC_VECTOR (31 downto 0);
+    signal empty_154_reg_790 : STD_LOGIC_VECTOR (31 downto 0);
     signal rot_col_reg_795 : STD_LOGIC_VECTOR (31 downto 0);
     signal sub_ln842_fu_540_p2 : STD_LOGIC_VECTOR (3 downto 0);
     signal sub_ln842_reg_800 : STD_LOGIC_VECTOR (3 downto 0);
@@ -219,7 +219,7 @@ attribute shreg_extract : string;
     signal grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_823_p_ce : STD_LOGIC;
     signal grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_827_p_din0 : STD_LOGIC_VECTOR (31 downto 0);
     signal grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_827_p_din1 : STD_LOGIC_VECTOR (31 downto 0);
-    signal grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_827_p_opcode : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_827_p_opcode : STD_LOGIC_VECTOR (0 downto 0);
     signal grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_827_p_ce : STD_LOGIC;
     signal grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_831_p_din0 : STD_LOGIC_VECTOR (31 downto 0);
     signal grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_831_p_din1 : STD_LOGIC_VECTOR (31 downto 0);
@@ -408,6 +408,7 @@ attribute shreg_extract : string;
     signal grp_fu_827_p2 : STD_LOGIC_VECTOR (31 downto 0);
     signal grp_fu_827_p0 : STD_LOGIC_VECTOR (31 downto 0);
     signal grp_fu_827_p1 : STD_LOGIC_VECTOR (31 downto 0);
+    signal grp_fu_827_opcode : STD_LOGIC_VECTOR (1 downto 0);
     signal grp_fu_827_ce : STD_LOGIC;
     signal grp_fu_831_p2 : STD_LOGIC_VECTOR (31 downto 0);
     signal grp_fu_831_p0 : STD_LOGIC_VECTOR (31 downto 0);
@@ -455,7 +456,7 @@ attribute shreg_extract : string;
         matrixTinStrm_dout : IN STD_LOGIC_VECTOR (63 downto 0);
         matrixTinStrm_empty_n : IN STD_LOGIC;
         matrixTinStrm_read : OUT STD_LOGIC;
-        empty_48 : IN STD_LOGIC_VECTOR (3 downto 0);
+        empty_50 : IN STD_LOGIC_VECTOR (3 downto 0);
         r_i_re_address0 : OUT STD_LOGIC_VECTOR (3 downto 0);
         r_i_re_ce0 : OUT STD_LOGIC;
         r_i_re_we0 : OUT STD_LOGIC;
@@ -531,7 +532,7 @@ attribute shreg_extract : string;
         grp_fu_823_p_ce : OUT STD_LOGIC;
         grp_fu_827_p_din0 : OUT STD_LOGIC_VECTOR (31 downto 0);
         grp_fu_827_p_din1 : OUT STD_LOGIC_VECTOR (31 downto 0);
-        grp_fu_827_p_opcode : OUT STD_LOGIC_VECTOR (1 downto 0);
+        grp_fu_827_p_opcode : OUT STD_LOGIC_VECTOR (0 downto 0);
         grp_fu_827_p_dout0 : IN STD_LOGIC_VECTOR (31 downto 0);
         grp_fu_827_p_ce : OUT STD_LOGIC;
         grp_fu_831_p_din0 : OUT STD_LOGIC_VECTOR (31 downto 0);
@@ -688,7 +689,7 @@ attribute shreg_extract : string;
     end component;
 
 
-    component top_faddfsub_32ns_32ns_32_2_full_dsp_1 IS
+    component top_faddfsub_32ns_32ns_32_4_full_dsp_1 IS
     generic (
         ID : INTEGER;
         NUM_STAGE : INTEGER;
@@ -706,24 +707,7 @@ attribute shreg_extract : string;
     end component;
 
 
-    component top_fadd_32ns_32ns_32_2_full_dsp_1 IS
-    generic (
-        ID : INTEGER;
-        NUM_STAGE : INTEGER;
-        din0_WIDTH : INTEGER;
-        din1_WIDTH : INTEGER;
-        dout_WIDTH : INTEGER );
-    port (
-        clk : IN STD_LOGIC;
-        reset : IN STD_LOGIC;
-        din0 : IN STD_LOGIC_VECTOR (31 downto 0);
-        din1 : IN STD_LOGIC_VECTOR (31 downto 0);
-        ce : IN STD_LOGIC;
-        dout : OUT STD_LOGIC_VECTOR (31 downto 0) );
-    end component;
-
-
-    component top_fmul_32ns_32ns_32_2_max_dsp_1 IS
+    component top_fmul_32ns_32ns_32_3_max_dsp_1 IS
     generic (
         ID : INTEGER;
         NUM_STAGE : INTEGER;
@@ -906,7 +890,7 @@ begin
         matrixTinStrm_dout => matrixTinStrm_dout,
         matrixTinStrm_empty_n => matrixTinStrm_empty_n,
         matrixTinStrm_read => grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236_matrixTinStrm_read,
-        empty_48 => empty_148_reg_686,
+        empty_50 => empty_150_reg_686,
         r_i_re_address0 => grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236_r_i_re_address0,
         r_i_re_ce0 => grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236_r_i_re_ce0,
         r_i_re_we0 => grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236_r_i_re_we0,
@@ -1064,7 +1048,7 @@ begin
         r_i_im_d1 => grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273_r_i_im_d1,
         r_i_im_q1 => r_i_im_q1,
         rot_col => rot_col_reg_795,
-        empty => empty_152_reg_790,
+        empty => empty_154_reg_790,
         cmp60 => cmp60_reg_718,
         grp_fu_823_p_din0 => grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273_grp_fu_823_p_din0,
         grp_fu_823_p_din1 => grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273_grp_fu_823_p_din1,
@@ -1131,10 +1115,10 @@ begin
         r_i_im_ce0 => grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295_r_i_im_ce0,
         r_i_im_q0 => r_i_im_q0);
 
-    faddfsub_32ns_32ns_32_2_full_dsp_1_U968 : component top_faddfsub_32ns_32ns_32_2_full_dsp_1
+    faddfsub_32ns_32ns_32_4_full_dsp_1_U1003 : component top_faddfsub_32ns_32ns_32_4_full_dsp_1
     generic map (
         ID => 1,
-        NUM_STAGE => 2,
+        NUM_STAGE => 4,
         din0_WIDTH => 32,
         din1_WIDTH => 32,
         dout_WIDTH => 32)
@@ -1147,10 +1131,10 @@ begin
         ce => grp_fu_823_ce,
         dout => grp_fu_823_p2);
 
-    fadd_32ns_32ns_32_2_full_dsp_1_U969 : component top_fadd_32ns_32ns_32_2_full_dsp_1
+    faddfsub_32ns_32ns_32_4_full_dsp_1_U1004 : component top_faddfsub_32ns_32ns_32_4_full_dsp_1
     generic map (
         ID => 1,
-        NUM_STAGE => 2,
+        NUM_STAGE => 4,
         din0_WIDTH => 32,
         din1_WIDTH => 32,
         dout_WIDTH => 32)
@@ -1159,13 +1143,14 @@ begin
         reset => ap_rst,
         din0 => grp_fu_827_p0,
         din1 => grp_fu_827_p1,
+        opcode => grp_fu_827_opcode,
         ce => grp_fu_827_ce,
         dout => grp_fu_827_p2);
 
-    faddfsub_32ns_32ns_32_2_full_dsp_1_U970 : component top_faddfsub_32ns_32ns_32_2_full_dsp_1
+    faddfsub_32ns_32ns_32_4_full_dsp_1_U1005 : component top_faddfsub_32ns_32ns_32_4_full_dsp_1
     generic map (
         ID => 1,
-        NUM_STAGE => 2,
+        NUM_STAGE => 4,
         din0_WIDTH => 32,
         din1_WIDTH => 32,
         dout_WIDTH => 32)
@@ -1178,10 +1163,10 @@ begin
         ce => grp_fu_831_ce,
         dout => grp_fu_831_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U971 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_3_max_dsp_1_U1006 : component top_fmul_32ns_32ns_32_3_max_dsp_1
     generic map (
         ID => 1,
-        NUM_STAGE => 2,
+        NUM_STAGE => 3,
         din0_WIDTH => 32,
         din1_WIDTH => 32,
         dout_WIDTH => 32)
@@ -1193,10 +1178,10 @@ begin
         ce => grp_fu_835_ce,
         dout => grp_fu_835_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U972 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_3_max_dsp_1_U1007 : component top_fmul_32ns_32ns_32_3_max_dsp_1
     generic map (
         ID => 1,
-        NUM_STAGE => 2,
+        NUM_STAGE => 3,
         din0_WIDTH => 32,
         din1_WIDTH => 32,
         dout_WIDTH => 32)
@@ -1208,10 +1193,10 @@ begin
         ce => grp_fu_839_ce,
         dout => grp_fu_839_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U973 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_3_max_dsp_1_U1008 : component top_fmul_32ns_32ns_32_3_max_dsp_1
     generic map (
         ID => 1,
-        NUM_STAGE => 2,
+        NUM_STAGE => 3,
         din0_WIDTH => 32,
         din1_WIDTH => 32,
         dout_WIDTH => 32)
@@ -1223,10 +1208,10 @@ begin
         ce => grp_fu_843_ce,
         dout => grp_fu_843_p2);
 
-    fmul_32ns_32ns_32_2_max_dsp_1_U974 : component top_fmul_32ns_32ns_32_2_max_dsp_1
+    fmul_32ns_32ns_32_3_max_dsp_1_U1009 : component top_fmul_32ns_32ns_32_3_max_dsp_1
     generic map (
         ID => 1,
-        NUM_STAGE => 2,
+        NUM_STAGE => 3,
         din0_WIDTH => 32,
         din1_WIDTH => 32,
         dout_WIDTH => 32)
@@ -1496,7 +1481,7 @@ begin
                 G_delay_re_8_reg_770 <= G_delay_re_8_fu_481_p1;
                 G_delay_re_9_reg_780 <= G_delay_re_9_fu_505_p1;
                 G_delay_re_reg_750 <= G_delay_re_fu_433_p1;
-                empty_152_reg_790 <= empty_152_fu_519_p1;
+                empty_154_reg_790 <= empty_154_fu_519_p1;
                 rot_col_reg_795 <= to_rot_2_dout;
                 sub_ln842_2_reg_805 <= sub_ln842_2_fu_563_p2;
                 sub_ln842_reg_800 <= sub_ln842_fu_540_p2;
@@ -1516,7 +1501,7 @@ begin
     begin
         if (ap_clk'event and ap_clk = '1') then
             if ((ap_const_logic_1 = ap_CS_fsm_state2)) then
-                empty_148_reg_686 <= empty_148_fu_343_p2;
+                empty_150_reg_686 <= empty_150_fu_343_p2;
                     p_shl4_reg_681(3 downto 2) <= p_shl4_fu_334_p3(3 downto 2);
                 r_6_reg_673 <= r_fu_106;
             end if;
@@ -1751,8 +1736,8 @@ begin
     end process;
 
     cmp60_fu_385_p2 <= "1" when (batch_num_fu_162 = ap_const_lv3_3) else "0";
-    empty_148_fu_343_p2 <= std_logic_vector(unsigned(p_shl4_fu_334_p3) - unsigned(r_cast_fu_330_p1));
-    empty_152_fu_519_p1 <= trunc_ln815_fu_515_p1;
+    empty_150_fu_343_p2 <= std_logic_vector(unsigned(p_shl4_fu_334_p3) - unsigned(r_cast_fu_330_p1));
+    empty_154_fu_519_p1 <= trunc_ln815_fu_515_p1;
 
     grp_fu_823_ce_assign_proc : process(grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_823_p_ce, grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273_grp_fu_823_p_ce, ap_CS_fsm_state9, ap_CS_fsm_state6)
     begin
@@ -1810,6 +1795,18 @@ begin
             grp_fu_827_ce <= grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_827_p_ce;
         else 
             grp_fu_827_ce <= ap_const_logic_1;
+        end if; 
+    end process;
+
+
+    grp_fu_827_opcode_assign_proc : process(grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_827_p_opcode, grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273_grp_fu_827_p_opcode, ap_CS_fsm_state9, ap_CS_fsm_state6)
+    begin
+        if ((ap_const_logic_1 = ap_CS_fsm_state9)) then 
+            grp_fu_827_opcode <= grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273_grp_fu_827_p_opcode;
+        elsif ((ap_const_logic_1 = ap_CS_fsm_state6)) then 
+            grp_fu_827_opcode <= std_logic_vector(IEEE.numeric_std.resize(unsigned(grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249_grp_fu_827_p_opcode),2));
+        else 
+            grp_fu_827_opcode <= "XX";
         end if; 
     end process;
 

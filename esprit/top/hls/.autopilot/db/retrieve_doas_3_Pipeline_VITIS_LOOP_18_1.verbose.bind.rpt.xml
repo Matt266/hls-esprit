@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'retrieve_doas_3_Pipeline_VITIS_LOOP_18_1'" level="0">
-<item name = "Date">Fri Jul 11 20:46:59 2025
+<item name = "Date">Sat Jul 12 08:52:11 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">20.00 ns, 2.622 ns, 5.40 ns</column>
+<column name="ap_clk">10.00 ns, 2.622 ns, 2.70 ns</column>
 </table>
 </item>
 </section>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">5, 5, 0.100 us, 0.100 us, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="">5, 5, 50.000 ns, 50.000 ns, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Detail">

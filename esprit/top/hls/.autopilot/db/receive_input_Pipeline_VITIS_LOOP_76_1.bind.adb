@@ -297,7 +297,7 @@
 					<Obj>
 						<type>0</type>
 						<id>9</id>
-						<name>i_3</name>
+						<name>i_8</name>
 						<fileName>top.cpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>76</lineNumber>
@@ -682,7 +682,7 @@
 					<Obj>
 						<type>0</type>
 						<id>19</id>
-						<name>i_4</name>
+						<name>i_9</name>
 						<fileName>top.cpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>78</lineNumber>
@@ -817,7 +817,7 @@
 					<Obj>
 						<type>0</type>
 						<id>21</id>
-						<name>i_4_load</name>
+						<name>i_9_load</name>
 						<fileName>C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>48</lineNumber>
@@ -2487,7 +2487,7 @@
 			</second>
 		</item>
 		<item>
-			<first>i_4_gep_fu_58</first>
+			<first>i_9_gep_fu_58</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -2543,7 +2543,7 @@
 		<count>4</count>
 		<item_version>0</item_version>
 		<item>
-			<first>i_3_load_fu_82</first>
+			<first>i_8_load_fu_82</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -2639,7 +2639,7 @@
 		<count>3</count>
 		<item_version>0</item_version>
 		<item>
-			<first>i_4_reg_140</first>
+			<first>i_9_reg_140</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>

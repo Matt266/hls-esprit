@@ -155,7 +155,7 @@ initial begin
 #0 grp_package_output_4_Pipeline_VITIS_LOOP_47_2_fu_130_ap_start_reg = 1'b0;
 end
 
-top_package_output_4_s_packet_data_RAM_AUTO_1R1W #(
+top_receive_input_in_real_RAM_AUTO_1R1W #(
     .DataWidth( 32 ),
     .AddressRange( 4 ),
     .AddressWidth( 2 ))

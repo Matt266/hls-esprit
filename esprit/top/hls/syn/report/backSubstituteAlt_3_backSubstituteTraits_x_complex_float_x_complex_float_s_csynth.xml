@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu48dr-ffvg1517-2-e</Part>
 <TopModelName>backSubstituteAlt_3_backSubstituteTraits_x_complex_float_x_complex_float_s</TopModelName>
-<TargetClockPeriod>20.00</TargetClockPeriod>
-<ClockUncertainty>5.40</ClockUncertainty>
+<TargetClockPeriod>10.00</TargetClockPeriod>
+<ClockUncertainty>2.70</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -18,62 +18,62 @@
 <PipelineType>no</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>13.754</EstimatedClockPeriod>
+<EstimatedClockPeriod>7.057</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>39</Best-caseLatency>
-<Average-caseLatency>93</Average-caseLatency>
-<Worst-caseLatency>138</Worst-caseLatency>
-<Best-caseRealTimeLatency>0.780 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>1.860 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>2.760 us</Worst-caseRealTimeLatency>
-<Interval-min>39</Interval-min>
-<Interval-max>138</Interval-max>
+<Best-caseLatency>44</Best-caseLatency>
+<Average-caseLatency>125</Average-caseLatency>
+<Worst-caseLatency>206</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.440 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>1.250 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>2.060 us</Worst-caseRealTimeLatency>
+<Interval-min>44</Interval-min>
+<Interval-max>206</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
 <a_col_b_row_loop>
-<Slack>14.60</Slack>
+<Slack>7.30</Slack>
 <TripCount>3</TripCount>
 <Latency>
 <range>
 <min>27</min>
-<max>126</max>
+<max>189</max>
 </range>
 </Latency>
 <AbsoluteTimeLatency>
 <range>
-<min>540</min>
-<max>2520</max>
+<min>270</min>
+<max>1890</max>
 </range>
 </AbsoluteTimeLatency>
 <IterationLatency>
 <range>
 <min>9</min>
-<max>42</max>
+<max>63</max>
 </range>
 </IterationLatency>
 <InstanceList>
 </InstanceList>
 <a_row_loop>
-<Slack>14.60</Slack>
+<Slack>7.30</Slack>
 <TripCount>3</TripCount>
 <Latency>
 <range>
 <min>6</min>
-<max>39</max>
+<max>60</max>
 </range>
 </Latency>
 <AbsoluteTimeLatency>
 <range>
-<min>120</min>
-<max>780</max>
+<min>60</min>
+<max>600</max>
 </range>
 </AbsoluteTimeLatency>
 <IterationLatency>
 <range>
 <min>2</min>
-<max>13</max>
+<max>20</max>
 </range>
 </IterationLatency>
 <InstanceList>
@@ -106,8 +106,8 @@
 <Resources>
 <BRAM_18K>0</BRAM_18K>
 <DSP>20</DSP>
-<FF>2769</FF>
-<LUT>2309</LUT>
+<FF>3377</FF>
+<LUT>2453</LUT>
 <URAM>0</URAM>
 </Resources>
 <AvailableResources>

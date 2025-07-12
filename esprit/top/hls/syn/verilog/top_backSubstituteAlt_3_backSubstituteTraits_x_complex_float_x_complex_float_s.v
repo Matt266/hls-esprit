@@ -165,7 +165,7 @@ reg    A_im_ce0_local;
 wire   [3:0] p_shl_fu_170_p3;
 wire   [3:0] i_1_cast_fu_167_p1;
 wire   [3:0] j_cast_fu_203_p1;
-wire   [3:0] empty_231_fu_207_p2;
+wire   [3:0] empty_232_fu_207_p2;
 reg   [6:0] ap_NS_fsm;
 reg    ap_ST_fsm_state1_blk;
 reg    ap_ST_fsm_state2_blk;
@@ -614,7 +614,7 @@ end
 
 assign cmp27_fu_227_p2 = ((i_reg_240 == j_reg_98) ? 1'b1 : 1'b0);
 
-assign empty_231_fu_207_p2 = (empty_reg_265 + j_cast_fu_203_p1);
+assign empty_232_fu_207_p2 = (empty_reg_265 + j_cast_fu_203_p1);
 
 assign empty_fu_177_p2 = (p_shl_fu_170_p3 - i_1_cast_fu_167_p1);
 
@@ -632,7 +632,7 @@ assign icmp_ln300_fu_218_p2 = ((j_reg_98 < i_1_fu_36) ? 1'b1 : 1'b0);
 
 assign j_cast_fu_203_p1 = j_reg_98;
 
-assign p_cast_fu_212_p1 = empty_231_fu_207_p2;
+assign p_cast_fu_212_p1 = empty_232_fu_207_p2;
 
 assign p_shl_fu_170_p3 = {{i_1_fu_36}, {2'd0}};
 

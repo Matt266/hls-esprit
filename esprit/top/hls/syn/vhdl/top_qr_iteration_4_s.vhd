@@ -177,7 +177,7 @@ attribute shreg_extract : string;
     signal matrixUoutStrm_i_empty_n : STD_LOGIC;
     signal matrixUoutStrm_i_read : STD_LOGIC;
     signal i_fu_68 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
-    signal i_6_fu_153_p2 : STD_LOGIC_VECTOR (31 downto 0);
+    signal i_11_fu_153_p2 : STD_LOGIC_VECTOR (31 downto 0);
     signal args_vec_iters_read_local : STD_LOGIC;
     signal ap_NS_fsm : STD_LOGIC_VECTOR (11 downto 0);
     signal ap_ST_fsm_state1_blk : STD_LOGIC;
@@ -617,7 +617,7 @@ begin
             if (((ap_const_boolean_0 = ap_block_state1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
                 i_fu_68 <= ap_const_lv32_0;
             elsif (((ap_const_logic_1 = ap_CS_fsm_state8) and (icmp_ln191_fu_148_p2 = ap_const_lv1_0))) then 
-                i_fu_68 <= i_6_fu_153_p2;
+                i_fu_68 <= i_11_fu_153_p2;
             end if; 
         end if;
     end process;
@@ -844,7 +844,7 @@ begin
     end process;
 
     grp_qr_single_iteration_4_s_fu_106_ap_start <= grp_qr_single_iteration_4_s_fu_106_ap_start_reg;
-    i_6_fu_153_p2 <= std_logic_vector(unsigned(i_fu_68) + unsigned(ap_const_lv32_1));
+    i_11_fu_153_p2 <= std_logic_vector(unsigned(i_fu_68) + unsigned(ap_const_lv32_1));
     icmp_ln191_fu_148_p2 <= "1" when (i_fu_68 = iters_reg_171) else "0";
     matrixCovarianceEigvecsStrm_din <= grp_qr_iteration_4_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8_fu_122_matrixCovarianceEigvecsStrm_din;
 

@@ -283,7 +283,7 @@
 					<Obj>
 						<type>0</type>
 						<id>8</id>
-						<name>i_10</name>
+						<name>i_15</name>
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>286</lineNumber>
@@ -568,7 +568,7 @@
 					<Obj>
 						<type>0</type>
 						<id>14</id>
-						<name>tmp_49</name>
+						<name>tmp_40</name>
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw/back_substitute.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>288</lineNumber>
@@ -851,7 +851,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>12.0</m_delay>
+				<m_delay>7.05</m_delay>
 				<m_topoIndex>16</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -1929,8 +1929,8 @@
 			<mDepth>-1</mDepth>
 			<mMinTripCount>-1</mMinTripCount>
 			<mMaxTripCount>-1</mMaxTripCount>
-			<mMinLatency>10</mMinLatency>
-			<mMaxLatency>10</mMaxLatency>
+			<mMinLatency>15</mMinLatency>
+			<mMaxLatency>15</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
@@ -1973,11 +1973,11 @@
 				<item>28</item>
 			</basic_blocks>
 			<mII>1</mII>
-			<mDepth>7</mDepth>
+			<mDepth>12</mDepth>
 			<mMinTripCount>3</mMinTripCount>
 			<mMaxTripCount>3</mMaxTripCount>
-			<mMinLatency>8</mMinLatency>
-			<mMaxLatency>8</mMaxLatency>
+			<mMinLatency>13</mMinLatency>
+			<mMaxLatency>13</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
@@ -2097,14 +2097,14 @@
 		<item>
 			<first>21</first>
 			<second>
-				<first>1</first>
-				<second>5</second>
+				<first>2</first>
+				<second>8</second>
 			</second>
 		</item>
 		<item>
 			<first>22</first>
 			<second>
-				<first>6</first>
+				<first>11</first>
 				<second>0</second>
 			</second>
 		</item>
@@ -2118,7 +2118,7 @@
 		<item>
 			<first>24</first>
 			<second>
-				<first>6</first>
+				<first>11</first>
 				<second>0</second>
 			</second>
 		</item>
@@ -2139,14 +2139,14 @@
 		<item>
 			<first>27</first>
 			<second>
-				<first>6</first>
+				<first>11</first>
 				<second>0</second>
 			</second>
 		</item>
 		<item>
 			<first>29</first>
 			<second>
-				<first>5</first>
+				<first>10</first>
 				<second>0</second>
 			</second>
 		</item>
@@ -2172,7 +2172,7 @@
 			<first>28</first>
 			<second>
 				<first>1</first>
-				<second>7</second>
+				<second>12</second>
 			</second>
 		</item>
 		<item>
@@ -2201,7 +2201,7 @@
 			<anchor_node>-1</anchor_node>
 			<region_type>8</region_type>
 			<interval>1</interval>
-			<pipe_depth>7</pipe_depth>
+			<pipe_depth>12</pipe_depth>
 			<mDBIIViolationVec class_id="34" tracking_level="0" version="0">
 				<count>0</count>
 				<item_version>0</item_version>

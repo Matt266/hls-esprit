@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu48dr-ffvg1517-2-e</Part>
 <TopModelName>welford_covariance_4_Pipeline_update_variance_row_update_variance_col</TopModelName>
-<TargetClockPeriod>20.00</TargetClockPeriod>
-<ClockUncertainty>5.40</ClockUncertainty>
+<TargetClockPeriod>10.00</TargetClockPeriod>
+<ClockUncertainty>2.70</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -18,27 +18,27 @@
 <PipelineType>loop auto-rewind stp(delay=0 clock cycles(s))</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>14.486</EstimatedClockPeriod>
+<EstimatedClockPeriod>7.016</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>24</Best-caseLatency>
-<Average-caseLatency>24</Average-caseLatency>
-<Worst-caseLatency>24</Worst-caseLatency>
-<Best-caseRealTimeLatency>0.480 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>0.480 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>0.480 us</Worst-caseRealTimeLatency>
+<Best-caseLatency>32</Best-caseLatency>
+<Average-caseLatency>32</Average-caseLatency>
+<Worst-caseLatency>32</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.320 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.320 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.320 us</Worst-caseRealTimeLatency>
 <Interval-min>17</Interval-min>
 <Interval-max>17</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
 <update_variance_row_update_variance_col>
-<Slack>14.60</Slack>
+<Slack>7.30</Slack>
 <TripCount>16</TripCount>
-<Latency>22</Latency>
-<AbsoluteTimeLatency>440</AbsoluteTimeLatency>
+<Latency>30</Latency>
+<AbsoluteTimeLatency>300</AbsoluteTimeLatency>
 <PipelineII>1</PipelineII>
-<PipelineDepth>8</PipelineDepth>
+<PipelineDepth>16</PipelineDepth>
 <InstanceList>
 </InstanceList>
 </update_variance_row_update_variance_col>
@@ -61,8 +61,8 @@
 <AreaEstimates>
 <Resources>
 <DSP>20</DSP>
-<FF>1890</FF>
-<LUT>2231</LUT>
+<FF>2106</FF>
+<LUT>2311</LUT>
 <BRAM_18K>0</BRAM_18K>
 <URAM>0</URAM>
 </Resources>
@@ -143,7 +143,7 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1981_p_din0</name>
+<name>grp_fu_1983_p_din0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -154,7 +154,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1981_p_din1</name>
+<name>grp_fu_1983_p_din1</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -165,7 +165,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1981_p_opcode</name>
+<name>grp_fu_1983_p_opcode</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -176,7 +176,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1981_p_dout0</name>
+<name>grp_fu_1983_p_dout0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -187,7 +187,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1981_p_ce</name>
+<name>grp_fu_1983_p_ce</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -198,7 +198,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1985_p_din0</name>
+<name>grp_fu_1987_p_din0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -209,7 +209,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1985_p_din1</name>
+<name>grp_fu_1987_p_din1</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -220,7 +220,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1985_p_opcode</name>
+<name>grp_fu_1987_p_opcode</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -231,7 +231,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1985_p_dout0</name>
+<name>grp_fu_1987_p_dout0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -242,7 +242,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1985_p_ce</name>
+<name>grp_fu_1987_p_ce</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -253,7 +253,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1989_p_din0</name>
+<name>grp_fu_1991_p_din0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -264,7 +264,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1989_p_din1</name>
+<name>grp_fu_1991_p_din1</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -275,7 +275,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1989_p_opcode</name>
+<name>grp_fu_1991_p_opcode</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -286,7 +286,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1989_p_dout0</name>
+<name>grp_fu_1991_p_dout0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -297,7 +297,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1989_p_ce</name>
+<name>grp_fu_1991_p_ce</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -308,7 +308,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1993_p_din0</name>
+<name>grp_fu_1995_p_din0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -319,7 +319,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1993_p_din1</name>
+<name>grp_fu_1995_p_din1</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -330,7 +330,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1993_p_opcode</name>
+<name>grp_fu_1995_p_opcode</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -341,7 +341,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1993_p_dout0</name>
+<name>grp_fu_1995_p_dout0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -352,7 +352,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1993_p_ce</name>
+<name>grp_fu_1995_p_ce</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_update_variance_row_update_variance_col</Object>
 <Type>return value</Type>
 <Scope></Scope>

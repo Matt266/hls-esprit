@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'retrieve_doas_3_s'" level="0">
-<item name = "Date">Fri Jul 11 20:48:37 2025
+<item name = "Date">Sat Jul 12 08:53:40 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">20.00 ns, 14.438 ns, 5.40 ns</column>
+<column name="ap_clk">10.00 ns, 7.202 ns, 2.70 ns</column>
 </table>
 </item>
 </section>
@@ -24,19 +24,19 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">39, 261, 0.780 us, 5.220 us, 39, 261, no</column>
+<column name="">51, 293, 0.510 us, 2.930 us, 51, 293, no</column>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185">retrieve_doas_3_Pipeline_VITIS_LOOP_18_1, 5, 5, 0.100 us, 0.100 us, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_atan2_cordic_float_s_fu_193">atan2_cordic_float_s, 2, 56, 40.000 ns, 1.120 us, 2, 56, no</column>
-<column name="grp_atan2_cordic_float_s_fu_203">atan2_cordic_float_s, 2, 56, 40.000 ns, 1.120 us, 2, 56, no</column>
-<column name="grp_generic_asin_float_s_fu_215">generic_asin_float_s, 2, 59, 40.000 ns, 1.180 us, 2, 59, no</column>
-<column name="grp_generic_asin_float_s_fu_222">generic_asin_float_s, 2, 59, 40.000 ns, 1.180 us, 2, 59, no</column>
-<column name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229">retrieve_doas_3_Pipeline_VITIS_LOOP_31_3, 5, 5, 0.100 us, 0.100 us, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185">retrieve_doas_3_Pipeline_VITIS_LOOP_18_1, 5, 5, 50.000 ns, 50.000 ns, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_atan2_cordic_float_s_fu_193">atan2_cordic_float_s, 2, 65, 20.000 ns, 0.650 us, 2, 65, no</column>
+<column name="grp_atan2_cordic_float_s_fu_203">atan2_cordic_float_s, 2, 65, 20.000 ns, 0.650 us, 2, 65, no</column>
+<column name="grp_generic_asin_float_s_fu_215">generic_asin_float_s, 2, 60, 20.000 ns, 0.600 us, 2, 60, no</column>
+<column name="grp_generic_asin_float_s_fu_222">generic_asin_float_s, 2, 60, 20.000 ns, 0.600 us, 2, 60, no</column>
+<column name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229">retrieve_doas_3_Pipeline_VITIS_LOOP_31_3, 5, 5, 50.000 ns, 50.000 ns, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
@@ -55,10 +55,10 @@
 <column name="DSP">-, -, -, -, -</column>
 <column name="Expression">-, -, 0, 6, -</column>
 <column name="FIFO">-, -, -, -, -</column>
-<column name="Instance">16, 10, 2420, 15562, -</column>
+<column name="Instance">16, 10, 2826, 15710, -</column>
 <column name="Memory">0, -, 192, 6, 0</column>
-<column name="Multiplexer">-, -, 0, 396, -</column>
-<column name="Register">-, -, 509, -, -</column>
+<column name="Multiplexer">-, -, 0, 453, -</column>
+<column name="Register">-, -, 617, -, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
 <specialColumn name="Utilization (%)">~0, ~0, ~0, 3, 0</specialColumn>
 </table>
@@ -67,14 +67,14 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="grp_atan2_cordic_float_s_fu_193">atan2_cordic_float_s, 4, 2, 674, 3136, 0</column>
-<column name="grp_atan2_cordic_float_s_fu_203">atan2_cordic_float_s, 4, 2, 674, 3136, 0</column>
-<column name="fdiv_32ns_32ns_32_6_no_dsp_1_U1089">fdiv_32ns_32ns_32_6_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fdiv_32ns_32ns_32_6_no_dsp_1_U1090">fdiv_32ns_32ns_32_6_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U1087">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fmul_32ns_32ns_32_2_max_dsp_1_U1088">fmul_32ns_32ns_32_2_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="grp_generic_asin_float_s_fu_215">generic_asin_float_s, 4, 0, 402, 4443, 0</column>
-<column name="grp_generic_asin_float_s_fu_222">generic_asin_float_s, 4, 0, 402, 4443, 0</column>
+<column name="grp_atan2_cordic_float_s_fu_193">atan2_cordic_float_s, 4, 2, 823, 3205, 0</column>
+<column name="grp_atan2_cordic_float_s_fu_203">atan2_cordic_float_s, 4, 2, 823, 3205, 0</column>
+<column name="fdiv_32ns_32ns_32_9_no_dsp_1_U1124">fdiv_32ns_32ns_32_9_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fdiv_32ns_32ns_32_9_no_dsp_1_U1125">fdiv_32ns_32ns_32_9_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fmul_32ns_32ns_32_3_max_dsp_1_U1122">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fmul_32ns_32ns_32_3_max_dsp_1_U1123">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="grp_generic_asin_float_s_fu_215">generic_asin_float_s, 4, 0, 456, 4448, 0</column>
+<column name="grp_generic_asin_float_s_fu_222">generic_asin_float_s, 4, 0, 456, 4448, 0</column>
 <column name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185">retrieve_doas_3_Pipeline_VITIS_LOOP_18_1, 0, 0, 7, 67, 0</column>
 <column name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229">retrieve_doas_3_Pipeline_VITIS_LOOP_31_3, 0, 0, 5, 67, 0</column>
 </table>
@@ -97,8 +97,8 @@
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
 <column name="ap_block_state1">or, 0, 0, 2, 1, 1</column>
-<column name="ap_block_state10_on_subcall_done">or, 0, 0, 2, 1, 1</column>
-<column name="ap_block_state17_on_subcall_done">or, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state16_on_subcall_done">or, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state27_on_subcall_done">or, 0, 0, 2, 1, 1</column>
 </table>
 </item>
 <item name = "Multiplexer"><table name="" hasTotal="1">
@@ -115,46 +115,50 @@
 <column name="Phasors_re_address0_local">14, 3, 2, 6</column>
 <column name="Phasors_re_ce0">9, 2, 1, 2</column>
 <column name="Phasors_re_we0">9, 2, 1, 2</column>
-<column name="ap_NS_fsm">116, 23, 1, 23</column>
+<column name="ap_NS_fsm">159, 35, 1, 35</column>
 <column name="ap_done">9, 2, 1, 2</column>
 <column name="args_Delta_blk_n">9, 2, 1, 2</column>
 <column name="args_c_blk_n">9, 2, 1, 2</column>
 <column name="args_frequency_blk_n">9, 2, 1, 2</column>
 <column name="grp_fu_236_p0">26, 5, 32, 160</column>
 <column name="grp_fu_236_p1">20, 4, 32, 128</column>
-<column name="grp_fu_251_p0">20, 4, 32, 128</column>
-<column name="grp_fu_251_p1">14, 3, 32, 96</column>
+<column name="grp_fu_247_p0">20, 4, 32, 128</column>
+<column name="grp_fu_247_p1">14, 3, 32, 96</column>
+<column name="grp_generic_asin_float_s_fu_215_in_r">14, 3, 32, 96</column>
 <column name="matrixPhiStrm_read">9, 2, 1, 2</column>
-<column name="reg_274">9, 2, 32, 64</column>
-<column name="reg_280">9, 2, 32, 64</column>
+<column name="reg_270">9, 2, 32, 64</column>
+<column name="reg_276">9, 2, 32, 64</column>
 <column name="vectorDoAsStrm_write">9, 2, 1, 2</column>
 </table>
 </item>
 <item name = "Register"><table name="" hasTotal="1">
 <keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
-<column name="Delta_reg_296">32, 0, 32, 0</column>
-<column name="Phasors_im_load_1_reg_321">32, 0, 32, 0</column>
-<column name="Phasors_re_load_1_reg_326">32, 0, 32, 0</column>
-<column name="angle_1_reg_346">32, 0, 32, 0</column>
-<column name="angle_2_reg_351">32, 0, 32, 0</column>
-<column name="angle_reg_341">32, 0, 32, 0</column>
-<column name="ap_CS_fsm">22, 0, 22, 0</column>
+<column name="Delta_reg_292">32, 0, 32, 0</column>
+<column name="Phasors_im_load_1_reg_317">32, 0, 32, 0</column>
+<column name="Phasors_re_load_1_reg_322">32, 0, 32, 0</column>
+<column name="angle_1_reg_342">32, 0, 32, 0</column>
+<column name="angle_2_reg_347">32, 0, 32, 0</column>
+<column name="angle_reg_337">32, 0, 32, 0</column>
+<column name="ap_CS_fsm">34, 0, 34, 0</column>
 <column name="ap_done_reg">1, 0, 1, 0</column>
-<column name="c_reg_286">32, 0, 32, 0</column>
+<column name="c_reg_282">32, 0, 32, 0</column>
+<column name="f_reg_287">32, 0, 32, 0</column>
 <column name="grp_atan2_cordic_float_s_fu_193_ap_start_reg">1, 0, 1, 0</column>
 <column name="grp_atan2_cordic_float_s_fu_203_ap_start_reg">1, 0, 1, 0</column>
 <column name="grp_generic_asin_float_s_fu_215_ap_start_reg">1, 0, 1, 0</column>
 <column name="grp_generic_asin_float_s_fu_222_ap_start_reg">1, 0, 1, 0</column>
 <column name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185_ap_start_reg">1, 0, 1, 0</column>
 <column name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_ap_start_reg">1, 0, 1, 0</column>
-<column name="reg_261">32, 0, 32, 0</column>
-<column name="reg_268">32, 0, 32, 0</column>
-<column name="reg_274">32, 0, 32, 0</column>
-<column name="reg_280">32, 0, 32, 0</column>
-<column name="tmp_54_i_reg_371">32, 0, 32, 0</column>
-<column name="tmp_i_105_reg_366">32, 0, 32, 0</column>
-<column name="tmp_i_reg_361">32, 0, 32, 0</column>
-<column name="x_assign_1_reg_356">32, 0, 32, 0</column>
+<column name="mul15_1_i_reg_377">32, 0, 32, 0</column>
+<column name="reg_255">32, 0, 32, 0</column>
+<column name="reg_264">32, 0, 32, 0</column>
+<column name="reg_270">32, 0, 32, 0</column>
+<column name="reg_276">32, 0, 32, 0</column>
+<column name="tmp_58_i_reg_372">32, 0, 32, 0</column>
+<column name="tmp_i_107_reg_367">32, 0, 32, 0</column>
+<column name="tmp_i_reg_362">32, 0, 32, 0</column>
+<column name="x_assign_1_reg_352">32, 0, 32, 0</column>
+<column name="x_assign_2_reg_357">32, 0, 32, 0</column>
 </table>
 </item>
 </section>

@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu48dr-ffvg1517-2-e</Part>
 <TopModelName>welford_covariance_4_Pipeline_output_row_output_col</TopModelName>
-<TargetClockPeriod>20.00</TargetClockPeriod>
-<ClockUncertainty>5.40</ClockUncertainty>
+<TargetClockPeriod>10.00</TargetClockPeriod>
+<ClockUncertainty>2.70</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -18,27 +18,27 @@
 <PipelineType>loop auto-rewind stp(delay=0 clock cycles(s))</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>14.361</EstimatedClockPeriod>
+<EstimatedClockPeriod>7.057</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>22</Best-caseLatency>
-<Average-caseLatency>22</Average-caseLatency>
-<Worst-caseLatency>22</Worst-caseLatency>
-<Best-caseRealTimeLatency>0.440 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>0.440 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>0.440 us</Worst-caseRealTimeLatency>
+<Best-caseLatency>27</Best-caseLatency>
+<Average-caseLatency>27</Average-caseLatency>
+<Worst-caseLatency>27</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.270 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.270 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.270 us</Worst-caseRealTimeLatency>
 <Interval-min>17</Interval-min>
 <Interval-max>17</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
 <output_row_output_col>
-<Slack>14.60</Slack>
+<Slack>7.30</Slack>
 <TripCount>16</TripCount>
-<Latency>20</Latency>
-<AbsoluteTimeLatency>400</AbsoluteTimeLatency>
+<Latency>25</Latency>
+<AbsoluteTimeLatency>250</AbsoluteTimeLatency>
 <PipelineII>1</PipelineII>
-<PipelineDepth>6</PipelineDepth>
+<PipelineDepth>11</PipelineDepth>
 <InstanceList>
 </InstanceList>
 </output_row_output_col>
@@ -60,7 +60,7 @@
 
 <AreaEstimates>
 <Resources>
-<FF>22</FF>
+<FF>160</FF>
 <LUT>348</LUT>
 <BRAM_18K>0</BRAM_18K>
 <DSP>0</DSP>
@@ -143,7 +143,7 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1997_p_din0</name>
+<name>grp_fu_1999_p_din0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -154,7 +154,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1997_p_din1</name>
+<name>grp_fu_1999_p_din1</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -165,7 +165,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1997_p_dout0</name>
+<name>grp_fu_1999_p_dout0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -176,7 +176,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_1997_p_ce</name>
+<name>grp_fu_1999_p_ce</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -187,7 +187,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2001_p_din0</name>
+<name>grp_fu_2003_p_din0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -198,7 +198,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2001_p_din1</name>
+<name>grp_fu_2003_p_din1</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -209,7 +209,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2001_p_dout0</name>
+<name>grp_fu_2003_p_dout0</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>
@@ -220,7 +220,7 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>grp_fu_2001_p_ce</name>
+<name>grp_fu_2003_p_ce</name>
 <Object>welford_covariance&lt;4&gt;_Pipeline_output_row_output_col</Object>
 <Type>return value</Type>
 <Scope></Scope>

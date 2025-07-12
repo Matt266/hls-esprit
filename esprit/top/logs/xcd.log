@@ -12803,3 +12803,28 @@
 07/11/25 20:49:12: SERVER: destructor for server bound to port 59388
 07/11/25 20:49:12: Server exiting with status 0.
 07/11/25 20:49:12: Closing log file.
+07/12/25 08:48:46: Running xcd server. This server was NOT built by gradle, but presumably rdi.
+07/12/25 08:48:47: Server was asked to start on port: '57025'
+07/12/25 08:48:47: Server is using token UUID: 'bfc10f12-7cb2-4b8c-92ba-cc84419d7131'
+07/12/25 08:48:47: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+07/12/25 08:48:47: Attempting to start server on port '57025'
+07/12/25 08:48:47: Running Dispatch Server
+07/12/25 08:48:47: Version 2.2.0
+07/12/25 08:48:47: Dispatch Server: Accepted socket connection from client
+07/12/25 08:48:47: Starting Socket connection
+07/12/25 08:48:47: EXCHANGE_TOKEN received, server token: bfc10f12-7cb2-4b8c-92ba-cc84419d7131, passed token: bfc10f12-7cb2-4b8c-92ba-cc84419d7131
+07/12/25 08:48:47: DISPATCH_HANDLER: Adding handler from function makeHandler in library librdi_system_diagram failed with exception: Could not dynamically load librdi_system_diagram.dll
+07/12/25 08:48:47: SESSION_MGR: creating session with session uuid: 'cfada1f6-3386-41c6-8c15-d26b0b6407f1' and name 'v++_compile_top'
+07/12/25 08:48:47: KERNEL_SVC: creating session with uuid: 'cfada1f6-3386-41c6-8c15-d26b0b6407f1' and name 'v++_compile_top'
+07/12/25 08:48:47: GUIDANCE_SMGR: creating guidance session with uuid: 'cfada1f6-3386-41c6-8c15-d26b0b6407f1' and name 'v++_compile_top'
+07/12/25 08:49:10: Dispatch Server: Accepted socket connection from client
+07/12/25 08:49:10: Starting Socket connection
+07/12/25 08:54:17: SESSION_MGR: closing session for UUID 'cfada1f6-3386-41c6-8c15-d26b0b6407f1' with name 'v++_compile_top'
+07/12/25 08:54:17: KERNEL_SVC: closing session for UUID 'cfada1f6-3386-41c6-8c15-d26b0b6407f1' with name 'v++_compile_top'
+07/12/25 08:54:17: GUIDANCE_SMGR: closing session for UUID 'cfada1f6-3386-41c6-8c15-d26b0b6407f1' with name 'v++_compile_top'
+07/12/25 08:54:17: STOP_SERVER received, server token: bfc10f12-7cb2-4b8c-92ba-cc84419d7131, passed token: bfc10f12-7cb2-4b8c-92ba-cc84419d7131
+07/12/25 08:54:17: Socket received request to stop server.
+07/12/25 08:54:17: Dispatch Server: do_await_stop
+07/12/25 08:54:17: SERVER: destructor for server bound to port 57025
+07/12/25 08:54:17: Server exiting with status 0.
+07/12/25 08:54:17: Closing log file.

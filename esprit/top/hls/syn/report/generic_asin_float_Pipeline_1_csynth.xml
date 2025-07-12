@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu48dr-ffvg1517-2-e</Part>
 <TopModelName>generic_asin_float_Pipeline_1</TopModelName>
-<TargetClockPeriod>20.00</TargetClockPeriod>
-<ClockUncertainty>5.40</ClockUncertainty>
+<TargetClockPeriod>10.00</TargetClockPeriod>
+<ClockUncertainty>2.70</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -18,25 +18,25 @@
 <PipelineType>loop auto-rewind stp(delay=0 clock cycles(s))</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>7.551</EstimatedClockPeriod>
+<EstimatedClockPeriod>6.410</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
 <Best-caseLatency>55</Best-caseLatency>
 <Average-caseLatency>55</Average-caseLatency>
 <Worst-caseLatency>55</Worst-caseLatency>
-<Best-caseRealTimeLatency>1.100 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>1.100 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>1.100 us</Worst-caseRealTimeLatency>
+<Best-caseRealTimeLatency>0.550 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.550 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.550 us</Worst-caseRealTimeLatency>
 <Interval-min>54</Interval-min>
 <Interval-max>54</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
 <Loop1>
-<Slack>14.60</Slack>
+<Slack>7.30</Slack>
 <TripCount>53</TripCount>
 <Latency>53</Latency>
-<AbsoluteTimeLatency>1060</AbsoluteTimeLatency>
+<AbsoluteTimeLatency>530</AbsoluteTimeLatency>
 <PipelineII>1</PipelineII>
 <PipelineDepth>2</PipelineDepth>
 <InstanceList>
@@ -61,7 +61,7 @@
 <AreaEstimates>
 <Resources>
 <BRAM_18K>4</BRAM_18K>
-<FF>231</FF>
+<FF>249</FF>
 <LUT>2216</LUT>
 <DSP>0</DSP>
 <URAM>0</URAM>

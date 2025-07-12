@@ -1242,7 +1242,7 @@
 					<Obj>
 						<type>0</type>
 						<id>50</id>
-						<name>empty_148</name>
+						<name>empty_150</name>
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>762</lineNumber>
@@ -1299,7 +1299,7 @@
 					<Obj>
 						<type>0</type>
 						<id>53</id>
-						<name>empty_149</name>
+						<name>empty_151</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -2372,7 +2372,7 @@
 					<Obj>
 						<type>0</type>
 						<id>77</id>
-						<name>empty_150</name>
+						<name>empty_152</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -2487,7 +2487,7 @@
 					<Obj>
 						<type>0</type>
 						<id>79</id>
-						<name>empty_151</name>
+						<name>empty_153</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -4135,7 +4135,7 @@
 					<Obj>
 						<type>0</type>
 						<id>112</id>
-						<name>empty_152</name>
+						<name>empty_154</name>
 						<fileName>C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>815</lineNumber>
@@ -5696,7 +5696,7 @@
 					<Obj>
 						<type>0</type>
 						<id>145</id>
-						<name>empty_153</name>
+						<name>empty_155</name>
 						<fileName></fileName>
 						<fileDirectory></fileDirectory>
 						<lineNumber>0</lineNumber>
@@ -8821,8 +8821,8 @@
 			<mDepth>-1</mDepth>
 			<mMinTripCount>-1</mMinTripCount>
 			<mMaxTripCount>-1</mMaxTripCount>
-			<mMinLatency>189</mMinLatency>
-			<mMaxLatency>273</mMaxLatency>
+			<mMinLatency>253</mMinLatency>
+			<mMaxLatency>369</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
@@ -8916,8 +8916,8 @@
 			<mDepth>-1</mDepth>
 			<mMinTripCount>4</mMinTripCount>
 			<mMaxTripCount>4</mMaxTripCount>
-			<mMinLatency>144</mMinLatency>
-			<mMaxLatency>228</mMaxLatency>
+			<mMinLatency>208</mMinLatency>
+			<mMaxLatency>324</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
@@ -8941,7 +8941,7 @@
 			<mMinTripCount>-1</mMinTripCount>
 			<mMaxTripCount>-1</mMaxTripCount>
 			<mMinLatency>0</mMinLatency>
-			<mMaxLatency>34</mMaxLatency>
+			<mMaxLatency>50</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
@@ -8965,7 +8965,7 @@
 			<mMinTripCount>0</mMinTripCount>
 			<mMaxTripCount>1</mMaxTripCount>
 			<mMinLatency>0</mMinLatency>
-			<mMaxLatency>21</mMaxLatency>
+			<mMaxLatency>29</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>

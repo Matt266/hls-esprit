@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu48dr-ffvg1517-2-e</Part>
 <TopModelName>qr_iteration_3_s</TopModelName>
-<TargetClockPeriod>20.00</TargetClockPeriod>
-<ClockUncertainty>5.40</ClockUncertainty>
+<TargetClockPeriod>10.00</TargetClockPeriod>
+<ClockUncertainty>2.70</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -18,7 +18,7 @@
 <PipelineType>no</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>13.330</EstimatedClockPeriod>
+<EstimatedClockPeriod>7.114</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
@@ -33,14 +33,14 @@
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
 <iteration_loop>
-<Slack>14.60</Slack>
+<Slack>7.30</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
 <AbsoluteTimeLatency>undef</AbsoluteTimeLatency>
 <IterationLatency>
 <range>
-<min>205</min>
-<max>289</max>
+<min>269</min>
+<max>385</max>
 </range>
 </IterationLatency>
 <InstanceList>
@@ -66,8 +66,8 @@
 <Resources>
 <BRAM_18K>0</BRAM_18K>
 <DSP>92</DSP>
-<FF>19493</FF>
-<LUT>12969</LUT>
+<FF>25971</FF>
+<LUT>13577</LUT>
 <URAM>0</URAM>
 </Resources>
 <AvailableResources>

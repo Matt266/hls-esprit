@@ -921,10 +921,10 @@
         <args ARG_PragmaFunction="retrieve_doas" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
     <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./mdl.hpp:12:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="arithmetic_mean" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+        <args ARG_PragmaFunction="arithmetic_mean" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=5" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
     <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./mdl.hpp:22:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="geometric_mean" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+        <args ARG_PragmaFunction="geometric_mean" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=5" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
     <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./mdl.hpp:32:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="minimum_index" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
@@ -1139,38 +1139,14 @@
     <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:41:0" msg_body="Unrolling loop 'VITIS_LOOP_45_1' (./mdl.hpp:45:19) in function 'mdl_cost&lt;4, 3&gt;' completely with a factor of 1">
         <args Factor="1" LoopLoc="./mdl.hpp:45:19" LoopName="VITIS_LOOP_45_1"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:19:0" msg_body="Unrolling loop 'VITIS_LOOP_21_1' (./mdl.hpp:21:22) in function 'geometric_mean&lt;1&gt;' completely with a factor of 1">
-        <args Factor="1" LoopLoc="./mdl.hpp:21:22" LoopName="VITIS_LOOP_21_1"/>
-    </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:9:0" msg_body="Unrolling loop 'VITIS_LOOP_11_1' (./mdl.hpp:11:22) in function 'arithmetic_mean&lt;1&gt;' completely with a factor of 1">
-        <args Factor="1" LoopLoc="./mdl.hpp:11:22" LoopName="VITIS_LOOP_11_1"/>
-    </msg>
     <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:41:0" msg_body="Unrolling loop 'VITIS_LOOP_45_1' (./mdl.hpp:45:19) in function 'mdl_cost&lt;4, 2&gt;' completely with a factor of 2">
         <args Factor="2" LoopLoc="./mdl.hpp:45:19" LoopName="VITIS_LOOP_45_1"/>
-    </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:19:0" msg_body="Unrolling loop 'VITIS_LOOP_21_1' (./mdl.hpp:21:22) in function 'geometric_mean&lt;2&gt;' completely with a factor of 2">
-        <args Factor="2" LoopLoc="./mdl.hpp:21:22" LoopName="VITIS_LOOP_21_1"/>
-    </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:9:0" msg_body="Unrolling loop 'VITIS_LOOP_11_1' (./mdl.hpp:11:22) in function 'arithmetic_mean&lt;2&gt;' completely with a factor of 2">
-        <args Factor="2" LoopLoc="./mdl.hpp:11:22" LoopName="VITIS_LOOP_11_1"/>
     </msg>
     <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:41:0" msg_body="Unrolling loop 'VITIS_LOOP_45_1' (./mdl.hpp:45:19) in function 'mdl_cost&lt;4, 1&gt;' completely with a factor of 3">
         <args Factor="3" LoopLoc="./mdl.hpp:45:19" LoopName="VITIS_LOOP_45_1"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:19:0" msg_body="Unrolling loop 'VITIS_LOOP_21_1' (./mdl.hpp:21:22) in function 'geometric_mean&lt;3&gt;' completely with a factor of 3">
-        <args Factor="3" LoopLoc="./mdl.hpp:21:22" LoopName="VITIS_LOOP_21_1"/>
-    </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:9:0" msg_body="Unrolling loop 'VITIS_LOOP_11_1' (./mdl.hpp:11:22) in function 'arithmetic_mean&lt;3&gt;' completely with a factor of 3">
-        <args Factor="3" LoopLoc="./mdl.hpp:11:22" LoopName="VITIS_LOOP_11_1"/>
-    </msg>
     <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:41:0" msg_body="Unrolling loop 'VITIS_LOOP_45_1' (./mdl.hpp:45:19) in function 'mdl_cost&lt;4, 0&gt;' completely with a factor of 4">
         <args Factor="4" LoopLoc="./mdl.hpp:45:19" LoopName="VITIS_LOOP_45_1"/>
-    </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:19:0" msg_body="Unrolling loop 'VITIS_LOOP_21_1' (./mdl.hpp:21:22) in function 'geometric_mean&lt;4&gt;' completely with a factor of 4">
-        <args Factor="4" LoopLoc="./mdl.hpp:21:22" LoopName="VITIS_LOOP_21_1"/>
-    </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="./mdl.hpp:9:0" msg_body="Unrolling loop 'VITIS_LOOP_11_1' (./mdl.hpp:11:22) in function 'arithmetic_mean&lt;4&gt;' completely with a factor of 4">
-        <args Factor="4" LoopLoc="./mdl.hpp:11:22" LoopName="VITIS_LOOP_11_1"/>
     </msg>
     <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:409:0" msg_body="Unrolling loop 'a_col_loop' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:438:13) in function 'xf::solver::matrixMultiplyAddTree&lt;xf::solver::NoTranspose, xf::solver::NoTranspose, 4, 4, 4, 4, 4, 4, my_qr_iteration_mmul_traits&lt;4&gt;, hls::x_complex&lt;float&gt;, hls::x_complex&lt;float&gt; &gt;' completely with a factor of 4">
         <args Factor="4" LoopLoc="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:438:13" LoopName="a_col_loop"/>
@@ -1777,6 +1753,15 @@
     </msg>
     <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:656:15" msg_body="Applying array_partition to 'B.im': Complete partitioning on dimension 1.">
         <args Dim="1" Mode="Complete" UOName="B.im"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="./mdl.hpp:42:11" msg_body="Applying array_partition to 'noise_eigvals.i33': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="noise_eigvals.i33"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="./mdl.hpp:42:11" msg_body="Applying array_partition to 'noise_eigvals.i1': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="noise_eigvals.i1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="./mdl.hpp:42:11" msg_body="Applying array_partition to 'noise_eigvals.i': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="noise_eigvals.i"/>
     </msg>
     <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="./mdl.hpp:83:11" msg_body="Applying array_partition to 'eigvals': Complete partitioning on dimension 1.">
         <args Dim="1" Mode="Complete" UOName="eigvals"/>

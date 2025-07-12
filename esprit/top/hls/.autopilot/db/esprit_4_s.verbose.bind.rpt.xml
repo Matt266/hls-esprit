@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'esprit_4_s'" level="0">
-<item name = "Date">Fri Jul 11 20:47:08 2025
+<item name = "Date">Sat Jul 12 08:52:17 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">20.00 ns, 14.598 ns, 5.40 ns</column>
+<column name="ap_clk">10.00 ns, 7.232 ns, 2.70 ns</column>
 </table>
 </item>
 </section>
@@ -34,14 +34,14 @@
 <column name="call_ln0_entry_proc_fu_248">entry_proc, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
 <column name="grp_welford_covariance_4_s_fu_267">welford_covariance_4_s, ?, ?, ?, ?, ?, ?, no</column>
 <column name="grp_qr_iteration_4_s_fu_277">qr_iteration_4_s, ?, ?, ?, ?, ?, ?, no</column>
-<column name="grp_mdl_4_s_fu_293">mdl_4_s, 43, 43, 0.860 us, 0.860 us, 43, 43, no</column>
-<column name="grp_partition_least_squares_4_s_fu_313">partition_least_squares_4_s, 46, 46, 0.920 us, 0.920 us, 46, 46, no</column>
+<column name="grp_mdl_4_s_fu_293">mdl_4_s, 79, 79, 0.790 us, 0.790 us, 79, 79, no</column>
+<column name="grp_partition_least_squares_4_s_fu_313">partition_least_squares_4_s, 46, 46, 0.460 us, 0.460 us, 46, 46, no</column>
 <column name="call_ln60_output_number_sources_fu_321">output_number_sources, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
-<column name="grp_diagonal_loading_3_s_fu_328">diagonal_loading_3_s, 12, 12, 0.240 us, 0.240 us, 9, 9, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_least_squares_3_s_fu_334">least_squares_3_s, 190, 274, 3.800 us, 5.480 us, 191, 275, dataflow</column>
+<column name="grp_diagonal_loading_3_s_fu_328">diagonal_loading_3_s, 15, 15, 0.150 us, 0.150 us, 9, 9, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_least_squares_3_s_fu_334">least_squares_3_s, 254, 370, 2.540 us, 3.700 us, 255, 371, dataflow</column>
 <column name="grp_qr_iteration_3_s_fu_349">qr_iteration_3_s, ?, ?, ?, ?, ?, ?, no</column>
-<column name="grp_clip_to_zero_3_s_fu_364">clip_to_zero_3_s, 5, 5, 0.100 us, 0.100 us, 3, 3, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_retrieve_doas_3_s_fu_370">retrieve_doas_3_s, 39, 261, 0.780 us, 5.220 us, 39, 261, no</column>
+<column name="grp_clip_to_zero_3_s_fu_364">clip_to_zero_3_s, 5, 5, 50.000 ns, 50.000 ns, 3, 3, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_retrieve_doas_3_s_fu_370">retrieve_doas_3_s, 51, 293, 0.510 us, 2.930 us, 51, 293, no</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
