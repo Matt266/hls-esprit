@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'matrixMultiplyAddTree_1'
 ================================================================
-* Date:           Sat Jul 12 09:13:52 2025
+* Date:           Sat Jul 12 09:43:43 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -73,28 +73,28 @@
     +--------------------------------------+--------------------------------+---------+----+-----+-----+-----+
     |               Instance               |             Module             | BRAM_18K| DSP|  FF | LUT | URAM|
     +--------------------------------------+--------------------------------+---------+----+-----+-----+-----+
-    |fadd_32ns_32ns_32_4_full_dsp_1_U1040  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
-    |fadd_32ns_32ns_32_4_full_dsp_1_U1042  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
-    |fadd_32ns_32ns_32_4_full_dsp_1_U1044  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
-    |fadd_32ns_32ns_32_4_full_dsp_1_U1045  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
-    |fadd_32ns_32ns_32_4_full_dsp_1_U1046  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
-    |fadd_32ns_32ns_32_4_full_dsp_1_U1047  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
-    |fadd_32ns_32ns_32_4_full_dsp_1_U1048  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U1049   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U1050   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U1051   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U1052   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U1053   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U1054   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U1055   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U1056   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U1057   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U1058   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U1059   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U1060   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fsub_32ns_32ns_32_4_full_dsp_1_U1039  |fsub_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
-    |fsub_32ns_32ns_32_4_full_dsp_1_U1041  |fsub_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
-    |fsub_32ns_32ns_32_4_full_dsp_1_U1043  |fsub_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
+    |fadd_32ns_32ns_32_4_full_dsp_1_U1068  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
+    |fadd_32ns_32ns_32_4_full_dsp_1_U1070  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
+    |fadd_32ns_32ns_32_4_full_dsp_1_U1072  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
+    |fadd_32ns_32ns_32_4_full_dsp_1_U1073  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
+    |fadd_32ns_32ns_32_4_full_dsp_1_U1074  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
+    |fadd_32ns_32ns_32_4_full_dsp_1_U1075  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
+    |fadd_32ns_32ns_32_4_full_dsp_1_U1076  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1077   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1078   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1079   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1080   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1081   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1082   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1083   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1084   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1085   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1086   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1087   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1088   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fsub_32ns_32ns_32_4_full_dsp_1_U1067  |fsub_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
+    |fsub_32ns_32ns_32_4_full_dsp_1_U1069  |fsub_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
+    |fsub_32ns_32ns_32_4_full_dsp_1_U1071  |fsub_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
     +--------------------------------------+--------------------------------+---------+----+-----+-----+-----+
     |Total                                 |                                |        0|  56| 3806| 3760|    0|
     +--------------------------------------+--------------------------------+---------+----+-----+-----+-----+

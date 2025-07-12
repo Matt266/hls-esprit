@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'receive_input'
 ================================================================
-* Date:           Sat Jul 12 09:11:22 2025
+* Date:           Sat Jul 12 09:40:59 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -971,16 +971,16 @@ Target clock period: 10.000ns, clock uncertainty: 2.700ns.
  <State 1>: 5.370ns
 The critical path consists of the following:
 	axis read operation ('in1_real_read', top.cpp:67->top.cpp:126) on port 'in1_real' (top.cpp:67->top.cpp:126) [24]  (0.079 ns)
-	'sub' operation 16 bit ('sub_ln67', top.cpp:67->top.cpp:126) [79]  (0.853 ns)
-	'select' operation 16 bit ('select_ln67', top.cpp:67->top.cpp:126) [80]  (0.357 ns)
-	'cttz' operation 32 bit ('tmp_64_i', top.cpp:67->top.cpp:126) [84]  (0.503 ns)
-	'sub' operation 32 bit ('sub_ln67_1', top.cpp:67->top.cpp:126) [86]  (1.016 ns)
-	'sub' operation 4 bit ('sub_ln67_8', top.cpp:67->top.cpp:126) [91]  (0.797 ns)
-	'lshr' operation 16 bit ('lshr_ln67_4', top.cpp:67->top.cpp:126) [93]  (0.625 ns)
-	'and' operation 16 bit ('and_ln67', top.cpp:67->top.cpp:126) [94]  (0.000 ns)
-	'icmp' operation 1 bit ('icmp_ln67_2', top.cpp:67->top.cpp:126) [95]  (0.853 ns)
-	'and' operation 1 bit ('phi_ln67', top.cpp:67->top.cpp:126) [96]  (0.000 ns)
-	'or' operation 1 bit ('or_ln67', top.cpp:67->top.cpp:126) [101]  (0.000 ns)
+	'sub' operation 16 bit ('sub_ln67_2', top.cpp:67->top.cpp:126) [31]  (0.853 ns)
+	'select' operation 16 bit ('select_ln67_1', top.cpp:67->top.cpp:126) [32]  (0.357 ns)
+	'cttz' operation 32 bit ('tmp_60_i', top.cpp:67->top.cpp:126) [36]  (0.503 ns)
+	'sub' operation 32 bit ('sub_ln67_3', top.cpp:67->top.cpp:126) [38]  (1.016 ns)
+	'sub' operation 4 bit ('sub_ln67_9', top.cpp:67->top.cpp:126) [43]  (0.797 ns)
+	'lshr' operation 16 bit ('lshr_ln67_5', top.cpp:67->top.cpp:126) [45]  (0.625 ns)
+	'and' operation 16 bit ('and_ln67_1', top.cpp:67->top.cpp:126) [46]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln67_5', top.cpp:67->top.cpp:126) [47]  (0.853 ns)
+	'and' operation 1 bit ('phi_ln67_1', top.cpp:67->top.cpp:126) [48]  (0.000 ns)
+	'or' operation 1 bit ('or_ln67_1', top.cpp:67->top.cpp:126) [53]  (0.000 ns)
 	blocking operation 0.287 ns on control path)
 
  <State 2>: 6.535ns

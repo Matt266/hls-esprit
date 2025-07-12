@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin'" level="0">
-<item name = "Date">Sat Jul 12 09:12:14 2025
+<item name = "Date">Sat Jul 12 09:41:55 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">27, 27, 0.270 us, 0.270 us, 16, 16, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="">21, 21, 0.210 us, 0.210 us, 8, 8, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Detail">
@@ -35,7 +35,7 @@
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- update_r">25, 25, 18, 4, 4, 3, yes</column>
+<column name="- update_r">19, 19, 16, 2, 2, 3, yes</column>
 </table>
 </item>
 </section>

@@ -2599,15 +2599,15 @@
             </item>
             <item>
               <first>DSP</first>
-              <second>92</second>
+              <second>128</second>
             </item>
             <item>
               <first>FF</first>
-              <second>25666</second>
+              <second>28184</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>12872</second>
+              <second>15226</second>
             </item>
             <item>
               <first>URAM</first>

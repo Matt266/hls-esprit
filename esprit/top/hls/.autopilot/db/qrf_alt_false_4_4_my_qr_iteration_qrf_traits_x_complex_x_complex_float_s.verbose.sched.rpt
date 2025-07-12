@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s'
 ================================================================
-* Date:           Sat Jul 12 09:11:31 2025
+* Date:           Sat Jul 12 09:41:09 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -29,7 +29,7 @@
     |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
     |   min   |   max   |    min   |    max   | min | max |   Type  |
     +---------+---------+----------+----------+-----+-----+---------+
-    |      327|      662|  3.270 us|  6.620 us|  327|  662|       no|
+    |      327|      582|  3.270 us|  5.820 us|  327|  582|       no|
     +---------+---------+----------+----------+-----+-----+---------+
 
     + Detail: 
@@ -42,8 +42,8 @@
         |     Loop Name     |   min   |   max   |  Latency |  achieved |   target  | Count | Pipelined|
         +-------------------+---------+---------+----------+-----------+-----------+-------+----------+
         |- row_copy         |       32|       32|         8|          -|          -|      4|        no|
-        |- px               |      260|      595|  52 ~ 119|          -|          -|      5|        no|
-        | + rotate          |        0|       66|        33|          -|          -|  0 ~ 2|        no|
+        |- px               |      260|      515|  52 ~ 103|          -|          -|      5|        no|
+        | + rotate          |        0|       50|        25|          -|          -|  0 ~ 2|        no|
         |- row_assign_loop  |       32|       32|         8|          -|          -|      4|        no|
         +-------------------+---------+---------+----------+-----------+-----------+-------+----------+
 
@@ -295,7 +295,7 @@ The critical path consists of the following:
 The critical path consists of the following:
 	'phi' operation 2 bit ('px_cnt') with incoming values : ('px_cnt', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:809) [88]  (0.000 ns)
 	'icmp' operation 1 bit ('icmp_ln809', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:809) [90]  (0.548 ns)
-	fifo read operation ('rotations_0_read', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:811) on port 'rotations_0' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:811) [95]  (1.838 ns)
+	fifo read operation ('rot_col', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:818) on port 'to_rot', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:746 (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:818) [122]  (1.838 ns)
 	'call' operation 0 bit ('call_ln842', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:842) to 'qrf_alt<false,4,4,my_qr_iteration_qrf_traits,x_complex,x_complex<float>>_Pipelin' [125]  (1.693 ns)
 
  <State 9>: 0.000ns

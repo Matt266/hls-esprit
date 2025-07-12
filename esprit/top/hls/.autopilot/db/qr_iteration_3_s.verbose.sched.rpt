@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qr_iteration_3_s'
 ================================================================
-* Date:           Sat Jul 12 09:12:22 2025
+* Date:           Sat Jul 12 09:42:06 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -41,7 +41,7 @@
         |                  |  Latency (cycles) | Iteration |  Initiation Interval  | Trip |          |
         |     Loop Name    |   min   |   max   |  Latency  |  achieved |   target  | Count| Pipelined|
         +------------------+---------+---------+-----------+-----------+-----------+------+----------+
-        |- iteration_loop  |        ?|        ?|  269 ~ 385|          -|          -|     ?|        no|
+        |- iteration_loop  |        ?|        ?|  269 ~ 361|          -|          -|     ?|        no|
         +------------------+---------+---------+-----------+-----------+-----------+------+----------+
 
 ============================================================
@@ -161,7 +161,7 @@ The critical path consists of the following:
  <State 5>: 1.443ns
 The critical path consists of the following:
 	'load' operation 32 bit ('i', ./qr_iteration.hpp:84->./esprit.hpp:57) on local variable 'i', ./qr_iteration.hpp:84->./esprit.hpp:57 [25]  (0.000 ns)
-	'add' operation 32 bit ('i', ./qr_iteration.hpp:84->./esprit.hpp:57) [27]  (1.016 ns)
+	'icmp' operation 1 bit ('icmp_ln84', ./qr_iteration.hpp:84->./esprit.hpp:57) [26]  (1.016 ns)
 	'store' operation 0 bit ('store_ln84', ./qr_iteration.hpp:84->./esprit.hpp:57) of variable 'i', ./qr_iteration.hpp:84->./esprit.hpp:57 on local variable 'i', ./qr_iteration.hpp:84->./esprit.hpp:57 [34]  (0.427 ns)
 
  <State 6>: 0.000ns

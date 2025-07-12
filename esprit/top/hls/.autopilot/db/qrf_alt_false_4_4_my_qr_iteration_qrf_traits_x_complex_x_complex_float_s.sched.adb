@@ -8687,7 +8687,7 @@
 			<mMinTripCount>-1</mMinTripCount>
 			<mMaxTripCount>-1</mMaxTripCount>
 			<mMinLatency>327</mMinLatency>
-			<mMaxLatency>662</mMaxLatency>
+			<mMaxLatency>582</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
@@ -8782,7 +8782,7 @@
 			<mMinTripCount>5</mMinTripCount>
 			<mMaxTripCount>5</mMaxTripCount>
 			<mMinLatency>260</mMinLatency>
-			<mMaxLatency>595</mMaxLatency>
+			<mMaxLatency>515</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
@@ -8830,7 +8830,7 @@
 			<mMinTripCount>0</mMinTripCount>
 			<mMaxTripCount>2</mMaxTripCount>
 			<mMinLatency>0</mMinLatency>
-			<mMaxLatency>66</mMaxLatency>
+			<mMaxLatency>50</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>

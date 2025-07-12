@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s'" level="0">
-<item name = "Date">Sat Jul 12 09:13:49 2025
+<item name = "Date">Sat Jul 12 09:43:40 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">253, 369, 2.530 us, 3.690 us, 253, 369, no</column>
+<column name="">253, 345, 2.530 us, 3.450 us, 253, 345, no</column>
 </table>
 </item>
 <item name = "Detail">
@@ -33,15 +33,15 @@
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
 <column name="grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236">qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1, 5, 5, 50.000 ns, 50.000 ns, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 <column name="grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249">qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3, 47, 47, 0.470 us, 0.470 us, 2, 2, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273">qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin, 27, 27, 0.270 us, 0.270 us, 16, 16, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273">qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin, 21, 21, 0.210 us, 0.210 us, 8, 8, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 <column name="grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295">qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2, 5, 5, 50.000 ns, 50.000 ns, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
 <column name="- row_copy">21, 21, 7, -, -, 3, no</column>
-<column name="- px">208, 324, 52 ~ 81, -, -, 4, no</column>
-<column name=" + rotate">0, 29, 29, -, -, 0 ~ 1, no</column>
+<column name="- px">208, 300, 52 ~ 75, -, -, 4, no</column>
+<column name=" + rotate">0, 23, 23, -, -, 0 ~ 1, no</column>
 <column name="- row_assign_loop">21, 21, 7, -, -, 3, no</column>
 </table>
 </item>
@@ -57,26 +57,26 @@
 <column name="DSP">-, -, -, -, -</column>
 <column name="Expression">-, -, 0, 191, -</column>
 <column name="FIFO">-, -, 792, 536, -</column>
-<column name="Instance">0, 36, 18350, 5914, -</column>
+<column name="Instance">0, 72, 20868, 8268, -</column>
 <column name="Memory">0, -, 257, 21, 0</column>
 <column name="Multiplexer">-, -, 0, 942, -</column>
 <column name="Register">-, -, 434, -, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
-<specialColumn name="Utilization (%)">0, ~0, 2, 1, 0</specialColumn>
+<specialColumn name="Utilization (%)">0, 1, 2, 2, 0</specialColumn>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="faddfsub_32ns_32ns_32_4_full_dsp_1_U1003">faddfsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
-<column name="faddfsub_32ns_32ns_32_4_full_dsp_1_U1004">faddfsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
-<column name="faddfsub_32ns_32ns_32_4_full_dsp_1_U1005">faddfsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
-<column name="fmul_32ns_32ns_32_3_max_dsp_1_U1006">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fmul_32ns_32ns_32_3_max_dsp_1_U1007">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fmul_32ns_32ns_32_3_max_dsp_1_U1008">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fmul_32ns_32ns_32_3_max_dsp_1_U1009">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273">qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin, 0, 18, 3770, 2531, 0</column>
+<column name="faddfsub_32ns_32ns_32_4_full_dsp_1_U1031">faddfsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
+<column name="faddfsub_32ns_32ns_32_4_full_dsp_1_U1032">faddfsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
+<column name="faddfsub_32ns_32ns_32_4_full_dsp_1_U1033">faddfsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
+<column name="fmul_32ns_32ns_32_3_max_dsp_1_U1034">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fmul_32ns_32ns_32_3_max_dsp_1_U1035">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fmul_32ns_32ns_32_3_max_dsp_1_U1036">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fmul_32ns_32ns_32_3_max_dsp_1_U1037">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273">qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin, 0, 54, 6288, 4885, 0</column>
 <column name="grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_236">qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1, 0, 0, 9, 132, 0</column>
 <column name="grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_295">qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2, 0, 0, 5, 106, 0</column>
 <column name="grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249">qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3, 0, 0, 13373, 1963, 0</column>

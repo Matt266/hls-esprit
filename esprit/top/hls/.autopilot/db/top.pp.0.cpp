@@ -55249,7 +55249,7 @@ template<int N>
 struct my_qr_iteration_qrf_traits {
     static const int ARCH = 1;
     static const int CALC_ROT_II = 1;
-    static const int UPDATE_II = 4;
+    static const int UPDATE_II = 2;
     static const int UNROLL_FACTOR = 1;
 };
 

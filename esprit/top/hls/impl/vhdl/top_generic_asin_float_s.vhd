@@ -307,7 +307,7 @@ begin
         tz_0_0_0_08_i_out => grp_generic_asin_float_Pipeline_1_fu_169_tz_0_0_0_08_i_out,
         tz_0_0_0_08_i_out_ap_vld => grp_generic_asin_float_Pipeline_1_fu_169_tz_0_0_0_08_i_out_ap_vld);
 
-    fpext_32ns_64_2_no_dsp_1_U1116 : component top_fpext_32ns_64_2_no_dsp_1
+    fpext_32ns_64_2_no_dsp_1_U1144 : component top_fpext_32ns_64_2_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -320,7 +320,7 @@ begin
         ce => ap_const_logic_1,
         dout => grp_fu_177_p1);
 
-    sparsemux_11_4_55_1_1_U1117 : component top_sparsemux_11_4_55_1_1
+    sparsemux_11_4_55_1_1_U1145 : component top_sparsemux_11_4_55_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,

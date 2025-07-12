@@ -562,7 +562,7 @@ top_mul_6ns_41ns_47_1_0 #(
     .din0_WIDTH( 6 ),
     .din1_WIDTH( 41 ),
     .dout_WIDTH( 47 ))
-mul_6ns_41ns_47_1_0_U540(
+mul_6ns_41ns_47_1_0_U554(
     .din0(mul_ln44_1_fu_417_p0),
     .din1(mul_ln44_1_fu_417_p1),
     .dout(mul_ln44_1_fu_417_p2)
@@ -574,7 +574,7 @@ top_mul_6ns_44ns_50_1_0 #(
     .din0_WIDTH( 6 ),
     .din1_WIDTH( 44 ),
     .dout_WIDTH( 50 ))
-mul_6ns_44ns_50_1_0_U541(
+mul_6ns_44ns_50_1_0_U555(
     .din0(mul_ln44_2_fu_421_p0),
     .din1(mul_ln44_2_fu_421_p1),
     .dout(mul_ln44_2_fu_421_p2)
@@ -586,7 +586,7 @@ top_mul_9s_45ns_52_1_0 #(
     .din0_WIDTH( 9 ),
     .din1_WIDTH( 45 ),
     .dout_WIDTH( 52 ))
-mul_9s_45ns_52_1_0_U542(
+mul_9s_45ns_52_1_0_U556(
     .din0(b_exp_2_fu_1004_p3),
     .din1(Elog2_fu_425_p1),
     .dout(Elog2_fu_425_p2)
@@ -598,7 +598,7 @@ top_mul_10s_36s_36_1_0 #(
     .din0_WIDTH( 10 ),
     .din1_WIDTH( 36 ),
     .dout_WIDTH( 36 ))
-mul_10s_36s_36_1_0_U543(
+mul_10s_36s_36_1_0_U557(
     .din0(r_exp_reg_2520),
     .din1(36'd47632711549),
     .dout(mul_ln568_fu_430_p2)
@@ -610,7 +610,7 @@ top_mul_23ns_23ns_46_1_0 #(
     .din0_WIDTH( 23 ),
     .din1_WIDTH( 23 ),
     .dout_WIDTH( 46 ))
-mul_23ns_23ns_46_1_0_U544(
+mul_23ns_23ns_46_1_0_U558(
     .din0(mul_ln522_fu_435_p0),
     .din1(mul_ln522_fu_435_p1),
     .dout(mul_ln522_fu_435_p2)
@@ -622,7 +622,7 @@ top_mul_42s_25s_66_1_0 #(
     .din0_WIDTH( 42 ),
     .din1_WIDTH( 25 ),
     .dout_WIDTH( 66 ))
-mul_42s_25s_66_1_0_U545(
+mul_42s_25s_66_1_0_U559(
     .din0(trunc_ln1_reg_2417),
     .din1(e_frac_2_reg_2422),
     .dout(m_frac_l_fu_439_p2)
@@ -634,7 +634,7 @@ top_mul_25ns_6ns_31_1_0 #(
     .din0_WIDTH( 25 ),
     .din1_WIDTH( 6 ),
     .dout_WIDTH( 31 ))
-mul_25ns_6ns_31_1_0_U546(
+mul_25ns_6ns_31_1_0_U560(
     .din0(b_frac1_fu_533_p0),
     .din1(b_frac1_fu_533_p1),
     .dout(b_frac1_fu_533_p2)
@@ -646,7 +646,7 @@ top_mul_39ns_4ns_43_1_0 #(
     .din0_WIDTH( 39 ),
     .din1_WIDTH( 4 ),
     .dout_WIDTH( 43 ))
-mul_39ns_4ns_43_1_0_U547(
+mul_39ns_4ns_43_1_0_U561(
     .din0(mul_ln44_fu_621_p0),
     .din1(mul_ln44_fu_621_p1),
     .dout(mul_ln44_fu_621_p2)
@@ -664,7 +664,7 @@ mul_39ns_4ns_43_1_0_U547(
     .def_WIDTH( 1 ),
     .sel_WIDTH( 2 ),
     .dout_WIDTH( 1 ))
-sparsemux_7_2_1_1_0_U548(
+sparsemux_7_2_1_1_0_U562(
     .din0(1'd0),
     .din1(icmp_ln373_reg_2400),
     .din2(1'd1),
@@ -685,7 +685,7 @@ sparsemux_7_2_1_1_0_U548(
     .def_WIDTH( 1 ),
     .sel_WIDTH( 2 ),
     .dout_WIDTH( 1 ))
-sparsemux_7_2_1_1_0_U549(
+sparsemux_7_2_1_1_0_U563(
     .din0(1'd1),
     .din1(y_is_odd_reg_2412),
     .din2(1'd0),
@@ -700,7 +700,7 @@ top_mul_18ns_18ns_36_1_0 #(
     .din0_WIDTH( 18 ),
     .din1_WIDTH( 18 ),
     .dout_WIDTH( 36 ))
-mul_18ns_18ns_36_1_0_U550(
+mul_18ns_18ns_36_1_0_U564(
     .din0(mul_ln616_fu_1898_p0),
     .din1(mul_ln616_fu_1898_p1),
     .dout(mul_ln616_fu_1898_p2)
@@ -730,7 +730,7 @@ mul_18ns_18ns_36_1_0_U550(
     .def_WIDTH( 32 ),
     .sel_WIDTH( 8 ),
     .dout_WIDTH( 32 ))
-sparsemux_19_8_32_1_0_U551(
+sparsemux_19_8_32_1_0_U565(
     .din0(32'd1065353216),
     .din1(retval_2_fu_2180_p4),
     .din2(32'd2147483647),
@@ -752,7 +752,7 @@ top_mac_muladd_13s_12ns_16s_25_4_0 #(
     .din1_WIDTH( 12 ),
     .din2_WIDTH( 16 ),
     .dout_WIDTH( 25 ))
-mac_muladd_13s_12ns_16s_25_4_0_U552(
+mac_muladd_13s_12ns_16s_25_4_0_U566(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(m_fix_hi_fu_1654_p4),

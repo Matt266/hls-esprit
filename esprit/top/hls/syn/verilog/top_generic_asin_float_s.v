@@ -216,7 +216,7 @@ top_fpext_32ns_64_2_no_dsp_1 #(
     .NUM_STAGE( 2 ),
     .din0_WIDTH( 32 ),
     .dout_WIDTH( 64 ))
-fpext_32ns_64_2_no_dsp_1_U1116(
+fpext_32ns_64_2_no_dsp_1_U1144(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_177_p0),
@@ -240,7 +240,7 @@ fpext_32ns_64_2_no_dsp_1_U1116(
     .def_WIDTH( 55 ),
     .sel_WIDTH( 4 ),
     .dout_WIDTH( 55 ))
-sparsemux_11_4_55_1_1_U1117(
+sparsemux_11_4_55_1_1_U1145(
     .din0(55'd0),
     .din1(sext_ln99_fu_367_p1),
     .din2(t_ph_fu_483_p6),

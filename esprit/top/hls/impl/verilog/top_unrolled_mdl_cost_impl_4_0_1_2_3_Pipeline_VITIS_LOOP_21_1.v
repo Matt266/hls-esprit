@@ -110,7 +110,7 @@ end
     .def_WIDTH( 32 ),
     .sel_WIDTH( 2 ),
     .dout_WIDTH( 32 ))
-sparsemux_9_2_32_1_1_U534(
+sparsemux_9_2_32_1_1_U548(
     .din0(eigvals_0_val),
     .din1(eigvals_1_val),
     .din2(eigvals_2_val),

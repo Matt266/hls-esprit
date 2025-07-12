@@ -140,7 +140,7 @@ top_fdiv_32ns_32ns_32_9_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fdiv_32ns_32ns_32_9_no_dsp_1_U779(
+fdiv_32ns_32ns_32_9_no_dsp_1_U793(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(32'd1065353216),

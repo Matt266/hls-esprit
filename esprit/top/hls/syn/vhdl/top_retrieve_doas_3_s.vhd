@@ -612,7 +612,7 @@ begin
         DoAs_ce0 => grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_DoAs_ce0,
         DoAs_q0 => DoAs_q0);
 
-    fmul_32ns_32ns_32_3_max_dsp_1_U1122 : component top_fmul_32ns_32ns_32_3_max_dsp_1
+    fmul_32ns_32ns_32_3_max_dsp_1_U1150 : component top_fmul_32ns_32ns_32_3_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 3,
@@ -627,7 +627,7 @@ begin
         ce => grp_fu_236_ce,
         dout => grp_fu_236_p2);
 
-    fmul_32ns_32ns_32_3_max_dsp_1_U1123 : component top_fmul_32ns_32ns_32_3_max_dsp_1
+    fmul_32ns_32ns_32_3_max_dsp_1_U1151 : component top_fmul_32ns_32ns_32_3_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 3,
@@ -642,7 +642,7 @@ begin
         ce => grp_fu_242_ce,
         dout => grp_fu_242_p2);
 
-    fdiv_32ns_32ns_32_9_no_dsp_1_U1124 : component top_fdiv_32ns_32ns_32_9_no_dsp_1
+    fdiv_32ns_32ns_32_9_no_dsp_1_U1152 : component top_fdiv_32ns_32ns_32_9_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 9,
@@ -657,7 +657,7 @@ begin
         ce => grp_fu_247_ce,
         dout => grp_fu_247_p2);
 
-    fdiv_32ns_32ns_32_9_no_dsp_1_U1125 : component top_fdiv_32ns_32ns_32_9_no_dsp_1
+    fdiv_32ns_32ns_32_9_no_dsp_1_U1153 : component top_fdiv_32ns_32ns_32_9_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 9,

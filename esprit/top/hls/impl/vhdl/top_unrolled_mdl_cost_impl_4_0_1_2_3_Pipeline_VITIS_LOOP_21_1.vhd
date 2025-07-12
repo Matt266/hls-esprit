@@ -154,7 +154,7 @@ attribute shreg_extract : string;
 
 
 begin
-    sparsemux_9_2_32_1_1_U534 : component top_sparsemux_9_2_32_1_1
+    sparsemux_9_2_32_1_1_U548 : component top_sparsemux_9_2_32_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,

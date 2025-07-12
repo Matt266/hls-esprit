@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'matrixMultiply_1_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2'
 ================================================================
-* Date:           Sat Jul 12 09:11:36 2025
+* Date:           Sat Jul 12 09:41:14 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -159,7 +159,7 @@ The critical path consists of the following:
  <State 2>: 2.721ns
 The critical path consists of the following:
 	fifo read operation ('matrixUinStrm_read', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662) on port 'matrixUinStrm' (C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662) [43]  (2.044 ns)
-	'store' operation 0 bit ('store_ln662', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662) of variable 'empty', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662 on array 'A_re' [58]  (0.677 ns)
+	'store' operation 0 bit ('store_ln662', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662) of variable 'empty', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:662 on array 'A_re_2' [50]  (0.677 ns)
 
 
 ============================================================

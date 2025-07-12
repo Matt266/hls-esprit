@@ -773,7 +773,7 @@ top_faddfsub_32ns_32ns_32_4_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-faddfsub_32ns_32ns_32_4_full_dsp_1_U753(
+faddfsub_32ns_32ns_32_4_full_dsp_1_U767(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_816_p0),
@@ -789,7 +789,7 @@ top_faddfsub_32ns_32ns_32_4_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-faddfsub_32ns_32ns_32_4_full_dsp_1_U754(
+faddfsub_32ns_32ns_32_4_full_dsp_1_U768(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_820_p0),
@@ -805,7 +805,7 @@ top_faddfsub_32ns_32ns_32_4_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-faddfsub_32ns_32ns_32_4_full_dsp_1_U755(
+faddfsub_32ns_32ns_32_4_full_dsp_1_U769(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_824_p0),
@@ -821,7 +821,7 @@ top_fmul_32ns_32ns_32_3_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_3_max_dsp_1_U756(
+fmul_32ns_32ns_32_3_max_dsp_1_U770(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_828_p0),
@@ -836,7 +836,7 @@ top_fmul_32ns_32ns_32_3_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_3_max_dsp_1_U757(
+fmul_32ns_32ns_32_3_max_dsp_1_U771(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_832_p0),
@@ -851,7 +851,7 @@ top_fmul_32ns_32ns_32_3_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_3_max_dsp_1_U758(
+fmul_32ns_32ns_32_3_max_dsp_1_U772(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_836_p0),
@@ -866,7 +866,7 @@ top_fmul_32ns_32ns_32_3_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_3_max_dsp_1_U759(
+fmul_32ns_32ns_32_3_max_dsp_1_U773(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_840_p0),

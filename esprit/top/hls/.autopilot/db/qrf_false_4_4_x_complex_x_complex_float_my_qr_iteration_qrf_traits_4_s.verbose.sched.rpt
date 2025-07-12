@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_false_4_4_x_complex_x_complex_float_my_qr_iteration_qrf_traits_4_s'
 ================================================================
-* Date:           Sat Jul 12 09:11:32 2025
+* Date:           Sat Jul 12 09:41:09 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -29,7 +29,7 @@
     |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
     |   min   |   max   |    min   |    max   | min | max |   Type  |
     +---------+---------+----------+----------+-----+-----+---------+
-    |      328|      663|  3.280 us|  6.630 us|  328|  663|       no|
+    |      328|      583|  3.280 us|  5.830 us|  328|  583|       no|
     +---------+---------+----------+----------+-----+-----+---------+
 
     + Detail: 

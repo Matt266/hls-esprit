@@ -24,18 +24,18 @@
 <unit>clock cycles</unit>
 <Best-caseLatency>328</Best-caseLatency>
 <Average-caseLatency>undef</Average-caseLatency>
-<Worst-caseLatency>663</Worst-caseLatency>
+<Worst-caseLatency>583</Worst-caseLatency>
 <Best-caseRealTimeLatency>3.280 us</Best-caseRealTimeLatency>
 <Average-caseRealTimeLatency>undef</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>6.630 us</Worst-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>5.830 us</Worst-caseRealTimeLatency>
 <DataflowPipelineThroughput>
 <range>
 <min>329</min>
-<max>664</max>
+<max>584</max>
 </range>
 </DataflowPipelineThroughput>
 <Interval-min>329</Interval-min>
-<Interval-max>664</Interval-max>
+<Interval-max>584</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
@@ -47,9 +47,9 @@
 <AreaEstimates>
 <Resources>
 <BRAM_18K>0</BRAM_18K>
-<DSP>188</DSP>
-<FF>35006</FF>
-<LUT>21168</LUT>
+<DSP>224</DSP>
+<FF>37524</FF>
+<LUT>23522</LUT>
 <URAM>0</URAM>
 </Resources>
 <AvailableResources>

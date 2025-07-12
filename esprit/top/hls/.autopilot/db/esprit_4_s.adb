@@ -5313,15 +5313,15 @@
             </item>
             <item>
               <first>DSP</first>
-              <second>92</second>
+              <second>128</second>
             </item>
             <item>
               <first>FF</first>
-              <second>25971</second>
+              <second>28489</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>13577</second>
+              <second>15931</second>
             </item>
             <item>
               <first>URAM</first>
@@ -5340,15 +5340,15 @@
             </item>
             <item>
               <first>DSP</first>
-              <second>188</second>
+              <second>224</second>
             </item>
             <item>
               <first>FF</first>
-              <second>35532</second>
+              <second>38050</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>22298</second>
+              <second>24652</second>
             </item>
             <item>
               <first>URAM</first>

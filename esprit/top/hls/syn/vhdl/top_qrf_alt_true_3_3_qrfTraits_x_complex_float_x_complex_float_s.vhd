@@ -1118,7 +1118,7 @@ begin
         r_i_im_ce0 => grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop_fu_295_r_i_im_ce0,
         r_i_im_q0 => r_i_im_q0);
 
-    faddfsub_32ns_32ns_32_4_full_dsp_1_U753 : component top_faddfsub_32ns_32ns_32_4_full_dsp_1
+    faddfsub_32ns_32ns_32_4_full_dsp_1_U767 : component top_faddfsub_32ns_32ns_32_4_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 4,
@@ -1134,7 +1134,7 @@ begin
         ce => grp_fu_816_ce,
         dout => grp_fu_816_p2);
 
-    faddfsub_32ns_32ns_32_4_full_dsp_1_U754 : component top_faddfsub_32ns_32ns_32_4_full_dsp_1
+    faddfsub_32ns_32ns_32_4_full_dsp_1_U768 : component top_faddfsub_32ns_32ns_32_4_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 4,
@@ -1150,7 +1150,7 @@ begin
         ce => grp_fu_820_ce,
         dout => grp_fu_820_p2);
 
-    faddfsub_32ns_32ns_32_4_full_dsp_1_U755 : component top_faddfsub_32ns_32ns_32_4_full_dsp_1
+    faddfsub_32ns_32ns_32_4_full_dsp_1_U769 : component top_faddfsub_32ns_32ns_32_4_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 4,
@@ -1166,7 +1166,7 @@ begin
         ce => grp_fu_824_ce,
         dout => grp_fu_824_p2);
 
-    fmul_32ns_32ns_32_3_max_dsp_1_U756 : component top_fmul_32ns_32ns_32_3_max_dsp_1
+    fmul_32ns_32ns_32_3_max_dsp_1_U770 : component top_fmul_32ns_32ns_32_3_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 3,
@@ -1181,7 +1181,7 @@ begin
         ce => grp_fu_828_ce,
         dout => grp_fu_828_p2);
 
-    fmul_32ns_32ns_32_3_max_dsp_1_U757 : component top_fmul_32ns_32ns_32_3_max_dsp_1
+    fmul_32ns_32ns_32_3_max_dsp_1_U771 : component top_fmul_32ns_32ns_32_3_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 3,
@@ -1196,7 +1196,7 @@ begin
         ce => grp_fu_832_ce,
         dout => grp_fu_832_p2);
 
-    fmul_32ns_32ns_32_3_max_dsp_1_U758 : component top_fmul_32ns_32ns_32_3_max_dsp_1
+    fmul_32ns_32ns_32_3_max_dsp_1_U772 : component top_fmul_32ns_32ns_32_3_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 3,
@@ -1211,7 +1211,7 @@ begin
         ce => grp_fu_836_ce,
         dout => grp_fu_836_p2);
 
-    fmul_32ns_32ns_32_3_max_dsp_1_U759 : component top_fmul_32ns_32ns_32_3_max_dsp_1
+    fmul_32ns_32ns_32_3_max_dsp_1_U773 : component top_fmul_32ns_32ns_32_3_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 3,

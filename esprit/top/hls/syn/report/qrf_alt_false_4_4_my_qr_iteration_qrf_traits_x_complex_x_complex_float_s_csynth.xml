@@ -24,12 +24,12 @@
 <unit>clock cycles</unit>
 <Best-caseLatency>327</Best-caseLatency>
 <Average-caseLatency>undef</Average-caseLatency>
-<Worst-caseLatency>662</Worst-caseLatency>
+<Worst-caseLatency>582</Worst-caseLatency>
 <Best-caseRealTimeLatency>3.270 us</Best-caseRealTimeLatency>
 <Average-caseRealTimeLatency>undef</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>6.620 us</Worst-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>5.820 us</Worst-caseRealTimeLatency>
 <Interval-min>327</Interval-min>
-<Interval-max>662</Interval-max>
+<Interval-max>582</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
 <row_copy>
@@ -47,19 +47,19 @@
 <Latency>
 <range>
 <min>260</min>
-<max>595</max>
+<max>515</max>
 </range>
 </Latency>
 <AbsoluteTimeLatency>
 <range>
 <min>2600</min>
-<max>5950</max>
+<max>5150</max>
 </range>
 </AbsoluteTimeLatency>
 <IterationLatency>
 <range>
 <min>52</min>
-<max>119</max>
+<max>103</max>
 </range>
 </IterationLatency>
 <InstanceList>
@@ -75,16 +75,16 @@
 <Latency>
 <range>
 <min>0</min>
-<max>66</max>
+<max>50</max>
 </range>
 </Latency>
 <AbsoluteTimeLatency>
 <range>
 <min>0</min>
-<max>660</max>
+<max>500</max>
 </range>
 </AbsoluteTimeLatency>
-<IterationLatency>33</IterationLatency>
+<IterationLatency>25</IterationLatency>
 <InstanceList>
 </InstanceList>
 </rotate>
@@ -135,9 +135,9 @@
 <AreaEstimates>
 <Resources>
 <BRAM_18K>0</BRAM_18K>
-<DSP>36</DSP>
-<FF>19840</FF>
-<LUT>7600</LUT>
+<DSP>72</DSP>
+<FF>22358</FF>
+<LUT>9954</LUT>
 <URAM>0</URAM>
 </Resources>
 <AvailableResources>

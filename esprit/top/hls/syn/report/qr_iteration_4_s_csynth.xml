@@ -40,7 +40,7 @@
 <IterationLatency>
 <range>
 <min>350</min>
-<max>685</max>
+<max>605</max>
 </range>
 </IterationLatency>
 <InstanceList>
@@ -65,9 +65,9 @@
 <AreaEstimates>
 <Resources>
 <BRAM_18K>0</BRAM_18K>
-<DSP>188</DSP>
-<FF>35532</FF>
-<LUT>22298</LUT>
+<DSP>224</DSP>
+<FF>38050</FF>
+<LUT>24652</LUT>
 <URAM>0</URAM>
 </Resources>
 <AvailableResources>

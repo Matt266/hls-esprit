@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s'
 ================================================================
-* Date:           Sat Jul 12 09:12:53 2025
+* Date:           Sat Jul 12 09:42:40 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -29,7 +29,7 @@
     |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
     |   min   |   max   |    min   |    max   | min | max |   Type  |
     +---------+---------+----------+----------+-----+-----+---------+
-    |      327|      662|  3.270 us|  6.620 us|  327|  662|       no|
+    |      327|      582|  3.270 us|  5.820 us|  327|  582|       no|
     +---------+---------+----------+----------+-----+-----+---------+
 
     + Detail: 
@@ -40,7 +40,7 @@
         +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
         |grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_232  |qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1  |        6|        6|  60.000 ns|  60.000 ns|    5|    5|  loop auto-rewind stp(delay=0 clock cycles(s))|
         |grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245  |qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3  |       47|       48|   0.470 us|   0.480 us|    2|    3|  loop auto-rewind stp(delay=0 clock cycles(s))|
-        |grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268    |qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin    |       31|       31|   0.310 us|   0.310 us|   20|   20|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        |grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268    |qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin    |       23|       23|   0.230 us|   0.230 us|   10|   10|  loop auto-rewind stp(delay=0 clock cycles(s))|
         |grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_290  |qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2  |        6|        6|  60.000 ns|  60.000 ns|    5|    5|  loop auto-rewind stp(delay=0 clock cycles(s))|
         +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
 
@@ -50,8 +50,8 @@
         |     Loop Name     |   min   |   max   |  Latency |  achieved |   target  | Count | Pipelined|
         +-------------------+---------+---------+----------+-----------+-----------+-------+----------+
         |- row_copy         |       32|       32|         8|          -|          -|      4|        no|
-        |- px               |      260|      595|  52 ~ 119|          -|          -|      5|        no|
-        | + rotate          |        0|       66|        33|          -|          -|  0 ~ 2|        no|
+        |- px               |      260|      515|  52 ~ 103|          -|          -|      5|        no|
+        | + rotate          |        0|       50|        25|          -|          -|  0 ~ 2|        no|
         |- row_assign_loop  |       32|       32|         8|          -|          -|      4|        no|
         +-------------------+---------+---------+----------+-----------+-----------+-------+----------+
 
@@ -67,16 +67,16 @@
 |DSP              |        -|     -|       -|       -|    -|
 |Expression       |        -|     -|       0|     197|    -|
 |FIFO             |        -|     -|     792|     536|    -|
-|Instance         |        0|    36|   18354|    5883|    -|
+|Instance         |        0|    72|   20872|    8237|    -|
 |Memory           |        0|     -|     258|      33|    0|
 |Multiplexer      |        -|     -|       0|     951|    -|
 |Register         |        -|     -|     436|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|    36|   19840|    7600|    0|
+|Total            |        0|    72|   22358|    9954|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
-|Utilization (%)  |        0|    ~0|       2|       1|    0|
+|Utilization (%)  |        0|     1|       2|       2|    0|
 +-----------------+---------+------+--------+--------+-----+
 
 + Detail: 
@@ -84,19 +84,19 @@
     +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+----+-------+------+-----+
     |                                           Instance                                          |                                      Module                                      | BRAM_18K| DSP|   FF  |  LUT | URAM|
     +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+----+-------+------+-----+
-    |faddfsub_32ns_32ns_32_4_full_dsp_1_U369                                                      |faddfsub_32ns_32ns_32_4_full_dsp_1                                                |        0|   2|    227|   214|    0|
-    |faddfsub_32ns_32ns_32_4_full_dsp_1_U370                                                      |faddfsub_32ns_32ns_32_4_full_dsp_1                                                |        0|   2|    227|   214|    0|
-    |faddfsub_32ns_32ns_32_4_full_dsp_1_U371                                                      |faddfsub_32ns_32ns_32_4_full_dsp_1                                                |        0|   2|    227|   214|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U372                                                           |fmul_32ns_32ns_32_3_max_dsp_1                                                     |        0|   3|    128|   135|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U373                                                           |fmul_32ns_32ns_32_3_max_dsp_1                                                     |        0|   3|    128|   135|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U374                                                           |fmul_32ns_32ns_32_3_max_dsp_1                                                     |        0|   3|    128|   135|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U375                                                           |fmul_32ns_32ns_32_3_max_dsp_1                                                     |        0|   3|    128|   135|    0|
-    |grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268    |qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin    |        0|  18|   3771|  2535|    0|
+    |faddfsub_32ns_32ns_32_4_full_dsp_1_U383                                                      |faddfsub_32ns_32ns_32_4_full_dsp_1                                                |        0|   2|    227|   214|    0|
+    |faddfsub_32ns_32ns_32_4_full_dsp_1_U384                                                      |faddfsub_32ns_32ns_32_4_full_dsp_1                                                |        0|   2|    227|   214|    0|
+    |faddfsub_32ns_32ns_32_4_full_dsp_1_U385                                                      |faddfsub_32ns_32ns_32_4_full_dsp_1                                                |        0|   2|    227|   214|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U386                                                           |fmul_32ns_32ns_32_3_max_dsp_1                                                     |        0|   3|    128|   135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U387                                                           |fmul_32ns_32ns_32_3_max_dsp_1                                                     |        0|   3|    128|   135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U388                                                           |fmul_32ns_32ns_32_3_max_dsp_1                                                     |        0|   3|    128|   135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U389                                                           |fmul_32ns_32ns_32_3_max_dsp_1                                                     |        0|   3|    128|   135|    0|
+    |grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268    |qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin    |        0|  54|   6289|  4889|    0|
     |grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_232  |qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1  |        0|   0|     10|   137|    0|
     |grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_290  |qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2  |        0|   0|      6|    96|    0|
     |grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245  |qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3  |        0|   0|  13374|  1933|    0|
     +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+----+-------+------+-----+
-    |Total                                                                                        |                                                                                  |        0|  36|  18354|  5883|    0|
+    |Total                                                                                        |                                                                                  |        0|  72|  20872|  8237|    0|
     +---------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------+----+-------+------+-----+
 
     * DSP: 
@@ -2578,7 +2578,7 @@ br_ln849                        (br               ) [ 000000000000]
 </pin_list>
 <bind>
 <opcode="fadd(9) fsub(11) " fcode="fadd"/>
-<opset="s1_2/18 s1/18 tmp5_re_11/6 tmp5_im_13/7 tmp5_re_13/8 tmp5_re_9/9 "/>
+<opset="s1_2/18 s1/18 tmp5_re_11/6 tmp5_re_13/7 "/>
 </bind>
 </comp>
 
@@ -2590,7 +2590,7 @@ br_ln849                        (br               ) [ 000000000000]
 </pin_list>
 <bind>
 <opcode="fadd(9) fsub(11) " fcode="fadd"/>
-<opset="s2_2/18 s2/18 tmp5_im_11/6 tmp5_im_14/7 tmp5_re_14/8 tmp5_im_9/9 "/>
+<opset="s2_2/18 s2/18 tmp5_im_11/6 tmp5_re_14/7 "/>
 </bind>
 </comp>
 
@@ -2602,7 +2602,7 @@ br_ln849                        (br               ) [ 000000000000]
 </pin_list>
 <bind>
 <opcode="fadd(9) fsub(11) " fcode="fadd"/>
-<opset="s3/22 s3_2/22 tmp5_re_12/6 tmp5_re/7 tmp5_re_8/8 tmp5_re_10/9 "/>
+<opset="s3/22 s3_2/22 tmp5_re_12/6 tmp5_re_8/7 "/>
 </bind>
 </comp>
 
@@ -2614,7 +2614,7 @@ br_ln849                        (br               ) [ 000000000000]
 </pin_list>
 <bind>
 <opcode="fmul(13) " fcode="fmul"/>
-<opset="x1_sqd/15 x1_sqd_4/15 tmp1/3 tmp3_9/4 tmp1_9/5 tmp1_13/6 "/>
+<opset="x1_sqd/15 x1_sqd_4/15 tmp1/3 tmp1_9/4 "/>
 </bind>
 </comp>
 
@@ -2626,7 +2626,7 @@ br_ln849                        (br               ) [ 000000000000]
 </pin_list>
 <bind>
 <opcode="fmul(13) " fcode="fmul"/>
-<opset="x2_sqd_2/15 x3_sqd/15 tmp2/3 tmp4_9/4 tmp2_9/5 tmp2_13/6 "/>
+<opset="x2_sqd_2/15 x3_sqd/15 tmp2/3 tmp2_9/4 "/>
 </bind>
 </comp>
 
@@ -2638,7 +2638,7 @@ br_ln849                        (br               ) [ 000000000000]
 </pin_list>
 <bind>
 <opcode="fmul(13) " fcode="fmul"/>
-<opset="x3_sqd_2/15 tmp3/3 tmp3_10/4 tmp1_10/5 tmp3_13/6 "/>
+<opset="x3_sqd_2/15 tmp3/3 tmp1_10/4 "/>
 </bind>
 </comp>
 
@@ -2650,7 +2650,7 @@ br_ln849                        (br               ) [ 000000000000]
 </pin_list>
 <bind>
 <opcode="fmul(13) " fcode="fmul"/>
-<opset="mul37_i_i/34 mul37_i72_i/34 tmp4/3 tmp4_10/4 tmp2_10/5 tmp4_13/6 "/>
+<opset="mul37_i_i/34 mul37_i72_i/34 tmp4/3 tmp2_10/4 "/>
 </bind>
 </comp>
 
@@ -3226,7 +3226,7 @@ br_ln849                        (br               ) [ 000000000000]
 |----------|---------------------------------------------------------------------------------------------|---------|---------|---------|---------|
 |          | grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_232 |    0    |  1.281  |    67   |    60   |
 |   call   | grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245 |    18   |  17.388 |   2747  |   2385  |
-|          |  grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268  |    36   |  18.907 |   4600  |   3042  |
+|          |  grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268  |    72   |  25.242 |   7114  |   5347  |
 |          | grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_290 |    0    |  1.708  |    19   |    70   |
 |----------|---------------------------------------------------------------------------------------------|---------|---------|---------|---------|
 |          |                                          grp_fu_828                                         |    2    |    0    |   227   |   214   |
@@ -3289,7 +3289,7 @@ br_ln849                        (br               ) [ 000000000000]
 |          |                                     trunc_ln813_2_fu_493                                    |    0    |    0    |    0    |    0    |
 |          |                                     trunc_ln814_2_fu_517                                    |    0    |    0    |    0    |    0    |
 |----------|---------------------------------------------------------------------------------------------|---------|---------|---------|---------|
-|   Total  |                                                                                             |    72   |  39.284 |   8626  |   6928  |
+|   Total  |                                                                                             |   108   |  45.619 |  11140  |   9233  |
 |----------|---------------------------------------------------------------------------------------------|---------|---------|---------|---------|
 
 Memories:
@@ -3382,10 +3382,10 @@ Memories:
 +-----------+--------+--------+--------+--------+--------+--------+
 |           |  BRAM  |   DSP  |  Delay |   FF   |   LUT  |  URAM  |
 +-----------+--------+--------+--------+--------+--------+--------+
-|  Function |    -   |   72   |   39   |  8626  |  6928  |    -   |
+|  Function |    -   |   108  |   45   |  11140 |  9233  |    -   |
 |   Memory  |    0   |    -   |    -   |   256  |   32   |    0   |
 |Multiplexer|    -   |    -   |    8   |    0   |   171  |    -   |
 |  Register |    -   |    -   |    -   |   848  |    -   |    -   |
 +-----------+--------+--------+--------+--------+--------+--------+
-|   Total   |    0   |   72   |   47   |  9730  |  7131  |    0   |
+|   Total   |    0   |   108  |   53   |  12244 |  9436  |    0   |
 +-----------+--------+--------+--------+--------+--------+--------+

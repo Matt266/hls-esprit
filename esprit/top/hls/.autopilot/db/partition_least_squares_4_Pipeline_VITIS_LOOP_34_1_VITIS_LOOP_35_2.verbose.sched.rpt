@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'partition_least_squares_4_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2'
 ================================================================
-* Date:           Sat Jul 12 09:11:48 2025
+* Date:           Sat Jul 12 09:41:27 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -139,7 +139,7 @@ Target clock period: 10.000ns, clock uncertainty: 2.700ns.
 The critical path consists of the following:
 	'store' operation 0 bit ('store_ln0') of constant 0 on local variable 'indvar_flatten' [8]  (0.427 ns)
 	'load' operation 5 bit ('indvar_flatten_load', ./esprit_utils.hpp:34->./esprit.hpp:54) on local variable 'indvar_flatten' [13]  (0.000 ns)
-	'add' operation 5 bit ('add_ln34_1', ./esprit_utils.hpp:34->./esprit.hpp:54) [15]  (0.789 ns)
+	'icmp' operation 1 bit ('icmp_ln34', ./esprit_utils.hpp:34->./esprit.hpp:54) [14]  (0.789 ns)
 	'store' operation 0 bit ('store_ln34', ./esprit_utils.hpp:34->./esprit.hpp:54) of variable 'add_ln34_1', ./esprit_utils.hpp:34->./esprit.hpp:54 on local variable 'indvar_flatten' [42]  (0.427 ns)
 
  <State 2>: 2.721ns

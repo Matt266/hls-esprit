@@ -1171,7 +1171,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>pf</originalName>
-              <rtlName>fpext_32ns_64_2_no_dsp_1_U1116</rtlName>
+              <rtlName>fpext_32ns_64_2_no_dsp_1_U1144</rtlName>
               <control>auto</control>
               <opType>fpext</opType>
               <implIndex>auto</implIndex>
@@ -3281,7 +3281,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>sparsemux_11_4_55_1_1_U1117</rtlName>
+              <rtlName>sparsemux_11_4_55_1_1_U1145</rtlName>
               <control>auto</control>
               <opType>sparsemux</opType>
               <implIndex>auto</implIndex>
@@ -11623,7 +11623,7 @@
         <count>3</count>
         <item_version>0</item_version>
         <item class_id="38" tracking_level="0" version="0">
-          <first>fpext_32ns_64_2_no_dsp_1_U1116 (fpext_32ns_64_2_no_dsp_1)</first>
+          <first>fpext_32ns_64_2_no_dsp_1_U1144 (fpext_32ns_64_2_no_dsp_1)</first>
           <second class_id="39" tracking_level="0" version="0">
             <count>0</count>
             <item_version>0</item_version>
@@ -11649,7 +11649,7 @@
           </second>
         </item>
         <item>
-          <first>sparsemux_11_4_55_1_1_U1117 (sparsemux_11_4_55_1_1)</first>
+          <first>sparsemux_11_4_55_1_1_U1145 (sparsemux_11_4_55_1_1)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -13378,7 +13378,7 @@
         <count>3</count>
         <item_version>0</item_version>
         <item>
-          <first>fpext_32ns_64_2_no_dsp_1_U1116</first>
+          <first>fpext_32ns_64_2_no_dsp_1_U1144</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -13392,7 +13392,7 @@
           </second>
         </item>
         <item>
-          <first>sparsemux_11_4_55_1_1_U1117</first>
+          <first>sparsemux_11_4_55_1_1_U1145</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -13403,7 +13403,7 @@
         <count>3</count>
         <item_version>0</item_version>
         <item class_id="42" tracking_level="0" version="0">
-          <first>fpext_32ns_64_2_no_dsp_1_U1116 (fpext_32ns_64_2_no_dsp_1)</first>
+          <first>fpext_32ns_64_2_no_dsp_1_U1144 (fpext_32ns_64_2_no_dsp_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -13419,7 +13419,7 @@
           </second>
         </item>
         <item>
-          <first>sparsemux_11_4_55_1_1_U1117 (sparsemux_11_4_55_1_1)</first>
+          <first>sparsemux_11_4_55_1_1_U1145 (sparsemux_11_4_55_1_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>

@@ -3174,15 +3174,15 @@
             </item>
             <item>
               <first>DSP</first>
-              <second>188</second>
+              <second>224</second>
             </item>
             <item>
               <first>FF</first>
-              <second>35006</second>
+              <second>37524</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>21168</second>
+              <second>23522</second>
             </item>
             <item>
               <first>URAM</first>

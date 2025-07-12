@@ -2881,7 +2881,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>sparsemux_7_2_1_1_0_U548</rtlName>
+              <rtlName>sparsemux_7_2_1_1_0_U562</rtlName>
               <control>auto</control>
               <opType>sparsemux</opType>
               <implIndex>auto</implIndex>
@@ -4373,7 +4373,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>y_is_odd</originalName>
-              <rtlName>sparsemux_7_2_1_1_0_U549</rtlName>
+              <rtlName>sparsemux_7_2_1_1_0_U563</rtlName>
               <control>auto</control>
               <opType>sparsemux</opType>
               <implIndex>auto</implIndex>
@@ -6339,7 +6339,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>Elog2</originalName>
-              <rtlName>mul_9s_45ns_52_1_0_U542</rtlName>
+              <rtlName>mul_9s_45ns_52_1_0_U556</rtlName>
               <control>auto</control>
               <opType>mul</opType>
               <implIndex>auto</implIndex>
@@ -6792,7 +6792,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>b_frac1</originalName>
-              <rtlName>mul_25ns_6ns_31_1_0_U546</rtlName>
+              <rtlName>mul_25ns_6ns_31_1_0_U560</rtlName>
               <control>auto</control>
               <opType>mul</opType>
               <implIndex>auto</implIndex>
@@ -7973,7 +7973,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>mul_39ns_4ns_43_1_0_U547</rtlName>
+              <rtlName>mul_39ns_4ns_43_1_0_U561</rtlName>
               <control>auto</control>
               <opType>mul</opType>
               <implIndex>auto</implIndex>
@@ -9251,7 +9251,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>mul_6ns_41ns_47_1_0_U540</rtlName>
+              <rtlName>mul_6ns_41ns_47_1_0_U554</rtlName>
               <control>auto</control>
               <opType>mul</opType>
               <implIndex>auto</implIndex>
@@ -10594,7 +10594,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>mul_6ns_44ns_50_1_0_U541</rtlName>
+              <rtlName>mul_6ns_44ns_50_1_0_U555</rtlName>
               <control>auto</control>
               <opType>mul</opType>
               <implIndex>auto</implIndex>
@@ -11568,7 +11568,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>mul_23ns_23ns_46_1_0_U544</rtlName>
+              <rtlName>mul_23ns_23ns_46_1_0_U558</rtlName>
               <control>auto</control>
               <opType>mul</opType>
               <implIndex>auto</implIndex>
@@ -12654,7 +12654,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>m_frac_l</originalName>
-              <rtlName>mul_42s_25s_66_1_0_U545</rtlName>
+              <rtlName>mul_42s_25s_66_1_0_U559</rtlName>
               <control>auto</control>
               <opType>mul</opType>
               <implIndex>auto</implIndex>
@@ -14570,7 +14570,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>mac_muladd_13s_12ns_16s_25_4_0_U552</rtlName>
+              <rtlName>mac_muladd_13s_12ns_16s_25_4_0_U566</rtlName>
               <control>auto</control>
               <opType>mul</opType>
               <implIndex>dsp_slice</implIndex>
@@ -14741,7 +14741,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>mac_muladd_13s_12ns_16s_25_4_0_U552</rtlName>
+              <rtlName>mac_muladd_13s_12ns_16s_25_4_0_U566</rtlName>
               <control>auto</control>
               <opType>add</opType>
               <implIndex>dsp_slice</implIndex>
@@ -15257,7 +15257,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>mul_10s_36s_36_1_0_U543</rtlName>
+              <rtlName>mul_10s_36s_36_1_0_U557</rtlName>
               <control>auto</control>
               <opType>mul</opType>
               <implIndex>auto</implIndex>
@@ -16456,7 +16456,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>mul_18ns_18ns_36_1_0_U550</rtlName>
+              <rtlName>mul_18ns_18ns_36_1_0_U564</rtlName>
               <control>auto</control>
               <opType>mul</opType>
               <implIndex>auto</implIndex>
@@ -18916,7 +18916,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>sparsemux_19_8_32_1_0_U551</rtlName>
+              <rtlName>sparsemux_19_8_32_1_0_U565</rtlName>
               <control>auto</control>
               <opType>sparsemux</opType>
               <implIndex>auto</implIndex>
@@ -28554,7 +28554,7 @@
         <count>12</count>
         <item_version>0</item_version>
         <item class_id="36" tracking_level="0" version="0">
-          <first>mul_10s_36s_36_1_0_U543 (mul_10s_36s_36_1_0)</first>
+          <first>mul_10s_36s_36_1_0_U557 (mul_10s_36s_36_1_0)</first>
           <second class_id="37" tracking_level="0" version="0">
             <count>3</count>
             <item_version>0</item_version>
@@ -28573,7 +28573,7 @@
           </second>
         </item>
         <item>
-          <first>mul_18ns_18ns_36_1_0_U550 (mul_18ns_18ns_36_1_0)</first>
+          <first>mul_18ns_18ns_36_1_0_U564 (mul_18ns_18ns_36_1_0)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -28592,7 +28592,7 @@
           </second>
         </item>
         <item>
-          <first>mul_23ns_23ns_46_1_0_U544 (mul_23ns_23ns_46_1_0)</first>
+          <first>mul_23ns_23ns_46_1_0_U558 (mul_23ns_23ns_46_1_0)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -28611,7 +28611,7 @@
           </second>
         </item>
         <item>
-          <first>mul_25ns_6ns_31_1_0_U546 (mul_25ns_6ns_31_1_0)</first>
+          <first>mul_25ns_6ns_31_1_0_U560 (mul_25ns_6ns_31_1_0)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -28630,7 +28630,7 @@
           </second>
         </item>
         <item>
-          <first>mul_39ns_4ns_43_1_0_U547 (mul_39ns_4ns_43_1_0)</first>
+          <first>mul_39ns_4ns_43_1_0_U561 (mul_39ns_4ns_43_1_0)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -28649,7 +28649,7 @@
           </second>
         </item>
         <item>
-          <first>mul_42s_25s_66_1_0_U545 (mul_42s_25s_66_1_0)</first>
+          <first>mul_42s_25s_66_1_0_U559 (mul_42s_25s_66_1_0)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -28668,7 +28668,7 @@
           </second>
         </item>
         <item>
-          <first>mul_6ns_41ns_47_1_0_U540 (mul_6ns_41ns_47_1_0)</first>
+          <first>mul_6ns_41ns_47_1_0_U554 (mul_6ns_41ns_47_1_0)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -28687,7 +28687,7 @@
           </second>
         </item>
         <item>
-          <first>mul_6ns_44ns_50_1_0_U541 (mul_6ns_44ns_50_1_0)</first>
+          <first>mul_6ns_44ns_50_1_0_U555 (mul_6ns_44ns_50_1_0)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -28706,7 +28706,7 @@
           </second>
         </item>
         <item>
-          <first>mul_9s_45ns_52_1_0_U542 (mul_9s_45ns_52_1_0)</first>
+          <first>mul_9s_45ns_52_1_0_U556 (mul_9s_45ns_52_1_0)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -28725,7 +28725,7 @@
           </second>
         </item>
         <item>
-          <first>sparsemux_19_8_32_1_0_U551 (sparsemux_19_8_32_1_0)</first>
+          <first>sparsemux_19_8_32_1_0_U565 (sparsemux_19_8_32_1_0)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -28740,7 +28740,7 @@
           </second>
         </item>
         <item>
-          <first>sparsemux_7_2_1_1_0_U548 (sparsemux_7_2_1_1_0)</first>
+          <first>sparsemux_7_2_1_1_0_U562 (sparsemux_7_2_1_1_0)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -28755,7 +28755,7 @@
           </second>
         </item>
         <item>
-          <first>sparsemux_7_2_1_1_0_U549 (sparsemux_7_2_1_1_0)</first>
+          <first>sparsemux_7_2_1_1_0_U563 (sparsemux_7_2_1_1_0)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -33291,7 +33291,7 @@
         <count>13</count>
         <item_version>0</item_version>
         <item>
-          <first>mac_muladd_13s_12ns_16s_25_4_0_U552</first>
+          <first>mac_muladd_13s_12ns_16s_25_4_0_U566</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -33302,84 +33302,84 @@
           </second>
         </item>
         <item>
-          <first>mul_10s_36s_36_1_0_U543</first>
+          <first>mul_10s_36s_36_1_0_U557</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>mul_18ns_18ns_36_1_0_U550</first>
+          <first>mul_18ns_18ns_36_1_0_U564</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>mul_23ns_23ns_46_1_0_U544</first>
+          <first>mul_23ns_23ns_46_1_0_U558</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>mul_25ns_6ns_31_1_0_U546</first>
+          <first>mul_25ns_6ns_31_1_0_U560</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>mul_39ns_4ns_43_1_0_U547</first>
+          <first>mul_39ns_4ns_43_1_0_U561</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>mul_42s_25s_66_1_0_U545</first>
+          <first>mul_42s_25s_66_1_0_U559</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>mul_6ns_41ns_47_1_0_U540</first>
+          <first>mul_6ns_41ns_47_1_0_U554</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>mul_6ns_44ns_50_1_0_U541</first>
+          <first>mul_6ns_44ns_50_1_0_U555</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>mul_9s_45ns_52_1_0_U542</first>
+          <first>mul_9s_45ns_52_1_0_U556</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>sparsemux_19_8_32_1_0_U551</first>
+          <first>sparsemux_19_8_32_1_0_U565</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>sparsemux_7_2_1_1_0_U548</first>
+          <first>sparsemux_7_2_1_1_0_U562</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>sparsemux_7_2_1_1_0_U549</first>
+          <first>sparsemux_7_2_1_1_0_U563</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -33390,7 +33390,7 @@
         <count>12</count>
         <item_version>0</item_version>
         <item class_id="40" tracking_level="0" version="0">
-          <first>mul_10s_36s_36_1_0_U543 (mul_10s_36s_36_1_0)</first>
+          <first>mul_10s_36s_36_1_0_U557 (mul_10s_36s_36_1_0)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -33398,7 +33398,7 @@
           </second>
         </item>
         <item>
-          <first>mul_18ns_18ns_36_1_0_U550 (mul_18ns_18ns_36_1_0)</first>
+          <first>mul_18ns_18ns_36_1_0_U564 (mul_18ns_18ns_36_1_0)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -33406,7 +33406,7 @@
           </second>
         </item>
         <item>
-          <first>mul_23ns_23ns_46_1_0_U544 (mul_23ns_23ns_46_1_0)</first>
+          <first>mul_23ns_23ns_46_1_0_U558 (mul_23ns_23ns_46_1_0)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -33414,7 +33414,7 @@
           </second>
         </item>
         <item>
-          <first>mul_25ns_6ns_31_1_0_U546 (mul_25ns_6ns_31_1_0)</first>
+          <first>mul_25ns_6ns_31_1_0_U560 (mul_25ns_6ns_31_1_0)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -33422,7 +33422,7 @@
           </second>
         </item>
         <item>
-          <first>mul_39ns_4ns_43_1_0_U547 (mul_39ns_4ns_43_1_0)</first>
+          <first>mul_39ns_4ns_43_1_0_U561 (mul_39ns_4ns_43_1_0)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -33430,7 +33430,7 @@
           </second>
         </item>
         <item>
-          <first>mul_42s_25s_66_1_0_U545 (mul_42s_25s_66_1_0)</first>
+          <first>mul_42s_25s_66_1_0_U559 (mul_42s_25s_66_1_0)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -33438,7 +33438,7 @@
           </second>
         </item>
         <item>
-          <first>mul_6ns_41ns_47_1_0_U540 (mul_6ns_41ns_47_1_0)</first>
+          <first>mul_6ns_41ns_47_1_0_U554 (mul_6ns_41ns_47_1_0)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -33446,7 +33446,7 @@
           </second>
         </item>
         <item>
-          <first>mul_6ns_44ns_50_1_0_U541 (mul_6ns_44ns_50_1_0)</first>
+          <first>mul_6ns_44ns_50_1_0_U555 (mul_6ns_44ns_50_1_0)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -33454,7 +33454,7 @@
           </second>
         </item>
         <item>
-          <first>mul_9s_45ns_52_1_0_U542 (mul_9s_45ns_52_1_0)</first>
+          <first>mul_9s_45ns_52_1_0_U556 (mul_9s_45ns_52_1_0)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -33462,7 +33462,7 @@
           </second>
         </item>
         <item>
-          <first>sparsemux_19_8_32_1_0_U551 (sparsemux_19_8_32_1_0)</first>
+          <first>sparsemux_19_8_32_1_0_U565 (sparsemux_19_8_32_1_0)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -33470,7 +33470,7 @@
           </second>
         </item>
         <item>
-          <first>sparsemux_7_2_1_1_0_U548 (sparsemux_7_2_1_1_0)</first>
+          <first>sparsemux_7_2_1_1_0_U562 (sparsemux_7_2_1_1_0)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -33478,7 +33478,7 @@
           </second>
         </item>
         <item>
-          <first>sparsemux_7_2_1_1_0_U549 (sparsemux_7_2_1_1_0)</first>
+          <first>sparsemux_7_2_1_1_0_U563 (sparsemux_7_2_1_1_0)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>

@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'esprit_4_s'" level="0">
-<item name = "Date">Sat Jul 12 09:14:09 2025
+<item name = "Date">Sat Jul 12 09:44:01 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -60,12 +60,12 @@
 <column name="DSP">-, -, -, -, -</column>
 <column name="Expression">-, -, 0, 30, -</column>
 <column name="FIFO">-, -, 1683, 1129, -</column>
-<column name="Instance">37, 613, 117923, 98727, 0</column>
+<column name="Instance">37, 685, 122959, 103435, 0</column>
 <column name="Memory">-, -, -, -, -</column>
 <column name="Multiplexer">-, -, 0, 36, -</column>
 <column name="Register">-, -, 4, -, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
-<specialColumn name="Utilization (%)">1, 14, 14, 23, 0</specialColumn>
+<specialColumn name="Utilization (%)">1, 16, 14, 24, 0</specialColumn>
 </table>
 </item>
 <item name = "Detail">
@@ -79,8 +79,8 @@
 <column name="mdl_4_U0">mdl_4_s, 21, 161, 13491, 21143, 0</column>
 <column name="output_number_sources_U0">output_number_sources, 0, 0, 4, 20, 0</column>
 <column name="partition_least_squares_4_U0">partition_least_squares_4_s, 0, 0, 308, 957, 0</column>
-<column name="qr_iteration_3_U0">qr_iteration_3_s, 0, 92, 25971, 13577, 0</column>
-<column name="qr_iteration_4_U0">qr_iteration_4_s, 0, 188, 35532, 22298, 0</column>
+<column name="qr_iteration_3_U0">qr_iteration_3_s, 0, 128, 28489, 15931, 0</column>
+<column name="qr_iteration_4_U0">qr_iteration_4_s, 0, 224, 38050, 24652, 0</column>
 <column name="retrieve_doas_3_U0">retrieve_doas_3_s, 16, 10, 3635, 16175, 0</column>
 <column name="welford_covariance_4_U0">welford_covariance_4_s, 0, 28, 6318, 5085, 0</column>
 </table>

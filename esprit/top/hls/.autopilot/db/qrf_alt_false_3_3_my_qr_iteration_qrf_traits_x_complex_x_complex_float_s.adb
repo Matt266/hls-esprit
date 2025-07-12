@@ -1490,7 +1490,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1006</rtlName>
+              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1034</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1546,7 +1546,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>seq_cnt</originalName>
-              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1008</rtlName>
+              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1036</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1602,7 +1602,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>batch_num</originalName>
-              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1009</rtlName>
+              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1037</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1658,7 +1658,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>faddfsub_32ns_32ns_32_4_full_dsp_1_U1003</rtlName>
+              <rtlName>faddfsub_32ns_32ns_32_4_full_dsp_1_U1031</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1715,7 +1715,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>faddfsub_32ns_32ns_32_4_full_dsp_1_U1004</rtlName>
+              <rtlName>faddfsub_32ns_32ns_32_4_full_dsp_1_U1032</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1942,7 +1942,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>faddfsub_32ns_32ns_32_4_full_dsp_1_U1005</rtlName>
+              <rtlName>faddfsub_32ns_32ns_32_4_full_dsp_1_U1033</rtlName>
               <control>auto</control>
               <opType>add</opType>
               <implIndex>fabric</implIndex>
@@ -2114,7 +2114,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1006</rtlName>
+              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1034</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -2170,7 +2170,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1007</rtlName>
+              <rtlName/>
               <control/>
               <opType/>
               <implIndex/>
@@ -2228,7 +2228,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>faddfsub_32ns_32ns_32_4_full_dsp_1_U1003</rtlName>
+              <rtlName>faddfsub_32ns_32ns_32_4_full_dsp_1_U1031</rtlName>
               <control>auto</control>
               <opType>rom</opType>
               <implIndex>auto</implIndex>
@@ -2284,7 +2284,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>faddfsub_32ns_32ns_32_4_full_dsp_1_U1003</rtlName>
+              <rtlName>CONFIG_BATCH_CNTS_2_load_cast16_fu_400_p1</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -2340,7 +2340,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1008</rtlName>
+              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1036</rtlName>
               <control>auto</control>
               <opType>seteq</opType>
               <implIndex>auto</implIndex>
@@ -2383,7 +2383,7 @@
                 <item_version>0</item_version>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1009</rtlName>
+              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1037</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -2439,7 +2439,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1008</rtlName>
+              <rtlName>grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -2498,7 +2498,7 @@
                 <item_version>0</item_version>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1009</rtlName>
+              <rtlName/>
               <control/>
               <opType/>
               <implIndex/>
@@ -2556,7 +2556,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>seq_cnt</originalName>
-              <rtlName>faddfsub_32ns_32ns_32_4_full_dsp_1_U1004</rtlName>
+              <rtlName>faddfsub_32ns_32ns_32_4_full_dsp_1_U1032</rtlName>
               <control>auto</control>
               <opType>add</opType>
               <implIndex>fabric</implIndex>
@@ -2613,7 +2613,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>faddfsub_32ns_32ns_32_4_full_dsp_1_U1004</rtlName>
+              <rtlName>select_ln809_fu_408_p3</rtlName>
               <control>auto</control>
               <opType>select</opType>
               <implIndex>auto_sel</implIndex>
@@ -4620,7 +4620,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>faddfsub_32ns_32ns_32_4_full_dsp_1_U1005</rtlName>
+              <rtlName>trunc_ln842_5_fu_547_p1</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -5152,7 +5152,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>r</originalName>
-              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1007</rtlName>
+              <rtlName/>
               <control/>
               <opType/>
               <implIndex/>
@@ -5208,7 +5208,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1008</rtlName>
+              <rtlName/>
               <control/>
               <opType/>
               <implIndex/>
@@ -5265,7 +5265,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1009</rtlName>
+              <rtlName/>
               <control/>
               <opType/>
               <implIndex/>
@@ -5321,7 +5321,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>r</originalName>
-              <rtlName>faddfsub_32ns_32ns_32_4_full_dsp_1_U1004</rtlName>
+              <rtlName/>
               <control/>
               <opType/>
               <implIndex/>
@@ -5550,7 +5550,7 @@
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>faddfsub_32ns_32ns_32_4_full_dsp_1_U1005</rtlName>
+              <rtlName>zext_ln862_fu_594_p1</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -6700,7 +6700,7 @@
               <item_version>0</item_version>
             </inlineStackInfo>
             <originalName/>
-            <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1007</rtlName>
+            <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1035</rtlName>
             <control/>
             <opType/>
             <implIndex/>
@@ -6881,7 +6881,7 @@
               <item_version>0</item_version>
             </inlineStackInfo>
             <originalName/>
-            <rtlName>faddfsub_32ns_32ns_32_4_full_dsp_1_U1005</rtlName>
+            <rtlName>faddfsub_32ns_32ns_32_4_full_dsp_1_U1033</rtlName>
             <control/>
             <opType/>
             <implIndex/>
@@ -6947,7 +6947,7 @@
               <item_version>0</item_version>
             </inlineStackInfo>
             <originalName/>
-            <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1006</rtlName>
+            <rtlName/>
             <control/>
             <opType/>
             <implIndex/>
@@ -6980,7 +6980,7 @@
               <item_version>0</item_version>
             </inlineStackInfo>
             <originalName/>
-            <rtlName>faddfsub_32ns_32ns_32_4_full_dsp_1_U1003</rtlName>
+            <rtlName/>
             <control/>
             <opType/>
             <implIndex/>
@@ -8863,7 +8863,7 @@
         <mMinTripCount>-1</mMinTripCount>
         <mMaxTripCount>-1</mMaxTripCount>
         <mMinLatency>253</mMinLatency>
-        <mMaxLatency>369</mMaxLatency>
+        <mMaxLatency>345</mMaxLatency>
         <mIsDfPipe>0</mIsDfPipe>
         <mDfPipe class_id="-1"/>
       </item>
@@ -8958,7 +8958,7 @@
         <mMinTripCount>4</mMinTripCount>
         <mMaxTripCount>4</mMaxTripCount>
         <mMinLatency>208</mMinLatency>
-        <mMaxLatency>324</mMaxLatency>
+        <mMaxLatency>300</mMaxLatency>
         <mIsDfPipe>0</mIsDfPipe>
         <mDfPipe class_id="-1"/>
       </item>
@@ -9006,7 +9006,7 @@
         <mMinTripCount>0</mMinTripCount>
         <mMaxTripCount>1</mMaxTripCount>
         <mMinLatency>0</mMinLatency>
-        <mMaxLatency>29</mMaxLatency>
+        <mMaxLatency>23</mMaxLatency>
         <mIsDfPipe>0</mIsDfPipe>
         <mDfPipe class_id="-1"/>
       </item>
@@ -10135,7 +10135,7 @@
         <count>11</count>
         <item_version>0</item_version>
         <item class_id="38" tracking_level="0" version="0">
-          <first>faddfsub_32ns_32ns_32_4_full_dsp_1_U1003 (faddfsub_32ns_32ns_32_4_full_dsp_1)</first>
+          <first>faddfsub_32ns_32ns_32_4_full_dsp_1_U1031 (faddfsub_32ns_32ns_32_4_full_dsp_1)</first>
           <second class_id="39" tracking_level="0" version="0">
             <count>3</count>
             <item_version>0</item_version>
@@ -10154,7 +10154,7 @@
           </second>
         </item>
         <item>
-          <first>faddfsub_32ns_32ns_32_4_full_dsp_1_U1004 (faddfsub_32ns_32ns_32_4_full_dsp_1)</first>
+          <first>faddfsub_32ns_32ns_32_4_full_dsp_1_U1032 (faddfsub_32ns_32ns_32_4_full_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -10173,7 +10173,7 @@
           </second>
         </item>
         <item>
-          <first>faddfsub_32ns_32ns_32_4_full_dsp_1_U1005 (faddfsub_32ns_32ns_32_4_full_dsp_1)</first>
+          <first>faddfsub_32ns_32ns_32_4_full_dsp_1_U1033 (faddfsub_32ns_32ns_32_4_full_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -10192,7 +10192,7 @@
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1006 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
+          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1034 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -10211,7 +10211,7 @@
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1007 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
+          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1035 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -10230,7 +10230,7 @@
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1008 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
+          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1036 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -10249,7 +10249,7 @@
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1009 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
+          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1037 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -10323,15 +10323,15 @@
             <item_version>0</item_version>
             <item>
               <first>DSP</first>
-              <second>18</second>
+              <second>54</second>
             </item>
             <item>
               <first>FF</first>
-              <second>3770</second>
+              <second>6288</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>2531</second>
+              <second>4885</second>
             </item>
           </second>
         </item>
@@ -13487,49 +13487,49 @@
         <count>11</count>
         <item_version>0</item_version>
         <item>
-          <first>faddfsub_32ns_32ns_32_4_full_dsp_1_U1003</first>
+          <first>faddfsub_32ns_32ns_32_4_full_dsp_1_U1031</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>faddfsub_32ns_32ns_32_4_full_dsp_1_U1004</first>
+          <first>faddfsub_32ns_32ns_32_4_full_dsp_1_U1032</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>faddfsub_32ns_32ns_32_4_full_dsp_1_U1005</first>
+          <first>faddfsub_32ns_32ns_32_4_full_dsp_1_U1033</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1006</first>
+          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1034</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1007</first>
+          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1035</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1008</first>
+          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1036</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1009</first>
+          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1037</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -13568,91 +13568,77 @@
         <count>11</count>
         <item_version>0</item_version>
         <item class_id="42" tracking_level="0" version="0">
-          <first>faddfsub_32ns_32ns_32_4_full_dsp_1_U1003 (faddfsub_32ns_32ns_32_4_full_dsp_1)</first>
+          <first>faddfsub_32ns_32ns_32_4_full_dsp_1_U1031 (faddfsub_32ns_32ns_32_4_full_dsp_1)</first>
           <second>
-            <count>6</count>
+            <count>4</count>
             <item_version>0</item_version>
             <item>60</item>
             <item>74</item>
-            <item>75</item>
-            <item>134</item>
             <item>164</item>
             <item>242</item>
           </second>
         </item>
         <item>
-          <first>faddfsub_32ns_32ns_32_4_full_dsp_1_U1004 (faddfsub_32ns_32ns_32_4_full_dsp_1)</first>
+          <first>faddfsub_32ns_32ns_32_4_full_dsp_1_U1032 (faddfsub_32ns_32ns_32_4_full_dsp_1)</first>
           <second>
-            <count>6</count>
+            <count>4</count>
             <item_version>0</item_version>
             <item>61</item>
             <item>80</item>
-            <item>81</item>
-            <item>135</item>
             <item>165</item>
             <item>243</item>
           </second>
         </item>
         <item>
-          <first>faddfsub_32ns_32ns_32_4_full_dsp_1_U1005 (faddfsub_32ns_32ns_32_4_full_dsp_1)</first>
+          <first>faddfsub_32ns_32ns_32_4_full_dsp_1_U1033 (faddfsub_32ns_32ns_32_4_full_dsp_1)</first>
           <second>
-            <count>6</count>
+            <count>4</count>
             <item_version>0</item_version>
             <item>66</item>
-            <item>120</item>
             <item>126</item>
-            <item>140</item>
             <item>166</item>
             <item>244</item>
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1006 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
+          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1034 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
           <second>
-            <count>6</count>
+            <count>4</count>
             <item_version>0</item_version>
             <item>56</item>
             <item>70</item>
-            <item>72</item>
-            <item>130</item>
             <item>161</item>
             <item>240</item>
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1007 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
+          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1035 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
           <second>
-            <count>6</count>
+            <count>4</count>
             <item_version>0</item_version>
             <item>57</item>
             <item>71</item>
-            <item>73</item>
-            <item>131</item>
             <item>162</item>
             <item>241</item>
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1008 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
+          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1036 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
           <second>
-            <count>5</count>
+            <count>3</count>
             <item_version>0</item_version>
             <item>58</item>
             <item>76</item>
-            <item>78</item>
-            <item>132</item>
             <item>163</item>
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1009 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
+          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1037 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
           <second>
-            <count>6</count>
+            <count>4</count>
             <item_version>0</item_version>
             <item>59</item>
             <item>77</item>
-            <item>79</item>
-            <item>133</item>
             <item>168</item>
             <item>246</item>
           </second>

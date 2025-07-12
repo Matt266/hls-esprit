@@ -8530,13 +8530,13 @@
 <EstimatedClockPeriod>7.114</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
-<Best-caseLatency>31</Best-caseLatency>
-<Average-caseLatency>31</Average-caseLatency>
-<Worst-caseLatency>31</Worst-caseLatency>
-<Best-caseRealTimeLatency>0.310 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>0.310 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>0.310 us</Worst-caseRealTimeLatency>
-<PipelineInitiationInterval>20</PipelineInitiationInterval>
+<Best-caseLatency>23</Best-caseLatency>
+<Average-caseLatency>23</Average-caseLatency>
+<Worst-caseLatency>23</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.230 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.230 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.230 us</Worst-caseRealTimeLatency>
+<PipelineInitiationInterval>10</PipelineInitiationInterval>
 <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
@@ -8544,10 +8544,10 @@
 <Name>update_r</Name>
 <Slack>7.30</Slack>
 <TripCount>4</TripCount>
-<Latency>29</Latency>
-<AbsoluteTimeLatency>0.290 us</AbsoluteTimeLatency>
-<PipelineII>4</PipelineII>
-<PipelineDepth>18</PipelineDepth>
+<Latency>21</Latency>
+<AbsoluteTimeLatency>0.210 us</AbsoluteTimeLatency>
+<PipelineII>2</PipelineII>
+<PipelineDepth>16</PipelineDepth>
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
@@ -8569,15 +8569,15 @@
 </PerformanceEstimates>
 <AreaEstimates>
 <Resources>
-<DSP>18</DSP>
+<DSP>54</DSP>
 <AVAIL_DSP>4272</AVAIL_DSP>
-<UTIL_DSP>~0</UTIL_DSP>
-<FF>3771</FF>
+<UTIL_DSP>1</UTIL_DSP>
+<FF>6289</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>~0</UTIL_FF>
-<LUT>2535</LUT>
+<LUT>4889</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
-<UTIL_LUT>~0</UTIL_LUT>
+<UTIL_LUT>1</UTIL_LUT>
 <BRAM_18K>0</BRAM_18K>
 <AVAIL_BRAM>2160</AVAIL_BRAM>
 <UTIL_BRAM>0</UTIL_BRAM>
@@ -8683,7 +8683,7 @@
 <IOProtocol>ap_ctrl_hs</IOProtocol>
 <IOConfig></IOConfig>
 <Dir>out</Dir>
-<Bits>2</Bits>
+<Bits>1</Bits>
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
@@ -9998,11 +9998,11 @@
 <SummaryOfOverallLatency>
 <Best-caseLatency>327</Best-caseLatency>
 <Average-caseLatency>undef</Average-caseLatency>
-<Worst-caseLatency>662</Worst-caseLatency>
+<Worst-caseLatency>582</Worst-caseLatency>
 <Best-caseRealTimeLatency>3.270 us</Best-caseRealTimeLatency>
 <Average-caseRealTimeLatency>undef</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>6.620 us</Worst-caseRealTimeLatency>
-<PipelineInitiationInterval>327 ~ 662</PipelineInitiationInterval>
+<Worst-caseRealTimeLatency>5.820 us</Worst-caseRealTimeLatency>
+<PipelineInitiationInterval>327 ~ 582</PipelineInitiationInterval>
 <PipelineType>no</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
@@ -10023,15 +10023,15 @@
 <Name>px</Name>
 <Slack>7.30</Slack>
 <TripCount>5</TripCount>
-<Latency>260 ~ 595</Latency>
-<AbsoluteTimeLatency>2.600 us ~ 5.950 us</AbsoluteTimeLatency>
+<Latency>260 ~ 515</Latency>
+<AbsoluteTimeLatency>2.600 us ~ 5.150 us</AbsoluteTimeLatency>
 <IterationLatency>
 <range>
 <min>52</min>
-<max>119</max>
+<max>103</max>
 </range>
 </IterationLatency>
-<PipelineDepth>52 ~ 119</PipelineDepth>
+<PipelineDepth>52 ~ 103</PipelineDepth>
 <PipelineType>no</PipelineType>
 <InstanceList>
 <Instance>grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245</Instance>
@@ -10045,10 +10045,10 @@
 <max>2</max>
 </range>
 </TripCount>
-<Latency>0 ~ 66</Latency>
-<AbsoluteTimeLatency>0 ns ~ 0.660 us</AbsoluteTimeLatency>
-<IterationLatency>33</IterationLatency>
-<PipelineDepth>33</PipelineDepth>
+<Latency>0 ~ 50</Latency>
+<AbsoluteTimeLatency>0 ns ~ 0.500 us</AbsoluteTimeLatency>
+<IterationLatency>25</IterationLatency>
+<PipelineDepth>25</PipelineDepth>
 <PipelineType>no</PipelineType>
 <InstanceList>
 <Instance>grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268</Instance>
@@ -10106,15 +10106,15 @@
 <BRAM_18K>0</BRAM_18K>
 <AVAIL_BRAM>2160</AVAIL_BRAM>
 <UTIL_BRAM>0</UTIL_BRAM>
-<DSP>36</DSP>
+<DSP>72</DSP>
 <AVAIL_DSP>4272</AVAIL_DSP>
-<UTIL_DSP>~0</UTIL_DSP>
-<FF>19840</FF>
+<UTIL_DSP>1</UTIL_DSP>
+<FF>22358</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>2</UTIL_FF>
-<LUT>7600</LUT>
+<LUT>9954</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
-<UTIL_LUT>1</UTIL_LUT>
+<UTIL_LUT>2</UTIL_LUT>
 <URAM>0</URAM>
 <AVAIL_URAM>80</AVAIL_URAM>
 <UTIL_URAM>0</UTIL_URAM>
@@ -10343,11 +10343,11 @@
 <SummaryOfOverallLatency>
 <Best-caseLatency>328</Best-caseLatency>
 <Average-caseLatency>undef</Average-caseLatency>
-<Worst-caseLatency>663</Worst-caseLatency>
+<Worst-caseLatency>583</Worst-caseLatency>
 <Best-caseRealTimeLatency>3.280 us</Best-caseRealTimeLatency>
 <Average-caseRealTimeLatency>undef</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>6.630 us</Worst-caseRealTimeLatency>
-<PipelineInitiationInterval>328 ~ 663</PipelineInitiationInterval>
+<Worst-caseRealTimeLatency>5.830 us</Worst-caseRealTimeLatency>
+<PipelineInitiationInterval>328 ~ 583</PipelineInitiationInterval>
 <PipelineType>no</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfViolations>
@@ -10361,15 +10361,15 @@
 <BRAM_18K>0</BRAM_18K>
 <AVAIL_BRAM>2160</AVAIL_BRAM>
 <UTIL_BRAM>0</UTIL_BRAM>
-<DSP>36</DSP>
+<DSP>72</DSP>
 <AVAIL_DSP>4272</AVAIL_DSP>
-<UTIL_DSP>~0</UTIL_DSP>
-<FF>19845</FF>
+<UTIL_DSP>1</UTIL_DSP>
+<FF>22363</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>2</UTIL_FF>
-<LUT>7661</LUT>
+<LUT>10015</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
-<UTIL_LUT>1</UTIL_LUT>
+<UTIL_LUT>2</UTIL_LUT>
 <URAM>0</URAM>
 <AVAIL_URAM>80</AVAIL_URAM>
 <UTIL_URAM>0</UTIL_URAM>
@@ -14877,17 +14877,17 @@
 <SummaryOfOverallLatency>
 <Best-caseLatency>328</Best-caseLatency>
 <Average-caseLatency>undef</Average-caseLatency>
-<Worst-caseLatency>663</Worst-caseLatency>
+<Worst-caseLatency>583</Worst-caseLatency>
 <Best-caseRealTimeLatency>3.280 us</Best-caseRealTimeLatency>
 <Average-caseRealTimeLatency>undef</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>6.630 us</Worst-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>5.830 us</Worst-caseRealTimeLatency>
 <DataflowPipelineThroughput>
 <range>
 <min>329</min>
-<max>664</max>
+<max>584</max>
 </range>
 </DataflowPipelineThroughput>
-<PipelineInitiationInterval>329 ~ 664</PipelineInitiationInterval>
+<PipelineInitiationInterval>329 ~ 584</PipelineInitiationInterval>
 <PipelineType>dataflow</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfViolations>
@@ -14901,15 +14901,15 @@
 <BRAM_18K>0</BRAM_18K>
 <AVAIL_BRAM>2160</AVAIL_BRAM>
 <UTIL_BRAM>0</UTIL_BRAM>
-<DSP>188</DSP>
+<DSP>224</DSP>
 <AVAIL_DSP>4272</AVAIL_DSP>
-<UTIL_DSP>4</UTIL_DSP>
-<FF>35006</FF>
+<UTIL_DSP>5</UTIL_DSP>
+<FF>37524</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>4</UTIL_FF>
-<LUT>21168</LUT>
+<LUT>23522</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
-<UTIL_LUT>4</UTIL_LUT>
+<UTIL_LUT>5</UTIL_LUT>
 <URAM>0</URAM>
 <AVAIL_URAM>80</AVAIL_URAM>
 <UTIL_URAM>0</UTIL_URAM>
@@ -15740,10 +15740,10 @@
 <IterationLatency>
 <range>
 <min>350</min>
-<max>685</max>
+<max>605</max>
 </range>
 </IterationLatency>
-<PipelineDepth>350 ~ 685</PipelineDepth>
+<PipelineDepth>350 ~ 605</PipelineDepth>
 <PipelineType>no</PipelineType>
 <InstanceList>
 <Instance>grp_qr_single_iteration_4_s_fu_106</Instance>
@@ -15770,13 +15770,13 @@
 <BRAM_18K>0</BRAM_18K>
 <AVAIL_BRAM>2160</AVAIL_BRAM>
 <UTIL_BRAM>0</UTIL_BRAM>
-<DSP>188</DSP>
+<DSP>224</DSP>
 <AVAIL_DSP>4272</AVAIL_DSP>
-<UTIL_DSP>4</UTIL_DSP>
-<FF>35532</FF>
+<UTIL_DSP>5</UTIL_DSP>
+<FF>38050</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>4</UTIL_FF>
-<LUT>22298</LUT>
+<LUT>24652</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
 <UTIL_LUT>5</UTIL_LUT>
 <URAM>0</URAM>
@@ -30880,13 +30880,13 @@
 <EstimatedClockPeriod>7.114</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
-<Best-caseLatency>27</Best-caseLatency>
-<Average-caseLatency>27</Average-caseLatency>
-<Worst-caseLatency>27</Worst-caseLatency>
-<Best-caseRealTimeLatency>0.270 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>0.270 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>0.270 us</Worst-caseRealTimeLatency>
-<PipelineInitiationInterval>16</PipelineInitiationInterval>
+<Best-caseLatency>21</Best-caseLatency>
+<Average-caseLatency>21</Average-caseLatency>
+<Worst-caseLatency>21</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.210 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.210 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.210 us</Worst-caseRealTimeLatency>
+<PipelineInitiationInterval>8</PipelineInitiationInterval>
 <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
@@ -30894,10 +30894,10 @@
 <Name>update_r</Name>
 <Slack>7.30</Slack>
 <TripCount>3</TripCount>
-<Latency>25</Latency>
-<AbsoluteTimeLatency>0.250 us</AbsoluteTimeLatency>
-<PipelineII>4</PipelineII>
-<PipelineDepth>18</PipelineDepth>
+<Latency>19</Latency>
+<AbsoluteTimeLatency>0.190 us</AbsoluteTimeLatency>
+<PipelineII>2</PipelineII>
+<PipelineDepth>16</PipelineDepth>
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
@@ -30919,15 +30919,15 @@
 </PerformanceEstimates>
 <AreaEstimates>
 <Resources>
-<DSP>18</DSP>
+<DSP>54</DSP>
 <AVAIL_DSP>4272</AVAIL_DSP>
-<UTIL_DSP>~0</UTIL_DSP>
-<FF>3770</FF>
+<UTIL_DSP>1</UTIL_DSP>
+<FF>6288</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>~0</UTIL_FF>
-<LUT>2531</LUT>
+<LUT>4885</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
-<UTIL_LUT>~0</UTIL_LUT>
+<UTIL_LUT>1</UTIL_LUT>
 <BRAM_18K>0</BRAM_18K>
 <AVAIL_BRAM>2160</AVAIL_BRAM>
 <UTIL_BRAM>0</UTIL_BRAM>
@@ -31033,7 +31033,7 @@
 <IOProtocol>ap_ctrl_hs</IOProtocol>
 <IOConfig></IOConfig>
 <Dir>out</Dir>
-<Bits>2</Bits>
+<Bits>1</Bits>
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
@@ -32348,11 +32348,11 @@
 <SummaryOfOverallLatency>
 <Best-caseLatency>253</Best-caseLatency>
 <Average-caseLatency>undef</Average-caseLatency>
-<Worst-caseLatency>369</Worst-caseLatency>
+<Worst-caseLatency>345</Worst-caseLatency>
 <Best-caseRealTimeLatency>2.530 us</Best-caseRealTimeLatency>
 <Average-caseRealTimeLatency>undef</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>3.690 us</Worst-caseRealTimeLatency>
-<PipelineInitiationInterval>253 ~ 369</PipelineInitiationInterval>
+<Worst-caseRealTimeLatency>3.450 us</Worst-caseRealTimeLatency>
+<PipelineInitiationInterval>253 ~ 345</PipelineInitiationInterval>
 <PipelineType>no</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
@@ -32373,15 +32373,15 @@
 <Name>px</Name>
 <Slack>7.30</Slack>
 <TripCount>4</TripCount>
-<Latency>208 ~ 324</Latency>
-<AbsoluteTimeLatency>2.080 us ~ 3.240 us</AbsoluteTimeLatency>
+<Latency>208 ~ 300</Latency>
+<AbsoluteTimeLatency>2.080 us ~ 3.000 us</AbsoluteTimeLatency>
 <IterationLatency>
 <range>
 <min>52</min>
-<max>81</max>
+<max>75</max>
 </range>
 </IterationLatency>
-<PipelineDepth>52 ~ 81</PipelineDepth>
+<PipelineDepth>52 ~ 75</PipelineDepth>
 <PipelineType>no</PipelineType>
 <InstanceList>
 <Instance>grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_249</Instance>
@@ -32395,10 +32395,10 @@
 <max>1</max>
 </range>
 </TripCount>
-<Latency>0 ~ 29</Latency>
-<AbsoluteTimeLatency>0 ns ~ 0.290 us</AbsoluteTimeLatency>
-<IterationLatency>29</IterationLatency>
-<PipelineDepth>29</PipelineDepth>
+<Latency>0 ~ 23</Latency>
+<AbsoluteTimeLatency>0 ns ~ 0.230 us</AbsoluteTimeLatency>
+<IterationLatency>23</IterationLatency>
+<PipelineDepth>23</PipelineDepth>
 <PipelineType>no</PipelineType>
 <InstanceList>
 <Instance>grp_qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_273</Instance>
@@ -32456,15 +32456,15 @@
 <BRAM_18K>0</BRAM_18K>
 <AVAIL_BRAM>2160</AVAIL_BRAM>
 <UTIL_BRAM>0</UTIL_BRAM>
-<DSP>36</DSP>
+<DSP>72</DSP>
 <AVAIL_DSP>4272</AVAIL_DSP>
-<UTIL_DSP>~0</UTIL_DSP>
-<FF>19833</FF>
+<UTIL_DSP>1</UTIL_DSP>
+<FF>22351</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>2</UTIL_FF>
-<LUT>7604</LUT>
+<LUT>9958</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
-<UTIL_LUT>1</UTIL_LUT>
+<UTIL_LUT>2</UTIL_LUT>
 <URAM>0</URAM>
 <AVAIL_URAM>80</AVAIL_URAM>
 <UTIL_URAM>0</UTIL_URAM>
@@ -32693,11 +32693,11 @@
 <SummaryOfOverallLatency>
 <Best-caseLatency>254</Best-caseLatency>
 <Average-caseLatency>undef</Average-caseLatency>
-<Worst-caseLatency>370</Worst-caseLatency>
+<Worst-caseLatency>346</Worst-caseLatency>
 <Best-caseRealTimeLatency>2.540 us</Best-caseRealTimeLatency>
 <Average-caseRealTimeLatency>undef</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>3.700 us</Worst-caseRealTimeLatency>
-<PipelineInitiationInterval>254 ~ 370</PipelineInitiationInterval>
+<Worst-caseRealTimeLatency>3.460 us</Worst-caseRealTimeLatency>
+<PipelineInitiationInterval>254 ~ 346</PipelineInitiationInterval>
 <PipelineType>no</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfViolations>
@@ -32711,15 +32711,15 @@
 <BRAM_18K>0</BRAM_18K>
 <AVAIL_BRAM>2160</AVAIL_BRAM>
 <UTIL_BRAM>0</UTIL_BRAM>
-<DSP>36</DSP>
+<DSP>72</DSP>
 <AVAIL_DSP>4272</AVAIL_DSP>
-<UTIL_DSP>~0</UTIL_DSP>
-<FF>19838</FF>
+<UTIL_DSP>1</UTIL_DSP>
+<FF>22356</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>2</UTIL_FF>
-<LUT>7665</LUT>
+<LUT>10019</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
-<UTIL_LUT>1</UTIL_LUT>
+<UTIL_LUT>2</UTIL_LUT>
 <URAM>0</URAM>
 <AVAIL_URAM>80</AVAIL_URAM>
 <UTIL_URAM>0</UTIL_URAM>
@@ -35027,17 +35027,17 @@
 <SummaryOfOverallLatency>
 <Best-caseLatency>254</Best-caseLatency>
 <Average-caseLatency>undef</Average-caseLatency>
-<Worst-caseLatency>370</Worst-caseLatency>
+<Worst-caseLatency>346</Worst-caseLatency>
 <Best-caseRealTimeLatency>2.540 us</Best-caseRealTimeLatency>
 <Average-caseRealTimeLatency>undef</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>3.700 us</Worst-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>3.460 us</Worst-caseRealTimeLatency>
 <DataflowPipelineThroughput>
 <range>
 <min>255</min>
-<max>371</max>
+<max>347</max>
 </range>
 </DataflowPipelineThroughput>
-<PipelineInitiationInterval>255 ~ 371</PipelineInitiationInterval>
+<PipelineInitiationInterval>255 ~ 347</PipelineInitiationInterval>
 <PipelineType>dataflow</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfViolations>
@@ -35051,13 +35051,13 @@
 <BRAM_18K>0</BRAM_18K>
 <AVAIL_BRAM>2160</AVAIL_BRAM>
 <UTIL_BRAM>0</UTIL_BRAM>
-<DSP>92</DSP>
+<DSP>128</DSP>
 <AVAIL_DSP>4272</AVAIL_DSP>
 <UTIL_DSP>2</UTIL_DSP>
-<FF>25666</FF>
+<FF>28184</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>3</UTIL_FF>
-<LUT>12872</LUT>
+<LUT>15226</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
 <UTIL_LUT>3</UTIL_LUT>
 <URAM>0</URAM>
@@ -35670,10 +35670,10 @@
 <IterationLatency>
 <range>
 <min>269</min>
-<max>385</max>
+<max>361</max>
 </range>
 </IterationLatency>
-<PipelineDepth>269 ~ 385</PipelineDepth>
+<PipelineDepth>269 ~ 361</PipelineDepth>
 <PipelineType>no</PipelineType>
 <InstanceList>
 <Instance>grp_qr_single_iteration_3_s_fu_87</Instance>
@@ -35700,13 +35700,13 @@
 <BRAM_18K>0</BRAM_18K>
 <AVAIL_BRAM>2160</AVAIL_BRAM>
 <UTIL_BRAM>0</UTIL_BRAM>
-<DSP>92</DSP>
+<DSP>128</DSP>
 <AVAIL_DSP>4272</AVAIL_DSP>
 <UTIL_DSP>2</UTIL_DSP>
-<FF>25971</FF>
+<FF>28489</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>3</UTIL_FF>
-<LUT>13577</LUT>
+<LUT>15931</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
 <UTIL_LUT>3</UTIL_LUT>
 <URAM>0</URAM>
@@ -38103,15 +38103,15 @@
 <BRAM_18K>37</BRAM_18K>
 <AVAIL_BRAM>2160</AVAIL_BRAM>
 <UTIL_BRAM>1</UTIL_BRAM>
-<DSP>613</DSP>
+<DSP>685</DSP>
 <AVAIL_DSP>4272</AVAIL_DSP>
-<UTIL_DSP>14</UTIL_DSP>
-<FF>119610</FF>
+<UTIL_DSP>16</UTIL_DSP>
+<FF>124646</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>14</UTIL_FF>
-<LUT>99922</LUT>
+<LUT>104630</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
-<UTIL_LUT>23</UTIL_LUT>
+<UTIL_LUT>24</UTIL_LUT>
 <URAM>0</URAM>
 <AVAIL_URAM>80</AVAIL_URAM>
 <UTIL_URAM>0</UTIL_URAM>
@@ -39262,15 +39262,15 @@
 <BRAM_18K>37</BRAM_18K>
 <AVAIL_BRAM>2160</AVAIL_BRAM>
 <UTIL_BRAM>1</UTIL_BRAM>
-<DSP>613</DSP>
+<DSP>685</DSP>
 <AVAIL_DSP>4272</AVAIL_DSP>
-<UTIL_DSP>14</UTIL_DSP>
-<FF>122519</FF>
+<UTIL_DSP>16</UTIL_DSP>
+<FF>127555</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>14</UTIL_FF>
-<LUT>117830</LUT>
+<LUT>122538</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
-<UTIL_LUT>27</UTIL_LUT>
+<UTIL_LUT>28</UTIL_LUT>
 <URAM>0</URAM>
 <AVAIL_URAM>80</AVAIL_URAM>
 <UTIL_URAM>0</UTIL_URAM>
