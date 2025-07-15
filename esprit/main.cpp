@@ -4,16 +4,16 @@
 #include "test_doa_retrieval.hpp"
 #include "test_mdl.hpp"
 #include "test_esprit.hpp"
+#include "test_top.hpp"
 
-#include "top.hpp"
-
-int test_covariance(float tol);
+#include <iostream>
+#include <limits>
 
 int main () {
 
     std::cout << "Float Machine precision: " << std::numeric_limits<float>::epsilon() << std::endl;
 
-    int ret=0;
+    int ret;
     printf("Running Test Cases...\n");
 
     ret = test_covariance(1.2e-6);
@@ -40,6 +40,11 @@ int main () {
     printf("ESPRIT Return Value: %d\n", ret);
     if (ret != 0) return ret+60;
 
+    ret = test_top(20);
+    printf("Top Return Value: %d\n", ret);
+    if (ret != 0) return ret+70;
+
     printf("Finished All Test Cases!\n");
-    return ret;
+    return 0;
+    
 }

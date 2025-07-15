@@ -11,8 +11,8 @@ template<int N>
 struct my_qr_iteration_qrf_traits {
     static const int ARCH = 1;        // Select implementation. 0=Basic. 1=Lower latency/thoughput architecture.
     static const int CALC_ROT_II = 1; // Specify the rotation calculation loop target II of the QRF_ALT architecture(1)
-    static const int UPDATE_II = 1;   // Specify the pipelining target for the Q & R update loops
-    static const int UNROLL_FACTOR = 4; // Specify the unrolling factor for Q & R update loops of the QRF_ALT architecture(1)
+    static const int UPDATE_II = 2;   // Specify the pipelining target for the Q & R update loops
+    static const int UNROLL_FACTOR = 1; // Specify the unrolling factor for Q & R update loops of the QRF_ALT architecture(1)
 };
 
 template<int N>

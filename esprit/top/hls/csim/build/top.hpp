@@ -9,8 +9,6 @@
 #include "hls_stream.h"
 #include "hls_x_complex.h"
 
-constexpr int N = 4;
-
 typedef ap_fixed<16,1> fxd_16_1_t;
 
 constexpr uint8_t INVERT_IN1_REAL = (1<<0);

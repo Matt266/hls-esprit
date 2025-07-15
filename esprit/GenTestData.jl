@@ -600,3 +600,122 @@ open(joinpath(@__DIR__,"test_esprit_data.hpp"), "w") do file
     write(file, content)
 end
 end
+
+#########################################################
+#     Generate Test Data for top-level HLS function     #
+#########################################################
+if  "--top" in ARGS || "--all" in ARGS
+
+DoAs = [-73.0 -5.0 56.0];
+pa = IsotropicArray([0 0 0 0; -6e-2 -2e-2 2e-2 6e-2])
+Δ = norm(mean(pa.r[:,2:4], dims=2)-mean(pa.r[:,1:3], dims=2))
+f = 3.75e9
+c0 = 299792458.0
+N = Int(60e3)
+SNR = 120 #dB
+
+vec_iters = 25
+val_iters = 50
+loading_val = 1e-6
+clipping_tol = 1e-6
+axis_packet_size = 4
+
+# 3 Sources #
+A = steer(pa, f, deg2rad.(DoAs))
+P = [1.0 0.4 0.8
+     0.4 1.0 0.4
+     0.8 0.4 1.0]
+s = unconditional_signals(P, N)
+n = sqrt(snr2σ²(SNR)/2)*(randn(length(pa), N) + 1im*randn(length(pa), N))
+X = A*s+n
+
+# Quantize to input data format
+using PythonCall
+jl = pyimport("juliacall")
+fxp = pyimport("fxpmath")
+X = fxp.Fxp.(X, signed=true, n_word=16, n_frac=15, overflow="wrap")
+to_julia_complexf32(x) = pyconvert(ComplexF32, x.get_val())
+X = to_julia_complexf32.(X)
+
+
+# NOTE:
+#   Quantization seems to brutally harm estimation quality! 
+#   Particularly, close source can't be resolved as easy
+#   and much higher Snapshotsize seems to be needed!
+
+
+X1 = X[:, 1:Int(N/4)]
+DoAs_est0 = rad2deg.(qr_esprit(X1, Δ, f; vec_iters=vec_iters, val_iters=val_iters, loading_val=loading_val, clipping_tol = clipping_tol))
+num_sources_est0 = internal_mdl(qr_eigvals(X1*X1'/N; iters = vec_iters), N)
+
+X2 = X[:, 1:Int(N/4) + Int(N/4)]
+DoAs_est1 = rad2deg.(qr_esprit(X2, Δ, f; vec_iters=vec_iters, val_iters=val_iters, loading_val=loading_val, clipping_tol = clipping_tol))
+num_sources_est1 = internal_mdl(qr_eigvals(X2*X2'/N; iters = vec_iters), N)
+
+X3 = X[:, 1:Int(N/4) + 2*Int(N/4)]
+DoAs_est2 = rad2deg.(qr_esprit(X3, Δ, f; vec_iters=vec_iters, val_iters=val_iters, loading_val=loading_val, clipping_tol = clipping_tol))
+num_sources_est2 = internal_mdl(qr_eigvals(X3*X3'/N; iters = vec_iters), N)
+
+X4 = X[:, 1:Int(N/4) + 3*Int(N/4)]
+DoAs_est3 = rad2deg.(qr_esprit(X4, Δ, f; vec_iters=vec_iters, val_iters=val_iters, loading_val=loading_val, clipping_tol = clipping_tol))
+num_sources_est3 = internal_mdl(qr_eigvals(X4*X4'/N; iters = vec_iters), N)
+
+fmt = 
+raw"#ifndef __TEST_TOP_DATA_HPP__
+#define __TEST_TOP_DATA_HPP__
+
+constexpr int N = {:d};
+constexpr int numberSnapshots = {:d};
+constexpr float Delta = {:.12f};
+constexpr float frequency = {:.12f};
+constexpr float c0 = {:.12f};
+constexpr int vec_iters = {:d};
+constexpr int val_iters = {:d};
+constexpr int axis_packet_size = {:d};
+
+// True DoAs 
+constexpr float DoAs[N-1] = {:s};
+
+// Estimations for Snapshot Blocks:
+// Quantization seems to brutally harm estimation quality!!
+// Especially, in the presence of realistic noise levels
+constexpr float DoAs_est0[N-1] = {:s};
+constexpr float DoAs_est1[N-1] = {:s};
+constexpr float DoAs_est2[N-1] = {:s};
+constexpr float DoAs_est3[N-1] = {:s};
+constexpr int number_sources_est0 = {:s};
+constexpr int number_sources_est1 = {:s};
+constexpr int number_sources_est2 = {:s};
+constexpr int number_sources_est3 = {:s};
+
+constexpr float X_real[N][numberSnapshots] = {:s};
+constexpr float X_imag[N][numberSnapshots] = {:s};
+
+#endif //__TEST_TOP_DATA_HPP__"
+
+content = format(fmt,
+    length(pa),
+    N,
+    Δ,
+    f,
+    c0,
+    vec_iters,
+    val_iters,
+    axis_packet_size,
+    wrap_long_line(format_cpp_array(DoAs[:])),
+    wrap_long_line(format_cpp_array(DoAs_est0)),
+    wrap_long_line(format_cpp_array(DoAs_est1)),
+    wrap_long_line(format_cpp_array(DoAs_est2)),
+    wrap_long_line(format_cpp_array(DoAs_est3)),
+    num_sources_est0,
+    num_sources_est1,
+    num_sources_est2,
+    num_sources_est3,
+    wrap_long_line(format_cpp_array(real.(X))),
+    wrap_long_line(format_cpp_array(imag.(X))),
+)
+
+open(joinpath(@__DIR__,"test_top_data.hpp"), "w") do file
+    write(file, content)
+end
+end
