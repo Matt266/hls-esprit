@@ -72,6 +72,7 @@ int validate_top_output(const top_package &pkg, const float expectedDoAs[N-1], f
 
     int ret = 0;
 
+    //TODO: sort DoAs prior to testing differences!!!
     for(int r = 0; r < (N-1); r++){
         if(abs(pkg.DoAs[r] - expectedDoAs[r]) > tol){
             ret = r+1;

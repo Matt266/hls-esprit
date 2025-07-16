@@ -13592,3 +13592,53 @@
 07/16/25 08:44:28: SERVER: destructor for server bound to port 55318
 07/16/25 08:44:28: Server exiting with status 0.
 07/16/25 08:44:28: Closing log file.
+07/16/25 08:58:26: Running xcd server. This server was NOT built by gradle, but presumably rdi.
+07/16/25 08:58:26: Server was asked to start on port: '55430'
+07/16/25 08:58:26: Server is using token UUID: 'bc1e4a5d-32cd-4f00-af64-43e1788cc8f4'
+07/16/25 08:58:26: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+07/16/25 08:58:26: Attempting to start server on port '55430'
+07/16/25 08:58:26: Running Dispatch Server
+07/16/25 08:58:26: Version 2.2.0
+07/16/25 08:58:27: Dispatch Server: Accepted socket connection from client
+07/16/25 08:58:27: Starting Socket connection
+07/16/25 08:58:27: EXCHANGE_TOKEN received, server token: bc1e4a5d-32cd-4f00-af64-43e1788cc8f4, passed token: bc1e4a5d-32cd-4f00-af64-43e1788cc8f4
+07/16/25 08:58:27: DISPATCH_HANDLER: Adding handler from function makeHandler in library librdi_system_diagram failed with exception: Could not dynamically load librdi_system_diagram.dll
+07/16/25 08:58:27: SESSION_MGR: creating session with session uuid: 'bb714986-e3e4-4f66-840e-759e9ab1a6f0' and name 'vitis-run_compile_top'
+07/16/25 08:58:27: KERNEL_SVC: creating session with uuid: 'bb714986-e3e4-4f66-840e-759e9ab1a6f0' and name 'vitis-run_compile_top'
+07/16/25 08:58:27: GUIDANCE_SMGR: creating guidance session with uuid: 'bb714986-e3e4-4f66-840e-759e9ab1a6f0' and name 'vitis-run_compile_top'
+07/16/25 08:58:35: Dispatch Server: Accepted socket connection from client
+07/16/25 08:58:35: Starting Socket connection
+07/16/25 08:59:29: SESSION_MGR: closing session for UUID 'bb714986-e3e4-4f66-840e-759e9ab1a6f0' with name 'vitis-run_compile_top'
+07/16/25 08:59:29: KERNEL_SVC: closing session for UUID 'bb714986-e3e4-4f66-840e-759e9ab1a6f0' with name 'vitis-run_compile_top'
+07/16/25 08:59:29: GUIDANCE_SMGR: closing session for UUID 'bb714986-e3e4-4f66-840e-759e9ab1a6f0' with name 'vitis-run_compile_top'
+07/16/25 08:59:29: STOP_SERVER received, server token: bc1e4a5d-32cd-4f00-af64-43e1788cc8f4, passed token: bc1e4a5d-32cd-4f00-af64-43e1788cc8f4
+07/16/25 08:59:29: Socket received request to stop server.
+07/16/25 08:59:29: Dispatch Server: do_await_stop
+07/16/25 08:59:29: SERVER: destructor for server bound to port 55430
+07/16/25 08:59:29: Server exiting with status 0.
+07/16/25 08:59:29: Closing log file.
+07/16/25 09:01:06: Running xcd server. This server was NOT built by gradle, but presumably rdi.
+07/16/25 09:01:06: Server was asked to start on port: '55442'
+07/16/25 09:01:06: Server is using token UUID: '68400932-1242-4b14-bf34-e5de1dc313a6'
+07/16/25 09:01:06: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+07/16/25 09:01:06: Attempting to start server on port '55442'
+07/16/25 09:01:06: Running Dispatch Server
+07/16/25 09:01:06: Version 2.2.0
+07/16/25 09:01:06: Dispatch Server: Accepted socket connection from client
+07/16/25 09:01:06: Starting Socket connection
+07/16/25 09:01:06: EXCHANGE_TOKEN received, server token: 68400932-1242-4b14-bf34-e5de1dc313a6, passed token: 68400932-1242-4b14-bf34-e5de1dc313a6
+07/16/25 09:01:06: DISPATCH_HANDLER: Adding handler from function makeHandler in library librdi_system_diagram failed with exception: Could not dynamically load librdi_system_diagram.dll
+07/16/25 09:01:06: SESSION_MGR: creating session with session uuid: 'ea142888-5cab-48aa-b7cd-f9f28fd8aeb3' and name 'vitis-run_compile_top'
+07/16/25 09:01:06: KERNEL_SVC: creating session with uuid: 'ea142888-5cab-48aa-b7cd-f9f28fd8aeb3' and name 'vitis-run_compile_top'
+07/16/25 09:01:06: GUIDANCE_SMGR: creating guidance session with uuid: 'ea142888-5cab-48aa-b7cd-f9f28fd8aeb3' and name 'vitis-run_compile_top'
+07/16/25 09:01:19: Dispatch Server: Accepted socket connection from client
+07/16/25 09:01:19: Starting Socket connection
+07/16/25 09:02:44: SESSION_MGR: closing session for UUID 'ea142888-5cab-48aa-b7cd-f9f28fd8aeb3' with name 'vitis-run_compile_top'
+07/16/25 09:02:44: KERNEL_SVC: closing session for UUID 'ea142888-5cab-48aa-b7cd-f9f28fd8aeb3' with name 'vitis-run_compile_top'
+07/16/25 09:02:44: GUIDANCE_SMGR: closing session for UUID 'ea142888-5cab-48aa-b7cd-f9f28fd8aeb3' with name 'vitis-run_compile_top'
+07/16/25 09:02:44: STOP_SERVER received, server token: 68400932-1242-4b14-bf34-e5de1dc313a6, passed token: 68400932-1242-4b14-bf34-e5de1dc313a6
+07/16/25 09:02:44: Socket received request to stop server.
+07/16/25 09:02:44: Dispatch Server: do_await_stop
+07/16/25 09:02:44: SERVER: destructor for server bound to port 55442
+07/16/25 09:02:44: Server exiting with status 0.
+07/16/25 09:02:44: Closing log file.

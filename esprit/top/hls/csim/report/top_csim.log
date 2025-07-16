@@ -18,8 +18,17 @@ Least Squares Return Value: 0
 DoA Retrieval Return Value: 0
 MDL Return Value: 0
 ESPRIT Return Value: 0
-Top Return Value: 0
-Finished All Test Cases!
-INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 60000
-INFO: [SIM 1] CSim done with 0 errors.
+Top Test '2' Failed!
+Expected Values
+ -17.2358818  6.69245481 -34.6866875
+Got Values
+  1.87206769 -14.1023903 -35.5636253
+Expected Number Sources: 
+           3
+Got Number Sources: 
+           3
+Top Test Case Return Value: 2
+Top Return Value: 2
+INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 2000
+ERR: [SIM 100] 'csim_design' failed: nonzero return value.
 INFO: [SIM 3] *************** CSIM finish ***************

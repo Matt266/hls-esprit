@@ -667,11 +667,11 @@ pa = IsotropicArray([0 0 0 0; -6e-2 -2e-2 2e-2 6e-2])
 Δ = norm(mean(pa.r[:,2:4], dims=2)-mean(pa.r[:,1:3], dims=2))
 f = 3.75e9
 c0 = 299792458.0
-N = Int(1e3)
+N = Int(2e3)
 SNR = 10 #dB
 
-vec_iters = 25
-val_iters = 50
+vec_iters = 50
+val_iters = 100
 loading_val = 1e-6
 clipping_tol = 1e-6
 axis_packet_size = 4
