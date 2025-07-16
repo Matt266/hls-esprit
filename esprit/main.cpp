@@ -40,7 +40,7 @@ int main () {
     printf("ESPRIT Return Value: %d\n", ret);
     if (ret != 0) return ret+60;
 
-    ret = test_top(5);
+    ret = test_top(8);
     printf("Top Return Value: %d\n", ret);
     if (ret != 0) return ret+70;
 

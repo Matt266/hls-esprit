@@ -4,6 +4,7 @@
 #include <utils/std_complex_utils.h>
 
 #include <stdexcept>
+#include <algorithm>
 
 struct top_package{
     float DoAs[N-1];
@@ -68,13 +69,18 @@ top_axis_package pop_top_axis_package(hls::stream<out_pkt_t> &Strm){
     return pkg;
 }
 
-int validate_top_output(const top_package &pkg, const float expectedDoAs[N-1], float expectedNumberSources, int test_case, float tol){
+int validate_top_output(const top_package &pkg, const float (&expectedDoAs)[N-1], float expectedNumberSources, int test_case, float tol){
 
     int ret = 0;
+    float expDoAs[N-1];
+    float pkgDoAs[N-1];
+    std::copy(std::begin(expectedDoAs), std::end(expectedDoAs), std::begin(expDoAs));
+    std::copy(std::begin(pkg.DoAs), std::end(pkg.DoAs), std::begin(pkgDoAs));
 
-    //TODO: sort DoAs prior to testing differences!!!
+    std::sort(std::begin(pkgDoAs), std::end(pkgDoAs));
+    std::sort(std::begin(expDoAs), std::end(expDoAs));
     for(int r = 0; r < (N-1); r++){
-        if(abs(pkg.DoAs[r] - expectedDoAs[r]) > tol){
+        if(abs(pkgDoAs[r] - expDoAs[r]) > tol){
             ret = r+1;
         }
     }
@@ -87,12 +93,12 @@ int validate_top_output(const top_package &pkg, const float expectedDoAs[N-1], f
         std::cout << "Top Test '" << test_case << "' Failed!" << std::endl;
         std::cout << "Expected Values" << std::endl;
         for(int r = 0; r < (N-1); r++){
-            std::cout << std::setw(12) << std::setprecision(9) << expectedDoAs[r];
+            std::cout << std::setw(12) << std::setprecision(9) << expDoAs[r];
         }
         std::cout << std::endl;
         std::cout << "Got Values" << std::endl;
         for(int r = 0; r < (N-1); r++){
-            std::cout << std::setw(12) << std::setprecision(9) << pkg.DoAs[r];
+            std::cout << std::setw(12) << std::setprecision(9) << pkgDoAs[r];
         }
         std::cout << std::endl;
         std::cout << "Expected Number Sources: " << std::endl;

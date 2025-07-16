@@ -1,0 +1,438 @@
+INFO: [vitis-run 60-1548] Creating build summary session with primary output C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top\top.hlsrun_csim_summary, at 07/16/25 12:01:25
+INFO: [vitis-run 82-31] Launching vitis_hls: vitis_hls -nolog -run csim -work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top -config C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg -cmdlineconfig C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/config.cmdline
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2024.1 (64-bit)
+  **** SW Build 5069499 on May 21 2024
+  **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+  **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+  **** Start of session at: Wed Jul 16 12:01:27 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source C:/Xilinx/Vitis_HLS/2024.1/scripts/vitis_hls/hls.tcl -notrace
+INFO: [HLS 200-10] For user 'matt' on host 'laptop-matt' (Windows NT_amd64 version 10.0) on Wed Jul 16 12:01:28 +0200 2025
+INFO: [HLS 200-10] In directory 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit'
+INFO: [HLS 200-2005] Using work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'syn.file=welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(23)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=qr_iteration.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(24)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(25)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(26)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=least_squares.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(27)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/least_squares.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(28)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/doa_retrieval.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(29)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit_utils.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(30)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(31)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=ewma_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(32)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/ewma_covariance.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(16)
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(33)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=main.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(34)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(35)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(36)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(37)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(38)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(39)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(40)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(41)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(42)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(43)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(44)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(45)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(46)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(47)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(48)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_top_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(49)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_top_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_top.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(50)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_top.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(51)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_top.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_ewma_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(52)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ewma_covariance_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_welford_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(53)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_welford_covariance_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_welford_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(54)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_welford_covariance.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(55)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_welford_covariance.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15)
+INFO: [HLS 200-1465] Applying ini 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7)
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'part=xczu48dr-ffvg1517-2-e' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xczu48dr-ffvg1517-2-e'
+INFO: [HLS 200-1465] Applying ini 'clock=100MHz' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(8)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying ini 'cosim.rtl=vhdl' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(14)
+INFO: [HLS 200-1465] Applying ini 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(12)
+INFO: [HLS 200-1465] Applying ini 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13)
+INFO: [HLS 200-1465] Applying ini 'package.ip.description=ESPRIT DoA Estimator for Fixed-size ULAs' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17)
+INFO: [HLS 200-1465] Applying ini 'package.ip.display_name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18)
+INFO: [HLS 200-1465] Applying ini 'package.ip.library=othr' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19)
+INFO: [HLS 200-1465] Applying ini 'package.ip.name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20)
+INFO: [HLS 200-1465] Applying ini 'package.ip.version=1.0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21)
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5)
+INFO: [HLS 200-1465] Applying ini 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11)
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_auto_restart_counter=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(9)
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_sw_reset=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(10)
+INFO: [HLS 200-1465] Applying ini 'syn.rtl.reset=state' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(22)
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+   Compiling ../../../../test_welford_covariance.cpp in debug mode
+   Compiling ../../../../test_top.cpp in debug mode
+csim.mk:94: recipe for target 'obj/test_top.o' failed
+In file included from ../../../../test_welford_covariance.cpp:2:
+In file included from ../../../../welford_covariance.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../test_top.cpp:2:
+In file included from ../../../../top.hpp:4:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_int.h:10:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+../../../../test_top.cpp:76:15: error: no matching function for call to 'begin'
+    std::copy(std::begin(expectedDoAs), std::end(expectedDoAs), std::begin(DoAs))
+              ^~~~~~~~~~
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/initializer_list:89:5: note: candidate template ignored: could not match 'initializer_list<_Tp>' against 'const float *'
+    begin(initializer_list<_Tp> __ils) noexcept
+    ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:48:5: note: candidate template ignored: substitution failure [with _Container = const float *]: member reference base type 'const float *' is not a structure or union
+    begin(_Container& __cont) -> decltype(__cont.begin())
+    ^                                           ~
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:58:5: note: candidate template ignored: substitution failure [with _Container = const float *]: member reference base type 'const float *const' is not a structure or union
+    begin(const _Container& __cont) -> decltype(__cont.begin())
+    ^                                                 ~
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:87:5: note: candidate template ignored: could not match '_Tp[_Nm]' against 'const float *'
+    begin(_Tp (&__arr)[_Nm]) noexcept
+    ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:104:31: note: candidate template ignored: could not match 'valarray<_Tp>' against 'const float *'
+  template<typename _Tp> _Tp* begin(valarray<_Tp>&);
+                              ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:105:37: note: candidate template ignored: could not match 'valarray<_Tp>' against 'const float *'
+  template<typename _Tp> const _Tp* begin(const valarray<_Tp>&);
+                                    ^
+../../../../test_top.cpp:76:41: error: no matching function for call to 'end'
+    std::copy(std::begin(expectedDoAs), std::end(expectedDoAs), std::begin(DoAs))
+                                        ^~~~~~~~
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/initializer_list:99:5: note: candidate template ignored: could not match 'initializer_list<_Tp>' against 'const float *'
+    end(initializer_list<_Tp> __ils) noexcept
+    ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:68:5: note: candidate template ignored: substitution failure [with _Container = const float *]: member reference base type 'const float *' is not a structure or union
+    end(_Container& __cont) -> decltype(__cont.end())
+    ^                                         ~
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:78:5: note: candidate template ignored: substitution failure [with _Container = const float *]: member reference base type 'const float *const' is not a structure or union
+    end(const _Container& __cont) -> decltype(__cont.end())
+    ^                                               ~
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:97:5: note: candidate template ignored: could not match '_Tp[_Nm]' against 'const float *'
+    end(_Tp (&__arr)[_Nm]) noexcept
+    ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:106:31: note: candidate template ignored: could not match 'valarray<_Tp>' against 'const float *'
+  template<typename _Tp> _Tp* end(valarray<_Tp>&);
+                              ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:107:37: note: candidate template ignored: could not match 'valarray<_Tp>' against 'const float *'
+  template<typename _Tp> const _Tp* end(const valarray<_Tp>&);
+                                    ^
+../../../../test_top.cpp:76:82: error: expected ';' after expression
+    std::copy(std::begin(expectedDoAs), std::end(expectedDoAs), std::begin(DoAs))
+                                                                                 ^
+                                                                                 ;
+In file included from ../../../../test_top.cpp:2:
+In file included from ../../../../top.hpp:6:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_stream.h:22:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/queue:62:
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_heap.h:225:29: error: read-only variable is not assignable
+          *(__first + __holeIndex) = _GLIBCXX_MOVE(*(__first + __secondChild));
+          ~~~~~~~~~~~~~~~~~~~~~~~~ ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_heap.h:342:9: note: in instantiation of function template specialization 'std::__adjust_heap<const float *, long long, float, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+          std::__adjust_heap(__first, __parent, __len, _GLIBCXX_MOVE(__value),
+               ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1677:12: note: in instantiation of function template specialization 'std::__make_heap<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+      std::__make_heap(__first, __middle, __comp);
+           ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1938:12: note: in instantiation of function template specialization 'std::__heap_select<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+      std::__heap_select(__first, __middle, __last, __comp);
+           ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1953:13: note: in instantiation of function template specialization 'std::__partial_sort<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+              std::__partial_sort(__first, __last, __last, __comp);
+                   ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1973:9: note: in instantiation of function template specialization 'std::__introsort_loop<const float *, long long, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+          std::__introsort_loop(__first, __last,
+               ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:4873:12: note: in instantiation of function template specialization 'std::__sort<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+      std::__sort(__first, __last, __gnu_cxx::__ops::__iter_less_iter());
+           ^
+../../../../test_top.cpp:78:10: note: in instantiation of function template specialization 'std::sort<const float *>' requested here
+    std::sort(std::begin(pkg.DoAs), std::end(pkg.DoAs));
+         ^
+In file included from ../../../../test_top.cpp:2:
+In file included from ../../../../top.hpp:6:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_stream.h:22:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/queue:62:
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_heap.h:231:29: error: read-only variable is not assignable
+          *(__first + __holeIndex) = _GLIBCXX_MOVE(*(__first
+          ~~~~~~~~~~~~~~~~~~~~~~~~ ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_heap.h:135:29: error: read-only variable is not assignable
+          *(__first + __holeIndex) = _GLIBCXX_MOVE(*(__first + __parent));
+          ~~~~~~~~~~~~~~~~~~~~~~~~ ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_heap.h:237:12: note: in instantiation of function template specialization 'std::__push_heap<const float *, long long, float, __gnu_cxx::__ops::_Iter_less_val>' requested here
+      std::__push_heap(__first, __holeIndex, __topIndex,
+           ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_heap.h:342:9: note: in instantiation of function template specialization 'std::__adjust_heap<const float *, long long, float, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+          std::__adjust_heap(__first, __parent, __len, _GLIBCXX_MOVE(__value),
+               ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1677:12: note: in instantiation of function template specialization 'std::__make_heap<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+      std::__make_heap(__first, __middle, __comp);
+           ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1938:12: note: in instantiation of function template specialization 'std::__heap_select<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+      std::__heap_select(__first, __middle, __last, __comp);
+           ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1953:13: note: in instantiation of function template specialization 'std::__partial_sort<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+              std::__partial_sort(__first, __last, __last, __comp);
+                   ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1973:9: note: in instantiation of function template specialization 'std::__introsort_loop<const float *, long long, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+          std::__introsort_loop(__first, __last,
+               ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:4873:12: note: in instantiation of function template specialization 'std::__sort<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+      std::__sort(__first, __last, __gnu_cxx::__ops::__iter_less_iter());
+           ^
+../../../../test_top.cpp:78:10: note: in instantiation of function template specialization 'std::sort<const float *>' requested here
+    std::sort(std::begin(pkg.DoAs), std::end(pkg.DoAs));
+         ^
+In file included from ../../../../test_top.cpp:2:
+In file included from ../../../../top.hpp:6:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_stream.h:22:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/queue:62:
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_heap.h:139:32: error: read-only variable is not assignable
+      *(__first + __holeIndex) = _GLIBCXX_MOVE(__value);
+      ~~~~~~~~~~~~~~~~~~~~~~~~ ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_heap.h:252:17: error: read-only variable is not assignable
+      *__result = _GLIBCXX_MOVE(*__first);
+      ~~~~~~~~~ ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1680:9: note: in instantiation of function template specialization 'std::__pop_heap<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+          std::__pop_heap(__first, __middle, __i, __comp);
+               ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1938:12: note: in instantiation of function template specialization 'std::__heap_select<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+      std::__heap_select(__first, __middle, __last, __comp);
+           ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1953:13: note: in instantiation of function template specialization 'std::__partial_sort<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+              std::__partial_sort(__first, __last, __last, __comp);
+                   ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1973:9: note: in instantiation of function template specialization 'std::__introsort_loop<const float *, long long, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+          std::__introsort_loop(__first, __last,
+               ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:4873:12: note: in instantiation of function template specialization 'std::__sort<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+      std::__sort(__first, __last, __gnu_cxx::__ops::__iter_less_iter());
+           ^
+../../../../test_top.cpp:78:10: note: in instantiation of function template specialization 'std::sort<const float *>' requested here
+    std::sort(std::begin(pkg.DoAs), std::end(pkg.DoAs));
+         ^
+In file included from ../../../../test_top.cpp:2:
+In file included from ../../../../top.hpp:6:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_stream.h:22:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/queue:62:
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_heap.h:253:7: error: no matching function for call to '__adjust_heap'
+      std::__adjust_heap(__first, _DistanceType(0),
+      ^~~~~~~~~~~~~~~~~~
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_heap.h:214:5: note: candidate template ignored: substitution failure [with _RandomAccessIterator = const float *, _Distance = long long, _Tp = float, _Compare = __gnu_cxx::__ops::_Iter_less_iter]
+    __adjust_heap(_RandomAccessIterator __first, _Distance __holeIndex,
+    ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_heap.h:408:4: error: no matching function for call to '__pop_heap'
+          std::__pop_heap(__first, __last, __last, __comp);
+          ^~~~~~~~~~~~~~~
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1939:12: note: in instantiation of function template specialization 'std::__sort_heap<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+      std::__sort_heap(__first, __middle, __comp);
+           ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1953:13: note: in instantiation of function template specialization 'std::__partial_sort<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+              std::__partial_sort(__first, __last, __last, __comp);
+                   ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1973:9: note: in instantiation of function template specialization 'std::__introsort_loop<const float *, long long, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+          std::__introsort_loop(__first, __last,
+               ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:4873:12: note: in instantiation of function template specialization 'std::__sort<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+      std::__sort(__first, __last, __gnu_cxx::__ops::__iter_less_iter());
+           ^
+../../../../test_top.cpp:78:10: note: in instantiation of function template specialization 'std::sort<const float *>' requested here
+    std::sort(std::begin(pkg.DoAs), std::end(pkg.DoAs));
+         ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_heap.h:243:5: note: candidate template ignored: substitution failure [with _RandomAccessIterator = const float *, _Compare = __gnu_cxx::__ops::_Iter_less_iter]
+    __pop_heap(_RandomAccessIterator __first, _RandomAccessIterator __last,
+    ^
+In file included from ../../../../test_top.cpp:2:
+In file included from ../../../../top.hpp:4:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_int.h:10:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:152:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/iostream:39:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/ostream:38:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/ios:40:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/char_traits.h:39:
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algobase.h:151:7: error: no matching function for call to 'swap'
+      swap(*__a, *__b);
+      ^~~~
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:84:11: note: in instantiation of function template specialization 'std::iter_swap<const float *, const float *>' requested here
+            std::iter_swap(__result, __b);
+                 ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1926:12: note: in instantiation of function template specialization 'std::__move_median_to_first<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+      std::__move_median_to_first(__first, __first + 1, __mid, __last - 1,
+           ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1958:11: note: in instantiation of function template specialization 'std::__unguarded_partition_pivot<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+            std::__unguarded_partition_pivot(__first, __last, __comp);
+                 ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1973:9: note: in instantiation of function template specialization 'std::__introsort_loop<const float *, long long, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+          std::__introsort_loop(__first, __last,
+               ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:4873:12: note: in instantiation of function template specialization 'std::__sort<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+      std::__sort(__first, __last, __gnu_cxx::__ops::__iter_less_iter());
+           ^
+../../../../test_top.cpp:78:10: note: in instantiation of function template specialization 'std::sort<const float *>' requested here
+    std::sort(std::begin(pkg.DoAs), std::end(pkg.DoAs));
+         ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/move.h:182:5: note: candidate template ignored: requirement '__and_<std::__not_<std::__is_tuple_like<const float>>, std::is_move_constructible<const float>, std::is_move_assignable<const float>>::value' was not satisfied [with _Tp = const float]
+    swap(_Tp& __a, _Tp& __b)
+    ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/move.h:205:5: note: candidate template ignored: could not match '_Tp[_Nm]' against 'const float'
+    swap(_Tp (&__a)[_Nm], _Tp (&__b)[_Nm])
+    ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_pair.h:495:5: note: candidate template ignored: could not match 'pair<_T1, _T2>' against 'const float'
+    swap(pair<_T1, _T2>& __x, pair<_T1, _T2>& __y)
+    ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_pair.h:503:5: note: candidate template ignored: could not match 'pair<_T1, _T2>' against 'const float'
+    swap(pair<_T1, _T2>&, pair<_T1, _T2>&) = delete;
+    ^
+In file included from ../../../../test_top.cpp:7:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/algorithm:62:
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1857:17: error: read-only variable is not assignable
+              *__first = _GLIBCXX_MOVE(__val);
+              ~~~~~~~~ ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1890:9: note: in instantiation of function template specialization 'std::__insertion_sort<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+          std::__insertion_sort(__first, __first + int(_S_threshold), __comp);
+               ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1976:9: note: in instantiation of function template specialization 'std::__final_insertion_sort<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+          std::__final_insertion_sort(__first, __last, __comp);
+               ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:4873:12: note: in instantiation of function template specialization 'std::__sort<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+      std::__sort(__first, __last, __gnu_cxx::__ops::__iter_less_iter());
+           ^
+../../../../test_top.cpp:78:10: note: in instantiation of function template specialization 'std::sort<const float *>' requested here
+    std::sort(std::begin(pkg.DoAs), std::end(pkg.DoAs));
+         ^
+In file included from ../../../../test_top.cpp:2:
+In file included from ../../../../top.hpp:4:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_int.h:10:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:152:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/iostream:39:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/ostream:38:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/ios:40:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/char_traits.h:39:
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algobase.h:605:14: error: no matching function for call to '__copy_move_b'
+      return std::__copy_move_backward<_IsMove, __simple,
+             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algobase.h:616:8: note: in instantiation of function template specialization 'std::__copy_move_backward_a<true, const float *, const float *>' requested here
+                std::__copy_move_backward_a<_IsMove>
+                     ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algobase.h:686:19: note: in instantiation of function template specialization 'std::__copy_move_backward_a2<true, const float *, const float *>' requested here
+      return std::__copy_move_backward_a2<true>(std::__miter_base(__first),
+                  ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1856:8: note: in instantiation of function template specialization 'std::move_backward<const float *, const float *>' requested here
+              _GLIBCXX_MOVE_BACKWARD3(__first, __i, __i + 1);
+              ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algobase.h:691:53: note: expanded from macro '_GLIBCXX_MOVE_BACKWARD3'
+#define _GLIBCXX_MOVE_BACKWARD3(_Tp, _Up, _Vp) std::move_backward(_Tp, _Up, _Vp)
+                                                    ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1890:9: note: in instantiation of function template specialization 'std::__insertion_sort<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+          std::__insertion_sort(__first, __first + int(_S_threshold), __comp);
+               ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1976:9: note: in instantiation of function template specialization 'std::__final_insertion_sort<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+          std::__final_insertion_sort(__first, __last, __comp);
+               ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:4873:12: note: in instantiation of function template specialization 'std::__sort<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+      std::__sort(__first, __last, __gnu_cxx::__ops::__iter_less_iter());
+           ^
+../../../../test_top.cpp:78:10: note: in instantiation of function template specialization 'std::sort<const float *>' requested here
+    std::sort(std::begin(pkg.DoAs), std::end(pkg.DoAs));
+         ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algobase.h:577:2: note: candidate template ignored: deduced conflicting types for parameter '_Tp' ('float' vs. 'const float')
+        __copy_move_b(const _Tp* __first, const _Tp* __last, _Tp* __result)
+        ^
+In file included from ../../../../test_top.cpp:7:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/algorithm:62:
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1835:12: error: read-only variable is not assignable
+          *__last = _GLIBCXX_MOVE(*__next);
+          ~~~~~~~ ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1872:7: note: in instantiation of function template specialization 'std::__unguarded_linear_insert<const float *, __gnu_cxx::__ops::_Val_less_iter>' requested here
+        std::__unguarded_linear_insert(__i,
+             ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1891:9: note: in instantiation of function template specialization 'std::__unguarded_insertion_sort<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+          std::__unguarded_insertion_sort(__first + int(_S_threshold), __last,
+               ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1976:9: note: in instantiation of function template specialization 'std::__final_insertion_sort<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+          std::__final_insertion_sort(__first, __last, __comp);
+               ^
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:4873:12: note: in instantiation of function template specialization 'std::__sort<const float *, __gnu_cxx::__ops::_Iter_less_iter>' requested here
+      std::__sort(__first, __last, __gnu_cxx::__ops::__iter_less_iter());
+           ^
+../../../../test_top.cpp:78:10: note: in instantiation of function template specialization 'std::sort<const float *>' requested here
+    std::sort(std::begin(pkg.DoAs), std::end(pkg.DoAs));
+         ^
+In file included from ../../../../test_top.cpp:7:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/algorithm:62:
+C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/stl_algo.h:1839:15: error: read-only variable is not assignable
+      *__last = _GLIBCXX_MOVE(__val);
+      ~~~~~~~ ^
+1 warning and 15 errors generated.
+make: *** [obj/test_top.o] Error 1
+ERROR: [SIM 211-100] 'csim_design' failed: compilation error(s).
+INFO: [SIM 211-3] *************** CSIM finish ***************
+ERROR: 4
+INFO: [HLS 200-112] Total CPU user time: 3 seconds. Total CPU system time: 3 seconds. Total elapsed time: 23.161 seconds; peak allocated memory: 233.402 MB.
