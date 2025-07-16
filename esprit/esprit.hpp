@@ -47,7 +47,6 @@ void esprit(const esprit_args &args, hls::stream<hls::x_complex<float>> &vectorX
     #pragma HLS STREAM variable = matrixPhiStrm depth = (N-1)*(N-1)
 
     int number_sources; 
-
     welford_covariance<N>(args.num_snapshots, vectorXStrm, matrixCovarianceStrm);
     qr_iteration<N>(matrixCovarianceStrm, vectorCovarianceEigvalsStrm, matrixCovarianceEigvecsStrm, args.vec_iters);
     mdl<N>(args.num_snapshots, vectorCovarianceEigvalsStrm, number_sources, clipping_tol_mdl);
@@ -59,4 +58,5 @@ void esprit(const esprit_args &args, hls::stream<hls::x_complex<float>> &vectorX
     retrieve_doas<N-1>(args.Delta, args.frequency, args.c, matrixPhiStrm, vectorDoAsStrm);
     output_number_sources(number_sources, numberSources);
 }
+
 #endif // __ESPRIT_HPP__
