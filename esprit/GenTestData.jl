@@ -62,7 +62,7 @@ function welford_covariance(X; assume_zero_mean = false)
     return R/M
 end
 
-if  "--cov" in ARGS || "--all" in ARGS
+if  "--welford" in ARGS || "--all" in ARGS
 P = [1.0 0.5 0.2 0.1
      0.5 1.3 0.5 0.2
      0.2 0.5 1.0 0.5
@@ -73,8 +73,8 @@ s = ComplexF32.(unconditional_signals(P, M, norm=false))
 Rss = welford_covariance(s)
 
 fmt = 
-raw"#ifndef __TEST_COVARIANCE_DATA_HPP__
-#define __TEST_COVARIANCE_DATA_HPP__
+raw"#ifndef __TEST_WELFORD_COVARIANCE_DATA_HPP__
+#define __TEST_WELFORD_COVARIANCE_DATA_HPP__
 
 constexpr int N = {:d};
 constexpr int M = {:d};
@@ -85,7 +85,7 @@ constexpr float X_imag[N][M] = {:s};
 constexpr float R_real[N][M] = {:s};
 constexpr float R_imag[N][M] = {:s};
 
-#endif //__TEST_COVARIANCE_DATA_HPP__"
+#endif //__TEST_WELFORD_COVARIANCE_DATA_HPP__"
 
 content = format(fmt,
     N,
@@ -96,10 +96,66 @@ content = format(fmt,
     wrap_long_line(format_cpp_array(imag.(Rss))),
 )
 
-open(joinpath(@__DIR__,"test_covariance_data.hpp"), "w") do file
+open(joinpath(@__DIR__,"test_welford_covariance_data.hpp"), "w") do file
     write(file, content)
 end
 end
+
+
+########################################################
+#  Generate Test Data for EWMA Covariance Calculation  #
+########################################################
+function ewma_covariance(X, N=1e3)
+    λ = exp(log(0.5)/N)
+    μ = zeros(size(X,1))
+    R = zeros(size(X,1), size(X,1))
+    for i in 1:size(X, 2)
+        μ = (1-λ)*X[:,i] + λ*μ
+        R = (1-λ)*(X[:,i]-μ)*(X[:,i]-μ)' + λ*R
+    end
+    return R
+end
+
+if  "--ewma" in ARGS || "--all" in ARGS
+P = [1.0 0.5 0.2 0.1
+     0.5 1.3 0.5 0.2
+     0.2 0.5 1.0 0.5
+     0.1 0.2 0.5 1.4]
+N = 4
+M = Int(2000)
+s = ComplexF32.(unconditional_signals(P, M, norm=false))
+Rss = ewma_covariance(s, 400)
+
+fmt = 
+raw"#ifndef __TEST_EWMA_COVARIANCE_DATA_HPP__
+#define __TEST_EWMA_COVARIANCE_DATA_HPP__
+
+constexpr int N = {:d};
+constexpr int M = {:d};
+
+constexpr float X_real[N][M] = {:s};
+constexpr float X_imag[N][M] = {:s};
+
+constexpr float R_real[N][M] = {:s};
+constexpr float R_imag[N][M] = {:s};
+
+#endif //__TEST_EWMA_COVARIANCE_DATA_HPP__"
+
+content = format(fmt,
+    N,
+    M,
+    wrap_long_line(format_cpp_array(real.(s))),
+    wrap_long_line(format_cpp_array(imag.(s))),
+    wrap_long_line(format_cpp_array(real.(Rss))),
+    wrap_long_line(format_cpp_array(imag.(Rss))),
+)
+
+open(joinpath(@__DIR__,"test_ewma_covariance_data.hpp"), "w") do file
+    write(file, content)
+end
+end
+
+
 
 #########################################################
 # Generate Test Data for Eigenvalue Decomposition (EVD) #
@@ -606,13 +662,13 @@ end
 #########################################################
 if  "--top" in ARGS || "--all" in ARGS
 
-DoAs = [-73.0 -5.0 56.0];
+DoAs = [-20 -35 5];
 pa = IsotropicArray([0 0 0 0; -6e-2 -2e-2 2e-2 6e-2])
 Δ = norm(mean(pa.r[:,2:4], dims=2)-mean(pa.r[:,1:3], dims=2))
 f = 3.75e9
 c0 = 299792458.0
-N = Int(60e3)
-SNR = 120 #dB
+N = Int(1e3)
+SNR = 10 #dB
 
 vec_iters = 25
 val_iters = 50
@@ -629,20 +685,18 @@ s = unconditional_signals(P, N)
 n = sqrt(snr2σ²(SNR)/2)*(randn(length(pa), N) + 1im*randn(length(pa), N))
 X = A*s+n
 
+# normalize X before quantization
+# as overflows / huge saturation would 
+# impact estimation quality drastically 
+X = X/maximum(abs.(X))
+
 # Quantize to input data format
 using PythonCall
 jl = pyimport("juliacall")
 fxp = pyimport("fxpmath")
-X = fxp.Fxp.(X, signed=true, n_word=16, n_frac=15, overflow="wrap")
+X = fxp.Fxp.(X, signed=true, n_word=16, n_frac=15, overflow="saturate")
 to_julia_complexf32(x) = pyconvert(ComplexF32, x.get_val())
 X = to_julia_complexf32.(X)
-
-
-# NOTE:
-#   Quantization seems to brutally harm estimation quality! 
-#   Particularly, close source can't be resolved as easy
-#   and much higher Snapshotsize seems to be needed!
-
 
 X1 = X[:, 1:Int(N/4)]
 DoAs_est0 = rad2deg.(qr_esprit(X1, Δ, f; vec_iters=vec_iters, val_iters=val_iters, loading_val=loading_val, clipping_tol = clipping_tol))
@@ -677,8 +731,6 @@ constexpr int axis_packet_size = {:d};
 constexpr float DoAs[N-1] = {:s};
 
 // Estimations for Snapshot Blocks:
-// Quantization seems to brutally harm estimation quality!!
-// Especially, in the presence of realistic noise levels
 constexpr float DoAs_est0[N-1] = {:s};
 constexpr float DoAs_est1[N-1] = {:s};
 constexpr float DoAs_est2[N-1] = {:s};

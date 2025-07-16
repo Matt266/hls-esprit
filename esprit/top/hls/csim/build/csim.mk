@@ -23,7 +23,7 @@ __USE_VCXX_CLANG__ = 1
 
 ObjDir = obj
 
-HLS_SOURCES = ../../../../test_top.cpp ../../../../test_esprit.cpp ../../../../test_mdl.cpp ../../../../test_doa_retrieval.cpp ../../../../test_ls.cpp ../../../../test_covariance.cpp ../../../../test_evd.cpp ../../../../main.cpp ../../../../top.cpp
+HLS_SOURCES = ../../../../test_welford_covariance.cpp ../../../../test_top.cpp ../../../../test_esprit.cpp ../../../../test_mdl.cpp ../../../../test_doa_retrieval.cpp ../../../../test_ls.cpp ../../../../test_evd.cpp ../../../../main.cpp ../../../../top.cpp
 
 override TARGET := csim.exe
 
@@ -84,6 +84,12 @@ all: $(TARGET)
 
 
 
+$(ObjDir)/test_welford_covariance.o: ../../../../test_welford_covariance.cpp $(ObjDir)/.dir
+	$(Echo) "   Compiling ../../../../test_welford_covariance.cpp in $(BuildMode) mode" $(AVE_DIR_DLOG)
+	$(Verb)  $(CXX) -std=gnu++14 ${CCFLAG} -c -MMD -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw -Wno-unknown-pragmas -Wno-unknown-pragmas  $(IFLAG) $(DFLAG) $< -o $@ ; \
+
+-include $(ObjDir)/test_welford_covariance.d
+
 $(ObjDir)/test_top.o: ../../../../test_top.cpp $(ObjDir)/.dir
 	$(Echo) "   Compiling ../../../../test_top.cpp in $(BuildMode) mode" $(AVE_DIR_DLOG)
 	$(Verb)  $(CXX) -std=gnu++14 ${CCFLAG} -c -MMD -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw -Wno-unknown-pragmas -Wno-unknown-pragmas  $(IFLAG) $(DFLAG) $< -o $@ ; \
@@ -113,12 +119,6 @@ $(ObjDir)/test_ls.o: ../../../../test_ls.cpp $(ObjDir)/.dir
 	$(Verb)  $(CXX) -std=gnu++14 ${CCFLAG} -c -MMD -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw -Wno-unknown-pragmas -Wno-unknown-pragmas  $(IFLAG) $(DFLAG) $< -o $@ ; \
 
 -include $(ObjDir)/test_ls.d
-
-$(ObjDir)/test_covariance.o: ../../../../test_covariance.cpp $(ObjDir)/.dir
-	$(Echo) "   Compiling ../../../../test_covariance.cpp in $(BuildMode) mode" $(AVE_DIR_DLOG)
-	$(Verb)  $(CXX) -std=gnu++14 ${CCFLAG} -c -MMD -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw -Wno-unknown-pragmas -Wno-unknown-pragmas  $(IFLAG) $(DFLAG) $< -o $@ ; \
-
--include $(ObjDir)/test_covariance.d
 
 $(ObjDir)/test_evd.o: ../../../../test_evd.cpp $(ObjDir)/.dir
 	$(Echo) "   Compiling ../../../../test_evd.cpp in $(BuildMode) mode" $(AVE_DIR_DLOG)

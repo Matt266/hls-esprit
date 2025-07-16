@@ -67,9 +67,9 @@
       "-hls-sim-headers-dir=C:\\Xilinx\\Vitis_HLS\\2024.1\\include",
       "-Isolver_L1_include_hw",
       "-c",
-      "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\test_evd.cpp"
+      "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\test_welford_covariance.cpp"
     ],
-    "file": "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\test_evd.cpp"
+    "file": "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\test_welford_covariance.cpp"
   },
   {
     "directory": "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit",
@@ -79,9 +79,9 @@
       "-hls-sim-headers-dir=C:\\Xilinx\\Vitis_HLS\\2024.1\\include",
       "-Isolver_L1_include_hw",
       "-c",
-      "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\test_covariance.cpp"
+      "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\test_evd.cpp"
     ],
-    "file": "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\test_covariance.cpp"
+    "file": "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit\\test_evd.cpp"
   },
   {
     "directory": "C:\\Users\\matt\\OneDrive\\Dokumente\\__Master\\Vitis_HLS\\hls-esprit\\esprit",

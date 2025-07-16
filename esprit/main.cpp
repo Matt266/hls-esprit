@@ -1,4 +1,4 @@
-#include "test_covariance.hpp"
+#include "test_welford_covariance.hpp"
 #include "test_evd.hpp"
 #include "test_ls.hpp"
 #include "test_doa_retrieval.hpp"
@@ -16,7 +16,7 @@ int main () {
     int ret;
     printf("Running Test Cases...\n");
 
-    ret = test_covariance(1.2e-6);
+    ret = test_welford_covariance(1.2e-6);
     printf("Covariance Return Value: %d\n", ret);
     if (ret != 0) return ret+10;
 

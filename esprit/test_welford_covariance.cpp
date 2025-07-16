@@ -1,7 +1,7 @@
-#include "test_covariance_data.hpp"
+#include "test_welford_covariance_data.hpp"
 #include "welford_covariance.hpp"
 
-int test_covariance (float tol) {
+int test_welford_covariance (float tol) {
     hls::stream<hls::x_complex<float>> vectorXStrm;
     hls::stream<hls::x_complex<float>> matrixRStrm;
 

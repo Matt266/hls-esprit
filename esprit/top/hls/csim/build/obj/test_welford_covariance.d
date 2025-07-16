@@ -1,5 +1,5 @@
-obj/test_covariance.o: ../../../../test_covariance.cpp \
-  ../../../../test_covariance_data.hpp \
+obj/test_welford_covariance.o: ../../../../test_welford_covariance.cpp \
+  ../../../../test_welford_covariance_data.hpp \
   ../../../../welford_covariance.hpp \
   C:/Xilinx/Vitis_HLS/2024.1/include/hls_stream.h \
   C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h \
