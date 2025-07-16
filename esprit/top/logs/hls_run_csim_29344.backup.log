@@ -1,16 +1,16 @@
-INFO: [vitis-run 60-1548] Creating build summary session with primary output C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top\top.hlsrun_csim_summary, at 07/16/25 12:07:50
+INFO: [vitis-run 60-1548] Creating build summary session with primary output C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top\top.hlsrun_csim_summary, at 07/16/25 16:08:00
 INFO: [vitis-run 82-31] Launching vitis_hls: vitis_hls -nolog -run csim -work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top -config C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg -cmdlineconfig C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/config.cmdline
 
 ****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2024.1 (64-bit)
   **** SW Build 5069499 on May 21 2024
   **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
   **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
-  **** Start of session at: Wed Jul 16 12:07:52 2025
+  **** Start of session at: Wed Jul 16 16:08:02 2025
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 
 source C:/Xilinx/Vitis_HLS/2024.1/scripts/vitis_hls/hls.tcl -notrace
-INFO: [HLS 200-10] For user 'matt' on host 'laptop-matt' (Windows NT_amd64 version 10.0) on Wed Jul 16 12:07:53 +0200 2025
+INFO: [HLS 200-10] For user 'matt' on host 'laptop-matt' (Windows NT_amd64 version 10.0) on Wed Jul 16 16:08:03 +0200 2025
 INFO: [HLS 200-10] In directory 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit'
 INFO: [HLS 200-2005] Using work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top 
 INFO: [HLS 200-1505] Using default flow_target 'vivado'
@@ -82,6 +82,10 @@ INFO: [HLS 200-1465] Applying ini 'tb.file=test_welford_covariance.cpp' from C:/
 INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_welford_covariance.cpp' to the project
 INFO: [HLS 200-1465] Applying ini 'tb.file=test_welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(55)
 INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_welford_covariance.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ewma_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(56)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ewma_covariance.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ewma_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(57)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ewma_covariance.hpp' to the project
 INFO: [HLS 200-1465] Applying ini 'tb.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15)
 INFO: [HLS 200-1465] Applying ini 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7)
 INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4)
@@ -107,9 +111,34 @@ INFO: [HLS 200-1465] Applying ini 'syn.rtl.reset=state' from C:/Users/matt/OneDr
 INFO: [SIM 211-2] *************** CSIM start ***************
 INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
 INFO: [HLS 200-2036] Building debug C Simulation binaries
+   Compiling ../../../../test_ewma_covariance.cpp in debug mode
    Compiling ../../../../test_welford_covariance.cpp in debug mode
    Compiling ../../../../test_top.cpp in debug mode
-csim.mk:94: recipe for target 'obj/test_top.o' failed
+   Compiling ../../../../test_esprit.cpp in debug mode
+   Compiling ../../../../test_mdl.cpp in debug mode
+   Compiling ../../../../test_doa_retrieval.cpp in debug mode
+   Compiling ../../../../test_ls.cpp in debug mode
+   Compiling ../../../../test_evd.cpp in debug mode
+   Compiling ../../../../main.cpp in debug mode
+   Compiling ../../../../top.cpp in debug mode
+   Generating csim.exe
+In file included from ../../../../test_ewma_covariance.cpp:2:
+In file included from ../../../../ewma_covariance.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
 In file included from ../../../../test_welford_covariance.cpp:2:
 In file included from ../../../../welford_covariance.hpp:5:
 In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
@@ -142,51 +171,121 @@ C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro
 C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
 #define __GMP_LIBGMP_DLL 1
         ^
-../../../../test_top.cpp:77:15: error: no matching function for call to 'begin'
-    std::copy(std::begin(expectedDoAs), std::end(expectedDoAs), std::begin(expDoAs));
-              ^~~~~~~~~~
-C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/initializer_list:89:5: note: candidate template ignored: could not match 'initializer_list<_Tp>' against 'const float *'
-    begin(initializer_list<_Tp> __ils) noexcept
-    ^
-C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:48:5: note: candidate template ignored: substitution failure [with _Container = const float *]: member reference base type 'const float *' is not a structure or union
-    begin(_Container& __cont) -> decltype(__cont.begin())
-    ^                                           ~
-C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:58:5: note: candidate template ignored: substitution failure [with _Container = const float *]: member reference base type 'const float *const' is not a structure or union
-    begin(const _Container& __cont) -> decltype(__cont.begin())
-    ^                                                 ~
-C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:87:5: note: candidate template ignored: could not match '_Tp[_Nm]' against 'const float *'
-    begin(_Tp (&__arr)[_Nm]) noexcept
-    ^
-C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:104:31: note: candidate template ignored: could not match 'valarray<_Tp>' against 'const float *'
-  template<typename _Tp> _Tp* begin(valarray<_Tp>&);
-                              ^
-C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:105:37: note: candidate template ignored: could not match 'valarray<_Tp>' against 'const float *'
-  template<typename _Tp> const _Tp* begin(const valarray<_Tp>&);
-                                    ^
-../../../../test_top.cpp:77:41: error: no matching function for call to 'end'
-    std::copy(std::begin(expectedDoAs), std::end(expectedDoAs), std::begin(expDoAs));
-                                        ^~~~~~~~
-C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/initializer_list:99:5: note: candidate template ignored: could not match 'initializer_list<_Tp>' against 'const float *'
-    end(initializer_list<_Tp> __ils) noexcept
-    ^
-C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:68:5: note: candidate template ignored: substitution failure [with _Container = const float *]: member reference base type 'const float *' is not a structure or union
-    end(_Container& __cont) -> decltype(__cont.end())
-    ^                                         ~
-C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:78:5: note: candidate template ignored: substitution failure [with _Container = const float *]: member reference base type 'const float *const' is not a structure or union
-    end(const _Container& __cont) -> decltype(__cont.end())
-    ^                                               ~
-C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:97:5: note: candidate template ignored: could not match '_Tp[_Nm]' against 'const float *'
-    end(_Tp (&__arr)[_Nm]) noexcept
-    ^
-C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:106:31: note: candidate template ignored: could not match 'valarray<_Tp>' against 'const float *'
-  template<typename _Tp> _Tp* end(valarray<_Tp>&);
-                              ^
-C:/Xilinx/Vitis_HLS/2024.1/tps/mingw/10.0.0/win64.o/nt/include/c++/9.5.0/bits/range_access.h:107:37: note: candidate template ignored: could not match 'valarray<_Tp>' against 'const float *'
-  template<typename _Tp> const _Tp* end(const valarray<_Tp>&);
-                                    ^
-1 warning and 2 errors generated.
-make: *** [obj/test_top.o] Error 1
-ERROR: [SIM 211-100] 'csim_design' failed: compilation error(s).
+1 warning generated.
+In file included from ../../../../test_esprit.cpp:2:
+In file included from ../../../../esprit.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../test_mdl.cpp:2:
+In file included from ../../../../mdl.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../test_doa_retrieval.cpp:2:
+In file included from ../../../../doa_retrieval.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../test_ls.cpp:2:
+In file included from ../../../../least_squares.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../test_evd.cpp:2:
+In file included from ../../../../qr_iteration.hpp:5:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:13:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_fixed.h:9:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../top.cpp:1:
+In file included from ../../../../top.hpp:4:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/ap_int.h:10:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_common.h:658:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+Float Machine precision: 1.19209e-07
+Running Test Cases...
+Welford Covariance Return Value: 0
+EVD Return Value: 0
+Least Squares Return Value: 0
+DoA Retrieval Return Value: 0
+MDL Return Value: 0
+ESPRIT Return Value: 0
+Top Return Value: 0
+ERROR [HLS SIM]: deadlock detected when simulating hls::tasks.
+Execute C simulation in debug mode in the GUI and examine the source code location of all the blocked hls::stream::read() calls to debug.
+@E Simulation failed: Function 'main' returns nonzero value '3'.
+ERROR: [SIM 211-100] 'csim_design' failed: nonzero return value.
 INFO: [SIM 211-3] *************** CSIM finish ***************
 ERROR: 4
-INFO: [HLS 200-112] Total CPU user time: 3 seconds. Total CPU system time: 2 seconds. Total elapsed time: 19.035 seconds; peak allocated memory: 236.848 MB.
+INFO: [HLS 200-112] Total CPU user time: 3 seconds. Total CPU system time: 2 seconds. Total elapsed time: 96.597 seconds; peak allocated memory: 232.234 MB.

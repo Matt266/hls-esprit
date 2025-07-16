@@ -82,8 +82,8 @@ constexpr int M = {:d};
 constexpr float X_real[N][M] = {:s};
 constexpr float X_imag[N][M] = {:s};
 
-constexpr float R_real[N][M] = {:s};
-constexpr float R_imag[N][M] = {:s};
+constexpr float R_real[N][N] = {:s};
+constexpr float R_imag[N][N] = {:s};
 
 #endif //__TEST_WELFORD_COVARIANCE_DATA_HPP__"
 
@@ -122,9 +122,9 @@ P = [1.0 0.5 0.2 0.1
      0.2 0.5 1.0 0.5
      0.1 0.2 0.5 1.4]
 N = 4
-M = Int(2000)
+M = Int(500)
 s = ComplexF32.(unconditional_signals(P, M, norm=false))
-Rss = ewma_covariance(s, 400)
+Rss = ewma_covariance(s, 100)
 
 fmt = 
 raw"#ifndef __TEST_EWMA_COVARIANCE_DATA_HPP__
@@ -136,8 +136,8 @@ constexpr int M = {:d};
 constexpr float X_real[N][M] = {:s};
 constexpr float X_imag[N][M] = {:s};
 
-constexpr float R_real[N][M] = {:s};
-constexpr float R_imag[N][M] = {:s};
+constexpr float R_real[N][N] = {:s};
+constexpr float R_imag[N][N] = {:s};
 
 #endif //__TEST_EWMA_COVARIANCE_DATA_HPP__"
 

@@ -12,6 +12,7 @@
     "esprit\\test_welford_covariance.cpp": "esprit",
     "esprit\\test_ls.hpp": "esprit",
     "esprit\\esprit.hpp": "esprit",
+    "esprit\\test_ewma_covariance.cpp": "esprit",
     "esprit\\test_mdl_data.hpp": "esprit",
     "esprit\\test_top.cpp": "esprit",
     "esprit\\test_welford_covariance.hpp": "esprit",

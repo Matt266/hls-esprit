@@ -23,7 +23,7 @@ __USE_VCXX_CLANG__ = 1
 
 ObjDir = obj
 
-HLS_SOURCES = ../../../../test_welford_covariance.cpp ../../../../test_top.cpp ../../../../test_esprit.cpp ../../../../test_mdl.cpp ../../../../test_doa_retrieval.cpp ../../../../test_ls.cpp ../../../../test_evd.cpp ../../../../main.cpp ../../../../top.cpp
+HLS_SOURCES = ../../../../test_ewma_covariance.cpp ../../../../test_welford_covariance.cpp ../../../../test_top.cpp ../../../../test_esprit.cpp ../../../../test_mdl.cpp ../../../../test_doa_retrieval.cpp ../../../../test_ls.cpp ../../../../test_evd.cpp ../../../../main.cpp ../../../../top.cpp
 
 override TARGET := csim.exe
 
@@ -83,6 +83,12 @@ include ./Makefile.rules
 all: $(TARGET)
 
 
+
+$(ObjDir)/test_ewma_covariance.o: ../../../../test_ewma_covariance.cpp $(ObjDir)/.dir
+	$(Echo) "   Compiling ../../../../test_ewma_covariance.cpp in $(BuildMode) mode" $(AVE_DIR_DLOG)
+	$(Verb)  $(CXX) -std=gnu++14 ${CCFLAG} -c -MMD -IC:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw -Wno-unknown-pragmas -Wno-unknown-pragmas  $(IFLAG) $(DFLAG) $< -o $@ ; \
+
+-include $(ObjDir)/test_ewma_covariance.d
 
 $(ObjDir)/test_welford_covariance.o: ../../../../test_welford_covariance.cpp $(ObjDir)/.dir
 	$(Echo) "   Compiling ../../../../test_welford_covariance.cpp in $(BuildMode) mode" $(AVE_DIR_DLOG)

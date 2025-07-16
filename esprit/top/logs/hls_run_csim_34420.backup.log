@@ -1,0 +1,1273 @@
+INFO: [vitis-run 60-1548] Creating build summary session with primary output C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top\top.hlsrun_csim_summary, at 07/16/25 15:55:47
+INFO: [vitis-run 82-31] Launching vitis_hls: vitis_hls -nolog -run csim -work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top -config C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg -cmdlineconfig C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/config.cmdline
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2024.1 (64-bit)
+  **** SW Build 5069499 on May 21 2024
+  **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+  **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+  **** Start of session at: Wed Jul 16 15:55:49 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source C:/Xilinx/Vitis_HLS/2024.1/scripts/vitis_hls/hls.tcl -notrace
+INFO: [HLS 200-10] For user 'matt' on host 'laptop-matt' (Windows NT_amd64 version 10.0) on Wed Jul 16 15:55:50 +0200 2025
+INFO: [HLS 200-10] In directory 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit'
+INFO: [HLS 200-2005] Using work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'syn.file=welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(23)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/welford_covariance.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=qr_iteration.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(24)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/qr_iteration.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(25)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=top.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(26)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=least_squares.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(27)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/least_squares.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(28)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/doa_retrieval.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(29)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/mdl.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit_utils.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(30)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit_utils.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(31)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/esprit.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=ewma_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(32)
+INFO: [HLS 200-10] Adding design file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/ewma_covariance.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(16)
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(33)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=main.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(34)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/main.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(35)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_evd.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(36)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_evd.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(37)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(38)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ls.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(39)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ls.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(40)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(41)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_doa_retrieval.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(42)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_doa_retrieval.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(43)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(44)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_mdl.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(45)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_mdl.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_esprit_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(46)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(47)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_esprit.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(48)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_esprit.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_top_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(49)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_top_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_top.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(50)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_top.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_top.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(51)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_top.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_ewma_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(52)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ewma_covariance_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\test_welford_covariance_data.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(53)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_welford_covariance_data.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_welford_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(54)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_welford_covariance.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_welford_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(55)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_welford_covariance.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ewma_covariance.cpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(56)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ewma_covariance.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=test_ewma_covariance.hpp' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(57)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/test_ewma_covariance.hpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.cflags=-Isolver_L1_include_hw' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(15)
+INFO: [HLS 200-1465] Applying ini 'syn.top=top' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(7)
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'part=xczu48dr-ffvg1517-2-e' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xczu48dr-ffvg1517-2-e'
+INFO: [HLS 200-1465] Applying ini 'clock=100MHz' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(8)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying ini 'cosim.rtl=vhdl' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(14)
+INFO: [HLS 200-1465] Applying ini 'csim.clean=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(12)
+INFO: [HLS 200-1465] Applying ini 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13)
+INFO: [HLS 200-1465] Applying ini 'package.ip.description=ESPRIT DoA Estimator for Fixed-size ULAs' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17)
+INFO: [HLS 200-1465] Applying ini 'package.ip.display_name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18)
+INFO: [HLS 200-1465] Applying ini 'package.ip.library=othr' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19)
+INFO: [HLS 200-1465] Applying ini 'package.ip.name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20)
+INFO: [HLS 200-1465] Applying ini 'package.ip.version=1.0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21)
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5)
+INFO: [HLS 200-1465] Applying ini 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11)
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_auto_restart_counter=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(9)
+INFO: [HLS 200-1465] Applying ini 'syn.interface.s_axilite_sw_reset=1' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(10)
+INFO: [HLS 200-1465] Applying ini 'syn.rtl.reset=state' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(22)
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+   Compiling ../../../../test_ewma_covariance.cpp in debug mode
+csim.mk:88: recipe for target 'obj/test_ewma_covariance.o' failed
+In file included from ../../../../test_ewma_covariance.cpp:2:
+In file included from ../../../../ewma_covariance.hpp:6:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_math.h:27:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_half.h:26:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/hls_fpo.h:140:
+In file included from C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/Vitis_HLS/2024.1/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+In file included from ../../../../test_ewma_covariance.cpp:2:
+../../../../ewma_covariance.hpp:92:5: error: no matching function for call to 'output_rstrm'
+    output_rstrm<N>(localRStrm, matrixRStrm);
+    ^~~~~~~~~~~~~~~
+../../../../test_ewma_covariance.cpp:16:5: note: in instantiation of function template specialization 'ewma_covariance<4, c1>' requested here
+    ewma_covariance<N, class c1>(M, vectorXStrm, matrixRStrm);
+    ^
+../../../../ewma_covariance.hpp:74:6: note: candidate function template not viable: no known conversion from 'hls::stream<float>' to 'hls::stream<hls::x_complex<float>> &' for 1st argument
+void output_rstrm(hls::stream<hls::x_complex<float>> &inMatrixRStrm, hls::stream<hls::x_complex<float>> &outMatrixRStrm){
+     ^
+../../../../ewma_covariance.hpp:34:33: error: invalid operands to binary expression ('float' and 'x_complex<float>')
+            R[r][c] = (1-lambda)*(X[r]-mean_next[r])*hls::x_conj(X[c]-mean_next[c]) + lambda*R[r][c];
+                      ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~
+../../../../ewma_covariance.hpp:55:5: note: in instantiation of function template specialization 'ewma_update_single<4>' requested here
+    ewma_update_single<N>(vectorXStrm, lambda, mean, mean_next, R);
+    ^
+../../../../ewma_covariance.hpp:91:35: note: in instantiation of function template specialization 'ewma_task<4>' requested here
+    hls_thread_local hls::task t1(ewma_task<N>, lambdaStrm, vectorXStrm, matrixRStrm);
+                                  ^
+../../../../test_ewma_covariance.cpp:16:5: note: in instantiation of function template specialization 'ewma_covariance<4, c1>' requested here
+    ewma_covariance<N, class c1>(M, vectorXStrm, matrixRStrm);
+    ^
+C:/Xilinx/Vitis_HLS/2024.1/include/hls_x_complex.h:368:33: note: candidate function [with T1 = float] not viable: expects an lvalue for 2nd argument
+typename x_complex<T1>::MULT_RT operator*(const T1 &lhs, x_complex<T1> &rhs) {
+                                ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7075:1: note: candidate template ignored: could not match 'ap_private' against 'x_complex'
+OPS_MIX_FLOAT(float)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7070:3: note: expanded from macro 'OPS_MIX_FLOAT'
+  OP_BIN_MIX_FLOAT(*, C_TYPE) \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7057:17: note: expanded from macro 'OP_BIN_MIX_FLOAT'
+  INLINE C_TYPE operator BIN_OP(C_TYPE i_op,                          \
+                ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7075:1: note: candidate template ignored: could not match 'ap_private<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7070:3: note: expanded from macro 'OPS_MIX_FLOAT'
+  OP_BIN_MIX_FLOAT(*, C_TYPE) \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7063:17: note: expanded from macro 'OP_BIN_MIX_FLOAT'
+  INLINE C_TYPE operator BIN_OP(const ap_private<_AP_W, _AP_S>& op,   \
+                ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7076:1: note: candidate template ignored: could not match 'ap_private' against 'x_complex'
+OPS_MIX_FLOAT(double)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7070:3: note: expanded from macro 'OPS_MIX_FLOAT'
+  OP_BIN_MIX_FLOAT(*, C_TYPE) \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7057:17: note: expanded from macro 'OP_BIN_MIX_FLOAT'
+  INLINE C_TYPE operator BIN_OP(C_TYPE i_op,                          \
+                ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7076:1: note: candidate template ignored: could not match 'ap_private<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7070:3: note: expanded from macro 'OPS_MIX_FLOAT'
+  OP_BIN_MIX_FLOAT(*, C_TYPE) \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7063:17: note: expanded from macro 'OP_BIN_MIX_FLOAT'
+  INLINE C_TYPE operator BIN_OP(const ap_private<_AP_W, _AP_S>& op,   \
+                ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7180:1: note: candidate template ignored: could not match 'ap_private' against 'x_complex'
+OPS_MIX_INT(bool, 1, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7092:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(C_TYPE i_op, const ap_private<_AP_W, _AP_S>& op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7180:1: note: candidate template ignored: could not match 'ap_private<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7098:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(const ap_private<_AP_W, _AP_S>& op, C_TYPE i_op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7181:1: note: candidate template ignored: could not match 'ap_private' against 'x_complex'
+OPS_MIX_INT(char, 8, CHAR_IS_SIGNED)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7092:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(C_TYPE i_op, const ap_private<_AP_W, _AP_S>& op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7181:1: note: candidate template ignored: could not match 'ap_private<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7098:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(const ap_private<_AP_W, _AP_S>& op, C_TYPE i_op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7182:1: note: candidate template ignored: could not match 'ap_private' against 'x_complex'
+OPS_MIX_INT(signed char, 8, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7092:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(C_TYPE i_op, const ap_private<_AP_W, _AP_S>& op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7182:1: note: candidate template ignored: could not match 'ap_private<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7098:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(const ap_private<_AP_W, _AP_S>& op, C_TYPE i_op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7183:1: note: candidate template ignored: could not match 'ap_private' against 'x_complex'
+OPS_MIX_INT(unsigned char, 8, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7092:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(C_TYPE i_op, const ap_private<_AP_W, _AP_S>& op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7183:1: note: candidate template ignored: could not match 'ap_private<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7098:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(const ap_private<_AP_W, _AP_S>& op, C_TYPE i_op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7184:1: note: candidate template ignored: could not match 'ap_private' against 'x_complex'
+OPS_MIX_INT(short, sizeof(short) * 8, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7092:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(C_TYPE i_op, const ap_private<_AP_W, _AP_S>& op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7184:1: note: candidate template ignored: could not match 'ap_private<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7098:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(const ap_private<_AP_W, _AP_S>& op, C_TYPE i_op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7185:1: note: candidate template ignored: could not match 'ap_private' against 'x_complex'
+OPS_MIX_INT(unsigned short, sizeof(unsigned short) * 8, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7092:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(C_TYPE i_op, const ap_private<_AP_W, _AP_S>& op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7185:1: note: candidate template ignored: could not match 'ap_private<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7098:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(const ap_private<_AP_W, _AP_S>& op, C_TYPE i_op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7186:1: note: candidate template ignored: could not match 'ap_private' against 'x_complex'
+OPS_MIX_INT(int, sizeof(int) * 8, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7092:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(C_TYPE i_op, const ap_private<_AP_W, _AP_S>& op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7186:1: note: candidate template ignored: could not match 'ap_private<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7098:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(const ap_private<_AP_W, _AP_S>& op, C_TYPE i_op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7187:1: note: candidate template ignored: could not match 'ap_private' against 'x_complex'
+OPS_MIX_INT(unsigned int, sizeof(unsigned int) * 8, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7092:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(C_TYPE i_op, const ap_private<_AP_W, _AP_S>& op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7187:1: note: candidate template ignored: could not match 'ap_private<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7098:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(const ap_private<_AP_W, _AP_S>& op, C_TYPE i_op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7188:1: note: candidate template ignored: could not match 'ap_private' against 'x_complex'
+OPS_MIX_INT(long, sizeof(long) * 8, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7092:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(C_TYPE i_op, const ap_private<_AP_W, _AP_S>& op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7188:1: note: candidate template ignored: could not match 'ap_private<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7098:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(const ap_private<_AP_W, _AP_S>& op, C_TYPE i_op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7189:1: note: candidate template ignored: could not match 'ap_private' against 'x_complex'
+OPS_MIX_INT(unsigned long, sizeof(unsigned long) * 8, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7092:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(C_TYPE i_op, const ap_private<_AP_W, _AP_S>& op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7189:1: note: candidate template ignored: could not match 'ap_private<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7098:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(const ap_private<_AP_W, _AP_S>& op, C_TYPE i_op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7190:1: note: candidate template ignored: could not match 'ap_private' against 'x_complex'
+OPS_MIX_INT(ap_slong, sizeof(ap_slong) * 8, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7092:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(C_TYPE i_op, const ap_private<_AP_W, _AP_S>& op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7190:1: note: candidate template ignored: could not match 'ap_private<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7098:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(const ap_private<_AP_W, _AP_S>& op, C_TYPE i_op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7191:1: note: candidate template ignored: could not match 'ap_private' against 'x_complex'
+OPS_MIX_INT(ap_ulong, sizeof(ap_ulong) * 8, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7092:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(C_TYPE i_op, const ap_private<_AP_W, _AP_S>& op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7191:1: note: candidate template ignored: could not match 'ap_private<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7151:3: note: expanded from macro 'OPS_MIX_INT'
+  OP_BIN_MIX_INT(*, C_TYPE, (_AP_W2), (_AP_S2), mult)    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7098:7: note: expanded from macro 'OP_BIN_MIX_INT'
+      operator BIN_OP(const ap_private<_AP_W, _AP_S>& op, C_TYPE i_op) {       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7248:1: note: candidate template ignored: could not match '_private_range_ref<_AP_W1, _AP_S1>' against 'float'
+OP_BIN_MIX_RANGE(*, mult)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7205:3: note: expanded from macro 'OP_BIN_MIX_RANGE'
+  operator BIN_OP(const _private_range_ref<_AP_W1, _AP_S1>& op1,            \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7248:1: note: candidate template ignored: could not match 'ap_private<_AP_W1, _AP_S1>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7212:3: note: expanded from macro 'OP_BIN_MIX_RANGE'
+  operator BIN_OP(const ap_private<_AP_W1, _AP_S1>& op1,                    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7335:1: note: candidate template ignored: could not match '_private_bit_ref<_AP_W1, _AP_S1>' against 'float'
+OP_BIN_MIX_BIT(*, mult)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7281:3: note: expanded from macro 'OP_BIN_MIX_BIT'
+  operator BIN_OP(const _private_bit_ref<_AP_W1, _AP_S1>& op1,                \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7335:1: note: candidate template ignored: could not match 'ap_private<_AP_W1, _AP_S1>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7287:3: note: expanded from macro 'OP_BIN_MIX_BIT'
+  operator BIN_OP(const ap_private<_AP_W1, _AP_S1>& op1,                      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7432:1: note: candidate template ignored: could not match '_private_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_MIX_INT(bool, 1, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7405:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(const _private_range_ref<_AP_W, _AP_S>& op,              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7432:1: note: candidate template ignored: could not match '_private_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7414:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(C_TYPE op2,                                              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7433:1: note: candidate template ignored: could not match '_private_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_MIX_INT(char, 8, CHAR_IS_SIGNED)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7405:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(const _private_range_ref<_AP_W, _AP_S>& op,              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7433:1: note: candidate template ignored: could not match '_private_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7414:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(C_TYPE op2,                                              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7434:1: note: candidate template ignored: could not match '_private_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_MIX_INT(signed char, 8, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7405:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(const _private_range_ref<_AP_W, _AP_S>& op,              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7434:1: note: candidate template ignored: could not match '_private_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7414:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(C_TYPE op2,                                              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7435:1: note: candidate template ignored: could not match '_private_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_MIX_INT(unsigned char, 8, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7405:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(const _private_range_ref<_AP_W, _AP_S>& op,              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7435:1: note: candidate template ignored: could not match '_private_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7414:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(C_TYPE op2,                                              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7436:1: note: candidate template ignored: could not match '_private_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_MIX_INT(short, sizeof(short) * 8, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7405:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(const _private_range_ref<_AP_W, _AP_S>& op,              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7436:1: note: candidate template ignored: could not match '_private_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7414:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(C_TYPE op2,                                              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7437:1: note: candidate template ignored: could not match '_private_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_MIX_INT(unsigned short, sizeof(unsigned short) * 8, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7405:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(const _private_range_ref<_AP_W, _AP_S>& op,              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7437:1: note: candidate template ignored: could not match '_private_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7414:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(C_TYPE op2,                                              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7438:1: note: candidate template ignored: could not match '_private_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_MIX_INT(int, sizeof(int) * 8, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7405:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(const _private_range_ref<_AP_W, _AP_S>& op,              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7438:1: note: candidate template ignored: could not match '_private_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7414:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(C_TYPE op2,                                              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7439:1: note: candidate template ignored: could not match '_private_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_MIX_INT(unsigned int, sizeof(unsigned int) * 8, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7405:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(const _private_range_ref<_AP_W, _AP_S>& op,              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7439:1: note: candidate template ignored: could not match '_private_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7414:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(C_TYPE op2,                                              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7440:1: note: candidate template ignored: could not match '_private_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_MIX_INT(long, sizeof(long) * 8, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7405:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(const _private_range_ref<_AP_W, _AP_S>& op,              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7440:1: note: candidate template ignored: could not match '_private_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7414:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(C_TYPE op2,                                              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7441:1: note: candidate template ignored: could not match '_private_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_MIX_INT(unsigned long, sizeof(unsigned long) * 8, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7405:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(const _private_range_ref<_AP_W, _AP_S>& op,              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7441:1: note: candidate template ignored: could not match '_private_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7414:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(C_TYPE op2,                                              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7442:1: note: candidate template ignored: could not match '_private_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_MIX_INT(ap_slong, sizeof(ap_slong) * 8, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7405:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(const _private_range_ref<_AP_W, _AP_S>& op,              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7442:1: note: candidate template ignored: could not match '_private_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7414:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(C_TYPE op2,                                              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7443:1: note: candidate template ignored: could not match '_private_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_MIX_INT(ap_ulong, sizeof(ap_ulong) * 8, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7405:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(const _private_range_ref<_AP_W, _AP_S>& op,              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7443:1: note: candidate template ignored: could not match '_private_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7423:3: note: expanded from macro 'REF_BIN_MIX_INT'
+  REF_BIN_OP_MIX_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7414:7: note: expanded from macro 'REF_BIN_OP_MIX_INT'
+      operator BIN_OP(C_TYPE op2,                                              \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7459:1: note: candidate template ignored: could not match '_private_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_OP(*, mult)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_private.h:7451:7: note: expanded from macro 'REF_BIN_OP'
+      operator BIN_OP(const _private_range_ref<_AP_W, _AP_S>& lhs,            \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1506:1: note: candidate template ignored: could not match 'ap_int_base<_AP_W, _AP_S>' against 'float'
+OP_BIN_AP(*, mult)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1494:7: note: expanded from macro 'OP_BIN_AP'
+      operator Sym(const ap_int_base<_AP_W, _AP_S>& op,                       \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1582:1: note: candidate template ignored: could not match 'ap_int_base' against 'x_complex'
+ALL_OP_WITH_FLOAT(float)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1577:3: note: expanded from macro 'ALL_OP_WITH_FLOAT'
+  OP_BIN_WITH_FLOAT(*, C_TYPE) \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1564:39: note: expanded from macro 'OP_BIN_WITH_FLOAT'
+  HLS_CONSTEXPR INLINE NODEBUG C_TYPE operator BIN_OP(C_TYPE i_op,                           \
+                                      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1582:1: note: candidate template ignored: could not match 'ap_int_base<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1577:3: note: expanded from macro 'ALL_OP_WITH_FLOAT'
+  OP_BIN_WITH_FLOAT(*, C_TYPE) \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1570:39: note: expanded from macro 'OP_BIN_WITH_FLOAT'
+  HLS_CONSTEXPR INLINE NODEBUG C_TYPE operator BIN_OP(const ap_int_base<_AP_W, _AP_S>& op,   \
+                                      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1583:1: note: candidate template ignored: could not match 'ap_int_base' against 'x_complex'
+ALL_OP_WITH_FLOAT(double)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1577:3: note: expanded from macro 'ALL_OP_WITH_FLOAT'
+  OP_BIN_WITH_FLOAT(*, C_TYPE) \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1564:39: note: expanded from macro 'OP_BIN_WITH_FLOAT'
+  HLS_CONSTEXPR INLINE NODEBUG C_TYPE operator BIN_OP(C_TYPE i_op,                           \
+                                      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1583:1: note: candidate template ignored: could not match 'ap_int_base<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1577:3: note: expanded from macro 'ALL_OP_WITH_FLOAT'
+  OP_BIN_WITH_FLOAT(*, C_TYPE) \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1570:39: note: expanded from macro 'OP_BIN_WITH_FLOAT'
+  HLS_CONSTEXPR INLINE NODEBUG C_TYPE operator BIN_OP(const ap_int_base<_AP_W, _AP_S>& op,   \
+                                      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1607:1: note: candidate template ignored: could not match 'ap_int_base' against 'x_complex'
+ALL_OP_WITH_HALF(half)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1602:3: note: expanded from macro 'ALL_OP_WITH_HALF'
+  OP_BIN_WITH_HALF(*, C_TYPE) \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1589:25: note: expanded from macro 'OP_BIN_WITH_HALF'
+  INLINE NODEBUG C_TYPE operator BIN_OP(C_TYPE i_op,                           \
+                        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1607:1: note: candidate template ignored: could not match 'ap_int_base<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1602:3: note: expanded from macro 'ALL_OP_WITH_HALF'
+  OP_BIN_WITH_HALF(*, C_TYPE) \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1595:25: note: expanded from macro 'OP_BIN_WITH_HALF'
+  INLINE NODEBUG C_TYPE operator BIN_OP(const ap_int_base<_AP_W, _AP_S>& op,   \
+                        ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1639:1: note: candidate template ignored: could not match 'ap_int_base' against 'x_complex'
+ALL_OP_BIN_WITH_INT(bool, 1, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1619:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(C_TYPE i_op, const ap_int_base<_AP_W, _AP_S>& op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1639:1: note: candidate template ignored: could not match 'ap_int_base<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1625:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(const ap_int_base<_AP_W, _AP_S>& op, C_TYPE i_op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1640:1: note: candidate template ignored: could not match 'ap_int_base' against 'x_complex'
+ALL_OP_BIN_WITH_INT(char, 8, CHAR_IS_SIGNED)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1619:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(C_TYPE i_op, const ap_int_base<_AP_W, _AP_S>& op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1640:1: note: candidate template ignored: could not match 'ap_int_base<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1625:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(const ap_int_base<_AP_W, _AP_S>& op, C_TYPE i_op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1641:1: note: candidate template ignored: could not match 'ap_int_base' against 'x_complex'
+ALL_OP_BIN_WITH_INT(signed char, 8, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1619:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(C_TYPE i_op, const ap_int_base<_AP_W, _AP_S>& op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1641:1: note: candidate template ignored: could not match 'ap_int_base<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1625:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(const ap_int_base<_AP_W, _AP_S>& op, C_TYPE i_op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1642:1: note: candidate template ignored: could not match 'ap_int_base' against 'x_complex'
+ALL_OP_BIN_WITH_INT(unsigned char, 8, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1619:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(C_TYPE i_op, const ap_int_base<_AP_W, _AP_S>& op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1642:1: note: candidate template ignored: could not match 'ap_int_base<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1625:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(const ap_int_base<_AP_W, _AP_S>& op, C_TYPE i_op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1643:1: note: candidate template ignored: could not match 'ap_int_base' against 'x_complex'
+ALL_OP_BIN_WITH_INT(short, _AP_SIZE_short, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1619:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(C_TYPE i_op, const ap_int_base<_AP_W, _AP_S>& op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1643:1: note: candidate template ignored: could not match 'ap_int_base<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1625:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(const ap_int_base<_AP_W, _AP_S>& op, C_TYPE i_op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1644:1: note: candidate template ignored: could not match 'ap_int_base' against 'x_complex'
+ALL_OP_BIN_WITH_INT(unsigned short, _AP_SIZE_short, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1619:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(C_TYPE i_op, const ap_int_base<_AP_W, _AP_S>& op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1644:1: note: candidate template ignored: could not match 'ap_int_base<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1625:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(const ap_int_base<_AP_W, _AP_S>& op, C_TYPE i_op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1645:1: note: candidate template ignored: could not match 'ap_int_base' against 'x_complex'
+ALL_OP_BIN_WITH_INT(int, _AP_SIZE_int, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1619:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(C_TYPE i_op, const ap_int_base<_AP_W, _AP_S>& op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1645:1: note: candidate template ignored: could not match 'ap_int_base<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1625:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(const ap_int_base<_AP_W, _AP_S>& op, C_TYPE i_op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1646:1: note: candidate template ignored: could not match 'ap_int_base' against 'x_complex'
+ALL_OP_BIN_WITH_INT(unsigned int, _AP_SIZE_int, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1619:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(C_TYPE i_op, const ap_int_base<_AP_W, _AP_S>& op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1646:1: note: candidate template ignored: could not match 'ap_int_base<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1625:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(const ap_int_base<_AP_W, _AP_S>& op, C_TYPE i_op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1647:1: note: candidate template ignored: could not match 'ap_int_base' against 'x_complex'
+ALL_OP_BIN_WITH_INT(long, _AP_SIZE_long, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1619:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(C_TYPE i_op, const ap_int_base<_AP_W, _AP_S>& op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1647:1: note: candidate template ignored: could not match 'ap_int_base<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1625:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(const ap_int_base<_AP_W, _AP_S>& op, C_TYPE i_op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1648:1: note: candidate template ignored: could not match 'ap_int_base' against 'x_complex'
+ALL_OP_BIN_WITH_INT(unsigned long, _AP_SIZE_long, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1619:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(C_TYPE i_op, const ap_int_base<_AP_W, _AP_S>& op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1648:1: note: candidate template ignored: could not match 'ap_int_base<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1625:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(const ap_int_base<_AP_W, _AP_S>& op, C_TYPE i_op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1649:1: note: candidate template ignored: could not match 'ap_int_base' against 'x_complex'
+ALL_OP_BIN_WITH_INT(ap_slong, _AP_SIZE_ap_slong, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1619:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(C_TYPE i_op, const ap_int_base<_AP_W, _AP_S>& op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1649:1: note: candidate template ignored: could not match 'ap_int_base<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1625:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(const ap_int_base<_AP_W, _AP_S>& op, C_TYPE i_op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1650:1: note: candidate template ignored: could not match 'ap_int_base' against 'x_complex'
+ALL_OP_BIN_WITH_INT(ap_ulong, _AP_SIZE_ap_slong, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1619:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(C_TYPE i_op, const ap_int_base<_AP_W, _AP_S>& op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1650:1: note: candidate template ignored: could not match 'ap_int_base<_AP_W, _AP_S>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1630:3: note: expanded from macro 'ALL_OP_BIN_WITH_INT'
+  OP_BIN_WITH_INT(*, C_TYPE, _AP_W2, _AP_S2, mult)  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1625:3: note: expanded from macro 'OP_BIN_WITH_INT'
+  operator BIN_OP(const ap_int_base<_AP_W, _AP_S>& op, C_TYPE i_op) {      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1863:1: note: candidate template ignored: could not match 'ap_range_ref<_AP_W1, _AP_S1>' against 'float'
+OP_BIN_WITH_RANGE(*, mult)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1849:3: note: expanded from macro 'OP_BIN_WITH_RANGE'
+  operator BIN_OP(const ap_range_ref<_AP_W1, _AP_S1>& op1,                   \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1863:1: note: candidate template ignored: could not match 'ap_int_base<_AP_W1, _AP_S1>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1856:3: note: expanded from macro 'OP_BIN_WITH_RANGE'
+  operator BIN_OP(const ap_int_base<_AP_W1, _AP_S1>& op1,                    \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1972:1: note: candidate template ignored: could not match 'ap_int_base<_AP_W1, _AP_S1>' against 'float'
+OP_BIN_WITH_BIT(*, mult)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1959:3: note: expanded from macro 'OP_BIN_WITH_BIT'
+  operator BIN_OP(const ap_int_base<_AP_W1, _AP_S1>& op1,                      \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1972:1: note: candidate template ignored: could not match 'ap_bit_ref<_AP_W1, _AP_S1>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_base.h:1965:3: note: expanded from macro 'OP_BIN_WITH_BIT'
+  operator BIN_OP(const ap_bit_ref<_AP_W1, _AP_S1>& op1,                       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1095:1: note: candidate template ignored: could not match 'ap_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_OP_WITH_INT_ARITH(bool, 1, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1075:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(const ap_range_ref<_AP_W, _AP_S>& op, C_TYPE op2) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1095:1: note: candidate template ignored: could not match 'ap_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1082:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(C_TYPE op2, const ap_range_ref<_AP_W, _AP_S>& op) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1096:1: note: candidate template ignored: could not match 'ap_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_OP_WITH_INT_ARITH(char, 8, CHAR_IS_SIGNED)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1075:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(const ap_range_ref<_AP_W, _AP_S>& op, C_TYPE op2) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1096:1: note: candidate template ignored: could not match 'ap_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1082:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(C_TYPE op2, const ap_range_ref<_AP_W, _AP_S>& op) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1097:1: note: candidate template ignored: could not match 'ap_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_OP_WITH_INT_ARITH(signed char, 8, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1075:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(const ap_range_ref<_AP_W, _AP_S>& op, C_TYPE op2) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1097:1: note: candidate template ignored: could not match 'ap_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1082:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(C_TYPE op2, const ap_range_ref<_AP_W, _AP_S>& op) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1098:1: note: candidate template ignored: could not match 'ap_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_OP_WITH_INT_ARITH(unsigned char, 8, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1075:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(const ap_range_ref<_AP_W, _AP_S>& op, C_TYPE op2) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1098:1: note: candidate template ignored: could not match 'ap_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1082:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(C_TYPE op2, const ap_range_ref<_AP_W, _AP_S>& op) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1099:1: note: candidate template ignored: could not match 'ap_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_OP_WITH_INT_ARITH(short, _AP_SIZE_short, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1075:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(const ap_range_ref<_AP_W, _AP_S>& op, C_TYPE op2) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1099:1: note: candidate template ignored: could not match 'ap_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1082:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(C_TYPE op2, const ap_range_ref<_AP_W, _AP_S>& op) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1100:1: note: candidate template ignored: could not match 'ap_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_OP_WITH_INT_ARITH(unsigned short, _AP_SIZE_short, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1075:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(const ap_range_ref<_AP_W, _AP_S>& op, C_TYPE op2) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1100:1: note: candidate template ignored: could not match 'ap_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1082:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(C_TYPE op2, const ap_range_ref<_AP_W, _AP_S>& op) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1101:1: note: candidate template ignored: could not match 'ap_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_OP_WITH_INT_ARITH(int, _AP_SIZE_int, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1075:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(const ap_range_ref<_AP_W, _AP_S>& op, C_TYPE op2) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1101:1: note: candidate template ignored: could not match 'ap_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1082:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(C_TYPE op2, const ap_range_ref<_AP_W, _AP_S>& op) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1102:1: note: candidate template ignored: could not match 'ap_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_OP_WITH_INT_ARITH(unsigned int, _AP_SIZE_int, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1075:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(const ap_range_ref<_AP_W, _AP_S>& op, C_TYPE op2) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1102:1: note: candidate template ignored: could not match 'ap_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1082:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(C_TYPE op2, const ap_range_ref<_AP_W, _AP_S>& op) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1103:1: note: candidate template ignored: could not match 'ap_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_OP_WITH_INT_ARITH(long, _AP_SIZE_long, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1075:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(const ap_range_ref<_AP_W, _AP_S>& op, C_TYPE op2) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1103:1: note: candidate template ignored: could not match 'ap_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1082:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(C_TYPE op2, const ap_range_ref<_AP_W, _AP_S>& op) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1104:1: note: candidate template ignored: could not match 'ap_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_OP_WITH_INT_ARITH(unsigned long, _AP_SIZE_long, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1075:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(const ap_range_ref<_AP_W, _AP_S>& op, C_TYPE op2) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1104:1: note: candidate template ignored: could not match 'ap_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1082:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(C_TYPE op2, const ap_range_ref<_AP_W, _AP_S>& op) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1105:1: note: candidate template ignored: could not match 'ap_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_OP_WITH_INT_ARITH(ap_slong, _AP_SIZE_ap_slong, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1075:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(const ap_range_ref<_AP_W, _AP_S>& op, C_TYPE op2) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1105:1: note: candidate template ignored: could not match 'ap_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1082:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(C_TYPE op2, const ap_range_ref<_AP_W, _AP_S>& op) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1106:1: note: candidate template ignored: could not match 'ap_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_OP_WITH_INT_ARITH(ap_ulong, _AP_SIZE_ap_slong, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1075:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(const ap_range_ref<_AP_W, _AP_S>& op, C_TYPE op2) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1106:1: note: candidate template ignored: could not match 'ap_range_ref' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1091:3: note: expanded from macro 'REF_BIN_OP_WITH_INT_ARITH'
+  REF_BIN_OP_WITH_INT(*, mult, C_TYPE, (_AP_W2), (_AP_S2))  \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1082:3: note: expanded from macro 'REF_BIN_OP_WITH_INT'
+  operator BIN_OP(C_TYPE op2, const ap_range_ref<_AP_W, _AP_S>& op) {       \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1148:1: note: candidate template ignored: could not match 'ap_range_ref<_AP_W, _AP_S>' against 'float'
+REF_BIN_OP(*, mult)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1140:7: note: expanded from macro 'REF_BIN_OP'
+      operator BIN_OP(const ap_range_ref<_AP_W, _AP_S>& lhs,                   \
+      ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1197:1: note: candidate template ignored: could not match 'ap_concat_ref<_AP_LW1, _AP_LT1, _AP_LW2, _AP_LT2>' against 'float'
+SYN_CONCAT_REF_BIN_OP(*, mult)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_int_ref.h:1189:3: note: expanded from macro 'SYN_CONCAT_REF_BIN_OP'
+  operator BIN_OP(                                                        \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2372:1: note: candidate template ignored: could not match 'ap_fixed_base<_AP_W, _AP_I, _AP_S, _AP_Q, _AP_O, _AP_N>' against 'float'
+ALL_AF_OP_WITH_INT(bool, 1, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2293:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2372:1: note: candidate template ignored: could not match 'ap_fixed_base' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2302:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2373:1: note: candidate template ignored: could not match 'ap_fixed_base<_AP_W, _AP_I, _AP_S, _AP_Q, _AP_O, _AP_N>' against 'float'
+ALL_AF_OP_WITH_INT(char, 8, CHAR_IS_SIGNED)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2293:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2373:1: note: candidate template ignored: could not match 'ap_fixed_base' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2302:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2374:1: note: candidate template ignored: could not match 'ap_fixed_base<_AP_W, _AP_I, _AP_S, _AP_Q, _AP_O, _AP_N>' against 'float'
+ALL_AF_OP_WITH_INT(signed char, 8, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2293:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2374:1: note: candidate template ignored: could not match 'ap_fixed_base' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2302:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2375:1: note: candidate template ignored: could not match 'ap_fixed_base<_AP_W, _AP_I, _AP_S, _AP_Q, _AP_O, _AP_N>' against 'float'
+ALL_AF_OP_WITH_INT(unsigned char, 8, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2293:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2375:1: note: candidate template ignored: could not match 'ap_fixed_base' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2302:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2376:1: note: candidate template ignored: could not match 'ap_fixed_base<_AP_W, _AP_I, _AP_S, _AP_Q, _AP_O, _AP_N>' against 'float'
+ALL_AF_OP_WITH_INT(short, _AP_SIZE_short, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2293:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2376:1: note: candidate template ignored: could not match 'ap_fixed_base' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2302:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2377:1: note: candidate template ignored: could not match 'ap_fixed_base<_AP_W, _AP_I, _AP_S, _AP_Q, _AP_O, _AP_N>' against 'float'
+ALL_AF_OP_WITH_INT(unsigned short, _AP_SIZE_short, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2293:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2377:1: note: candidate template ignored: could not match 'ap_fixed_base' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2302:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2378:1: note: candidate template ignored: could not match 'ap_fixed_base<_AP_W, _AP_I, _AP_S, _AP_Q, _AP_O, _AP_N>' against 'float'
+ALL_AF_OP_WITH_INT(int, _AP_SIZE_int, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2293:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2378:1: note: candidate template ignored: could not match 'ap_fixed_base' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2302:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2379:1: note: candidate template ignored: could not match 'ap_fixed_base<_AP_W, _AP_I, _AP_S, _AP_Q, _AP_O, _AP_N>' against 'float'
+ALL_AF_OP_WITH_INT(unsigned int, _AP_SIZE_int, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2293:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2379:1: note: candidate template ignored: could not match 'ap_fixed_base' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2302:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2380:1: note: candidate template ignored: could not match 'ap_fixed_base<_AP_W, _AP_I, _AP_S, _AP_Q, _AP_O, _AP_N>' against 'float'
+ALL_AF_OP_WITH_INT(long, _AP_SIZE_long, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2293:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2380:1: note: candidate template ignored: could not match 'ap_fixed_base' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2302:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2381:1: note: candidate template ignored: could not match 'ap_fixed_base<_AP_W, _AP_I, _AP_S, _AP_Q, _AP_O, _AP_N>' against 'float'
+ALL_AF_OP_WITH_INT(unsigned long, _AP_SIZE_long, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2293:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2381:1: note: candidate template ignored: could not match 'ap_fixed_base' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2302:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2382:1: note: candidate template ignored: could not match 'ap_fixed_base<_AP_W, _AP_I, _AP_S, _AP_Q, _AP_O, _AP_N>' against 'float'
+ALL_AF_OP_WITH_INT(ap_slong, _AP_SIZE_ap_slong, true)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2293:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2382:1: note: candidate template ignored: could not match 'ap_fixed_base' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2302:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2383:1: note: candidate template ignored: could not match 'ap_fixed_base<_AP_W, _AP_I, _AP_S, _AP_Q, _AP_O, _AP_N>' against 'float'
+ALL_AF_OP_WITH_INT(ap_ulong, _AP_SIZE_ap_slong, false)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2293:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2383:1: note: candidate template ignored: could not match 'ap_fixed_base' against 'x_complex'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2347:3: note: expanded from macro 'ALL_AF_OP_WITH_INT'
+  AF_BIN_OP_WITH_INT(*, C_TYPE, (BITS), (SIGN), mult)     \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2302:3: note: expanded from macro 'AF_BIN_OP_WITH_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2462:1: note: candidate template ignored: could not match 'ap_int_base<_AP_W2, _AP_S2>' against 'float'
+AF_BIN_OP_WITH_AP_INT(*, mult)
+^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2409:3: note: expanded from macro 'AF_BIN_OP_WITH_AP_INT'
+  operator BIN_OP(                                                          \
+  ^
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2462:1: note: candidate template ignored: could not match 'ap_fixed_base<_AP_W, _AP_I, _AP_S, _AP_Q, _AP_O, _AP_N>' against 'float'
+C:/Xilinx/Vitis_HLS/2024.1/include/etc/ap_fixed_base.h:2419:3: note: expanded from macro 'AF_BIN_OP_WITH_AP_INT'
+  operator BIN_OP(                                                          \
+  ^
+1 warning and 2 errors generated.
+make: *** [obj/test_ewma_covariance.o] Error 1
+ERROR: [SIM 211-100] 'csim_design' failed: compilation error(s).
+INFO: [SIM 211-3] *************** CSIM finish ***************
+ERROR: 4
+INFO: [HLS 200-112] Total CPU user time: 2 seconds. Total CPU system time: 2 seconds. Total elapsed time: 17.149 seconds; peak allocated memory: 231.340 MB.
