@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qrf_alt_false_3_3_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin'" level="0">
-<item name = "Date">Sat Jul 12 09:43:37 2025
+<item name = "Date">Wed Jul 16 14:07:00 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -62,15 +62,14 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="fadd_32ns_32ns_32_4_full_dsp_1_U981">fadd_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
-<column name="fadd_32ns_32ns_32_4_full_dsp_1_U983">fadd_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
-<column name="fadd_32ns_32ns_32_4_full_dsp_1_U985">fadd_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
+<column name="fadd_32ns_32ns_32_4_full_dsp_1_U982">fadd_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
+<column name="fadd_32ns_32ns_32_4_full_dsp_1_U984">fadd_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
 <column name="fadd_32ns_32ns_32_4_full_dsp_1_U986">fadd_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
 <column name="fadd_32ns_32ns_32_4_full_dsp_1_U987">fadd_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
 <column name="fadd_32ns_32ns_32_4_full_dsp_1_U988">fadd_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
 <column name="fadd_32ns_32ns_32_4_full_dsp_1_U989">fadd_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
-<column name="faddfsub_32ns_32ns_32_4_full_dsp_1_U982">faddfsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
-<column name="fmul_32ns_32ns_32_3_max_dsp_1_U994">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fadd_32ns_32ns_32_4_full_dsp_1_U990">fadd_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
+<column name="faddfsub_32ns_32ns_32_4_full_dsp_1_U983">faddfsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
 <column name="fmul_32ns_32ns_32_3_max_dsp_1_U995">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
 <column name="fmul_32ns_32ns_32_3_max_dsp_1_U996">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
 <column name="fmul_32ns_32ns_32_3_max_dsp_1_U997">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
@@ -82,7 +81,8 @@
 <column name="fmul_32ns_32ns_32_3_max_dsp_1_U1003">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
 <column name="fmul_32ns_32ns_32_3_max_dsp_1_U1004">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
 <column name="fmul_32ns_32ns_32_3_max_dsp_1_U1005">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fsub_32ns_32ns_32_4_full_dsp_1_U984">fsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
+<column name="fmul_32ns_32ns_32_3_max_dsp_1_U1006">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fsub_32ns_32ns_32_4_full_dsp_1_U985">fsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">

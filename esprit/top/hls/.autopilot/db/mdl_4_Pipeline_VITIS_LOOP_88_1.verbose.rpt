@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'mdl_4_Pipeline_VITIS_LOOP_88_1'
 ================================================================
-* Date:           Sat Jul 12 09:42:53 2025
+* Date:           Wed Jul 16 14:06:18 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -214,40 +214,40 @@ ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%cond9_i2 = alloca i32 1"   --->   O
 ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%cond7_i4 = alloca i32 1"   --->   Operation 7 'alloca' 'cond7_i4' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%cond5_i6 = alloca i32 1"   --->   Operation 8 'alloca' 'cond5_i6' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%cond3_i8 = alloca i32 1"   --->   Operation 9 'alloca' 'cond3_i8' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorCovarianceEigvalsStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 10 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorCovarianceEigvalsStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0"   --->   Operation 10 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 11 [1/1] (0.42ns)   --->   "%store_ln0 = store i2 0, i2 %i9"   --->   Operation 11 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%br_ln88 = br void %for.body.split.i" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 12 'br' 'br_ln88' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%i9_load = load i2 %i9" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 13 'load' 'i9_load' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 14 [1/1] (1.83ns)   --->   "%vectorCovarianceEigvalsStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %vectorCovarianceEigvalsStrm" [./mdl.hpp:90->./esprit.hpp:53]   --->   Operation 14 'read' 'vectorCovarianceEigvalsStrm_read' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 4> <FIFO>
-ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%trunc_ln90 = trunc i64 %vectorCovarianceEigvalsStrm_read" [./mdl.hpp:90->./esprit.hpp:53]   --->   Operation 15 'trunc' 'trunc_ln90' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%eigval = bitcast i32 %trunc_ln90" [./mdl.hpp:90->./esprit.hpp:53]   --->   Operation 16 'bitcast' 'eigval' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%tmp_s = partselect i8 @_ssdm_op_PartSelect.i8.i64.i32.i32, i64 %vectorCovarianceEigvalsStrm_read, i32 23, i32 30" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 17 'partselect' 'tmp_s' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%trunc_ln91 = trunc i64 %vectorCovarianceEigvalsStrm_read" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 18 'trunc' 'trunc_ln91' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 19 [1/1] (0.76ns)   --->   "%icmp_ln91_1 = icmp_ne  i8 %tmp_s, i8 255" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 19 'icmp' 'icmp_ln91_1' <Predicate = true> <Delay = 0.76> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.76> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 20 [1/1] (0.92ns)   --->   "%icmp_ln91_2 = icmp_eq  i23 %trunc_ln91, i23 0" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 20 'icmp' 'icmp_ln91_2' <Predicate = true> <Delay = 0.92> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.92> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 21 [2/2] (2.78ns)   --->   "%tmp_71 = fcmp_ogt  i32 %eigval, i32 1e-06" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 21 'fcmp' 'tmp_71' <Predicate = true> <Delay = 2.78> <CoreInst = "FCompare">   --->   Core 19 'FCompare' <Latency = 1> <II = 1> <Delay = 2.78> <FuncUnit> <Opcode : 'fcmp'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 22 [1/1] (0.54ns)   --->   "%i = add i2 %i9_load, i2 1" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 22 'add' 'i' <Predicate = true> <Delay = 0.54> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 23 [1/1] (0.73ns)   --->   "%switch_ln91 = switch i2 %i9_load, void %arrayidx.case.3.i, i2 0, void %for.body.split.i.arrayidx.exit.i_crit_edge4, i2 1, void %arrayidx.case.1.i, i2 2, void %for.body.split.i.arrayidx.exit.i_crit_edge" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 23 'switch' 'switch_ln91' <Predicate = true> <Delay = 0.73>
-ST_1 : Operation 24 [1/1] (0.54ns)   --->   "%icmp_ln88 = icmp_eq  i2 %i9_load, i2 3" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 24 'icmp' 'icmp_ln88' <Predicate = true> <Delay = 0.54> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 25 [1/1] (0.42ns)   --->   "%store_ln88 = store i2 %i, i2 %i9" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 25 'store' 'store_ln88' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%br_ln88 = br i1 %icmp_ln88, void %for.body.split.i, void %mdl<4>.exit.exitStub" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 26 'br' 'br_ln88' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%br_ln88 = br void %for.body.split.i" [./mdl.hpp:88->./esprit.hpp:52]   --->   Operation 12 'br' 'br_ln88' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%i9_load = load i2 %i9" [./mdl.hpp:88->./esprit.hpp:52]   --->   Operation 13 'load' 'i9_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (1.83ns)   --->   "%vectorCovarianceEigvalsStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %vectorCovarianceEigvalsStrm" [./mdl.hpp:90->./esprit.hpp:52]   --->   Operation 14 'read' 'vectorCovarianceEigvalsStrm_read' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 4> <FIFO>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%trunc_ln90 = trunc i64 %vectorCovarianceEigvalsStrm_read" [./mdl.hpp:90->./esprit.hpp:52]   --->   Operation 15 'trunc' 'trunc_ln90' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%eigval = bitcast i32 %trunc_ln90" [./mdl.hpp:90->./esprit.hpp:52]   --->   Operation 16 'bitcast' 'eigval' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%tmp_s = partselect i8 @_ssdm_op_PartSelect.i8.i64.i32.i32, i64 %vectorCovarianceEigvalsStrm_read, i32 23, i32 30" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 17 'partselect' 'tmp_s' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%trunc_ln91 = trunc i64 %vectorCovarianceEigvalsStrm_read" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 18 'trunc' 'trunc_ln91' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.76ns)   --->   "%icmp_ln91_1 = icmp_ne  i8 %tmp_s, i8 255" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 19 'icmp' 'icmp_ln91_1' <Predicate = true> <Delay = 0.76> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.76> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 20 [1/1] (0.92ns)   --->   "%icmp_ln91_2 = icmp_eq  i23 %trunc_ln91, i23 0" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 20 'icmp' 'icmp_ln91_2' <Predicate = true> <Delay = 0.92> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.92> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 21 [2/2] (2.78ns)   --->   "%tmp_71 = fcmp_ogt  i32 %eigval, i32 1e-06" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 21 'fcmp' 'tmp_71' <Predicate = true> <Delay = 2.78> <CoreInst = "FCompare">   --->   Core 19 'FCompare' <Latency = 1> <II = 1> <Delay = 2.78> <FuncUnit> <Opcode : 'fcmp'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 22 [1/1] (0.54ns)   --->   "%i = add i2 %i9_load, i2 1" [./mdl.hpp:88->./esprit.hpp:52]   --->   Operation 22 'add' 'i' <Predicate = true> <Delay = 0.54> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 23 [1/1] (0.73ns)   --->   "%switch_ln91 = switch i2 %i9_load, void %arrayidx.case.3.i, i2 0, void %for.body.split.i.arrayidx.exit.i_crit_edge4, i2 1, void %arrayidx.case.1.i, i2 2, void %for.body.split.i.arrayidx.exit.i_crit_edge" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 23 'switch' 'switch_ln91' <Predicate = true> <Delay = 0.73>
+ST_1 : Operation 24 [1/1] (0.54ns)   --->   "%icmp_ln88 = icmp_eq  i2 %i9_load, i2 3" [./mdl.hpp:88->./esprit.hpp:52]   --->   Operation 24 'icmp' 'icmp_ln88' <Predicate = true> <Delay = 0.54> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 25 [1/1] (0.42ns)   --->   "%store_ln88 = store i2 %i, i2 %i9" [./mdl.hpp:88->./esprit.hpp:52]   --->   Operation 25 'store' 'store_ln88' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%br_ln88 = br i1 %icmp_ln88, void %for.body.split.i, void %mdl<4>.exit.exitStub" [./mdl.hpp:88->./esprit.hpp:52]   --->   Operation 26 'br' 'br_ln88' <Predicate = true> <Delay = 0.00>
 
 State 2 <SV = 1> <Delay = 3.23>
-ST_2 : Operation 27 [1/1] (0.00ns)   --->   "%specpipeline_ln89 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14" [./mdl.hpp:89->./esprit.hpp:53]   --->   Operation 27 'specpipeline' 'specpipeline_ln89' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 28 [1/1] (0.00ns)   --->   "%speclooptripcount_ln88 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 28 'speclooptripcount' 'speclooptripcount_ln88' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 29 [1/1] (0.00ns)   --->   "%specloopname_ln88 = specloopname void @_ssdm_op_SpecLoopName, void @empty_42" [./mdl.hpp:88->./esprit.hpp:53]   --->   Operation 29 'specloopname' 'specloopname_ln88' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 30 [1/1] (0.00ns) (grouped into LUT with out node select_ln91)   --->   "%or_ln91 = or i1 %icmp_ln91_2, i1 %icmp_ln91_1" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 30 'or' 'or_ln91' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 31 [1/2] (2.78ns)   --->   "%tmp_71 = fcmp_ogt  i32 %eigval, i32 1e-06" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 31 'fcmp' 'tmp_71' <Predicate = true> <Delay = 2.78> <CoreInst = "FCompare">   --->   Core 19 'FCompare' <Latency = 1> <II = 1> <Delay = 2.78> <FuncUnit> <Opcode : 'fcmp'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 32 [1/1] (0.00ns) (grouped into LUT with out node select_ln91)   --->   "%and_ln91 = and i1 %or_ln91, i1 %tmp_71" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 32 'and' 'and_ln91' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 33 [1/1] (0.44ns) (out node of the LUT)   --->   "%select_ln91 = select i1 %and_ln91, i32 %eigval, i32 1e-06" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 33 'select' 'select_ln91' <Predicate = true> <Delay = 0.44> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.44> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
-ST_2 : Operation 34 [1/1] (0.00ns)   --->   "%store_ln91 = store i32 %select_ln91, i32 %cond3_i8" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 34 'store' 'store_ln91' <Predicate = (i9_load == 2)> <Delay = 0.00>
-ST_2 : Operation 35 [1/1] (0.00ns)   --->   "%br_ln91 = br void %arrayidx.exit.i" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 35 'br' 'br_ln91' <Predicate = (i9_load == 2)> <Delay = 0.00>
-ST_2 : Operation 36 [1/1] (0.00ns)   --->   "%store_ln91 = store i32 %select_ln91, i32 %cond5_i6" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 36 'store' 'store_ln91' <Predicate = (i9_load == 1)> <Delay = 0.00>
-ST_2 : Operation 37 [1/1] (0.00ns)   --->   "%br_ln91 = br void %arrayidx.exit.i" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 37 'br' 'br_ln91' <Predicate = (i9_load == 1)> <Delay = 0.00>
-ST_2 : Operation 38 [1/1] (0.00ns)   --->   "%store_ln91 = store i32 %select_ln91, i32 %cond7_i4" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 38 'store' 'store_ln91' <Predicate = (i9_load == 0)> <Delay = 0.00>
-ST_2 : Operation 39 [1/1] (0.00ns)   --->   "%br_ln91 = br void %arrayidx.exit.i" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 39 'br' 'br_ln91' <Predicate = (i9_load == 0)> <Delay = 0.00>
-ST_2 : Operation 40 [1/1] (0.00ns)   --->   "%store_ln91 = store i32 %select_ln91, i32 %cond9_i2" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 40 'store' 'store_ln91' <Predicate = (i9_load == 3)> <Delay = 0.00>
-ST_2 : Operation 41 [1/1] (0.00ns)   --->   "%br_ln91 = br void %arrayidx.exit.i" [./mdl.hpp:91->./esprit.hpp:53]   --->   Operation 41 'br' 'br_ln91' <Predicate = (i9_load == 3)> <Delay = 0.00>
+ST_2 : Operation 27 [1/1] (0.00ns)   --->   "%specpipeline_ln89 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_13" [./mdl.hpp:89->./esprit.hpp:52]   --->   Operation 27 'specpipeline' 'specpipeline_ln89' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 28 [1/1] (0.00ns)   --->   "%speclooptripcount_ln88 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4" [./mdl.hpp:88->./esprit.hpp:52]   --->   Operation 28 'speclooptripcount' 'speclooptripcount_ln88' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 29 [1/1] (0.00ns)   --->   "%specloopname_ln88 = specloopname void @_ssdm_op_SpecLoopName, void @empty_43" [./mdl.hpp:88->./esprit.hpp:52]   --->   Operation 29 'specloopname' 'specloopname_ln88' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 30 [1/1] (0.00ns) (grouped into LUT with out node select_ln91)   --->   "%or_ln91 = or i1 %icmp_ln91_2, i1 %icmp_ln91_1" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 30 'or' 'or_ln91' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 31 [1/2] (2.78ns)   --->   "%tmp_71 = fcmp_ogt  i32 %eigval, i32 1e-06" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 31 'fcmp' 'tmp_71' <Predicate = true> <Delay = 2.78> <CoreInst = "FCompare">   --->   Core 19 'FCompare' <Latency = 1> <II = 1> <Delay = 2.78> <FuncUnit> <Opcode : 'fcmp'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 32 [1/1] (0.00ns) (grouped into LUT with out node select_ln91)   --->   "%and_ln91 = and i1 %or_ln91, i1 %tmp_71" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 32 'and' 'and_ln91' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 33 [1/1] (0.44ns) (out node of the LUT)   --->   "%select_ln91 = select i1 %and_ln91, i32 %eigval, i32 1e-06" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 33 'select' 'select_ln91' <Predicate = true> <Delay = 0.44> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.44> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_2 : Operation 34 [1/1] (0.00ns)   --->   "%store_ln91 = store i32 %select_ln91, i32 %cond3_i8" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 34 'store' 'store_ln91' <Predicate = (i9_load == 2)> <Delay = 0.00>
+ST_2 : Operation 35 [1/1] (0.00ns)   --->   "%br_ln91 = br void %arrayidx.exit.i" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 35 'br' 'br_ln91' <Predicate = (i9_load == 2)> <Delay = 0.00>
+ST_2 : Operation 36 [1/1] (0.00ns)   --->   "%store_ln91 = store i32 %select_ln91, i32 %cond5_i6" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 36 'store' 'store_ln91' <Predicate = (i9_load == 1)> <Delay = 0.00>
+ST_2 : Operation 37 [1/1] (0.00ns)   --->   "%br_ln91 = br void %arrayidx.exit.i" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 37 'br' 'br_ln91' <Predicate = (i9_load == 1)> <Delay = 0.00>
+ST_2 : Operation 38 [1/1] (0.00ns)   --->   "%store_ln91 = store i32 %select_ln91, i32 %cond7_i4" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 38 'store' 'store_ln91' <Predicate = (i9_load == 0)> <Delay = 0.00>
+ST_2 : Operation 39 [1/1] (0.00ns)   --->   "%br_ln91 = br void %arrayidx.exit.i" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 39 'br' 'br_ln91' <Predicate = (i9_load == 0)> <Delay = 0.00>
+ST_2 : Operation 40 [1/1] (0.00ns)   --->   "%store_ln91 = store i32 %select_ln91, i32 %cond9_i2" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 40 'store' 'store_ln91' <Predicate = (i9_load == 3)> <Delay = 0.00>
+ST_2 : Operation 41 [1/1] (0.00ns)   --->   "%br_ln91 = br void %arrayidx.exit.i" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 41 'br' 'br_ln91' <Predicate = (i9_load == 3)> <Delay = 0.00>
 ST_2 : Operation 42 [1/1] (0.00ns)   --->   "%cond9_i2_load = load i32 %cond9_i2"   --->   Operation 42 'load' 'cond9_i2_load' <Predicate = (icmp_ln88)> <Delay = 0.00>
 ST_2 : Operation 43 [1/1] (0.00ns)   --->   "%cond7_i4_load = load i32 %cond7_i4"   --->   Operation 43 'load' 'cond7_i4_load' <Predicate = (icmp_ln88)> <Delay = 0.00>
 ST_2 : Operation 44 [1/1] (0.00ns)   --->   "%cond5_i6_load = load i32 %cond5_i6"   --->   Operation 44 'load' 'cond5_i6_load' <Predicate = (icmp_ln88)> <Delay = 0.00>
@@ -399,7 +399,7 @@ ret_ln0                          (ret              ) [ 000]
 <pin id="15" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_28"/></StgValue>
+<StgValue><ssdm name="empty_38"/></StgValue>
 </bind>
 </comp>
 
@@ -417,7 +417,7 @@ ret_ln0                          (ret              ) [ 000]
 <pin id="19" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_14"/></StgValue>
+<StgValue><ssdm name="empty_13"/></StgValue>
 </bind>
 </comp>
 
@@ -570,7 +570,7 @@ ret_ln0                          (ret              ) [ 000]
 <pin id="53" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_42"/></StgValue>
+<StgValue><ssdm name="empty_43"/></StgValue>
 </bind>
 </comp>
 

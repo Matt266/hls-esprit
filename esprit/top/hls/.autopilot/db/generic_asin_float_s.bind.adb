@@ -398,7 +398,7 @@
 					<Obj>
 						<type>0</type>
 						<id>9</id>
-						<name>xor_ln67_2</name>
+						<name>xor_ln67</name>
 						<fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h</fileName>
 						<fileDirectory>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath</fileDirectory>
 						<lineNumber>67</lineNumber>
@@ -14175,7 +14175,7 @@
 			</second>
 		</item>
 		<item>
-			<first>xor_ln67_2_fu_206</first>
+			<first>xor_ln67_fu_206</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>

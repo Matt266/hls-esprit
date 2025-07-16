@@ -13,7 +13,7 @@ set hasInterrupt 0
 set DLRegFirstOffset 0
 set DLRegItemOffset 0
 set C_modelName {Block_entry.split_proc}
-set C_modelType { int 200 }
+set C_modelType { int 232 }
 set ap_memory_interface_dict [dict create]
 set C_modelArgList {
 	{ args_Delta int 32 regular {pointer 0}  }
@@ -35,9 +35,9 @@ set C_modelArgMapList {[
  	{ "Name" : "args_vec_iters", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
  	{ "Name" : "args_val_iters", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
  	{ "Name" : "args_invert_channel", "interface" : "wire", "bitwidth" : 8, "direction" : "READONLY"} , 
- 	{ "Name" : "ap_return", "interface" : "wire", "bitwidth" : 200} ]}
+ 	{ "Name" : "ap_return", "interface" : "wire", "bitwidth" : 232} ]}
 # RTL Port declarations: 
-set portNum 21
+set portNum 22
 set portList { 
 	{ ap_clk sc_in sc_logic 1 clock -1 } 
 	{ ap_rst sc_in sc_logic 1 reset -1 active_high_sync } 
@@ -53,13 +53,14 @@ set portList {
 	{ args_vec_iters sc_in sc_lv 32 signal 4 } 
 	{ args_val_iters sc_in sc_lv 32 signal 5 } 
 	{ args_invert_channel sc_in sc_lv 8 signal 6 } 
-	{ ap_return_0 sc_out sc_lv 8 signal -1 } 
-	{ ap_return_1 sc_out sc_lv 32 signal -1 } 
+	{ ap_return_0 sc_out sc_lv 32 signal -1 } 
+	{ ap_return_1 sc_out sc_lv 8 signal -1 } 
 	{ ap_return_2 sc_out sc_lv 32 signal -1 } 
 	{ ap_return_3 sc_out sc_lv 32 signal -1 } 
 	{ ap_return_4 sc_out sc_lv 32 signal -1 } 
 	{ ap_return_5 sc_out sc_lv 32 signal -1 } 
 	{ ap_return_6 sc_out sc_lv 32 signal -1 } 
+	{ ap_return_7 sc_out sc_lv 32 signal -1 } 
 }
 set NewPortList {[ 
 	{ "name": "ap_clk", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "clock", "bundle":{"name": "ap_clk", "role": "default" }} , 
@@ -76,13 +77,14 @@ set NewPortList {[
  	{ "name": "args_vec_iters", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "args_vec_iters", "role": "default" }} , 
  	{ "name": "args_val_iters", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "args_val_iters", "role": "default" }} , 
  	{ "name": "args_invert_channel", "direction": "in", "datatype": "sc_lv", "bitwidth":8, "type": "signal", "bundle":{"name": "args_invert_channel", "role": "default" }} , 
- 	{ "name": "ap_return_0", "direction": "out", "datatype": "sc_lv", "bitwidth":8, "type": "signal", "bundle":{"name": "ap_return_0", "role": "default" }} , 
- 	{ "name": "ap_return_1", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "ap_return_1", "role": "default" }} , 
+ 	{ "name": "ap_return_0", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "ap_return_0", "role": "default" }} , 
+ 	{ "name": "ap_return_1", "direction": "out", "datatype": "sc_lv", "bitwidth":8, "type": "signal", "bundle":{"name": "ap_return_1", "role": "default" }} , 
  	{ "name": "ap_return_2", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "ap_return_2", "role": "default" }} , 
  	{ "name": "ap_return_3", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "ap_return_3", "role": "default" }} , 
  	{ "name": "ap_return_4", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "ap_return_4", "role": "default" }} , 
  	{ "name": "ap_return_5", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "ap_return_5", "role": "default" }} , 
- 	{ "name": "ap_return_6", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "ap_return_6", "role": "default" }}  ]}
+ 	{ "name": "ap_return_6", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "ap_return_6", "role": "default" }} , 
+ 	{ "name": "ap_return_7", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "ap_return_7", "role": "default" }}  ]}
 
 set RtlHierarchyInfo {[
 	{"ID" : "0", "Level" : "0", "Path" : "`AUTOTB_DUT_INST", "Parent" : "",

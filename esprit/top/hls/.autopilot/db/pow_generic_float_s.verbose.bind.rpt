@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'pow_generic_float_s'
 ================================================================
-* Date:           Sat Jul 12 09:41:22 2025
+* Date:           Wed Jul 16 14:04:38 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -400,7 +400,7 @@ ST_11 : Operation 299 [1/1] (0.33ns)   --->   "%out_sig = select i1 %tmp_98, i23
 ST_11 : Operation 300 [1/1] (0.00ns)   --->   "%trunc_ln657 = trunc i10 %r_exp_2" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:657]   --->   Operation 300 'trunc' 'trunc_ln657' <Predicate = true> <Delay = 0.00>
 
 State 12 <SV = 11> <Delay = 2.44>
-ST_12 : Operation 301 [1/1] (0.00ns)   --->   "%specpipeline_ln293 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:293]   --->   Operation 301 'specpipeline' 'specpipeline_ln293' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 301 [1/1] (0.00ns)   --->   "%specpipeline_ln293 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_13" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:293]   --->   Operation 301 'specpipeline' 'specpipeline_ln293' <Predicate = true> <Delay = 0.00>
 ST_12 : Operation 302 [1/1] (0.00ns)   --->   "%t = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i1.i31, i1 %r_sign, i31 1065353216" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h:313->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h:326->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h:347->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:429]   --->   Operation 302 'bitconcatenate' 't' <Predicate = true> <Delay = 0.00>
 ST_12 : Operation 303 [1/1] (0.00ns)   --->   "%bitcast_ln327 = bitcast i32 %t" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h:327->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h:347->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:429]   --->   Operation 303 'bitcast' 'bitcast_ln327' <Predicate = true> <Delay = 0.00>
 ST_12 : Operation 304 [1/1] (0.00ns)   --->   "%t_13 = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i1.i31, i1 %r_sign, i31 2139095040" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h:313->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h:326->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h:347->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:436]   --->   Operation 304 'bitconcatenate' 't_13' <Predicate = true> <Delay = 0.00>
@@ -2031,7 +2031,7 @@ ret_ln661                                                                (ret   
 <pin id="277" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_14"/></StgValue>
+<StgValue><ssdm name="empty_13"/></StgValue>
 </bind>
 </comp>
 

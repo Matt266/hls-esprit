@@ -1233,7 +1233,7 @@ entry:75 %R_im_15 = alloca i64 1
 
 <Node id="81" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:76 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+entry:76 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -1248,7 +1248,7 @@ entry:76 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %m
 
 <Node id="82" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:77 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorXStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+entry:77 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorXStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -2436,10 +2436,10 @@ output_row.loopexit.i:0 %conv1_i = sitofp i32 %p_read_1
 
 <Node id="248" bw="32" op_0_bw="32">
 <![CDATA[
-output_row.loopexit.i:33 %empty_102 = wait i32 @_ssdm_op_Wait
+output_row.loopexit.i:33 %empty_103 = wait i32 @_ssdm_op_Wait
 
 ]]></Node>
-<StgValue><ssdm name="empty_102"/></StgValue>
+<StgValue><ssdm name="empty_103"/></StgValue>
 </operation>
 </state>
 
@@ -3309,7 +3309,7 @@ read_data_vector.split.i:55 %store_ln0 = store i32 %mux_case_0208465_i_loc_load,
 
 <Node id="172" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-read_data_vector.split.i:24 %specloopname_ln18 = specloopname void @_ssdm_op_SpecLoopName, void @empty_35
+read_data_vector.split.i:24 %specloopname_ln18 = specloopname void @_ssdm_op_SpecLoopName, void @empty_2
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln18"/></StgValue>
@@ -3936,10 +3936,10 @@ output_row.loopexit.i:34 %call_ln0 = call void @welford_covariance<4>_Pipeline_o
 
 <Node id="250" bw="0">
 <![CDATA[
-output_row.loopexit.i:35 %ret_ln51 = ret
+output_row.loopexit.i:35 %ret_ln50 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln51"/></StgValue>
+<StgValue><ssdm name="ret_ln50"/></StgValue>
 </operation>
 </state>
 </state_list>

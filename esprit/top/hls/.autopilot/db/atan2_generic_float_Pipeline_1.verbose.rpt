@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'atan2_generic_float_Pipeline_1'
 ================================================================
-* Date:           Sat Jul 12 09:43:51 2025
+* Date:           Wed Jul 16 14:07:13 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -230,14 +230,14 @@ ST_2 : Operation 24 [1/1] (0.00ns)   --->   "%add = bitselect i1 @_ssdm_op_BitSe
 ST_2 : Operation 25 [1/1] (0.00ns)   --->   "%zext_ln159 = zext i6 %k_5"   --->   Operation 25 'zext' 'zext_ln159' <Predicate = (!icmp_ln138)> <Delay = 0.00>
 ST_2 : Operation 26 [1/1] (1.46ns)   --->   "%y_s = ashr i43 %y_load, i43 %zext_ln159"   --->   Operation 26 'ashr' 'y_s' <Predicate = (!icmp_ln138)> <Delay = 1.46> <CoreInst = "Shifter">   --->   Core 75 'Shifter' <Latency = 0> <II = 1> <Delay = 1.46> <FuncUnit> <Opcode : 'shl' 'lshr' 'ashr'> <InPorts = 2> <OutPorts = 1>
 ST_2 : Operation 27 [1/1] (0.00ns)   --->   "%rbegin = specregionbegin i32 @_ssdm_op_SpecRegionBegin, void @cordic_KD_KD_addsub_MD_0_MC_AC_0_MC_AC_ap_fixed_MD_43_MC_AC_4_MC_AC_IC_ap_1"   --->   Operation 27 'specregionbegin' 'rbegin' <Predicate = (!icmp_ln138)> <Delay = 0.00>
-ST_2 : Operation 28 [1/1] (0.00ns)   --->   "%speclatency_ln700 = speclatency void @_ssdm_op_SpecLatency, i64 0, i64 0, void @empty_14"   --->   Operation 28 'speclatency' 'speclatency_ln700' <Predicate = (!icmp_ln138)> <Delay = 0.00>
+ST_2 : Operation 28 [1/1] (0.00ns)   --->   "%speclatency_ln700 = speclatency void @_ssdm_op_SpecLatency, i64 0, i64 0, void @empty_13"   --->   Operation 28 'speclatency' 'speclatency_ln700' <Predicate = (!icmp_ln138)> <Delay = 0.00>
 ST_2 : Operation 29 [1/1] (1.05ns)   --->   "%sub_ln101 = sub i43 %x_load, i43 %y_s"   --->   Operation 29 'sub' 'sub_ln101' <Predicate = (!icmp_ln138)> <Delay = 1.05> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.05> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_2 : Operation 30 [1/1] (1.05ns)   --->   "%add_ln101 = add i43 %y_s, i43 %x_load"   --->   Operation 30 'add' 'add_ln101' <Predicate = (!icmp_ln138)> <Delay = 1.05> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.05> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_2 : Operation 31 [1/1] (0.39ns)   --->   "%x_1 = select i1 %add, i43 %sub_ln101, i43 %add_ln101"   --->   Operation 31 'select' 'x_1' <Predicate = (!icmp_ln138)> <Delay = 0.39> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.39> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
 ST_2 : Operation 32 [1/1] (0.00ns)   --->   "%rend = specregionend i32 @_ssdm_op_SpecRegionEnd, void @cordic_KD_KD_addsub_MD_0_MC_AC_0_MC_AC_ap_fixed_MD_43_MC_AC_4_MC_AC_IC_ap_1, i32 %rbegin"   --->   Operation 32 'specregionend' 'rend' <Predicate = (!icmp_ln138)> <Delay = 0.00>
 ST_2 : Operation 33 [1/1] (1.46ns)   --->   "%x_s = ashr i43 %x_load, i43 %zext_ln159"   --->   Operation 33 'ashr' 'x_s' <Predicate = (!icmp_ln138)> <Delay = 1.46> <CoreInst = "Shifter">   --->   Core 75 'Shifter' <Latency = 0> <II = 1> <Delay = 1.46> <FuncUnit> <Opcode : 'shl' 'lshr' 'ashr'> <InPorts = 2> <OutPorts = 1>
 ST_2 : Operation 34 [1/1] (0.00ns)   --->   "%rbegin9 = specregionbegin i32 @_ssdm_op_SpecRegionBegin, void @cordic_KD_KD_addsub_MD_0_MC_AC_0_MC_AC_ap_fixed_MD_43_MC_AC_4_MC_AC_IC_ap"   --->   Operation 34 'specregionbegin' 'rbegin9' <Predicate = (!icmp_ln138)> <Delay = 0.00>
-ST_2 : Operation 35 [1/1] (0.00ns)   --->   "%speclatency_ln700 = speclatency void @_ssdm_op_SpecLatency, i64 0, i64 0, void @empty_14"   --->   Operation 35 'speclatency' 'speclatency_ln700' <Predicate = (!icmp_ln138)> <Delay = 0.00>
+ST_2 : Operation 35 [1/1] (0.00ns)   --->   "%speclatency_ln700 = speclatency void @_ssdm_op_SpecLatency, i64 0, i64 0, void @empty_13"   --->   Operation 35 'speclatency' 'speclatency_ln700' <Predicate = (!icmp_ln138)> <Delay = 0.00>
 ST_2 : Operation 36 [1/1] (1.05ns)   --->   "%sub_ln101_1 = sub i43 %y_load, i43 %x_s"   --->   Operation 36 'sub' 'sub_ln101_1' <Predicate = (!icmp_ln138)> <Delay = 1.05> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.05> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_2 : Operation 37 [1/1] (1.05ns)   --->   "%add_ln101_1 = add i43 %x_s, i43 %y_load"   --->   Operation 37 'add' 'add_ln101_1' <Predicate = (!icmp_ln138)> <Delay = 1.05> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.05> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_2 : Operation 38 [1/1] (0.39ns)   --->   "%y_2 = select i1 %add, i43 %add_ln101_1, i43 %sub_ln101_1"   --->   Operation 38 'select' 'y_2' <Predicate = (!icmp_ln138)> <Delay = 0.39> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.39> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
@@ -253,7 +253,7 @@ ST_2 : Operation 64 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 
 
 State 3 <SV = 2> <Delay = 4.03>
 ST_3 : Operation 45 [1/1] (0.00ns)   --->   "%z_load = load i40 %z"   --->   Operation 45 'load' 'z_load' <Predicate = true> <Delay = 0.00>
-ST_3 : Operation 46 [1/1] (0.00ns)   --->   "%specpipeline_ln681 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14"   --->   Operation 46 'specpipeline' 'specpipeline_ln681' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 46 [1/1] (0.00ns)   --->   "%specpipeline_ln681 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_13"   --->   Operation 46 'specpipeline' 'specpipeline_ln681' <Predicate = true> <Delay = 0.00>
 ST_3 : Operation 47 [1/1] (0.00ns)   --->   "%speclooptripcount_ln681 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 42, i64 42, i64 42"   --->   Operation 47 'speclooptripcount' 'speclooptripcount_ln681' <Predicate = true> <Delay = 0.00>
 ST_3 : Operation 48 [1/2] (1.23ns)   --->   "%cordic_ctab_table_128_load = load i7 %cordic_ctab_table_128_addr"   --->   Operation 48 'load' 'cordic_ctab_table_128_load' <Predicate = true> <Delay = 1.23> <CoreInst = "ROM">   --->   Core 100 'ROM' <Latency = 1> <II = 1> <Delay = 1.23> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 126> <Depth = 128> <ROM>
 ST_3 : Operation 49 [1/1] (0.00ns)   --->   "%trunc_ln = partselect i39 @_ssdm_op_PartSelect.i39.i126.i32.i32, i126 %cordic_ctab_table_128_load, i32 87, i32 125"   --->   Operation 49 'partselect' 'trunc_ln' <Predicate = true> <Delay = 0.00>
@@ -262,7 +262,7 @@ ST_3 : Operation 51 [1/1] (0.00ns)   --->   "%zext_ln163 = zext i1 %tmp"   ---> 
 ST_3 : Operation 52 [1/1] (1.03ns)   --->   "%add_ln163 = add i39 %trunc_ln, i39 %zext_ln163"   --->   Operation 52 'add' 'add_ln163' <Predicate = true> <Delay = 1.03> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.03> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_3 : Operation 53 [1/1] (0.00ns)   --->   "%zext_ln164 = zext i39 %add_ln163"   --->   Operation 53 'zext' 'zext_ln164' <Predicate = true> <Delay = 0.00>
 ST_3 : Operation 54 [1/1] (0.00ns)   --->   "%rbegin1 = specregionbegin i32 @_ssdm_op_SpecRegionBegin, void @cordic_KD_KD_addsub_MD_0_MC_AC_0_MC_AC_ap_fixed_MD_40_MC_AC_1_MC_AC_IC_ap"   --->   Operation 54 'specregionbegin' 'rbegin1' <Predicate = true> <Delay = 0.00>
-ST_3 : Operation 55 [1/1] (0.00ns)   --->   "%speclatency_ln700 = speclatency void @_ssdm_op_SpecLatency, i64 0, i64 0, void @empty_14"   --->   Operation 55 'speclatency' 'speclatency_ln700' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 55 [1/1] (0.00ns)   --->   "%speclatency_ln700 = speclatency void @_ssdm_op_SpecLatency, i64 0, i64 0, void @empty_13"   --->   Operation 55 'speclatency' 'speclatency_ln700' <Predicate = true> <Delay = 0.00>
 ST_3 : Operation 56 [1/1] (1.03ns)   --->   "%sub_ln101_2 = sub i40 %z_load, i40 %zext_ln164"   --->   Operation 56 'sub' 'sub_ln101_2' <Predicate = (add)> <Delay = 1.03> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.03> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_3 : Operation 57 [1/1] (1.03ns)   --->   "%add_ln101_2 = add i40 %z_load, i40 %zext_ln164"   --->   Operation 57 'add' 'add_ln101_2' <Predicate = (!add)> <Delay = 1.03> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.03> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_3 : Operation 58 [1/1] (0.31ns)   --->   "%z_1 = select i1 %add, i40 %sub_ln101_2, i40 %add_ln101_2"   --->   Operation 58 'select' 'z_1' <Predicate = true> <Delay = 0.31> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.31> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
@@ -515,7 +515,7 @@ ret_ln0                    (ret              ) [ 0000]
 <pin id="35" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_14"/></StgValue>
+<StgValue><ssdm name="empty_13"/></StgValue>
 </bind>
 </comp>
 

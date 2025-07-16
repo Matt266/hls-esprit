@@ -374,7 +374,7 @@ end
     .def_WIDTH( 32 ),
     .sel_WIDTH( 2 ),
     .dout_WIDTH( 32 ))
-sparsemux_9_2_32_1_1_U65(
+sparsemux_9_2_32_1_1_U66(
     .din0(mux_case_0352_i_reload),
     .din1(mux_case_1356_i_reload),
     .din2(mux_case_2362_i_reload),
@@ -398,7 +398,7 @@ sparsemux_9_2_32_1_1_U65(
     .def_WIDTH( 32 ),
     .sel_WIDTH( 2 ),
     .dout_WIDTH( 32 ))
-sparsemux_9_2_32_1_1_U66(
+sparsemux_9_2_32_1_1_U67(
     .din0(mux_case_0172374_i_reload),
     .din1(mux_case_1173378_i_reload),
     .din2(mux_case_2174384_i_reload),
@@ -422,7 +422,7 @@ sparsemux_9_2_32_1_1_U66(
     .def_WIDTH( 32 ),
     .sel_WIDTH( 2 ),
     .dout_WIDTH( 32 ))
-sparsemux_9_2_32_1_1_U67(
+sparsemux_9_2_32_1_1_U68(
     .din0(mux_case_0176396_i),
     .din1(mux_case_1177400_i),
     .din2(mux_case_2178406_i),
@@ -446,7 +446,7 @@ sparsemux_9_2_32_1_1_U67(
     .def_WIDTH( 32 ),
     .sel_WIDTH( 2 ),
     .dout_WIDTH( 32 ))
-sparsemux_9_2_32_1_1_U68(
+sparsemux_9_2_32_1_1_U69(
     .din0(mux_case_0180418_i),
     .din1(mux_case_1181422_i),
     .din2(mux_case_2182428_i),

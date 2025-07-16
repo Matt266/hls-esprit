@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'matrixMultiply_2_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4'
 ================================================================
-* Date:           Sat Jul 12 09:43:23 2025
+* Date:           Wed Jul 16 14:06:47 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -203,7 +203,7 @@ State 1 <SV = 0> <Delay = 1.65>
 ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%c = alloca i32 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:666]   --->   Operation 5 'alloca' 'c' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%r_8 = alloca i32 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:665]   --->   Operation 6 'alloca' 'r_8' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%indvar_flatten6 = alloca i32 1"   --->   Operation 7 'alloca' 'indvar_flatten6' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 8 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixQStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0"   --->   Operation 8 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 9 [1/1] (0.42ns)   --->   "%store_ln0 = store i4 0, i4 %indvar_flatten6"   --->   Operation 9 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 10 [1/1] (0.42ns)   --->   "%store_ln665 = store i2 0, i2 %r_8" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:665]   --->   Operation 10 'store' 'store_ln665' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 11 [1/1] (0.42ns)   --->   "%store_ln666 = store i2 0, i2 %c" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:666]   --->   Operation 11 'store' 'store_ln666' <Predicate = true> <Delay = 0.42>
@@ -232,14 +232,14 @@ ST_2 : Operation 30 [1/1] (0.46ns) (root node of TernaryAdder)   --->   "%add_ln
 ST_2 : Operation 31 [1/1] (0.00ns)   --->   "%zext_ln668_2 = zext i4 %add_ln668" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:668]   --->   Operation 31 'zext' 'zext_ln668_2' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 32 [1/1] (0.00ns)   --->   "%B_re_addr = getelementptr i32 %B_re, i64 0, i64 %zext_ln668_2" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:668]   --->   Operation 32 'getelementptr' 'B_re_addr' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 33 [1/1] (0.00ns)   --->   "%B_im_addr = getelementptr i32 %B_im, i64 0, i64 %zext_ln668_2" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:668]   --->   Operation 33 'getelementptr' 'B_im_addr' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 34 [1/1] (0.00ns)   --->   "%specpipeline_ln667 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:667]   --->   Operation 34 'specpipeline' 'specpipeline_ln667' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 34 [1/1] (0.00ns)   --->   "%specpipeline_ln667 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_13" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:667]   --->   Operation 34 'specpipeline' 'specpipeline_ln667' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 35 [1/1] (2.04ns)   --->   "%matrixQStrm_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i64P0A, i64 %matrixQStrm" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:668]   --->   Operation 35 'read' 'matrixQStrm_read' <Predicate = true> <Delay = 2.04> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 2.04> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 16> <FIFO>
 ST_2 : Operation 36 [1/1] (0.00ns)   --->   "%trunc_ln668 = trunc i64 %matrixQStrm_read" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:668]   --->   Operation 36 'trunc' 'trunc_ln668' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 37 [1/1] (0.00ns)   --->   "%trunc_ln668_3 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %matrixQStrm_read, i32 32, i32 63" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:668]   --->   Operation 37 'partselect' 'trunc_ln668_3' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 38 [1/1] (0.00ns)   --->   "%empty = bitcast i32 %trunc_ln668" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:668]   --->   Operation 38 'bitcast' 'empty' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 39 [1/1] (0.00ns)   --->   "%empty_200 = bitcast i32 %trunc_ln668_3" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:668]   --->   Operation 39 'bitcast' 'empty_200' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 39 [1/1] (0.00ns)   --->   "%empty_201 = bitcast i32 %trunc_ln668_3" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:668]   --->   Operation 39 'bitcast' 'empty_201' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 40 [1/1] (0.67ns)   --->   "%store_ln668 = store i32 %empty, i4 %B_re_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:668]   --->   Operation 40 'store' 'store_ln668' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 9> <RAM>
-ST_2 : Operation 41 [1/1] (0.67ns)   --->   "%store_ln668 = store i32 %empty_200, i4 %B_im_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:668]   --->   Operation 41 'store' 'store_ln668' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 9> <RAM>
+ST_2 : Operation 41 [1/1] (0.67ns)   --->   "%store_ln668 = store i32 %empty_201, i4 %B_im_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:668]   --->   Operation 41 'store' 'store_ln668' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 9> <RAM>
 ST_2 : Operation 42 [1/1] (0.54ns)   --->   "%add_ln666 = add i2 %select_ln665, i2 1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:666]   --->   Operation 42 'add' 'add_ln666' <Predicate = true> <Delay = 0.54> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_2 : Operation 43 [1/1] (0.42ns)   --->   "%store_ln665 = store i2 %select_ln665_3, i2 %r_8" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:665]   --->   Operation 43 'store' 'store_ln665' <Predicate = true> <Delay = 0.42>
 ST_2 : Operation 44 [1/1] (0.42ns)   --->   "%store_ln666 = store i2 %add_ln666, i2 %c" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:666]   --->   Operation 44 'store' 'store_ln666' <Predicate = true> <Delay = 0.42>
@@ -300,7 +300,7 @@ matrixQStrm_read      (read             ) [ 000]
 trunc_ln668           (trunc            ) [ 000]
 trunc_ln668_3         (partselect       ) [ 000]
 empty                 (bitcast          ) [ 000]
-empty_200             (bitcast          ) [ 000]
+empty_201             (bitcast          ) [ 000]
 store_ln668           (store            ) [ 000]
 store_ln668           (store            ) [ 000]
 add_ln666             (add              ) [ 000]
@@ -365,7 +365,7 @@ ret_ln0               (ret              ) [ 000]
 <pin id="11" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_28"/></StgValue>
+<StgValue><ssdm name="empty_38"/></StgValue>
 </bind>
 </comp>
 
@@ -383,7 +383,7 @@ ret_ln0               (ret              ) [ 000]
 <pin id="15" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_14"/></StgValue>
+<StgValue><ssdm name="empty_13"/></StgValue>
 </bind>
 </comp>
 
@@ -907,14 +907,14 @@ ret_ln0               (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="218" class="1004" name="empty_200_fu_218">
+<comp id="218" class="1004" name="empty_201_fu_218">
 <pin_list>
 <pin id="219" dir="0" index="0" bw="32" slack="0"/>
 <pin id="220" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="bitcast(44) " fcode="bitcast"/>
-<opset="empty_200/2 "/>
+<opset="empty_201/2 "/>
 </bind>
 </comp>
 
@@ -1155,7 +1155,7 @@ ret_ln0               (ret              ) [ 000]
 		B_re_addr : 7
 		B_im_addr : 7
 		empty : 1
-		empty_200 : 1
+		empty_201 : 1
 		store_ln668 : 8
 		store_ln668 : 8
 		add_ln666 : 3

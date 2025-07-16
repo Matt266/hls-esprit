@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'Block_entry_split_proc'
 ================================================================
-* Date:           Sat Jul 12 09:42:22 2025
+* Date:           Wed Jul 16 14:05:45 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -53,10 +53,10 @@
 |FIFO             |        -|     -|       -|       -|    -|
 |Instance         |        -|     -|       -|       -|    -|
 |Memory           |        -|     -|       -|       -|    -|
-|Multiplexer      |        -|     -|       0|      72|    -|
-|Register         |        -|     -|     202|       -|    -|
+|Multiplexer      |        -|     -|       0|      81|    -|
+|Register         |        -|     -|     234|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|     0|     202|      74|    0|
+|Total            |        0|     0|     234|      83|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
@@ -90,15 +90,16 @@
     |     Name    | LUT| Input Size| Bits| Total Bits|
     +-------------+----+-----------+-----+-----------+
     |ap_done      |   9|          2|    1|          2|
-    |ap_return_0  |   9|          2|    8|         16|
-    |ap_return_1  |   9|          2|   32|         64|
+    |ap_return_0  |   9|          2|   32|         64|
+    |ap_return_1  |   9|          2|    8|         16|
     |ap_return_2  |   9|          2|   32|         64|
     |ap_return_3  |   9|          2|   32|         64|
     |ap_return_4  |   9|          2|   32|         64|
     |ap_return_5  |   9|          2|   32|         64|
     |ap_return_6  |   9|          2|   32|         64|
+    |ap_return_7  |   9|          2|   32|         64|
     +-------------+----+-----------+-----+-----------+
-    |Total        |  72|         16|  201|        402|
+    |Total        |  81|         18|  233|        466|
     +-------------+----+-----------+-----+-----------+
 
     * Register: 
@@ -107,15 +108,16 @@
     +------------------+----+----+-----+-----------+
     |ap_CS_fsm         |   1|   0|    1|          0|
     |ap_done_reg       |   1|   0|    1|          0|
-    |ap_return_0_preg  |   8|   0|    8|          0|
-    |ap_return_1_preg  |  32|   0|   32|          0|
+    |ap_return_0_preg  |  32|   0|   32|          0|
+    |ap_return_1_preg  |   8|   0|    8|          0|
     |ap_return_2_preg  |  32|   0|   32|          0|
     |ap_return_3_preg  |  32|   0|   32|          0|
     |ap_return_4_preg  |  32|   0|   32|          0|
     |ap_return_5_preg  |  32|   0|   32|          0|
     |ap_return_6_preg  |  32|   0|   32|          0|
+    |ap_return_7_preg  |  32|   0|   32|          0|
     +------------------+----+----+-----+-----------+
-    |Total             | 202|   0|  202|          0|
+    |Total             | 234|   0|  234|          0|
     +------------------+----+----+-----+-----------+
 
 
@@ -134,13 +136,14 @@
 |ap_continue          |   in|    1|  ap_ctrl_hs|  Block_entry.split_proc|  return value|
 |ap_idle              |  out|    1|  ap_ctrl_hs|  Block_entry.split_proc|  return value|
 |ap_ready             |  out|    1|  ap_ctrl_hs|  Block_entry.split_proc|  return value|
-|ap_return_0          |  out|    8|  ap_ctrl_hs|  Block_entry.split_proc|  return value|
-|ap_return_1          |  out|   32|  ap_ctrl_hs|  Block_entry.split_proc|  return value|
+|ap_return_0          |  out|   32|  ap_ctrl_hs|  Block_entry.split_proc|  return value|
+|ap_return_1          |  out|    8|  ap_ctrl_hs|  Block_entry.split_proc|  return value|
 |ap_return_2          |  out|   32|  ap_ctrl_hs|  Block_entry.split_proc|  return value|
 |ap_return_3          |  out|   32|  ap_ctrl_hs|  Block_entry.split_proc|  return value|
 |ap_return_4          |  out|   32|  ap_ctrl_hs|  Block_entry.split_proc|  return value|
 |ap_return_5          |  out|   32|  ap_ctrl_hs|  Block_entry.split_proc|  return value|
 |ap_return_6          |  out|   32|  ap_ctrl_hs|  Block_entry.split_proc|  return value|
+|ap_return_7          |  out|   32|  ap_ctrl_hs|  Block_entry.split_proc|  return value|
 |args_Delta           |   in|   32|     ap_none|              args_Delta|       pointer|
 |args_frequency       |   in|   32|     ap_none|          args_frequency|       pointer|
 |args_c               |   in|   32|     ap_none|                  args_c|       pointer|

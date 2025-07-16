@@ -1,7 +1,7 @@
 set SynModuleInfo {
   {SRCNAME entry_proc20 MODELNAME entry_proc20 RTLNAME top_entry_proc20}
   {SRCNAME Block_entry.split_proc MODELNAME Block_entry_split_proc RTLNAME top_Block_entry_split_proc}
-  {SRCNAME receive_input_Pipeline_VITIS_LOOP_76_1 MODELNAME receive_input_Pipeline_VITIS_LOOP_76_1 RTLNAME top_receive_input_Pipeline_VITIS_LOOP_76_1
+  {SRCNAME receive_input_Pipeline_VITIS_LOOP_84_2 MODELNAME receive_input_Pipeline_VITIS_LOOP_84_2 RTLNAME top_receive_input_Pipeline_VITIS_LOOP_84_2
     SUBMODULES {
       {MODELNAME top_flow_control_loop_pipe_sequential_init RTLNAME top_flow_control_loop_pipe_sequential_init BINDTYPE interface TYPE internal_upc_flow_control INSTNAME top_flow_control_loop_pipe_sequential_init_U}
     }
@@ -341,7 +341,7 @@ set SynModuleInfo {
     }
   }
   {SRCNAME package_output<4>_Pipeline_VITIS_LOOP_25_1 MODELNAME package_output_4_Pipeline_VITIS_LOOP_25_1 RTLNAME top_package_output_4_Pipeline_VITIS_LOOP_25_1}
-  {SRCNAME package_output<4>_Pipeline_VITIS_LOOP_47_2 MODELNAME package_output_4_Pipeline_VITIS_LOOP_47_2 RTLNAME top_package_output_4_Pipeline_VITIS_LOOP_47_2}
+  {SRCNAME package_output<4>_Pipeline_VITIS_LOOP_52_2 MODELNAME package_output_4_Pipeline_VITIS_LOOP_52_2 RTLNAME top_package_output_4_Pipeline_VITIS_LOOP_52_2}
   {SRCNAME package_output<4> MODELNAME package_output_4_s RTLNAME top_package_output_4_s
     SUBMODULES {
       {MODELNAME top_package_output_4_s_packet_last_RAM_AUTO_1R1W RTLNAME top_package_output_4_s_packet_last_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
@@ -351,6 +351,7 @@ set SynModuleInfo {
     SUBMODULES {
       {MODELNAME top_fifo_w32_d5_S RTLNAME top_fifo_w32_d5_S BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME args_axis_packet_size_c_U}
       {MODELNAME top_fifo_w8_d2_S RTLNAME top_fifo_w8_d2_S BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME args_invert_channel_load_loc_channel_U}
+      {MODELNAME top_fifo_w32_d2_S_x RTLNAME top_fifo_w32_d2_S_x BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME internal_args_num_snapshots_1_loc_channel_U}
       {MODELNAME top_fifo_w32_d3_S_x RTLNAME top_fifo_w32_d3_S_x BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME internal_args_Delta_channel_U}
       {MODELNAME top_fifo_w32_d3_S_x RTLNAME top_fifo_w32_d3_S_x BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME internal_args_frequency_channel_U}
       {MODELNAME top_fifo_w32_d3_S_x RTLNAME top_fifo_w32_d3_S_x BINDTYPE storage TYPE fifo IMPL srl ALLOW_PRAGMA 1 INSTNAME internal_args_c_channel_U}

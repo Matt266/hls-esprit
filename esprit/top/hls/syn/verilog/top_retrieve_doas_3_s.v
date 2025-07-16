@@ -161,7 +161,7 @@ wire    grp_generic_asin_float_s_fu_215_ap_done;
 wire    grp_generic_asin_float_s_fu_222_ap_done;
 reg    ap_block_state27_on_subcall_done;
 wire   [31:0] grp_generic_asin_float_s_fu_222_ap_return;
-reg   [31:0] tmp_i_107_reg_367;
+reg   [31:0] tmp_i_108_reg_367;
 reg   [31:0] tmp_58_i_reg_372;
 wire    ap_CS_fsm_state28;
 wire   [31:0] grp_fu_242_p2;
@@ -451,7 +451,7 @@ top_fmul_32ns_32ns_32_3_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_3_max_dsp_1_U1150(
+fmul_32ns_32ns_32_3_max_dsp_1_U1151(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_236_p0),
@@ -466,10 +466,10 @@ top_fmul_32ns_32ns_32_3_max_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fmul_32ns_32ns_32_3_max_dsp_1_U1151(
+fmul_32ns_32ns_32_3_max_dsp_1_U1152(
     .clk(ap_clk),
     .reset(ap_rst),
-    .din0(tmp_i_107_reg_367),
+    .din0(tmp_i_108_reg_367),
     .din1(32'd1113927392),
     .ce(grp_fu_242_ce),
     .dout(grp_fu_242_p2)
@@ -481,7 +481,7 @@ top_fdiv_32ns_32ns_32_9_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fdiv_32ns_32ns_32_9_no_dsp_1_U1152(
+fdiv_32ns_32ns_32_9_no_dsp_1_U1153(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_247_p0),
@@ -496,7 +496,7 @@ top_fdiv_32ns_32ns_32_9_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fdiv_32ns_32ns_32_9_no_dsp_1_U1153(
+fdiv_32ns_32ns_32_9_no_dsp_1_U1154(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(angle_1_reg_342),
@@ -667,7 +667,7 @@ end
 
 always @ (posedge ap_clk) begin
     if (((1'b1 == ap_CS_fsm_state27) & (1'b0 == ap_block_state27_on_subcall_done))) begin
-        tmp_i_107_reg_367 <= grp_generic_asin_float_s_fu_222_ap_return;
+        tmp_i_108_reg_367 <= grp_generic_asin_float_s_fu_222_ap_return;
         tmp_i_reg_362 <= grp_generic_asin_float_s_fu_215_ap_return;
     end
 end

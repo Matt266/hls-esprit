@@ -155,7 +155,7 @@ Args:
 --- !Passed
 Pass:            reflow-disaggr
 Name:            DisaggrSucc
-DebugLoc:        { File: top.cpp, Line: 92, Column: 0 }
+DebugLoc:        { File: top.cpp, Line: 101, Column: 0 }
 Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
 Args:            
   - String:          'Disaggregating variable '''
@@ -989,8 +989,8 @@ Args:
 --- !Failure
 Pass:            reflow-function-uniquification
 Name:            FunctionUniquification
-DebugLoc:        { File: top.cpp, Line: 78, Column: 20 }
-Function:        _Z13receive_inputhRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_S6_S6_S6_S6_S6_S6_RNS0_INS_9x_complexIfEELi0EEE
+DebugLoc:        { File: top.cpp, Line: 86, Column: 20 }
+Function:        _Z13receive_inputhiRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_S6_S6_S6_S6_S6_S6_RNS0_INS_9x_complexIfEELi0EEE
 Args:            
   - String:          'Duplicating function '''
   - Name:            'hls::x_complex<float>::x_complex(float const&, float const&)'
@@ -999,16 +999,16 @@ Args:
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: top.cpp, Line: 63, Column: 0 }
-Function:        _Z13receive_inputhRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_S6_S6_S6_S6_S6_S6_RNS0_INS_9x_complexIfEELi0EEE
+DebugLoc:        { File: top.cpp, Line: 69, Column: 0 }
+Function:        _Z13receive_inputhiRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_S6_S6_S6_S6_S6_S6_RNS0_INS_9x_complexIfEELi0EEE
 Args:            
   - String:          'Inlining function '''
   - Callee:          'hls::x_complex<float>::x_complex(float const&, float const&) (.785)'
     DebugLoc:        { File: 'C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h', 
                        Line: 48, Column: 0 }
   - String:          ''' into '''
-  - Caller:          'receive_input(unsigned char, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<hls::x_complex<float>, 0>&)'
-    DebugLoc:        { File: top.cpp, Line: 63, Column: 0 }
+  - Caller:          'receive_input(unsigned char, int, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<16, 1, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<hls::x_complex<float>, 0>&)'
+    DebugLoc:        { File: top.cpp, Line: 69, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
@@ -4515,7 +4515,7 @@ Args:
 --- !Passed
 Pass:            reflow-aggr
 Name:            AggrSucc
-DebugLoc:        { File: top.cpp, Line: 119, Column: 37 }
+DebugLoc:        { File: top.cpp, Line: 128, Column: 37 }
 Function:        _Z3topP13top_axil_argsRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_S8_S8_S8_S8_S8_S8_RNS2_INS1_4axisIiLm0ELm0ELm0ELh17ELb1EEELi0EEE
 Args:            
   - String:          'Aggregating '
@@ -5510,6 +5510,38 @@ Args:
     DebugLoc:        { File: 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp', 
                        Line: 409, Column: 0 }
   - String:          ''''
+...
+--- !Passed
+Pass:            reflow-loop-flatten-cost-model
+Name:            FlattenOffInference
+DebugLoc:        { File: top.cpp, Line: 73, Column: 22 }
+Function:        _Z13receive_inputhiRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_S6_S6_S6_S6_S6_S6_RNS0_INS_9x_complexIfEELi0EEE
+Args:            
+  - String:          'Automatically disabling loop flattening for loop '''
+  - LoopName:        VITIS_LOOP_73_1
+  - String:          '''.'
+...
+--- !Passed
+Pass:            reflow-loop-flatten-cost-model
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: top.cpp, Line: 73, Column: 22 }
+Function:        _Z13receive_inputhiRN3hls6streamI8ap_fixedILi16ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_S6_S6_S6_S6_S6_S6_RNS0_INS_9x_complexIfEELi0EEE
+Args:            
+  - PragmaType:      loop_flatten
+  - String:          ' '
+  - PragmaOptions:   off
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  receive_input
+  - String:          ' '
+  - PragmaSrcLoc:    'top.cpp:73:22'
+    DebugLoc:        { File: top.cpp, Line: 73, Column: 22 }
+  - LoopName:        VITIS_LOOP_73_1
+  - String:          ' '
+  - LoopLoc:         'top.cpp:73:22'
+    DebugLoc:        { File: top.cpp, Line: 73, Column: 22 }
+  - String:          ' '
 ...
 --- !Passed
 Pass:            reflow-loop-flatten-cost-model

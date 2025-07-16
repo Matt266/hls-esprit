@@ -242,7 +242,7 @@ top_fcmp_32ns_32ns_1_2_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 1 ))
-fcmp_32ns_32ns_1_2_no_dsp_1_U649(
+fcmp_32ns_32ns_1_2_no_dsp_1_U650(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_127_p0),
@@ -264,7 +264,7 @@ fcmp_32ns_32ns_1_2_no_dsp_1_U649(
     .def_WIDTH( 32 ),
     .sel_WIDTH( 2 ),
     .dout_WIDTH( 32 ))
-sparsemux_7_2_32_1_1_x_U650(
+sparsemux_7_2_32_1_1_x_U651(
     .din0(costs_reg_503),
     .din1(costs_1_reg_511),
     .din2(costs_2_reg_519),

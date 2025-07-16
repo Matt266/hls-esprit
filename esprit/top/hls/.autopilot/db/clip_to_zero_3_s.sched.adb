@@ -944,7 +944,7 @@
 					<Obj>
 						<type>0</type>
 						<id>22</id>
-						<name>icmp_ln75_1</name>
+						<name>icmp_ln75_7</name>
 						<fileName>./esprit_utils.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>75</lineNumber>
@@ -1660,7 +1660,7 @@
 					<Obj>
 						<type>0</type>
 						<id>32</id>
-						<name>icmp_ln78_1</name>
+						<name>icmp_ln78_7</name>
 						<fileName>./esprit_utils.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>78</lineNumber>
@@ -1946,7 +1946,7 @@
 					<Obj>
 						<type>0</type>
 						<id>37</id>
-						<name>select_ln81_1</name>
+						<name>select_ln81_4</name>
 						<fileName>./esprit_utils.hpp</fileName>
 						<fileDirectory>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</fileDirectory>
 						<lineNumber>81</lineNumber>

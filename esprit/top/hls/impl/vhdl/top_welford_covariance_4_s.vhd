@@ -1194,7 +1194,7 @@ begin
         grp_fu_2003_p_dout0 => grp_fu_2003_p2,
         grp_fu_2003_p_ce => grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503_grp_fu_2003_p_ce);
 
-    sitofp_32ns_32_4_no_dsp_1_U255 : component top_sitofp_32ns_32_4_no_dsp_1
+    sitofp_32ns_32_4_no_dsp_1_U256 : component top_sitofp_32ns_32_4_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 4,
@@ -1207,7 +1207,7 @@ begin
         ce => grp_fu_542_ce,
         dout => grp_fu_542_p1);
 
-    fsub_32ns_32ns_32_4_full_dsp_1_U256 : component top_fsub_32ns_32ns_32_4_full_dsp_1
+    fsub_32ns_32ns_32_4_full_dsp_1_U257 : component top_fsub_32ns_32ns_32_4_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 4,
@@ -1222,7 +1222,7 @@ begin
         ce => grp_fu_1983_ce,
         dout => grp_fu_1983_p2);
 
-    fsub_32ns_32ns_32_4_full_dsp_1_U257 : component top_fsub_32ns_32ns_32_4_full_dsp_1
+    fsub_32ns_32ns_32_4_full_dsp_1_U258 : component top_fsub_32ns_32ns_32_4_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 4,
@@ -1237,7 +1237,7 @@ begin
         ce => grp_fu_1987_ce,
         dout => grp_fu_1987_p2);
 
-    faddfsub_32ns_32ns_32_4_full_dsp_1_U258 : component top_faddfsub_32ns_32ns_32_4_full_dsp_1
+    faddfsub_32ns_32ns_32_4_full_dsp_1_U259 : component top_faddfsub_32ns_32ns_32_4_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 4,
@@ -1253,7 +1253,7 @@ begin
         ce => grp_fu_1991_ce,
         dout => grp_fu_1991_p2);
 
-    faddfsub_32ns_32ns_32_4_full_dsp_1_U259 : component top_faddfsub_32ns_32ns_32_4_full_dsp_1
+    faddfsub_32ns_32ns_32_4_full_dsp_1_U260 : component top_faddfsub_32ns_32ns_32_4_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 4,
@@ -1269,7 +1269,7 @@ begin
         ce => grp_fu_1995_ce,
         dout => grp_fu_1995_p2);
 
-    fdiv_32ns_32ns_32_9_no_dsp_1_U260 : component top_fdiv_32ns_32ns_32_9_no_dsp_1
+    fdiv_32ns_32ns_32_9_no_dsp_1_U261 : component top_fdiv_32ns_32ns_32_9_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 9,
@@ -1284,7 +1284,7 @@ begin
         ce => grp_fu_1999_ce,
         dout => grp_fu_1999_p2);
 
-    fdiv_32ns_32ns_32_9_no_dsp_1_U261 : component top_fdiv_32ns_32ns_32_9_no_dsp_1
+    fdiv_32ns_32ns_32_9_no_dsp_1_U262 : component top_fdiv_32ns_32ns_32_9_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 9,

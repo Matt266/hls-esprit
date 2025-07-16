@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_float_Pipeline_update_q'
 ================================================================
-* Date:           Sat Jul 12 09:41:33 2025
+* Date:           Wed Jul 16 14:04:50 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -387,8 +387,8 @@ ST_15 : Operation 274 [1/1] (0.67ns)   --->   "%store_ln154 = store i32 %tmp2_re
 ST_15 : Operation 275 [1/1] (0.67ns)   --->   "%store_ln154 = store i32 %tmp2_im, i4 %a_im" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:154->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:842]   --->   Operation 275 'store' 'store_ln154' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 9> <RAM>
 
 State 16 <SV = 15> <Delay = 7.11>
-ST_16 : Operation 276 [1/1] (0.00ns)   --->   "%specpipeline_ln830 = specpipeline void @_ssdm_op_SpecPipeline, i32 4, i32 0, i32 0, i32 0, void @empty_14" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:830]   --->   Operation 276 'specpipeline' 'specpipeline_ln830' <Predicate = (!icmp_ln809)> <Delay = 0.00>
-ST_16 : Operation 277 [1/1] (0.00ns)   --->   "%specloopname_ln829 = specloopname void @_ssdm_op_SpecLoopName, void @empty_8" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:829]   --->   Operation 277 'specloopname' 'specloopname_ln829' <Predicate = (!icmp_ln809)> <Delay = 0.00>
+ST_16 : Operation 276 [1/1] (0.00ns)   --->   "%specpipeline_ln830 = specpipeline void @_ssdm_op_SpecPipeline, i32 4, i32 0, i32 0, i32 0, void @empty_13" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:830]   --->   Operation 276 'specpipeline' 'specpipeline_ln830' <Predicate = (!icmp_ln809)> <Delay = 0.00>
+ST_16 : Operation 277 [1/1] (0.00ns)   --->   "%specloopname_ln829 = specloopname void @_ssdm_op_SpecLoopName, void @empty_9" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:829]   --->   Operation 277 'specloopname' 'specloopname_ln829' <Predicate = (!icmp_ln809)> <Delay = 0.00>
 ST_16 : Operation 278 [1/4] (6.43ns)   --->   "%tmp2_re_17 = fadd i32 %tmp5_re_6, i32 %tmp5_re_7" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:145->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:163->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:836]   --->   Operation 278 'fadd' 'tmp2_re_17' <Predicate = (!icmp_ln809)> <Delay = 6.43> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 3> <II = 1> <Delay = 6.43> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
 ST_16 : Operation 279 [1/1] (0.67ns)   --->   "%store_ln166 = store i32 %tmp2_re_17, i4 %r_i_re_addr_1" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:166->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:836]   --->   Operation 279 'store' 'store_ln166' <Predicate = (!icmp_ln809 & !icmp_ln833)> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 9> <RAM>
 ST_16 : Operation 280 [1/4] (6.43ns)   --->   "%tmp2_re_15 = fadd i32 %tmp5_re_2, i32 %tmp5_re_3" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:145->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:153->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:842]   --->   Operation 280 'fadd' 'tmp2_re_15' <Predicate = true> <Delay = 6.43> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 3> <II = 1> <Delay = 6.43> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
@@ -399,9 +399,9 @@ State 17 <SV = 16> <Delay = 6.43>
 ST_17 : Operation 283 [2/4] (6.43ns)   --->   "%tmp2_im_15 = fadd i32 %tmp5_im_2, i32 %tmp5_im_3" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:145->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:153->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:842]   --->   Operation 283 'fadd' 'tmp2_im_15' <Predicate = true> <Delay = 6.43> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 3> <II = 1> <Delay = 6.43> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
 
 State 18 <SV = 17> <Delay = 7.11>
-ST_18 : Operation 284 [1/1] (0.00ns)   --->   "%specpipeline_ln840 = specpipeline void @_ssdm_op_SpecPipeline, i32 4, i32 0, i32 0, i32 0, void @empty_14" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:840]   --->   Operation 284 'specpipeline' 'specpipeline_ln840' <Predicate = true> <Delay = 0.00>
+ST_18 : Operation 284 [1/1] (0.00ns)   --->   "%specpipeline_ln840 = specpipeline void @_ssdm_op_SpecPipeline, i32 4, i32 0, i32 0, i32 0, void @empty_13" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:840]   --->   Operation 284 'specpipeline' 'specpipeline_ln840' <Predicate = true> <Delay = 0.00>
 ST_18 : Operation 285 [1/1] (0.00ns)   --->   "%speclooptripcount_ln839 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 3, i64 3, i64 3" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:839]   --->   Operation 285 'speclooptripcount' 'speclooptripcount_ln839' <Predicate = true> <Delay = 0.00>
-ST_18 : Operation 286 [1/1] (0.00ns)   --->   "%specloopname_ln839 = specloopname void @_ssdm_op_SpecLoopName, void @empty_7" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:839]   --->   Operation 286 'specloopname' 'specloopname_ln839' <Predicate = true> <Delay = 0.00>
+ST_18 : Operation 286 [1/1] (0.00ns)   --->   "%specloopname_ln839 = specloopname void @_ssdm_op_SpecLoopName, void @empty_8" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:839]   --->   Operation 286 'specloopname' 'specloopname_ln839' <Predicate = true> <Delay = 0.00>
 ST_18 : Operation 287 [1/4] (6.43ns)   --->   "%tmp2_im_15 = fadd i32 %tmp5_im_2, i32 %tmp5_im_3" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:145->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:153->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:842]   --->   Operation 287 'fadd' 'tmp2_im_15' <Predicate = true> <Delay = 6.43> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 3> <II = 1> <Delay = 6.43> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
 ST_18 : Operation 288 [1/1] (0.67ns)   --->   "%store_ln155 = store i32 %tmp2_im_15, i4 %b_im" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:155->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:842]   --->   Operation 288 'store' 'store_ln155' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 9> <RAM>
 ST_18 : Operation 289 [1/1] (0.00ns)   --->   "%br_ln809 = br void %merge_header162" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:809]   --->   Operation 289 'br' 'br_ln809' <Predicate = true> <Delay = 0.00>
@@ -851,7 +851,7 @@ ret_ln0                 (ret              ) [ 0000000000000000000]
 <pin id="61" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_14"/></StgValue>
+<StgValue><ssdm name="empty_13"/></StgValue>
 </bind>
 </comp>
 
@@ -869,7 +869,7 @@ ret_ln0                 (ret              ) [ 0000000000000000000]
 <pin id="65" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_8"/></StgValue>
+<StgValue><ssdm name="empty_9"/></StgValue>
 </bind>
 </comp>
 
@@ -896,7 +896,7 @@ ret_ln0                 (ret              ) [ 0000000000000000000]
 <pin id="71" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_7"/></StgValue>
+<StgValue><ssdm name="empty_8"/></StgValue>
 </bind>
 </comp>
 

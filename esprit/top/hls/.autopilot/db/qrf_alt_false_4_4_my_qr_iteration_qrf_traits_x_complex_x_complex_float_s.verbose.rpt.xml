@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_s'" level="0">
-<item name = "Date">Sat Jul 12 09:42:40 2025
+<item name = "Date">Wed Jul 16 14:06:06 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -69,13 +69,13 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="faddfsub_32ns_32ns_32_4_full_dsp_1_U383">faddfsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
 <column name="faddfsub_32ns_32ns_32_4_full_dsp_1_U384">faddfsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
 <column name="faddfsub_32ns_32ns_32_4_full_dsp_1_U385">faddfsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
-<column name="fmul_32ns_32ns_32_3_max_dsp_1_U386">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="faddfsub_32ns_32ns_32_4_full_dsp_1_U386">faddfsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
 <column name="fmul_32ns_32ns_32_3_max_dsp_1_U387">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
 <column name="fmul_32ns_32ns_32_3_max_dsp_1_U388">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
 <column name="fmul_32ns_32ns_32_3_max_dsp_1_U389">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fmul_32ns_32ns_32_3_max_dsp_1_U390">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
 <column name="grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_fu_268">qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin, 0, 54, 6289, 4889, 0</column>
 <column name="grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_232">qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1, 0, 0, 10, 137, 0</column>
 <column name="grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_290">qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2, 0, 0, 6, 96, 0</column>
@@ -113,7 +113,7 @@
 <column name="add_ln783_fu_373_p2">+, 0, 0, 10, 3, 1</column>
 <column name="add_ln785_fu_403_p2">+, 0, 0, 9, 2, 2</column>
 <column name="add_ln849_fu_589_p2">+, 0, 0, 10, 3, 1</column>
-<column name="empty_134_fu_342_p2">+, 0, 0, 12, 4, 4</column>
+<column name="empty_135_fu_342_p2">+, 0, 0, 12, 4, 4</column>
 <column name="px_cnt_1_fu_435_p2">+, 0, 0, 9, 2, 1</column>
 <column name="seq_cnt_3_fu_418_p2">+, 0, 0, 39, 32, 32</column>
 <column name="cmp60_fu_384_p2">icmp, 0, 0, 12, 3, 4</column>
@@ -213,8 +213,8 @@
 <column name="ap_CS_fsm">11, 0, 11, 0</column>
 <column name="batch_num_fu_160">3, 0, 3, 0</column>
 <column name="cmp60_reg_714">1, 0, 1, 0</column>
-<column name="empty_134_reg_682">4, 0, 4, 0</column>
-<column name="empty_139_reg_795">32, 0, 32, 0</column>
+<column name="empty_135_reg_682">4, 0, 4, 0</column>
+<column name="empty_140_reg_795">32, 0, 32, 0</column>
 <column name="grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_1_fu_232_ap_start_reg">1, 0, 1, 0</column>
 <column name="grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_2_fu_290_ap_start_reg">1, 0, 1, 0</column>
 <column name="grp_qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3_fu_245_ap_start_reg">1, 0, 1, 0</column>

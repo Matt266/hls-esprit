@@ -126,7 +126,7 @@ attribute shreg_extract : string;
     attribute fsm_encoding of ap_CS_fsm_state3 : signal is "none";
     signal grp_fu_177_p0 : STD_LOGIC_VECTOR (31 downto 0);
     signal data_fu_180_p1 : STD_LOGIC_VECTOR (31 downto 0);
-    signal xor_ln67_2_fu_206_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal xor_ln67_fu_206_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal trunc_ln67_fu_212_p1 : STD_LOGIC_VECTOR (30 downto 0);
     signal xor_ln_fu_216_p3 : STD_LOGIC_VECTOR (31 downto 0);
     signal inabs_fu_224_p1 : STD_LOGIC_VECTOR (31 downto 0);
@@ -307,7 +307,7 @@ begin
         tz_0_0_0_08_i_out => grp_generic_asin_float_Pipeline_1_fu_169_tz_0_0_0_08_i_out,
         tz_0_0_0_08_i_out_ap_vld => grp_generic_asin_float_Pipeline_1_fu_169_tz_0_0_0_08_i_out_ap_vld);
 
-    fpext_32ns_64_2_no_dsp_1_U1144 : component top_fpext_32ns_64_2_no_dsp_1
+    fpext_32ns_64_2_no_dsp_1_U1145 : component top_fpext_32ns_64_2_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -320,7 +320,7 @@ begin
         ce => ap_const_logic_1,
         dout => grp_fu_177_p1);
 
-    sparsemux_11_4_55_1_1_U1145 : component top_sparsemux_11_4_55_1_1
+    sparsemux_11_4_55_1_1_U1146 : component top_sparsemux_11_4_55_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -717,12 +717,12 @@ begin
     trunc_ln99_fu_267_p1 <= bitcast_ln713_fu_263_p1(63 - 1 downto 0);
     xor_ln102_fu_655_p2 <= (tmp_106_fu_647_p3 xor ap_const_lv1_1);
     xor_ln108_fu_828_p2 <= (bit_sel1_fu_820_p3 xor ap_const_lv1_1);
-    xor_ln67_2_fu_206_p2 <= (din_sign_fu_184_p3 xor ap_const_lv1_1);
+    xor_ln67_fu_206_p2 <= (din_sign_fu_184_p3 xor ap_const_lv1_1);
     xor_ln99_1_fu_441_p2 <= (or_ln99_fu_435_p2 xor ap_const_lv1_1);
     xor_ln99_2_fu_465_p2 <= (or_ln99_1_fu_459_p2 xor ap_const_lv1_1);
     xor_ln99_fu_423_p2 <= (icmp_ln99_fu_329_p2 xor ap_const_lv1_1);
     xor_ln9_fu_838_p3 <= (xor_ln108_fu_828_p2 & trunc_ln108_fu_834_p1);
-    xor_ln_fu_216_p3 <= (xor_ln67_2_fu_206_p2 & trunc_ln67_fu_212_p1);
+    xor_ln_fu_216_p3 <= (xor_ln67_fu_206_p2 & trunc_ln67_fu_212_p1);
     zext_ln102_1_fu_717_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(sub_ln102_2_fu_711_p2),55));
     zext_ln102_2_fu_735_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(cond49_i_i_in_fu_727_p3),56));
     zext_ln102_3_fu_739_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(or_ln_fu_681_p3),56));

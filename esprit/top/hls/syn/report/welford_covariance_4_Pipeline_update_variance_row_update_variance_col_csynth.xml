@@ -46,13 +46,13 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>./welford_covariance.hpp:30~./esprit.hpp:51</SourceLocation>
+<SourceLocation>./welford_covariance.hpp:30~./esprit.hpp:50</SourceLocation>
 <SummaryOfLoopViolations>
 <update_variance_row_update_variance_col>
 <Name>update_variance_row_update_variance_col</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>./welford_covariance.hpp:29~./esprit.hpp:51</SourceLocation>
+<SourceLocation>./welford_covariance.hpp:29~./esprit.hpp:50</SourceLocation>
 </update_variance_row_update_variance_col>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>

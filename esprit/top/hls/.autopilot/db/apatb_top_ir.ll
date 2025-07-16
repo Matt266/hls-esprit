@@ -9,11 +9,11 @@ target triple = "fpga64-xilinx-none"
 %"struct.ap_fixed_base<16, 1, true, AP_TRN, AP_WRAP, 0>" = type { %"struct.ssdm_int<16, true>" }
 %"struct.ssdm_int<16, true>" = type { i16 }
 %"class.hls::stream<hls::axis<int, 0, 0, 0, '\5Cx11', true>, 0>" = type { %"struct.hls::axis<int, 0, 0, 0, '\5Cx11', true>" }
-%"struct.hls::axis<int, 0, 0, 0, '\5Cx11', true>" = type { i32, %"struct.hls::axis_disabled_signal", %"struct.hls::axis_disabled_signal", %"struct.hls::axis_disabled_signal", %"struct.ap_uint<1>", %"struct.hls::axis_disabled_signal", %"struct.hls::axis_disabled_signal" }
+%"struct.hls::axis<int, 0, 0, 0, '\5Cx11', true>" = type { i32, %"class.std::ios_base::Init", %"class.std::ios_base::Init", %"class.std::ios_base::Init", %"struct.ap_uint<1>", %"class.std::ios_base::Init", %"class.std::ios_base::Init" }
 %"struct.ap_uint<1>" = type { %"struct.ap_int_base<1, false>" }
 %"struct.ap_int_base<1, false>" = type { %"struct.ssdm_int<1, false>" }
 %"struct.ssdm_int<1, false>" = type { i1 }
-%"struct.hls::axis_disabled_signal" = type { i8 }
+%"class.std::ios_base::Init" = type { i8 }
 
 ; Function Attrs: inaccessiblememonly nounwind willreturn
 declare void @llvm.sideeffect() #0

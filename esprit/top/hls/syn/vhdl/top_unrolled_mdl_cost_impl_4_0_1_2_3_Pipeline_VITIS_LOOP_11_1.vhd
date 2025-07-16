@@ -149,7 +149,7 @@ attribute shreg_extract : string;
 
 
 begin
-    fadd_32ns_32ns_32_4_full_dsp_1_U540 : component top_fadd_32ns_32ns_32_4_full_dsp_1
+    fadd_32ns_32ns_32_4_full_dsp_1_U541 : component top_fadd_32ns_32ns_32_4_full_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 4,
@@ -164,7 +164,7 @@ begin
         ce => ap_const_logic_1,
         dout => grp_fu_91_p2);
 
-    sparsemux_9_2_32_1_1_U541 : component top_sparsemux_9_2_32_1_1
+    sparsemux_9_2_32_1_1_U542 : component top_sparsemux_9_2_32_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,

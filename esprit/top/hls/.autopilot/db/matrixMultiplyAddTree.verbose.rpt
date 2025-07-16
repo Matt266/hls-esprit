@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'matrixMultiplyAddTree'
 ================================================================
-* Date:           Sat Jul 12 09:42:44 2025
+* Date:           Wed Jul 16 14:06:10 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -73,17 +73,16 @@
     +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
     |               Instance              |             Module             | BRAM_18K| DSP|  FF | LUT | URAM|
     +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
-    |fadd_32ns_32ns_32_4_full_dsp_1_U428  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
-    |fadd_32ns_32ns_32_4_full_dsp_1_U430  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
-    |fadd_32ns_32ns_32_4_full_dsp_1_U432  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
-    |fadd_32ns_32ns_32_4_full_dsp_1_U434  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
+    |fadd_32ns_32ns_32_4_full_dsp_1_U429  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
+    |fadd_32ns_32ns_32_4_full_dsp_1_U431  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
+    |fadd_32ns_32ns_32_4_full_dsp_1_U433  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
     |fadd_32ns_32ns_32_4_full_dsp_1_U435  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
     |fadd_32ns_32ns_32_4_full_dsp_1_U436  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
     |fadd_32ns_32ns_32_4_full_dsp_1_U437  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
     |fadd_32ns_32ns_32_4_full_dsp_1_U438  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
     |fadd_32ns_32ns_32_4_full_dsp_1_U439  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
     |fadd_32ns_32ns_32_4_full_dsp_1_U440  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U441   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fadd_32ns_32ns_32_4_full_dsp_1_U441  |fadd_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
     |fmul_32ns_32ns_32_3_max_dsp_1_U442   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
     |fmul_32ns_32ns_32_3_max_dsp_1_U443   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
     |fmul_32ns_32ns_32_3_max_dsp_1_U444   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
@@ -99,10 +98,11 @@
     |fmul_32ns_32ns_32_3_max_dsp_1_U454   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
     |fmul_32ns_32ns_32_3_max_dsp_1_U455   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
     |fmul_32ns_32ns_32_3_max_dsp_1_U456   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
-    |fsub_32ns_32ns_32_4_full_dsp_1_U427  |fsub_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
-    |fsub_32ns_32ns_32_4_full_dsp_1_U429  |fsub_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
-    |fsub_32ns_32ns_32_4_full_dsp_1_U431  |fsub_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
-    |fsub_32ns_32ns_32_4_full_dsp_1_U433  |fsub_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U457   |fmul_32ns_32ns_32_3_max_dsp_1   |        0|   3|  128|  135|    0|
+    |fsub_32ns_32ns_32_4_full_dsp_1_U428  |fsub_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
+    |fsub_32ns_32ns_32_4_full_dsp_1_U430  |fsub_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
+    |fsub_32ns_32ns_32_4_full_dsp_1_U432  |fsub_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
+    |fsub_32ns_32ns_32_4_full_dsp_1_U434  |fsub_32ns_32ns_32_4_full_dsp_1  |        0|   2|  227|  214|    0|
     +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
     |Total                                |                                |        0|  76| 5226| 5156|    0|
     +-------------------------------------+--------------------------------+---------+----+-----+-----+-----+
@@ -584,7 +584,7 @@ ST_17 : Operation 199 [1/1] (0.00ns)   --->   "%speclooptripcount_ln0 = specloop
 ST_17 : Operation 200 [1/1] (0.00ns)   --->   "%zext_ln467_5 = zext i4 %add_ln467" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:467]   --->   Operation 200 'zext' 'zext_ln467_5' <Predicate = true> <Delay = 0.00>
 ST_17 : Operation 201 [1/1] (0.00ns)   --->   "%C_re_addr = getelementptr i32 %C_re, i64 0, i64 %zext_ln467_5" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:467]   --->   Operation 201 'getelementptr' 'C_re_addr' <Predicate = true> <Delay = 0.00>
 ST_17 : Operation 202 [1/1] (0.00ns)   --->   "%C_im_addr = getelementptr i32 %C_im, i64 0, i64 %zext_ln467_5" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:467]   --->   Operation 202 'getelementptr' 'C_im_addr' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 203 [1/1] (0.00ns)   --->   "%specpipeline_ln436 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_14" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:436]   --->   Operation 203 'specpipeline' 'specpipeline_ln436' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 203 [1/1] (0.00ns)   --->   "%specpipeline_ln436 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_13" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:436]   --->   Operation 203 'specpipeline' 'specpipeline_ln436' <Predicate = true> <Delay = 0.00>
 ST_17 : Operation 204 [1/4] (6.43ns)   --->   "%tmp2_re_48 = fadd i32 %tmp2_re, i32 %tmp2_re_47" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:180->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:461]   --->   Operation 204 'fadd' 'tmp2_re_48' <Predicate = true> <Delay = 6.43> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 3> <II = 1> <Delay = 6.43> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
 ST_17 : Operation 205 [1/4] (6.43ns)   --->   "%tmp2_im_48 = fadd i32 %tmp2_im, i32 %tmp2_im_47" [C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:461]   --->   Operation 205 'fadd' 'tmp2_im_48' <Predicate = true> <Delay = 6.43> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 3> <II = 1> <Delay = 6.43> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
 ST_17 : Operation 206 [1/1] (0.67ns)   --->   "%store_ln467 = store i32 %tmp2_re_48, i4 %C_re_addr" [C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\matrix_multiply.hpp:467]   --->   Operation 206 'store' 'store_ln467' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM">   --->   Core 82 'RAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 16> <RAM>
@@ -1061,7 +1061,7 @@ ret_ln470             (ret              ) [ 000000000000000000]
 <pin id="69" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_14"/></StgValue>
+<StgValue><ssdm name="empty_13"/></StgValue>
 </bind>
 </comp>
 

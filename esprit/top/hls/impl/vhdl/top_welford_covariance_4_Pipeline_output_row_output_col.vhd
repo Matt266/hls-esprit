@@ -275,7 +275,7 @@ attribute shreg_extract : string;
 
 
 begin
-    sparsemux_9_2_32_1_1_U211 : component top_sparsemux_9_2_32_1_1
+    sparsemux_9_2_32_1_1_U212 : component top_sparsemux_9_2_32_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -299,7 +299,7 @@ begin
         sel => trunc_ln43_fu_413_p1,
         dout => tmp_i_fu_417_p11);
 
-    sparsemux_9_2_32_1_1_U212 : component top_sparsemux_9_2_32_1_1
+    sparsemux_9_2_32_1_1_U213 : component top_sparsemux_9_2_32_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -323,7 +323,7 @@ begin
         sel => trunc_ln43_fu_413_p1,
         dout => tmp_31_i_fu_441_p11);
 
-    sparsemux_9_2_32_1_1_U213 : component top_sparsemux_9_2_32_1_1
+    sparsemux_9_2_32_1_1_U214 : component top_sparsemux_9_2_32_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -347,7 +347,7 @@ begin
         sel => trunc_ln43_fu_413_p1,
         dout => tmp_32_i_fu_465_p11);
 
-    sparsemux_9_2_32_1_1_U214 : component top_sparsemux_9_2_32_1_1
+    sparsemux_9_2_32_1_1_U215 : component top_sparsemux_9_2_32_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -371,7 +371,7 @@ begin
         sel => trunc_ln43_fu_413_p1,
         dout => tmp_33_i_fu_489_p11);
 
-    sparsemux_9_2_32_1_1_U215 : component top_sparsemux_9_2_32_1_1
+    sparsemux_9_2_32_1_1_U216 : component top_sparsemux_9_2_32_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -395,7 +395,7 @@ begin
         sel => trunc_ln42_fu_409_p1,
         dout => tmp_re_1_fu_513_p11);
 
-    sparsemux_9_2_32_1_1_U216 : component top_sparsemux_9_2_32_1_1
+    sparsemux_9_2_32_1_1_U217 : component top_sparsemux_9_2_32_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -419,7 +419,7 @@ begin
         sel => trunc_ln43_fu_413_p1,
         dout => tmp_34_i_fu_537_p11);
 
-    sparsemux_9_2_32_1_1_U217 : component top_sparsemux_9_2_32_1_1
+    sparsemux_9_2_32_1_1_U218 : component top_sparsemux_9_2_32_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -443,7 +443,7 @@ begin
         sel => trunc_ln43_fu_413_p1,
         dout => tmp_35_i_fu_561_p11);
 
-    sparsemux_9_2_32_1_1_U218 : component top_sparsemux_9_2_32_1_1
+    sparsemux_9_2_32_1_1_U219 : component top_sparsemux_9_2_32_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -467,7 +467,7 @@ begin
         sel => trunc_ln43_fu_413_p1,
         dout => tmp_36_i_fu_585_p11);
 
-    sparsemux_9_2_32_1_1_U219 : component top_sparsemux_9_2_32_1_1
+    sparsemux_9_2_32_1_1_U220 : component top_sparsemux_9_2_32_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -491,7 +491,7 @@ begin
         sel => trunc_ln43_fu_413_p1,
         dout => tmp_37_i_fu_609_p11);
 
-    sparsemux_9_2_32_1_1_U220 : component top_sparsemux_9_2_32_1_1
+    sparsemux_9_2_32_1_1_U221 : component top_sparsemux_9_2_32_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,

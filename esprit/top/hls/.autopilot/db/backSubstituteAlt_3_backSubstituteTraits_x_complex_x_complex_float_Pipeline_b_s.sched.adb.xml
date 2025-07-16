@@ -667,7 +667,7 @@ for.body24.split:13 %this_im = getelementptr i32 %row_sum_im, i64 0, i64 %zext_l
 
 <Node id="52" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.body24.split:14 %specpipeline_ln303 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_14
+for.body24.split:14 %specpipeline_ln303 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_13
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln303"/></StgValue>
@@ -699,7 +699,7 @@ for.body24.split:15 %speclooptripcount_ln302 = speclooptripcount void @_ssdm_op_
 
 <Node id="54" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body24.split:16 %specloopname_ln302 = specloopname void @_ssdm_op_SpecLoopName, void @empty_46
+for.body24.split:16 %specloopname_ln302 = specloopname void @_ssdm_op_SpecLoopName, void @empty_42
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln302"/></StgValue>

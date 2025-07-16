@@ -111,7 +111,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>60</second>
+                      <second>59</second>
                     </item>
                     <item>
                       <first>
@@ -175,7 +175,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>60</second>
+                      <second>59</second>
                     </item>
                     <item>
                       <first>
@@ -221,10 +221,10 @@
             <Obj>
               <type>0</type>
               <id>5</id>
-              <name>_ln60</name>
+              <name>_ln59</name>
               <fileName>./esprit.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>60</lineNumber>
+              <lineNumber>59</lineNumber>
               <contextFuncName>esprit&amp;lt;4&amp;gt;</contextFuncName>
               <contextNormFuncName>esprit_4_s</contextNormFuncName>
               <inlineStackInfo>
@@ -240,7 +240,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>60</second>
+                      <second>59</second>
                     </item>
                   </second>
                 </item>

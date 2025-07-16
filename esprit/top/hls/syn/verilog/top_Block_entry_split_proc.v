@@ -27,7 +27,8 @@ module top_Block_entry_split_proc (
         ap_return_3,
         ap_return_4,
         ap_return_5,
-        ap_return_6
+        ap_return_6,
+        ap_return_7
 );
 
 parameter    ap_ST_fsm_state1 = 1'd1;
@@ -46,24 +47,26 @@ input  [31:0] args_num_snapshots;
 input  [31:0] args_vec_iters;
 input  [31:0] args_val_iters;
 input  [7:0] args_invert_channel;
-output  [7:0] ap_return_0;
-output  [31:0] ap_return_1;
+output  [31:0] ap_return_0;
+output  [7:0] ap_return_1;
 output  [31:0] ap_return_2;
 output  [31:0] ap_return_3;
 output  [31:0] ap_return_4;
 output  [31:0] ap_return_5;
 output  [31:0] ap_return_6;
+output  [31:0] ap_return_7;
 
 reg ap_done;
 reg ap_idle;
 reg ap_ready;
-reg[7:0] ap_return_0;
-reg[31:0] ap_return_1;
+reg[31:0] ap_return_0;
+reg[7:0] ap_return_1;
 reg[31:0] ap_return_2;
 reg[31:0] ap_return_3;
 reg[31:0] ap_return_4;
 reg[31:0] ap_return_5;
 reg[31:0] ap_return_6;
+reg[31:0] ap_return_7;
 
 reg    ap_done_reg;
 (* fsm_encoding = "none" *) reg   [0:0] ap_CS_fsm;
@@ -72,13 +75,14 @@ reg    ap_block_state1;
 wire   [31:0] internal_args_Delta_fu_62_p1;
 wire   [31:0] internal_args_frequency_fu_66_p1;
 wire   [31:0] internal_args_c_fu_70_p1;
-reg   [7:0] ap_return_0_preg;
-reg   [31:0] ap_return_1_preg;
+reg   [31:0] ap_return_0_preg;
+reg   [7:0] ap_return_1_preg;
 reg   [31:0] ap_return_2_preg;
 reg   [31:0] ap_return_3_preg;
 reg   [31:0] ap_return_4_preg;
 reg   [31:0] ap_return_5_preg;
 reg   [31:0] ap_return_6_preg;
+reg   [31:0] ap_return_7_preg;
 reg   [0:0] ap_NS_fsm;
 reg    ap_ST_fsm_state1_blk;
 wire    ap_ce_reg;
@@ -87,13 +91,14 @@ wire    ap_ce_reg;
 initial begin
 #0 ap_done_reg = 1'b0;
 #0 ap_CS_fsm = 1'd1;
-#0 ap_return_0_preg = 8'd0;
-#0 ap_return_1_preg = 32'd0;
+#0 ap_return_0_preg = 32'd0;
+#0 ap_return_1_preg = 8'd0;
 #0 ap_return_2_preg = 32'd0;
 #0 ap_return_3_preg = 32'd0;
 #0 ap_return_4_preg = 32'd0;
 #0 ap_return_5_preg = 32'd0;
 #0 ap_return_6_preg = 32'd0;
+#0 ap_return_7_preg = 32'd0;
 end
 
 always @ (posedge ap_clk) begin
@@ -118,20 +123,20 @@ end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        ap_return_0_preg <= 8'd0;
+        ap_return_0_preg <= 32'd0;
     end else begin
         if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-            ap_return_0_preg <= args_invert_channel;
+            ap_return_0_preg <= args_num_snapshots;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        ap_return_1_preg <= 32'd0;
+        ap_return_1_preg <= 8'd0;
     end else begin
         if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-            ap_return_1_preg <= internal_args_Delta_fu_62_p1;
+            ap_return_1_preg <= args_invert_channel;
         end
     end
 end
@@ -141,7 +146,7 @@ always @ (posedge ap_clk) begin
         ap_return_2_preg <= 32'd0;
     end else begin
         if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-            ap_return_2_preg <= internal_args_frequency_fu_66_p1;
+            ap_return_2_preg <= internal_args_Delta_fu_62_p1;
         end
     end
 end
@@ -151,7 +156,7 @@ always @ (posedge ap_clk) begin
         ap_return_3_preg <= 32'd0;
     end else begin
         if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-            ap_return_3_preg <= internal_args_c_fu_70_p1;
+            ap_return_3_preg <= internal_args_frequency_fu_66_p1;
         end
     end
 end
@@ -161,7 +166,7 @@ always @ (posedge ap_clk) begin
         ap_return_4_preg <= 32'd0;
     end else begin
         if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-            ap_return_4_preg <= args_num_snapshots;
+            ap_return_4_preg <= internal_args_c_fu_70_p1;
         end
     end
 end
@@ -171,7 +176,7 @@ always @ (posedge ap_clk) begin
         ap_return_5_preg <= 32'd0;
     end else begin
         if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-            ap_return_5_preg <= args_vec_iters;
+            ap_return_5_preg <= args_num_snapshots;
         end
     end
 end
@@ -181,7 +186,17 @@ always @ (posedge ap_clk) begin
         ap_return_6_preg <= 32'd0;
     end else begin
         if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-            ap_return_6_preg <= args_val_iters;
+            ap_return_6_preg <= args_vec_iters;
+        end
+    end
+end
+
+always @ (posedge ap_clk) begin
+    if (ap_rst == 1'b1) begin
+        ap_return_7_preg <= 32'd0;
+    end else begin
+        if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
+            ap_return_7_preg <= args_val_iters;
         end
     end
 end
@@ -220,7 +235,7 @@ end
 
 always @ (*) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        ap_return_0 = args_invert_channel;
+        ap_return_0 = args_num_snapshots;
     end else begin
         ap_return_0 = ap_return_0_preg;
     end
@@ -228,7 +243,7 @@ end
 
 always @ (*) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        ap_return_1 = internal_args_Delta_fu_62_p1;
+        ap_return_1 = args_invert_channel;
     end else begin
         ap_return_1 = ap_return_1_preg;
     end
@@ -236,7 +251,7 @@ end
 
 always @ (*) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        ap_return_2 = internal_args_frequency_fu_66_p1;
+        ap_return_2 = internal_args_Delta_fu_62_p1;
     end else begin
         ap_return_2 = ap_return_2_preg;
     end
@@ -244,7 +259,7 @@ end
 
 always @ (*) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        ap_return_3 = internal_args_c_fu_70_p1;
+        ap_return_3 = internal_args_frequency_fu_66_p1;
     end else begin
         ap_return_3 = ap_return_3_preg;
     end
@@ -252,7 +267,7 @@ end
 
 always @ (*) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        ap_return_4 = args_num_snapshots;
+        ap_return_4 = internal_args_c_fu_70_p1;
     end else begin
         ap_return_4 = ap_return_4_preg;
     end
@@ -260,7 +275,7 @@ end
 
 always @ (*) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        ap_return_5 = args_vec_iters;
+        ap_return_5 = args_num_snapshots;
     end else begin
         ap_return_5 = ap_return_5_preg;
     end
@@ -268,9 +283,17 @@ end
 
 always @ (*) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        ap_return_6 = args_val_iters;
+        ap_return_6 = args_vec_iters;
     end else begin
         ap_return_6 = ap_return_6_preg;
+    end
+end
+
+always @ (*) begin
+    if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
+        ap_return_7 = args_val_iters;
+    end else begin
+        ap_return_7 = ap_return_7_preg;
     end
 end
 

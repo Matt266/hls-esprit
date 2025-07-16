@@ -40,7 +40,7 @@ newFuncRoot:0 %i = alloca i32 1
 
 <Node id="5" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+newFuncRoot:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -115,10 +115,10 @@ for.inc.i:1 %icmp_ln25 = icmp_eq  i2 %i_14, i2 3
 
 <Node id="11" bw="2" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-for.inc.i:2 %add_ln28 = add i2 %i_14, i2 1
+for.inc.i:2 %add_ln33 = add i2 %i_14, i2 1
 
 ]]></Node>
-<StgValue><ssdm name="add_ln28"/></StgValue>
+<StgValue><ssdm name="add_ln33"/></StgValue>
 </operation>
 
 <operation id="12" st_id="1" stage="1" lat="1">
@@ -146,10 +146,10 @@ for.inc.i:3 %br_ln25 = br i1 %icmp_ln25, void %for.inc.split.i, void %for.end.i.
 
 <Node id="18" bw="64" op_0_bw="2">
 <![CDATA[
-for.inc.split.i:4 %zext_ln28 = zext i2 %add_ln28
+for.inc.split.i:4 %zext_ln33 = zext i2 %add_ln33
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln28"/></StgValue>
+<StgValue><ssdm name="zext_ln33"/></StgValue>
 </operation>
 
 <operation id="14" st_id="1" stage="1" lat="1">
@@ -162,7 +162,7 @@ for.inc.split.i:4 %zext_ln28 = zext i2 %add_ln28
 
 <Node id="21" bw="2" op_0_bw="1" op_1_bw="64" op_2_bw="64">
 <![CDATA[
-for.inc.split.i:7 %packet_last_addr = getelementptr i1 %packet_last, i64 0, i64 %zext_ln28
+for.inc.split.i:7 %packet_last_addr = getelementptr i1 %packet_last, i64 0, i64 %zext_ln33
 
 ]]></Node>
 <StgValue><ssdm name="packet_last_addr"/></StgValue>
@@ -178,10 +178,10 @@ for.inc.split.i:7 %packet_last_addr = getelementptr i1 %packet_last, i64 0, i64 
 
 <Node id="22" bw="0" op_0_bw="1" op_1_bw="2">
 <![CDATA[
-for.inc.split.i:8 %store_ln29 = store i1 0, i2 %packet_last_addr
+for.inc.split.i:8 %store_ln34 = store i1 0, i2 %packet_last_addr
 
 ]]></Node>
-<StgValue><ssdm name="store_ln29"/></StgValue>
+<StgValue><ssdm name="store_ln34"/></StgValue>
 </operation>
 
 <operation id="16" st_id="1" stage="1" lat="1">
@@ -194,7 +194,7 @@ for.inc.split.i:8 %store_ln29 = store i1 0, i2 %packet_last_addr
 
 <Node id="23" bw="0" op_0_bw="2" op_1_bw="2" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-for.inc.split.i:9 %store_ln25 = store i2 %add_ln28, i2 %i
+for.inc.split.i:9 %store_ln25 = store i2 %add_ln33, i2 %i
 
 ]]></Node>
 <StgValue><ssdm name="store_ln25"/></StgValue>
@@ -228,7 +228,7 @@ for.end.i.exitStub:0 %ret_ln0 = ret
 
 <Node id="14" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc.split.i:0 %specpipeline_ln26 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14
+for.inc.split.i:0 %specpipeline_ln26 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_13
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln26"/></StgValue>
@@ -258,7 +258,7 @@ for.inc.split.i:1 %speclooptripcount_ln25 = speclooptripcount void @_ssdm_op_Spe
 
 <Node id="16" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.inc.split.i:2 %specloopname_ln25 = specloopname void @_ssdm_op_SpecLoopName, void @empty_29
+for.inc.split.i:2 %specloopname_ln25 = specloopname void @_ssdm_op_SpecLoopName, void @empty_30
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln25"/></StgValue>
@@ -288,7 +288,7 @@ for.inc.split.i:3 %DoA = read i32 @_ssdm_op_Read.ap_fifo.volatile.i32P0A, i32 %v
 
 <Node id="19" bw="2" op_0_bw="32" op_1_bw="64" op_2_bw="64">
 <![CDATA[
-for.inc.split.i:5 %packet_data_addr = getelementptr i32 %packet_data, i64 0, i64 %zext_ln28
+for.inc.split.i:5 %packet_data_addr = getelementptr i32 %packet_data, i64 0, i64 %zext_ln33
 
 ]]></Node>
 <StgValue><ssdm name="packet_data_addr"/></StgValue>
@@ -303,10 +303,10 @@ for.inc.split.i:5 %packet_data_addr = getelementptr i32 %packet_data, i64 0, i64
 
 <Node id="20" bw="0" op_0_bw="32" op_1_bw="2">
 <![CDATA[
-for.inc.split.i:6 %store_ln28 = store i32 %DoA, i2 %packet_data_addr
+for.inc.split.i:6 %store_ln33 = store i32 %DoA, i2 %packet_data_addr
 
 ]]></Node>
-<StgValue><ssdm name="store_ln28"/></StgValue>
+<StgValue><ssdm name="store_ln33"/></StgValue>
 </operation>
 
 <operation id="23" st_id="2" stage="1" lat="1">

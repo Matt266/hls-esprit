@@ -1,0 +1,148 @@
+
+
+================================================================
+== Vitis HLS Report for 'package_output_4_Pipeline_VITIS_LOOP_52_2'
+================================================================
+* Date:           Wed Jul 16 14:07:25 2025
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        top
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu48dr-ffvg1517-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  1.527 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
+    |  Latency (cycles) |   Latency (absolute)  |  Interval |                    Pipeline                   |
+    |   min   |   max   |    min    |    max    | min | max |                      Type                     |
+    +---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
+    |        6|        6|  60.000 ns|  60.000 ns|    5|    5|  loop auto-rewind stp(delay=0 clock cycles(s))|
+    +---------+---------+-----------+-----------+-----+-----+-----------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                   |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |     Loop Name     |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- VITIS_LOOP_52_2  |        4|        4|         2|          1|          1|     4|       yes|
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+------+--------+--------+-----+
+|       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
++-----------------+---------+------+--------+--------+-----+
+|DSP              |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       0|      28|    -|
+|FIFO             |        -|     -|       -|       -|    -|
+|Instance         |        -|     -|       -|       -|    -|
+|Memory           |        -|     -|       -|       -|    -|
+|Multiplexer      |        -|     -|       0|      45|    -|
+|Register         |        -|     -|       6|       -|    -|
++-----------------+---------+------+--------+--------+-----+
+|Total            |        0|     0|       6|      73|    0|
++-----------------+---------+------+--------+--------+-----+
+|Available        |     2160|  4272|  850560|  425280|   80|
++-----------------+---------+------+--------+--------+-----+
+|Utilization (%)  |        0|     0|      ~0|      ~0|    0|
++-----------------+---------+------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    N/A
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +---------------------------+----------+----+---+----+------------+------------+
+    |       Variable Name       | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +---------------------------+----------+----+---+----+------------+------------+
+    |add_ln52_fu_104_p2         |         +|   0|  0|  10|           3|           1|
+    |ap_block_pp0_stage0_01001  |       and|   0|  0|   2|           1|           1|
+    |ap_block_pp0_stage0_11001  |       and|   0|  0|   2|           1|           1|
+    |icmp_ln52_fu_98_p2         |      icmp|   0|  0|  12|           3|           4|
+    |ap_enable_pp0              |       xor|   0|  0|   2|           1|           2|
+    +---------------------------+----------+----+---+----+------------+------------+
+    |Total                      |          |   0|  0|  28|           9|           9|
+    +---------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------------------+----+-----------+-----+-----------+
+    |           Name          | LUT| Input Size| Bits| Total Bits|
+    +-------------------------+----+-----------+-----+-----------+
+    |ap_done_int              |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1  |   9|          2|    1|          2|
+    |ap_sig_allocacmp_i       |   9|          2|    3|          6|
+    |i_10_fu_48               |   9|          2|    3|          6|
+    |outStrm_TDATA_blk_n      |   9|          2|    1|          2|
+    +-------------------------+----+-----------+-----+-----------+
+    |Total                    |  45|         10|    9|         18|
+    +-------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-------------------------+---+----+-----+-----------+
+    |           Name          | FF| LUT| Bits| Const Bits|
+    +-------------------------+---+----+-----+-----------+
+    |ap_CS_fsm                |  1|   0|    1|          0|
+    |ap_done_reg              |  1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1  |  1|   0|    1|          0|
+    |i_10_fu_48               |  3|   0|    3|          0|
+    +-------------------------+---+----+-----+-----------+
+    |Total                    |  6|   0|    6|          0|
+    +-------------------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++----------------------+-----+-----+------------+--------------------------------------------+--------------+
+|       RTL Ports      | Dir | Bits|  Protocol  |                Source Object               |    C Type    |
++----------------------+-----+-----+------------+--------------------------------------------+--------------+
+|ap_clk                |   in|    1|  ap_ctrl_hs|  package_output<4>_Pipeline_VITIS_LOOP_52_2|  return value|
+|ap_rst                |   in|    1|  ap_ctrl_hs|  package_output<4>_Pipeline_VITIS_LOOP_52_2|  return value|
+|ap_start              |   in|    1|  ap_ctrl_hs|  package_output<4>_Pipeline_VITIS_LOOP_52_2|  return value|
+|ap_done               |  out|    1|  ap_ctrl_hs|  package_output<4>_Pipeline_VITIS_LOOP_52_2|  return value|
+|ap_idle               |  out|    1|  ap_ctrl_hs|  package_output<4>_Pipeline_VITIS_LOOP_52_2|  return value|
+|ap_ready              |  out|    1|  ap_ctrl_hs|  package_output<4>_Pipeline_VITIS_LOOP_52_2|  return value|
+|outStrm_TREADY        |   in|    1|        axis|                            outStrm_V_data_V|       pointer|
+|outStrm_TDATA         |  out|   32|        axis|                            outStrm_V_data_V|       pointer|
+|packet_data_address0  |  out|    2|   ap_memory|                                 packet_data|         array|
+|packet_data_ce0       |  out|    1|   ap_memory|                                 packet_data|         array|
+|packet_data_q0        |   in|   32|   ap_memory|                                 packet_data|         array|
+|packet_last_address0  |  out|    2|   ap_memory|                                 packet_last|         array|
+|packet_last_ce0       |  out|    1|   ap_memory|                                 packet_last|         array|
+|packet_last_q0        |   in|    1|   ap_memory|                                 packet_last|         array|
+|outStrm_TVALID        |  out|    1|        axis|                            outStrm_V_last_V|       pointer|
+|outStrm_TLAST         |  out|    1|        axis|                            outStrm_V_last_V|       pointer|
++----------------------+-----+-----+------------+--------------------------------------------+--------------+
+

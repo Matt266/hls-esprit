@@ -6,30 +6,30 @@
 +---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
 | Phase         | Step                        | Instructions | Description                                                                            |
 +---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
-| Compile/Link  |                             | 175,878 *    | After all functions are compiled and linked into a single design                       |
+| Compile/Link  |                             | 175,885 *    | After all functions are compiled and linked into a single design                       |
 |               |                             |              |                                                                                        |
 | Unroll/Inline |                             |              | After user unroll and inline pragmas are applied                                       |
-|               | (1) unroll                  |  29,616      | user unroll pragmas are applied                                                        |
-|               | (2) simplification          |  20,033      | simplification of applied user unroll pragmas                                          |
-|               | (3) inline                  |  20,150      | user inline pragmas are applied                                                        |
-|               | (4) simplification          |   9,774      | simplification of applied user inline pragmas                                          |
+|               | (1) unroll                  |  29,627      | user unroll pragmas are applied                                                        |
+|               | (2) simplification          |  20,040      | simplification of applied user unroll pragmas                                          |
+|               | (3) inline                  |  20,158      | user inline pragmas are applied                                                        |
+|               | (4) simplification          |   9,782      | simplification of applied user inline pragmas                                          |
 |               |                             |              |                                                                                        |
 | Array/Struct  |                             |              | After user array partition and struct aggregate/disaggregate pragmas are applied       |
-|               | (1) array partition         |  10,974      | user array partition pragmas are applied                                               |
-|               | (2) simplification          |  10,466      | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
-|               | (3) aggregate/disaggregate  |  10,565      | user struct aggregate/disaggregate pragmas are applied                                 |
-|               | (4) array reshape           |  11,140      | apply array reshape pragmas                                                            |
-|               | (5) access patterns         |  11,391      | array access pattern optmizations                                                      |
+|               | (1) array partition         |  10,981      | user array partition pragmas are applied                                               |
+|               | (2) simplification          |  10,473      | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
+|               | (3) aggregate/disaggregate  |  10,572      | user struct aggregate/disaggregate pragmas are applied                                 |
+|               | (4) array reshape           |  11,147      | apply array reshape pragmas                                                            |
+|               | (5) access patterns         |  11,399      | array access pattern optmizations                                                      |
 |               |                             |              |                                                                                        |
 | Performance   |                             |              | After transformations are applied to meet performance pragma targets                   |
-|               | (1) loop simplification     |  10,742      | loop and instruction simplification                                                    |
-|               | (2) parallelization         |  10,406      | loops are unrolled or pipelined to meet performance targets                            |
-|               | (3) array partition         |  10,023      | arrays are partitioned to meet performance targets                                     |
-|               | (4) simplification          |  10,005      | simplification of design after performance transformations                             |
+|               | (1) loop simplification     |  10,750      | loop and instruction simplification                                                    |
+|               | (2) parallelization         |  10,414      | loops are unrolled or pipelined to meet performance targets                            |
+|               | (3) array partition         |  10,030      | arrays are partitioned to meet performance targets                                     |
+|               | (4) simplification          |  10,012      | simplification of design after performance transformations                             |
 |               |                             |              |                                                                                        |
 | HW Transforms |                             |              | After hardware transfomations                                                          |
-|               | (1) lowering                |  10,162      | initial conversion to HW specific instructions                                         |
-|               | (2) optimizations           |  10,342      | high level synthesis optimizations                                                     |
+|               | (1) lowering                |  10,169      | initial conversion to HW specific instructions                                         |
+|               | (2) optimizations           |  10,350      | high level synthesis optimizations                                                     |
 +---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
     * - Exceeded design size warning message threshold
 
@@ -37,8 +37,8 @@
 +----------------------------------------------+---------------------------+-------------------+-----------------+------------------+------------------+------------------+
 | Function                                     | Location                  | Compile/Link      | Unroll/Inline   | Array/Struct     | Performance      | HW Transforms    |
 +----------------------------------------------+---------------------------+-------------------+-----------------+------------------+------------------+------------------+
-| + top                                        | top.cpp:82                | 175,878 *         | 9,774           | 11,391           | 10,005           | 10,342           |
-|  + receive_input                             | top.cpp:53                |  5,674            | 1,000           | 1,009            | 1,009            | 1,045            |
+| + top                                        | top.cpp:91                | 175,885 *         | 9,782           | 11,399           | 10,012           | 10,350           |
+|  + receive_input                             | top.cpp:58                |  5,683            | 1,008           | 1,017            | 1,016            | 1,053            |
 |     x_complex                                | hls_x_complex.h:48        |      7            |                 |                  |                  |                  |
 |  + esprit<4>                                 | esprit.hpp:28             | 169,875           | 8,652           | 10,267           | 8,880            | 9,147            |
 |   + welford_covariance<4>                    | welford_covariance.hpp:8  |    663            |  225            |   868            |   615            |   543            |
@@ -534,7 +534,7 @@
 |          doublecordic_apfixed<55, 3, ...     | hls_cordic_apfixed.h:107  |  3,283            |                 |                  |                  |                  |
 |      generic_asin<float>                     | hls_asin_acos.h:55        |                   |  531 (3 calls)  |   534 (3 calls)  |   531 (3 calls)  |   531 (3 calls)  |
 |     output_number_sources                    | esprit.hpp:23             |      2            |    2            |     2            |     2            |     2            |
-|    package_output<4>                         | top.cpp:5                 |    219            |   57            |    62            |    54            |    57            |
+|    package_output<4>                         | top.cpp:10                |    215            |   57            |    62            |    54            |    57            |
 +----------------------------------------------+---------------------------+-------------------+-----------------+------------------+------------------+------------------+
     * - Exceeded design size warning message threshold
 

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'top'
 ================================================================
-* Date:           Sat Jul 12 09:44:07 2025
+* Date:           Wed Jul 16 14:07:29 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -39,7 +39,7 @@
         |          Instance         |         Module         |   min   |   max   |    min   |    max   | min | max |   Type   |
         +---------------------------+------------------------+---------+---------+----------+----------+-----+-----+----------+
         |Block_entry_split_proc_U0  |Block_entry_split_proc  |        0|        0|      0 ns|      0 ns|    0|    0|        no|
-        |receive_input_U0           |receive_input           |       16|       16|  0.160 us|  0.160 us|   16|   16|        no|
+        |receive_input_U0           |receive_input           |        ?|        ?|         ?|         ?|    ?|    ?|        no|
         |esprit_4_U0                |esprit_4_s              |        ?|        ?|         ?|         ?|    ?|    ?|  dataflow|
         |entry_proc20_U0            |entry_proc20            |        0|        0|      0 ns|      0 ns|    0|    0|        no|
         |package_output_4_U0        |package_output_4_s      |       17|       17|  0.170 us|  0.170 us|   17|   17|        no|
@@ -58,18 +58,18 @@
 |       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
 +-----------------+---------+------+--------+--------+-----+
 |DSP              |        -|     -|       -|       -|    -|
-|Expression       |        -|     -|       0|      46|    -|
-|FIFO             |        -|     -|    1089|     736|    -|
-|Instance         |       37|   685|  126457|  121675|    0|
+|Expression       |        -|     -|       0|      52|    -|
+|FIFO             |        -|     -|    1188|     803|    -|
+|Instance         |       37|   685|  126552|  121772|    0|
 |Memory           |        -|     -|       -|       -|    -|
-|Multiplexer      |        -|     -|       0|      81|    -|
-|Register         |        -|     -|       9|       -|    -|
+|Multiplexer      |        -|     -|       0|      90|    -|
+|Register         |        -|     -|      10|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |       37|   685|  127555|  122538|    0|
+|Total            |       37|   685|  127750|  122717|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
-|Utilization (%)  |        1|    16|      14|      28|    0|
+|Utilization (%)  |        1|    16|      15|      28|    0|
 +-----------------+---------+------+--------+--------+-----+
 
 + Detail: 
@@ -77,14 +77,14 @@
     +---------------------------+------------------------+---------+-----+--------+--------+-----+
     |          Instance         |         Module         | BRAM_18K| DSP |   FF   |   LUT  | URAM|
     +---------------------------+------------------------+---------+-----+--------+--------+-----+
-    |Block_entry_split_proc_U0  |Block_entry_split_proc  |        0|    0|     202|      74|    0|
+    |Block_entry_split_proc_U0  |Block_entry_split_proc  |        0|    0|     234|      83|    0|
     |control_s_axi_U            |control_s_axi           |        0|    0|     316|     504|    0|
     |entry_proc20_U0            |entry_proc20            |        0|    0|       2|      20|    0|
     |esprit_4_U0                |esprit_4_s              |       37|  685|  124646|  104630|    0|
     |package_output_4_U0        |package_output_4_s      |        0|    0|     120|     507|    0|
-    |receive_input_U0           |receive_input           |        0|    0|    1171|   15940|    0|
+    |receive_input_U0           |receive_input           |        0|    0|    1234|   16028|    0|
     +---------------------------+------------------------+---------+-----+--------+--------+-----+
-    |Total                      |                        |       37|  685|  126457|  121675|    0|
+    |Total                      |                        |       37|  685|  126552|  121772|    0|
     +---------------------------+------------------------+---------+-----+--------+--------+-----+
 
     * DSP: 
@@ -94,88 +94,94 @@
     N/A
 
     * FIFO: 
-    +----------------------------------------+---------+----+----+-----+------+-----+---------+
-    |                  Name                  | BRAM_18K| FF | LUT| URAM| Depth| Bits| Size:D*B|
-    +----------------------------------------+---------+----+----+-----+------+-----+---------+
-    |args_axis_packet_size_c_U               |        0|  99|   0|    -|     5|   32|      160|
-    |args_invert_channel_load_loc_channel_U  |        0|  99|   0|    -|     2|    8|       16|
-    |internal_args_Delta_channel_U           |        0|  99|   0|    -|     3|   32|       96|
-    |internal_args_c_channel_U               |        0|  99|   0|    -|     3|   32|       96|
-    |internal_args_frequency_channel_U       |        0|  99|   0|    -|     3|   32|       96|
-    |internal_args_num_snapshots_channel_U   |        0|  99|   0|    -|     3|   32|       96|
-    |internal_args_val_iters_channel_U       |        0|  99|   0|    -|     3|   32|       96|
-    |internal_args_vec_iters_channel_U       |        0|  99|   0|    -|     3|   32|       96|
-    |numberSources_U                         |        0|  99|   0|    -|     2|    2|        4|
-    |vectorDoAsStrm_U                        |        0|  99|   0|    -|     3|   32|       96|
-    |vectorXStrm_U                           |        0|  99|   0|    -|     4|   64|      256|
-    +----------------------------------------+---------+----+----+-----+------+-----+---------+
-    |Total                                   |        0|1089|   0|    0|    34|  330|     1108|
-    +----------------------------------------+---------+----+----+-----+------+-----+---------+
+    +---------------------------------------------+---------+----+----+-----+------+-----+---------+
+    |                     Name                    | BRAM_18K| FF | LUT| URAM| Depth| Bits| Size:D*B|
+    +---------------------------------------------+---------+----+----+-----+------+-----+---------+
+    |args_axis_packet_size_c_U                    |        0|  99|   0|    -|     5|   32|      160|
+    |args_invert_channel_load_loc_channel_U       |        0|  99|   0|    -|     2|    8|       16|
+    |internal_args_Delta_channel_U                |        0|  99|   0|    -|     3|   32|       96|
+    |internal_args_c_channel_U                    |        0|  99|   0|    -|     3|   32|       96|
+    |internal_args_frequency_channel_U            |        0|  99|   0|    -|     3|   32|       96|
+    |internal_args_num_snapshots_1_loc_channel_U  |        0|  99|   0|    -|     2|   32|       64|
+    |internal_args_num_snapshots_channel_U        |        0|  99|   0|    -|     3|   32|       96|
+    |internal_args_val_iters_channel_U            |        0|  99|   0|    -|     3|   32|       96|
+    |internal_args_vec_iters_channel_U            |        0|  99|   0|    -|     3|   32|       96|
+    |numberSources_U                              |        0|  99|   0|    -|     2|    2|        4|
+    |vectorDoAsStrm_U                             |        0|  99|   0|    -|     3|   32|       96|
+    |vectorXStrm_U                                |        0|  99|   0|    -|     4|   64|      256|
+    +---------------------------------------------+---------+----+----+-----+------+-----+---------+
+    |Total                                        |        0|1188|   0|    0|    36|  362|     1172|
+    +---------------------------------------------+---------+----+----+-----+------+-----+---------+
 
     * Expression: 
-    +------------------------------------------------------------+----------+----+---+----+------------+------------+
-    |                        Variable Name                       | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
-    +------------------------------------------------------------+----------+----+---+----+------------+------------+
-    |Block_entry_split_proc_U0_ap_continue                       |       and|   0|  0|   2|           1|           1|
-    |Block_entry_split_proc_U0_ap_start                          |       and|   0|  0|   2|           1|           1|
-    |ap_channel_done_args_invert_channel_load_loc_channel        |       and|   0|  0|   2|           1|           1|
-    |ap_channel_done_internal_args_Delta_channel                 |       and|   0|  0|   2|           1|           1|
-    |ap_channel_done_internal_args_c_channel                     |       and|   0|  0|   2|           1|           1|
-    |ap_channel_done_internal_args_frequency_channel             |       and|   0|  0|   2|           1|           1|
-    |ap_channel_done_internal_args_num_snapshots_channel         |       and|   0|  0|   2|           1|           1|
-    |ap_channel_done_internal_args_val_iters_channel             |       and|   0|  0|   2|           1|           1|
-    |ap_channel_done_internal_args_vec_iters_channel             |       and|   0|  0|   2|           1|           1|
-    |ap_idle                                                     |       and|   0|  0|   2|           1|           1|
-    |ap_sync_ready                                               |       and|   0|  0|   2|           1|           1|
-    |entry_proc20_U0_ap_start                                    |       and|   0|  0|   2|           1|           1|
-    |esprit_4_U0_ap_start                                        |       and|   0|  0|   2|           1|           1|
-    |ap_rst_int                                                  |        or|   0|  0|   2|           1|           1|
-    |ap_sync_Block_entry_split_proc_U0_ap_ready                  |        or|   0|  0|   2|           1|           1|
-    |ap_sync_channel_write_args_invert_channel_load_loc_channel  |        or|   0|  0|   2|           1|           1|
-    |ap_sync_channel_write_internal_args_Delta_channel           |        or|   0|  0|   2|           1|           1|
-    |ap_sync_channel_write_internal_args_c_channel               |        or|   0|  0|   2|           1|           1|
-    |ap_sync_channel_write_internal_args_frequency_channel       |        or|   0|  0|   2|           1|           1|
-    |ap_sync_channel_write_internal_args_num_snapshots_channel   |        or|   0|  0|   2|           1|           1|
-    |ap_sync_channel_write_internal_args_val_iters_channel       |        or|   0|  0|   2|           1|           1|
-    |ap_sync_channel_write_internal_args_vec_iters_channel       |        or|   0|  0|   2|           1|           1|
-    |ap_sync_entry_proc20_U0_ap_ready                            |        or|   0|  0|   2|           1|           1|
-    +------------------------------------------------------------+----------+----+---+----+------------+------------+
-    |Total                                                       |          |   0|  0|  46|          23|          23|
-    +------------------------------------------------------------+----------+----+---+----+------------+------------+
+    +-----------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |                          Variable Name                          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +-----------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |Block_entry_split_proc_U0_ap_continue                            |       and|   0|  0|   2|           1|           1|
+    |Block_entry_split_proc_U0_ap_start                               |       and|   0|  0|   2|           1|           1|
+    |ap_channel_done_args_invert_channel_load_loc_channel             |       and|   0|  0|   2|           1|           1|
+    |ap_channel_done_internal_args_Delta_channel                      |       and|   0|  0|   2|           1|           1|
+    |ap_channel_done_internal_args_c_channel                          |       and|   0|  0|   2|           1|           1|
+    |ap_channel_done_internal_args_frequency_channel                  |       and|   0|  0|   2|           1|           1|
+    |ap_channel_done_internal_args_num_snapshots_1_loc_channel        |       and|   0|  0|   2|           1|           1|
+    |ap_channel_done_internal_args_num_snapshots_channel              |       and|   0|  0|   2|           1|           1|
+    |ap_channel_done_internal_args_val_iters_channel                  |       and|   0|  0|   2|           1|           1|
+    |ap_channel_done_internal_args_vec_iters_channel                  |       and|   0|  0|   2|           1|           1|
+    |ap_idle                                                          |       and|   0|  0|   2|           1|           1|
+    |ap_sync_ready                                                    |       and|   0|  0|   2|           1|           1|
+    |entry_proc20_U0_ap_start                                         |       and|   0|  0|   2|           1|           1|
+    |esprit_4_U0_ap_start                                             |       and|   0|  0|   2|           1|           1|
+    |receive_input_U0_ap_start                                        |       and|   0|  0|   2|           1|           1|
+    |ap_rst_int                                                       |        or|   0|  0|   2|           1|           1|
+    |ap_sync_Block_entry_split_proc_U0_ap_ready                       |        or|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_args_invert_channel_load_loc_channel       |        or|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_internal_args_Delta_channel                |        or|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_internal_args_c_channel                    |        or|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_internal_args_frequency_channel            |        or|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_internal_args_num_snapshots_1_loc_channel  |        or|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_internal_args_num_snapshots_channel        |        or|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_internal_args_val_iters_channel            |        or|   0|  0|   2|           1|           1|
+    |ap_sync_channel_write_internal_args_vec_iters_channel            |        or|   0|  0|   2|           1|           1|
+    |ap_sync_entry_proc20_U0_ap_ready                                 |        or|   0|  0|   2|           1|           1|
+    +-----------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |Total                                                            |          |   0|  0|  52|          26|          26|
+    +-----------------------------------------------------------------+----------+----+---+----+------------+------------+
 
     * Multiplexer: 
-    +----------------------------------------------------------------+----+-----------+-----+-----------+
-    |                              Name                              | LUT| Input Size| Bits| Total Bits|
-    +----------------------------------------------------------------+----+-----------+-----+-----------+
-    |ap_sync_reg_Block_entry_split_proc_U0_ap_ready                  |   9|          2|    1|          2|
-    |ap_sync_reg_channel_write_args_invert_channel_load_loc_channel  |   9|          2|    1|          2|
-    |ap_sync_reg_channel_write_internal_args_Delta_channel           |   9|          2|    1|          2|
-    |ap_sync_reg_channel_write_internal_args_c_channel               |   9|          2|    1|          2|
-    |ap_sync_reg_channel_write_internal_args_frequency_channel       |   9|          2|    1|          2|
-    |ap_sync_reg_channel_write_internal_args_num_snapshots_channel   |   9|          2|    1|          2|
-    |ap_sync_reg_channel_write_internal_args_val_iters_channel       |   9|          2|    1|          2|
-    |ap_sync_reg_channel_write_internal_args_vec_iters_channel       |   9|          2|    1|          2|
-    |ap_sync_reg_entry_proc20_U0_ap_ready                            |   9|          2|    1|          2|
-    +----------------------------------------------------------------+----+-----------+-----+-----------+
-    |Total                                                           |  81|         18|    9|         18|
-    +----------------------------------------------------------------+----+-----------+-----+-----------+
+    +---------------------------------------------------------------------+----+-----------+-----+-----------+
+    |                                 Name                                | LUT| Input Size| Bits| Total Bits|
+    +---------------------------------------------------------------------+----+-----------+-----+-----------+
+    |ap_sync_reg_Block_entry_split_proc_U0_ap_ready                       |   9|          2|    1|          2|
+    |ap_sync_reg_channel_write_args_invert_channel_load_loc_channel       |   9|          2|    1|          2|
+    |ap_sync_reg_channel_write_internal_args_Delta_channel                |   9|          2|    1|          2|
+    |ap_sync_reg_channel_write_internal_args_c_channel                    |   9|          2|    1|          2|
+    |ap_sync_reg_channel_write_internal_args_frequency_channel            |   9|          2|    1|          2|
+    |ap_sync_reg_channel_write_internal_args_num_snapshots_1_loc_channel  |   9|          2|    1|          2|
+    |ap_sync_reg_channel_write_internal_args_num_snapshots_channel        |   9|          2|    1|          2|
+    |ap_sync_reg_channel_write_internal_args_val_iters_channel            |   9|          2|    1|          2|
+    |ap_sync_reg_channel_write_internal_args_vec_iters_channel            |   9|          2|    1|          2|
+    |ap_sync_reg_entry_proc20_U0_ap_ready                                 |   9|          2|    1|          2|
+    +---------------------------------------------------------------------+----+-----------+-----+-----------+
+    |Total                                                                |  90|         20|   10|         20|
+    +---------------------------------------------------------------------+----+-----------+-----+-----------+
 
     * Register: 
-    +----------------------------------------------------------------+---+----+-----+-----------+
-    |                              Name                              | FF| LUT| Bits| Const Bits|
-    +----------------------------------------------------------------+---+----+-----+-----------+
-    |ap_sync_reg_Block_entry_split_proc_U0_ap_ready                  |  1|   0|    1|          0|
-    |ap_sync_reg_channel_write_args_invert_channel_load_loc_channel  |  1|   0|    1|          0|
-    |ap_sync_reg_channel_write_internal_args_Delta_channel           |  1|   0|    1|          0|
-    |ap_sync_reg_channel_write_internal_args_c_channel               |  1|   0|    1|          0|
-    |ap_sync_reg_channel_write_internal_args_frequency_channel       |  1|   0|    1|          0|
-    |ap_sync_reg_channel_write_internal_args_num_snapshots_channel   |  1|   0|    1|          0|
-    |ap_sync_reg_channel_write_internal_args_val_iters_channel       |  1|   0|    1|          0|
-    |ap_sync_reg_channel_write_internal_args_vec_iters_channel       |  1|   0|    1|          0|
-    |ap_sync_reg_entry_proc20_U0_ap_ready                            |  1|   0|    1|          0|
-    +----------------------------------------------------------------+---+----+-----+-----------+
-    |Total                                                           |  9|   0|    9|          0|
-    +----------------------------------------------------------------+---+----+-----+-----------+
+    +---------------------------------------------------------------------+---+----+-----+-----------+
+    |                                 Name                                | FF| LUT| Bits| Const Bits|
+    +---------------------------------------------------------------------+---+----+-----+-----------+
+    |ap_sync_reg_Block_entry_split_proc_U0_ap_ready                       |  1|   0|    1|          0|
+    |ap_sync_reg_channel_write_args_invert_channel_load_loc_channel       |  1|   0|    1|          0|
+    |ap_sync_reg_channel_write_internal_args_Delta_channel                |  1|   0|    1|          0|
+    |ap_sync_reg_channel_write_internal_args_c_channel                    |  1|   0|    1|          0|
+    |ap_sync_reg_channel_write_internal_args_frequency_channel            |  1|   0|    1|          0|
+    |ap_sync_reg_channel_write_internal_args_num_snapshots_1_loc_channel  |  1|   0|    1|          0|
+    |ap_sync_reg_channel_write_internal_args_num_snapshots_channel        |  1|   0|    1|          0|
+    |ap_sync_reg_channel_write_internal_args_val_iters_channel            |  1|   0|    1|          0|
+    |ap_sync_reg_channel_write_internal_args_vec_iters_channel            |  1|   0|    1|          0|
+    |ap_sync_reg_entry_proc20_U0_ap_ready                                 |  1|   0|    1|          0|
+    +---------------------------------------------------------------------+---+----+-----+-----------+
+    |Total                                                                | 10|   0|   10|          0|
+    +---------------------------------------------------------------------+---+----+-----+-----------+
 
 
 

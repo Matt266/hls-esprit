@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'welford_covariance_4_Pipeline_calc_mean_next'" level="0">
-<item name = "Date">Sat Jul 12 09:42:28 2025
+<item name = "Date">Wed Jul 16 14:05:53 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -62,10 +62,10 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="sparsemux_9_2_32_1_1_U65">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
 <column name="sparsemux_9_2_32_1_1_U66">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
 <column name="sparsemux_9_2_32_1_1_U67">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
 <column name="sparsemux_9_2_32_1_1_U68">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
+<column name="sparsemux_9_2_32_1_1_U69">sparsemux_9_2_32_1_1, 0, 0, 0, 20, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">

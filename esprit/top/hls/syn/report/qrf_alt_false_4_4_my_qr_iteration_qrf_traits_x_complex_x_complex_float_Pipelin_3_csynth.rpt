@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3'
 ================================================================
-* Date:           Sat Jul 12 09:42:36 2025
+* Date:           Wed Jul 16 14:06:01 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -73,7 +73,6 @@
     +------------------------------------+-------------------------------+---------+----+---+----+-----+
     |              Instance              |             Module            | BRAM_18K| DSP| FF| LUT| URAM|
     +------------------------------------+-------------------------------+---------+----+---+----+-----+
-    |fcmp_32ns_32ns_1_2_no_dsp_1_U298    |fcmp_32ns_32ns_1_2_no_dsp_1    |        0|   0|  0|   0|    0|
     |fcmp_32ns_32ns_1_2_no_dsp_1_U299    |fcmp_32ns_32ns_1_2_no_dsp_1    |        0|   0|  0|   0|    0|
     |fcmp_32ns_32ns_1_2_no_dsp_1_U300    |fcmp_32ns_32ns_1_2_no_dsp_1    |        0|   0|  0|   0|    0|
     |fcmp_32ns_32ns_1_2_no_dsp_1_U301    |fcmp_32ns_32ns_1_2_no_dsp_1    |        0|   0|  0|   0|    0|
@@ -83,15 +82,16 @@
     |fcmp_32ns_32ns_1_2_no_dsp_1_U305    |fcmp_32ns_32ns_1_2_no_dsp_1    |        0|   0|  0|   0|    0|
     |fcmp_32ns_32ns_1_2_no_dsp_1_U306    |fcmp_32ns_32ns_1_2_no_dsp_1    |        0|   0|  0|   0|    0|
     |fcmp_32ns_32ns_1_2_no_dsp_1_U307    |fcmp_32ns_32ns_1_2_no_dsp_1    |        0|   0|  0|   0|    0|
-    |fdiv_32ns_32ns_32_9_no_dsp_1_U291   |fdiv_32ns_32ns_32_9_no_dsp_1   |        0|   0|  0|   0|    0|
+    |fcmp_32ns_32ns_1_2_no_dsp_1_U308    |fcmp_32ns_32ns_1_2_no_dsp_1    |        0|   0|  0|   0|    0|
     |fdiv_32ns_32ns_32_9_no_dsp_1_U292   |fdiv_32ns_32ns_32_9_no_dsp_1   |        0|   0|  0|   0|    0|
     |fdiv_32ns_32ns_32_9_no_dsp_1_U293   |fdiv_32ns_32ns_32_9_no_dsp_1   |        0|   0|  0|   0|    0|
     |fdiv_32ns_32ns_32_9_no_dsp_1_U294   |fdiv_32ns_32ns_32_9_no_dsp_1   |        0|   0|  0|   0|    0|
     |fdiv_32ns_32ns_32_9_no_dsp_1_U295   |fdiv_32ns_32ns_32_9_no_dsp_1   |        0|   0|  0|   0|    0|
     |fdiv_32ns_32ns_32_9_no_dsp_1_U296   |fdiv_32ns_32ns_32_9_no_dsp_1   |        0|   0|  0|   0|    0|
     |fdiv_32ns_32ns_32_9_no_dsp_1_U297   |fdiv_32ns_32ns_32_9_no_dsp_1   |        0|   0|  0|   0|    0|
-    |fsqrt_32ns_32ns_32_8_no_dsp_1_U308  |fsqrt_32ns_32ns_32_8_no_dsp_1  |        0|   0|  0|   0|    0|
-    |sparsemux_7_2_32_1_1_U309           |sparsemux_7_2_32_1_1           |        0|   0|  0|   9|    0|
+    |fdiv_32ns_32ns_32_9_no_dsp_1_U298   |fdiv_32ns_32ns_32_9_no_dsp_1   |        0|   0|  0|   0|    0|
+    |fsqrt_32ns_32ns_32_8_no_dsp_1_U309  |fsqrt_32ns_32ns_32_8_no_dsp_1  |        0|   0|  0|   0|    0|
+    |sparsemux_7_2_32_1_1_U310           |sparsemux_7_2_32_1_1           |        0|   0|  0|   9|    0|
     +------------------------------------+-------------------------------+---------+----+---+----+-----+
     |Total                               |                               |        0|   0|  0|   9|    0|
     +------------------------------------+-------------------------------+---------+----+---+----+-----+

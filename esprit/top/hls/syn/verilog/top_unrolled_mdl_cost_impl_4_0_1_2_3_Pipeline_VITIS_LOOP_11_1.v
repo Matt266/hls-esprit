@@ -94,7 +94,7 @@ top_fadd_32ns_32ns_32_4_full_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fadd_32ns_32ns_32_4_full_dsp_1_U540(
+fadd_32ns_32ns_32_4_full_dsp_1_U541(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(sum_fu_52),
@@ -117,7 +117,7 @@ fadd_32ns_32ns_32_4_full_dsp_1_U540(
     .def_WIDTH( 32 ),
     .sel_WIDTH( 2 ),
     .dout_WIDTH( 32 ))
-sparsemux_9_2_32_1_1_U541(
+sparsemux_9_2_32_1_1_U542(
     .din0(eigvals_0_val),
     .din1(eigvals_1_val),
     .din2(eigvals_2_val),

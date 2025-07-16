@@ -100,7 +100,7 @@ newFuncRoot:4 %cond3_i8 = alloca i32 1
 
 <Node id="11" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:5 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorCovarianceEigvalsStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+newFuncRoot:5 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorCovarianceEigvalsStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -358,7 +358,7 @@ arrayidx.exit.i:2 %br_ln88 = br i1 %icmp_ln88, void %for.body.split.i, void %mdl
 
 <Node id="16" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.body.split.i:1 %specpipeline_ln89 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14
+for.body.split.i:1 %specpipeline_ln89 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_13
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln89"/></StgValue>
@@ -388,7 +388,7 @@ for.body.split.i:2 %speclooptripcount_ln88 = speclooptripcount void @_ssdm_op_Sp
 
 <Node id="18" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.body.split.i:3 %specloopname_ln88 = specloopname void @_ssdm_op_SpecLoopName, void @empty_42
+for.body.split.i:3 %specloopname_ln88 = specloopname void @_ssdm_op_SpecLoopName, void @empty_43
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln88"/></StgValue>
@@ -763,23 +763,23 @@ mdl<4>.exit.exitStub:8 %ret_ln0 = ret
 </dataflow>
 <dataflow id="72" from="vectorCovarianceEigvalsStrm" to="specinterface_ln0" fromId="59" toId="10">
 </dataflow>
-<dataflow id="74" from="empty_28" to="specinterface_ln0" fromId="73" toId="10">
+<dataflow id="74" from="empty_38" to="specinterface_ln0" fromId="73" toId="10">
 </dataflow>
 <dataflow id="76" from="StgValue_75" to="specinterface_ln0" fromId="75" toId="10">
 </dataflow>
 <dataflow id="77" from="StgValue_75" to="specinterface_ln0" fromId="75" toId="10">
 </dataflow>
-<dataflow id="79" from="empty_14" to="specinterface_ln0" fromId="78" toId="10">
+<dataflow id="79" from="empty_13" to="specinterface_ln0" fromId="78" toId="10">
 </dataflow>
 <dataflow id="80" from="StgValue_75" to="specinterface_ln0" fromId="75" toId="10">
 </dataflow>
 <dataflow id="81" from="StgValue_75" to="specinterface_ln0" fromId="75" toId="10">
 </dataflow>
-<dataflow id="82" from="empty_14" to="specinterface_ln0" fromId="78" toId="10">
+<dataflow id="82" from="empty_13" to="specinterface_ln0" fromId="78" toId="10">
 </dataflow>
-<dataflow id="83" from="empty_14" to="specinterface_ln0" fromId="78" toId="10">
+<dataflow id="83" from="empty_13" to="specinterface_ln0" fromId="78" toId="10">
 </dataflow>
-<dataflow id="84" from="empty_14" to="specinterface_ln0" fromId="78" toId="10">
+<dataflow id="84" from="empty_13" to="specinterface_ln0" fromId="78" toId="10">
 </dataflow>
 <dataflow id="85" from="StgValue_75" to="specinterface_ln0" fromId="75" toId="10">
 </dataflow>
@@ -789,9 +789,9 @@ mdl<4>.exit.exitStub:8 %ret_ln0 = ret
 </dataflow>
 <dataflow id="88" from="StgValue_75" to="specinterface_ln0" fromId="75" toId="10">
 </dataflow>
-<dataflow id="89" from="empty_14" to="specinterface_ln0" fromId="78" toId="10">
+<dataflow id="89" from="empty_13" to="specinterface_ln0" fromId="78" toId="10">
 </dataflow>
-<dataflow id="90" from="empty_14" to="specinterface_ln0" fromId="78" toId="10">
+<dataflow id="90" from="empty_13" to="specinterface_ln0" fromId="78" toId="10">
 </dataflow>
 <dataflow id="92" from="StgValue_91" to="specinterface_ln0" fromId="91" toId="10">
 </dataflow>
@@ -867,7 +867,7 @@ mdl<4>.exit.exitStub:8 %ret_ln0 = ret
 </dataflow>
 <dataflow id="140" from="StgValue_75" to="specpipeline_ln89" fromId="75" toId="27">
 </dataflow>
-<dataflow id="141" from="empty_14" to="specpipeline_ln89" fromId="78" toId="27">
+<dataflow id="141" from="empty_13" to="specpipeline_ln89" fromId="78" toId="27">
 </dataflow>
 <dataflow id="143" from="_ssdm_op_SpecLoopTripCount" to="speclooptripcount_ln88" fromId="142" toId="28">
 </dataflow>
@@ -879,7 +879,7 @@ mdl<4>.exit.exitStub:8 %ret_ln0 = ret
 </dataflow>
 <dataflow id="149" from="_ssdm_op_SpecLoopName" to="specloopname_ln88" fromId="148" toId="29">
 </dataflow>
-<dataflow id="151" from="empty_42" to="specloopname_ln88" fromId="150" toId="29">
+<dataflow id="151" from="empty_43" to="specloopname_ln88" fromId="150" toId="29">
 </dataflow>
 <dataflow id="152" from="icmp_ln91_2" to="or_ln91" fromId="20" toId="30">
 </dataflow>

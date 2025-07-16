@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'esprit_4_s'
 ================================================================
-* Date:           Sat Jul 12 09:44:01 2025
+* Date:           Wed Jul 16 14:07:24 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -267,10 +267,10 @@ IsGatedGlobalClock: 0
 * FSM state operations: 
 
 State 1 <SV = 0> <Delay = 3.79>
-ST_1 : Operation 18 [1/1] (1.83ns)   --->   "%p_read_5 = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %p_read5"   --->   Operation 18 'read' 'p_read_5' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
-ST_1 : Operation 19 [1/1] (1.83ns)   --->   "%p_read_6 = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %p_read4"   --->   Operation 19 'read' 'p_read_6' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
-ST_1 : Operation 20 [1/1] (1.83ns)   --->   "%p_read_7 = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %p_read3"   --->   Operation 20 'read' 'p_read_7' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
-ST_1 : Operation 21 [1/1] (1.83ns)   --->   "%p_read_8 = read i32 @_ssdm_op_Read.ap_auto.float, i32 %p_read2"   --->   Operation 21 'read' 'p_read_8' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_1 : Operation 18 [1/1] (1.83ns)   --->   "%p_read_6 = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %p_read5"   --->   Operation 18 'read' 'p_read_6' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_1 : Operation 19 [1/1] (1.83ns)   --->   "%p_read_7 = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %p_read4"   --->   Operation 19 'read' 'p_read_7' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_1 : Operation 20 [1/1] (1.83ns)   --->   "%p_read_8 = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %p_read3"   --->   Operation 20 'read' 'p_read_8' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_1 : Operation 21 [1/1] (1.83ns)   --->   "%p_read28 = read i32 @_ssdm_op_Read.ap_auto.float, i32 %p_read2"   --->   Operation 21 'read' 'p_read28' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
 ST_1 : Operation 22 [1/1] (1.83ns)   --->   "%p_read17 = read i32 @_ssdm_op_Read.ap_auto.float, i32 %p_read1"   --->   Operation 22 'read' 'p_read17' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
 ST_1 : Operation 23 [1/1] (1.83ns)   --->   "%p_read_9 = read i32 @_ssdm_op_Read.ap_auto.float, i32 %p_read"   --->   Operation 23 'read' 'p_read_9' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
 ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%args_val_iters_c = alloca i64 1"   --->   Operation 24 'alloca' 'args_val_iters_c' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.93> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 8> <FIFO>
@@ -288,94 +288,94 @@ ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%matrixLeastSquaresAStrm = alloca i
 ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%matrixPsiStrm = alloca i64 1"   --->   Operation 36 'alloca' 'matrixPsiStrm' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.94> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 9> <FIFO>
 ST_1 : Operation 37 [1/1] (0.00ns)   --->   "%matrixTempPhiStrm = alloca i64 1"   --->   Operation 37 'alloca' 'matrixTempPhiStrm' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.94> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 9> <FIFO>
 ST_1 : Operation 38 [1/1] (0.00ns)   --->   "%matrixPhiStrm = alloca i64 1"   --->   Operation 38 'alloca' 'matrixPhiStrm' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.94> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 9> <FIFO>
-ST_1 : Operation 39 [1/1] (1.95ns)   --->   "%call_ln0 = call void @entry_proc, i32 %p_read_9, i32 %args_Delta_c, i32 %p_read17, i32 %args_frequency_c, i32 %p_read_8, i32 %args_c_c, i32 %p_read_6, i32 %args_vec_iters_c, i32 %p_read_5, i32 %args_val_iters_c"   --->   Operation 39 'call' 'call_ln0' <Predicate = true> <Delay = 1.95> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_1 : Operation 40 [2/2] (1.83ns)   --->   "%call_ln51 = call void @welford_covariance<4>, i32 %p_read_7, i64 %vectorXStrm, i64 %matrixCovarianceStrm, i32 %args_num_snapshots_c" [./esprit.hpp:51]   --->   Operation 40 'call' 'call_ln51' <Predicate = true> <Delay = 1.83> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_1 : Operation 39 [1/1] (1.95ns)   --->   "%call_ln0 = call void @entry_proc, i32 %p_read_9, i32 %args_Delta_c, i32 %p_read17, i32 %args_frequency_c, i32 %p_read28, i32 %args_c_c, i32 %p_read_7, i32 %args_vec_iters_c, i32 %p_read_6, i32 %args_val_iters_c"   --->   Operation 39 'call' 'call_ln0' <Predicate = true> <Delay = 1.95> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_1 : Operation 40 [2/2] (1.83ns)   --->   "%call_ln50 = call void @welford_covariance<4>, i32 %p_read_8, i64 %vectorXStrm, i64 %matrixCovarianceStrm, i32 %args_num_snapshots_c" [./esprit.hpp:50]   --->   Operation 40 'call' 'call_ln50' <Predicate = true> <Delay = 1.83> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 2 <SV = 1> <Delay = 0.00>
-ST_2 : Operation 41 [1/2] (0.00ns)   --->   "%call_ln51 = call void @welford_covariance<4>, i32 %p_read_7, i64 %vectorXStrm, i64 %matrixCovarianceStrm, i32 %args_num_snapshots_c" [./esprit.hpp:51]   --->   Operation 41 'call' 'call_ln51' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_2 : Operation 41 [1/2] (0.00ns)   --->   "%call_ln50 = call void @welford_covariance<4>, i32 %p_read_8, i64 %vectorXStrm, i64 %matrixCovarianceStrm, i32 %args_num_snapshots_c" [./esprit.hpp:50]   --->   Operation 41 'call' 'call_ln50' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 3 <SV = 2> <Delay = 0.00>
-ST_3 : Operation 42 [2/2] (0.00ns)   --->   "%call_ln52 = call void @qr_iteration<4>, i64 %matrixCovarianceStrm, i64 %vectorCovarianceEigvalsStrm, i64 %matrixCovarianceEigvecsStrm, i32 %args_vec_iters_c, i2 %CONFIG_BATCH_CNTS_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1" [./esprit.hpp:52]   --->   Operation 42 'call' 'call_ln52' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_3 : Operation 42 [2/2] (0.00ns)   --->   "%call_ln51 = call void @qr_iteration<4>, i64 %matrixCovarianceStrm, i64 %vectorCovarianceEigvalsStrm, i64 %matrixCovarianceEigvecsStrm, i32 %args_vec_iters_c, i2 %CONFIG_BATCH_CNTS_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1" [./esprit.hpp:51]   --->   Operation 42 'call' 'call_ln51' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 4 <SV = 3> <Delay = 0.00>
-ST_4 : Operation 43 [1/2] (0.00ns)   --->   "%call_ln52 = call void @qr_iteration<4>, i64 %matrixCovarianceStrm, i64 %vectorCovarianceEigvalsStrm, i64 %matrixCovarianceEigvecsStrm, i32 %args_vec_iters_c, i2 %CONFIG_BATCH_CNTS_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1" [./esprit.hpp:52]   --->   Operation 43 'call' 'call_ln52' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_4 : Operation 43 [1/2] (0.00ns)   --->   "%call_ln51 = call void @qr_iteration<4>, i64 %matrixCovarianceStrm, i64 %vectorCovarianceEigvalsStrm, i64 %matrixCovarianceEigvecsStrm, i32 %args_vec_iters_c, i2 %CONFIG_BATCH_CNTS_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_1" [./esprit.hpp:51]   --->   Operation 43 'call' 'call_ln51' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 5 <SV = 4> <Delay = 0.00>
-ST_5 : Operation 44 [2/2] (0.00ns)   --->   "%mdl_4_ret = call i4 @mdl<4>, i32 %args_num_snapshots_c, i64 %vectorCovarianceEigvalsStrm, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [./esprit.hpp:53]   --->   Operation 44 'call' 'mdl_4_ret' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_5 : Operation 44 [2/2] (0.00ns)   --->   "%mdl_4_ret = call i4 @mdl<4>, i32 %args_num_snapshots_c, i64 %vectorCovarianceEigvalsStrm, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [./esprit.hpp:52]   --->   Operation 44 'call' 'mdl_4_ret' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 6 <SV = 5> <Delay = 6.74>
-ST_6 : Operation 45 [1/2] (3.06ns)   --->   "%mdl_4_ret = call i4 @mdl<4>, i32 %args_num_snapshots_c, i64 %vectorCovarianceEigvalsStrm, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [./esprit.hpp:53]   --->   Operation 45 'call' 'mdl_4_ret' <Predicate = true> <Delay = 3.06> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_6 : Operation 46 [1/1] (0.00ns)   --->   "%number_sources_c_channel = extractvalue i4 %mdl_4_ret" [./esprit.hpp:53]   --->   Operation 46 'extractvalue' 'number_sources_c_channel' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 2> <Depth = 2> <FIFO>
-ST_6 : Operation 47 [1/1] (0.00ns)   --->   "%number_sources_c1_channel = extractvalue i4 %mdl_4_ret" [./esprit.hpp:53]   --->   Operation 47 'extractvalue' 'number_sources_c1_channel' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 2> <Depth = 2> <FIFO>
-ST_6 : Operation 48 [2/2] (1.83ns)   --->   "%call_ln54 = call void @partition_least_squares<4>, i2 %number_sources_c1_channel, i64 %matrixCovarianceEigvecsStrm, i64 %matrixTempLeastSquaresAStrm, i64 %matrixLeastSquaresBStrm" [./esprit.hpp:54]   --->   Operation 48 'call' 'call_ln54' <Predicate = true> <Delay = 1.83> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_6 : Operation 49 [1/1] (3.67ns)   --->   "%call_ln60 = call void @output_number_sources, i2 %number_sources_c_channel, i2 %numberSources" [./esprit.hpp:60]   --->   Operation 49 'call' 'call_ln60' <Predicate = true> <Delay = 3.67> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_6 : Operation 45 [1/2] (3.06ns)   --->   "%mdl_4_ret = call i4 @mdl<4>, i32 %args_num_snapshots_c, i64 %vectorCovarianceEigvalsStrm, i6 %pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array, i56 %pow_reduce_anonymous_namespace_log0_lut_table_array, i52 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array, i49 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array, i44 %pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array, i27 %pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array, i8 %pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array" [./esprit.hpp:52]   --->   Operation 45 'call' 'mdl_4_ret' <Predicate = true> <Delay = 3.06> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_6 : Operation 46 [1/1] (0.00ns)   --->   "%number_sources_c_channel = extractvalue i4 %mdl_4_ret" [./esprit.hpp:52]   --->   Operation 46 'extractvalue' 'number_sources_c_channel' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 2> <Depth = 2> <FIFO>
+ST_6 : Operation 47 [1/1] (0.00ns)   --->   "%number_sources_c1_channel = extractvalue i4 %mdl_4_ret" [./esprit.hpp:52]   --->   Operation 47 'extractvalue' 'number_sources_c1_channel' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 2> <Depth = 2> <FIFO>
+ST_6 : Operation 48 [2/2] (1.83ns)   --->   "%call_ln53 = call void @partition_least_squares<4>, i2 %number_sources_c1_channel, i64 %matrixCovarianceEigvecsStrm, i64 %matrixTempLeastSquaresAStrm, i64 %matrixLeastSquaresBStrm" [./esprit.hpp:53]   --->   Operation 48 'call' 'call_ln53' <Predicate = true> <Delay = 1.83> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_6 : Operation 49 [1/1] (3.67ns)   --->   "%call_ln59 = call void @output_number_sources, i2 %number_sources_c_channel, i2 %numberSources" [./esprit.hpp:59]   --->   Operation 49 'call' 'call_ln59' <Predicate = true> <Delay = 3.67> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 7 <SV = 6> <Delay = 0.00>
-ST_7 : Operation 50 [1/2] (0.00ns)   --->   "%call_ln54 = call void @partition_least_squares<4>, i2 %number_sources_c1_channel, i64 %matrixCovarianceEigvecsStrm, i64 %matrixTempLeastSquaresAStrm, i64 %matrixLeastSquaresBStrm" [./esprit.hpp:54]   --->   Operation 50 'call' 'call_ln54' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_7 : Operation 50 [1/2] (0.00ns)   --->   "%call_ln53 = call void @partition_least_squares<4>, i2 %number_sources_c1_channel, i64 %matrixCovarianceEigvecsStrm, i64 %matrixTempLeastSquaresAStrm, i64 %matrixLeastSquaresBStrm" [./esprit.hpp:53]   --->   Operation 50 'call' 'call_ln53' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 8 <SV = 7> <Delay = 0.00>
-ST_8 : Operation 51 [2/2] (0.00ns)   --->   "%call_ln55 = call void @diagonal_loading<3>, i64 %matrixTempLeastSquaresAStrm, i64 %matrixLeastSquaresAStrm" [./esprit.hpp:55]   --->   Operation 51 'call' 'call_ln55' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_8 : Operation 51 [2/2] (0.00ns)   --->   "%call_ln54 = call void @diagonal_loading<3>, i64 %matrixTempLeastSquaresAStrm, i64 %matrixLeastSquaresAStrm" [./esprit.hpp:54]   --->   Operation 51 'call' 'call_ln54' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 9 <SV = 8> <Delay = 0.00>
-ST_9 : Operation 52 [1/2] (0.00ns)   --->   "%call_ln55 = call void @diagonal_loading<3>, i64 %matrixTempLeastSquaresAStrm, i64 %matrixLeastSquaresAStrm" [./esprit.hpp:55]   --->   Operation 52 'call' 'call_ln55' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_9 : Operation 52 [1/2] (0.00ns)   --->   "%call_ln54 = call void @diagonal_loading<3>, i64 %matrixTempLeastSquaresAStrm, i64 %matrixLeastSquaresAStrm" [./esprit.hpp:54]   --->   Operation 52 'call' 'call_ln54' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 10 <SV = 9> <Delay = 0.00>
-ST_10 : Operation 53 [2/2] (0.00ns)   --->   "%call_ln56 = call void @least_squares<3>, i64 %matrixLeastSquaresAStrm, i64 %matrixLeastSquaresBStrm, i64 %matrixPsiStrm, i1 %CONFIG_BATCH_CNTS, i1 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2" [./esprit.hpp:56]   --->   Operation 53 'call' 'call_ln56' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_10 : Operation 53 [2/2] (0.00ns)   --->   "%call_ln55 = call void @least_squares<3>, i64 %matrixLeastSquaresAStrm, i64 %matrixLeastSquaresBStrm, i64 %matrixPsiStrm, i1 %CONFIG_BATCH_CNTS, i1 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2" [./esprit.hpp:55]   --->   Operation 53 'call' 'call_ln55' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 11 <SV = 10> <Delay = 0.00>
-ST_11 : Operation 54 [1/2] (0.00ns)   --->   "%call_ln56 = call void @least_squares<3>, i64 %matrixLeastSquaresAStrm, i64 %matrixLeastSquaresBStrm, i64 %matrixPsiStrm, i1 %CONFIG_BATCH_CNTS, i1 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2" [./esprit.hpp:56]   --->   Operation 54 'call' 'call_ln56' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_11 : Operation 54 [1/2] (0.00ns)   --->   "%call_ln55 = call void @least_squares<3>, i64 %matrixLeastSquaresAStrm, i64 %matrixLeastSquaresBStrm, i64 %matrixPsiStrm, i1 %CONFIG_BATCH_CNTS, i1 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2" [./esprit.hpp:55]   --->   Operation 54 'call' 'call_ln55' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 12 <SV = 11> <Delay = 0.00>
-ST_12 : Operation 55 [2/2] (0.00ns)   --->   "%call_ln57 = call void @qr_iteration<3>, i64 %matrixPsiStrm, i64 %matrixTempPhiStrm, i32 %args_val_iters_c, i1 %CONFIG_BATCH_CNTS_2, i1 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2" [./esprit.hpp:57]   --->   Operation 55 'call' 'call_ln57' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_12 : Operation 55 [2/2] (0.00ns)   --->   "%call_ln56 = call void @qr_iteration<3>, i64 %matrixPsiStrm, i64 %matrixTempPhiStrm, i32 %args_val_iters_c, i1 %CONFIG_BATCH_CNTS_2, i1 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2" [./esprit.hpp:56]   --->   Operation 55 'call' 'call_ln56' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 13 <SV = 12> <Delay = 0.00>
-ST_13 : Operation 56 [1/2] (0.00ns)   --->   "%call_ln57 = call void @qr_iteration<3>, i64 %matrixPsiStrm, i64 %matrixTempPhiStrm, i32 %args_val_iters_c, i1 %CONFIG_BATCH_CNTS_2, i1 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2" [./esprit.hpp:57]   --->   Operation 56 'call' 'call_ln57' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_13 : Operation 56 [1/2] (0.00ns)   --->   "%call_ln56 = call void @qr_iteration<3>, i64 %matrixPsiStrm, i64 %matrixTempPhiStrm, i32 %args_val_iters_c, i1 %CONFIG_BATCH_CNTS_2, i1 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_0_2, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_1_2, i2 %void_qrf_alt_stream_stream_stream_x_complex_float_0_CONFIG_SEQUENCE_2_2" [./esprit.hpp:56]   --->   Operation 56 'call' 'call_ln56' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 14 <SV = 13> <Delay = 0.00>
-ST_14 : Operation 57 [2/2] (0.00ns)   --->   "%call_ln58 = call void @clip_to_zero<3>, i64 %matrixTempPhiStrm, i64 %matrixPhiStrm" [./esprit.hpp:58]   --->   Operation 57 'call' 'call_ln58' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_14 : Operation 57 [2/2] (0.00ns)   --->   "%call_ln57 = call void @clip_to_zero<3>, i64 %matrixTempPhiStrm, i64 %matrixPhiStrm" [./esprit.hpp:57]   --->   Operation 57 'call' 'call_ln57' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 15 <SV = 14> <Delay = 0.00>
-ST_15 : Operation 58 [1/2] (0.00ns)   --->   "%call_ln58 = call void @clip_to_zero<3>, i64 %matrixTempPhiStrm, i64 %matrixPhiStrm" [./esprit.hpp:58]   --->   Operation 58 'call' 'call_ln58' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_15 : Operation 58 [1/2] (0.00ns)   --->   "%call_ln57 = call void @clip_to_zero<3>, i64 %matrixTempPhiStrm, i64 %matrixPhiStrm" [./esprit.hpp:57]   --->   Operation 58 'call' 'call_ln57' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 16 <SV = 15> <Delay = 0.00>
-ST_16 : Operation 59 [2/2] (0.00ns)   --->   "%call_ln59 = call void @retrieve_doas<3>, i32 %args_Delta_c, i32 %args_frequency_c, i32 %args_c_c, i64 %matrixPhiStrm, i32 %vectorDoAsStrm, i126 %cordic_ctab_table_128, i126 %cordic_apfixed_circ_table_arctan_128" [./esprit.hpp:59]   --->   Operation 59 'call' 'call_ln59' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_16 : Operation 59 [2/2] (0.00ns)   --->   "%call_ln58 = call void @retrieve_doas<3>, i32 %args_Delta_c, i32 %args_frequency_c, i32 %args_c_c, i64 %matrixPhiStrm, i32 %vectorDoAsStrm, i126 %cordic_ctab_table_128, i126 %cordic_apfixed_circ_table_arctan_128" [./esprit.hpp:58]   --->   Operation 59 'call' 'call_ln58' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 17 <SV = 16> <Delay = 0.00>
 ST_17 : Operation 60 [1/1] (0.00ns)   --->   "%empty = specchannel i32 @_ssdm_op_SpecChannel, void @args_val_iters_c_str, i32 1, void @p_str, void @p_str, i32 8, i32 0, i32 %args_val_iters_c, i32 %args_val_iters_c"   --->   Operation 60 'specchannel' 'empty' <Predicate = true> <Delay = 0.00>
 ST_17 : Operation 61 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_val_iters_c, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @p_str, i32 4294967295, i32 0, i32 0"   --->   Operation 61 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 62 [1/1] (0.00ns)   --->   "%empty_217 = specchannel i32 @_ssdm_op_SpecChannel, void @args_vec_iters_c_str, i32 1, void @p_str, void @p_str, i32 3, i32 0, i32 %args_vec_iters_c, i32 %args_vec_iters_c"   --->   Operation 62 'specchannel' 'empty_217' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 62 [1/1] (0.00ns)   --->   "%empty_218 = specchannel i32 @_ssdm_op_SpecChannel, void @args_vec_iters_c_str, i32 1, void @p_str, void @p_str, i32 3, i32 0, i32 %args_vec_iters_c, i32 %args_vec_iters_c"   --->   Operation 62 'specchannel' 'empty_218' <Predicate = true> <Delay = 0.00>
 ST_17 : Operation 63 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_vec_iters_c, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @p_str, i32 4294967295, i32 0, i32 0"   --->   Operation 63 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 64 [1/1] (0.00ns)   --->   "%empty_218 = specchannel i32 @_ssdm_op_SpecChannel, void @args_num_snapshots_c_str, i32 1, void @p_str, void @p_str, i32 3, i32 0, i32 %args_num_snapshots_c, i32 %args_num_snapshots_c"   --->   Operation 64 'specchannel' 'empty_218' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 64 [1/1] (0.00ns)   --->   "%empty_219 = specchannel i32 @_ssdm_op_SpecChannel, void @args_num_snapshots_c_str, i32 1, void @p_str, void @p_str, i32 3, i32 0, i32 %args_num_snapshots_c, i32 %args_num_snapshots_c"   --->   Operation 64 'specchannel' 'empty_219' <Predicate = true> <Delay = 0.00>
 ST_17 : Operation 65 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_num_snapshots_c, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @p_str, i32 4294967295, i32 0, i32 0"   --->   Operation 65 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 66 [1/1] (0.00ns)   --->   "%empty_219 = specchannel i32 @_ssdm_op_SpecChannel, void @args_c_c_str, i32 1, void @p_str, void @p_str, i32 10, i32 0, i32 %args_c_c, i32 %args_c_c"   --->   Operation 66 'specchannel' 'empty_219' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 66 [1/1] (0.00ns)   --->   "%empty_220 = specchannel i32 @_ssdm_op_SpecChannel, void @args_c_c_str, i32 1, void @p_str, void @p_str, i32 10, i32 0, i32 %args_c_c, i32 %args_c_c"   --->   Operation 66 'specchannel' 'empty_220' <Predicate = true> <Delay = 0.00>
 ST_17 : Operation 67 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_c_c, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @p_str, i32 4294967295, i32 0, i32 0"   --->   Operation 67 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 68 [1/1] (0.00ns)   --->   "%empty_220 = specchannel i32 @_ssdm_op_SpecChannel, void @args_frequency_c_str, i32 1, void @p_str, void @p_str, i32 10, i32 0, i32 %args_frequency_c, i32 %args_frequency_c"   --->   Operation 68 'specchannel' 'empty_220' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 68 [1/1] (0.00ns)   --->   "%empty_221 = specchannel i32 @_ssdm_op_SpecChannel, void @args_frequency_c_str, i32 1, void @p_str, void @p_str, i32 10, i32 0, i32 %args_frequency_c, i32 %args_frequency_c"   --->   Operation 68 'specchannel' 'empty_221' <Predicate = true> <Delay = 0.00>
 ST_17 : Operation 69 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_frequency_c, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @p_str, i32 4294967295, i32 0, i32 0"   --->   Operation 69 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 70 [1/1] (0.00ns)   --->   "%empty_221 = specchannel i32 @_ssdm_op_SpecChannel, void @args_Delta_c_str, i32 1, void @p_str, void @p_str, i32 10, i32 0, i32 %args_Delta_c, i32 %args_Delta_c"   --->   Operation 70 'specchannel' 'empty_221' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 70 [1/1] (0.00ns)   --->   "%empty_222 = specchannel i32 @_ssdm_op_SpecChannel, void @args_Delta_c_str, i32 1, void @p_str, void @p_str, i32 10, i32 0, i32 %args_Delta_c, i32 %args_Delta_c"   --->   Operation 70 'specchannel' 'empty_222' <Predicate = true> <Delay = 0.00>
 ST_17 : Operation 71 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %args_Delta_c, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @p_str, i32 4294967295, i32 0, i32 0"   --->   Operation 71 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 72 [1/1] (0.00ns)   --->   "%specdataflowpipeline_ln0 = specdataflowpipeline void @_ssdm_op_SpecDataflowPipeline, i32 4294967295, i32 0, void @empty_14"   --->   Operation 72 'specdataflowpipeline' 'specdataflowpipeline_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 73 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 73 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 74 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorXStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 74 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 75 [1/1] (0.00ns)   --->   "%empty_222 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixCovarianceStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixCovarianceStrm, i64 %matrixCovarianceStrm"   --->   Operation 75 'specchannel' 'empty_222' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 76 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 76 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 77 [1/1] (0.00ns)   --->   "%empty_223 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixCovarianceEigvecsStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixCovarianceEigvecsStrm, i64 %matrixCovarianceEigvecsStrm"   --->   Operation 77 'specchannel' 'empty_223' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 78 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceEigvecsStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 78 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 79 [1/1] (0.00ns)   --->   "%empty_224 = specchannel i32 @_ssdm_op_SpecChannel, void @vectorCovarianceEigvalsStrm_str, i32 1, void @p_str, void @p_str, i32 4, i32 4, i64 %vectorCovarianceEigvalsStrm, i64 %vectorCovarianceEigvalsStrm"   --->   Operation 79 'specchannel' 'empty_224' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 80 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorCovarianceEigvalsStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 80 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 81 [1/1] (0.00ns)   --->   "%empty_225 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixTempLeastSquaresAStrm_str, i32 1, void @p_str, void @p_str, i32 9, i32 9, i64 %matrixTempLeastSquaresAStrm, i64 %matrixTempLeastSquaresAStrm"   --->   Operation 81 'specchannel' 'empty_225' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 82 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTempLeastSquaresAStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 82 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 83 [1/1] (0.00ns)   --->   "%empty_226 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixLeastSquaresBStrm_str, i32 1, void @p_str, void @p_str, i32 9, i32 9, i64 %matrixLeastSquaresBStrm, i64 %matrixLeastSquaresBStrm"   --->   Operation 83 'specchannel' 'empty_226' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 84 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixLeastSquaresBStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 84 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 85 [1/1] (0.00ns)   --->   "%empty_227 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixLeastSquaresAStrm_str, i32 1, void @p_str, void @p_str, i32 9, i32 9, i64 %matrixLeastSquaresAStrm, i64 %matrixLeastSquaresAStrm"   --->   Operation 85 'specchannel' 'empty_227' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 86 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixLeastSquaresAStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 86 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 87 [1/1] (0.00ns)   --->   "%empty_228 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixPsiStrm_str, i32 1, void @p_str, void @p_str, i32 9, i32 9, i64 %matrixPsiStrm, i64 %matrixPsiStrm"   --->   Operation 87 'specchannel' 'empty_228' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 88 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPsiStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 88 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 89 [1/1] (0.00ns)   --->   "%empty_229 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixTempPhiStrm_str, i32 1, void @p_str, void @p_str, i32 9, i32 9, i64 %matrixTempPhiStrm, i64 %matrixTempPhiStrm"   --->   Operation 89 'specchannel' 'empty_229' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 90 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTempPhiStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 90 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 91 [1/1] (0.00ns)   --->   "%empty_230 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixPhiStrm_str, i32 1, void @p_str, void @p_str, i32 9, i32 9, i64 %matrixPhiStrm, i64 %matrixPhiStrm"   --->   Operation 91 'specchannel' 'empty_230' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 92 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPhiStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 92 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_17 : Operation 93 [1/2] (0.00ns)   --->   "%call_ln59 = call void @retrieve_doas<3>, i32 %args_Delta_c, i32 %args_frequency_c, i32 %args_c_c, i64 %matrixPhiStrm, i32 %vectorDoAsStrm, i126 %cordic_ctab_table_128, i126 %cordic_apfixed_circ_table_arctan_128" [./esprit.hpp:59]   --->   Operation 93 'call' 'call_ln59' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
-ST_17 : Operation 94 [1/1] (0.00ns)   --->   "%ret_ln61 = ret" [./esprit.hpp:61]   --->   Operation 94 'ret' 'ret_ln61' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 72 [1/1] (0.00ns)   --->   "%specdataflowpipeline_ln0 = specdataflowpipeline void @_ssdm_op_SpecDataflowPipeline, i32 4294967295, i32 0, void @empty_13"   --->   Operation 72 'specdataflowpipeline' 'specdataflowpipeline_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 73 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %vectorDoAsStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0"   --->   Operation 73 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 74 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorXStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0"   --->   Operation 74 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 75 [1/1] (0.00ns)   --->   "%empty_223 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixCovarianceStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixCovarianceStrm, i64 %matrixCovarianceStrm"   --->   Operation 75 'specchannel' 'empty_223' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 76 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0"   --->   Operation 76 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 77 [1/1] (0.00ns)   --->   "%empty_224 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixCovarianceEigvecsStrm_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i64 %matrixCovarianceEigvecsStrm, i64 %matrixCovarianceEigvecsStrm"   --->   Operation 77 'specchannel' 'empty_224' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 78 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixCovarianceEigvecsStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0"   --->   Operation 78 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 79 [1/1] (0.00ns)   --->   "%empty_225 = specchannel i32 @_ssdm_op_SpecChannel, void @vectorCovarianceEigvalsStrm_str, i32 1, void @p_str, void @p_str, i32 4, i32 4, i64 %vectorCovarianceEigvalsStrm, i64 %vectorCovarianceEigvalsStrm"   --->   Operation 79 'specchannel' 'empty_225' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 80 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vectorCovarianceEigvalsStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0"   --->   Operation 80 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 81 [1/1] (0.00ns)   --->   "%empty_226 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixTempLeastSquaresAStrm_str, i32 1, void @p_str, void @p_str, i32 9, i32 9, i64 %matrixTempLeastSquaresAStrm, i64 %matrixTempLeastSquaresAStrm"   --->   Operation 81 'specchannel' 'empty_226' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 82 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTempLeastSquaresAStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0"   --->   Operation 82 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 83 [1/1] (0.00ns)   --->   "%empty_227 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixLeastSquaresBStrm_str, i32 1, void @p_str, void @p_str, i32 9, i32 9, i64 %matrixLeastSquaresBStrm, i64 %matrixLeastSquaresBStrm"   --->   Operation 83 'specchannel' 'empty_227' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 84 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixLeastSquaresBStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0"   --->   Operation 84 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 85 [1/1] (0.00ns)   --->   "%empty_228 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixLeastSquaresAStrm_str, i32 1, void @p_str, void @p_str, i32 9, i32 9, i64 %matrixLeastSquaresAStrm, i64 %matrixLeastSquaresAStrm"   --->   Operation 85 'specchannel' 'empty_228' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 86 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixLeastSquaresAStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0"   --->   Operation 86 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 87 [1/1] (0.00ns)   --->   "%empty_229 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixPsiStrm_str, i32 1, void @p_str, void @p_str, i32 9, i32 9, i64 %matrixPsiStrm, i64 %matrixPsiStrm"   --->   Operation 87 'specchannel' 'empty_229' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 88 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPsiStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0"   --->   Operation 88 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 89 [1/1] (0.00ns)   --->   "%empty_230 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixTempPhiStrm_str, i32 1, void @p_str, void @p_str, i32 9, i32 9, i64 %matrixTempPhiStrm, i64 %matrixTempPhiStrm"   --->   Operation 89 'specchannel' 'empty_230' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 90 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTempPhiStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0"   --->   Operation 90 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 91 [1/1] (0.00ns)   --->   "%empty_231 = specchannel i32 @_ssdm_op_SpecChannel, void @matrixPhiStrm_str, i32 1, void @p_str, void @p_str, i32 9, i32 9, i64 %matrixPhiStrm, i64 %matrixPhiStrm"   --->   Operation 91 'specchannel' 'empty_231' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 92 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixPhiStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0"   --->   Operation 92 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 93 [1/2] (0.00ns)   --->   "%call_ln58 = call void @retrieve_doas<3>, i32 %args_Delta_c, i32 %args_frequency_c, i32 %args_c_c, i64 %matrixPhiStrm, i32 %vectorDoAsStrm, i126 %cordic_ctab_table_128, i126 %cordic_apfixed_circ_table_arctan_128" [./esprit.hpp:58]   --->   Operation 93 'call' 'call_ln58' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_17 : Operation 94 [1/1] (0.00ns)   --->   "%ret_ln60 = ret" [./esprit.hpp:60]   --->   Operation 94 'ret' 'ret_ln60' <Predicate = true> <Delay = 0.00>
 
 
 ============================================================
@@ -425,10 +425,10 @@ Port [ cordic_apfixed_circ_table_arctan_128]:  wired=0; compound=1; hidden=1; no
 
 <LifeTime>
 <method=bitvector/>
-p_read_5                    (read                ) [ 000000000000000000]
 p_read_6                    (read                ) [ 000000000000000000]
-p_read_7                    (read                ) [ 001000000000000000]
-p_read_8                    (read                ) [ 000000000000000000]
+p_read_7                    (read                ) [ 000000000000000000]
+p_read_8                    (read                ) [ 001000000000000000]
+p_read28                    (read                ) [ 000000000000000000]
 p_read17                    (read                ) [ 000000000000000000]
 p_read_9                    (read                ) [ 000000000000000000]
 args_val_iters_c            (alloca              ) [ 011111111111111111]
@@ -447,20 +447,18 @@ matrixPsiStrm               (alloca              ) [ 001111111111111111]
 matrixTempPhiStrm           (alloca              ) [ 001111111111111111]
 matrixPhiStrm               (alloca              ) [ 001111111111111111]
 call_ln0                    (call                ) [ 000000000000000000]
+call_ln50                   (call                ) [ 000000000000000000]
 call_ln51                   (call                ) [ 000000000000000000]
-call_ln52                   (call                ) [ 000000000000000000]
 mdl_4_ret                   (call                ) [ 000000000000000000]
 number_sources_c_channel    (extractvalue        ) [ 000000000000000000]
 number_sources_c1_channel   (extractvalue        ) [ 000000010000000000]
-call_ln60                   (call                ) [ 000000000000000000]
+call_ln59                   (call                ) [ 000000000000000000]
+call_ln53                   (call                ) [ 000000000000000000]
 call_ln54                   (call                ) [ 000000000000000000]
 call_ln55                   (call                ) [ 000000000000000000]
 call_ln56                   (call                ) [ 000000000000000000]
 call_ln57                   (call                ) [ 000000000000000000]
-call_ln58                   (call                ) [ 000000000000000000]
 empty                       (specchannel         ) [ 000000000000000000]
-specinterface_ln0           (specinterface       ) [ 000000000000000000]
-empty_217                   (specchannel         ) [ 000000000000000000]
 specinterface_ln0           (specinterface       ) [ 000000000000000000]
 empty_218                   (specchannel         ) [ 000000000000000000]
 specinterface_ln0           (specinterface       ) [ 000000000000000000]
@@ -470,10 +468,10 @@ empty_220                   (specchannel         ) [ 000000000000000000]
 specinterface_ln0           (specinterface       ) [ 000000000000000000]
 empty_221                   (specchannel         ) [ 000000000000000000]
 specinterface_ln0           (specinterface       ) [ 000000000000000000]
+empty_222                   (specchannel         ) [ 000000000000000000]
+specinterface_ln0           (specinterface       ) [ 000000000000000000]
 specdataflowpipeline_ln0    (specdataflowpipeline) [ 000000000000000000]
 specinterface_ln0           (specinterface       ) [ 000000000000000000]
-specinterface_ln0           (specinterface       ) [ 000000000000000000]
-empty_222                   (specchannel         ) [ 000000000000000000]
 specinterface_ln0           (specinterface       ) [ 000000000000000000]
 empty_223                   (specchannel         ) [ 000000000000000000]
 specinterface_ln0           (specinterface       ) [ 000000000000000000]
@@ -491,8 +489,10 @@ empty_229                   (specchannel         ) [ 000000000000000000]
 specinterface_ln0           (specinterface       ) [ 000000000000000000]
 empty_230                   (specchannel         ) [ 000000000000000000]
 specinterface_ln0           (specinterface       ) [ 000000000000000000]
-call_ln59                   (call                ) [ 000000000000000000]
-ret_ln61                    (ret                 ) [ 000000000000000000]
+empty_231                   (specchannel         ) [ 000000000000000000]
+specinterface_ln0           (specinterface       ) [ 000000000000000000]
+call_ln58                   (call                ) [ 000000000000000000]
+ret_ln60                    (ret                 ) [ 000000000000000000]
 </LifeTime>
 
 <model>
@@ -1091,7 +1091,7 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
 <pin id="127" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_14"/></StgValue>
+<StgValue><ssdm name="empty_13"/></StgValue>
 </bind>
 </comp>
 
@@ -1100,7 +1100,7 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
 <pin id="129" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_28"/></StgValue>
+<StgValue><ssdm name="empty_38"/></StgValue>
 </bind>
 </comp>
 
@@ -1368,7 +1368,7 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
 </bind>
 </comp>
 
-<comp id="212" class="1004" name="p_read_5_read_fu_212">
+<comp id="212" class="1004" name="p_read_6_read_fu_212">
 <pin_list>
 <pin id="213" dir="0" index="0" bw="32" slack="0"/>
 <pin id="214" dir="0" index="1" bw="32" slack="0"/>
@@ -1376,11 +1376,11 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="p_read_5/1 "/>
+<opset="p_read_6/1 "/>
 </bind>
 </comp>
 
-<comp id="218" class="1004" name="p_read_6_read_fu_218">
+<comp id="218" class="1004" name="p_read_7_read_fu_218">
 <pin_list>
 <pin id="219" dir="0" index="0" bw="32" slack="0"/>
 <pin id="220" dir="0" index="1" bw="32" slack="0"/>
@@ -1388,11 +1388,11 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="p_read_6/1 "/>
+<opset="p_read_7/1 "/>
 </bind>
 </comp>
 
-<comp id="224" class="1004" name="p_read_7_read_fu_224">
+<comp id="224" class="1004" name="p_read_8_read_fu_224">
 <pin_list>
 <pin id="225" dir="0" index="0" bw="32" slack="0"/>
 <pin id="226" dir="0" index="1" bw="32" slack="0"/>
@@ -1400,11 +1400,11 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="p_read_7/1 "/>
+<opset="p_read_8/1 "/>
 </bind>
 </comp>
 
-<comp id="230" class="1004" name="p_read_8_read_fu_230">
+<comp id="230" class="1004" name="p_read28_read_fu_230">
 <pin_list>
 <pin id="231" dir="0" index="0" bw="32" slack="0"/>
 <pin id="232" dir="0" index="1" bw="32" slack="0"/>
@@ -1412,7 +1412,7 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
-<opset="p_read_8/1 "/>
+<opset="p_read28/1 "/>
 </bind>
 </comp>
 
@@ -1472,7 +1472,7 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln51/1 "/>
+<opset="call_ln50/1 "/>
 </bind>
 </comp>
 
@@ -1491,7 +1491,7 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln52/3 "/>
+<opset="call_ln51/3 "/>
 </bind>
 </comp>
 
@@ -1526,11 +1526,11 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln54/6 "/>
+<opset="call_ln53/6 "/>
 </bind>
 </comp>
 
-<comp id="321" class="1004" name="call_ln60_output_number_sources_fu_321">
+<comp id="321" class="1004" name="call_ln59_output_number_sources_fu_321">
 <pin_list>
 <pin id="322" dir="0" index="0" bw="0" slack="0"/>
 <pin id="323" dir="0" index="1" bw="2" slack="0"/>
@@ -1539,7 +1539,7 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln60/6 "/>
+<opset="call_ln59/6 "/>
 </bind>
 </comp>
 
@@ -1552,7 +1552,7 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln55/8 "/>
+<opset="call_ln54/8 "/>
 </bind>
 </comp>
 
@@ -1570,7 +1570,7 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln56/10 "/>
+<opset="call_ln55/10 "/>
 </bind>
 </comp>
 
@@ -1588,7 +1588,7 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln57/12 "/>
+<opset="call_ln56/12 "/>
 </bind>
 </comp>
 
@@ -1601,7 +1601,7 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln58/14 "/>
+<opset="call_ln57/14 "/>
 </bind>
 </comp>
 
@@ -1619,7 +1619,7 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln59/16 "/>
+<opset="call_ln58/16 "/>
 </bind>
 </comp>
 
@@ -1645,13 +1645,13 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
 </bind>
 </comp>
 
-<comp id="394" class="1005" name="p_read_7_reg_394">
+<comp id="394" class="1005" name="p_read_8_reg_394">
 <pin_list>
 <pin id="395" dir="0" index="0" bw="32" slack="1"/>
 <pin id="396" dir="1" index="1" bw="32" slack="1"/>
 </pin_list>
 <bind>
-<opset="p_read_7 "/>
+<opset="p_read_8 "/>
 </bind>
 </comp>
 
@@ -2122,7 +2122,7 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
   - Chain level:
 	State 1
 		call_ln0 : 1
-		call_ln51 : 1
+		call_ln50 : 1
 	State 2
 	State 3
 	State 4
@@ -2130,8 +2130,8 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
 	State 6
 		number_sources_c_channel : 1
 		number_sources_c1_channel : 1
-		call_ln54 : 2
-		call_ln60 : 2
+		call_ln53 : 2
+		call_ln59 : 2
 	State 7
 	State 8
 	State 9
@@ -2158,17 +2158,17 @@ ret_ln61                    (ret                 ) [ 000000000000000000]
 |          |       grp_qr_iteration_4_s_fu_277      |    0    |   260   |  69.531 |  27457  |  20986  |    0    |
 |          |           grp_mdl_4_s_fu_293           |    0    |   172   |   30.1  |  11588  |  19490  |    0    |
 |          | grp_partition_least_squares_4_s_fu_313 |    0    |    0    |  3.416  |   323   |   459   |    0    |
-|   call   | call_ln60_output_number_sources_fu_321 |    0    |    0    |    0    |    0    |    0    |    0    |
+|   call   | call_ln59_output_number_sources_fu_321 |    0    |    0    |    0    |    0    |    0    |    0    |
 |          |     grp_diagonal_loading_3_s_fu_328    |    0    |    2    |  0.427  |   367   |   319   |    0    |
 |          |      grp_least_squares_3_s_fu_334      |    0    |   168   |  67.858 |  20834  |  15293  |    0    |
 |          |       grp_qr_iteration_3_s_fu_349      |    0    |   164   |  60.137 |  18044  |  13807  |    0    |
 |          |       grp_clip_to_zero_3_s_fu_364      |    0    |    0    |  0.854  |   135   |   198   |    0    |
 |          |      grp_retrieve_doas_3_s_fu_370      |    0    |    10   |  23.478 |   4576  |  14236  |    0    |
 |----------|----------------------------------------|---------|---------|---------|---------|---------|---------|
-|          |          p_read_5_read_fu_212          |    0    |    0    |    0    |    0    |    0    |    0    |
-|          |          p_read_6_read_fu_218          |    0    |    0    |    0    |    0    |    0    |    0    |
-|   read   |          p_read_7_read_fu_224          |    0    |    0    |    0    |    0    |    0    |    0    |
-|          |          p_read_8_read_fu_230          |    0    |    0    |    0    |    0    |    0    |    0    |
+|          |          p_read_6_read_fu_212          |    0    |    0    |    0    |    0    |    0    |    0    |
+|          |          p_read_7_read_fu_218          |    0    |    0    |    0    |    0    |    0    |    0    |
+|   read   |          p_read_8_read_fu_224          |    0    |    0    |    0    |    0    |    0    |    0    |
+|          |          p_read28_read_fu_230          |    0    |    0    |    0    |    0    |    0    |    0    |
 |          |          p_read17_read_fu_236          |    0    |    0    |    0    |    0    |    0    |    0    |
 |          |          p_read_9_read_fu_242          |    0    |    0    |    0    |    0    |    0    |    0    |
 |----------|----------------------------------------|---------|---------|---------|---------|---------|---------|
@@ -2200,7 +2200,7 @@ N/A
 |matrixTempLeastSquaresAStrm_reg_453|   64   |
 |     matrixTempPhiStrm_reg_477     |   64   |
 | number_sources_c1_channel_reg_489 |    2   |
-|          p_read_7_reg_394         |   32   |
+|          p_read_8_reg_394         |   32   |
 |vectorCovarianceEigvalsStrm_reg_447|   64   |
 +-----------------------------------+--------+
 |               Total               |   802  |

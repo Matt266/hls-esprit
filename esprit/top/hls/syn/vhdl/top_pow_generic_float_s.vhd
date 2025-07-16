@@ -939,7 +939,7 @@ begin
         ce0 => pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array_ce0_local,
         q0 => pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array_q0);
 
-    mul_6ns_41ns_47_1_0_U554 : component top_mul_6ns_41ns_47_1_0
+    mul_6ns_41ns_47_1_0_U555 : component top_mul_6ns_41ns_47_1_0
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -951,7 +951,7 @@ begin
         din1 => mul_ln44_1_fu_417_p1,
         dout => mul_ln44_1_fu_417_p2);
 
-    mul_6ns_44ns_50_1_0_U555 : component top_mul_6ns_44ns_50_1_0
+    mul_6ns_44ns_50_1_0_U556 : component top_mul_6ns_44ns_50_1_0
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -963,7 +963,7 @@ begin
         din1 => mul_ln44_2_fu_421_p1,
         dout => mul_ln44_2_fu_421_p2);
 
-    mul_9s_45ns_52_1_0_U556 : component top_mul_9s_45ns_52_1_0
+    mul_9s_45ns_52_1_0_U557 : component top_mul_9s_45ns_52_1_0
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -975,7 +975,7 @@ begin
         din1 => Elog2_fu_425_p1,
         dout => Elog2_fu_425_p2);
 
-    mul_10s_36s_36_1_0_U557 : component top_mul_10s_36s_36_1_0
+    mul_10s_36s_36_1_0_U558 : component top_mul_10s_36s_36_1_0
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -987,7 +987,7 @@ begin
         din1 => ap_const_lv36_B17217F7D,
         dout => mul_ln568_fu_430_p2);
 
-    mul_23ns_23ns_46_1_0_U558 : component top_mul_23ns_23ns_46_1_0
+    mul_23ns_23ns_46_1_0_U559 : component top_mul_23ns_23ns_46_1_0
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -999,7 +999,7 @@ begin
         din1 => mul_ln522_fu_435_p1,
         dout => mul_ln522_fu_435_p2);
 
-    mul_42s_25s_66_1_0_U559 : component top_mul_42s_25s_66_1_0
+    mul_42s_25s_66_1_0_U560 : component top_mul_42s_25s_66_1_0
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -1011,7 +1011,7 @@ begin
         din1 => e_frac_2_reg_2422,
         dout => m_frac_l_fu_439_p2);
 
-    mul_25ns_6ns_31_1_0_U560 : component top_mul_25ns_6ns_31_1_0
+    mul_25ns_6ns_31_1_0_U561 : component top_mul_25ns_6ns_31_1_0
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -1023,7 +1023,7 @@ begin
         din1 => b_frac1_fu_533_p1,
         dout => b_frac1_fu_533_p2);
 
-    mul_39ns_4ns_43_1_0_U561 : component top_mul_39ns_4ns_43_1_0
+    mul_39ns_4ns_43_1_0_U562 : component top_mul_39ns_4ns_43_1_0
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -1035,7 +1035,7 @@ begin
         din1 => mul_ln44_fu_621_p1,
         dout => mul_ln44_fu_621_p2);
 
-    sparsemux_7_2_1_1_0_U562 : component top_sparsemux_7_2_1_1_0
+    sparsemux_7_2_1_1_0_U563 : component top_sparsemux_7_2_1_1_0
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -1056,7 +1056,7 @@ begin
         sel => phi_ln_fu_1268_p8,
         dout => phi_ln_fu_1268_p9);
 
-    sparsemux_7_2_1_1_0_U563 : component top_sparsemux_7_2_1_1_0
+    sparsemux_7_2_1_1_0_U564 : component top_sparsemux_7_2_1_1_0
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -1077,7 +1077,7 @@ begin
         sel => y_is_odd_1_fu_1414_p8,
         dout => y_is_odd_1_fu_1414_p9);
 
-    mul_18ns_18ns_36_1_0_U564 : component top_mul_18ns_18ns_36_1_0
+    mul_18ns_18ns_36_1_0_U565 : component top_mul_18ns_18ns_36_1_0
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -1089,7 +1089,7 @@ begin
         din1 => mul_ln616_fu_1898_p1,
         dout => mul_ln616_fu_1898_p2);
 
-    sparsemux_19_8_32_1_0_U565 : component top_sparsemux_19_8_32_1_0
+    sparsemux_19_8_32_1_0_U566 : component top_sparsemux_19_8_32_1_0
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -1128,7 +1128,7 @@ begin
         sel => retval_2_fu_2180_p20,
         dout => retval_2_fu_2180_p21);
 
-    mac_muladd_13s_12ns_16s_25_4_0_U566 : component top_mac_muladd_13s_12ns_16s_25_4_0
+    mac_muladd_13s_12ns_16s_25_4_0_U567 : component top_mac_muladd_13s_12ns_16s_25_4_0
     generic map (
         ID => 1,
         NUM_STAGE => 4,

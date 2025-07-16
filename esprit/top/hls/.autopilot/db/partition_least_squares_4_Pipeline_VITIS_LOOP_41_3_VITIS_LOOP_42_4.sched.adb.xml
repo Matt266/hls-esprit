@@ -70,10 +70,10 @@ newFuncRoot:2 %indvar_flatten6 = alloca i32 1
 
 <Node id="11" bw="2" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-newFuncRoot:3 %p_read_3 = read i2 @_ssdm_op_Read.ap_auto.i2, i2 %p_read
+newFuncRoot:3 %p_read_4 = read i2 @_ssdm_op_Read.ap_auto.i2, i2 %p_read
 
 ]]></Node>
-<StgValue><ssdm name="p_read_3"/></StgValue>
+<StgValue><ssdm name="p_read_4"/></StgValue>
 </operation>
 
 <operation id="9" st_id="1" stage="1" lat="1">
@@ -836,7 +836,7 @@ for.inc43.i:30 %matrixB_im_addr = getelementptr i32 %matrixB_im, i64 0, i64 %zex
 
 <Node id="53" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc43.i:31 %specpipeline_ln43 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14
+for.inc43.i:31 %specpipeline_ln43 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_13
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln43"/></StgValue>
@@ -851,7 +851,7 @@ for.inc43.i:31 %specpipeline_ln43 = specpipeline void @_ssdm_op_SpecPipeline, i3
 
 <Node id="54" bw="1" op_0_bw="2" op_1_bw="2">
 <![CDATA[
-for.inc43.i:32 %icmp_ln47 = icmp_ult  i2 %select_ln41, i2 %p_read_3
+for.inc43.i:32 %icmp_ln47 = icmp_ult  i2 %select_ln41, i2 %p_read_4
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln47"/></StgValue>

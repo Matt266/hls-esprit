@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'generic_asin_float_s'
 ================================================================
-* Date:           Sat Jul 12 09:43:55 2025
+* Date:           Wed Jul 16 14:07:18 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -73,9 +73,9 @@
     +------------------------------------------+-------------------------------+---------+----+-----+------+-----+
     |                 Instance                 |             Module            | BRAM_18K| DSP|  FF |  LUT | URAM|
     +------------------------------------------+-------------------------------+---------+----+-----+------+-----+
-    |fpext_32ns_64_2_no_dsp_1_U1144            |fpext_32ns_64_2_no_dsp_1       |        0|   0|    0|     0|    0|
+    |fpext_32ns_64_2_no_dsp_1_U1145            |fpext_32ns_64_2_no_dsp_1       |        0|   0|    0|     0|    0|
     |grp_generic_asin_float_Pipeline_1_fu_169  |generic_asin_float_Pipeline_1  |        4|   0|  249|  2216|    0|
-    |sparsemux_11_4_55_1_1_U1145               |sparsemux_11_4_55_1_1          |        0|   0|    0|    20|    0|
+    |sparsemux_11_4_55_1_1_U1146               |sparsemux_11_4_55_1_1          |        0|   0|    0|    20|    0|
     +------------------------------------------+-------------------------------+---------+----+-----+------+-----+
     |Total                                     |                               |        4|   0|  249|  2236|    0|
     +------------------------------------------+-------------------------------+---------+----+-----+------+-----+
@@ -143,7 +143,7 @@
     |shl_ln99_fu_387_p2        |       shl|   0|  0|  161|          55|          55|
     |xor_ln102_fu_655_p2       |       xor|   0|  0|    2|           1|           2|
     |xor_ln108_fu_828_p2       |       xor|   0|  0|    2|           1|           2|
-    |xor_ln67_2_fu_206_p2      |       xor|   0|  0|    2|           1|           2|
+    |xor_ln67_fu_206_p2        |       xor|   0|  0|    2|           1|           2|
     |xor_ln99_1_fu_441_p2      |       xor|   0|  0|    2|           1|           2|
     |xor_ln99_2_fu_465_p2      |       xor|   0|  0|    2|           1|           2|
     |xor_ln99_fu_423_p2        |       xor|   0|  0|    2|           1|           2|
@@ -255,9 +255,9 @@ ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%data = bitcast i32 %in_read" [C:\s
 ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%din_sign = bitselect i1 @_ssdm_op_BitSelect.i1.i32.i32, i32 %data, i32 31" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h:294->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:62]   --->   Operation 12 'bitselect' 'din_sign' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%din_exp = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %data, i32 23, i32 30" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h:295->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:62]   --->   Operation 13 'partselect' 'din_exp' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%din_sig = trunc i32 %data" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h:296->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:62]   --->   Operation 14 'trunc' 'din_sig' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 15 [1/1] (0.00ns) (grouped into LUT with out node inabs_1)   --->   "%xor_ln67_2 = xor i1 %din_sign, i1 1" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:67]   --->   Operation 15 'xor' 'xor_ln67_2' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 15 [1/1] (0.00ns) (grouped into LUT with out node inabs_1)   --->   "%xor_ln67 = xor i1 %din_sign, i1 1" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:67]   --->   Operation 15 'xor' 'xor_ln67' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
 ST_1 : Operation 16 [1/1] (0.00ns) (grouped into LUT with out node inabs_1)   --->   "%trunc_ln67 = trunc i32 %data" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:67]   --->   Operation 16 'trunc' 'trunc_ln67' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 17 [1/1] (0.00ns) (grouped into LUT with out node inabs_1)   --->   "%xor_ln = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i1.i31, i1 %xor_ln67_2, i31 %trunc_ln67" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:67]   --->   Operation 17 'bitconcatenate' 'xor_ln' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns) (grouped into LUT with out node inabs_1)   --->   "%xor_ln = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i1.i31, i1 %xor_ln67, i31 %trunc_ln67" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:67]   --->   Operation 17 'bitconcatenate' 'xor_ln' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 18 [1/1] (0.00ns) (grouped into LUT with out node inabs_1)   --->   "%inabs = bitcast i32 %xor_ln" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:67]   --->   Operation 18 'bitcast' 'inabs' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 19 [1/1] (0.44ns) (out node of the LUT)   --->   "%inabs_1 = select i1 %din_sign, i32 %inabs, i32 %in_read" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:66]   --->   Operation 19 'select' 'inabs_1' <Predicate = true> <Delay = 0.44> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.44> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
 ST_1 : Operation 20 [1/1] (0.75ns)   --->   "%switch_ln74 = switch i8 %din_exp, void %if.else7, i8 255, void %if.then2, i8 0, void %if.end28" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_asin_acos.h:74]   --->   Operation 20 'switch' 'switch_ln74' <Predicate = true> <Delay = 0.75>
@@ -413,7 +413,7 @@ data                   (bitcast       ) [ 000000000]
 din_sign               (bitselect     ) [ 001111111]
 din_exp                (partselect    ) [ 011111111]
 din_sig                (trunc         ) [ 000000000]
-xor_ln67_2             (xor           ) [ 000000000]
+xor_ln67               (xor           ) [ 000000000]
 trunc_ln67             (trunc         ) [ 000000000]
 xor_ln                 (bitconcatenate) [ 000000000]
 inabs                  (bitcast       ) [ 000000000]
@@ -1268,7 +1268,7 @@ br_ln84                (br            ) [ 010011001]
 </bind>
 </comp>
 
-<comp id="206" class="1004" name="xor_ln67_2_fu_206">
+<comp id="206" class="1004" name="xor_ln67_fu_206">
 <pin_list>
 <pin id="207" dir="0" index="0" bw="1" slack="0"/>
 <pin id="208" dir="0" index="1" bw="1" slack="0"/>
@@ -1276,7 +1276,7 @@ br_ln84                (br            ) [ 010011001]
 </pin_list>
 <bind>
 <opcode="xor(25) " fcode="xor"/>
-<opset="xor_ln67_2/1 "/>
+<opset="xor_ln67/1 "/>
 </bind>
 </comp>
 
@@ -3237,7 +3237,7 @@ br_ln84                (br            ) [ 010011001]
 		din_sign : 1
 		din_exp : 1
 		din_sig : 1
-		xor_ln67_2 : 2
+		xor_ln67 : 2
 		trunc_ln67 : 1
 		xor_ln : 2
 		inabs : 3
@@ -3419,7 +3419,7 @@ br_ln84                (br            ) [ 010011001]
 |----------|------------------------------------------|---------|---------|---------|
 | sparsemux|                t_ph_fu_483               |    0    |    0    |    20   |
 |----------|------------------------------------------|---------|---------|---------|
-|          |             xor_ln67_2_fu_206            |    0    |    0    |    2    |
+|          |              xor_ln67_fu_206             |    0    |    0    |    2    |
 |          |              xor_ln99_fu_423             |    0    |    0    |    2    |
 |    xor   |             xor_ln99_1_fu_441            |    0    |    0    |    2    |
 |          |             xor_ln99_2_fu_465            |    0    |    0    |    2    |

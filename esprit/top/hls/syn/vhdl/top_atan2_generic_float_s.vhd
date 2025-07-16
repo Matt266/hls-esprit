@@ -243,7 +243,7 @@ begin
         z_out => grp_atan2_generic_float_Pipeline_1_fu_120_z_out,
         z_out_ap_vld => grp_atan2_generic_float_Pipeline_1_fu_120_z_out_ap_vld);
 
-    fdiv_32ns_32ns_32_9_no_dsp_1_U1135 : component top_fdiv_32ns_32ns_32_9_no_dsp_1
+    fdiv_32ns_32ns_32_9_no_dsp_1_U1136 : component top_fdiv_32ns_32ns_32_9_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 9,

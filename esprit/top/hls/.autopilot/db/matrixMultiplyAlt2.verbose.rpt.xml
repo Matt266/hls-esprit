@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'matrixMultiplyAlt2'" level="0">
-<item name = "Date">Sat Jul 12 09:43:24 2025
+<item name = "Date">Wed Jul 16 14:06:48 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -62,14 +62,14 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="fadd_32ns_32ns_32_4_full_dsp_1_U838">fadd_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
 <column name="fadd_32ns_32ns_32_4_full_dsp_1_U839">fadd_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
 <column name="fadd_32ns_32ns_32_4_full_dsp_1_U840">fadd_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
-<column name="fmul_32ns_32ns_32_3_max_dsp_1_U841">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fadd_32ns_32ns_32_4_full_dsp_1_U841">fadd_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
 <column name="fmul_32ns_32ns_32_3_max_dsp_1_U842">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
 <column name="fmul_32ns_32ns_32_3_max_dsp_1_U843">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
 <column name="fmul_32ns_32ns_32_3_max_dsp_1_U844">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
-<column name="fsub_32ns_32ns_32_4_full_dsp_1_U837">fsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
+<column name="fmul_32ns_32ns_32_3_max_dsp_1_U845">fmul_32ns_32ns_32_3_max_dsp_1, 0, 3, 128, 135, 0</column>
+<column name="fsub_32ns_32ns_32_4_full_dsp_1_U838">fsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -95,8 +95,8 @@
 <column name="add_ln368_fu_428_p2">+, 0, 0, 9, 2, 1</column>
 <column name="add_ln383_fu_422_p2">+, 0, 0, 12, 4, 4</column>
 <column name="add_ln44_fu_410_p2">+, 0, 0, 7, 4, 4</column>
-<column name="empty_185_fu_394_p2">+, 0, 0, 12, 4, 4</column>
-<column name="empty_184_fu_388_p2">-, 0, 0, 12, 4, 4</column>
+<column name="empty_186_fu_394_p2">+, 0, 0, 12, 4, 4</column>
+<column name="empty_185_fu_388_p2">-, 0, 0, 12, 4, 4</column>
 <column name="sub_ln44_fu_370_p2">-, 0, 0, 7, 4, 4</column>
 <column name="and_ln364_fu_316_p2">and, 0, 0, 2, 1, 1</column>
 <column name="icmp_ln364_fu_263_p2">icmp, 0, 0, 12, 5, 4</column>

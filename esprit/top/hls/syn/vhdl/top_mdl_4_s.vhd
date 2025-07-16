@@ -331,7 +331,7 @@ begin
         ap_return_2 => grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_104_ap_return_2,
         ap_return_3 => grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_104_ap_return_3);
 
-    fcmp_32ns_32ns_1_2_no_dsp_1_U649 : component top_fcmp_32ns_32ns_1_2_no_dsp_1
+    fcmp_32ns_32ns_1_2_no_dsp_1_U650 : component top_fcmp_32ns_32ns_1_2_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
@@ -347,7 +347,7 @@ begin
         opcode => grp_fu_127_opcode,
         dout => grp_fu_127_p2);
 
-    sparsemux_7_2_32_1_1_x_U650 : component top_sparsemux_7_2_32_1_1_x
+    sparsemux_7_2_32_1_1_x_U651 : component top_sparsemux_7_2_32_1_1_x
     generic map (
         ID => 1,
         NUM_STAGE => 1,

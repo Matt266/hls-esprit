@@ -223,6 +223,7 @@ top_regslice_both
 top_regslice_both
 top_fifo_w32_d5_S
 top_fifo_w8_d2_S
+top_fifo_w32_d2_S_x
 top_fifo_w32_d3_S_x
 top_fifo_w32_d3_S_x
 top_fifo_w32_d3_S_x
@@ -235,7 +236,7 @@ top_fifo_w2_d2_S_x
 top_control_s_axi
 entry_proc20
 Block_entry_split_proc
-receive_input_Pipeline_VITIS_LOOP_76_1
+receive_input_Pipeline_VITIS_LOOP_84_2
 receive_input
 entry_proc
 welford_covariance_4_Pipeline_read_data_vector
@@ -333,6 +334,6 @@ retrieve_doas_3_s
 output_number_sources
 esprit_4_s
 package_output_4_Pipeline_VITIS_LOOP_25_1
-package_output_4_Pipeline_VITIS_LOOP_47_2
+package_output_4_Pipeline_VITIS_LOOP_52_2
 package_output_4_s
 top

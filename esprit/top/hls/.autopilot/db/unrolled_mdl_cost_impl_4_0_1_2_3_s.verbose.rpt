@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'unrolled_mdl_cost_impl_4_0_1_2_3_s'
 ================================================================
-* Date:           Sat Jul 12 09:43:03 2025
+* Date:           Wed Jul 16 14:06:28 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -81,38 +81,38 @@
     +-----------------------------------------------------------------------+------------------------------------------------------------+---------+----+------+------+-----+
     |                                Instance                               |                           Module                           | BRAM_18K| DSP|  FF  |  LUT | URAM|
     +-----------------------------------------------------------------------+------------------------------------------------------------+---------+----+------+------+-----+
-    |dadd_64ns_64ns_64_5_full_dsp_1_U631                                    |dadd_64ns_64ns_64_5_full_dsp_1                              |        0|   3|   445|   782|    0|
     |dadd_64ns_64ns_64_5_full_dsp_1_U632                                    |dadd_64ns_64ns_64_5_full_dsp_1                              |        0|   3|   445|   782|    0|
     |dadd_64ns_64ns_64_5_full_dsp_1_U633                                    |dadd_64ns_64ns_64_5_full_dsp_1                              |        0|   3|   445|   782|    0|
     |dadd_64ns_64ns_64_5_full_dsp_1_U634                                    |dadd_64ns_64ns_64_5_full_dsp_1                              |        0|   3|   445|   782|    0|
-    |dmul_64ns_64ns_64_5_max_dsp_1_U635                                     |dmul_64ns_64ns_64_5_max_dsp_1                               |        0|  11|   299|   203|    0|
+    |dadd_64ns_64ns_64_5_full_dsp_1_U635                                    |dadd_64ns_64ns_64_5_full_dsp_1                              |        0|   3|   445|   782|    0|
     |dmul_64ns_64ns_64_5_max_dsp_1_U636                                     |dmul_64ns_64ns_64_5_max_dsp_1                               |        0|  11|   299|   203|    0|
     |dmul_64ns_64ns_64_5_max_dsp_1_U637                                     |dmul_64ns_64ns_64_5_max_dsp_1                               |        0|  11|   299|   203|    0|
     |dmul_64ns_64ns_64_5_max_dsp_1_U638                                     |dmul_64ns_64ns_64_5_max_dsp_1                               |        0|  11|   299|   203|    0|
-    |fadd_32ns_32ns_32_4_full_dsp_1_U610                                    |fadd_32ns_32ns_32_4_full_dsp_1                              |        0|   2|   227|   214|    0|
-    |fdiv_32ns_32ns_32_9_no_dsp_1_U614                                      |fdiv_32ns_32ns_32_9_no_dsp_1                                |        0|   0|     0|     0|    0|
+    |dmul_64ns_64ns_64_5_max_dsp_1_U639                                     |dmul_64ns_64ns_64_5_max_dsp_1                               |        0|  11|   299|   203|    0|
+    |fadd_32ns_32ns_32_4_full_dsp_1_U611                                    |fadd_32ns_32ns_32_4_full_dsp_1                              |        0|   2|   227|   214|    0|
     |fdiv_32ns_32ns_32_9_no_dsp_1_U615                                      |fdiv_32ns_32ns_32_9_no_dsp_1                                |        0|   0|     0|     0|    0|
     |fdiv_32ns_32ns_32_9_no_dsp_1_U616                                      |fdiv_32ns_32ns_32_9_no_dsp_1                                |        0|   0|     0|     0|    0|
-    |flog_32ns_32ns_32_9_full_dsp_1_U628                                    |flog_32ns_32ns_32_9_full_dsp_1                              |        0|  13|   446|   599|    0|
+    |fdiv_32ns_32ns_32_9_no_dsp_1_U617                                      |fdiv_32ns_32ns_32_9_no_dsp_1                                |        0|   0|     0|     0|    0|
     |flog_32ns_32ns_32_9_full_dsp_1_U629                                    |flog_32ns_32ns_32_9_full_dsp_1                              |        0|  13|   446|   599|    0|
     |flog_32ns_32ns_32_9_full_dsp_1_U630                                    |flog_32ns_32ns_32_9_full_dsp_1                              |        0|  13|   446|   599|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U611                                     |fmul_32ns_32ns_32_3_max_dsp_1                               |        0|   3|   128|   135|    0|
+    |flog_32ns_32ns_32_9_full_dsp_1_U631                                    |flog_32ns_32ns_32_9_full_dsp_1                              |        0|  13|   446|   599|    0|
     |fmul_32ns_32ns_32_3_max_dsp_1_U612                                     |fmul_32ns_32ns_32_3_max_dsp_1                               |        0|   3|   128|   135|    0|
     |fmul_32ns_32ns_32_3_max_dsp_1_U613                                     |fmul_32ns_32ns_32_3_max_dsp_1                               |        0|   3|   128|   135|    0|
-    |fpext_32ns_64_2_no_dsp_1_U624                                          |fpext_32ns_64_2_no_dsp_1                                    |        0|   0|     0|     0|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U614                                     |fmul_32ns_32ns_32_3_max_dsp_1                               |        0|   3|   128|   135|    0|
     |fpext_32ns_64_2_no_dsp_1_U625                                          |fpext_32ns_64_2_no_dsp_1                                    |        0|   0|     0|     0|    0|
     |fpext_32ns_64_2_no_dsp_1_U626                                          |fpext_32ns_64_2_no_dsp_1                                    |        0|   0|     0|     0|    0|
     |fpext_32ns_64_2_no_dsp_1_U627                                          |fpext_32ns_64_2_no_dsp_1                                    |        0|   0|     0|     0|    0|
-    |fptrunc_64ns_32_2_no_dsp_1_U620                                        |fptrunc_64ns_32_2_no_dsp_1                                  |        0|   0|     0|     0|    0|
+    |fpext_32ns_64_2_no_dsp_1_U628                                          |fpext_32ns_64_2_no_dsp_1                                    |        0|   0|     0|     0|    0|
     |fptrunc_64ns_32_2_no_dsp_1_U621                                        |fptrunc_64ns_32_2_no_dsp_1                                  |        0|   0|     0|     0|    0|
     |fptrunc_64ns_32_2_no_dsp_1_U622                                        |fptrunc_64ns_32_2_no_dsp_1                                  |        0|   0|     0|     0|    0|
     |fptrunc_64ns_32_2_no_dsp_1_U623                                        |fptrunc_64ns_32_2_no_dsp_1                                  |        0|   0|     0|     0|    0|
+    |fptrunc_64ns_32_2_no_dsp_1_U624                                        |fptrunc_64ns_32_2_no_dsp_1                                  |        0|   0|     0|     0|    0|
     |grp_pow_generic_float_s_fu_192                                         |pow_generic_float_s                                         |        7|  17|  1881|  4147|    0|
     |grp_pow_generic_float_s_fu_215                                         |pow_generic_float_s                                         |        7|  17|  1881|  4147|    0|
     |grp_pow_generic_float_s_fu_236                                         |pow_generic_float_s                                         |        7|  17|  1881|  4147|    0|
-    |sitofp_32ns_32_4_no_dsp_1_U617                                         |sitofp_32ns_32_4_no_dsp_1                                   |        0|   0|     0|     0|    0|
     |sitofp_32ns_32_4_no_dsp_1_U618                                         |sitofp_32ns_32_4_no_dsp_1                                   |        0|   0|     0|     0|    0|
     |sitofp_32ns_32_4_no_dsp_1_U619                                         |sitofp_32ns_32_4_no_dsp_1                                   |        0|   0|     0|     0|    0|
+    |sitofp_32ns_32_4_no_dsp_1_U620                                         |sitofp_32ns_32_4_no_dsp_1                                   |        0|   0|     0|     0|    0|
     |grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_1_fu_126   |unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_1   |        0|   2|   300|   323|    0|
     |grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_16_fu_152  |unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_16  |        0|   0|    41|   109|    0|
     |grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_18_fu_174  |unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_18  |        0|   2|   299|   341|    0|

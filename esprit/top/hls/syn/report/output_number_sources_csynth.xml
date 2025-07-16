@@ -34,7 +34,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>./esprit.hpp:23~./esprit.hpp:60</SourceLocation>
+<SourceLocation>./esprit.hpp:23~./esprit.hpp:59</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 

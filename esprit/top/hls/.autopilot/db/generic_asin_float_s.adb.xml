@@ -177,10 +177,10 @@ entry:5 %din_sig = trunc i32 %data
 
 <Node id="9" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-entry:6 %xor_ln67_2 = xor i1 %din_sign, i1 1
+entry:6 %xor_ln67 = xor i1 %din_sign, i1 1
 
 ]]></Node>
-<StgValue><ssdm name="xor_ln67_2"/></StgValue>
+<StgValue><ssdm name="xor_ln67"/></StgValue>
 </operation>
 
 <operation id="16" st_id="1" stage="1" lat="1">
@@ -207,7 +207,7 @@ entry:7 %trunc_ln67 = trunc i32 %data
 
 <Node id="11" bw="32" op_0_bw="32" op_1_bw="1" op_2_bw="31">
 <![CDATA[
-entry:8 %xor_ln = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i1.i31, i1 %xor_ln67_2, i31 %trunc_ln67
+entry:8 %xor_ln = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i1.i31, i1 %xor_ln67, i31 %trunc_ln67
 
 ]]></Node>
 <StgValue><ssdm name="xor_ln"/></StgValue>
@@ -2110,15 +2110,15 @@ if.then12:2 %br_ln84 = br void %if.end28
 </dataflow>
 <dataflow id="167" from="data" to="din_sig" fromId="11" toId="14">
 </dataflow>
-<dataflow id="168" from="din_sign" to="xor_ln67_2" fromId="12" toId="15">
+<dataflow id="168" from="din_sign" to="xor_ln67" fromId="12" toId="15">
 </dataflow>
-<dataflow id="170" from="StgValue_169" to="xor_ln67_2" fromId="169" toId="15">
+<dataflow id="170" from="StgValue_169" to="xor_ln67" fromId="169" toId="15">
 </dataflow>
 <dataflow id="171" from="data" to="trunc_ln67" fromId="11" toId="16">
 </dataflow>
 <dataflow id="173" from="_ssdm_op_BitConcatenate.i32.i1.i31" to="xor_ln" fromId="172" toId="17">
 </dataflow>
-<dataflow id="174" from="xor_ln67_2" to="xor_ln" fromId="15" toId="17">
+<dataflow id="174" from="xor_ln67" to="xor_ln" fromId="15" toId="17">
 </dataflow>
 <dataflow id="175" from="trunc_ln67" to="xor_ln" fromId="16" toId="17">
 </dataflow>

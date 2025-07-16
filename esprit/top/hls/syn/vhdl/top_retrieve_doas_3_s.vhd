@@ -180,7 +180,7 @@ attribute shreg_extract : string;
     signal grp_generic_asin_float_s_fu_222_ap_done : STD_LOGIC;
     signal ap_block_state27_on_subcall_done : BOOLEAN;
     signal grp_generic_asin_float_s_fu_222_ap_return : STD_LOGIC_VECTOR (31 downto 0);
-    signal tmp_i_107_reg_367 : STD_LOGIC_VECTOR (31 downto 0);
+    signal tmp_i_108_reg_367 : STD_LOGIC_VECTOR (31 downto 0);
     signal tmp_58_i_reg_372 : STD_LOGIC_VECTOR (31 downto 0);
     signal ap_CS_fsm_state28 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state28 : signal is "none";
@@ -612,7 +612,7 @@ begin
         DoAs_ce0 => grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_DoAs_ce0,
         DoAs_q0 => DoAs_q0);
 
-    fmul_32ns_32ns_32_3_max_dsp_1_U1150 : component top_fmul_32ns_32ns_32_3_max_dsp_1
+    fmul_32ns_32ns_32_3_max_dsp_1_U1151 : component top_fmul_32ns_32ns_32_3_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 3,
@@ -627,7 +627,7 @@ begin
         ce => grp_fu_236_ce,
         dout => grp_fu_236_p2);
 
-    fmul_32ns_32ns_32_3_max_dsp_1_U1151 : component top_fmul_32ns_32ns_32_3_max_dsp_1
+    fmul_32ns_32ns_32_3_max_dsp_1_U1152 : component top_fmul_32ns_32ns_32_3_max_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 3,
@@ -637,12 +637,12 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst,
-        din0 => tmp_i_107_reg_367,
+        din0 => tmp_i_108_reg_367,
         din1 => ap_const_lv32_42652EE0,
         ce => grp_fu_242_ce,
         dout => grp_fu_242_p2);
 
-    fdiv_32ns_32ns_32_9_no_dsp_1_U1152 : component top_fdiv_32ns_32ns_32_9_no_dsp_1
+    fdiv_32ns_32ns_32_9_no_dsp_1_U1153 : component top_fdiv_32ns_32ns_32_9_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 9,
@@ -657,7 +657,7 @@ begin
         ce => grp_fu_247_ce,
         dout => grp_fu_247_p2);
 
-    fdiv_32ns_32ns_32_9_no_dsp_1_U1153 : component top_fdiv_32ns_32ns_32_9_no_dsp_1
+    fdiv_32ns_32ns_32_9_no_dsp_1_U1154 : component top_fdiv_32ns_32ns_32_9_no_dsp_1
     generic map (
         ID => 1,
         NUM_STAGE => 9,
@@ -893,7 +893,7 @@ begin
     begin
         if (ap_clk'event and ap_clk = '1') then
             if (((ap_const_logic_1 = ap_CS_fsm_state27) and (ap_const_boolean_0 = ap_block_state27_on_subcall_done))) then
-                tmp_i_107_reg_367 <= grp_generic_asin_float_s_fu_222_ap_return;
+                tmp_i_108_reg_367 <= grp_generic_asin_float_s_fu_222_ap_return;
                 tmp_i_reg_362 <= grp_generic_asin_float_s_fu_215_ap_return;
             end if;
         end if;

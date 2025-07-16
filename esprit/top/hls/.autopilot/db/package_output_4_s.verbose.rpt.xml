@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'package_output_4_s'" level="0">
-<item name = "Date">Sat Jul 12 09:44:03 2025
+<item name = "Date">Wed Jul 16 14:07:26 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -32,7 +32,7 @@
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
 <column name="grp_package_output_4_Pipeline_VITIS_LOOP_25_1_fu_122">package_output_4_Pipeline_VITIS_LOOP_25_1, 5, 5, 50.000 ns, 50.000 ns, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_package_output_4_Pipeline_VITIS_LOOP_47_2_fu_130">package_output_4_Pipeline_VITIS_LOOP_47_2, 6, 6, 60.000 ns, 60.000 ns, 5, 5, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_package_output_4_Pipeline_VITIS_LOOP_52_2_fu_130">package_output_4_Pipeline_VITIS_LOOP_52_2, 6, 6, 60.000 ns, 60.000 ns, 5, 5, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
@@ -64,7 +64,7 @@
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
 <column name="grp_package_output_4_Pipeline_VITIS_LOOP_25_1_fu_122">package_output_4_Pipeline_VITIS_LOOP_25_1, 0, 0, 7, 67, 0</column>
-<column name="grp_package_output_4_Pipeline_VITIS_LOOP_47_2_fu_130">package_output_4_Pipeline_VITIS_LOOP_47_2, 0, 0, 6, 73, 0</column>
+<column name="grp_package_output_4_Pipeline_VITIS_LOOP_52_2_fu_130">package_output_4_Pipeline_VITIS_LOOP_52_2, 0, 0, 6, 73, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -83,11 +83,11 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="add_ln38_fu_154_p2">+, 0, 0, 39, 32, 2</column>
-<column name="add_ln39_fu_171_p2">+, 0, 0, 39, 32, 1</column>
-<column name="grp_package_output_4_Pipeline_VITIS_LOOP_47_2_fu_130_outStrm_TREADY">and, 0, 0, 2, 1, 1</column>
-<column name="icmp_ln34_fu_145_p2">icmp, 0, 0, 39, 32, 1</column>
-<column name="icmp_ln38_fu_159_p2">icmp, 0, 0, 39, 32, 32</column>
+<column name="add_ln43_fu_154_p2">+, 0, 0, 39, 32, 2</column>
+<column name="add_ln44_fu_171_p2">+, 0, 0, 39, 32, 1</column>
+<column name="grp_package_output_4_Pipeline_VITIS_LOOP_52_2_fu_130_outStrm_TREADY">and, 0, 0, 2, 1, 1</column>
+<column name="icmp_ln39_fu_145_p2">icmp, 0, 0, 39, 32, 1</column>
+<column name="icmp_ln43_fu_159_p2">icmp, 0, 0, 39, 32, 32</column>
 <column name="ap_block_state1">or, 0, 0, 2, 1, 1</column>
 </table>
 </item>
@@ -117,7 +117,7 @@
 <column name="axis_packet_size_reg_189">32, 0, 32, 0</column>
 <column name="count">32, 0, 32, 0</column>
 <column name="grp_package_output_4_Pipeline_VITIS_LOOP_25_1_fu_122_ap_start_reg">1, 0, 1, 0</column>
-<column name="grp_package_output_4_Pipeline_VITIS_LOOP_47_2_fu_130_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_package_output_4_Pipeline_VITIS_LOOP_52_2_fu_130_ap_start_reg">1, 0, 1, 0</column>
 </table>
 </item>
 </section>

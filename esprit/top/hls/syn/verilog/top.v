@@ -6,7 +6,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=10.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=7.232000,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=37,HLS_SYN_DSP=0,HLS_SYN_FF=127555,HLS_SYN_LUT=122538,HLS_VERSION=2024_1}" *)
+(* CORE_GENERATION_INFO="top_top,hls_ip_2024_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu48dr-ffvg1517-2-e,HLS_INPUT_CLOCK=10.000000,HLS_INPUT_ARCH=dataflow,HLS_SYN_CLOCK=7.232000,HLS_SYN_LAT=-1,HLS_SYN_TPT=-1,HLS_SYN_MEM=37,HLS_SYN_DSP=0,HLS_SYN_FF=127750,HLS_SYN_LUT=122717,HLS_VERSION=2024_1}" *)
 
 module top (
         s_axi_control_AWVALID,
@@ -142,13 +142,14 @@ wire    Block_entry_split_proc_U0_ap_done;
 wire    Block_entry_split_proc_U0_ap_continue;
 wire    Block_entry_split_proc_U0_ap_idle;
 wire    Block_entry_split_proc_U0_ap_ready;
-wire   [7:0] Block_entry_split_proc_U0_ap_return_0;
-wire   [31:0] Block_entry_split_proc_U0_ap_return_1;
+wire   [31:0] Block_entry_split_proc_U0_ap_return_0;
+wire   [7:0] Block_entry_split_proc_U0_ap_return_1;
 wire   [31:0] Block_entry_split_proc_U0_ap_return_2;
 wire   [31:0] Block_entry_split_proc_U0_ap_return_3;
 wire   [31:0] Block_entry_split_proc_U0_ap_return_4;
 wire   [31:0] Block_entry_split_proc_U0_ap_return_5;
 wire   [31:0] Block_entry_split_proc_U0_ap_return_6;
+wire   [31:0] Block_entry_split_proc_U0_ap_return_7;
 wire    ap_channel_done_internal_args_val_iters_channel;
 wire    internal_args_val_iters_channel_full_n;
 reg    ap_sync_reg_channel_write_internal_args_val_iters_channel;
@@ -173,6 +174,10 @@ wire    ap_channel_done_internal_args_Delta_channel;
 wire    internal_args_Delta_channel_full_n;
 reg    ap_sync_reg_channel_write_internal_args_Delta_channel;
 wire    ap_sync_channel_write_internal_args_Delta_channel;
+wire    ap_channel_done_internal_args_num_snapshots_1_loc_channel;
+wire    internal_args_num_snapshots_1_loc_channel_full_n;
+reg    ap_sync_reg_channel_write_internal_args_num_snapshots_1_loc_channel;
+wire    ap_sync_channel_write_internal_args_num_snapshots_1_loc_channel;
 wire    ap_channel_done_args_invert_channel_load_loc_channel;
 wire    args_invert_channel_load_loc_channel_full_n;
 reg    ap_sync_reg_channel_write_args_invert_channel_load_loc_channel;
@@ -222,6 +227,10 @@ wire   [7:0] args_invert_channel_load_loc_channel_dout;
 wire   [2:0] args_invert_channel_load_loc_channel_num_data_valid;
 wire   [2:0] args_invert_channel_load_loc_channel_fifo_cap;
 wire    args_invert_channel_load_loc_channel_empty_n;
+wire   [31:0] internal_args_num_snapshots_1_loc_channel_dout;
+wire   [2:0] internal_args_num_snapshots_1_loc_channel_num_data_valid;
+wire   [2:0] internal_args_num_snapshots_1_loc_channel_fifo_cap;
+wire    internal_args_num_snapshots_1_loc_channel_empty_n;
 wire   [31:0] internal_args_Delta_channel_dout;
 wire   [2:0] internal_args_Delta_channel_num_data_valid;
 wire   [2:0] internal_args_Delta_channel_fifo_cap;
@@ -275,6 +284,7 @@ initial begin
 #0 ap_sync_reg_channel_write_internal_args_c_channel = 1'b0;
 #0 ap_sync_reg_channel_write_internal_args_frequency_channel = 1'b0;
 #0 ap_sync_reg_channel_write_internal_args_Delta_channel = 1'b0;
+#0 ap_sync_reg_channel_write_internal_args_num_snapshots_1_loc_channel = 1'b0;
 #0 ap_sync_reg_channel_write_args_invert_channel_load_loc_channel = 1'b0;
 #0 ap_sync_reg_entry_proc20_U0_ap_ready = 1'b0;
 #0 ap_sync_reg_Block_entry_split_proc_U0_ap_ready = 1'b0;
@@ -357,7 +367,8 @@ top_Block_entry_split_proc Block_entry_split_proc_U0(
     .ap_return_3(Block_entry_split_proc_U0_ap_return_3),
     .ap_return_4(Block_entry_split_proc_U0_ap_return_4),
     .ap_return_5(Block_entry_split_proc_U0_ap_return_5),
-    .ap_return_6(Block_entry_split_proc_U0_ap_return_6)
+    .ap_return_6(Block_entry_split_proc_U0_ap_return_6),
+    .ap_return_7(Block_entry_split_proc_U0_ap_return_7)
 );
 
 top_receive_input receive_input_U0(
@@ -369,6 +380,7 @@ top_receive_input receive_input_U0(
     .ap_idle(receive_input_U0_ap_idle),
     .ap_ready(receive_input_U0_ap_ready),
     .p_read(args_invert_channel_load_loc_channel_dout),
+    .p_read1(internal_args_num_snapshots_1_loc_channel_dout),
     .in1_real_TDATA(in1_real_TDATA),
     .in1_real_TVALID(in1_real_TVALID),
     .in1_real_TREADY(receive_input_U0_in1_real_TREADY),
@@ -475,7 +487,7 @@ top_fifo_w8_d2_S args_invert_channel_load_loc_channel_U(
     .reset(ap_rst_int),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(Block_entry_split_proc_U0_ap_return_0),
+    .if_din(Block_entry_split_proc_U0_ap_return_1),
     .if_full_n(args_invert_channel_load_loc_channel_full_n),
     .if_write(ap_channel_done_args_invert_channel_load_loc_channel),
     .if_dout(args_invert_channel_load_loc_channel_dout),
@@ -485,12 +497,27 @@ top_fifo_w8_d2_S args_invert_channel_load_loc_channel_U(
     .if_read(receive_input_U0_ap_ready)
 );
 
+top_fifo_w32_d2_S_x internal_args_num_snapshots_1_loc_channel_U(
+    .clk(ap_clk),
+    .reset(ap_rst_int),
+    .if_read_ce(1'b1),
+    .if_write_ce(1'b1),
+    .if_din(Block_entry_split_proc_U0_ap_return_0),
+    .if_full_n(internal_args_num_snapshots_1_loc_channel_full_n),
+    .if_write(ap_channel_done_internal_args_num_snapshots_1_loc_channel),
+    .if_dout(internal_args_num_snapshots_1_loc_channel_dout),
+    .if_num_data_valid(internal_args_num_snapshots_1_loc_channel_num_data_valid),
+    .if_fifo_cap(internal_args_num_snapshots_1_loc_channel_fifo_cap),
+    .if_empty_n(internal_args_num_snapshots_1_loc_channel_empty_n),
+    .if_read(receive_input_U0_ap_ready)
+);
+
 top_fifo_w32_d3_S_x internal_args_Delta_channel_U(
     .clk(ap_clk),
     .reset(ap_rst_int),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(Block_entry_split_proc_U0_ap_return_1),
+    .if_din(Block_entry_split_proc_U0_ap_return_2),
     .if_full_n(internal_args_Delta_channel_full_n),
     .if_write(ap_channel_done_internal_args_Delta_channel),
     .if_dout(internal_args_Delta_channel_dout),
@@ -505,7 +532,7 @@ top_fifo_w32_d3_S_x internal_args_frequency_channel_U(
     .reset(ap_rst_int),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(Block_entry_split_proc_U0_ap_return_2),
+    .if_din(Block_entry_split_proc_U0_ap_return_3),
     .if_full_n(internal_args_frequency_channel_full_n),
     .if_write(ap_channel_done_internal_args_frequency_channel),
     .if_dout(internal_args_frequency_channel_dout),
@@ -520,7 +547,7 @@ top_fifo_w32_d3_S_x internal_args_c_channel_U(
     .reset(ap_rst_int),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(Block_entry_split_proc_U0_ap_return_3),
+    .if_din(Block_entry_split_proc_U0_ap_return_4),
     .if_full_n(internal_args_c_channel_full_n),
     .if_write(ap_channel_done_internal_args_c_channel),
     .if_dout(internal_args_c_channel_dout),
@@ -535,7 +562,7 @@ top_fifo_w32_d3_S_x internal_args_num_snapshots_channel_U(
     .reset(ap_rst_int),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(Block_entry_split_proc_U0_ap_return_4),
+    .if_din(Block_entry_split_proc_U0_ap_return_5),
     .if_full_n(internal_args_num_snapshots_channel_full_n),
     .if_write(ap_channel_done_internal_args_num_snapshots_channel),
     .if_dout(internal_args_num_snapshots_channel_dout),
@@ -550,7 +577,7 @@ top_fifo_w32_d3_S_x internal_args_vec_iters_channel_U(
     .reset(ap_rst_int),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(Block_entry_split_proc_U0_ap_return_5),
+    .if_din(Block_entry_split_proc_U0_ap_return_6),
     .if_full_n(internal_args_vec_iters_channel_full_n),
     .if_write(ap_channel_done_internal_args_vec_iters_channel),
     .if_dout(internal_args_vec_iters_channel_dout),
@@ -565,7 +592,7 @@ top_fifo_w32_d3_S_x internal_args_val_iters_channel_U(
     .reset(ap_rst_int),
     .if_read_ce(1'b1),
     .if_write_ce(1'b1),
-    .if_din(Block_entry_split_proc_U0_ap_return_6),
+    .if_din(Block_entry_split_proc_U0_ap_return_7),
     .if_full_n(internal_args_val_iters_channel_full_n),
     .if_write(ap_channel_done_internal_args_val_iters_channel),
     .if_dout(internal_args_val_iters_channel_dout),
@@ -682,6 +709,18 @@ end
 
 always @ (posedge ap_clk) begin
     if (ap_rst_n_inv == 1'b1) begin
+        ap_sync_reg_channel_write_internal_args_num_snapshots_1_loc_channel <= 1'b0;
+    end else begin
+        if (((Block_entry_split_proc_U0_ap_done & Block_entry_split_proc_U0_ap_continue) == 1'b1)) begin
+            ap_sync_reg_channel_write_internal_args_num_snapshots_1_loc_channel <= 1'b0;
+        end else begin
+            ap_sync_reg_channel_write_internal_args_num_snapshots_1_loc_channel <= ap_sync_channel_write_internal_args_num_snapshots_1_loc_channel;
+        end
+    end
+end
+
+always @ (posedge ap_clk) begin
+    if (ap_rst_n_inv == 1'b1) begin
         ap_sync_reg_channel_write_internal_args_num_snapshots_channel <= 1'b0;
     end else begin
         if (((Block_entry_split_proc_U0_ap_done & Block_entry_split_proc_U0_ap_continue) == 1'b1)) begin
@@ -728,7 +767,7 @@ always @ (posedge ap_clk) begin
     end
 end
 
-assign Block_entry_split_proc_U0_ap_continue = (ap_sync_channel_write_internal_args_vec_iters_channel & ap_sync_channel_write_internal_args_val_iters_channel & ap_sync_channel_write_internal_args_num_snapshots_channel & ap_sync_channel_write_internal_args_frequency_channel & ap_sync_channel_write_internal_args_c_channel & ap_sync_channel_write_internal_args_Delta_channel & ap_sync_channel_write_args_invert_channel_load_loc_channel);
+assign Block_entry_split_proc_U0_ap_continue = (ap_sync_channel_write_internal_args_vec_iters_channel & ap_sync_channel_write_internal_args_val_iters_channel & ap_sync_channel_write_internal_args_num_snapshots_channel & ap_sync_channel_write_internal_args_num_snapshots_1_loc_channel & ap_sync_channel_write_internal_args_frequency_channel & ap_sync_channel_write_internal_args_c_channel & ap_sync_channel_write_internal_args_Delta_channel & ap_sync_channel_write_args_invert_channel_load_loc_channel);
 
 assign Block_entry_split_proc_U0_ap_start = ((ap_sync_reg_Block_entry_split_proc_U0_ap_ready ^ 1'b1) & ap_start);
 
@@ -740,6 +779,8 @@ assign ap_channel_done_internal_args_c_channel = ((ap_sync_reg_channel_write_int
 
 assign ap_channel_done_internal_args_frequency_channel = ((ap_sync_reg_channel_write_internal_args_frequency_channel ^ 1'b1) & Block_entry_split_proc_U0_ap_done);
 
+assign ap_channel_done_internal_args_num_snapshots_1_loc_channel = ((ap_sync_reg_channel_write_internal_args_num_snapshots_1_loc_channel ^ 1'b1) & Block_entry_split_proc_U0_ap_done);
+
 assign ap_channel_done_internal_args_num_snapshots_channel = ((ap_sync_reg_channel_write_internal_args_num_snapshots_channel ^ 1'b1) & Block_entry_split_proc_U0_ap_done);
 
 assign ap_channel_done_internal_args_val_iters_channel = ((ap_sync_reg_channel_write_internal_args_val_iters_channel ^ 1'b1) & Block_entry_split_proc_U0_ap_done);
@@ -748,7 +789,7 @@ assign ap_channel_done_internal_args_vec_iters_channel = ((ap_sync_reg_channel_w
 
 assign ap_done = package_output_4_U0_ap_done;
 
-assign ap_idle = (receive_input_U0_ap_idle & package_output_4_U0_ap_idle & (numberSources_empty_n ^ 1'b1) & (internal_args_val_iters_channel_empty_n ^ 1'b1) & (internal_args_vec_iters_channel_empty_n ^ 1'b1) & (internal_args_num_snapshots_channel_empty_n ^ 1'b1) & (internal_args_c_channel_empty_n ^ 1'b1) & (internal_args_frequency_channel_empty_n ^ 1'b1) & (internal_args_Delta_channel_empty_n ^ 1'b1) & (args_invert_channel_load_loc_channel_empty_n ^ 1'b1) & esprit_4_U0_ap_idle & entry_proc20_U0_ap_idle & Block_entry_split_proc_U0_ap_idle);
+assign ap_idle = (receive_input_U0_ap_idle & package_output_4_U0_ap_idle & (numberSources_empty_n ^ 1'b1) & (internal_args_val_iters_channel_empty_n ^ 1'b1) & (internal_args_vec_iters_channel_empty_n ^ 1'b1) & (internal_args_num_snapshots_channel_empty_n ^ 1'b1) & (internal_args_c_channel_empty_n ^ 1'b1) & (internal_args_frequency_channel_empty_n ^ 1'b1) & (internal_args_Delta_channel_empty_n ^ 1'b1) & (internal_args_num_snapshots_1_loc_channel_empty_n ^ 1'b1) & (args_invert_channel_load_loc_channel_empty_n ^ 1'b1) & esprit_4_U0_ap_idle & entry_proc20_U0_ap_idle & Block_entry_split_proc_U0_ap_idle);
 
 assign ap_ready = ap_sync_ready;
 
@@ -767,6 +808,8 @@ assign ap_sync_channel_write_internal_args_Delta_channel = ((internal_args_Delta
 assign ap_sync_channel_write_internal_args_c_channel = ((internal_args_c_channel_full_n & ap_channel_done_internal_args_c_channel) | ap_sync_reg_channel_write_internal_args_c_channel);
 
 assign ap_sync_channel_write_internal_args_frequency_channel = ((internal_args_frequency_channel_full_n & ap_channel_done_internal_args_frequency_channel) | ap_sync_reg_channel_write_internal_args_frequency_channel);
+
+assign ap_sync_channel_write_internal_args_num_snapshots_1_loc_channel = ((internal_args_num_snapshots_1_loc_channel_full_n & ap_channel_done_internal_args_num_snapshots_1_loc_channel) | ap_sync_reg_channel_write_internal_args_num_snapshots_1_loc_channel);
 
 assign ap_sync_channel_write_internal_args_num_snapshots_channel = ((internal_args_num_snapshots_channel_full_n & ap_channel_done_internal_args_num_snapshots_channel) | ap_sync_reg_channel_write_internal_args_num_snapshots_channel);
 
@@ -814,6 +857,6 @@ assign package_output_4_U0_ap_start = numberSources_empty_n;
 
 assign receive_input_U0_ap_continue = 1'b1;
 
-assign receive_input_U0_ap_start = args_invert_channel_load_loc_channel_empty_n;
+assign receive_input_U0_ap_start = (internal_args_num_snapshots_1_loc_channel_empty_n & args_invert_channel_load_loc_channel_empty_n);
 
 endmodule //top

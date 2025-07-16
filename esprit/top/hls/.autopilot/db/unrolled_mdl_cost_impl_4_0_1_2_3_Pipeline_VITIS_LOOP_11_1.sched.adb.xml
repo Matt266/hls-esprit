@@ -406,7 +406,7 @@ for.inc.i.i.split:6 %sum_1 = fadd i32 %sum_load, i32 %tmp
 
 <Node id="23" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc.i.i.split:2 %specpipeline_ln12 = specpipeline void @_ssdm_op_SpecPipeline, i32 5, i32 0, i32 0, i32 0, void @empty_14
+for.inc.i.i.split:2 %specpipeline_ln12 = specpipeline void @_ssdm_op_SpecPipeline, i32 5, i32 0, i32 0, i32 0, void @empty_13
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln12"/></StgValue>
@@ -436,7 +436,7 @@ for.inc.i.i.split:3 %speclooptripcount_ln10 = speclooptripcount void @_ssdm_op_S
 
 <Node id="25" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.inc.i.i.split:4 %specloopname_ln11 = specloopname void @_ssdm_op_SpecLoopName, void @empty_43
+for.inc.i.i.split:4 %specloopname_ln11 = specloopname void @_ssdm_op_SpecLoopName, void @empty_0
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln11"/></StgValue>

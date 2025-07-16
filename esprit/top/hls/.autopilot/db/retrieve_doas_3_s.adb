@@ -355,7 +355,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -418,7 +418,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -481,7 +481,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -609,7 +609,7 @@
             <Obj>
               <type>0</type>
               <id>21</id>
-              <name>empty_106</name>
+              <name>empty_107</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -679,13 +679,13 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1150</rtlName>
+              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1151</rtlName>
               <control>auto</control>
               <opType>fmul</opType>
               <implIndex>maxdsp</implIndex>
@@ -743,13 +743,13 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName>k</originalName>
-              <rtlName>fdiv_32ns_32ns_32_9_no_dsp_1_U1152</rtlName>
+              <rtlName>fdiv_32ns_32ns_32_9_no_dsp_1_U1153</rtlName>
               <control>auto</control>
               <opType>fdiv</opType>
               <implIndex>fabric</implIndex>
@@ -807,13 +807,13 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1150</rtlName>
+              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1151</rtlName>
               <control>auto</control>
               <opType>fmul</opType>
               <implIndex>maxdsp</implIndex>
@@ -871,7 +871,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -936,7 +936,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -1001,7 +1001,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -1065,7 +1065,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -1129,7 +1129,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -1217,13 +1217,13 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName>x</originalName>
-              <rtlName>fdiv_32ns_32ns_32_9_no_dsp_1_U1152</rtlName>
+              <rtlName>fdiv_32ns_32ns_32_9_no_dsp_1_U1153</rtlName>
               <control>auto</control>
               <opType>fdiv</opType>
               <implIndex>fabric</implIndex>
@@ -1281,7 +1281,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -1375,13 +1375,13 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1150</rtlName>
+              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1151</rtlName>
               <control>auto</control>
               <opType>fmul</opType>
               <implIndex>maxdsp</implIndex>
@@ -1439,7 +1439,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -1504,7 +1504,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -1568,7 +1568,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -1633,7 +1633,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -1698,7 +1698,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -1762,7 +1762,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -1826,7 +1826,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -1914,13 +1914,13 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName>x</originalName>
-              <rtlName>fdiv_32ns_32ns_32_9_no_dsp_1_U1153</rtlName>
+              <rtlName>fdiv_32ns_32ns_32_9_no_dsp_1_U1154</rtlName>
               <control>auto</control>
               <opType>fdiv</opType>
               <implIndex>fabric</implIndex>
@@ -1952,7 +1952,7 @@
             <Obj>
               <type>0</type>
               <id>41</id>
-              <name>tmp_i_107</name>
+              <name>tmp_i_108</name>
               <fileName>C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib\hlsmath\src\common\hls_asinacos_float.cpp</fileName>
               <fileDirectory>../../../../../../../../../scratch/2024.1/hls_product/545/2024.1/src/shared/hls/clib/hlsmath</fileDirectory>
               <lineNumber>38</lineNumber>
@@ -1978,7 +1978,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -2072,13 +2072,13 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1151</rtlName>
+              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1152</rtlName>
               <control>auto</control>
               <opType>fmul</opType>
               <implIndex>maxdsp</implIndex>
@@ -2136,7 +2136,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -2201,7 +2201,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -2265,7 +2265,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -2330,7 +2330,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -2395,7 +2395,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -2459,7 +2459,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -2523,7 +2523,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -2611,13 +2611,13 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName>x</originalName>
-              <rtlName>fdiv_32ns_32ns_32_9_no_dsp_1_U1152</rtlName>
+              <rtlName>fdiv_32ns_32ns_32_9_no_dsp_1_U1153</rtlName>
               <control>auto</control>
               <opType>fdiv</opType>
               <implIndex>fabric</implIndex>
@@ -2675,7 +2675,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -2769,13 +2769,13 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1150</rtlName>
+              <rtlName>fmul_32ns_32ns_32_3_max_dsp_1_U1151</rtlName>
               <control>auto</control>
               <opType>fmul</opType>
               <implIndex>maxdsp</implIndex>
@@ -2833,7 +2833,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -2898,7 +2898,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -2936,7 +2936,7 @@
             <Obj>
               <type>0</type>
               <id>55</id>
-              <name>empty_108</name>
+              <name>empty_109</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -3033,10 +3033,10 @@
             <Obj>
               <type>0</type>
               <id>57</id>
-              <name>_ln59</name>
+              <name>_ln58</name>
               <fileName>./esprit.hpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>59</lineNumber>
+              <lineNumber>58</lineNumber>
               <contextFuncName>esprit&amp;lt;4&amp;gt;</contextFuncName>
               <contextNormFuncName>esprit_4_s</contextNormFuncName>
               <inlineStackInfo>
@@ -3052,7 +3052,7 @@
                         <first>./esprit.hpp</first>
                         <second>esprit&amp;lt;4&amp;gt;</second>
                       </first>
-                      <second>59</second>
+                      <second>58</second>
                     </item>
                   </second>
                 </item>
@@ -5596,21 +5596,21 @@
         <count>10</count>
         <item_version>0</item_version>
         <item class_id="36" tracking_level="0" version="0">
-          <first>fdiv_32ns_32ns_32_9_no_dsp_1_U1152 (fdiv_32ns_32ns_32_9_no_dsp_1)</first>
+          <first>fdiv_32ns_32ns_32_9_no_dsp_1_U1153 (fdiv_32ns_32ns_32_9_no_dsp_1)</first>
           <second class_id="37" tracking_level="0" version="0">
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fdiv_32ns_32ns_32_9_no_dsp_1_U1153 (fdiv_32ns_32ns_32_9_no_dsp_1)</first>
+          <first>fdiv_32ns_32ns_32_9_no_dsp_1_U1154 (fdiv_32ns_32ns_32_9_no_dsp_1)</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1150 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
+          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1151 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -5629,7 +5629,7 @@
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1151 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
+          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1152 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -7088,7 +7088,7 @@
           </second>
         </item>
         <item>
-          <first>tmp_i_107_reg_367</first>
+          <first>tmp_i_108_reg_367</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -7168,13 +7168,6 @@
         <count>10</count>
         <item_version>0</item_version>
         <item>
-          <first>fdiv_32ns_32ns_32_9_no_dsp_1_U1152</first>
-          <second>
-            <count>0</count>
-            <item_version>0</item_version>
-          </second>
-        </item>
-        <item>
           <first>fdiv_32ns_32ns_32_9_no_dsp_1_U1153</first>
           <second>
             <count>0</count>
@@ -7182,7 +7175,7 @@
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1150</first>
+          <first>fdiv_32ns_32ns_32_9_no_dsp_1_U1154</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -7190,6 +7183,13 @@
         </item>
         <item>
           <first>fmul_32ns_32ns_32_3_max_dsp_1_U1151</first>
+          <second>
+            <count>0</count>
+            <item_version>0</item_version>
+          </second>
+        </item>
+        <item>
+          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1152</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -7242,7 +7242,7 @@
         <count>10</count>
         <item_version>0</item_version>
         <item class_id="40" tracking_level="0" version="0">
-          <first>fdiv_32ns_32ns_32_9_no_dsp_1_U1152 (fdiv_32ns_32ns_32_9_no_dsp_1)</first>
+          <first>fdiv_32ns_32ns_32_9_no_dsp_1_U1153 (fdiv_32ns_32ns_32_9_no_dsp_1)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -7252,7 +7252,7 @@
           </second>
         </item>
         <item>
-          <first>fdiv_32ns_32ns_32_9_no_dsp_1_U1153 (fdiv_32ns_32ns_32_9_no_dsp_1)</first>
+          <first>fdiv_32ns_32ns_32_9_no_dsp_1_U1154 (fdiv_32ns_32ns_32_9_no_dsp_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -7260,7 +7260,7 @@
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1150 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
+          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1151 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -7271,7 +7271,7 @@
           </second>
         </item>
         <item>
-          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1151 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
+          <first>fmul_32ns_32ns_32_3_max_dsp_1_U1152 (fmul_32ns_32ns_32_3_max_dsp_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -8780,7 +8780,7 @@
         </second>
       </item>
       <item>
-        <first>tmp_i_107_reg_367</first>
+        <first>tmp_i_108_reg_367</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>

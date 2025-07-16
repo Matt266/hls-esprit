@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_1'
 ================================================================
-* Date:           Sat Jul 12 09:41:20 2025
+* Date:           Wed Jul 16 14:04:35 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -119,9 +119,9 @@ State 4 <SV = 3> <Delay = 6.43>
 ST_4 : Operation 27 [2/4] (6.43ns)   --->   "%sum_1 = fadd i32 %sum_load, i32 %tmp" [./mdl.hpp:13->./mdl.hpp:50->./mdl.hpp:73]   --->   Operation 27 'fadd' 'sum_1' <Predicate = true> <Delay = 6.43> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 3> <II = 1> <Delay = 6.43> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
 
 State 5 <SV = 4> <Delay = 6.86>
-ST_5 : Operation 28 [1/1] (0.00ns)   --->   "%specpipeline_ln12 = specpipeline void @_ssdm_op_SpecPipeline, i32 5, i32 0, i32 0, i32 0, void @empty_14" [./mdl.hpp:12->./mdl.hpp:50->./mdl.hpp:73]   --->   Operation 28 'specpipeline' 'specpipeline_ln12' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 28 [1/1] (0.00ns)   --->   "%specpipeline_ln12 = specpipeline void @_ssdm_op_SpecPipeline, i32 5, i32 0, i32 0, i32 0, void @empty_13" [./mdl.hpp:12->./mdl.hpp:50->./mdl.hpp:73]   --->   Operation 28 'specpipeline' 'specpipeline_ln12' <Predicate = true> <Delay = 0.00>
 ST_5 : Operation 29 [1/1] (0.00ns)   --->   "%speclooptripcount_ln10 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4" [./mdl.hpp:10->./mdl.hpp:50->./mdl.hpp:73]   --->   Operation 29 'speclooptripcount' 'speclooptripcount_ln10' <Predicate = true> <Delay = 0.00>
-ST_5 : Operation 30 [1/1] (0.00ns)   --->   "%specloopname_ln11 = specloopname void @_ssdm_op_SpecLoopName, void @empty_43" [./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73]   --->   Operation 30 'specloopname' 'specloopname_ln11' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 30 [1/1] (0.00ns)   --->   "%specloopname_ln11 = specloopname void @_ssdm_op_SpecLoopName, void @empty_0" [./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73]   --->   Operation 30 'specloopname' 'specloopname_ln11' <Predicate = true> <Delay = 0.00>
 ST_5 : Operation 31 [1/4] (6.43ns)   --->   "%sum_1 = fadd i32 %sum_load, i32 %tmp" [./mdl.hpp:13->./mdl.hpp:50->./mdl.hpp:73]   --->   Operation 31 'fadd' 'sum_1' <Predicate = true> <Delay = 6.43> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 3> <II = 1> <Delay = 6.43> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
 ST_5 : Operation 32 [1/1] (0.42ns)   --->   "%store_ln10 = store i32 %sum_1, i32 %sum" [./mdl.hpp:10->./mdl.hpp:50->./mdl.hpp:73]   --->   Operation 32 'store' 'store_ln10' <Predicate = true> <Delay = 0.42>
 ST_5 : Operation 33 [1/1] (0.00ns)   --->   "%br_ln11 = br void %for.inc.i.i" [./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73]   --->   Operation 33 'br' 'br_ln11' <Predicate = true> <Delay = 0.00>
@@ -136,7 +136,7 @@ Target clock period: 10.000ns, clock uncertainty: 2.700ns.
 The critical path consists of the following:
 	'store' operation 0 bit ('store_ln11', ./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73) of constant 0 on local variable 'i', ./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73 [12]  (0.427 ns)
 	'load' operation 3 bit ('i', ./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73) on local variable 'i', ./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73 [16]  (0.000 ns)
-	'add' operation 3 bit ('add_ln11', ./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73) [18]  (0.673 ns)
+	'icmp' operation 1 bit ('icmp_ln11', ./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73) [17]  (0.673 ns)
 	'store' operation 0 bit ('store_ln11', ./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73) of variable 'add_ln11', ./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73 on local variable 'i', ./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73 [28]  (0.427 ns)
 
  <State 2>: 6.437ns

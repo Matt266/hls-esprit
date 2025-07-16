@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'diagonal_loading_3_s'
 ================================================================
-* Date:           Sat Jul 12 09:41:30 2025
+* Date:           Wed Jul 16 14:04:47 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -92,8 +92,8 @@ State 1 <SV = 0> <Delay = 1.94>
 ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%indvar_flatten2 = alloca i32 1"   --->   Operation 9 'alloca' 'indvar_flatten2' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%r_0123 = alloca i32 1"   --->   Operation 10 'alloca' 'r_0123' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%c_0114 = alloca i32 1"   --->   Operation 11 'alloca' 'c_0114' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixLeastSquaresAStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 12 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTempLeastSquaresAStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0"   --->   Operation 13 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixLeastSquaresAStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0"   --->   Operation 12 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTempLeastSquaresAStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0"   --->   Operation 13 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 14 [1/1] (0.42ns)   --->   "%store_ln0 = store i2 0, i2 %c_0114"   --->   Operation 14 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 15 [1/1] (0.42ns)   --->   "%store_ln0 = store i2 0, i2 %r_0123"   --->   Operation 15 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 16 [1/1] (0.42ns)   --->   "%store_ln0 = store i4 0, i4 %indvar_flatten2"   --->   Operation 16 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
@@ -135,7 +135,7 @@ ST_5 : Operation 42 [1/1] (0.44ns)   --->   "%select_ln14 = select i1 %icmp_ln14
 State 6 <SV = 5> <Delay = 1.94>
 ST_6 : Operation 43 [1/1] (0.00ns)   --->   "%specloopname_ln0 = specloopname void @_ssdm_op_SpecLoopName, void @VITIS_LOOP_10_1_VITIS_LOOP_11_2_str"   --->   Operation 43 'specloopname' 'specloopname_ln0' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 44 [1/1] (0.00ns)   --->   "%speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 9, i64 9, i64 9"   --->   Operation 44 'speclooptripcount' 'speclooptripcount_ln0' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 45 [1/1] (0.00ns)   --->   "%specpipeline_ln12 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14" [./esprit_utils.hpp:12]   --->   Operation 45 'specpipeline' 'specpipeline_ln12' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 45 [1/1] (0.00ns)   --->   "%specpipeline_ln12 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_13" [./esprit_utils.hpp:12]   --->   Operation 45 'specpipeline' 'specpipeline_ln12' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 46 [1/1] (0.00ns)   --->   "%bitcast_ln17 = bitcast i32 %select_ln14" [./esprit_utils.hpp:17]   --->   Operation 46 'bitcast' 'bitcast_ln17' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 47 [1/1] (0.00ns)   --->   "%tmp_s = bitconcatenate i64 @_ssdm_op_BitConcatenate.i64.i32.i32, i32 %trunc_ln13_1, i32 %bitcast_ln17" [./esprit_utils.hpp:17]   --->   Operation 47 'bitconcatenate' 'tmp_s' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 48 [1/1] (1.94ns)   --->   "%write_ln17 = write void @_ssdm_op_Write.ap_fifo.volatile.i64P0A, i64 %matrixLeastSquaresAStrm, i64 %tmp_s" [./esprit_utils.hpp:17]   --->   Operation 48 'write' 'write_ln17' <Predicate = true> <Delay = 1.94> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.94> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 64> <Depth = 9> <FIFO>

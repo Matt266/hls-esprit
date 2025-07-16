@@ -7,7 +7,7 @@
     <cdfg class_id="1" tracking_level="1" version="0" object_id="_0">
       <name>Block_entry_split_proc</name>
       <module_structure>Sequential</module_structure>
-      <ret_bitwidth>200</ret_bitwidth>
+      <ret_bitwidth>232</ret_bitwidth>
       <ports class_id="2" tracking_level="0" version="0">
         <count>7</count>
         <item_version>0</item_version>
@@ -265,7 +265,7 @@
         </item>
       </ports>
       <nodes class_id="8" tracking_level="0" version="0">
-        <count>18</count>
+        <count>19</count>
         <item_version>0</item_version>
         <item class_id="9" tracking_level="1" version="0" object_id="_8">
           <Value>
@@ -275,7 +275,7 @@
               <name>args_Delta_read</name>
               <fileName>top.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>125</lineNumber>
+              <lineNumber>134</lineNumber>
               <contextFuncName>top</contextFuncName>
               <contextNormFuncName>top</contextNormFuncName>
               <inlineStackInfo>
@@ -291,7 +291,7 @@
                         <first>top.cpp</first>
                         <second>top</second>
                       </first>
-                      <second>125</second>
+                      <second>134</second>
                     </item>
                   </second>
                 </item>
@@ -312,8 +312,8 @@
           <oprand_edges>
             <count>2</count>
             <item_version>0</item_version>
-            <item>28</item>
             <item>29</item>
+            <item>30</item>
           </oprand_edges>
           <opcode>read</opcode>
           <m_Display>0</m_Display>
@@ -332,7 +332,7 @@
               <name>internal_args_Delta</name>
               <fileName>top.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>125</lineNumber>
+              <lineNumber>134</lineNumber>
               <contextFuncName>top</contextFuncName>
               <contextNormFuncName>top</contextNormFuncName>
               <inlineStackInfo>
@@ -348,7 +348,7 @@
                         <first>top.cpp</first>
                         <second>top</second>
                       </first>
-                      <second>125</second>
+                      <second>134</second>
                     </item>
                   </second>
                 </item>
@@ -369,7 +369,7 @@
           <oprand_edges>
             <count>1</count>
             <item_version>0</item_version>
-            <item>30</item>
+            <item>31</item>
           </oprand_edges>
           <opcode>bitcast</opcode>
           <m_Display>0</m_Display>
@@ -388,7 +388,7 @@
               <name>args_frequency_read</name>
               <fileName>top.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>125</lineNumber>
+              <lineNumber>134</lineNumber>
               <contextFuncName>top</contextFuncName>
               <contextNormFuncName>top</contextNormFuncName>
               <inlineStackInfo>
@@ -404,7 +404,7 @@
                         <first>top.cpp</first>
                         <second>top</second>
                       </first>
-                      <second>125</second>
+                      <second>134</second>
                     </item>
                   </second>
                 </item>
@@ -425,8 +425,8 @@
           <oprand_edges>
             <count>2</count>
             <item_version>0</item_version>
-            <item>31</item>
             <item>32</item>
+            <item>33</item>
           </oprand_edges>
           <opcode>read</opcode>
           <m_Display>0</m_Display>
@@ -445,7 +445,7 @@
               <name>internal_args_frequency</name>
               <fileName>top.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>125</lineNumber>
+              <lineNumber>134</lineNumber>
               <contextFuncName>top</contextFuncName>
               <contextNormFuncName>top</contextNormFuncName>
               <inlineStackInfo>
@@ -461,7 +461,7 @@
                         <first>top.cpp</first>
                         <second>top</second>
                       </first>
-                      <second>125</second>
+                      <second>134</second>
                     </item>
                   </second>
                 </item>
@@ -482,7 +482,7 @@
           <oprand_edges>
             <count>1</count>
             <item_version>0</item_version>
-            <item>33</item>
+            <item>34</item>
           </oprand_edges>
           <opcode>bitcast</opcode>
           <m_Display>0</m_Display>
@@ -501,7 +501,7 @@
               <name>args_c_read</name>
               <fileName>top.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>125</lineNumber>
+              <lineNumber>134</lineNumber>
               <contextFuncName>top</contextFuncName>
               <contextNormFuncName>top</contextNormFuncName>
               <inlineStackInfo>
@@ -517,7 +517,7 @@
                         <first>top.cpp</first>
                         <second>top</second>
                       </first>
-                      <second>125</second>
+                      <second>134</second>
                     </item>
                   </second>
                 </item>
@@ -538,8 +538,8 @@
           <oprand_edges>
             <count>2</count>
             <item_version>0</item_version>
-            <item>34</item>
             <item>35</item>
+            <item>36</item>
           </oprand_edges>
           <opcode>read</opcode>
           <m_Display>0</m_Display>
@@ -558,7 +558,7 @@
               <name>internal_args_c</name>
               <fileName>top.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>125</lineNumber>
+              <lineNumber>134</lineNumber>
               <contextFuncName>top</contextFuncName>
               <contextNormFuncName>top</contextNormFuncName>
               <inlineStackInfo>
@@ -574,7 +574,7 @@
                         <first>top.cpp</first>
                         <second>top</second>
                       </first>
-                      <second>125</second>
+                      <second>134</second>
                     </item>
                   </second>
                 </item>
@@ -595,7 +595,7 @@
           <oprand_edges>
             <count>1</count>
             <item_version>0</item_version>
-            <item>36</item>
+            <item>37</item>
           </oprand_edges>
           <opcode>bitcast</opcode>
           <m_Display>0</m_Display>
@@ -614,7 +614,7 @@
               <name>internal_args_num_snapshots</name>
               <fileName>top.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>125</lineNumber>
+              <lineNumber>134</lineNumber>
               <contextFuncName>top</contextFuncName>
               <contextNormFuncName>top</contextNormFuncName>
               <inlineStackInfo>
@@ -630,7 +630,7 @@
                         <first>top.cpp</first>
                         <second>top</second>
                       </first>
-                      <second>125</second>
+                      <second>134</second>
                     </item>
                   </second>
                 </item>
@@ -651,8 +651,8 @@
           <oprand_edges>
             <count>2</count>
             <item_version>0</item_version>
-            <item>37</item>
             <item>38</item>
+            <item>39</item>
           </oprand_edges>
           <opcode>read</opcode>
           <m_Display>0</m_Display>
@@ -671,7 +671,7 @@
               <name>internal_args_vec_iters</name>
               <fileName>top.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>125</lineNumber>
+              <lineNumber>134</lineNumber>
               <contextFuncName>top</contextFuncName>
               <contextNormFuncName>top</contextNormFuncName>
               <inlineStackInfo>
@@ -687,7 +687,7 @@
                         <first>top.cpp</first>
                         <second>top</second>
                       </first>
-                      <second>125</second>
+                      <second>134</second>
                     </item>
                   </second>
                 </item>
@@ -708,8 +708,8 @@
           <oprand_edges>
             <count>2</count>
             <item_version>0</item_version>
-            <item>39</item>
             <item>40</item>
+            <item>41</item>
           </oprand_edges>
           <opcode>read</opcode>
           <m_Display>0</m_Display>
@@ -728,7 +728,7 @@
               <name>internal_args_val_iters</name>
               <fileName>top.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>125</lineNumber>
+              <lineNumber>134</lineNumber>
               <contextFuncName>top</contextFuncName>
               <contextNormFuncName>top</contextNormFuncName>
               <inlineStackInfo>
@@ -744,7 +744,7 @@
                         <first>top.cpp</first>
                         <second>top</second>
                       </first>
-                      <second>125</second>
+                      <second>134</second>
                     </item>
                   </second>
                 </item>
@@ -765,8 +765,8 @@
           <oprand_edges>
             <count>2</count>
             <item_version>0</item_version>
-            <item>41</item>
             <item>42</item>
+            <item>43</item>
           </oprand_edges>
           <opcode>read</opcode>
           <m_Display>0</m_Display>
@@ -785,7 +785,7 @@
               <name>args_invert_channel_read</name>
               <fileName>top.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>126</lineNumber>
+              <lineNumber>135</lineNumber>
               <contextFuncName>top</contextFuncName>
               <contextNormFuncName>top</contextNormFuncName>
               <inlineStackInfo>
@@ -801,7 +801,7 @@
                         <first>top.cpp</first>
                         <second>top</second>
                       </first>
-                      <second>126</second>
+                      <second>135</second>
                     </item>
                   </second>
                 </item>
@@ -822,8 +822,8 @@
           <oprand_edges>
             <count>2</count>
             <item_version>0</item_version>
-            <item>44</item>
             <item>45</item>
+            <item>46</item>
           </oprand_edges>
           <opcode>read</opcode>
           <m_Display>0</m_Display>
@@ -839,10 +839,10 @@
             <Obj>
               <type>0</type>
               <id>18</id>
-              <name>mrv</name>
+              <name>mrv_s</name>
               <fileName>top.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>126</lineNumber>
+              <lineNumber>134</lineNumber>
               <contextFuncName>top</contextFuncName>
               <contextNormFuncName>top</contextNormFuncName>
               <inlineStackInfo>
@@ -858,7 +858,7 @@
                         <first>top.cpp</first>
                         <second>top</second>
                       </first>
-                      <second>126</second>
+                      <second>134</second>
                     </item>
                   </second>
                 </item>
@@ -874,13 +874,13 @@
               <coreId>4294967295</coreId>
               <rtlModuleName/>
             </Obj>
-            <bitwidth>200</bitwidth>
+            <bitwidth>232</bitwidth>
           </Value>
           <oprand_edges>
             <count>2</count>
             <item_version>0</item_version>
-            <item>47</item>
             <item>48</item>
+            <item>49</item>
           </oprand_edges>
           <opcode>insertvalue</opcode>
           <m_Display>0</m_Display>
@@ -899,7 +899,7 @@
               <name>mrv_1</name>
               <fileName>top.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>126</lineNumber>
+              <lineNumber>134</lineNumber>
               <contextFuncName>top</contextFuncName>
               <contextNormFuncName>top</contextNormFuncName>
               <inlineStackInfo>
@@ -915,7 +915,7 @@
                         <first>top.cpp</first>
                         <second>top</second>
                       </first>
-                      <second>126</second>
+                      <second>134</second>
                     </item>
                   </second>
                 </item>
@@ -931,13 +931,13 @@
               <coreId>4294967295</coreId>
               <rtlModuleName/>
             </Obj>
-            <bitwidth>200</bitwidth>
+            <bitwidth>232</bitwidth>
           </Value>
           <oprand_edges>
             <count>2</count>
             <item_version>0</item_version>
-            <item>49</item>
             <item>50</item>
+            <item>51</item>
           </oprand_edges>
           <opcode>insertvalue</opcode>
           <m_Display>0</m_Display>
@@ -956,7 +956,7 @@
               <name>mrv_2</name>
               <fileName>top.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>126</lineNumber>
+              <lineNumber>134</lineNumber>
               <contextFuncName>top</contextFuncName>
               <contextNormFuncName>top</contextNormFuncName>
               <inlineStackInfo>
@@ -972,7 +972,7 @@
                         <first>top.cpp</first>
                         <second>top</second>
                       </first>
-                      <second>126</second>
+                      <second>134</second>
                     </item>
                   </second>
                 </item>
@@ -988,13 +988,13 @@
               <coreId>4294967295</coreId>
               <rtlModuleName/>
             </Obj>
-            <bitwidth>200</bitwidth>
+            <bitwidth>232</bitwidth>
           </Value>
           <oprand_edges>
             <count>2</count>
             <item_version>0</item_version>
-            <item>51</item>
             <item>52</item>
+            <item>53</item>
           </oprand_edges>
           <opcode>insertvalue</opcode>
           <m_Display>0</m_Display>
@@ -1013,7 +1013,7 @@
               <name>mrv_3</name>
               <fileName>top.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>126</lineNumber>
+              <lineNumber>134</lineNumber>
               <contextFuncName>top</contextFuncName>
               <contextNormFuncName>top</contextNormFuncName>
               <inlineStackInfo>
@@ -1029,7 +1029,7 @@
                         <first>top.cpp</first>
                         <second>top</second>
                       </first>
-                      <second>126</second>
+                      <second>134</second>
                     </item>
                   </second>
                 </item>
@@ -1045,13 +1045,13 @@
               <coreId>4294967295</coreId>
               <rtlModuleName/>
             </Obj>
-            <bitwidth>200</bitwidth>
+            <bitwidth>232</bitwidth>
           </Value>
           <oprand_edges>
             <count>2</count>
             <item_version>0</item_version>
-            <item>53</item>
             <item>54</item>
+            <item>55</item>
           </oprand_edges>
           <opcode>insertvalue</opcode>
           <m_Display>0</m_Display>
@@ -1070,7 +1070,7 @@
               <name>mrv_4</name>
               <fileName>top.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>126</lineNumber>
+              <lineNumber>134</lineNumber>
               <contextFuncName>top</contextFuncName>
               <contextNormFuncName>top</contextNormFuncName>
               <inlineStackInfo>
@@ -1086,7 +1086,7 @@
                         <first>top.cpp</first>
                         <second>top</second>
                       </first>
-                      <second>126</second>
+                      <second>134</second>
                     </item>
                   </second>
                 </item>
@@ -1102,13 +1102,13 @@
               <coreId>4294967295</coreId>
               <rtlModuleName/>
             </Obj>
-            <bitwidth>200</bitwidth>
+            <bitwidth>232</bitwidth>
           </Value>
           <oprand_edges>
             <count>2</count>
             <item_version>0</item_version>
-            <item>55</item>
             <item>56</item>
+            <item>57</item>
           </oprand_edges>
           <opcode>insertvalue</opcode>
           <m_Display>0</m_Display>
@@ -1127,7 +1127,7 @@
               <name>mrv_5</name>
               <fileName>top.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>126</lineNumber>
+              <lineNumber>134</lineNumber>
               <contextFuncName>top</contextFuncName>
               <contextNormFuncName>top</contextNormFuncName>
               <inlineStackInfo>
@@ -1143,7 +1143,7 @@
                         <first>top.cpp</first>
                         <second>top</second>
                       </first>
-                      <second>126</second>
+                      <second>134</second>
                     </item>
                   </second>
                 </item>
@@ -1159,13 +1159,13 @@
               <coreId>4294967295</coreId>
               <rtlModuleName/>
             </Obj>
-            <bitwidth>200</bitwidth>
+            <bitwidth>232</bitwidth>
           </Value>
           <oprand_edges>
             <count>2</count>
             <item_version>0</item_version>
-            <item>57</item>
             <item>58</item>
+            <item>59</item>
           </oprand_edges>
           <opcode>insertvalue</opcode>
           <m_Display>0</m_Display>
@@ -1184,7 +1184,7 @@
               <name>mrv_6</name>
               <fileName>top.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>126</lineNumber>
+              <lineNumber>134</lineNumber>
               <contextFuncName>top</contextFuncName>
               <contextNormFuncName>top</contextNormFuncName>
               <inlineStackInfo>
@@ -1200,7 +1200,7 @@
                         <first>top.cpp</first>
                         <second>top</second>
                       </first>
-                      <second>126</second>
+                      <second>134</second>
                     </item>
                   </second>
                 </item>
@@ -1216,13 +1216,13 @@
               <coreId>4294967295</coreId>
               <rtlModuleName/>
             </Obj>
-            <bitwidth>200</bitwidth>
+            <bitwidth>232</bitwidth>
           </Value>
           <oprand_edges>
             <count>2</count>
             <item_version>0</item_version>
-            <item>59</item>
             <item>60</item>
+            <item>61</item>
           </oprand_edges>
           <opcode>insertvalue</opcode>
           <m_Display>0</m_Display>
@@ -1238,10 +1238,10 @@
             <Obj>
               <type>0</type>
               <id>25</id>
-              <name>_ln126</name>
+              <name>mrv_7</name>
               <fileName>top.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>126</lineNumber>
+              <lineNumber>134</lineNumber>
               <contextFuncName>top</contextFuncName>
               <contextNormFuncName>top</contextNormFuncName>
               <inlineStackInfo>
@@ -1257,7 +1257,64 @@
                         <first>top.cpp</first>
                         <second>top</second>
                       </first>
-                      <second>126</second>
+                      <second>134</second>
+                    </item>
+                  </second>
+                </item>
+              </inlineStackInfo>
+              <originalName/>
+              <rtlName/>
+              <control/>
+              <opType/>
+              <implIndex/>
+              <coreName/>
+              <isStorage>0</isStorage>
+              <storageDepth>0</storageDepth>
+              <coreId>4294967295</coreId>
+              <rtlModuleName/>
+            </Obj>
+            <bitwidth>232</bitwidth>
+          </Value>
+          <oprand_edges>
+            <count>2</count>
+            <item_version>0</item_version>
+            <item>62</item>
+            <item>63</item>
+          </oprand_edges>
+          <opcode>insertvalue</opcode>
+          <m_Display>0</m_Display>
+          <m_isOnCriticalPath>0</m_isOnCriticalPath>
+          <m_isLCDNode>0</m_isLCDNode>
+          <m_isStartOfPath>0</m_isStartOfPath>
+          <m_delay>0.00</m_delay>
+          <m_topoIndex>18</m_topoIndex>
+          <m_clusterGroupNumber>-1</m_clusterGroupNumber>
+        </item>
+        <item class_id_reference="9" object_id="_26">
+          <Value>
+            <Obj>
+              <type>0</type>
+              <id>26</id>
+              <name>_ln134</name>
+              <fileName>top.cpp</fileName>
+              <fileDirectory>../.</fileDirectory>
+              <lineNumber>134</lineNumber>
+              <contextFuncName>top</contextFuncName>
+              <contextNormFuncName>top</contextNormFuncName>
+              <inlineStackInfo>
+                <count>1</count>
+                <item_version>0</item_version>
+                <item>
+                  <first>C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit</first>
+                  <second>
+                    <count>1</count>
+                    <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>top.cpp</first>
+                        <second>top</second>
+                      </first>
+                      <second>134</second>
                     </item>
                   </second>
                 </item>
@@ -1278,7 +1335,7 @@
           <oprand_edges>
             <count>1</count>
             <item_version>0</item_version>
-            <item>61</item>
+            <item>64</item>
           </oprand_edges>
           <opcode>ret</opcode>
           <m_Display>0</m_Display>
@@ -1286,18 +1343,18 @@
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.00</m_delay>
-          <m_topoIndex>18</m_topoIndex>
+          <m_topoIndex>19</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
       </nodes>
       <consts class_id="15" tracking_level="0" version="0">
         <count>1</count>
         <item_version>0</item_version>
-        <item class_id="16" tracking_level="1" version="0" object_id="_26">
+        <item class_id="16" tracking_level="1" version="0" object_id="_27">
           <Value>
             <Obj>
               <type>2</type>
-              <id>46</id>
+              <id>47</id>
               <name>empty</name>
               <fileName/>
               <fileDirectory/>
@@ -1319,7 +1376,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName/>
             </Obj>
-            <bitwidth>200</bitwidth>
+            <bitwidth>232</bitwidth>
           </Value>
           <const_type>5</const_type>
           <content>&lt;undef&gt;</content>
@@ -1328,10 +1385,10 @@
       <blocks class_id="17" tracking_level="0" version="0">
         <count>1</count>
         <item_version>0</item_version>
-        <item class_id="18" tracking_level="1" version="0" object_id="_27">
+        <item class_id="18" tracking_level="1" version="0" object_id="_28">
           <Obj>
             <type>3</type>
-            <id>26</id>
+            <id>27</id>
             <name>Block_entry.split_proc</name>
             <fileName/>
             <fileDirectory/>
@@ -1354,7 +1411,7 @@
             <rtlModuleName/>
           </Obj>
           <node_objs>
-            <count>18</count>
+            <count>19</count>
             <item_version>0</item_version>
             <item>8</item>
             <item>9</item>
@@ -1374,185 +1431,200 @@
             <item>23</item>
             <item>24</item>
             <item>25</item>
+            <item>26</item>
           </node_objs>
         </item>
       </blocks>
       <edges class_id="19" tracking_level="0" version="0">
-        <count>25</count>
+        <count>27</count>
         <item_version>0</item_version>
-        <item class_id="20" tracking_level="1" version="0" object_id="_28">
-          <id>29</id>
+        <item class_id="20" tracking_level="1" version="0" object_id="_29">
+          <id>30</id>
           <edge_type>1</edge_type>
           <source_obj>1</source_obj>
           <sink_obj>8</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
-        <item class_id_reference="20" object_id="_29">
-          <id>30</id>
+        <item class_id_reference="20" object_id="_30">
+          <id>31</id>
           <edge_type>1</edge_type>
           <source_obj>8</source_obj>
           <sink_obj>9</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
-        <item class_id_reference="20" object_id="_30">
-          <id>32</id>
+        <item class_id_reference="20" object_id="_31">
+          <id>33</id>
           <edge_type>1</edge_type>
           <source_obj>2</source_obj>
           <sink_obj>10</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
-        <item class_id_reference="20" object_id="_31">
-          <id>33</id>
+        <item class_id_reference="20" object_id="_32">
+          <id>34</id>
           <edge_type>1</edge_type>
           <source_obj>10</source_obj>
           <sink_obj>11</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
-        <item class_id_reference="20" object_id="_32">
-          <id>35</id>
+        <item class_id_reference="20" object_id="_33">
+          <id>36</id>
           <edge_type>1</edge_type>
           <source_obj>3</source_obj>
           <sink_obj>12</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
-        <item class_id_reference="20" object_id="_33">
-          <id>36</id>
+        <item class_id_reference="20" object_id="_34">
+          <id>37</id>
           <edge_type>1</edge_type>
           <source_obj>12</source_obj>
           <sink_obj>13</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
-        <item class_id_reference="20" object_id="_34">
-          <id>38</id>
+        <item class_id_reference="20" object_id="_35">
+          <id>39</id>
           <edge_type>1</edge_type>
           <source_obj>4</source_obj>
           <sink_obj>14</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
-        <item class_id_reference="20" object_id="_35">
-          <id>40</id>
+        <item class_id_reference="20" object_id="_36">
+          <id>41</id>
           <edge_type>1</edge_type>
           <source_obj>5</source_obj>
           <sink_obj>15</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
-        <item class_id_reference="20" object_id="_36">
-          <id>42</id>
+        <item class_id_reference="20" object_id="_37">
+          <id>43</id>
           <edge_type>1</edge_type>
           <source_obj>6</source_obj>
           <sink_obj>16</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
-        <item class_id_reference="20" object_id="_37">
-          <id>45</id>
+        <item class_id_reference="20" object_id="_38">
+          <id>46</id>
           <edge_type>1</edge_type>
           <source_obj>7</source_obj>
           <sink_obj>17</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
-        <item class_id_reference="20" object_id="_38">
-          <id>47</id>
-          <edge_type>1</edge_type>
-          <source_obj>46</source_obj>
-          <sink_obj>18</sink_obj>
-          <is_back_edge>0</is_back_edge>
-        </item>
         <item class_id_reference="20" object_id="_39">
           <id>48</id>
           <edge_type>1</edge_type>
-          <source_obj>17</source_obj>
+          <source_obj>47</source_obj>
           <sink_obj>18</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
         <item class_id_reference="20" object_id="_40">
           <id>49</id>
           <edge_type>1</edge_type>
-          <source_obj>18</source_obj>
-          <sink_obj>19</sink_obj>
+          <source_obj>14</source_obj>
+          <sink_obj>18</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
         <item class_id_reference="20" object_id="_41">
           <id>50</id>
           <edge_type>1</edge_type>
-          <source_obj>9</source_obj>
+          <source_obj>18</source_obj>
           <sink_obj>19</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
         <item class_id_reference="20" object_id="_42">
           <id>51</id>
           <edge_type>1</edge_type>
-          <source_obj>19</source_obj>
-          <sink_obj>20</sink_obj>
+          <source_obj>17</source_obj>
+          <sink_obj>19</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
         <item class_id_reference="20" object_id="_43">
           <id>52</id>
           <edge_type>1</edge_type>
-          <source_obj>11</source_obj>
+          <source_obj>19</source_obj>
           <sink_obj>20</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
         <item class_id_reference="20" object_id="_44">
           <id>53</id>
           <edge_type>1</edge_type>
-          <source_obj>20</source_obj>
-          <sink_obj>21</sink_obj>
+          <source_obj>9</source_obj>
+          <sink_obj>20</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
         <item class_id_reference="20" object_id="_45">
           <id>54</id>
           <edge_type>1</edge_type>
-          <source_obj>13</source_obj>
+          <source_obj>20</source_obj>
           <sink_obj>21</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
         <item class_id_reference="20" object_id="_46">
           <id>55</id>
           <edge_type>1</edge_type>
-          <source_obj>21</source_obj>
-          <sink_obj>22</sink_obj>
+          <source_obj>11</source_obj>
+          <sink_obj>21</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
         <item class_id_reference="20" object_id="_47">
           <id>56</id>
           <edge_type>1</edge_type>
-          <source_obj>14</source_obj>
+          <source_obj>21</source_obj>
           <sink_obj>22</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
         <item class_id_reference="20" object_id="_48">
           <id>57</id>
           <edge_type>1</edge_type>
-          <source_obj>22</source_obj>
-          <sink_obj>23</sink_obj>
+          <source_obj>13</source_obj>
+          <sink_obj>22</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
         <item class_id_reference="20" object_id="_49">
           <id>58</id>
           <edge_type>1</edge_type>
-          <source_obj>15</source_obj>
+          <source_obj>22</source_obj>
           <sink_obj>23</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
         <item class_id_reference="20" object_id="_50">
           <id>59</id>
           <edge_type>1</edge_type>
-          <source_obj>23</source_obj>
-          <sink_obj>24</sink_obj>
+          <source_obj>14</source_obj>
+          <sink_obj>23</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
         <item class_id_reference="20" object_id="_51">
           <id>60</id>
           <edge_type>1</edge_type>
-          <source_obj>16</source_obj>
+          <source_obj>23</source_obj>
           <sink_obj>24</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
         <item class_id_reference="20" object_id="_52">
           <id>61</id>
           <edge_type>1</edge_type>
+          <source_obj>15</source_obj>
+          <sink_obj>24</sink_obj>
+          <is_back_edge>0</is_back_edge>
+        </item>
+        <item class_id_reference="20" object_id="_53">
+          <id>62</id>
+          <edge_type>1</edge_type>
           <source_obj>24</source_obj>
           <sink_obj>25</sink_obj>
+          <is_back_edge>0</is_back_edge>
+        </item>
+        <item class_id_reference="20" object_id="_54">
+          <id>63</id>
+          <edge_type>1</edge_type>
+          <source_obj>16</source_obj>
+          <sink_obj>25</sink_obj>
+          <is_back_edge>0</is_back_edge>
+        </item>
+        <item class_id_reference="20" object_id="_55">
+          <id>64</id>
+          <edge_type>1</edge_type>
+          <source_obj>25</source_obj>
+          <sink_obj>26</sink_obj>
           <is_back_edge>0</is_back_edge>
         </item>
       </edges>
@@ -1560,7 +1632,7 @@
     <cdfg_regions class_id="21" tracking_level="0" version="0">
       <count>1</count>
       <item_version>0</item_version>
-      <item class_id="22" tracking_level="1" version="0" object_id="_53">
+      <item class_id="22" tracking_level="1" version="0" object_id="_56">
         <mId>1</mId>
         <mTag>Block_entry.split_proc</mTag>
         <mNormTag>Block_entry_split_proc</mNormTag>
@@ -1572,7 +1644,7 @@
         <basic_blocks>
           <count>1</count>
           <item_version>0</item_version>
-          <item>26</item>
+          <item>27</item>
         </basic_blocks>
         <mII>-1</mII>
         <mDepth>-1</mDepth>
@@ -1584,102 +1656,107 @@
         <mDfPipe class_id="-1"/>
       </item>
     </cdfg_regions>
-    <fsm class_id="24" tracking_level="1" version="0" object_id="_54">
+    <fsm class_id="24" tracking_level="1" version="0" object_id="_57">
       <states class_id="25" tracking_level="0" version="0">
         <count>1</count>
         <item_version>0</item_version>
-        <item class_id="26" tracking_level="1" version="0" object_id="_55">
+        <item class_id="26" tracking_level="1" version="0" object_id="_58">
           <id>1</id>
           <operations class_id="27" tracking_level="0" version="0">
-            <count>18</count>
+            <count>19</count>
             <item_version>0</item_version>
-            <item class_id="28" tracking_level="1" version="0" object_id="_56">
+            <item class_id="28" tracking_level="1" version="0" object_id="_59">
               <id>8</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_57">
+            <item class_id_reference="28" object_id="_60">
               <id>9</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_58">
+            <item class_id_reference="28" object_id="_61">
               <id>10</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_59">
+            <item class_id_reference="28" object_id="_62">
               <id>11</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_60">
+            <item class_id_reference="28" object_id="_63">
               <id>12</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_61">
+            <item class_id_reference="28" object_id="_64">
               <id>13</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_62">
+            <item class_id_reference="28" object_id="_65">
               <id>14</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_63">
+            <item class_id_reference="28" object_id="_66">
               <id>15</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_64">
+            <item class_id_reference="28" object_id="_67">
               <id>16</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_65">
+            <item class_id_reference="28" object_id="_68">
               <id>17</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_66">
+            <item class_id_reference="28" object_id="_69">
               <id>18</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_67">
+            <item class_id_reference="28" object_id="_70">
               <id>19</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_68">
+            <item class_id_reference="28" object_id="_71">
               <id>20</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_69">
+            <item class_id_reference="28" object_id="_72">
               <id>21</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_70">
+            <item class_id_reference="28" object_id="_73">
               <id>22</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_71">
+            <item class_id_reference="28" object_id="_74">
               <id>23</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_72">
+            <item class_id_reference="28" object_id="_75">
               <id>24</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_73">
+            <item class_id_reference="28" object_id="_76">
               <id>25</id>
+              <stage>1</stage>
+              <latency>1</latency>
+            </item>
+            <item class_id_reference="28" object_id="_77">
+              <id>26</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
@@ -1691,7 +1768,7 @@
         <item_version>0</item_version>
       </transitions>
     </fsm>
-    <res class_id="30" tracking_level="1" version="0" object_id="_74">
+    <res class_id="30" tracking_level="1" version="0" object_id="_78">
       <dp_component_resource class_id="31" tracking_level="0" version="0">
         <count>0</count>
         <item_version>0</item_version>
@@ -1732,7 +1809,7 @@
         <item_version>0</item_version>
       </dp_memory_resource>
       <dp_multiplexer_resource>
-        <count>8</count>
+        <count>9</count>
         <item_version>0</item_version>
         <item>
           <first>ap_done</first>
@@ -1772,11 +1849,11 @@
             </item>
             <item>
               <first>(1Bits)</first>
-              <second>8</second>
+              <second>32</second>
             </item>
             <item>
               <first>(2Count)</first>
-              <second>16</second>
+              <second>64</second>
             </item>
             <item>
               <first>FF</first>
@@ -1799,11 +1876,11 @@
             </item>
             <item>
               <first>(1Bits)</first>
-              <second>32</second>
+              <second>8</second>
             </item>
             <item>
               <first>(2Count)</first>
-              <second>64</second>
+              <second>16</second>
             </item>
             <item>
               <first>FF</first>
@@ -1950,9 +2027,36 @@
             </item>
           </second>
         </item>
+        <item>
+          <first>ap_return_7</first>
+          <second>
+            <count>5</count>
+            <item_version>0</item_version>
+            <item>
+              <first>(0Size)</first>
+              <second>2</second>
+            </item>
+            <item>
+              <first>(1Bits)</first>
+              <second>32</second>
+            </item>
+            <item>
+              <first>(2Count)</first>
+              <second>64</second>
+            </item>
+            <item>
+              <first>FF</first>
+              <second>0</second>
+            </item>
+            <item>
+              <first>LUT</first>
+              <second>9</second>
+            </item>
+          </second>
+        </item>
       </dp_multiplexer_resource>
       <dp_register_resource>
-        <count>9</count>
+        <count>10</count>
         <item_version>0</item_version>
         <item>
           <first>ap_CS_fsm</first>
@@ -1999,7 +2103,7 @@
             <item_version>0</item_version>
             <item>
               <first>(Bits)</first>
-              <second>8</second>
+              <second>32</second>
             </item>
             <item>
               <first>(Consts)</first>
@@ -2007,7 +2111,7 @@
             </item>
             <item>
               <first>FF</first>
-              <second>8</second>
+              <second>32</second>
             </item>
           </second>
         </item>
@@ -2018,7 +2122,7 @@
             <item_version>0</item_version>
             <item>
               <first>(Bits)</first>
-              <second>32</second>
+              <second>8</second>
             </item>
             <item>
               <first>(Consts)</first>
@@ -2026,7 +2130,7 @@
             </item>
             <item>
               <first>FF</first>
-              <second>32</second>
+              <second>8</second>
             </item>
           </second>
         </item>
@@ -2125,6 +2229,25 @@
             </item>
           </second>
         </item>
+        <item>
+          <first>ap_return_7_preg</first>
+          <second>
+            <count>3</count>
+            <item_version>0</item_version>
+            <item>
+              <first>(Bits)</first>
+              <second>32</second>
+            </item>
+            <item>
+              <first>(Consts)</first>
+              <second>0</second>
+            </item>
+            <item>
+              <first>FF</first>
+              <second>32</second>
+            </item>
+          </second>
+        </item>
       </dp_register_resource>
       <dp_dsp_resource>
         <count>0</count>
@@ -2148,7 +2271,7 @@
       </dp_memory_map>
     </res>
     <node_label_latency class_id="36" tracking_level="0" version="0">
-      <count>18</count>
+      <count>19</count>
       <item_version>0</item_version>
       <item class_id="37" tracking_level="0" version="0">
         <first>8</first>
@@ -2276,12 +2399,19 @@
           <second>0</second>
         </second>
       </item>
+      <item>
+        <first>26</first>
+        <second>
+          <first>0</first>
+          <second>0</second>
+        </second>
+      </item>
     </node_label_latency>
     <bblk_ent_exit class_id="39" tracking_level="0" version="0">
       <count>1</count>
       <item_version>0</item_version>
       <item class_id="40" tracking_level="0" version="0">
-        <first>26</first>
+        <first>27</first>
         <second class_id="41" tracking_level="0" version="0">
           <first>0</first>
           <second>0</second>
@@ -2293,7 +2423,7 @@
       <item_version>0</item_version>
     </regions>
     <dp_fu_nodes class_id="43" tracking_level="0" version="0">
-      <count>17</count>
+      <count>18</count>
       <item_version>0</item_version>
       <item class_id="44" tracking_level="0" version="0">
         <first>20</first>
@@ -2431,9 +2561,17 @@
           <item>24</item>
         </second>
       </item>
+      <item>
+        <first>116</first>
+        <second>
+          <count>1</count>
+          <item_version>0</item_version>
+          <item>25</item>
+        </second>
+      </item>
     </dp_fu_nodes>
     <dp_fu_nodes_expression class_id="46" tracking_level="0" version="0">
-      <count>10</count>
+      <count>11</count>
       <item_version>0</item_version>
       <item class_id="47" tracking_level="0" version="0">
         <first>internal_args_Delta_fu_62</first>
@@ -2508,7 +2646,15 @@
         </second>
       </item>
       <item>
-        <first>mrv_fu_74</first>
+        <first>mrv_7_fu_116</first>
+        <second>
+          <count>1</count>
+          <item_version>0</item_version>
+          <item>25</item>
+        </second>
+      </item>
+      <item>
+        <first>mrv_s_fu_74</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -2581,14 +2727,14 @@
       </item>
     </dp_fu_nodes_io>
     <return_ports>
-      <count>7</count>
+      <count>8</count>
       <item_version>0</item_version>
       <item>
         <first>ap_return_0</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
-          <item>25</item>
+          <item>26</item>
         </second>
       </item>
       <item>
@@ -2596,7 +2742,7 @@
         <second>
           <count>1</count>
           <item_version>0</item_version>
-          <item>25</item>
+          <item>26</item>
         </second>
       </item>
       <item>
@@ -2604,7 +2750,7 @@
         <second>
           <count>1</count>
           <item_version>0</item_version>
-          <item>25</item>
+          <item>26</item>
         </second>
       </item>
       <item>
@@ -2612,7 +2758,7 @@
         <second>
           <count>1</count>
           <item_version>0</item_version>
-          <item>25</item>
+          <item>26</item>
         </second>
       </item>
       <item>
@@ -2620,7 +2766,7 @@
         <second>
           <count>1</count>
           <item_version>0</item_version>
-          <item>25</item>
+          <item>26</item>
         </second>
       </item>
       <item>
@@ -2628,7 +2774,7 @@
         <second>
           <count>1</count>
           <item_version>0</item_version>
-          <item>25</item>
+          <item>26</item>
         </second>
       </item>
       <item>
@@ -2636,7 +2782,15 @@
         <second>
           <count>1</count>
           <item_version>0</item_version>
-          <item>25</item>
+          <item>26</item>
+        </second>
+      </item>
+      <item>
+        <first>ap_return_7</first>
+        <second>
+          <count>1</count>
+          <item_version>0</item_version>
+          <item>26</item>
         </second>
       </item>
     </return_ports>

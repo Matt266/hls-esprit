@@ -49,10 +49,10 @@ entry:1 %write_ln24 = write void @_ssdm_op_Write.ap_auto.i2P0A, i2 %numberSource
 
 <Node id="5" bw="0">
 <![CDATA[
-entry:2 %ret_ln60 = ret
+entry:2 %ret_ln59 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln60"/></StgValue>
+<StgValue><ssdm name="ret_ln59"/></StgValue>
 </operation>
 </state>
 </state_list>

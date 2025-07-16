@@ -406,7 +406,7 @@ for.inc.i6.i.split:6 %product_1 = fmul i32 %product_load, i32 %tmp_3
 
 <Node id="23" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc.i6.i.split:2 %specpipeline_ln22 = specpipeline void @_ssdm_op_SpecPipeline, i32 5, i32 0, i32 0, i32 0, void @empty_14
+for.inc.i6.i.split:2 %specpipeline_ln22 = specpipeline void @_ssdm_op_SpecPipeline, i32 5, i32 0, i32 0, i32 0, void @empty_13
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln22"/></StgValue>
@@ -436,7 +436,7 @@ for.inc.i6.i.split:3 %speclooptripcount_ln20 = speclooptripcount void @_ssdm_op_
 
 <Node id="25" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.inc.i6.i.split:4 %specloopname_ln21 = specloopname void @_ssdm_op_SpecLoopName, void @empty_32
+for.inc.i6.i.split:4 %specloopname_ln21 = specloopname void @_ssdm_op_SpecLoopName, void @empty_46
 
 ]]></Node>
 <StgValue><ssdm name="specloopname_ln21"/></StgValue>

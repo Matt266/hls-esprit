@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'retrieve_doas_3_s'
 ================================================================
-* Date:           Sat Jul 12 09:43:57 2025
+* Date:           Wed Jul 16 14:07:20 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -80,10 +80,10 @@
     +-----------------------------------------------------+------------------------------------------+---------+----+-----+------+-----+
     |grp_atan2_cordic_float_s_fu_193                      |atan2_cordic_float_s                      |        4|   2|  823|  3205|    0|
     |grp_atan2_cordic_float_s_fu_203                      |atan2_cordic_float_s                      |        4|   2|  823|  3205|    0|
-    |fdiv_32ns_32ns_32_9_no_dsp_1_U1152                   |fdiv_32ns_32ns_32_9_no_dsp_1              |        0|   0|    0|     0|    0|
     |fdiv_32ns_32ns_32_9_no_dsp_1_U1153                   |fdiv_32ns_32ns_32_9_no_dsp_1              |        0|   0|    0|     0|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U1150                  |fmul_32ns_32ns_32_3_max_dsp_1             |        0|   3|  128|   135|    0|
+    |fdiv_32ns_32ns_32_9_no_dsp_1_U1154                   |fdiv_32ns_32ns_32_9_no_dsp_1              |        0|   0|    0|     0|    0|
     |fmul_32ns_32ns_32_3_max_dsp_1_U1151                  |fmul_32ns_32ns_32_3_max_dsp_1             |        0|   3|  128|   135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U1152                  |fmul_32ns_32ns_32_3_max_dsp_1             |        0|   3|  128|   135|    0|
     |grp_generic_asin_float_s_fu_215                      |generic_asin_float_s                      |        4|   0|  456|  4448|    0|
     |grp_generic_asin_float_s_fu_222                      |generic_asin_float_s                      |        4|   0|  456|  4448|    0|
     |grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185  |retrieve_doas_3_Pipeline_VITIS_LOOP_18_1  |        0|   0|    7|    67|    0|
@@ -180,7 +180,7 @@
     |reg_270                                                           |  32|   0|   32|          0|
     |reg_276                                                           |  32|   0|   32|          0|
     |tmp_58_i_reg_372                                                  |  32|   0|   32|          0|
-    |tmp_i_107_reg_367                                                 |  32|   0|   32|          0|
+    |tmp_i_108_reg_367                                                 |  32|   0|   32|          0|
     |tmp_i_reg_362                                                     |  32|   0|   32|          0|
     |x_assign_1_reg_352                                                |  32|   0|   32|          0|
     |x_assign_2_reg_357                                                |  32|   0|   32|          0|

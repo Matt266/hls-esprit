@@ -4448,7 +4448,7 @@ entry_ifconv:284 %trunc_ln657 = trunc i10 %r_exp_2
 
 <Node id="10" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-entry_ifconv:0 %specpipeline_ln293 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14
+entry_ifconv:0 %specpipeline_ln293 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_13
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln293"/></StgValue>
@@ -6214,7 +6214,7 @@ entry_ifconv:310 %ret_ln661 = ret i32 %retval_2
 </dataflow>
 <dataflow id="1113" from="StgValue_1110" to="specpipeline_ln293" fromId="1110" toId="301">
 </dataflow>
-<dataflow id="1115" from="empty_14" to="specpipeline_ln293" fromId="1114" toId="301">
+<dataflow id="1115" from="empty_13" to="specpipeline_ln293" fromId="1114" toId="301">
 </dataflow>
 <dataflow id="1117" from="_ssdm_op_BitConcatenate.i32.i1.i31" to="t" fromId="1116" toId="302">
 </dataflow>

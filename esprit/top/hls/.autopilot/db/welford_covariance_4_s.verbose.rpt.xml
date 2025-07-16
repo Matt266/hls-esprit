@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'welford_covariance_4_s'" level="0">
-<item name = "Date">Sat Jul 12 09:42:32 2025
+<item name = "Date">Wed Jul 16 14:05:57 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -67,13 +67,13 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="faddfsub_32ns_32ns_32_4_full_dsp_1_U258">faddfsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
 <column name="faddfsub_32ns_32ns_32_4_full_dsp_1_U259">faddfsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
-<column name="fdiv_32ns_32ns_32_9_no_dsp_1_U260">fdiv_32ns_32ns_32_9_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="faddfsub_32ns_32ns_32_4_full_dsp_1_U260">faddfsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
 <column name="fdiv_32ns_32ns_32_9_no_dsp_1_U261">fdiv_32ns_32ns_32_9_no_dsp_1, 0, 0, 0, 0, 0</column>
-<column name="fsub_32ns_32ns_32_4_full_dsp_1_U256">fsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
+<column name="fdiv_32ns_32ns_32_9_no_dsp_1_U262">fdiv_32ns_32ns_32_9_no_dsp_1, 0, 0, 0, 0, 0</column>
 <column name="fsub_32ns_32ns_32_4_full_dsp_1_U257">fsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
-<column name="sitofp_32ns_32_4_no_dsp_1_U255">sitofp_32ns_32_4_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="fsub_32ns_32ns_32_4_full_dsp_1_U258">fsub_32ns_32ns_32_4_full_dsp_1, 0, 2, 227, 214, 0</column>
+<column name="sitofp_32ns_32_4_no_dsp_1_U256">sitofp_32ns_32_4_no_dsp_1, 0, 0, 0, 0, 0</column>
 <column name="grp_welford_covariance_4_Pipeline_calc_mean_next_fu_386">welford_covariance_4_Pipeline_calc_mean_next, 0, 0, 745, 340, 0</column>
 <column name="grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503">welford_covariance_4_Pipeline_output_row_output_col, 0, 0, 160, 348, 0</column>
 <column name="grp_welford_covariance_4_Pipeline_read_data_vector_fu_364">welford_covariance_4_Pipeline_read_data_vector, 0, 0, 264, 143, 0</column>

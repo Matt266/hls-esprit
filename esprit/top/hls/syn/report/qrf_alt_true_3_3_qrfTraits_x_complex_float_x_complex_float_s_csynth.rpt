@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s'
 ================================================================
-* Date:           Sat Jul 12 09:43:15 2025
+* Date:           Wed Jul 16 14:06:40 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -84,13 +84,13 @@
     +------------------------------------------------------------------------------------+-------------------------------------------------------------------------+---------+----+-------+------+-----+
     |                                      Instance                                      |                                  Module                                 | BRAM_18K| DSP|   FF  |  LUT | URAM|
     +------------------------------------------------------------------------------------+-------------------------------------------------------------------------+---------+----+-------+------+-----+
-    |faddfsub_32ns_32ns_32_4_full_dsp_1_U767                                             |faddfsub_32ns_32ns_32_4_full_dsp_1                                       |        0|   2|    227|   214|    0|
     |faddfsub_32ns_32ns_32_4_full_dsp_1_U768                                             |faddfsub_32ns_32ns_32_4_full_dsp_1                                       |        0|   2|    227|   214|    0|
     |faddfsub_32ns_32ns_32_4_full_dsp_1_U769                                             |faddfsub_32ns_32ns_32_4_full_dsp_1                                       |        0|   2|    227|   214|    0|
-    |fmul_32ns_32ns_32_3_max_dsp_1_U770                                                  |fmul_32ns_32ns_32_3_max_dsp_1                                            |        0|   3|    128|   135|    0|
+    |faddfsub_32ns_32ns_32_4_full_dsp_1_U770                                             |faddfsub_32ns_32ns_32_4_full_dsp_1                                       |        0|   2|    227|   214|    0|
     |fmul_32ns_32ns_32_3_max_dsp_1_U771                                                  |fmul_32ns_32ns_32_3_max_dsp_1                                            |        0|   3|    128|   135|    0|
     |fmul_32ns_32ns_32_3_max_dsp_1_U772                                                  |fmul_32ns_32ns_32_3_max_dsp_1                                            |        0|   3|    128|   135|    0|
     |fmul_32ns_32ns_32_3_max_dsp_1_U773                                                  |fmul_32ns_32ns_32_3_max_dsp_1                                            |        0|   3|    128|   135|    0|
+    |fmul_32ns_32ns_32_3_max_dsp_1_U774                                                  |fmul_32ns_32ns_32_3_max_dsp_1                                            |        0|   3|    128|   135|    0|
     |grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249   |qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations   |        0|   0|  13373|  1963|    0|
     |grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop_fu_295  |qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop  |        0|   0|      5|    90|    0|
     |grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_236     |qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i     |        0|   0|      9|   132|    0|
@@ -139,7 +139,7 @@
     |add_ln783_fu_373_p2     |         +|   0|  0|  10|           3|           1|
     |add_ln849_fu_586_p2     |         +|   0|  0|   9|           2|           1|
     |seq_cnt_1_fu_402_p2     |         +|   0|  0|  39|          32|          32|
-    |empty_119_fu_342_p2     |         -|   0|  0|  12|           4|           4|
+    |empty_120_fu_342_p2     |         -|   0|  0|  12|           4|           4|
     |sub_ln842_1_fu_562_p2   |         -|   0|  0|  12|           4|           4|
     |sub_ln842_fu_539_p2     |         -|   0|  0|  12|           4|           4|
     |sub_ln856_fu_604_p2     |         -|   0|  0|  12|           4|           4|
@@ -245,8 +245,8 @@
     |ap_CS_fsm                                                                                        |  11|   0|   11|          0|
     |batch_num_fu_162                                                                                 |   3|   0|    3|          0|
     |cmp60_reg_716                                                                                    |   1|   0|    1|          0|
-    |empty_119_reg_684                                                                                |   4|   0|    4|          0|
-    |empty_123_reg_788                                                                                |  32|   0|   32|          0|
+    |empty_120_reg_684                                                                                |   4|   0|    4|          0|
+    |empty_124_reg_788                                                                                |  32|   0|   32|          0|
     |grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_calc_rotations_fu_249_ap_start_reg   |   1|   0|    1|          0|
     |grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_assign_loop_fu_295_ap_start_reg  |   1|   0|    1|          0|
     |grp_qrf_alt_true_3_3_qrfTraits_x_complex_x_complex_Pipeline_col_copy_r_i_fu_236_ap_start_reg     |   1|   0|    1|          0|

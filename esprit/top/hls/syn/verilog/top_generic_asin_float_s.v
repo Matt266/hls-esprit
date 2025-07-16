@@ -83,7 +83,7 @@ reg    grp_generic_asin_float_Pipeline_1_fu_169_ap_start_reg;
 wire    ap_CS_fsm_state3;
 wire   [31:0] grp_fu_177_p0;
 wire   [31:0] data_fu_180_p1;
-wire   [0:0] xor_ln67_2_fu_206_p2;
+wire   [0:0] xor_ln67_fu_206_p2;
 wire   [30:0] trunc_ln67_fu_212_p1;
 wire   [31:0] xor_ln_fu_216_p3;
 wire   [31:0] inabs_fu_224_p1;
@@ -216,7 +216,7 @@ top_fpext_32ns_64_2_no_dsp_1 #(
     .NUM_STAGE( 2 ),
     .din0_WIDTH( 32 ),
     .dout_WIDTH( 64 ))
-fpext_32ns_64_2_no_dsp_1_U1144(
+fpext_32ns_64_2_no_dsp_1_U1145(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_177_p0),
@@ -240,7 +240,7 @@ fpext_32ns_64_2_no_dsp_1_U1144(
     .def_WIDTH( 55 ),
     .sel_WIDTH( 4 ),
     .dout_WIDTH( 55 ))
-sparsemux_11_4_55_1_1_U1145(
+sparsemux_11_4_55_1_1_U1146(
     .din0(55'd0),
     .din1(sext_ln99_fu_367_p1),
     .din2(t_ph_fu_483_p6),
@@ -767,7 +767,7 @@ assign xor_ln102_fu_655_p2 = (tmp_106_fu_647_p3 ^ 1'd1);
 
 assign xor_ln108_fu_828_p2 = (bit_sel1_fu_820_p3 ^ 1'd1);
 
-assign xor_ln67_2_fu_206_p2 = (din_sign_fu_184_p3 ^ 1'd1);
+assign xor_ln67_fu_206_p2 = (din_sign_fu_184_p3 ^ 1'd1);
 
 assign xor_ln99_1_fu_441_p2 = (or_ln99_fu_435_p2 ^ 1'd1);
 
@@ -777,7 +777,7 @@ assign xor_ln99_fu_423_p2 = (icmp_ln99_fu_329_p2 ^ 1'd1);
 
 assign xor_ln9_fu_838_p3 = {{xor_ln108_fu_828_p2}, {trunc_ln108_fu_834_p1}};
 
-assign xor_ln_fu_216_p3 = {{xor_ln67_2_fu_206_p2}, {trunc_ln67_fu_212_p1}};
+assign xor_ln_fu_216_p3 = {{xor_ln67_fu_206_p2}, {trunc_ln67_fu_212_p1}};
 
 assign zext_ln102_1_fu_717_p1 = sub_ln102_2_fu_711_p2;
 

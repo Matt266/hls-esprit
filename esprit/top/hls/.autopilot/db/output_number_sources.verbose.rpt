@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'output_number_sources'
 ================================================================
-* Date:           Sat Jul 12 09:43:58 2025
+* Date:           Wed Jul 16 14:07:21 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -162,9 +162,9 @@ IsGatedGlobalClock: 0
 * FSM state operations: 
 
 State 1 <SV = 0> <Delay = 3.67>
-ST_1 : Operation 2 [1/1] (1.83ns)   --->   "%numberSourceIn_read = read i2 @_ssdm_op_Read.ap_auto.i2, i2 %numberSourceIn" [./esprit.hpp:23->./esprit.hpp:60]   --->   Operation 2 'read' 'numberSourceIn_read' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
-ST_1 : Operation 3 [1/1] (1.83ns)   --->   "%write_ln24 = write void @_ssdm_op_Write.ap_auto.i2P0A, i2 %numberSourcesOut, i2 %numberSourceIn_read" [./esprit.hpp:24->./esprit.hpp:60]   --->   Operation 3 'write' 'write_ln24' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
-ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%ret_ln60 = ret" [./esprit.hpp:60]   --->   Operation 4 'ret' 'ret_ln60' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 2 [1/1] (1.83ns)   --->   "%numberSourceIn_read = read i2 @_ssdm_op_Read.ap_auto.i2, i2 %numberSourceIn" [./esprit.hpp:23->./esprit.hpp:59]   --->   Operation 2 'read' 'numberSourceIn_read' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_1 : Operation 3 [1/1] (1.83ns)   --->   "%write_ln24 = write void @_ssdm_op_Write.ap_auto.i2P0A, i2 %numberSourcesOut, i2 %numberSourceIn_read" [./esprit.hpp:24->./esprit.hpp:59]   --->   Operation 3 'write' 'write_ln24' <Predicate = true> <Delay = 1.83> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%ret_ln59 = ret" [./esprit.hpp:59]   --->   Operation 4 'ret' 'ret_ln59' <Predicate = true> <Delay = 0.00>
 
 
 ============================================================
@@ -188,7 +188,7 @@ Port [ numberSourcesOut]:  wired=1; compound=0; hidden=0; nouse=0; global=0; sta
 <method=bitvector/>
 numberSourceIn_read (read ) [ 00]
 write_ln24          (write) [ 00]
-ret_ln60            (ret  ) [ 00]
+ret_ln59            (ret  ) [ 00]
 </LifeTime>
 
 <model>

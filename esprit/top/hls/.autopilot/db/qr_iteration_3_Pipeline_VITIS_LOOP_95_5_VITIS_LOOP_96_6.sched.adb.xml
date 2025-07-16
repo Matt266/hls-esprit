@@ -70,7 +70,7 @@ newFuncRoot:2 %indvar_flatten13 = alloca i32 1
 
 <Node id="6" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm_i, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTinStrm_i, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -85,7 +85,7 @@ newFuncRoot:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i
 
 <Node id="7" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-newFuncRoot:4 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTempPhiStrm, void @empty_28, i32 0, i32 0, void @empty_14, i32 0, i32 0, void @empty_14, void @empty_14, void @empty_14, i32 0, i32 0, i32 0, i32 0, void @empty_14, void @empty_14, i32 4294967295, i32 0, i32 0
+newFuncRoot:4 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %matrixTempPhiStrm, void @empty_38, i32 0, i32 0, void @empty_13, i32 0, i32 0, void @empty_13, void @empty_13, void @empty_13, i32 0, i32 0, i32 0, i32 0, void @empty_13, void @empty_13, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -477,7 +477,7 @@ for.inc46.i:4 %speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoop
 
 <Node id="26" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.inc46.i:8 %specpipeline_ln97 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_14
+for.inc46.i:8 %specpipeline_ln97 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_13
 
 ]]></Node>
 <StgValue><ssdm name="specpipeline_ln97"/></StgValue>
@@ -508,7 +508,7 @@ for.inc46.i:9 %matrixTinStrm_i_read = read i64 @_ssdm_op_Read.ap_fifo.volatile.i
 
 <Node id="31" bw="32" op_0_bw="32" op_1_bw="0">
 <![CDATA[
-xlx_occurrence.if.then.2:0 %rbegin_i = specregionbegin i32 @_ssdm_op_SpecRegionBegin, void @empty_16
+xlx_occurrence.if.then.2:0 %rbegin_i = specregionbegin i32 @_ssdm_op_SpecRegionBegin, void @empty_15
 
 ]]></Node>
 <StgValue><ssdm name="rbegin_i"/></StgValue>
@@ -540,7 +540,7 @@ xlx_occurrence.if.then.2:1 %write_ln100 = write void @_ssdm_op_Write.ap_fifo.vol
 
 <Node id="33" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="0">
 <![CDATA[
-xlx_occurrence.if.then.2:2 %specoccurrence_ln101 = specoccurrence void @_ssdm_op_SpecOccurrence, i64 3, void @empty_14
+xlx_occurrence.if.then.2:2 %specoccurrence_ln101 = specoccurrence void @_ssdm_op_SpecOccurrence, i64 3, void @empty_13
 
 ]]></Node>
 <StgValue><ssdm name="specoccurrence_ln101"/></StgValue>
@@ -556,7 +556,7 @@ xlx_occurrence.if.then.2:2 %specoccurrence_ln101 = specoccurrence void @_ssdm_op
 
 <Node id="34" bw="32" op_0_bw="32" op_1_bw="0" op_2_bw="32">
 <![CDATA[
-xlx_occurrence.if.then.2:3 %rend_i = specregionend i32 @_ssdm_op_SpecRegionEnd, void @empty_16, i32 %rbegin_i
+xlx_occurrence.if.then.2:3 %rend_i = specregionend i32 @_ssdm_op_SpecRegionEnd, void @empty_15, i32 %rbegin_i
 
 ]]></Node>
 <StgValue><ssdm name="rend_i"/></StgValue>

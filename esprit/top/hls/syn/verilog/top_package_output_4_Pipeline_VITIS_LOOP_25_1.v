@@ -65,11 +65,11 @@ wire    ap_loop_exit_ready;
 reg    ap_ready_int;
 reg    vectorDoAsStrm_blk_n;
 wire    ap_block_pp0_stage0;
-wire   [63:0] zext_ln28_fu_98_p1;
-reg   [63:0] zext_ln28_reg_118;
+wire   [63:0] zext_ln33_fu_98_p1;
+reg   [63:0] zext_ln33_reg_118;
 reg    ap_block_pp0_stage0_11001;
 reg   [1:0] i_fu_40;
-wire   [1:0] add_ln28_fu_92_p2;
+wire   [1:0] add_ln33_fu_92_p2;
 wire    ap_loop_init;
 reg   [1:0] ap_sig_allocacmp_i_14;
 reg    vectorDoAsStrm_read_local;
@@ -145,7 +145,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         if (((icmp_ln25_fu_86_p2 == 1'd0) & (ap_enable_reg_pp0_iter0 == 1'b1))) begin
-            i_fu_40 <= add_ln28_fu_92_p2;
+            i_fu_40 <= add_ln33_fu_92_p2;
         end else if ((ap_loop_init == 1'b1)) begin
             i_fu_40 <= 2'd0;
         end
@@ -154,7 +154,7 @@ end
 
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        zext_ln28_reg_118[1 : 0] <= zext_ln28_fu_98_p1[1 : 0];
+        zext_ln33_reg_118[1 : 0] <= zext_ln33_fu_98_p1[1 : 0];
     end
 end
 
@@ -265,7 +265,7 @@ always @ (*) begin
     endcase
 end
 
-assign add_ln28_fu_92_p2 = (ap_sig_allocacmp_i_14 + 2'd1);
+assign add_ln33_fu_92_p2 = (ap_sig_allocacmp_i_14 + 2'd1);
 
 assign ap_CS_fsm_pp0_stage0 = ap_CS_fsm[32'd0];
 
@@ -295,7 +295,7 @@ assign ap_ready = ap_ready_sig;
 
 assign icmp_ln25_fu_86_p2 = ((ap_sig_allocacmp_i_14 == 2'd3) ? 1'b1 : 1'b0);
 
-assign packet_data_address0 = zext_ln28_reg_118;
+assign packet_data_address0 = zext_ln33_reg_118;
 
 assign packet_data_ce0 = packet_data_ce0_local;
 
@@ -303,7 +303,7 @@ assign packet_data_d0 = vectorDoAsStrm_dout;
 
 assign packet_data_we0 = packet_data_we0_local;
 
-assign packet_last_address0 = zext_ln28_fu_98_p1;
+assign packet_last_address0 = zext_ln33_fu_98_p1;
 
 assign packet_last_ce0 = packet_last_ce0_local;
 
@@ -313,10 +313,10 @@ assign packet_last_we0 = packet_last_we0_local;
 
 assign vectorDoAsStrm_read = vectorDoAsStrm_read_local;
 
-assign zext_ln28_fu_98_p1 = add_ln28_fu_92_p2;
+assign zext_ln33_fu_98_p1 = add_ln33_fu_92_p2;
 
 always @ (posedge ap_clk) begin
-    zext_ln28_reg_118[63:2] <= 62'b00000000000000000000000000000000000000000000000000000000000000;
+    zext_ln33_reg_118[63:2] <= 62'b00000000000000000000000000000000000000000000000000000000000000;
 end
 
 endmodule //top_package_output_4_Pipeline_VITIS_LOOP_25_1
