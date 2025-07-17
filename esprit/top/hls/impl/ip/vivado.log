@@ -1,0 +1,140 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Thu Jul 17 08:28:01 2025
+# Process ID: 22264
+# Current directory: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/impl/ip
+# Command line: vivado.exe -notrace -mode batch -source run_ippack.tcl
+# Log file: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/impl/ip/vivado.log
+# Journal file: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/impl/ip\vivado.jou
+# Running On        :Laptop-Matt
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26100
+# Processor Detail  :11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz
+# CPU Frequency     :2995 MHz
+# CPU Physical cores:4
+# CPU Logical cores :8
+# Host memory       :16872 MB
+# Swap memory       :11811 MB
+# Total Virtual     :28683 MB
+# Available Virtual :11016 MB
+#-----------------------------------------------------------
+source run_ippack.tcl -notrace
+INFO: calling package_hls_ip ip_types=vitis sysgen json_file=C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/hls_data.json outdir=C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/impl/ip srcdir=C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls sort_interfaces_ports=false
+INFO: Copied 1 ipmisc file(s) to C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/impl/ip/misc
+INFO: Copied 235 verilog file(s) to C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/impl/ip/hdl/verilog
+INFO: Copied 213 vhdl file(s) to C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/impl/ip/hdl/vhdl
+INFO: Copied 10 swdriver file(s) to C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/impl/ip/drivers
+Generating 13 subcores in C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/impl/ip/hdl/ip.tmp:
+impl/misc/top_dadd_64ns_64ns_64_5_full_dsp_1_ip.tcl
+impl/misc/top_dmul_64ns_64ns_64_5_max_dsp_1_ip.tcl
+impl/misc/top_fadd_32ns_32ns_32_4_full_dsp_1_ip.tcl
+impl/misc/top_faddfsub_32ns_32ns_32_4_full_dsp_1_ip.tcl
+impl/misc/top_fcmp_32ns_32ns_1_2_no_dsp_1_ip.tcl
+impl/misc/top_fdiv_32ns_32ns_32_9_no_dsp_1_ip.tcl
+impl/misc/top_flog_32ns_32ns_32_9_full_dsp_1_ip.tcl
+impl/misc/top_fmul_32ns_32ns_32_3_max_dsp_1_ip.tcl
+impl/misc/top_fpext_32ns_64_2_no_dsp_1_ip.tcl
+impl/misc/top_fptrunc_64ns_32_2_no_dsp_1_ip.tcl
+impl/misc/top_fsqrt_32ns_32ns_32_8_no_dsp_1_ip.tcl
+impl/misc/top_fsub_32ns_32ns_32_4_full_dsp_1_ip.tcl
+impl/misc/top_sitofp_32ns_32_4_no_dsp_1_ip.tcl
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
+Current project path is 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/impl/ip/hdl/ip.tmp'
+create_project: Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 617.156 ; gain = 202.438
+INFO: Using COE_DIR=C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/impl/ip/hdl/verilog
+INFO: Generating top_dadd_64ns_64ns_64_5_full_dsp_1_ip via file impl/misc/top_dadd_64ns_64ns_64_5_full_dsp_1_ip.tcl
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+WARNING: [IP_Flow 19-4832] The IP name 'top_dadd_64ns_64ns_64_5_full_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'top_dadd_64ns_64ns_64_5_full_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'top_dadd_64ns_64ns_64_5_full_dsp_1_ip'...
+INFO: Done generating top_dadd_64ns_64ns_64_5_full_dsp_1_ip via file impl/misc/top_dadd_64ns_64ns_64_5_full_dsp_1_ip.tcl
+INFO: Generating top_dmul_64ns_64ns_64_5_max_dsp_1_ip via file impl/misc/top_dmul_64ns_64ns_64_5_max_dsp_1_ip.tcl
+WARNING: [IP_Flow 19-4832] The IP name 'top_dmul_64ns_64ns_64_5_max_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'top_dmul_64ns_64ns_64_5_max_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'top_dmul_64ns_64ns_64_5_max_dsp_1_ip'...
+INFO: Done generating top_dmul_64ns_64ns_64_5_max_dsp_1_ip via file impl/misc/top_dmul_64ns_64ns_64_5_max_dsp_1_ip.tcl
+INFO: Generating top_fadd_32ns_32ns_32_4_full_dsp_1_ip via file impl/misc/top_fadd_32ns_32ns_32_4_full_dsp_1_ip.tcl
+WARNING: [IP_Flow 19-4832] The IP name 'top_fadd_32ns_32ns_32_4_full_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'top_fadd_32ns_32ns_32_4_full_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'top_fadd_32ns_32ns_32_4_full_dsp_1_ip'...
+INFO: Done generating top_fadd_32ns_32ns_32_4_full_dsp_1_ip via file impl/misc/top_fadd_32ns_32ns_32_4_full_dsp_1_ip.tcl
+INFO: Generating top_faddfsub_32ns_32ns_32_4_full_dsp_1_ip via file impl/misc/top_faddfsub_32ns_32ns_32_4_full_dsp_1_ip.tcl
+WARNING: [IP_Flow 19-4832] The IP name 'top_faddfsub_32ns_32ns_32_4_full_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'top_faddfsub_32ns_32ns_32_4_full_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'top_faddfsub_32ns_32ns_32_4_full_dsp_1_ip'...
+INFO: Done generating top_faddfsub_32ns_32ns_32_4_full_dsp_1_ip via file impl/misc/top_faddfsub_32ns_32ns_32_4_full_dsp_1_ip.tcl
+INFO: Generating top_fcmp_32ns_32ns_1_2_no_dsp_1_ip via file impl/misc/top_fcmp_32ns_32ns_1_2_no_dsp_1_ip.tcl
+WARNING: [IP_Flow 19-4832] The IP name 'top_fcmp_32ns_32ns_1_2_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'top_fcmp_32ns_32ns_1_2_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'top_fcmp_32ns_32ns_1_2_no_dsp_1_ip'...
+INFO: Done generating top_fcmp_32ns_32ns_1_2_no_dsp_1_ip via file impl/misc/top_fcmp_32ns_32ns_1_2_no_dsp_1_ip.tcl
+INFO: Generating top_fdiv_32ns_32ns_32_9_no_dsp_1_ip via file impl/misc/top_fdiv_32ns_32ns_32_9_no_dsp_1_ip.tcl
+WARNING: [IP_Flow 19-4832] The IP name 'top_fdiv_32ns_32ns_32_9_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'top_fdiv_32ns_32ns_32_9_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'top_fdiv_32ns_32ns_32_9_no_dsp_1_ip'...
+INFO: Done generating top_fdiv_32ns_32ns_32_9_no_dsp_1_ip via file impl/misc/top_fdiv_32ns_32ns_32_9_no_dsp_1_ip.tcl
+INFO: Generating top_flog_32ns_32ns_32_9_full_dsp_1_ip via file impl/misc/top_flog_32ns_32ns_32_9_full_dsp_1_ip.tcl
+WARNING: [IP_Flow 19-4832] The IP name 'top_flog_32ns_32ns_32_9_full_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'top_flog_32ns_32ns_32_9_full_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'top_flog_32ns_32ns_32_9_full_dsp_1_ip'...
+INFO: Done generating top_flog_32ns_32ns_32_9_full_dsp_1_ip via file impl/misc/top_flog_32ns_32ns_32_9_full_dsp_1_ip.tcl
+INFO: Generating top_fmul_32ns_32ns_32_3_max_dsp_1_ip via file impl/misc/top_fmul_32ns_32ns_32_3_max_dsp_1_ip.tcl
+WARNING: [IP_Flow 19-4832] The IP name 'top_fmul_32ns_32ns_32_3_max_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'top_fmul_32ns_32ns_32_3_max_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'top_fmul_32ns_32ns_32_3_max_dsp_1_ip'...
+INFO: Done generating top_fmul_32ns_32ns_32_3_max_dsp_1_ip via file impl/misc/top_fmul_32ns_32ns_32_3_max_dsp_1_ip.tcl
+INFO: Generating top_fpext_32ns_64_2_no_dsp_1_ip via file impl/misc/top_fpext_32ns_64_2_no_dsp_1_ip.tcl
+WARNING: [IP_Flow 19-4832] The IP name 'top_fpext_32ns_64_2_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'top_fpext_32ns_64_2_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'top_fpext_32ns_64_2_no_dsp_1_ip'...
+INFO: Done generating top_fpext_32ns_64_2_no_dsp_1_ip via file impl/misc/top_fpext_32ns_64_2_no_dsp_1_ip.tcl
+INFO: Generating top_fptrunc_64ns_32_2_no_dsp_1_ip via file impl/misc/top_fptrunc_64ns_32_2_no_dsp_1_ip.tcl
+WARNING: [IP_Flow 19-4832] The IP name 'top_fptrunc_64ns_32_2_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'top_fptrunc_64ns_32_2_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'top_fptrunc_64ns_32_2_no_dsp_1_ip'...
+INFO: Done generating top_fptrunc_64ns_32_2_no_dsp_1_ip via file impl/misc/top_fptrunc_64ns_32_2_no_dsp_1_ip.tcl
+INFO: Generating top_fsqrt_32ns_32ns_32_8_no_dsp_1_ip via file impl/misc/top_fsqrt_32ns_32ns_32_8_no_dsp_1_ip.tcl
+WARNING: [IP_Flow 19-4832] The IP name 'top_fsqrt_32ns_32ns_32_8_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'top_fsqrt_32ns_32ns_32_8_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'top_fsqrt_32ns_32ns_32_8_no_dsp_1_ip'...
+INFO: Done generating top_fsqrt_32ns_32ns_32_8_no_dsp_1_ip via file impl/misc/top_fsqrt_32ns_32ns_32_8_no_dsp_1_ip.tcl
+INFO: Generating top_fsub_32ns_32ns_32_4_full_dsp_1_ip via file impl/misc/top_fsub_32ns_32ns_32_4_full_dsp_1_ip.tcl
+WARNING: [IP_Flow 19-4832] The IP name 'top_fsub_32ns_32ns_32_4_full_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'top_fsub_32ns_32ns_32_4_full_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'top_fsub_32ns_32ns_32_4_full_dsp_1_ip'...
+INFO: Done generating top_fsub_32ns_32ns_32_4_full_dsp_1_ip via file impl/misc/top_fsub_32ns_32ns_32_4_full_dsp_1_ip.tcl
+INFO: Generating top_sitofp_32ns_32_4_no_dsp_1_ip via file impl/misc/top_sitofp_32ns_32_4_no_dsp_1_ip.tcl
+WARNING: [IP_Flow 19-4832] The IP name 'top_sitofp_32ns_32_4_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'top_sitofp_32ns_32_4_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'top_sitofp_32ns_32_4_no_dsp_1_ip'...
+INFO: Done generating top_sitofp_32ns_32_4_no_dsp_1_ip via file impl/misc/top_sitofp_32ns_32_4_no_dsp_1_ip.tcl
+INFO: Import ports from HDL: C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/impl/ip/hdl/vhdl/top.vhd (top)
+INFO: Add axi4lite interface s_axi_control
+INFO: Add clock interface ap_clk
+INFO: Add reset interface ap_rst_n
+INFO: Add interrupt interface interrupt
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+INFO: Add axi4stream interface in1_real
+INFO: Add axi4stream interface in1_imag
+INFO: Add axi4stream interface in2_real
+INFO: Add axi4stream interface in2_imag
+INFO: Add axi4stream interface in3_real
+INFO: Add axi4stream interface in3_imag
+INFO: Add axi4stream interface in4_real
+INFO: Add axi4stream interface in4_imag
+INFO: Add axi4stream interface outStrm
+INFO: Calling post_process_vitis to specialize IP
+INFO: Calling post_process_sysgen to specialize IP
+Generating sysgen info xml from json file
+ipx::update_checksums: Time (s): cpu = 00:00:00 ; elapsed = 00:00:08 . Memory (MB): peak = 709.652 ; gain = 0.000
+INFO: Created IP C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/impl/ip/component.xml
+ipx::archive_core: Time (s): cpu = 00:00:01 ; elapsed = 00:00:11 . Memory (MB): peak = 709.652 ; gain = 0.000
+INFO: Created IP archive C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/impl/ip/xilinx_com_othr_esprit_1_0.zip
+INFO: [Common 17-206] Exiting Vivado at Thu Jul 17 08:29:05 2025...

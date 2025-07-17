@@ -209,6 +209,7 @@
       "config_export -ipname=esprit",
       "config_export -version=1.0",
       "config_export -format=ip_catalog",
+      "config_export -flow=none",
       "config_debug -enable=0",
       "config_interface -s_axilite_auto_restart_counter=1",
       "config_interface -s_axilite_sw_reset=1",
@@ -233,7 +234,7 @@
     "Name": "esprit",
     "Version": "1.0",
     "DisplayName": "esprit",
-    "Revision": "2114174686",
+    "Revision": "2114174727",
     "Description": "ESPRIT DoA Estimator for Fixed-size ULAs",
     "Taxonomy": "\/VITIS_HLS_IP",
     "AutoFamilySupport": "",
@@ -562,6 +563,12 @@
       "impl\/verilog\/top_fsub_32ns_32ns_32_4_full_dsp_1.v",
       "impl\/verilog\/top_generic_asin_float_Pipeline_1.v",
       "impl\/verilog\/top_generic_asin_float_s.v",
+      "impl\/verilog\/top_hls_deadlock_detection_unit.v",
+      "impl\/verilog\/top_hls_deadlock_detector.vh",
+      "impl\/verilog\/top_hls_deadlock_idx0_monitor.v",
+      "impl\/verilog\/top_hls_deadlock_idx1_monitor.v",
+      "impl\/verilog\/top_hls_deadlock_kernel_monitor_top.vh",
+      "impl\/verilog\/top_hls_deadlock_report_unit.vh",
       "impl\/verilog\/top_least_squares_3_s.v",
       "impl\/verilog\/top_mac_muladd_13s_12ns_16s_25_4_0.v",
       "impl\/verilog\/top_matrixMultiply.v",
@@ -6903,7 +6910,7 @@
   "GenerateBdFiles": "0",
   "GenData": {
     "DataVersion": "0.2",
-    "Time": "2025-07-17 07:47:08 +0200",
+    "Time": "2025-07-17 08:27:57 +0200",
     "ToolName": "vitis_hls",
     "ToolVersion": "2024.1"
   }

@@ -859,4 +859,16 @@ assign receive_input_U0_ap_continue = 1'b1;
 
 assign receive_input_U0_ap_start = (internal_args_num_snapshots_1_loc_channel_empty_n & args_invert_channel_load_loc_channel_empty_n);
 
+
+reg find_df_deadlock = 0;
+// synthesis translate_off
+`include "top_hls_deadlock_detector.vh"
+// synthesis translate_on
+
+reg find_kernel_block = 0;
+// synthesis translate_off
+`include "top_hls_deadlock_kernel_monitor_top.vh"
+// synthesis translate_on
+
 endmodule //top
+

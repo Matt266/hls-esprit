@@ -1,0 +1,11 @@
+Float Machine precision: 1.19209e-07
+Running Test Cases...
+Welford Covariance Return Value: 0
+EVD Return Value: 0
+Least Squares Return Value: 0
+DoA Retrieval Return Value: 0
+MDL Return Value: 0
+ESPRIT Return Value: 0
+Top Return Value: 0
+Finished All Test Cases!
+INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 2000
