@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin_3'
 ================================================================
-* Date:           Wed Jul 16 14:04:19 2025
+* Date:           Thu Jul 17 07:44:01 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -694,7 +694,7 @@ The critical path consists of the following:
 
  <State 8>: 7.057ns
 The critical path consists of the following:
-	'fdiv' operation 32 bit ('x1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:246->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:410->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:796) [232]  (7.057 ns)
+	'fdiv' operation 32 bit ('x1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:246->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:393->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:796) [152]  (7.057 ns)
 
  <State 9>: 7.057ns
 The critical path consists of the following:
@@ -706,7 +706,7 @@ The critical path consists of the following:
 
  <State 11>: 7.057ns
 The critical path consists of the following:
-	'fdiv' operation 32 bit ('x1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:246->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:393->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:796) [152]  (7.057 ns)
+	'fdiv' operation 32 bit ('x1', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:246->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:410->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:796) [232]  (7.057 ns)
 
  <State 12>: 7.057ns
 The critical path consists of the following:
@@ -835,7 +835,7 @@ The critical path consists of the following:
 
  <State 43>: 7.057ns
 The critical path consists of the following:
-	'fdiv' operation 32 bit ('tmp.re', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:418->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:796) [251]  (7.057 ns)
+	'fdiv' operation 32 bit ('tmp.re', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:133->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:157->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:399->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:796) [172]  (7.057 ns)
 
  <State 44>: 7.057ns
 The critical path consists of the following:

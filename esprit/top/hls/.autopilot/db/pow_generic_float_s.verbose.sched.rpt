@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'pow_generic_float_s'
 ================================================================
-* Date:           Wed Jul 16 14:04:37 2025
+* Date:           Thu Jul 17 07:44:14 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -466,7 +466,7 @@ The critical path consists of the following:
 
  <State 5>: 6.148ns
 The critical path consists of the following:
-	'add' operation 9 bit ('b_exp', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:486) [112]  (0.765 ns)
+	'add' operation 9 bit ('b_exp', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/src/hls\utils/x_hls_utils.h:317->C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:305) [21]  (0.765 ns)
 	'select' operation 9 bit ('b_exp', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:484) [114]  (0.398 ns)
 	'mul' operation 52 bit ('Elog2', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:494) [116]  (3.900 ns)
 	'add' operation 64 bit ('add_ln525_1', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:525) [204]  (1.085 ns)
@@ -474,13 +474,14 @@ The critical path consists of the following:
  <State 6>: 6.517ns
 The critical path consists of the following:
 	'mul' operation 66 bit ('m_frac_l', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:539) [212]  (3.564 ns)
-	'shl' operation 67 bit ('shl_ln552', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:552) [230]  (1.535 ns)
+	'ashr' operation 67 bit ('ashr_ln553', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:553) [236]  (1.535 ns)
+	'select' operation 67 bit ('select_ln553_1', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:553) [237]  (0.000 ns)
 	'select' operation 67 bit ('select_ln553_2', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:553) [238]  (0.422 ns)
 	'mul' operation 25 bit of DSP[248] ('mul_ln563', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:563) [245]  (0.996 ns)
 
  <State 7>: 4.592ns
 The critical path consists of the following:
-	'ashr' operation 66 bit ('ashr_ln545', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:545) [219]  (1.535 ns)
+	'shl' operation 66 bit ('shl_ln545', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:545) [221]  (1.535 ns)
 	'select' operation 66 bit ('m_fix_l', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:545) [222]  (0.423 ns)
 	'ashr' operation 66 bit ('ashr_ln546', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:546) [225]  (1.535 ns)
 	'select' operation 66 bit ('m_fix_back', C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:546) [226]  (0.000 ns)

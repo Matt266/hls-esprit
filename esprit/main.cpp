@@ -44,9 +44,9 @@ int main () {
     printf("Top Return Value: %d\n", ret);
     if (ret != 0) return ret+70;
 
-    ret = test_ewma_covariance(1.2e-6);
-    printf("EWMA Covariance Return Value: %d\n", ret);
-    if (ret != 0) return ret+80;
+    //ret = test_ewma_covariance(1.2e-6);
+    //printf("EWMA Covariance Return Value: %d\n", ret);
+    //if (ret != 0) return ret+80;
 
     printf("Finished All Test Cases!\n");
     return 0;

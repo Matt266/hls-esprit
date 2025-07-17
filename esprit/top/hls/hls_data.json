@@ -233,7 +233,7 @@
     "Name": "esprit",
     "Version": "1.0",
     "DisplayName": "esprit",
-    "Revision": "2114173627",
+    "Revision": "2114174686",
     "Description": "ESPRIT DoA Estimator for Fixed-size ULAs",
     "Taxonomy": "\/VITIS_HLS_IP",
     "AutoFamilySupport": "",
@@ -275,7 +275,9 @@
       "..\/..\/test_ewma_covariance_data.hpp",
       "..\/..\/test_welford_covariance_data.hpp",
       "..\/..\/test_welford_covariance.cpp",
-      "..\/..\/test_welford_covariance.hpp"
+      "..\/..\/test_welford_covariance.hpp",
+      "..\/..\/test_ewma_covariance.cpp",
+      "..\/..\/test_ewma_covariance.hpp"
     ],
     "Vhdl": [
       "impl\/vhdl\/top_atan2_cordic_float_s.vhd",
@@ -6901,7 +6903,7 @@
   "GenerateBdFiles": "0",
   "GenData": {
     "DataVersion": "0.2",
-    "Time": "2025-07-16 14:07:48 +0200",
+    "Time": "2025-07-17 07:47:08 +0200",
     "ToolName": "vitis_hls",
     "ToolVersion": "2024.1"
   }

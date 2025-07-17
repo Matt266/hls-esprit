@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'receive_input_Pipeline_VITIS_LOOP_84_2'
 ================================================================
-* Date:           Wed Jul 16 14:04:09 2025
+* Date:           Thu Jul 17 07:43:54 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -123,7 +123,7 @@ Target clock period: 10.000ns, clock uncertainty: 2.700ns.
 The critical path consists of the following:
 	'store' operation 0 bit ('store_ln84', top.cpp:84->top.cpp:135) of constant 0 on local variable 'i', top.cpp:84->top.cpp:135 [6]  (0.427 ns)
 	'load' operation 3 bit ('i', top.cpp:84->top.cpp:135) on local variable 'i', top.cpp:84->top.cpp:135 [9]  (0.000 ns)
-	'add' operation 3 bit ('add_ln84', top.cpp:84->top.cpp:135) [11]  (0.673 ns)
+	'icmp' operation 1 bit ('icmp_ln84', top.cpp:84->top.cpp:135) [10]  (0.673 ns)
 	'store' operation 0 bit ('store_ln84', top.cpp:84->top.cpp:135) of variable 'add_ln84', top.cpp:84->top.cpp:135 on local variable 'i', top.cpp:84->top.cpp:135 [26]  (0.427 ns)
 
  <State 2>: 2.515ns

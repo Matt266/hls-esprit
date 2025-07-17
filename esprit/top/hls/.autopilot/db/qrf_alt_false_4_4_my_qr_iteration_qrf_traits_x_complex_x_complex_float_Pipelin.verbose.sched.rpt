@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qrf_alt_false_4_4_my_qr_iteration_qrf_traits_x_complex_x_complex_float_Pipelin'
 ================================================================
-* Date:           Wed Jul 16 14:04:20 2025
+* Date:           Thu Jul 17 07:44:02 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -472,7 +472,8 @@ The critical path consists of the following:
 
  <State 16>: 0.677ns
 The critical path consists of the following:
-	'store' operation 0 bit ('store_ln77', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:77->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:173->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:836) of constant 0 on array 'r_i_re' [94]  (0.677 ns)
+	'phi' operation 32 bit ('tmp.im') with incoming values : ('tmp2.im', C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:181->C:/Xilinx/Vitis_HLS/2024.1/common/technology/autopilot\hls_x_complex.h:204->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:145->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:163->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:836) [103]  (0.000 ns)
+	'store' operation 0 bit ('store_ln166', C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:166->C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/solver_L1_include_hw\qrf.hpp:836) of variable 'tmp.im' on array 'r_i_im' [104]  (0.677 ns)
 
 
 ============================================================
