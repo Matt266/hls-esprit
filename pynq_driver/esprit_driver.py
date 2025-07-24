@@ -172,13 +172,22 @@ class ESPRIT(DefaultIP):
     __INVERT_CHANNEL_INVERT_IN4_REAL = (1<<6)
     __INVERT_CHANNEL_INVERT_IN4_IMAG = (1<<7)
 
-    def __get_register_int(self, offset, len, dtype):
+    def __get_register_int(self, offset, len):
         _value = self.read(offset)
-        _value = bs.Bits(int=_value, length=len).unpack(dtype)[0]
+        _value = bs.Bits(int=_value, length=len).unpack(f"int{len}")[0]
         return _value
     
-    def __set_register_int(self, value: int, offset, len, dtype):
-        _value = bs.Bits(int=_value, length=len).unpack(dtype)[0]
+    def __set_register_int(self, value: int, offset, len):
+        _value = bs.Bits(int=value, length=len).unpack(f"int{len}")[0]
+        self.write(offset, _value)
+
+    def __get_register_uint(self, offset, len):
+        _value = self.read(offset)
+        _value = bs.Bits(uint=_value, length=len).unpack(f"uint{len}")[0]
+        return _value
+    
+    def __set_register_uint(self, value: int, offset, len):
+        _value = bs.Bits(uint=value, length=len).unpack(f"uint{len}")[0]
         self.write(offset, _value)
 
     def __get_register_float32(self, offset):
@@ -199,8 +208,11 @@ class ESPRIT(DefaultIP):
         else: 
             register.fset(self, register.fget(self) & (~flag))
 
-    def __reg_property_int(offset, len, dtype, get_func = __get_register_int, set_func = __set_register_int):
-        return property(partial(get_func, offset = offset, len = len, dtype = dtype), partial(set_func, offset = offset, len = len, dtype = dtype))
+    def __reg_property_int(offset, len, get_func = __get_register_int, set_func = __set_register_int):
+        return property(partial(get_func, offset = offset, len = len), partial(set_func, offset = offset, len = len))
+    
+    def __reg_property_uint(offset, len, get_func = __get_register_uint, set_func = __set_register_uint):
+        return property(partial(get_func, offset = offset, len = len), partial(set_func, offset = offset, len = len))
     
     def __reg_property_float32(offset, get_func = __get_register_float32, set_func = __set_register_float32):
         return property(partial(get_func, offset = offset), partial(set_func, offset = offset))
@@ -208,7 +220,7 @@ class ESPRIT(DefaultIP):
     def __flag_property(register, flag, get_func = __get_flag, set_func = __set_flag):
         return property(partial(get_func, register = register, flag = flag), partial(set_func, register = register, flag = flag))
 
-    ctrl = __reg_property_int(__CTRL_OFFSET, __CTRL_LEN, __CTRL_DTYPE)
+    ctrl = __reg_property_uint(__CTRL_OFFSET, __CTRL_LEN)
     ctrl_ap_start = __flag_property(ctrl, __CTRL_AP_START)
     ctrl_ap_done = __flag_property(ctrl, __CTRL_AP_DONE)
     ctrl_ap_idle = __flag_property(ctrl, __CTRL_AP_IDLE)
@@ -217,28 +229,28 @@ class ESPRIT(DefaultIP):
     ctrl_sw_reset = __flag_property(ctrl, __CTRL_SW_RESET)
     ctrl_interrupt = __flag_property(ctrl, __CTRL_INTERRUPT)
 
-    gier = __reg_property_int(__GIER_OFFSET, __GIER_LEN, __GIER_DTYPE)
+    gier = __reg_property_uint(__GIER_OFFSET, __GIER_LEN)
     gier_enable = __flag_property(gier, __GIER_ENABLE)
          
-    ip_ier = __reg_property_int(__IP_IER_OFFSET, __IP_IER_LEN, __IP_IER_DTYPE)
+    ip_ier = __reg_property_uint(__IP_IER_OFFSET, __IP_IER_LEN)
     ip_ier_chan0_int_en = __flag_property(ip_ier, __IP_IER_CHAN0_INT_EN)
     ip_ier_chan1_int_en = __flag_property(ip_ier, __IP_IER_CHAN1_INT_EN)
 
-    ip_isr = __reg_property_int(__IP_ISR_OFFSET, __IP_ISR_LEN, __IP_ISR_DTYPE)
+    ip_isr = __reg_property_uint(__IP_ISR_OFFSET, __IP_ISR_LEN)
     ip_isr_chan0_int_st = __flag_property(ip_isr, __IP_ISR_CHAN0_INT_ST)
     ip_isr_chan1_int_st = __flag_property(ip_isr, __IP_ISR_CHAN1_INT_ST)
 
-    auto_restart_counter = __reg_property_int(__AUTO_RESTART_COUNTER_0_OFFSET, __AUTO_RESTART_COUNTER_0_LEN, __AUTO_RESTART_COUNTER_0_DTYPE)
+    auto_restart_counter = __reg_property_uint(__AUTO_RESTART_COUNTER_0_OFFSET, __AUTO_RESTART_COUNTER_0_LEN)
 
     delta = __reg_property_float32(__DELTA_OFFSET)
     frequency = __reg_property_float32(__FREQUENCY_OFFSET)
     c = __reg_property_float32(__C_OFFSET)
-    num_snapshots = __reg_property_int(__NUM_SNAPSHOTS_OFFSET, __NUM_SNAPSHOTS_LEN, __NUM_SNAPSHOTS_DTYPE)
+    num_snapshots = __reg_property_int(__NUM_SNAPSHOTS_OFFSET, __NUM_SNAPSHOTS_LEN)
     vec_iters = __reg_property_int(__VEC_ITERS_OFFSET, __VEC_ITERS_LEN, __VEC_ITERS_DTYPE)
     val_iters = __reg_property_int(__VAL_ITERS_OFFSET, __VAL_ITERS_LEN, __VAL_ITERS_DTYPE)
-    axis_packet_size = __reg_property_int(__AXIS_PACKET_SIZE_OFFSET, __AXIS_PACKET_SIZE_LEN, __AXIS_PACKET_SIZE_DTYPE)
+    axis_packet_size = __reg_property_int(__AXIS_PACKET_SIZE_OFFSET, __AXIS_PACKET_SIZE_LEN)
 
-    invert_channel = __reg_property_int(__INVERT_CHANNEL_OFFSET, __INVERT_CHANNEL_LEN, __INVERT_CHANNEL_DTYPE)
+    invert_channel = __reg_property_uint(__INVERT_CHANNEL_OFFSET, __INVERT_CHANNEL_LEN)
     invert_in1_real = __flag_property(invert_channel, __INVERT_CHANNEL_INVERT_IN1_REAL)
     invert_in1_imag = __flag_property(invert_channel, __INVERT_CHANNEL_INVERT_IN1_IMAG)
     invert_in2_real = __flag_property(invert_channel, __INVERT_CHANNEL_INVERT_IN2_REAL)
