@@ -1,0 +1,999 @@
+True DoA: 180.0
+Wrapped DoA: 0.0
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 178.19095477386935
+Wrapped DoA: 1.8090452261306496
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 176.3819095477387
+Wrapped DoA: 3.618090452261299
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 174.57286432160805
+Wrapped DoA: 5.427135678391949
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 172.76381909547737
+Wrapped DoA: 7.236180904522627
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 170.95477386934672
+Wrapped DoA: 9.045226130653276
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 169.14572864321607
+Wrapped DoA: 10.854271356783926
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 167.33668341708542
+Wrapped DoA: 12.663316582914575
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 165.52763819095478
+Wrapped DoA: 14.472361809045225
+BeamLib estimate: [90.0]
+FPGA estimate: [72.11876712701128, 0.0, 0.0]
+ 
+True DoA: 163.71859296482413
+Wrapped DoA: 16.281407035175874
+BeamLib estimate: [82.88437537629082]
+FPGA estimate: [59.281947894167104, 0.0, 0.0]
+ 
+True DoA: 161.90954773869348
+Wrapped DoA: 18.090452261306524
+BeamLib estimate: [70.06282938967249]
+FPGA estimate: [46.5868038702132, 0.0, 0.0]
+ 
+True DoA: 160.1005025125628
+Wrapped DoA: 19.899497487437202
+BeamLib estimate: [62.78630157407777]
+FPGA estimate: [36.90673523429108, 0.0, 0.0]
+ 
+True DoA: 158.29145728643215
+Wrapped DoA: 21.70854271356785
+BeamLib estimate: [56.617347662471175]
+FPGA estimate: [28.085454975538145, 0.0, 0.0]
+ 
+True DoA: 156.4824120603015
+Wrapped DoA: 23.5175879396985
+BeamLib estimate: [51.52020412149637]
+FPGA estimate: [19.16795238341573, 0.0, 0.0]
+ 
+True DoA: 154.67336683417085
+Wrapped DoA: 25.32663316582915
+BeamLib estimate: [46.73641989291654]
+FPGA estimate: [13.631958411878696, 0.0, 0.0]
+ 
+True DoA: 152.8643216080402
+Wrapped DoA: 27.1356783919598
+BeamLib estimate: [43.18185817631981]
+FPGA estimate: [7.4966349502542915, 0.0, 0.0]
+ 
+True DoA: 151.05527638190955
+Wrapped DoA: 28.94472361809045
+BeamLib estimate: [38.86196626258116]
+FPGA estimate: [5.066684676183791, 0.0, 0.0]
+ 
+True DoA: 149.2462311557789
+Wrapped DoA: 30.7537688442211
+BeamLib estimate: [35.73267584558762]
+FPGA estimate: [3.849441913346493, 0.0, 0.0]
+ 
+True DoA: 147.43718592964825
+Wrapped DoA: 32.56281407035175
+BeamLib estimate: [32.37572260207371]
+FPGA estimate: [9.131487957892547, 0.0, 0.0]
+ 
+True DoA: 145.6281407035176
+Wrapped DoA: 34.3718592964824
+BeamLib estimate: [29.62960158712486]
+FPGA estimate: [15.569576936298212, 0.0, 0.0]
+ 
+True DoA: 143.81909547738692
+Wrapped DoA: 36.180904522613076
+BeamLib estimate: [26.860401847221745]
+FPGA estimate: [23.07760454109138, 0.0, 0.0]
+ 
+True DoA: 142.01005025125627
+Wrapped DoA: 37.989949748743726
+BeamLib estimate: [24.034122793730365]
+FPGA estimate: [31.23424925092723, 0.0, 0.0]
+ 
+True DoA: 140.20100502512562
+Wrapped DoA: 39.798994974874375
+BeamLib estimate: [21.280535424648274]
+FPGA estimate: [38.99251494828647, 0.0, 0.0]
+ 
+True DoA: 138.39195979899498
+Wrapped DoA: 41.608040201005025
+BeamLib estimate: [18.618352857978707]
+FPGA estimate: [44.23088084817256, 0.0, 0.0]
+ 
+True DoA: 136.58291457286433
+Wrapped DoA: 43.417085427135675
+BeamLib estimate: [16.021369217274952]
+FPGA estimate: [48.00073025053697, 0.0, 0.0]
+ 
+True DoA: 134.77386934673368
+Wrapped DoA: 45.226130653266324
+BeamLib estimate: [13.610714712243942]
+FPGA estimate: [50.696979684822885, 0.0, 0.0]
+ 
+True DoA: 132.964824120603
+Wrapped DoA: 47.035175879397
+BeamLib estimate: [11.331412450797055]
+FPGA estimate: [51.36439527537095, 0.0, 0.0]
+ 
+True DoA: 131.15577889447235
+Wrapped DoA: 48.84422110552765
+BeamLib estimate: [9.612732094087551]
+FPGA estimate: [51.43158927527503, 0.0, 0.0]
+ 
+True DoA: 129.3467336683417
+Wrapped DoA: 50.6532663316583
+BeamLib estimate: [8.060791458657365]
+FPGA estimate: [50.63690930788591, 0.0, 0.0]
+ 
+True DoA: 127.53768844221105
+Wrapped DoA: 52.46231155778895
+BeamLib estimate: [6.752341405822169]
+FPGA estimate: [49.041427226008196, 0.0, 0.0]
+ 
+True DoA: 125.7286432160804
+Wrapped DoA: 54.2713567839196
+BeamLib estimate: [5.741677304752647]
+FPGA estimate: [47.41450147959589, 0.0, 0.0]
+ 
+True DoA: 123.91959798994975
+Wrapped DoA: 56.08040201005025
+BeamLib estimate: [4.967811742814111]
+FPGA estimate: [46.694151233307345, 0.0, 0.0]
+ 
+True DoA: 122.1105527638191
+Wrapped DoA: 57.8894472361809
+BeamLib estimate: [4.09257447441235]
+FPGA estimate: [44.39717805302015, 0.0, 0.0]
+ 
+True DoA: 120.30150753768844
+Wrapped DoA: 59.69849246231156
+BeamLib estimate: [2.9053898080559803]
+FPGA estimate: [42.32332586498697, 0.0, 0.0]
+ 
+True DoA: 118.49246231155779
+Wrapped DoA: 61.50753768844221
+BeamLib estimate: [1.7377800321460128]
+FPGA estimate: [40.4052154561301, 0.0, 0.0]
+ 
+True DoA: 116.68341708542712
+Wrapped DoA: 63.31658291457288
+BeamLib estimate: [0.25257620198312736]
+FPGA estimate: [38.88786163070319, 0.0, 0.0]
+ 
+True DoA: 114.87437185929647
+Wrapped DoA: 65.12562814070353
+BeamLib estimate: [-1.2905900978779963]
+FPGA estimate: [37.18234179061753, 0.0, 0.0]
+ 
+True DoA: 113.06532663316582
+Wrapped DoA: 66.93467336683418
+BeamLib estimate: [-3.181795933483872]
+FPGA estimate: [35.038389741141096, 0.0, 0.0]
+ 
+True DoA: 111.25628140703517
+Wrapped DoA: 68.74371859296483
+BeamLib estimate: [-5.588513208390865]
+FPGA estimate: [33.053462583258025, 0.0, 0.0]
+ 
+True DoA: 109.44723618090453
+Wrapped DoA: 70.55276381909547
+BeamLib estimate: [-8.10553858825572]
+FPGA estimate: [31.065692937495268, 0.0, 0.0]
+ 
+True DoA: 107.63819095477386
+Wrapped DoA: 72.36180904522614
+BeamLib estimate: [-10.698633820557928]
+FPGA estimate: [29.250287322142185, 0.0, 0.0]
+ 
+True DoA: 105.82914572864321
+Wrapped DoA: 74.17085427135679
+BeamLib estimate: [-12.98918314716183]
+FPGA estimate: [27.52503659408671, 0.0, 0.0]
+ 
+True DoA: 104.02010050251256
+Wrapped DoA: 75.97989949748744
+BeamLib estimate: [-14.206110538667513]
+FPGA estimate: [26.492895810469108, 0.0, 0.0]
+ 
+True DoA: 102.21105527638191
+Wrapped DoA: 77.78894472361809
+BeamLib estimate: [-14.4622648033509]
+FPGA estimate: [26.560298171701803, 0.0, 0.0]
+ 
+True DoA: 100.40201005025125
+Wrapped DoA: 79.59798994974875
+BeamLib estimate: [-13.456173920725783]
+FPGA estimate: [28.408258889962234, 0.0, 0.0]
+ 
+True DoA: 98.5929648241206
+Wrapped DoA: 81.4070351758794
+BeamLib estimate: [-11.898640108423011]
+FPGA estimate: [31.135011117068537, 0.0, 0.0]
+ 
+True DoA: 96.78391959798995
+Wrapped DoA: 83.21608040201005
+BeamLib estimate: [-9.523054641162632]
+FPGA estimate: [35.65433997712478, 0.0, 0.0]
+ 
+True DoA: 94.9748743718593
+Wrapped DoA: 85.0251256281407
+BeamLib estimate: [-6.969978915231111]
+FPGA estimate: [40.31399469711832, 0.0, 0.0]
+ 
+True DoA: 93.16582914572864
+Wrapped DoA: 86.83417085427136
+BeamLib estimate: [-4.285521241771174]
+FPGA estimate: [43.93616501864947, 0.0, 0.0]
+ 
+True DoA: 91.35678391959799
+Wrapped DoA: 88.64321608040201
+BeamLib estimate: [-2.4542238818785607]
+FPGA estimate: [45.4261968180249, 0.0, 0.0]
+ 
+True DoA: 89.54773869346734
+Wrapped DoA: 89.54773869346734
+BeamLib estimate: [-1.2182794813800955]
+FPGA estimate: [45.236142849539924, 0.0, 0.0]
+ 
+True DoA: 87.73869346733667
+Wrapped DoA: 87.73869346733667
+BeamLib estimate: [-0.03743988499452898]
+FPGA estimate: [44.22871355063347, 0.0, 0.0]
+ 
+True DoA: 85.92964824120602
+Wrapped DoA: 85.92964824120602
+BeamLib estimate: [0.31929385309248215]
+FPGA estimate: [41.8609067412872, 0.0, 0.0]
+ 
+True DoA: 84.12060301507537
+Wrapped DoA: 84.12060301507537
+BeamLib estimate: [0.2610547302757398]
+FPGA estimate: [40.1510090771563, 0.0, 0.0]
+ 
+True DoA: 82.31155778894473
+Wrapped DoA: 82.31155778894473
+BeamLib estimate: [-0.28680890318227226]
+FPGA estimate: [37.70516365736702, 0.0, 0.0]
+ 
+True DoA: 80.50251256281406
+Wrapped DoA: 80.50251256281406
+BeamLib estimate: [-1.1717804623463883]
+FPGA estimate: [35.29733516578762, 0.0, 0.0]
+ 
+True DoA: 78.69346733668341
+Wrapped DoA: 78.69346733668341
+BeamLib estimate: [-2.5732582267748976]
+FPGA estimate: [32.71046564428138, 0.0, 0.0]
+ 
+True DoA: 76.88442211055276
+Wrapped DoA: 76.88442211055276
+BeamLib estimate: [-3.5089898830792086]
+FPGA estimate: [31.052773513503606, 0.0, 0.0]
+ 
+True DoA: 75.07537688442211
+Wrapped DoA: 75.07537688442211
+BeamLib estimate: [-4.3987417259995585]
+FPGA estimate: [31.088418552504283, 0.0, 0.0]
+ 
+True DoA: 73.26633165829145
+Wrapped DoA: 73.26633165829145
+BeamLib estimate: [-4.126495618002339]
+FPGA estimate: [32.74187236707289, 0.0, 0.0]
+ 
+True DoA: 71.4572864321608
+Wrapped DoA: 71.4572864321608
+BeamLib estimate: [-2.836131831586067]
+FPGA estimate: [37.89715418776324, 0.0, 0.0]
+ 
+True DoA: 69.64824120603015
+Wrapped DoA: 69.64824120603015
+BeamLib estimate: [-0.9687772572328451]
+FPGA estimate: [45.49448795203035, 0.0, 0.0]
+ 
+True DoA: 67.8391959798995
+Wrapped DoA: 67.8391959798995
+BeamLib estimate: [1.8409937329253112]
+FPGA estimate: [57.81145022848985, 0.0, 0.0]
+ 
+True DoA: 66.03015075376884
+Wrapped DoA: 66.03015075376884
+BeamLib estimate: [5.0310706142618224]
+FPGA estimate: [76.19849097109568, 0.0, 0.0]
+ 
+True DoA: 64.22110552763819
+Wrapped DoA: 64.22110552763819
+BeamLib estimate: [8.736211825869923]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 62.41206030150754
+Wrapped DoA: 62.41206030150754
+BeamLib estimate: [12.261776939145077]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 60.603015075376874
+Wrapped DoA: 60.603015075376874
+BeamLib estimate: [15.856986265114344]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 58.793969849246224
+Wrapped DoA: 58.793969849246224
+BeamLib estimate: [18.4583032860151]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 56.984924623115575
+Wrapped DoA: 56.984924623115575
+BeamLib estimate: [21.7457511104462]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 55.175879396984925
+Wrapped DoA: 55.175879396984925
+BeamLib estimate: [24.965748335289042]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 53.36683417085426
+Wrapped DoA: 53.36683417085426
+BeamLib estimate: [28.26223525565144]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 51.557788944723626
+Wrapped DoA: 51.557788944723626
+BeamLib estimate: [31.07883978606871]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 49.74874371859295
+Wrapped DoA: 49.74874371859295
+BeamLib estimate: [34.05745487290504]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 47.9396984924623
+Wrapped DoA: 47.9396984924623
+BeamLib estimate: [36.67033920002854]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 46.13065326633165
+Wrapped DoA: 46.13065326633165
+BeamLib estimate: [39.05068357917717]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 44.321608040201
+Wrapped DoA: 44.321608040201
+BeamLib estimate: [41.008925611653865]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 42.51256281407035
+Wrapped DoA: 42.51256281407035
+BeamLib estimate: [42.96124256566025]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 40.7035175879397
+Wrapped DoA: 40.7035175879397
+BeamLib estimate: [44.742031991190004]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 38.89447236180905
+Wrapped DoA: 38.89447236180905
+BeamLib estimate: [46.331545151308624]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 37.0854271356784
+Wrapped DoA: 37.0854271356784
+BeamLib estimate: [47.82753515497472]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 35.27638190954772
+Wrapped DoA: 35.27638190954772
+BeamLib estimate: [49.381801563963286]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 33.467336683417074
+Wrapped DoA: 33.467336683417074
+BeamLib estimate: [51.38723380251907]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 31.658291457286424
+Wrapped DoA: 31.658291457286424
+BeamLib estimate: [53.8383524674187]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 29.849246231155774
+Wrapped DoA: 29.849246231155774
+BeamLib estimate: [56.7069264986587]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 28.040201005025125
+Wrapped DoA: 28.040201005025125
+BeamLib estimate: [59.573335721992414]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 26.231155778894475
+Wrapped DoA: 26.231155778894475
+BeamLib estimate: [63.254578130197984]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 24.422110552763826
+Wrapped DoA: 24.422110552763826
+BeamLib estimate: [67.95863026992525]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 22.613065326633148
+Wrapped DoA: 22.613065326633148
+BeamLib estimate: [73.38504067794484]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 20.8040201005025
+Wrapped DoA: 20.8040201005025
+BeamLib estimate: [81.7011162740834]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 18.99497487437185
+Wrapped DoA: 18.99497487437185
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 17.1859296482412
+Wrapped DoA: 17.1859296482412
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 15.37688442211055
+Wrapped DoA: 15.37688442211055
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 13.5678391959799
+Wrapped DoA: 13.5678391959799
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 11.75879396984925
+Wrapped DoA: 11.75879396984925
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 9.949748743718601
+Wrapped DoA: 9.949748743718601
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 8.140703517587923
+Wrapped DoA: 8.140703517587923
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 6.331658291457273
+Wrapped DoA: 6.331658291457273
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 4.522613065326624
+Wrapped DoA: 4.522613065326624
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 2.7135678391959743
+Wrapped DoA: 2.7135678391959743
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: 0.9045226130653248
+Wrapped DoA: 0.9045226130653248
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -0.9045226130653248
+Wrapped DoA: -0.9045226130653248
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -2.7135678391959743
+Wrapped DoA: -2.7135678391959743
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -4.522613065326652
+Wrapped DoA: -4.522613065326652
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -6.331658291457302
+Wrapped DoA: -6.331658291457302
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -8.140703517587951
+Wrapped DoA: -8.140703517587951
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -9.949748743718601
+Wrapped DoA: -9.949748743718601
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -11.75879396984925
+Wrapped DoA: -11.75879396984925
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -13.5678391959799
+Wrapped DoA: -13.5678391959799
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -15.37688442211055
+Wrapped DoA: -15.37688442211055
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -17.1859296482412
+Wrapped DoA: -17.1859296482412
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -18.994974874371877
+Wrapped DoA: -18.994974874371877
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -20.804020100502527
+Wrapped DoA: -20.804020100502527
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -22.613065326633176
+Wrapped DoA: -22.613065326633176
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -24.422110552763826
+Wrapped DoA: -24.422110552763826
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -26.231155778894475
+Wrapped DoA: -26.231155778894475
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -28.040201005025125
+Wrapped DoA: -28.040201005025125
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -29.849246231155774
+Wrapped DoA: -29.849246231155774
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -31.658291457286452
+Wrapped DoA: -31.658291457286452
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -33.4673366834171
+Wrapped DoA: -33.4673366834171
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -35.27638190954775
+Wrapped DoA: -35.27638190954775
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -37.0854271356784
+Wrapped DoA: -37.0854271356784
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -38.89447236180905
+Wrapped DoA: -38.89447236180905
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -40.7035175879397
+Wrapped DoA: -40.7035175879397
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -42.51256281407035
+Wrapped DoA: -42.51256281407035
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -44.321608040201
+Wrapped DoA: -44.321608040201
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -46.13065326633168
+Wrapped DoA: -46.13065326633168
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -47.93969849246233
+Wrapped DoA: -47.93969849246233
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -49.748743718592976
+Wrapped DoA: -49.748743718592976
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -51.557788944723626
+Wrapped DoA: -51.557788944723626
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -53.366834170854275
+Wrapped DoA: -53.366834170854275
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -55.175879396984925
+Wrapped DoA: -55.175879396984925
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -56.984924623115575
+Wrapped DoA: -56.984924623115575
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -58.79396984924625
+Wrapped DoA: -58.79396984924625
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -60.6030150753769
+Wrapped DoA: -60.6030150753769
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -62.41206030150755
+Wrapped DoA: -62.41206030150755
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -64.2211055276382
+Wrapped DoA: -64.2211055276382
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -66.03015075376885
+Wrapped DoA: -66.03015075376885
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -67.8391959798995
+Wrapped DoA: -67.8391959798995
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -69.64824120603015
+Wrapped DoA: -69.64824120603015
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -71.4572864321608
+Wrapped DoA: -71.4572864321608
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -73.26633165829148
+Wrapped DoA: -73.26633165829148
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -75.07537688442213
+Wrapped DoA: -75.07537688442213
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -76.88442211055275
+Wrapped DoA: -76.88442211055275
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -78.6934673366834
+Wrapped DoA: -78.6934673366834
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -80.5025125628141
+Wrapped DoA: -80.5025125628141
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -82.31155778894475
+Wrapped DoA: -82.31155778894475
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -84.1206030150754
+Wrapped DoA: -84.1206030150754
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -85.92964824120605
+Wrapped DoA: -85.92964824120605
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -87.7386934673367
+Wrapped DoA: -87.7386934673367
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -89.54773869346735
+Wrapped DoA: -89.54773869346735
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -91.356783919598
+Wrapped DoA: -88.643216080402
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -93.16582914572865
+Wrapped DoA: -86.83417085427135
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -94.9748743718593
+Wrapped DoA: -85.0251256281407
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -96.78391959798995
+Wrapped DoA: -83.21608040201005
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -98.5929648241206
+Wrapped DoA: -81.4070351758794
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -100.40201005025125
+Wrapped DoA: -79.59798994974875
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -102.2110552763819
+Wrapped DoA: -77.7889447236181
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -104.02010050251255
+Wrapped DoA: -75.97989949748745
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -105.8291457286432
+Wrapped DoA: -74.1708542713568
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -107.6381909547739
+Wrapped DoA: -72.3618090452261
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -109.44723618090455
+Wrapped DoA: -70.55276381909545
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -111.2562814070352
+Wrapped DoA: -68.7437185929648
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -113.06532663316585
+Wrapped DoA: -66.93467336683415
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -114.8743718592965
+Wrapped DoA: -65.1256281407035
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -116.68341708542715
+Wrapped DoA: -63.31658291457285
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -118.4924623115578
+Wrapped DoA: -61.5075376884422
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -120.30150753768845
+Wrapped DoA: -59.69849246231155
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -122.1105527638191
+Wrapped DoA: -57.8894472361809
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -123.91959798994975
+Wrapped DoA: -56.08040201005025
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -125.7286432160804
+Wrapped DoA: -54.2713567839196
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -127.53768844221105
+Wrapped DoA: -52.46231155778895
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -129.3467336683417
+Wrapped DoA: -50.6532663316583
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -131.15577889447235
+Wrapped DoA: -48.84422110552765
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -132.964824120603
+Wrapped DoA: -47.035175879397
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -134.7738693467337
+Wrapped DoA: -45.226130653266296
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -136.58291457286435
+Wrapped DoA: -43.417085427135646
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -138.391959798995
+Wrapped DoA: -41.608040201005
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -140.20100502512565
+Wrapped DoA: -39.79899497487435
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -142.0100502512563
+Wrapped DoA: -37.9899497487437
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -143.81909547738695
+Wrapped DoA: -36.18090452261305
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -145.6281407035176
+Wrapped DoA: -34.3718592964824
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -147.43718592964825
+Wrapped DoA: -32.56281407035175
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -149.2462311557789
+Wrapped DoA: -30.7537688442211
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -151.05527638190955
+Wrapped DoA: -28.94472361809045
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -152.8643216080402
+Wrapped DoA: -27.1356783919598
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -154.67336683417085
+Wrapped DoA: -25.32663316582915
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -156.4824120603015
+Wrapped DoA: -23.5175879396985
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -158.29145728643215
+Wrapped DoA: -21.70854271356785
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -160.1005025125628
+Wrapped DoA: -19.899497487437202
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -161.9095477386935
+Wrapped DoA: -18.090452261306496
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -163.71859296482415
+Wrapped DoA: -16.281407035175846
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -165.5276381909548
+Wrapped DoA: -14.472361809045196
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -167.33668341708545
+Wrapped DoA: -12.663316582914547
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -169.1457286432161
+Wrapped DoA: -10.854271356783897
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -170.95477386934675
+Wrapped DoA: -9.045226130653248
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -172.7638190954774
+Wrapped DoA: -7.236180904522598
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -174.57286432160805
+Wrapped DoA: -5.427135678391949
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -176.3819095477387
+Wrapped DoA: -3.618090452261299
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -178.19095477386935
+Wrapped DoA: -1.8090452261306496
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]
+ 
+True DoA: -180.0
+Wrapped DoA: 0.0
+BeamLib estimate: [90.0]
+FPGA estimate: [90.0, 0.0, 0.0]

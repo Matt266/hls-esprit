@@ -369,7 +369,7 @@ end
 if  "--mdl" in ARGS || "--all" in ARGS
 
 pa = IsotropicArray([0 0 0 0; -6e-2 -2e-2 2e-2 6e-2])
-Δ = mean(pa.r[:,2:4], dims=2)-mean(pa.r[:,1:3], dims=2)
+Δ = [0, 4e-2, 0]
 f = 3.75e9
 N = Int(500)
 SNR = 10 #dB
@@ -509,14 +509,14 @@ function qr_esprit(X, Δ, f; vec_iters=180, val_iters=180, loading_val=1e-9, cli
     k = (2π*f)/c
 
     # for displacement along y-axis:
-    asin.(angle.(Φ)/(k*norm(Δ)))
+    asin.(min.(max.(angle.(Φ)/(k*norm(Δ)), -1), 1))
 end
 
 if  "--esprit" in ARGS || "--all" in ARGS
 
 DoAs = [-20.0 -35.0 5.0];
 pa = IsotropicArray([0 0 0 0; -6e-2 -2e-2 2e-2 6e-2])
-Δ = norm(mean(pa.r[:,2:4], dims=2)-mean(pa.r[:,1:3], dims=2))
+Δ = norm([0, 4e-2, 0])
 f = 3.75e9
 c0 = 299792458.0
 N = Int(250)
@@ -660,11 +660,16 @@ end
 #########################################################
 #     Generate Test Data for top-level HLS function     #
 #########################################################
+using PythonCall
+jl = pyimport("juliacall")
+fxp = pyimport("fxpmath")
+to_julia_complexf32(x) = pyconvert(ComplexF32, x.get_val())
+
 if  "--top" in ARGS || "--all" in ARGS
 
 DoAs = [-20 -35 5];
 pa = IsotropicArray([0 0 0 0; -6e-2 -2e-2 2e-2 6e-2])
-Δ = norm(mean(pa.r[:,2:4], dims=2)-mean(pa.r[:,1:3], dims=2))
+Δ = norm([0, 4e-2, 0])
 f = 3.75e9
 c0 = 299792458.0
 N = Int(2e3)
@@ -691,11 +696,8 @@ X = A*s+n
 X = X/maximum(abs.(X))
 
 # Quantize to input data format
-using PythonCall
-jl = pyimport("juliacall")
-fxp = pyimport("fxpmath")
+
 X = fxp.Fxp.(X, signed=true, n_word=16, n_frac=15, overflow="saturate")
-to_julia_complexf32(x) = pyconvert(ComplexF32, x.get_val())
 X = to_julia_complexf32.(X)
 
 X1 = X[:, 1:Int(N/4)]
@@ -768,6 +770,130 @@ content = format(fmt,
 )
 
 open(joinpath(@__DIR__,"test_top_data.hpp"), "w") do file
+    write(file, content)
+end
+end
+
+#########################################################
+#     Generate Test Data for top-level HLS function     #
+#     with actual measured data                         #
+#########################################################
+if  "--measured" in ARGS || "--all" in ARGS
+
+using CodecZlib
+
+function read_gzipped_json(filepath)
+    open(filepath, "r") do f
+        gz_stream = GzipDecompressorStream(f)
+        json_string = read(gz_stream, String)
+        close(gz_stream)
+        data = JSON.parse(json_string)
+        return data
+    end
+end
+
+#data = read_gzipped_json("measurement_004.json.gz")
+#angles = -data["pos_degree"]
+#amplitudes = zeros(ComplexF64, 4, length(angles))
+#for idx in 1:length(angles)
+#    amplitudes[1, idx] = mean(data["data"][idx]["adca_real"] + 1im*data["data"][idx]["adca_imag"])
+#    amplitudes[2, idx] = mean(data["data"][idx]["adcb_real"] + 1im*data["data"][idx]["adcb_imag"])
+#    amplitudes[3, idx] = mean(data["data"][idx]["adcc_real"] + 1im*data["data"][idx]["adcc_imag"])
+#    amplitudes[4, idx] = mean(data["data"][idx]["adcd_real"] + 1im*data["data"][idx]["adcd_imag"])
+#end
+#pa = PhasedArray(SampledArrayManifold(transpose(amplitudes); coords_grid = AzEl(deg2rad.(angles)')))
+
+
+data = read_gzipped_json("measurement_003.json.gz")
+
+# DoA is -position as we rotate counter clockwise
+# So the 30 degree position should be found as -30
+DoA_idx = findfirst(>=(-141), data["pos_degree"])
+DoA_true = -data["pos_degree"][DoA_idx]
+X = zeros(ComplexF64, 4, data["num_snapshots"])
+X[1, :] = data["data"][DoA_idx]["adca_real"] + 1im*data["data"][DoA_idx]["adca_imag"]
+X[2, :] = data["data"][DoA_idx]["adcb_real"] + 1im*data["data"][DoA_idx]["adcb_imag"]
+X[3, :] = data["data"][DoA_idx]["adcc_real"] + 1im*data["data"][DoA_idx]["adcc_imag"]
+X[4, :] = data["data"][DoA_idx]["adcd_real"] + 1im*data["data"][DoA_idx]["adcd_imag"]
+
+Δ = norm([0, 1.75e-2, 0])
+f = 2.4e9
+c0 = 299792458.0
+N = Int(data["num_snapshots"])
+
+vec_iters = 90
+val_iters = 180
+loading_val = 1e-6
+clipping_tol = 1e-6
+axis_packet_size = 1
+
+DoAs_est = rad2deg.(qr_esprit(X, Δ, f; vec_iters=vec_iters, val_iters=val_iters, loading_val=loading_val, clipping_tol = clipping_tol))
+num_sources_est = internal_mdl(qr_eigvals(X*X'/N; iters = vec_iters), N)
+
+## Prints all datasets to console. Best set has been chosen for generated .hpp-file
+#for idx in 1:length(data["pos_degree"])
+#    DoA = -data["pos_degree"][idx]
+#    display("True DoA: $(DoA)")
+#    if DoA > 90
+#        DoA = 180 - DoA
+#    elseif DoA < -90
+#        DoA = -180 - DoA
+#    end
+#    display("Wrapped DoA: $(DoA)")
+#    X[1, :] = data["data"][idx]["adca_real"] + 1im*data["data"][idx]["adca_imag"]
+#    X[2, :] = data["data"][idx]["adcb_real"] + 1im*data["data"][idx]["adcb_imag"]
+#    X[3, :] = data["data"][idx]["adcc_real"] + 1im*data["data"][idx]["adcc_imag"]
+#    X[4, :] = data["data"][idx]["adcd_real"] + 1im*data["data"][idx]["adcd_imag"]
+#    Z = [X[1:3,:]; X[2:4,:]]
+#    Rzz = 1/size(Z)[2] * Z*Z'
+#    display("BeamLib estimate: $(rad2deg.(esprit(Rzz, [0, 1.75e-2, 0], 1, f; side=:right, TLS=false)))")
+#    display("FPGA estimate: $(rad2deg.(qr_esprit(X, Δ, f; vec_iters=vec_iters, val_iters=val_iters, loading_val=loading_val, clipping_tol = clipping_tol)))")
+#    display("")
+#end
+
+fmt = 
+raw"#ifndef __TEST_MEASURED_DATA_HPP__
+#define __TEST_MEASURED_DATA_HPP__
+
+constexpr int N = {:d};
+constexpr int numberSnapshots = {:d};
+constexpr float Delta = {:.12f};
+constexpr float frequency = {:.12f};
+constexpr float c0 = {:.12f};
+constexpr int vec_iters = {:d};
+constexpr int val_iters = {:d};
+constexpr int axis_packet_size = {:d};
+
+// True DoAs 
+constexpr float DoA_true = {:.12f};
+
+// Estimations for Snapshot Blocks:
+constexpr float DoAs_est[N-1] = {:s};
+constexpr int number_sources_est = {:s};
+
+constexpr float X_real[N][numberSnapshots] = {:s};
+constexpr float X_imag[N][numberSnapshots] = {:s};
+
+#endif //__TEST_MEASURED_DATA_HPP__"
+
+content = format(fmt,
+    size(X, 1),
+    N,
+    Δ,
+    f,
+    c0,
+    vec_iters,
+    val_iters,
+    axis_packet_size,
+    DoA_true,
+    wrap_long_line(format_cpp_array(DoAs_est)),
+    num_sources_est,
+    wrap_long_line(format_cpp_array(real.(X))),
+    wrap_long_line(format_cpp_array(imag.(X))),
+)
+
+
+open(joinpath(@__DIR__,"test_measured_data.hpp"), "w") do file
     write(file, content)
 end
 end
