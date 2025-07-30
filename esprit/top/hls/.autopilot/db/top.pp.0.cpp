@@ -55952,10 +55952,16 @@ void retrieve_doas(float Delta, float f, float c, hls::stream<hls::x_complex<flo
     VITIS_LOOP_25_2: for(int i = 0; i < N; i++){
 #pragma HLS UNROLL
  float angle = hls::atan2f(Phasors[i].imag(), Phasors[i].real());
-        DoAs[i] = rad2deg*hls::asinf(angle/(k*Delta));
+        float temp = angle/(k*Delta);
+        if(temp > 1){
+            temp = 1;
+        } else if (temp < -1) {
+            temp = -1;
+        }
+        DoAs[i] = rad2deg*hls::asinf(temp);
     }
 
-    VITIS_LOOP_31_3: for(int i = 0; i < N; i++){
+    VITIS_LOOP_37_3: for(int i = 0; i < N; i++){
 #pragma HLS PIPELINE
  vectorDoAsStrm.write(DoAs[i]);
     }

@@ -96,12 +96,12 @@ attribute shreg_extract : string;
     signal grp_fu_92_p0 : STD_LOGIC_VECTOR (31 downto 0);
     signal trunc_ln313_fu_105_p1 : STD_LOGIC_VECTOR (30 downto 0);
     signal t_fu_113_p3 : STD_LOGIC_VECTOR (31 downto 0);
-    signal tmp_79_fu_126_p4 : STD_LOGIC_VECTOR (7 downto 0);
+    signal tmp_85_fu_126_p4 : STD_LOGIC_VECTOR (7 downto 0);
     signal trunc_ln75_fu_109_p1 : STD_LOGIC_VECTOR (22 downto 0);
     signal tmp_43_fu_148_p4 : STD_LOGIC_VECTOR (30 downto 0);
     signal t_18_fu_168_p3 : STD_LOGIC_VECTOR (31 downto 0);
-    signal tmp_82_fu_181_p4 : STD_LOGIC_VECTOR (7 downto 0);
-    signal tmp_81_fu_158_p4 : STD_LOGIC_VECTOR (22 downto 0);
+    signal tmp_88_fu_181_p4 : STD_LOGIC_VECTOR (7 downto 0);
+    signal tmp_87_fu_158_p4 : STD_LOGIC_VECTOR (22 downto 0);
     signal or_ln75_fu_232_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal grp_fu_87_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal or_ln78_fu_242_p2 : STD_LOGIC_VECTOR (0 downto 0);
@@ -436,9 +436,9 @@ begin
     grp_fu_92_p0 <= t_18_fu_168_p3;
     icmp_ln72_fu_209_p2 <= "1" when (ap_sig_allocacmp_r_031_load = ap_const_lv2_2) else "0";
     icmp_ln75_7_fu_142_p2 <= "1" when (trunc_ln75_fu_109_p1 = ap_const_lv23_0) else "0";
-    icmp_ln75_fu_136_p2 <= "0" when (tmp_79_fu_126_p4 = ap_const_lv8_FF) else "1";
-    icmp_ln78_7_fu_197_p2 <= "1" when (tmp_81_fu_158_p4 = ap_const_lv23_0) else "0";
-    icmp_ln78_fu_191_p2 <= "0" when (tmp_82_fu_181_p4 = ap_const_lv8_FF) else "1";
+    icmp_ln75_fu_136_p2 <= "0" when (tmp_85_fu_126_p4 = ap_const_lv8_FF) else "1";
+    icmp_ln78_7_fu_197_p2 <= "1" when (tmp_87_fu_158_p4 = ap_const_lv23_0) else "0";
+    icmp_ln78_fu_191_p2 <= "0" when (tmp_88_fu_181_p4 = ap_const_lv8_FF) else "1";
 
     matrixPhiStrm_blk_n_assign_proc : process(ap_CS_fsm_pp0_stage0, ap_enable_reg_pp0_iter1, matrixPhiStrm_full_n, ap_block_pp0_stage0)
     begin
@@ -494,9 +494,9 @@ begin
     t_18_fu_168_p3 <= (ap_const_lv1_0 & tmp_43_fu_148_p4);
     t_fu_113_p3 <= (ap_const_lv1_0 & trunc_ln313_fu_105_p1);
     tmp_43_fu_148_p4 <= matrixTempPhiStrm_dout(62 downto 32);
-    tmp_79_fu_126_p4 <= matrixTempPhiStrm_dout(30 downto 23);
-    tmp_81_fu_158_p4 <= matrixTempPhiStrm_dout(54 downto 32);
-    tmp_82_fu_181_p4 <= matrixTempPhiStrm_dout(62 downto 55);
+    tmp_85_fu_126_p4 <= matrixTempPhiStrm_dout(30 downto 23);
+    tmp_87_fu_158_p4 <= matrixTempPhiStrm_dout(54 downto 32);
+    tmp_88_fu_181_p4 <= matrixTempPhiStrm_dout(62 downto 55);
     tmp_s_fu_268_p3 <= (select_ln81_4_fu_260_p3 & select_ln81_fu_252_p3);
     trunc_ln313_fu_105_p1 <= matrixTempPhiStrm_dout(31 - 1 downto 0);
     trunc_ln75_fu_109_p1 <= matrixTempPhiStrm_dout(23 - 1 downto 0);

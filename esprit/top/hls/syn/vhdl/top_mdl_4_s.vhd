@@ -151,10 +151,10 @@ attribute shreg_extract : string;
     signal and_ln33_fu_235_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal grp_fu_127_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal bitcast_ln33_3_fu_254_p1 : STD_LOGIC_VECTOR (31 downto 0);
-    signal tmp_74_fu_258_p4 : STD_LOGIC_VECTOR (7 downto 0);
+    signal tmp_80_fu_258_p4 : STD_LOGIC_VECTOR (7 downto 0);
     signal trunc_ln33_3_fu_268_p1 : STD_LOGIC_VECTOR (22 downto 0);
     signal bitcast_ln33_2_fu_287_p1 : STD_LOGIC_VECTOR (31 downto 0);
-    signal tmp_73_fu_290_p4 : STD_LOGIC_VECTOR (7 downto 0);
+    signal tmp_79_fu_290_p4 : STD_LOGIC_VECTOR (7 downto 0);
     signal trunc_ln33_2_fu_300_p1 : STD_LOGIC_VECTOR (22 downto 0);
     signal icmp_ln33_5_fu_310_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal icmp_ln33_4_fu_304_p2 : STD_LOGIC_VECTOR (0 downto 0);
@@ -167,9 +167,9 @@ attribute shreg_extract : string;
     signal tmp_i_fu_346_p8 : STD_LOGIC_VECTOR (1 downto 0);
     signal bitcast_ln33_4_fu_364_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal bitcast_ln33_5_fu_381_p1 : STD_LOGIC_VECTOR (31 downto 0);
-    signal tmp_76_fu_367_p4 : STD_LOGIC_VECTOR (7 downto 0);
+    signal tmp_82_fu_367_p4 : STD_LOGIC_VECTOR (7 downto 0);
     signal trunc_ln33_4_fu_377_p1 : STD_LOGIC_VECTOR (22 downto 0);
-    signal tmp_77_fu_385_p4 : STD_LOGIC_VECTOR (7 downto 0);
+    signal tmp_83_fu_385_p4 : STD_LOGIC_VECTOR (7 downto 0);
     signal trunc_ln33_5_fu_395_p1 : STD_LOGIC_VECTOR (22 downto 0);
     signal ap_CS_fsm_state8 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state8 : signal is "none";
@@ -679,16 +679,16 @@ begin
 
     grp_mdl_4_Pipeline_VITIS_LOOP_88_1_fu_94_ap_start <= grp_mdl_4_Pipeline_VITIS_LOOP_88_1_fu_94_ap_start_reg;
     grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_104_ap_start <= grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_104_ap_start_reg;
-    icmp_ln33_10_fu_411_p2 <= "0" when (tmp_77_fu_385_p4 = ap_const_lv8_FF) else "1";
+    icmp_ln33_10_fu_411_p2 <= "0" when (tmp_83_fu_385_p4 = ap_const_lv8_FF) else "1";
     icmp_ln33_11_fu_417_p2 <= "1" when (trunc_ln33_5_fu_395_p1 = ap_const_lv23_0) else "0";
     icmp_ln33_1_fu_205_p2 <= "1" when (trunc_ln33_fu_178_p1 = ap_const_lv23_0) else "0";
     icmp_ln33_2_fu_217_p2 <= "0" when (tmp_s_fu_185_p4 = ap_const_lv8_FF) else "1";
     icmp_ln33_3_fu_223_p2 <= "1" when (trunc_ln33_1_fu_195_p1 = ap_const_lv23_0) else "0";
-    icmp_ln33_4_fu_304_p2 <= "0" when (tmp_73_fu_290_p4 = ap_const_lv8_FF) else "1";
+    icmp_ln33_4_fu_304_p2 <= "0" when (tmp_79_fu_290_p4 = ap_const_lv8_FF) else "1";
     icmp_ln33_5_fu_310_p2 <= "1" when (trunc_ln33_2_fu_300_p1 = ap_const_lv23_0) else "0";
-    icmp_ln33_6_fu_272_p2 <= "0" when (tmp_74_fu_258_p4 = ap_const_lv8_FF) else "1";
+    icmp_ln33_6_fu_272_p2 <= "0" when (tmp_80_fu_258_p4 = ap_const_lv8_FF) else "1";
     icmp_ln33_7_fu_278_p2 <= "1" when (trunc_ln33_3_fu_268_p1 = ap_const_lv23_0) else "0";
-    icmp_ln33_8_fu_399_p2 <= "0" when (tmp_76_fu_367_p4 = ap_const_lv8_FF) else "1";
+    icmp_ln33_8_fu_399_p2 <= "0" when (tmp_82_fu_367_p4 = ap_const_lv8_FF) else "1";
     icmp_ln33_9_fu_405_p2 <= "1" when (trunc_ln33_4_fu_377_p1 = ap_const_lv23_0) else "0";
     icmp_ln33_fu_199_p2 <= "0" when (tmp_fu_168_p4 = ap_const_lv8_FF) else "1";
     min_idx_1_fu_338_p3 <= 
@@ -707,10 +707,10 @@ begin
     select_ln33_fu_247_p3 <= 
         costs_1_reg_511 when (min_idx_fu_241_p2(0) = '1') else 
         costs_reg_503;
-    tmp_73_fu_290_p4 <= bitcast_ln33_2_fu_287_p1(30 downto 23);
-    tmp_74_fu_258_p4 <= bitcast_ln33_3_fu_254_p1(30 downto 23);
-    tmp_76_fu_367_p4 <= bitcast_ln33_4_fu_364_p1(30 downto 23);
-    tmp_77_fu_385_p4 <= bitcast_ln33_5_fu_381_p1(30 downto 23);
+    tmp_79_fu_290_p4 <= bitcast_ln33_2_fu_287_p1(30 downto 23);
+    tmp_80_fu_258_p4 <= bitcast_ln33_3_fu_254_p1(30 downto 23);
+    tmp_82_fu_367_p4 <= bitcast_ln33_4_fu_364_p1(30 downto 23);
+    tmp_83_fu_385_p4 <= bitcast_ln33_5_fu_381_p1(30 downto 23);
     tmp_fu_168_p4 <= bitcast_ln33_fu_165_p1(30 downto 23);
     tmp_i_fu_346_p7 <= "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX";
     tmp_i_fu_346_p8 <= 

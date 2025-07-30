@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'mdl_4_Pipeline_VITIS_LOOP_88_1'
 ================================================================
-* Date:           Thu Jul 17 07:45:33 2025
+* Date:           Wed Jul 30 17:35:08 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -225,7 +225,7 @@ ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%tmp_s = partselect i8 @_ssdm_op_Pa
 ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%trunc_ln91 = trunc i64 %vectorCovarianceEigvalsStrm_read" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 18 'trunc' 'trunc_ln91' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 19 [1/1] (0.76ns)   --->   "%icmp_ln91_1 = icmp_ne  i8 %tmp_s, i8 255" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 19 'icmp' 'icmp_ln91_1' <Predicate = true> <Delay = 0.76> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.76> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
 ST_1 : Operation 20 [1/1] (0.92ns)   --->   "%icmp_ln91_2 = icmp_eq  i23 %trunc_ln91, i23 0" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 20 'icmp' 'icmp_ln91_2' <Predicate = true> <Delay = 0.92> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.92> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 21 [2/2] (2.78ns)   --->   "%tmp_71 = fcmp_ogt  i32 %eigval, i32 1e-06" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 21 'fcmp' 'tmp_71' <Predicate = true> <Delay = 2.78> <CoreInst = "FCompare">   --->   Core 19 'FCompare' <Latency = 1> <II = 1> <Delay = 2.78> <FuncUnit> <Opcode : 'fcmp'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 21 [2/2] (2.78ns)   --->   "%tmp_77 = fcmp_ogt  i32 %eigval, i32 1e-06" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 21 'fcmp' 'tmp_77' <Predicate = true> <Delay = 2.78> <CoreInst = "FCompare">   --->   Core 19 'FCompare' <Latency = 1> <II = 1> <Delay = 2.78> <FuncUnit> <Opcode : 'fcmp'> <InPorts = 2> <OutPorts = 1>
 ST_1 : Operation 22 [1/1] (0.54ns)   --->   "%i = add i2 %i9_load, i2 1" [./mdl.hpp:88->./esprit.hpp:52]   --->   Operation 22 'add' 'i' <Predicate = true> <Delay = 0.54> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_1 : Operation 23 [1/1] (0.73ns)   --->   "%switch_ln91 = switch i2 %i9_load, void %arrayidx.case.3.i, i2 0, void %for.body.split.i.arrayidx.exit.i_crit_edge4, i2 1, void %arrayidx.case.1.i, i2 2, void %for.body.split.i.arrayidx.exit.i_crit_edge" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 23 'switch' 'switch_ln91' <Predicate = true> <Delay = 0.73>
 ST_1 : Operation 24 [1/1] (0.54ns)   --->   "%icmp_ln88 = icmp_eq  i2 %i9_load, i2 3" [./mdl.hpp:88->./esprit.hpp:52]   --->   Operation 24 'icmp' 'icmp_ln88' <Predicate = true> <Delay = 0.54> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.54> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
@@ -237,8 +237,8 @@ ST_2 : Operation 27 [1/1] (0.00ns)   --->   "%specpipeline_ln89 = specpipeline v
 ST_2 : Operation 28 [1/1] (0.00ns)   --->   "%speclooptripcount_ln88 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4, i64 4, i64 4" [./mdl.hpp:88->./esprit.hpp:52]   --->   Operation 28 'speclooptripcount' 'speclooptripcount_ln88' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 29 [1/1] (0.00ns)   --->   "%specloopname_ln88 = specloopname void @_ssdm_op_SpecLoopName, void @empty_43" [./mdl.hpp:88->./esprit.hpp:52]   --->   Operation 29 'specloopname' 'specloopname_ln88' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 30 [1/1] (0.00ns) (grouped into LUT with out node select_ln91)   --->   "%or_ln91 = or i1 %icmp_ln91_2, i1 %icmp_ln91_1" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 30 'or' 'or_ln91' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 31 [1/2] (2.78ns)   --->   "%tmp_71 = fcmp_ogt  i32 %eigval, i32 1e-06" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 31 'fcmp' 'tmp_71' <Predicate = true> <Delay = 2.78> <CoreInst = "FCompare">   --->   Core 19 'FCompare' <Latency = 1> <II = 1> <Delay = 2.78> <FuncUnit> <Opcode : 'fcmp'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 32 [1/1] (0.00ns) (grouped into LUT with out node select_ln91)   --->   "%and_ln91 = and i1 %or_ln91, i1 %tmp_71" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 32 'and' 'and_ln91' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 31 [1/2] (2.78ns)   --->   "%tmp_77 = fcmp_ogt  i32 %eigval, i32 1e-06" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 31 'fcmp' 'tmp_77' <Predicate = true> <Delay = 2.78> <CoreInst = "FCompare">   --->   Core 19 'FCompare' <Latency = 1> <II = 1> <Delay = 2.78> <FuncUnit> <Opcode : 'fcmp'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 32 [1/1] (0.00ns) (grouped into LUT with out node select_ln91)   --->   "%and_ln91 = and i1 %or_ln91, i1 %tmp_77" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 32 'and' 'and_ln91' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
 ST_2 : Operation 33 [1/1] (0.44ns) (out node of the LUT)   --->   "%select_ln91 = select i1 %and_ln91, i32 %eigval, i32 1e-06" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 33 'select' 'select_ln91' <Predicate = true> <Delay = 0.44> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.44> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
 ST_2 : Operation 34 [1/1] (0.00ns)   --->   "%store_ln91 = store i32 %select_ln91, i32 %cond3_i8" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 34 'store' 'store_ln91' <Predicate = (i9_load == 2)> <Delay = 0.00>
 ST_2 : Operation 35 [1/1] (0.00ns)   --->   "%br_ln91 = br void %arrayidx.exit.i" [./mdl.hpp:91->./esprit.hpp:52]   --->   Operation 35 'br' 'br_ln91' <Predicate = (i9_load == 2)> <Delay = 0.00>
@@ -306,7 +306,7 @@ specpipeline_ln89                (specpipeline     ) [ 000]
 speclooptripcount_ln88           (speclooptripcount) [ 000]
 specloopname_ln88                (specloopname     ) [ 000]
 or_ln91                          (or               ) [ 000]
-tmp_71                           (fcmp             ) [ 000]
+tmp_77                           (fcmp             ) [ 000]
 and_ln91                         (and              ) [ 000]
 select_ln91                      (select           ) [ 000]
 store_ln91                       (store            ) [ 000]
@@ -710,7 +710,7 @@ ret_ln0                          (ret              ) [ 000]
 </pin_list>
 <bind>
 <opcode="fcmp(46) " fcode="fcmp"/>
-<opset="tmp_71/1 "/>
+<opset="tmp_77/1 "/>
 </bind>
 </comp>
 
@@ -1239,7 +1239,7 @@ ret_ln0                          (ret              ) [ 000]
 		eigval : 1
 		icmp_ln91_1 : 1
 		icmp_ln91_2 : 1
-		tmp_71 : 2
+		tmp_77 : 2
 		i : 2
 		switch_ln91 : 2
 		icmp_ln88 : 2

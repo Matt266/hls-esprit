@@ -160,7 +160,7 @@ set NewPortList {[
  	{ "name": "outStrm_TREADY", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "outacc", "bundle":{"name": "outStrm_V_last_V", "role": "default" }}  ]}
 
 set RtlHierarchyInfo {[
-	{"ID" : "0", "Level" : "0", "Path" : "`AUTOTB_DUT_INST", "Parent" : "", "Child" : ["1", "2", "3", "4", "17", "815", "824", "825", "826", "827", "828", "829", "830", "831", "832", "833", "834", "835"],
+	{"ID" : "0", "Level" : "0", "Path" : "`AUTOTB_DUT_INST", "Parent" : "", "Child" : ["1", "2", "3", "4", "17", "819", "828", "829", "830", "831", "832", "833", "834", "835", "836", "837", "838", "839"],
 		"CDFG" : "top",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -178,7 +178,7 @@ set RtlHierarchyInfo {[
 			{"ID" : "2", "Name" : "entry_proc20_U0"},
 			{"ID" : "3", "Name" : "Block_entry_split_proc_U0"}],
 		"OutputProcess" : [
-			{"ID" : "815", "Name" : "package_output_4_U0"}],
+			{"ID" : "819", "Name" : "package_output_4_U0"}],
 		"Port" : [
 			{"Name" : "args_Delta", "Type" : "None", "Direction" : "I",
 				"SubConnect" : [
@@ -230,10 +230,10 @@ set RtlHierarchyInfo {[
 					{"ID" : "4", "SubInstance" : "receive_input_U0", "Port" : "in4_imag"}]},
 			{"Name" : "outStrm_V_data_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "outStrm",
 				"SubConnect" : [
-					{"ID" : "815", "SubInstance" : "package_output_4_U0", "Port" : "outStrm_V_data_V"}]},
+					{"ID" : "819", "SubInstance" : "package_output_4_U0", "Port" : "outStrm_V_data_V"}]},
 			{"Name" : "outStrm_V_last_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "outStrm",
 				"SubConnect" : [
-					{"ID" : "815", "SubInstance" : "package_output_4_U0", "Port" : "outStrm_V_last_V"}]},
+					{"ID" : "819", "SubInstance" : "package_output_4_U0", "Port" : "outStrm_V_last_V"}]},
 			{"Name" : "CONFIG_BATCH_CNTS_1", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
 					{"ID" : "17", "SubInstance" : "esprit_4_U0", "Port" : "CONFIG_BATCH_CNTS_1"}]},
@@ -299,7 +299,7 @@ set RtlHierarchyInfo {[
 					{"ID" : "17", "SubInstance" : "esprit_4_U0", "Port" : "cordic_apfixed_circ_table_arctan_128"}]},
 			{"Name" : "count", "Type" : "OVld", "Direction" : "IO",
 				"SubConnect" : [
-					{"ID" : "815", "SubInstance" : "package_output_4_U0", "Port" : "count"}]}]},
+					{"ID" : "819", "SubInstance" : "package_output_4_U0", "Port" : "count"}]}]},
 	{"ID" : "1", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.control_s_axi_U", "Parent" : "0"},
 	{"ID" : "2", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.entry_proc20_U0", "Parent" : "0",
 		"CDFG" : "entry_proc20",
@@ -317,7 +317,7 @@ set RtlHierarchyInfo {[
 		"IsBlackBox" : "0",
 		"Port" : [
 			{"Name" : "args_axis_packet_size", "Type" : "None", "Direction" : "I"},
-			{"Name" : "args_axis_packet_size_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["815"], "DependentChan" : "824", "DependentChanDepth" : "5", "DependentChanType" : "2",
+			{"Name" : "args_axis_packet_size_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["819"], "DependentChan" : "828", "DependentChanDepth" : "5", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_axis_packet_size_c_blk_n", "Type" : "RtlSignal"}]}]},
 	{"ID" : "3", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.Block_entry_split_proc_U0", "Parent" : "0",
@@ -357,8 +357,8 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "p_read", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "825", "DependentChanDepth" : "2", "DependentChanType" : "1"},
-			{"Name" : "p_read1", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "826", "DependentChanDepth" : "2", "DependentChanType" : "1"},
+			{"Name" : "p_read", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "829", "DependentChanDepth" : "2", "DependentChanType" : "1"},
+			{"Name" : "p_read1", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "830", "DependentChanDepth" : "2", "DependentChanType" : "1"},
 			{"Name" : "in1_real", "Type" : "Axis", "Direction" : "I",
 				"BlockSignal" : [
 					{"Name" : "in1_real_TDATA_blk_n", "Type" : "RtlSignal"}]},
@@ -383,7 +383,7 @@ set RtlHierarchyInfo {[
 			{"Name" : "in4_imag", "Type" : "Axis", "Direction" : "I",
 				"BlockSignal" : [
 					{"Name" : "in4_imag_TDATA_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "vectorXStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["17","19"], "DependentChan" : "833", "DependentChanDepth" : "4", "DependentChanType" : "0",
+			{"Name" : "vectorXStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["17","19"], "DependentChan" : "837", "DependentChanDepth" : "4", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "7", "SubInstance" : "grp_receive_input_Pipeline_VITIS_LOOP_84_2_fu_396", "Port" : "vectorXStrm", "Inst_start_state" : "11", "Inst_end_state" : "12"}]}],
 		"Loop" : [
@@ -423,7 +423,7 @@ set RtlHierarchyInfo {[
 	{"ID" : "14", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.receive_input_U0.regslice_both_in3_imag_U", "Parent" : "4"},
 	{"ID" : "15", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.receive_input_U0.regslice_both_in4_real_U", "Parent" : "4"},
 	{"ID" : "16", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.receive_input_U0.regslice_both_in4_imag_U", "Parent" : "4"},
-	{"ID" : "17", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0", "Parent" : "0", "Child" : ["18", "19", "79", "298", "414", "427", "430", "606", "746", "750", "790", "791", "792", "793", "794", "795", "796", "797", "798", "799", "800", "801", "802", "803", "804", "805", "806", "807", "808", "809", "810", "811", "812", "813", "814"],
+	{"ID" : "17", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0", "Parent" : "0", "Child" : ["18", "19", "79", "298", "414", "427", "430", "606", "746", "750", "794", "795", "796", "797", "798", "799", "800", "801", "802", "803", "804", "805", "806", "807", "808", "809", "810", "811", "812", "813", "814", "815", "816", "817", "818"],
 		"CDFG" : "esprit_4_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
@@ -442,23 +442,23 @@ set RtlHierarchyInfo {[
 			{"ID" : "19", "Name" : "welford_covariance_4_U0"}],
 		"OutputProcess" : [
 			{"ID" : "750", "Name" : "retrieve_doas_3_U0"},
-			{"ID" : "790", "Name" : "output_number_sources_U0"}],
+			{"ID" : "794", "Name" : "output_number_sources_U0"}],
 		"Port" : [
-			{"Name" : "p_read", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "827", "DependentChanDepth" : "3", "DependentChanType" : "1"},
-			{"Name" : "p_read1", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "828", "DependentChanDepth" : "3", "DependentChanType" : "1"},
-			{"Name" : "p_read2", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "829", "DependentChanDepth" : "3", "DependentChanType" : "1"},
-			{"Name" : "p_read3", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "830", "DependentChanDepth" : "3", "DependentChanType" : "1"},
-			{"Name" : "p_read4", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "831", "DependentChanDepth" : "3", "DependentChanType" : "1"},
-			{"Name" : "p_read5", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "832", "DependentChanDepth" : "3", "DependentChanType" : "1"},
-			{"Name" : "vectorXStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["4"], "DependentChan" : "833", "DependentChanDepth" : "4", "DependentChanType" : "0",
+			{"Name" : "p_read", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "831", "DependentChanDepth" : "3", "DependentChanType" : "1"},
+			{"Name" : "p_read1", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "832", "DependentChanDepth" : "3", "DependentChanType" : "1"},
+			{"Name" : "p_read2", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "833", "DependentChanDepth" : "3", "DependentChanType" : "1"},
+			{"Name" : "p_read3", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "834", "DependentChanDepth" : "3", "DependentChanType" : "1"},
+			{"Name" : "p_read4", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "835", "DependentChanDepth" : "3", "DependentChanType" : "1"},
+			{"Name" : "p_read5", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "836", "DependentChanDepth" : "3", "DependentChanType" : "1"},
+			{"Name" : "vectorXStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["4"], "DependentChan" : "837", "DependentChanDepth" : "4", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "19", "SubInstance" : "welford_covariance_4_U0", "Port" : "vectorXStrm"}]},
-			{"Name" : "vectorDoAsStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["815"], "DependentChan" : "834", "DependentChanDepth" : "3", "DependentChanType" : "0",
+			{"Name" : "vectorDoAsStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["819"], "DependentChan" : "838", "DependentChanDepth" : "3", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "750", "SubInstance" : "retrieve_doas_3_U0", "Port" : "vectorDoAsStrm"}]},
-			{"Name" : "numberSources", "Type" : "None", "Direction" : "O", "DependentProc" : ["815"], "DependentChan" : "835", "DependentChanDepth" : "2", "DependentChanType" : "1",
+			{"Name" : "numberSources", "Type" : "None", "Direction" : "O", "DependentProc" : ["819"], "DependentChan" : "839", "DependentChanDepth" : "2", "DependentChanType" : "1",
 				"SubConnect" : [
-					{"ID" : "790", "SubInstance" : "output_number_sources_U0", "Port" : "numberSourcesOut"}]},
+					{"ID" : "794", "SubInstance" : "output_number_sources_U0", "Port" : "numberSourcesOut"}]},
 			{"Name" : "CONFIG_BATCH_CNTS_1", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
 					{"ID" : "79", "SubInstance" : "qr_iteration_4_U0", "Port" : "CONFIG_BATCH_CNTS_1"}]},
@@ -537,24 +537,24 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "p_read", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "827", "DependentChanDepth" : "3", "DependentChanType" : "1"},
-			{"Name" : "args_Delta_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["750"], "DependentChan" : "791", "DependentChanDepth" : "10", "DependentChanType" : "2",
+			{"Name" : "p_read", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "831", "DependentChanDepth" : "3", "DependentChanType" : "1"},
+			{"Name" : "args_Delta_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["750"], "DependentChan" : "795", "DependentChanDepth" : "10", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_Delta_c_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "p_read1", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "828", "DependentChanDepth" : "3", "DependentChanType" : "1"},
-			{"Name" : "args_frequency_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["750"], "DependentChan" : "792", "DependentChanDepth" : "10", "DependentChanType" : "2",
+			{"Name" : "p_read1", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "832", "DependentChanDepth" : "3", "DependentChanType" : "1"},
+			{"Name" : "args_frequency_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["750"], "DependentChan" : "796", "DependentChanDepth" : "10", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_frequency_c_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "p_read2", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "829", "DependentChanDepth" : "3", "DependentChanType" : "1"},
-			{"Name" : "args_c_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["750"], "DependentChan" : "793", "DependentChanDepth" : "10", "DependentChanType" : "2",
+			{"Name" : "p_read2", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "833", "DependentChanDepth" : "3", "DependentChanType" : "1"},
+			{"Name" : "args_c_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["750"], "DependentChan" : "797", "DependentChanDepth" : "10", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_c_c_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "p_read3", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "831", "DependentChanDepth" : "3", "DependentChanType" : "1"},
-			{"Name" : "args_vec_iters_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["79"], "DependentChan" : "794", "DependentChanDepth" : "3", "DependentChanType" : "2",
+			{"Name" : "p_read3", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "835", "DependentChanDepth" : "3", "DependentChanType" : "1"},
+			{"Name" : "args_vec_iters_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["79"], "DependentChan" : "798", "DependentChanDepth" : "3", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_vec_iters_c_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "p_read4", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "832", "DependentChanDepth" : "3", "DependentChanType" : "1"},
-			{"Name" : "args_val_iters_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["606"], "DependentChan" : "795", "DependentChanDepth" : "8", "DependentChanType" : "2",
+			{"Name" : "p_read4", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "836", "DependentChanDepth" : "3", "DependentChanType" : "1"},
+			{"Name" : "args_val_iters_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["606"], "DependentChan" : "799", "DependentChanDepth" : "8", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_val_iters_c_blk_n", "Type" : "RtlSignal"}]}]},
 	{"ID" : "19", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.welford_covariance_4_U0", "Parent" : "17", "Child" : ["20", "22", "28", "56", "60", "72", "73", "74", "75", "76", "77", "78"],
@@ -572,14 +572,14 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "p_read", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "830", "DependentChanDepth" : "3", "DependentChanType" : "1"},
-			{"Name" : "vectorXStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["4"], "DependentChan" : "833", "DependentChanDepth" : "4", "DependentChanType" : "0",
+			{"Name" : "p_read", "Type" : "None", "Direction" : "I", "DependentProc" : ["3"], "DependentChan" : "834", "DependentChanDepth" : "3", "DependentChanType" : "1"},
+			{"Name" : "vectorXStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["4"], "DependentChan" : "837", "DependentChanDepth" : "4", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "20", "SubInstance" : "grp_welford_covariance_4_Pipeline_read_data_vector_fu_364", "Port" : "vectorXStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
-			{"Name" : "matrixCovarianceStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["79"], "DependentChan" : "796", "DependentChanDepth" : "16", "DependentChanType" : "0",
+			{"Name" : "matrixCovarianceStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["79"], "DependentChan" : "800", "DependentChanDepth" : "16", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "60", "SubInstance" : "grp_welford_covariance_4_Pipeline_output_row_output_col_fu_503", "Port" : "matrixCovarianceStrm", "Inst_start_state" : "11", "Inst_end_state" : "12"}]},
-			{"Name" : "args_num_snapshots_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["298"], "DependentChan" : "797", "DependentChanDepth" : "3", "DependentChanType" : "2",
+			{"Name" : "args_num_snapshots_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["298"], "DependentChan" : "801", "DependentChanDepth" : "3", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_num_snapshots_c_blk_n", "Type" : "RtlSignal"}]}],
 		"Loop" : [
@@ -906,16 +906,16 @@ set RtlHierarchyInfo {[
 		"StartSource" : "18",
 		"StartFifo" : "start_for_qr_iteration_4_U0_U",
 		"Port" : [
-			{"Name" : "matrixCovarianceStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["19"], "DependentChan" : "796", "DependentChanDepth" : "16", "DependentChanType" : "0",
+			{"Name" : "matrixCovarianceStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["19"], "DependentChan" : "800", "DependentChanDepth" : "16", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "82", "SubInstance" : "grp_qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4_fu_99", "Port" : "matrixCovarianceStrm", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
-			{"Name" : "vectorCovarianceEigvalsStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["298"], "DependentChan" : "798", "DependentChanDepth" : "4", "DependentChanType" : "0",
+			{"Name" : "vectorCovarianceEigvalsStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["298"], "DependentChan" : "802", "DependentChanDepth" : "4", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "290", "SubInstance" : "grp_qr_iteration_4_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8_fu_122", "Port" : "vectorCovarianceEigvalsStrm", "Inst_start_state" : "8", "Inst_end_state" : "12"}]},
-			{"Name" : "matrixCovarianceEigvecsStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["414"], "DependentChan" : "799", "DependentChanDepth" : "16", "DependentChanType" : "0",
+			{"Name" : "matrixCovarianceEigvecsStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["414"], "DependentChan" : "803", "DependentChanDepth" : "16", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "290", "SubInstance" : "grp_qr_iteration_4_Pipeline_VITIS_LOOP_204_7_VITIS_LOOP_205_8_fu_122", "Port" : "matrixCovarianceEigvecsStrm", "Inst_start_state" : "8", "Inst_end_state" : "12"}]},
-			{"Name" : "args_vec_iters", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["18"], "DependentChan" : "794", "DependentChanDepth" : "3", "DependentChanType" : "2",
+			{"Name" : "args_vec_iters", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["18"], "DependentChan" : "798", "DependentChanDepth" : "3", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_vec_iters_blk_n", "Type" : "RtlSignal"}]},
 			{"Name" : "CONFIG_BATCH_CNTS_1", "Type" : "Memory", "Direction" : "I",
@@ -1831,10 +1831,10 @@ set RtlHierarchyInfo {[
 		"StartSource" : "19",
 		"StartFifo" : "start_for_mdl_4_U0_U",
 		"Port" : [
-			{"Name" : "args_num_snapshots", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["19"], "DependentChan" : "797", "DependentChanDepth" : "3", "DependentChanType" : "2",
+			{"Name" : "args_num_snapshots", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["19"], "DependentChan" : "801", "DependentChanDepth" : "3", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_num_snapshots_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "vectorCovarianceEigvalsStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["79"], "DependentChan" : "798", "DependentChanDepth" : "4", "DependentChanType" : "0",
+			{"Name" : "vectorCovarianceEigvalsStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["79"], "DependentChan" : "802", "DependentChanDepth" : "4", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "299", "SubInstance" : "grp_mdl_4_Pipeline_VITIS_LOOP_88_1_fu_94", "Port" : "vectorCovarianceEigvalsStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
 			{"Name" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Type" : "Memory", "Direction" : "I",
@@ -1906,39 +1906,39 @@ set RtlHierarchyInfo {[
 			{"Name" : "eigvals_3_val", "Type" : "None", "Direction" : "I"},
 			{"Name" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "362", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
 					{"ID" : "341", "SubInstance" : "grp_pow_generic_float_s_fu_215", "Port" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "320", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]},
+					{"ID" : "320", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
+					{"ID" : "362", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_log_inverse_lut_table_pow_0_5_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]},
 			{"Name" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "362", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
 					{"ID" : "341", "SubInstance" : "grp_pow_generic_float_s_fu_215", "Port" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "320", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]},
+					{"ID" : "320", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
+					{"ID" : "362", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_log0_lut_table_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]},
 			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "362", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
 					{"ID" : "341", "SubInstance" : "grp_pow_generic_float_s_fu_215", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "320", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]},
+					{"ID" : "320", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
+					{"ID" : "362", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_4_4_16_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]},
 			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "362", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
 					{"ID" : "341", "SubInstance" : "grp_pow_generic_float_s_fu_215", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "320", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]},
+					{"ID" : "320", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
+					{"ID" : "362", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_7_6_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]},
 			{"Name" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "362", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
 					{"ID" : "341", "SubInstance" : "grp_pow_generic_float_s_fu_215", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "320", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]},
+					{"ID" : "320", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
+					{"ID" : "362", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_log_lut_table_ap_fixed_12_6_64_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]},
 			{"Name" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "362", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
 					{"ID" : "341", "SubInstance" : "grp_pow_generic_float_s_fu_215", "Port" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "320", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]},
+					{"ID" : "320", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
+					{"ID" : "362", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_table_exp_Z1_ap_ufixed_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]},
 			{"Name" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "362", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
 					{"ID" : "341", "SubInstance" : "grp_pow_generic_float_s_fu_215", "Port" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
-					{"ID" : "320", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]}]},
+					{"ID" : "320", "SubInstance" : "grp_pow_generic_float_s_fu_192", "Port" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Inst_start_state" : "3", "Inst_end_state" : "15"},
+					{"ID" : "362", "SubInstance" : "grp_pow_generic_float_s_fu_236", "Port" : "pow_reduce_anonymous_namespace_table_f_Z2_ap_ufixed_array", "Inst_start_state" : "3", "Inst_end_state" : "15"}]}]},
 	{"ID" : "302", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.mdl_4_U0.grp_unrolled_mdl_cost_impl_4_0_1_2_3_s_fu_104.grp_unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_1_fu_126", "Parent" : "301", "Child" : ["303", "304", "305"],
 		"CDFG" : "unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_1",
 		"Protocol" : "ap_ctrl_hs",
@@ -2261,14 +2261,14 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "p_read", "Type" : "None", "Direction" : "I", "DependentProc" : ["298"], "DependentChan" : "801", "DependentChanDepth" : "2", "DependentChanType" : "1"},
-			{"Name" : "matrixCovarianceEigvecsStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["79"], "DependentChan" : "799", "DependentChanDepth" : "16", "DependentChanType" : "0",
+			{"Name" : "p_read", "Type" : "None", "Direction" : "I", "DependentProc" : ["298"], "DependentChan" : "805", "DependentChanDepth" : "2", "DependentChanType" : "1"},
+			{"Name" : "matrixCovarianceEigvecsStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["79"], "DependentChan" : "803", "DependentChanDepth" : "16", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "421", "SubInstance" : "grp_partition_least_squares_4_Pipeline_VITIS_LOOP_34_1_VITIS_LOOP_35_2_fu_60", "Port" : "matrixCovarianceEigvecsStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
-			{"Name" : "matrixTempLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["427"], "DependentChan" : "802", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixTempLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["427"], "DependentChan" : "806", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "425", "SubInstance" : "grp_partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6_fu_79", "Port" : "matrixTempLeastSquaresAStrm", "Inst_start_state" : "6", "Inst_end_state" : "7"}]},
-			{"Name" : "matrixLeastSquaresBStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["430","559"], "DependentChan" : "803", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixLeastSquaresBStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["430","559"], "DependentChan" : "807", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "425", "SubInstance" : "grp_partition_least_squares_4_Pipeline_VITIS_LOOP_61_5_VITIS_LOOP_62_6_fu_79", "Port" : "matrixLeastSquaresBStrm", "Inst_start_state" : "6", "Inst_end_state" : "7"}]}]},
 	{"ID" : "415", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.partition_least_squares_4_U0.matrixEigvecs_re_U", "Parent" : "414"},
@@ -2373,10 +2373,10 @@ set RtlHierarchyInfo {[
 		"StartSource" : "414",
 		"StartFifo" : "start_for_diagonal_loading_3_U0_U",
 		"Port" : [
-			{"Name" : "matrixTempLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["414"], "DependentChan" : "802", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixTempLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["414"], "DependentChan" : "806", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"BlockSignal" : [
 					{"Name" : "matrixTempLeastSquaresAStrm_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "matrixLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["430","431","432"], "DependentChan" : "804", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["430","431","432"], "DependentChan" : "808", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"BlockSignal" : [
 					{"Name" : "matrixLeastSquaresAStrm_blk_n", "Type" : "RtlSignal"}]}],
 		"Loop" : [
@@ -2405,13 +2405,13 @@ set RtlHierarchyInfo {[
 		"OutputProcess" : [
 			{"ID" : "559", "Name" : "matrixMultiply_4_U0"}],
 		"Port" : [
-			{"Name" : "matrixLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["427"], "DependentChan" : "804", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["427"], "DependentChan" : "808", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "431", "SubInstance" : "qrInverse_3_x_complex_x_complex_qrInverseTraits_3_x_complex_x_complex_U0", "Port" : "matrixLeastSquaresAStrm"}]},
-			{"Name" : "matrixLeastSquaresBStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["414"], "DependentChan" : "803", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixLeastSquaresBStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["414"], "DependentChan" : "807", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "559", "SubInstance" : "matrixMultiply_4_U0", "Port" : "matrixLeastSquaresBStrm"}]},
-			{"Name" : "matrixPsiStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["606"], "DependentChan" : "805", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixPsiStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["606"], "DependentChan" : "809", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "559", "SubInstance" : "matrixMultiply_4_U0", "Port" : "matrixPsiStrm"}]},
 			{"Name" : "CONFIG_BATCH_CNTS", "Type" : "Memory", "Direction" : "I",
@@ -2445,7 +2445,7 @@ set RtlHierarchyInfo {[
 		"OutputProcess" : [
 			{"ID" : "529", "Name" : "matrixMultiply_2_U0"}],
 		"Port" : [
-			{"Name" : "matrixLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["427"], "DependentChan" : "804", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["427"], "DependentChan" : "808", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "432", "SubInstance" : "qrf_true_3_3_x_complex_float_x_complex_float_qrfTraits_U0", "Port" : "matrixLeastSquaresAStrm"}]},
 			{"Name" : "matrixInverseAStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["559"], "DependentChan" : "604", "DependentChanDepth" : "9", "DependentChanType" : "0",
@@ -2478,7 +2478,7 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "matrixLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["427"], "DependentChan" : "804", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixLeastSquaresAStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["427"], "DependentChan" : "808", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "433", "SubInstance" : "grp_qrf_alt_true_3_3_qrfTraits_x_complex_float_x_complex_float_s_fu_26", "Port" : "matrixLeastSquaresAStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
 			{"Name" : "matrixQStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["529"], "DependentChan" : "554", "DependentChanDepth" : "16", "DependentChanType" : "0",
@@ -3082,10 +3082,10 @@ set RtlHierarchyInfo {[
 			{"Name" : "matrixInverseAStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["431","529"], "DependentChan" : "604", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "574", "SubInstance" : "grp_matrixMultiply_4_Pipeline_VITIS_LOOP_659_1_VITIS_LOOP_660_2_fu_84", "Port" : "matrixInverseAStrm", "Inst_start_state" : "1", "Inst_end_state" : "2"}]},
-			{"Name" : "matrixLeastSquaresBStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["414"], "DependentChan" : "803", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixLeastSquaresBStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["414"], "DependentChan" : "807", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "576", "SubInstance" : "grp_matrixMultiply_4_Pipeline_VITIS_LOOP_665_3_VITIS_LOOP_666_4_fu_102", "Port" : "matrixLeastSquaresBStrm", "Inst_start_state" : "4", "Inst_end_state" : "5"}]},
-			{"Name" : "matrixPsiStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["606"], "DependentChan" : "805", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixPsiStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["606"], "DependentChan" : "809", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "602", "SubInstance" : "grp_matrixMultiply_4_Pipeline_VITIS_LOOP_673_5_VITIS_LOOP_674_6_fu_132", "Port" : "matrixPsiStrm", "Inst_start_state" : "8", "Inst_end_state" : "9"}]}]},
 	{"ID" : "560", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.least_squares_3_U0.matrixMultiply_4_U0.A_re_U", "Parent" : "559"},
@@ -3256,13 +3256,13 @@ set RtlHierarchyInfo {[
 		"StartSource" : "18",
 		"StartFifo" : "start_for_qr_iteration_3_U0_U",
 		"Port" : [
-			{"Name" : "matrixPsiStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["430","559"], "DependentChan" : "805", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixPsiStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["430","559"], "DependentChan" : "809", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "607", "SubInstance" : "grp_qr_iteration_3_Pipeline_VITIS_LOOP_77_1_VITIS_LOOP_78_2_fu_80", "Port" : "matrixPsiStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
-			{"Name" : "matrixTempPhiStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["746"], "DependentChan" : "806", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixTempPhiStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["746"], "DependentChan" : "810", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
 					{"ID" : "740", "SubInstance" : "grp_qr_iteration_3_Pipeline_VITIS_LOOP_95_5_VITIS_LOOP_96_6_fu_101", "Port" : "matrixTempPhiStrm", "Inst_start_state" : "5", "Inst_end_state" : "9"}]},
-			{"Name" : "args_val_iters", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["18"], "DependentChan" : "795", "DependentChanDepth" : "8", "DependentChanType" : "2",
+			{"Name" : "args_val_iters", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["18"], "DependentChan" : "799", "DependentChanDepth" : "8", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_val_iters_blk_n", "Type" : "RtlSignal"}]},
 			{"Name" : "CONFIG_BATCH_CNTS_2", "Type" : "Memory", "Direction" : "I",
@@ -3886,10 +3886,10 @@ set RtlHierarchyInfo {[
 		"StartSource" : "606",
 		"StartFifo" : "start_for_clip_to_zero_3_U0_U",
 		"Port" : [
-			{"Name" : "matrixTempPhiStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["606"], "DependentChan" : "806", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixTempPhiStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["606"], "DependentChan" : "810", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"BlockSignal" : [
 					{"Name" : "matrixTempPhiStrm_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "matrixPhiStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["750"], "DependentChan" : "807", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixPhiStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["750"], "DependentChan" : "811", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"BlockSignal" : [
 					{"Name" : "matrixPhiStrm_blk_n", "Type" : "RtlSignal"}]}],
 		"Loop" : [
@@ -3898,13 +3898,13 @@ set RtlHierarchyInfo {[
 	{"ID" : "747", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.clip_to_zero_3_U0.fcmp_32ns_32ns_1_2_no_dsp_1_U1125", "Parent" : "746"},
 	{"ID" : "748", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.clip_to_zero_3_U0.fcmp_32ns_32ns_1_2_no_dsp_1_U1126", "Parent" : "746"},
 	{"ID" : "749", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.clip_to_zero_3_U0.flow_control_loop_pipe_U", "Parent" : "746"},
-	{"ID" : "750", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0", "Parent" : "17", "Child" : ["751", "752", "753", "754", "756", "764", "772", "778", "784", "786", "787", "788", "789"],
+	{"ID" : "750", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0", "Parent" : "17", "Child" : ["751", "752", "753", "754", "756", "764", "772", "778", "784", "786", "787", "788", "789", "790", "791", "792", "793"],
 		"CDFG" : "retrieve_doas_3_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "51", "EstimateLatencyMax" : "293",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "52", "EstimateLatencyMax" : "294",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",
@@ -3915,33 +3915,33 @@ set RtlHierarchyInfo {[
 		"StartSource" : "18",
 		"StartFifo" : "start_for_retrieve_doas_3_U0_U",
 		"Port" : [
-			{"Name" : "args_Delta", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["18"], "DependentChan" : "791", "DependentChanDepth" : "10", "DependentChanType" : "2",
+			{"Name" : "args_Delta", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["18"], "DependentChan" : "795", "DependentChanDepth" : "10", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_Delta_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "args_frequency", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["18"], "DependentChan" : "792", "DependentChanDepth" : "10", "DependentChanType" : "2",
+			{"Name" : "args_frequency", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["18"], "DependentChan" : "796", "DependentChanDepth" : "10", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_frequency_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "args_c", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["18"], "DependentChan" : "793", "DependentChanDepth" : "10", "DependentChanType" : "2",
+			{"Name" : "args_c", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["18"], "DependentChan" : "797", "DependentChanDepth" : "10", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_c_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "matrixPhiStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["746"], "DependentChan" : "807", "DependentChanDepth" : "9", "DependentChanType" : "0",
+			{"Name" : "matrixPhiStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["746"], "DependentChan" : "811", "DependentChanDepth" : "9", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "754", "SubInstance" : "grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185", "Port" : "matrixPhiStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
-			{"Name" : "vectorDoAsStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["815"], "DependentChan" : "834", "DependentChanDepth" : "3", "DependentChanType" : "0",
+					{"ID" : "754", "SubInstance" : "grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199", "Port" : "matrixPhiStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
+			{"Name" : "vectorDoAsStrm", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["819"], "DependentChan" : "838", "DependentChanDepth" : "3", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "784", "SubInstance" : "grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229", "Port" : "vectorDoAsStrm", "Inst_start_state" : "33", "Inst_end_state" : "34"}]},
+					{"ID" : "784", "SubInstance" : "grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243", "Port" : "vectorDoAsStrm", "Inst_start_state" : "34", "Inst_end_state" : "35"}]},
 			{"Name" : "cordic_ctab_table_128", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "764", "SubInstance" : "grp_atan2_cordic_float_s_fu_203", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "15", "Inst_end_state" : "16"},
-					{"ID" : "756", "SubInstance" : "grp_atan2_cordic_float_s_fu_193", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "16", "Inst_end_state" : "17"}]},
+					{"ID" : "764", "SubInstance" : "grp_atan2_cordic_float_s_fu_217", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "15", "Inst_end_state" : "16"},
+					{"ID" : "756", "SubInstance" : "grp_atan2_cordic_float_s_fu_207", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "16", "Inst_end_state" : "17"}]},
 			{"Name" : "cordic_apfixed_circ_table_arctan_128", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "778", "SubInstance" : "grp_generic_asin_float_s_fu_222", "Port" : "cordic_apfixed_circ_table_arctan_128", "Inst_start_state" : "26", "Inst_end_state" : "27"},
-					{"ID" : "772", "SubInstance" : "grp_generic_asin_float_s_fu_215", "Port" : "cordic_apfixed_circ_table_arctan_128", "Inst_start_state" : "27", "Inst_end_state" : "28"}]}]},
+					{"ID" : "778", "SubInstance" : "grp_generic_asin_float_s_fu_236", "Port" : "cordic_apfixed_circ_table_arctan_128", "Inst_start_state" : "27", "Inst_end_state" : "28"},
+					{"ID" : "772", "SubInstance" : "grp_generic_asin_float_s_fu_229", "Port" : "cordic_apfixed_circ_table_arctan_128", "Inst_start_state" : "28", "Inst_end_state" : "29"}]}]},
 	{"ID" : "751", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.Phasors_re_U", "Parent" : "750"},
 	{"ID" : "752", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.Phasors_im_U", "Parent" : "750"},
 	{"ID" : "753", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.DoAs_U", "Parent" : "750"},
-	{"ID" : "754", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185", "Parent" : "750", "Child" : ["755"],
+	{"ID" : "754", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199", "Parent" : "750", "Child" : ["755"],
 		"CDFG" : "retrieve_doas_3_Pipeline_VITIS_LOOP_18_1",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -3964,8 +3964,8 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_18_1", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "755", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185.flow_control_loop_pipe_sequential_init_U", "Parent" : "754"},
-	{"ID" : "756", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193", "Parent" : "750", "Child" : ["757", "762", "763"],
+	{"ID" : "755", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199.flow_control_loop_pipe_sequential_init_U", "Parent" : "754"},
+	{"ID" : "756", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_207", "Parent" : "750", "Child" : ["757", "762", "763"],
 		"CDFG" : "atan2_cordic_float_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -3985,7 +3985,7 @@ set RtlHierarchyInfo {[
 			{"Name" : "cordic_ctab_table_128", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
 					{"ID" : "757", "SubInstance" : "grp_atan2_generic_float_s_fu_158", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "5", "Inst_end_state" : "6"}]}]},
-	{"ID" : "757", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.grp_atan2_generic_float_s_fu_158", "Parent" : "756", "Child" : ["758", "761"],
+	{"ID" : "757", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_207.grp_atan2_generic_float_s_fu_158", "Parent" : "756", "Child" : ["758", "761"],
 		"CDFG" : "atan2_generic_float_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -4005,7 +4005,7 @@ set RtlHierarchyInfo {[
 			{"Name" : "cordic_ctab_table_128", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
 					{"ID" : "758", "SubInstance" : "grp_atan2_generic_float_Pipeline_1_fu_120", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "1", "Inst_end_state" : "2"}]}]},
-	{"ID" : "758", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120", "Parent" : "757", "Child" : ["759", "760"],
+	{"ID" : "758", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_207.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120", "Parent" : "757", "Child" : ["759", "760"],
 		"CDFG" : "atan2_generic_float_Pipeline_1",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -4027,12 +4027,12 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "Loop 1", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter2", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter2", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "759", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120.cordic_ctab_table_128_U", "Parent" : "758"},
-	{"ID" : "760", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120.flow_control_loop_pipe_sequential_init_U", "Parent" : "758"},
-	{"ID" : "761", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.grp_atan2_generic_float_s_fu_158.fdiv_32ns_32ns_32_9_no_dsp_1_U1136", "Parent" : "757"},
-	{"ID" : "762", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.fsub_32ns_32ns_32_4_full_dsp_1_U1139", "Parent" : "756"},
-	{"ID" : "763", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_193.fcmp_32ns_32ns_1_2_no_dsp_1_U1140", "Parent" : "756"},
-	{"ID" : "764", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203", "Parent" : "750", "Child" : ["765", "770", "771"],
+	{"ID" : "759", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_207.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120.cordic_ctab_table_128_U", "Parent" : "758"},
+	{"ID" : "760", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_207.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120.flow_control_loop_pipe_sequential_init_U", "Parent" : "758"},
+	{"ID" : "761", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_207.grp_atan2_generic_float_s_fu_158.fdiv_32ns_32ns_32_9_no_dsp_1_U1136", "Parent" : "757"},
+	{"ID" : "762", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_207.fsub_32ns_32ns_32_4_full_dsp_1_U1139", "Parent" : "756"},
+	{"ID" : "763", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_207.fcmp_32ns_32ns_1_2_no_dsp_1_U1140", "Parent" : "756"},
+	{"ID" : "764", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_217", "Parent" : "750", "Child" : ["765", "770", "771"],
 		"CDFG" : "atan2_cordic_float_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -4052,7 +4052,7 @@ set RtlHierarchyInfo {[
 			{"Name" : "cordic_ctab_table_128", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
 					{"ID" : "765", "SubInstance" : "grp_atan2_generic_float_s_fu_158", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "5", "Inst_end_state" : "6"}]}]},
-	{"ID" : "765", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.grp_atan2_generic_float_s_fu_158", "Parent" : "764", "Child" : ["766", "769"],
+	{"ID" : "765", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_217.grp_atan2_generic_float_s_fu_158", "Parent" : "764", "Child" : ["766", "769"],
 		"CDFG" : "atan2_generic_float_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -4072,7 +4072,7 @@ set RtlHierarchyInfo {[
 			{"Name" : "cordic_ctab_table_128", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
 					{"ID" : "766", "SubInstance" : "grp_atan2_generic_float_Pipeline_1_fu_120", "Port" : "cordic_ctab_table_128", "Inst_start_state" : "1", "Inst_end_state" : "2"}]}]},
-	{"ID" : "766", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120", "Parent" : "765", "Child" : ["767", "768"],
+	{"ID" : "766", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_217.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120", "Parent" : "765", "Child" : ["767", "768"],
 		"CDFG" : "atan2_generic_float_Pipeline_1",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -4094,12 +4094,12 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "Loop 1", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter2", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter2", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "767", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120.cordic_ctab_table_128_U", "Parent" : "766"},
-	{"ID" : "768", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120.flow_control_loop_pipe_sequential_init_U", "Parent" : "766"},
-	{"ID" : "769", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.grp_atan2_generic_float_s_fu_158.fdiv_32ns_32ns_32_9_no_dsp_1_U1136", "Parent" : "765"},
-	{"ID" : "770", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.fsub_32ns_32ns_32_4_full_dsp_1_U1139", "Parent" : "764"},
-	{"ID" : "771", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_203.fcmp_32ns_32ns_1_2_no_dsp_1_U1140", "Parent" : "764"},
-	{"ID" : "772", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_215", "Parent" : "750", "Child" : ["773", "776", "777"],
+	{"ID" : "767", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_217.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120.cordic_ctab_table_128_U", "Parent" : "766"},
+	{"ID" : "768", "Level" : "6", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_217.grp_atan2_generic_float_s_fu_158.grp_atan2_generic_float_Pipeline_1_fu_120.flow_control_loop_pipe_sequential_init_U", "Parent" : "766"},
+	{"ID" : "769", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_217.grp_atan2_generic_float_s_fu_158.fdiv_32ns_32ns_32_9_no_dsp_1_U1136", "Parent" : "765"},
+	{"ID" : "770", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_217.fsub_32ns_32ns_32_4_full_dsp_1_U1139", "Parent" : "764"},
+	{"ID" : "771", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_atan2_cordic_float_s_fu_217.fcmp_32ns_32ns_1_2_no_dsp_1_U1140", "Parent" : "764"},
+	{"ID" : "772", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_229", "Parent" : "750", "Child" : ["773", "776", "777"],
 		"CDFG" : "generic_asin_float_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -4118,7 +4118,7 @@ set RtlHierarchyInfo {[
 			{"Name" : "cordic_apfixed_circ_table_arctan_128", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
 					{"ID" : "773", "SubInstance" : "grp_generic_asin_float_Pipeline_1_fu_169", "Port" : "cordic_apfixed_circ_table_arctan_128", "Inst_start_state" : "2", "Inst_end_state" : "3"}]}]},
-	{"ID" : "773", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_215.grp_generic_asin_float_Pipeline_1_fu_169", "Parent" : "772", "Child" : ["774", "775"],
+	{"ID" : "773", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_229.grp_generic_asin_float_Pipeline_1_fu_169", "Parent" : "772", "Child" : ["774", "775"],
 		"CDFG" : "generic_asin_float_Pipeline_1",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -4139,11 +4139,11 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "Loop 1", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "774", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_215.grp_generic_asin_float_Pipeline_1_fu_169.cordic_apfixed_circ_table_arctan_128_U", "Parent" : "773"},
-	{"ID" : "775", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_215.grp_generic_asin_float_Pipeline_1_fu_169.flow_control_loop_pipe_sequential_init_U", "Parent" : "773"},
-	{"ID" : "776", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_215.fpext_32ns_64_2_no_dsp_1_U1145", "Parent" : "772"},
-	{"ID" : "777", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_215.sparsemux_11_4_55_1_1_U1146", "Parent" : "772"},
-	{"ID" : "778", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_222", "Parent" : "750", "Child" : ["779", "782", "783"],
+	{"ID" : "774", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_229.grp_generic_asin_float_Pipeline_1_fu_169.cordic_apfixed_circ_table_arctan_128_U", "Parent" : "773"},
+	{"ID" : "775", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_229.grp_generic_asin_float_Pipeline_1_fu_169.flow_control_loop_pipe_sequential_init_U", "Parent" : "773"},
+	{"ID" : "776", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_229.fpext_32ns_64_2_no_dsp_1_U1145", "Parent" : "772"},
+	{"ID" : "777", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_229.sparsemux_11_4_55_1_1_U1146", "Parent" : "772"},
+	{"ID" : "778", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_236", "Parent" : "750", "Child" : ["779", "782", "783"],
 		"CDFG" : "generic_asin_float_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -4162,7 +4162,7 @@ set RtlHierarchyInfo {[
 			{"Name" : "cordic_apfixed_circ_table_arctan_128", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
 					{"ID" : "779", "SubInstance" : "grp_generic_asin_float_Pipeline_1_fu_169", "Port" : "cordic_apfixed_circ_table_arctan_128", "Inst_start_state" : "2", "Inst_end_state" : "3"}]}]},
-	{"ID" : "779", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_222.grp_generic_asin_float_Pipeline_1_fu_169", "Parent" : "778", "Child" : ["780", "781"],
+	{"ID" : "779", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_236.grp_generic_asin_float_Pipeline_1_fu_169", "Parent" : "778", "Child" : ["780", "781"],
 		"CDFG" : "generic_asin_float_Pipeline_1",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -4183,12 +4183,12 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "Loop 1", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "780", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_222.grp_generic_asin_float_Pipeline_1_fu_169.cordic_apfixed_circ_table_arctan_128_U", "Parent" : "779"},
-	{"ID" : "781", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_222.grp_generic_asin_float_Pipeline_1_fu_169.flow_control_loop_pipe_sequential_init_U", "Parent" : "779"},
-	{"ID" : "782", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_222.fpext_32ns_64_2_no_dsp_1_U1145", "Parent" : "778"},
-	{"ID" : "783", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_222.sparsemux_11_4_55_1_1_U1146", "Parent" : "778"},
-	{"ID" : "784", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229", "Parent" : "750", "Child" : ["785"],
-		"CDFG" : "retrieve_doas_3_Pipeline_VITIS_LOOP_31_3",
+	{"ID" : "780", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_236.grp_generic_asin_float_Pipeline_1_fu_169.cordic_apfixed_circ_table_arctan_128_U", "Parent" : "779"},
+	{"ID" : "781", "Level" : "5", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_236.grp_generic_asin_float_Pipeline_1_fu_169.flow_control_loop_pipe_sequential_init_U", "Parent" : "779"},
+	{"ID" : "782", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_236.fpext_32ns_64_2_no_dsp_1_U1145", "Parent" : "778"},
+	{"ID" : "783", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_generic_asin_float_s_fu_236.sparsemux_11_4_55_1_1_U1146", "Parent" : "778"},
+	{"ID" : "784", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243", "Parent" : "750", "Child" : ["785"],
+		"CDFG" : "retrieve_doas_3_Pipeline_VITIS_LOOP_37_3",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
@@ -4207,14 +4207,18 @@ set RtlHierarchyInfo {[
 				"BlockSignal" : [
 					{"Name" : "vectorDoAsStrm_blk_n", "Type" : "RtlSignal"}]}],
 		"Loop" : [
-			{"Name" : "VITIS_LOOP_31_3", "PipelineType" : "UPC",
+			{"Name" : "VITIS_LOOP_37_3", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "785", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229.flow_control_loop_pipe_sequential_init_U", "Parent" : "784"},
+	{"ID" : "785", "Level" : "4", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243.flow_control_loop_pipe_sequential_init_U", "Parent" : "784"},
 	{"ID" : "786", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.fmul_32ns_32ns_32_3_max_dsp_1_U1151", "Parent" : "750"},
 	{"ID" : "787", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.fmul_32ns_32ns_32_3_max_dsp_1_U1152", "Parent" : "750"},
 	{"ID" : "788", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.fdiv_32ns_32ns_32_9_no_dsp_1_U1153", "Parent" : "750"},
 	{"ID" : "789", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.fdiv_32ns_32ns_32_9_no_dsp_1_U1154", "Parent" : "750"},
-	{"ID" : "790", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.output_number_sources_U0", "Parent" : "17",
+	{"ID" : "790", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.fcmp_32ns_32ns_1_2_no_dsp_1_U1155", "Parent" : "750"},
+	{"ID" : "791", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.fcmp_32ns_32ns_1_2_no_dsp_1_U1156", "Parent" : "750"},
+	{"ID" : "792", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.fcmp_32ns_32ns_1_2_no_dsp_1_U1157", "Parent" : "750"},
+	{"ID" : "793", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.retrieve_doas_3_U0.fcmp_32ns_32ns_1_2_no_dsp_1_U1158", "Parent" : "750"},
+	{"ID" : "794", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.output_number_sources_U0", "Parent" : "17",
 		"CDFG" : "output_number_sources",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
@@ -4229,33 +4233,33 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "numberSourceIn", "Type" : "None", "Direction" : "I", "DependentProc" : ["298"], "DependentChan" : "800", "DependentChanDepth" : "2", "DependentChanType" : "1"},
-			{"Name" : "numberSourcesOut", "Type" : "None", "Direction" : "O", "DependentProc" : ["815"], "DependentChan" : "835", "DependentChanDepth" : "2", "DependentChanType" : "1"}]},
-	{"ID" : "791", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.args_Delta_c_U", "Parent" : "17"},
-	{"ID" : "792", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.args_frequency_c_U", "Parent" : "17"},
-	{"ID" : "793", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.args_c_c_U", "Parent" : "17"},
-	{"ID" : "794", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.args_vec_iters_c_U", "Parent" : "17"},
-	{"ID" : "795", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.args_val_iters_c_U", "Parent" : "17"},
-	{"ID" : "796", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.matrixCovarianceStrm_U", "Parent" : "17"},
-	{"ID" : "797", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.args_num_snapshots_c_U", "Parent" : "17"},
-	{"ID" : "798", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.vectorCovarianceEigvalsStrm_U", "Parent" : "17"},
-	{"ID" : "799", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.matrixCovarianceEigvecsStrm_U", "Parent" : "17"},
-	{"ID" : "800", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.number_sources_c_channel_U", "Parent" : "17"},
-	{"ID" : "801", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.number_sources_c1_channel_U", "Parent" : "17"},
-	{"ID" : "802", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.matrixTempLeastSquaresAStrm_U", "Parent" : "17"},
-	{"ID" : "803", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.matrixLeastSquaresBStrm_U", "Parent" : "17"},
-	{"ID" : "804", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.matrixLeastSquaresAStrm_U", "Parent" : "17"},
-	{"ID" : "805", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.matrixPsiStrm_U", "Parent" : "17"},
-	{"ID" : "806", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.matrixTempPhiStrm_U", "Parent" : "17"},
-	{"ID" : "807", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.matrixPhiStrm_U", "Parent" : "17"},
-	{"ID" : "808", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.start_for_qr_iteration_4_U0_U", "Parent" : "17"},
-	{"ID" : "809", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.start_for_qr_iteration_3_U0_U", "Parent" : "17"},
-	{"ID" : "810", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.start_for_retrieve_doas_3_U0_U", "Parent" : "17"},
-	{"ID" : "811", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.start_for_mdl_4_U0_U", "Parent" : "17"},
-	{"ID" : "812", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.start_for_diagonal_loading_3_U0_U", "Parent" : "17"},
-	{"ID" : "813", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.start_for_least_squares_3_U0_U", "Parent" : "17"},
-	{"ID" : "814", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.start_for_clip_to_zero_3_U0_U", "Parent" : "17"},
-	{"ID" : "815", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.package_output_4_U0", "Parent" : "0", "Child" : ["816", "817", "818", "820", "822", "823"],
+			{"Name" : "numberSourceIn", "Type" : "None", "Direction" : "I", "DependentProc" : ["298"], "DependentChan" : "804", "DependentChanDepth" : "2", "DependentChanType" : "1"},
+			{"Name" : "numberSourcesOut", "Type" : "None", "Direction" : "O", "DependentProc" : ["819"], "DependentChan" : "839", "DependentChanDepth" : "2", "DependentChanType" : "1"}]},
+	{"ID" : "795", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.args_Delta_c_U", "Parent" : "17"},
+	{"ID" : "796", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.args_frequency_c_U", "Parent" : "17"},
+	{"ID" : "797", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.args_c_c_U", "Parent" : "17"},
+	{"ID" : "798", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.args_vec_iters_c_U", "Parent" : "17"},
+	{"ID" : "799", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.args_val_iters_c_U", "Parent" : "17"},
+	{"ID" : "800", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.matrixCovarianceStrm_U", "Parent" : "17"},
+	{"ID" : "801", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.args_num_snapshots_c_U", "Parent" : "17"},
+	{"ID" : "802", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.vectorCovarianceEigvalsStrm_U", "Parent" : "17"},
+	{"ID" : "803", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.matrixCovarianceEigvecsStrm_U", "Parent" : "17"},
+	{"ID" : "804", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.number_sources_c_channel_U", "Parent" : "17"},
+	{"ID" : "805", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.number_sources_c1_channel_U", "Parent" : "17"},
+	{"ID" : "806", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.matrixTempLeastSquaresAStrm_U", "Parent" : "17"},
+	{"ID" : "807", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.matrixLeastSquaresBStrm_U", "Parent" : "17"},
+	{"ID" : "808", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.matrixLeastSquaresAStrm_U", "Parent" : "17"},
+	{"ID" : "809", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.matrixPsiStrm_U", "Parent" : "17"},
+	{"ID" : "810", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.matrixTempPhiStrm_U", "Parent" : "17"},
+	{"ID" : "811", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.matrixPhiStrm_U", "Parent" : "17"},
+	{"ID" : "812", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.start_for_qr_iteration_4_U0_U", "Parent" : "17"},
+	{"ID" : "813", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.start_for_qr_iteration_3_U0_U", "Parent" : "17"},
+	{"ID" : "814", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.start_for_retrieve_doas_3_U0_U", "Parent" : "17"},
+	{"ID" : "815", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.start_for_mdl_4_U0_U", "Parent" : "17"},
+	{"ID" : "816", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.start_for_diagonal_loading_3_U0_U", "Parent" : "17"},
+	{"ID" : "817", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.start_for_least_squares_3_U0_U", "Parent" : "17"},
+	{"ID" : "818", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.esprit_4_U0.start_for_clip_to_zero_3_U0_U", "Parent" : "17"},
+	{"ID" : "819", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.package_output_4_U0", "Parent" : "0", "Child" : ["820", "821", "822", "824", "826", "827"],
 		"CDFG" : "package_output_4_s",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
@@ -4270,23 +4274,23 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "args_axis_packet_size", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["2"], "DependentChan" : "824", "DependentChanDepth" : "5", "DependentChanType" : "2",
+			{"Name" : "args_axis_packet_size", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["2"], "DependentChan" : "828", "DependentChanDepth" : "5", "DependentChanType" : "2",
 				"BlockSignal" : [
 					{"Name" : "args_axis_packet_size_blk_n", "Type" : "RtlSignal"}]},
-			{"Name" : "numberSources", "Type" : "None", "Direction" : "I", "DependentProc" : ["17","790"], "DependentChan" : "835", "DependentChanDepth" : "2", "DependentChanType" : "1"},
-			{"Name" : "vectorDoAsStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["17","750"], "DependentChan" : "834", "DependentChanDepth" : "3", "DependentChanType" : "0",
+			{"Name" : "numberSources", "Type" : "None", "Direction" : "I", "DependentProc" : ["17","794"], "DependentChan" : "839", "DependentChanDepth" : "2", "DependentChanType" : "1"},
+			{"Name" : "vectorDoAsStrm", "Type" : "Fifo", "Direction" : "I", "DependentProc" : ["17","750"], "DependentChan" : "838", "DependentChanDepth" : "3", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "818", "SubInstance" : "grp_package_output_4_Pipeline_VITIS_LOOP_25_1_fu_122", "Port" : "vectorDoAsStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
+					{"ID" : "822", "SubInstance" : "grp_package_output_4_Pipeline_VITIS_LOOP_25_1_fu_122", "Port" : "vectorDoAsStrm", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
 			{"Name" : "outStrm_V_data_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "outStrm",
 				"SubConnect" : [
-					{"ID" : "820", "SubInstance" : "grp_package_output_4_Pipeline_VITIS_LOOP_52_2_fu_130", "Port" : "outStrm_V_data_V", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
+					{"ID" : "824", "SubInstance" : "grp_package_output_4_Pipeline_VITIS_LOOP_52_2_fu_130", "Port" : "outStrm_V_data_V", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
 			{"Name" : "outStrm_V_last_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "outStrm",
 				"SubConnect" : [
-					{"ID" : "820", "SubInstance" : "grp_package_output_4_Pipeline_VITIS_LOOP_52_2_fu_130", "Port" : "outStrm_V_last_V", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
+					{"ID" : "824", "SubInstance" : "grp_package_output_4_Pipeline_VITIS_LOOP_52_2_fu_130", "Port" : "outStrm_V_last_V", "Inst_start_state" : "5", "Inst_end_state" : "6"}]},
 			{"Name" : "count", "Type" : "OVld", "Direction" : "IO"}]},
-	{"ID" : "816", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.package_output_4_U0.packet_data_U", "Parent" : "815"},
-	{"ID" : "817", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.package_output_4_U0.packet_last_U", "Parent" : "815"},
-	{"ID" : "818", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.package_output_4_U0.grp_package_output_4_Pipeline_VITIS_LOOP_25_1_fu_122", "Parent" : "815", "Child" : ["819"],
+	{"ID" : "820", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.package_output_4_U0.packet_data_U", "Parent" : "819"},
+	{"ID" : "821", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.package_output_4_U0.packet_last_U", "Parent" : "819"},
+	{"ID" : "822", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.package_output_4_U0.grp_package_output_4_Pipeline_VITIS_LOOP_25_1_fu_122", "Parent" : "819", "Child" : ["823"],
 		"CDFG" : "package_output_4_Pipeline_VITIS_LOOP_25_1",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -4309,8 +4313,8 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_25_1", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "819", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.package_output_4_U0.grp_package_output_4_Pipeline_VITIS_LOOP_25_1_fu_122.flow_control_loop_pipe_sequential_init_U", "Parent" : "818"},
-	{"ID" : "820", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.package_output_4_U0.grp_package_output_4_Pipeline_VITIS_LOOP_52_2_fu_130", "Parent" : "815", "Child" : ["821"],
+	{"ID" : "823", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.package_output_4_U0.grp_package_output_4_Pipeline_VITIS_LOOP_25_1_fu_122.flow_control_loop_pipe_sequential_init_U", "Parent" : "822"},
+	{"ID" : "824", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.package_output_4_U0.grp_package_output_4_Pipeline_VITIS_LOOP_52_2_fu_130", "Parent" : "819", "Child" : ["825"],
 		"CDFG" : "package_output_4_Pipeline_VITIS_LOOP_52_2",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
@@ -4334,21 +4338,21 @@ set RtlHierarchyInfo {[
 		"Loop" : [
 			{"Name" : "VITIS_LOOP_52_2", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "821", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.package_output_4_U0.grp_package_output_4_Pipeline_VITIS_LOOP_52_2_fu_130.flow_control_loop_pipe_sequential_init_U", "Parent" : "820"},
-	{"ID" : "822", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.package_output_4_U0.regslice_both_outStrm_V_data_V_U", "Parent" : "815"},
-	{"ID" : "823", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.package_output_4_U0.regslice_both_outStrm_V_last_V_U", "Parent" : "815"},
-	{"ID" : "824", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.args_axis_packet_size_c_U", "Parent" : "0"},
-	{"ID" : "825", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.args_invert_channel_load_loc_channel_U", "Parent" : "0"},
-	{"ID" : "826", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.internal_args_num_snapshots_1_loc_channel_U", "Parent" : "0"},
-	{"ID" : "827", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.internal_args_Delta_channel_U", "Parent" : "0"},
-	{"ID" : "828", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.internal_args_frequency_channel_U", "Parent" : "0"},
-	{"ID" : "829", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.internal_args_c_channel_U", "Parent" : "0"},
-	{"ID" : "830", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.internal_args_num_snapshots_channel_U", "Parent" : "0"},
-	{"ID" : "831", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.internal_args_vec_iters_channel_U", "Parent" : "0"},
-	{"ID" : "832", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.internal_args_val_iters_channel_U", "Parent" : "0"},
-	{"ID" : "833", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.vectorXStrm_U", "Parent" : "0"},
-	{"ID" : "834", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.vectorDoAsStrm_U", "Parent" : "0"},
-	{"ID" : "835", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.numberSources_U", "Parent" : "0"}]}
+	{"ID" : "825", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.package_output_4_U0.grp_package_output_4_Pipeline_VITIS_LOOP_52_2_fu_130.flow_control_loop_pipe_sequential_init_U", "Parent" : "824"},
+	{"ID" : "826", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.package_output_4_U0.regslice_both_outStrm_V_data_V_U", "Parent" : "819"},
+	{"ID" : "827", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.package_output_4_U0.regslice_both_outStrm_V_last_V_U", "Parent" : "819"},
+	{"ID" : "828", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.args_axis_packet_size_c_U", "Parent" : "0"},
+	{"ID" : "829", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.args_invert_channel_load_loc_channel_U", "Parent" : "0"},
+	{"ID" : "830", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.internal_args_num_snapshots_1_loc_channel_U", "Parent" : "0"},
+	{"ID" : "831", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.internal_args_Delta_channel_U", "Parent" : "0"},
+	{"ID" : "832", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.internal_args_frequency_channel_U", "Parent" : "0"},
+	{"ID" : "833", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.internal_args_c_channel_U", "Parent" : "0"},
+	{"ID" : "834", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.internal_args_num_snapshots_channel_U", "Parent" : "0"},
+	{"ID" : "835", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.internal_args_vec_iters_channel_U", "Parent" : "0"},
+	{"ID" : "836", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.internal_args_val_iters_channel_U", "Parent" : "0"},
+	{"ID" : "837", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.vectorXStrm_U", "Parent" : "0"},
+	{"ID" : "838", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.vectorDoAsStrm_U", "Parent" : "0"},
+	{"ID" : "839", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.numberSources_U", "Parent" : "0"}]}
 
 
 set ArgLastReadFirstWriteLatency {
@@ -5309,7 +5313,7 @@ set ArgLastReadFirstWriteLatency {
 		t_ph {Type I LastRead 0 FirstWrite -1}
 		tz_0_0_0_08_i_out {Type O LastRead -1 FirstWrite 0}
 		cordic_apfixed_circ_table_arctan_128 {Type I LastRead -1 FirstWrite -1}}
-	retrieve_doas_3_Pipeline_VITIS_LOOP_31_3 {
+	retrieve_doas_3_Pipeline_VITIS_LOOP_37_3 {
 		DoAs {Type I LastRead 0 FirstWrite -1}
 		vectorDoAsStrm {Type O LastRead -1 FirstWrite 1}}
 	output_number_sources {

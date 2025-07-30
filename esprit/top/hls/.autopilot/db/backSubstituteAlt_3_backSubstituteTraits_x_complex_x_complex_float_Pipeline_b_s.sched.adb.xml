@@ -2174,10 +2174,10 @@ if.then28_ifconv:27 %trunc_ln318 = trunc i64 %select_column_multiplier
 
 <Node id="120" bw="32" op_0_bw="32" op_1_bw="64" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-if.then28_ifconv:30 %tmp_84 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %select_column_multiplier, i32 32, i32 63
+if.then28_ifconv:30 %tmp_90 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %select_column_multiplier, i32 32, i32 63
 
 ]]></Node>
-<StgValue><ssdm name="tmp_84"/></StgValue>
+<StgValue><ssdm name="tmp_90"/></StgValue>
 </operation>
 </state>
 
@@ -2298,7 +2298,7 @@ if.then28_ifconv:29 %store_ln318 = store i32 %bitcast_ln318, i2 %column_multipli
 
 <Node id="121" bw="32" op_0_bw="32">
 <![CDATA[
-if.then28_ifconv:31 %bitcast_ln318_1 = bitcast i32 %tmp_84
+if.then28_ifconv:31 %bitcast_ln318_1 = bitcast i32 %tmp_90
 
 ]]></Node>
 <StgValue><ssdm name="bitcast_ln318_1"/></StgValue>
@@ -2642,10 +2642,10 @@ if.else42_ifconv:21 %trunc_ln330 = trunc i64 %subst_sum
 
 <Node id="85" bw="32" op_0_bw="32" op_1_bw="64" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-if.else42_ifconv:24 %tmp_85 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %subst_sum, i32 32, i32 63
+if.else42_ifconv:24 %tmp_91 = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %subst_sum, i32 32, i32 63
 
 ]]></Node>
-<StgValue><ssdm name="tmp_85"/></StgValue>
+<StgValue><ssdm name="tmp_91"/></StgValue>
 </operation>
 
 <operation id="171" st_id="13" stage="1" lat="1">
@@ -2712,7 +2712,7 @@ if.else42_ifconv:23 %store_ln330 = store i32 %bitcast_ln330, i4 %this_re
 
 <Node id="86" bw="32" op_0_bw="32">
 <![CDATA[
-if.else42_ifconv:25 %bitcast_ln330_1 = bitcast i32 %tmp_85
+if.else42_ifconv:25 %bitcast_ln330_1 = bitcast i32 %tmp_91
 
 ]]></Node>
 <StgValue><ssdm name="bitcast_ln330_1"/></StgValue>

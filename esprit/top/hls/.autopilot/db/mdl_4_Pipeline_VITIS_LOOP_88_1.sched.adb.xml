@@ -265,10 +265,10 @@ for.body.split.i:10 %icmp_ln91_2 = icmp_eq  i23 %trunc_ln91, i23 0
 
 <Node id="27" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.body.split.i:12 %tmp_71 = fcmp_ogt  i32 %eigval, i32 1e-06
+for.body.split.i:12 %tmp_77 = fcmp_ogt  i32 %eigval, i32 1e-06
 
 ]]></Node>
-<StgValue><ssdm name="tmp_71"/></StgValue>
+<StgValue><ssdm name="tmp_77"/></StgValue>
 </operation>
 
 <operation id="22" st_id="1" stage="1" lat="1">
@@ -418,10 +418,10 @@ for.body.split.i:11 %or_ln91 = or i1 %icmp_ln91_2, i1 %icmp_ln91_1
 
 <Node id="27" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.body.split.i:12 %tmp_71 = fcmp_ogt  i32 %eigval, i32 1e-06
+for.body.split.i:12 %tmp_77 = fcmp_ogt  i32 %eigval, i32 1e-06
 
 ]]></Node>
-<StgValue><ssdm name="tmp_71"/></StgValue>
+<StgValue><ssdm name="tmp_77"/></StgValue>
 </operation>
 
 <operation id="32" st_id="2" stage="1" lat="1">
@@ -433,7 +433,7 @@ for.body.split.i:12 %tmp_71 = fcmp_ogt  i32 %eigval, i32 1e-06
 
 <Node id="28" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-for.body.split.i:13 %and_ln91 = and i1 %or_ln91, i1 %tmp_71
+for.body.split.i:13 %and_ln91 = and i1 %or_ln91, i1 %tmp_77
 
 ]]></Node>
 <StgValue><ssdm name="and_ln91"/></StgValue>

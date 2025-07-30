@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'atan2_cordic_float_s'
 ================================================================
-* Date:           Thu Jul 17 07:44:52 2025
+* Date:           Wed Jul 30 17:34:24 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -143,7 +143,7 @@ ST_1 : Operation 61 [1/1] (1.01ns)   --->   "%icmp_ln715 = icmp_eq  i32 %t_25, i
 ST_1 : Operation 62 [1/1] (0.47ns)   --->   "%br_ln787 = br i1 %icmp_ln715, void %if.else.i, void %_ZN7cordic_L15atan2_cordic_Q1IfEET_S1_S1_.exit"   --->   Operation 62 'br' 'br_ln787' <Predicate = (!and_ln18 & !and_ln18_1 & !and_ln733 & !icmp_ln733 & !and_ln737 & !icmp_ln737 & !and_ln18_2 & !and_ln18_3)> <Delay = 0.47>
 ST_1 : Operation 63 [1/1] (0.76ns)   --->   "%icmp_ln717 = icmp_ne  i8 %fpsy_exp, i8 255"   --->   Operation 63 'icmp' 'icmp_ln717' <Predicate = (!and_ln18 & !and_ln18_1 & !and_ln733 & !icmp_ln733 & !and_ln737 & !icmp_ln737 & !and_ln18_2 & !and_ln18_3 & !icmp_ln715)> <Delay = 0.76> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.76> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
 ST_1 : Operation 64 [1/1] (0.76ns)   --->   "%icmp_ln717_1 = icmp_ne  i8 %fpsx_exp, i8 255"   --->   Operation 64 'icmp' 'icmp_ln717_1' <Predicate = (!and_ln18 & !and_ln18_1 & !and_ln733 & !icmp_ln733 & !and_ln737 & !icmp_ln737 & !and_ln18_2 & !and_ln18_3 & !icmp_ln715)> <Delay = 0.76> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.76> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 65 [2/2] (2.78ns)   --->   "%tmp_86 = fcmp_ogt  i32 %a, i32 %b"   --->   Operation 65 'fcmp' 'tmp_86' <Predicate = (!and_ln18 & !and_ln18_1 & !and_ln733 & !icmp_ln733 & !and_ln737 & !icmp_ln737 & !and_ln18_2 & !and_ln18_3 & !icmp_ln715)> <Delay = 2.78> <CoreInst = "FCompare">   --->   Core 19 'FCompare' <Latency = 1> <II = 1> <Delay = 2.78> <FuncUnit> <Opcode : 'fcmp'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 65 [2/2] (2.78ns)   --->   "%tmp_92 = fcmp_ogt  i32 %a, i32 %b"   --->   Operation 65 'fcmp' 'tmp_92' <Predicate = (!and_ln18 & !and_ln18_1 & !and_ln733 & !icmp_ln733 & !and_ln737 & !icmp_ln737 & !and_ln18_2 & !and_ln18_3 & !icmp_ln715)> <Delay = 2.78> <CoreInst = "FCompare">   --->   Core 19 'FCompare' <Latency = 1> <II = 1> <Delay = 2.78> <FuncUnit> <Opcode : 'fcmp'> <InPorts = 2> <OutPorts = 1>
 ST_1 : Operation 66 [1/1] (0.00ns)   --->   "%br_ln765 = br i1 %and_ln18_3, void %if.then99, void %if.then84"   --->   Operation 66 'br' 'br_ln765' <Predicate = (!and_ln18 & !and_ln18_1 & !and_ln733 & !icmp_ln733 & !and_ln737 & !icmp_ln737 & and_ln18_2)> <Delay = 0.00>
 ST_1 : Operation 67 [1/1] (0.73ns)   --->   "%switch_ln773 = switch i2 %tmp_40, void %sw.bb110, i2 0, void %UnifiedReturnBlock, i2 1, void %sw.bb103, i2 2, void %sw.bb107"   --->   Operation 67 'switch' 'switch_ln773' <Predicate = (!and_ln18 & !and_ln18_1 & !and_ln733 & !icmp_ln733 & !and_ln737 & !icmp_ln737 & and_ln18_2 & !and_ln18_3)> <Delay = 0.73>
 ST_1 : Operation 68 [1/1] (0.73ns)   --->   "%br_ln776 = br void %UnifiedReturnBlock"   --->   Operation 68 'br' 'br_ln776' <Predicate = (!and_ln18 & !and_ln18_1 & !and_ln733 & !icmp_ln733 & !and_ln737 & !icmp_ln737 & and_ln18_2 & !and_ln18_3 & tmp_40 == 2)> <Delay = 0.73>
@@ -161,8 +161,8 @@ State 2 <SV = 1> <Delay = 3.06>
 ST_2 : Operation 78 [1/1] (0.00ns) (grouped into LUT with out node and_ln717_1)   --->   "%or_ln717 = or i1 %icmp_ln18_3, i1 %icmp_ln717"   --->   Operation 78 'or' 'or_ln717' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
 ST_2 : Operation 79 [1/1] (0.00ns) (grouped into LUT with out node and_ln717_1)   --->   "%or_ln717_1 = or i1 %icmp_ln18_5, i1 %icmp_ln717_1"   --->   Operation 79 'or' 'or_ln717_1' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
 ST_2 : Operation 80 [1/1] (0.00ns) (grouped into LUT with out node and_ln717_1)   --->   "%and_ln717 = and i1 %or_ln717, i1 %or_ln717_1"   --->   Operation 80 'and' 'and_ln717' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 81 [1/2] (2.78ns)   --->   "%tmp_86 = fcmp_ogt  i32 %a, i32 %b"   --->   Operation 81 'fcmp' 'tmp_86' <Predicate = true> <Delay = 2.78> <CoreInst = "FCompare">   --->   Core 19 'FCompare' <Latency = 1> <II = 1> <Delay = 2.78> <FuncUnit> <Opcode : 'fcmp'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 82 [1/1] (0.28ns) (out node of the LUT)   --->   "%and_ln717_1 = and i1 %and_ln717, i1 %tmp_86"   --->   Operation 82 'and' 'and_ln717_1' <Predicate = true> <Delay = 0.28> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 81 [1/2] (2.78ns)   --->   "%tmp_92 = fcmp_ogt  i32 %a, i32 %b"   --->   Operation 81 'fcmp' 'tmp_92' <Predicate = true> <Delay = 2.78> <CoreInst = "FCompare">   --->   Core 19 'FCompare' <Latency = 1> <II = 1> <Delay = 2.78> <FuncUnit> <Opcode : 'fcmp'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 82 [1/1] (0.28ns) (out node of the LUT)   --->   "%and_ln717_1 = and i1 %and_ln717, i1 %tmp_92"   --->   Operation 82 'and' 'and_ln717_1' <Predicate = true> <Delay = 0.28> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
 ST_2 : Operation 83 [1/1] (0.00ns)   --->   "%br_ln787 = br i1 %and_ln717_1, void %if.else7.i, void %if.then3.i"   --->   Operation 83 'br' 'br_ln787' <Predicate = true> <Delay = 0.00>
 
 State 3 <SV = 2> <Delay = 7.05>
@@ -335,7 +335,7 @@ br_ln729         (br            ) [ 0111111111111111111111]
 or_ln717         (or            ) [ 0000000000000000000000]
 or_ln717_1       (or            ) [ 0000000000000000000000]
 and_ln717        (and           ) [ 0000000000000000000000]
-tmp_86           (fcmp          ) [ 0000000000000000000000]
+tmp_92           (fcmp          ) [ 0000000000000000000000]
 and_ln717_1      (and           ) [ 0010000000000000000000]
 br_ln787         (br            ) [ 0000000000000000000000]
 tmp_43           (call          ) [ 0100100001100000000000]
@@ -839,7 +839,7 @@ br_ln734         (br            ) [ 0100000000000111111111]
 </pin_list>
 <bind>
 <opcode="fcmp(46) " fcode="fcmp"/>
-<opset="tmp_86/1 "/>
+<opset="tmp_92/1 "/>
 </bind>
 </comp>
 
@@ -2316,7 +2316,7 @@ br_ln734         (br            ) [ 0100000000000111111111]
 		br_ln787 : 4
 		icmp_ln717 : 2
 		icmp_ln717_1 : 2
-		tmp_86 : 4
+		tmp_92 : 4
 		br_ln765 : 3
 		switch_ln773 : 3
 		switch_ln766 : 3

@@ -408,7 +408,7 @@ wire   [2:0] tmp_99_fu_1946_p4;
 wire   [0:0] and_ln628_fu_1942_p2;
 wire   [0:0] icmp_ln628_1_fu_1956_p2;
 wire   [22:0] tmp_s_fu_1974_p4;
-wire   [22:0] tmp_70_fu_1984_p4;
+wire   [22:0] tmp_76_fu_1984_p4;
 wire   [31:0] t_fu_2006_p3;
 wire   [31:0] t_13_fu_2017_p3;
 wire   [31:0] t_14_fu_2028_p3;
@@ -1252,7 +1252,7 @@ assign or_ln628_fu_1962_p2 = (icmp_ln628_1_fu_1956_p2 | and_ln628_fu_1942_p2);
 
 assign out_exp_fu_2039_p2 = (trunc_ln657_reg_2558 + 8'd127);
 
-assign out_sig_fu_1994_p3 = ((tmp_98_fu_1922_p3[0:0] == 1'b1) ? tmp_s_fu_1974_p4 : tmp_70_fu_1984_p4);
+assign out_sig_fu_1994_p3 = ((tmp_98_fu_1922_p3[0:0] == 1'b1) ? tmp_s_fu_1974_p4 : tmp_76_fu_1984_p4);
 
 assign phi_ln_fu_1268_p7 = 'bx;
 
@@ -1370,7 +1370,7 @@ assign tmp_30_fu_597_p3 = {{1'd1}, {zext_ln42_1_fu_593_p1}};
 
 assign tmp_31_fu_693_p4 = {{sub_ln44_fu_651_p2[37:3]}};
 
-assign tmp_70_fu_1984_p4 = {{add_ln616_1_fu_1916_p2[41:19]}};
+assign tmp_76_fu_1984_p4 = {{add_ln616_1_fu_1916_p2[41:19]}};
 
 assign tmp_90_fu_1240_p3 = m_exp_fu_1149_p2[32'd8];
 

@@ -4400,10 +4400,10 @@ entry_ifconv:281 %tmp_s = partselect i23 @_ssdm_op_PartSelect.i23.i44.i32.i32, i
 
 <Node id="292" bw="23" op_0_bw="23" op_1_bw="44" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-entry_ifconv:282 %tmp_70 = partselect i23 @_ssdm_op_PartSelect.i23.i44.i32.i32, i44 %add_ln616_1, i32 19, i32 41
+entry_ifconv:282 %tmp_76 = partselect i23 @_ssdm_op_PartSelect.i23.i44.i32.i32, i44 %add_ln616_1, i32 19, i32 41
 
 ]]></Node>
-<StgValue><ssdm name="tmp_70"/></StgValue>
+<StgValue><ssdm name="tmp_76"/></StgValue>
 </operation>
 
 <operation id="299" st_id="11" stage="1" lat="1">
@@ -4415,7 +4415,7 @@ entry_ifconv:282 %tmp_70 = partselect i23 @_ssdm_op_PartSelect.i23.i44.i32.i32, 
 
 <Node id="293" bw="23" op_0_bw="1" op_1_bw="23" op_2_bw="23">
 <![CDATA[
-entry_ifconv:283 %out_sig = select i1 %tmp_98, i23 %tmp_s, i23 %tmp_70
+entry_ifconv:283 %out_sig = select i1 %tmp_98, i23 %tmp_s, i23 %tmp_76
 
 ]]></Node>
 <StgValue><ssdm name="out_sig"/></StgValue>

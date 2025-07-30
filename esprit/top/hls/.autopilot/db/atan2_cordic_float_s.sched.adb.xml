@@ -1060,10 +1060,10 @@ if.else.i:2 %icmp_ln717_1 = icmp_ne  i8 %fpsx_exp, i8 255
 
 <Node id="59" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-if.else.i:5 %tmp_86 = fcmp_ogt  i32 %a, i32 %b
+if.else.i:5 %tmp_92 = fcmp_ogt  i32 %a, i32 %b
 
 ]]></Node>
-<StgValue><ssdm name="tmp_86"/></StgValue>
+<StgValue><ssdm name="tmp_92"/></StgValue>
 </operation>
 
 <operation id="66" st_id="1" stage="1" lat="1">
@@ -1390,10 +1390,10 @@ if.else.i:4 %and_ln717 = and i1 %or_ln717, i1 %or_ln717_1
 
 <Node id="59" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-if.else.i:5 %tmp_86 = fcmp_ogt  i32 %a, i32 %b
+if.else.i:5 %tmp_92 = fcmp_ogt  i32 %a, i32 %b
 
 ]]></Node>
-<StgValue><ssdm name="tmp_86"/></StgValue>
+<StgValue><ssdm name="tmp_92"/></StgValue>
 </operation>
 
 <operation id="82" st_id="2" stage="1" lat="1">
@@ -1405,7 +1405,7 @@ if.else.i:5 %tmp_86 = fcmp_ogt  i32 %a, i32 %b
 
 <Node id="60" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-if.else.i:6 %and_ln717_1 = and i1 %and_ln717, i1 %tmp_86
+if.else.i:6 %and_ln717_1 = and i1 %and_ln717, i1 %tmp_92
 
 ]]></Node>
 <StgValue><ssdm name="and_ln717_1"/></StgValue>

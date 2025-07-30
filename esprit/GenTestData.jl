@@ -808,7 +808,7 @@ data = read_gzipped_json("measurement_003.json.gz")
 
 # DoA is -position as we rotate counter clockwise
 # So the 30 degree position should be found as -30
-DoA_idx = findfirst(>=(-141), data["pos_degree"])
+DoA_idx = findfirst(>=(-80), data["pos_degree"])
 DoA_true = -data["pos_degree"][DoA_idx]
 X = zeros(ComplexF64, 4, data["num_snapshots"])
 X[1, :] = data["data"][DoA_idx]["adca_real"] + 1im*data["data"][DoA_idx]["adca_imag"]
@@ -830,7 +830,7 @@ axis_packet_size = 1
 DoAs_est = rad2deg.(qr_esprit(X, Δ, f; vec_iters=vec_iters, val_iters=val_iters, loading_val=loading_val, clipping_tol = clipping_tol))
 num_sources_est = internal_mdl(qr_eigvals(X*X'/N; iters = vec_iters), N)
 
-## Prints all datasets to console. Best set has been chosen for generated .hpp-file
+## Prints all dataset estimates to console.
 #for idx in 1:length(data["pos_degree"])
 #    DoA = -data["pos_degree"][idx]
 #    display("True DoA: $(DoA)")

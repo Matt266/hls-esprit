@@ -5,6 +5,7 @@
 #include "test_mdl.hpp"
 #include "test_esprit.hpp"
 #include "test_top.hpp"
+#include "test_measured.hpp"
 #include "test_ewma_covariance.hpp"
 #include <iostream>
 #include <limits>
@@ -44,9 +45,13 @@ int main () {
     printf("Top Return Value: %d\n", ret);
     if (ret != 0) return ret+70;
 
+    ret = test_measured(8);
+    printf("Measured Return Value: %d\n", ret);
+    if (ret != 0) return ret+80;
+
     //ret = test_ewma_covariance(1.2e-6);
     //printf("EWMA Covariance Return Value: %d\n", ret);
-    //if (ret != 0) return ret+80;
+    //if (ret != 0) return ret+90;
 
     printf("Finished All Test Cases!\n");
     return 0;

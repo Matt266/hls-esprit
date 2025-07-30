@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'retrieve_doas_3_s'" level="0">
-<item name = "Date">Thu Jul 17 07:44:56 2025
+<item name = "Date">Wed Jul 30 17:34:28 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -24,19 +24,19 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">51, 293, 0.510 us, 2.930 us, 51, 293, no</column>
+<column name="">52, 294, 0.520 us, 2.940 us, 52, 294, no</column>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185">retrieve_doas_3_Pipeline_VITIS_LOOP_18_1, 5, 5, 50.000 ns, 50.000 ns, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
-<column name="grp_atan2_cordic_float_s_fu_193">atan2_cordic_float_s, 2, 65, 20.000 ns, 0.650 us, 2, 65, no</column>
-<column name="grp_atan2_cordic_float_s_fu_203">atan2_cordic_float_s, 2, 65, 20.000 ns, 0.650 us, 2, 65, no</column>
-<column name="grp_generic_asin_float_s_fu_215">generic_asin_float_s, 2, 60, 20.000 ns, 0.600 us, 2, 60, no</column>
-<column name="grp_generic_asin_float_s_fu_222">generic_asin_float_s, 2, 60, 20.000 ns, 0.600 us, 2, 60, no</column>
-<column name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229">retrieve_doas_3_Pipeline_VITIS_LOOP_31_3, 5, 5, 50.000 ns, 50.000 ns, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199">retrieve_doas_3_Pipeline_VITIS_LOOP_18_1, 5, 5, 50.000 ns, 50.000 ns, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
+<column name="grp_atan2_cordic_float_s_fu_207">atan2_cordic_float_s, 2, 65, 20.000 ns, 0.650 us, 2, 65, no</column>
+<column name="grp_atan2_cordic_float_s_fu_217">atan2_cordic_float_s, 2, 65, 20.000 ns, 0.650 us, 2, 65, no</column>
+<column name="grp_generic_asin_float_s_fu_229">generic_asin_float_s, 2, 60, 20.000 ns, 0.600 us, 2, 60, no</column>
+<column name="grp_generic_asin_float_s_fu_236">generic_asin_float_s, 2, 60, 20.000 ns, 0.600 us, 2, 60, no</column>
+<column name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243">retrieve_doas_3_Pipeline_VITIS_LOOP_37_3, 5, 5, 50.000 ns, 50.000 ns, 4, 4, loop auto-rewind stp(delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">

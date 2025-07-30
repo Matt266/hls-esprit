@@ -1491,38 +1491,38 @@
                <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/retrieve_doas_3_U0_activity.dataflowTxWaveData.Cycles</obj_property>
                <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/retrieve_doas_3_U0_activity.dataflowTxWaveData.OutStanding</obj_property>
                <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/retrieve_doas_3_U0_activity.dataflowTxTooltipData</obj_property>
-               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185_activity">
-                  <obj_property name="label">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185_activity</obj_property>
+               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199_activity">
+                  <obj_property name="label">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199_activity</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
                   <obj_property name="UseFullPath">true</obj_property>
-                  <obj_property name="ElementShortName">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185_activity</obj_property>
-                  <obj_property name="ObjectShortName">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185_activity</obj_property>
+                  <obj_property name="ElementShortName">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199_activity</obj_property>
+                  <obj_property name="ObjectShortName">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199_activity</obj_property>
                   <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                   <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                   <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                   <obj_property name="UseCustomSignalColor">true</obj_property>
                   <obj_property name="CustomSignalColor">turquoise</obj_property>
                   <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185_activity.dataflowTxWaveData.Cycles</obj_property>
-                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185_activity.dataflowTxWaveData.OutStanding</obj_property>
-                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185_activity.dataflowTxTooltipData</obj_property>
+                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199_activity.dataflowTxWaveData.Cycles</obj_property>
+                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199_activity.dataflowTxWaveData.OutStanding</obj_property>
+                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199_activity.dataflowTxTooltipData</obj_property>
                </wvobject>
-               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_cordic_float_s_fu_193_activity">
-                  <obj_property name="label">grp_atan2_cordic_float_s_fu_193_activity</obj_property>
+               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_cordic_float_s_fu_207_activity">
+                  <obj_property name="label">grp_atan2_cordic_float_s_fu_207_activity</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
                   <obj_property name="UseFullPath">true</obj_property>
-                  <obj_property name="ElementShortName">grp_atan2_cordic_float_s_fu_193_activity</obj_property>
-                  <obj_property name="ObjectShortName">grp_atan2_cordic_float_s_fu_193_activity</obj_property>
+                  <obj_property name="ElementShortName">grp_atan2_cordic_float_s_fu_207_activity</obj_property>
+                  <obj_property name="ObjectShortName">grp_atan2_cordic_float_s_fu_207_activity</obj_property>
                   <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                   <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                   <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                   <obj_property name="UseCustomSignalColor">true</obj_property>
                   <obj_property name="CustomSignalColor">turquoise</obj_property>
                   <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_cordic_float_s_fu_193_activity.dataflowTxWaveData.Cycles</obj_property>
-                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_cordic_float_s_fu_193_activity.dataflowTxWaveData.OutStanding</obj_property>
-                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_cordic_float_s_fu_193_activity.dataflowTxTooltipData</obj_property>
-                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity">
+                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_cordic_float_s_fu_207_activity.dataflowTxWaveData.Cycles</obj_property>
+                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_cordic_float_s_fu_207_activity.dataflowTxWaveData.OutStanding</obj_property>
+                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_cordic_float_s_fu_207_activity.dataflowTxTooltipData</obj_property>
+                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity">
                      <obj_property name="label">grp_atan2_generic_float_s_fu_158_activity</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
                      <obj_property name="UseFullPath">true</obj_property>
@@ -1534,10 +1534,10 @@
                      <obj_property name="UseCustomSignalColor">true</obj_property>
                      <obj_property name="CustomSignalColor">turquoise</obj_property>
                      <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity.dataflowTxWaveData.Cycles</obj_property>
-                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity.dataflowTxWaveData.OutStanding</obj_property>
-                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity.dataflowTxTooltipData</obj_property>
-                     <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity">
+                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity.dataflowTxWaveData.Cycles</obj_property>
+                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity.dataflowTxWaveData.OutStanding</obj_property>
+                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity.dataflowTxTooltipData</obj_property>
+                     <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity">
                         <obj_property name="label">grp_atan2_generic_float_Pipeline_1_fu_120_activity</obj_property>
                         <obj_property name="DisplayName">label</obj_property>
                         <obj_property name="UseFullPath">true</obj_property>
@@ -1549,28 +1549,28 @@
                         <obj_property name="UseCustomSignalColor">true</obj_property>
                         <obj_property name="CustomSignalColor">turquoise</obj_property>
                         <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                        <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity.dataflowTxWaveData.Cycles</obj_property>
-                        <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity.dataflowTxWaveData.OutStanding</obj_property>
-                        <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity.dataflowTxTooltipData</obj_property>
+                        <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity.dataflowTxWaveData.Cycles</obj_property>
+                        <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity.dataflowTxWaveData.OutStanding</obj_property>
+                        <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity.dataflowTxTooltipData</obj_property>
                      </wvobject>
                   </wvobject>
                </wvobject>
-               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_cordic_float_s_fu_203_activity">
-                  <obj_property name="label">grp_atan2_cordic_float_s_fu_203_activity</obj_property>
+               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_cordic_float_s_fu_217_activity">
+                  <obj_property name="label">grp_atan2_cordic_float_s_fu_217_activity</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
                   <obj_property name="UseFullPath">true</obj_property>
-                  <obj_property name="ElementShortName">grp_atan2_cordic_float_s_fu_203_activity</obj_property>
-                  <obj_property name="ObjectShortName">grp_atan2_cordic_float_s_fu_203_activity</obj_property>
+                  <obj_property name="ElementShortName">grp_atan2_cordic_float_s_fu_217_activity</obj_property>
+                  <obj_property name="ObjectShortName">grp_atan2_cordic_float_s_fu_217_activity</obj_property>
                   <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                   <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                   <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                   <obj_property name="UseCustomSignalColor">true</obj_property>
                   <obj_property name="CustomSignalColor">turquoise</obj_property>
                   <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_cordic_float_s_fu_203_activity.dataflowTxWaveData.Cycles</obj_property>
-                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_cordic_float_s_fu_203_activity.dataflowTxWaveData.OutStanding</obj_property>
-                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_cordic_float_s_fu_203_activity.dataflowTxTooltipData</obj_property>
-                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity">
+                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_cordic_float_s_fu_217_activity.dataflowTxWaveData.Cycles</obj_property>
+                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_cordic_float_s_fu_217_activity.dataflowTxWaveData.OutStanding</obj_property>
+                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_cordic_float_s_fu_217_activity.dataflowTxTooltipData</obj_property>
+                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity">
                      <obj_property name="label">grp_atan2_generic_float_s_fu_158_activity</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
                      <obj_property name="UseFullPath">true</obj_property>
@@ -1582,10 +1582,10 @@
                      <obj_property name="UseCustomSignalColor">true</obj_property>
                      <obj_property name="CustomSignalColor">turquoise</obj_property>
                      <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity.dataflowTxWaveData.Cycles</obj_property>
-                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity.dataflowTxWaveData.OutStanding</obj_property>
-                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity.dataflowTxTooltipData</obj_property>
-                     <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity">
+                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity.dataflowTxWaveData.Cycles</obj_property>
+                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity.dataflowTxWaveData.OutStanding</obj_property>
+                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity.dataflowTxTooltipData</obj_property>
+                     <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity">
                         <obj_property name="label">grp_atan2_generic_float_Pipeline_1_fu_120_activity</obj_property>
                         <obj_property name="DisplayName">label</obj_property>
                         <obj_property name="UseFullPath">true</obj_property>
@@ -1597,28 +1597,28 @@
                         <obj_property name="UseCustomSignalColor">true</obj_property>
                         <obj_property name="CustomSignalColor">turquoise</obj_property>
                         <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                        <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity.dataflowTxWaveData.Cycles</obj_property>
-                        <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity.dataflowTxWaveData.OutStanding</obj_property>
-                        <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity.dataflowTxTooltipData</obj_property>
+                        <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity.dataflowTxWaveData.Cycles</obj_property>
+                        <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity.dataflowTxWaveData.OutStanding</obj_property>
+                        <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity.dataflowTxTooltipData</obj_property>
                      </wvobject>
                   </wvobject>
                </wvobject>
-               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_215/grp_generic_asin_float_s_fu_215_activity">
-                  <obj_property name="label">grp_generic_asin_float_s_fu_215_activity</obj_property>
+               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_229/grp_generic_asin_float_s_fu_229_activity">
+                  <obj_property name="label">grp_generic_asin_float_s_fu_229_activity</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
                   <obj_property name="UseFullPath">true</obj_property>
-                  <obj_property name="ElementShortName">grp_generic_asin_float_s_fu_215_activity</obj_property>
-                  <obj_property name="ObjectShortName">grp_generic_asin_float_s_fu_215_activity</obj_property>
+                  <obj_property name="ElementShortName">grp_generic_asin_float_s_fu_229_activity</obj_property>
+                  <obj_property name="ObjectShortName">grp_generic_asin_float_s_fu_229_activity</obj_property>
                   <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                   <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                   <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                   <obj_property name="UseCustomSignalColor">true</obj_property>
                   <obj_property name="CustomSignalColor">turquoise</obj_property>
                   <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_215/grp_generic_asin_float_s_fu_215_activity.dataflowTxWaveData.Cycles</obj_property>
-                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_215/grp_generic_asin_float_s_fu_215_activity.dataflowTxWaveData.OutStanding</obj_property>
-                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_215/grp_generic_asin_float_s_fu_215_activity.dataflowTxTooltipData</obj_property>
-                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_215/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity">
+                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_229/grp_generic_asin_float_s_fu_229_activity.dataflowTxWaveData.Cycles</obj_property>
+                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_229/grp_generic_asin_float_s_fu_229_activity.dataflowTxWaveData.OutStanding</obj_property>
+                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_229/grp_generic_asin_float_s_fu_229_activity.dataflowTxTooltipData</obj_property>
+                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_229/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity">
                      <obj_property name="label">grp_generic_asin_float_Pipeline_1_fu_169_activity</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
                      <obj_property name="UseFullPath">true</obj_property>
@@ -1630,27 +1630,27 @@
                      <obj_property name="UseCustomSignalColor">true</obj_property>
                      <obj_property name="CustomSignalColor">turquoise</obj_property>
                      <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_215/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity.dataflowTxWaveData.Cycles</obj_property>
-                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_215/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity.dataflowTxWaveData.OutStanding</obj_property>
-                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_215/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity.dataflowTxTooltipData</obj_property>
+                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_229/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity.dataflowTxWaveData.Cycles</obj_property>
+                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_229/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity.dataflowTxWaveData.OutStanding</obj_property>
+                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_229/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity.dataflowTxTooltipData</obj_property>
                   </wvobject>
                </wvobject>
-               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_222/grp_generic_asin_float_s_fu_222_activity">
-                  <obj_property name="label">grp_generic_asin_float_s_fu_222_activity</obj_property>
+               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_236/grp_generic_asin_float_s_fu_236_activity">
+                  <obj_property name="label">grp_generic_asin_float_s_fu_236_activity</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
                   <obj_property name="UseFullPath">true</obj_property>
-                  <obj_property name="ElementShortName">grp_generic_asin_float_s_fu_222_activity</obj_property>
-                  <obj_property name="ObjectShortName">grp_generic_asin_float_s_fu_222_activity</obj_property>
+                  <obj_property name="ElementShortName">grp_generic_asin_float_s_fu_236_activity</obj_property>
+                  <obj_property name="ObjectShortName">grp_generic_asin_float_s_fu_236_activity</obj_property>
                   <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                   <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                   <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                   <obj_property name="UseCustomSignalColor">true</obj_property>
                   <obj_property name="CustomSignalColor">turquoise</obj_property>
                   <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_222/grp_generic_asin_float_s_fu_222_activity.dataflowTxWaveData.Cycles</obj_property>
-                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_222/grp_generic_asin_float_s_fu_222_activity.dataflowTxWaveData.OutStanding</obj_property>
-                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_222/grp_generic_asin_float_s_fu_222_activity.dataflowTxTooltipData</obj_property>
-                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_222/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity">
+                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_236/grp_generic_asin_float_s_fu_236_activity.dataflowTxWaveData.Cycles</obj_property>
+                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_236/grp_generic_asin_float_s_fu_236_activity.dataflowTxWaveData.OutStanding</obj_property>
+                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_236/grp_generic_asin_float_s_fu_236_activity.dataflowTxTooltipData</obj_property>
+                  <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_236/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity">
                      <obj_property name="label">grp_generic_asin_float_Pipeline_1_fu_169_activity</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
                      <obj_property name="UseFullPath">true</obj_property>
@@ -1662,26 +1662,26 @@
                      <obj_property name="UseCustomSignalColor">true</obj_property>
                      <obj_property name="CustomSignalColor">turquoise</obj_property>
                      <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_222/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity.dataflowTxWaveData.Cycles</obj_property>
-                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_222/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity.dataflowTxWaveData.OutStanding</obj_property>
-                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_222/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity.dataflowTxTooltipData</obj_property>
+                     <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_236/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity.dataflowTxWaveData.Cycles</obj_property>
+                     <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_236/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity.dataflowTxWaveData.OutStanding</obj_property>
+                     <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_236/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity.dataflowTxTooltipData</obj_property>
                   </wvobject>
                </wvobject>
-               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_activity">
-                  <obj_property name="label">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_activity</obj_property>
+               <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243_activity">
+                  <obj_property name="label">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243_activity</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
                   <obj_property name="UseFullPath">true</obj_property>
-                  <obj_property name="ElementShortName">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_activity</obj_property>
-                  <obj_property name="ObjectShortName">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_activity</obj_property>
+                  <obj_property name="ElementShortName">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243_activity</obj_property>
+                  <obj_property name="ObjectShortName">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243_activity</obj_property>
                   <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
                   <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
                   <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
                   <obj_property name="UseCustomSignalColor">true</obj_property>
                   <obj_property name="CustomSignalColor">turquoise</obj_property>
                   <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
-                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_activity.dataflowTxWaveData.Cycles</obj_property>
-                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_activity.dataflowTxWaveData.OutStanding</obj_property>
-                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_activity.dataflowTxTooltipData</obj_property>
+                  <obj_property name="Render_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243_activity.dataflowTxWaveData.Cycles</obj_property>
+                  <obj_property name="Value_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243_activity.dataflowTxWaveData.OutStanding</obj_property>
+                  <obj_property name="Detail_Data">/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243_activity.dataflowTxTooltipData</obj_property>
                </wvobject>
             </wvobject>
             <wvobject type="group" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/output_number_sources_U0/output_number_sources_U0_activity">
@@ -6282,29 +6282,29 @@
          <wvobject type="group" fp_name="retrieve_doas_3_U0_group">
             <obj_property name="label">retrieve_doas_3_U0</obj_property>
             <obj_property name="DisplayName">label</obj_property>
-            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185_activity">
-               <obj_property name="ElementShortName">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185_activity</obj_property>
+            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199_activity">
+               <obj_property name="ElementShortName">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199_activity</obj_property>
             </wvobject>
-            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_cordic_float_s_fu_193_activity">
-               <obj_property name="ElementShortName">grp_atan2_cordic_float_s_fu_193_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_atan2_cordic_float_s_fu_193_activity</obj_property>
+            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_cordic_float_s_fu_207_activity">
+               <obj_property name="ElementShortName">grp_atan2_cordic_float_s_fu_207_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_atan2_cordic_float_s_fu_207_activity</obj_property>
             </wvobject>
-            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_cordic_float_s_fu_203_activity">
-               <obj_property name="ElementShortName">grp_atan2_cordic_float_s_fu_203_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_atan2_cordic_float_s_fu_203_activity</obj_property>
+            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_cordic_float_s_fu_217_activity">
+               <obj_property name="ElementShortName">grp_atan2_cordic_float_s_fu_217_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_atan2_cordic_float_s_fu_217_activity</obj_property>
             </wvobject>
-            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_215/grp_generic_asin_float_s_fu_215_activity">
-               <obj_property name="ElementShortName">grp_generic_asin_float_s_fu_215_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_generic_asin_float_s_fu_215_activity</obj_property>
+            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_229/grp_generic_asin_float_s_fu_229_activity">
+               <obj_property name="ElementShortName">grp_generic_asin_float_s_fu_229_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_generic_asin_float_s_fu_229_activity</obj_property>
             </wvobject>
-            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_222/grp_generic_asin_float_s_fu_222_activity">
-               <obj_property name="ElementShortName">grp_generic_asin_float_s_fu_222_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_generic_asin_float_s_fu_222_activity</obj_property>
+            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_236/grp_generic_asin_float_s_fu_236_activity">
+               <obj_property name="ElementShortName">grp_generic_asin_float_s_fu_236_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_generic_asin_float_s_fu_236_activity</obj_property>
             </wvobject>
-            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_activity">
-               <obj_property name="ElementShortName">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_activity</obj_property>
-               <obj_property name="ObjectShortName">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_activity</obj_property>
+            <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243_activity">
+               <obj_property name="ElementShortName">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243_activity</obj_property>
             </wvobject>
             <wvobject type="group" fp_name="retrieve_doas_3_U0_Input_group">
                <obj_property name="label">Input Channels</obj_property>
@@ -6460,45 +6460,45 @@
                   </wvobject>
                </wvobject>
             </wvobject>
-            <wvobject type="group" fp_name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185_group">
-               <obj_property name="label">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185</obj_property>
+            <wvobject type="group" fp_name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199_group">
+               <obj_property name="label">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="group" fp_name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185_Handshake_group">
+               <wvobject type="group" fp_name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199_Handshake_group">
                   <obj_property name="label">Block-level handshake</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185/ap_start">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199/ap_start">
                      <obj_property name="ElementShortName">ap_start</obj_property>
                      <obj_property name="ObjectShortName">ap_start</obj_property>
                   </wvobject>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185/ap_ready">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199/ap_ready">
                      <obj_property name="ElementShortName">ap_ready</obj_property>
                      <obj_property name="ObjectShortName">ap_ready</obj_property>
                   </wvobject>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185/ap_done">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199/ap_done">
                      <obj_property name="ElementShortName">ap_done</obj_property>
                      <obj_property name="ObjectShortName">ap_done</obj_property>
                   </wvobject>
                </wvobject>
             </wvobject>
-            <wvobject type="group" fp_name="grp_atan2_cordic_float_s_fu_193_group">
-               <obj_property name="label">grp_atan2_cordic_float_s_fu_193</obj_property>
+            <wvobject type="group" fp_name="grp_atan2_cordic_float_s_fu_207_group">
+               <obj_property name="label">grp_atan2_cordic_float_s_fu_207</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity">
+               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity">
                   <obj_property name="ElementShortName">grp_atan2_generic_float_s_fu_158_activity</obj_property>
                   <obj_property name="ObjectShortName">grp_atan2_generic_float_s_fu_158_activity</obj_property>
                </wvobject>
-               <wvobject type="group" fp_name="grp_atan2_cordic_float_s_fu_193_Handshake_group">
+               <wvobject type="group" fp_name="grp_atan2_cordic_float_s_fu_207_Handshake_group">
                   <obj_property name="label">Block-level handshake</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/ap_start">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/ap_start">
                      <obj_property name="ElementShortName">ap_start</obj_property>
                      <obj_property name="ObjectShortName">ap_start</obj_property>
                   </wvobject>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/ap_ready">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/ap_ready">
                      <obj_property name="ElementShortName">ap_ready</obj_property>
                      <obj_property name="ObjectShortName">ap_ready</obj_property>
                   </wvobject>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/ap_done">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/ap_done">
                      <obj_property name="ElementShortName">ap_done</obj_property>
                      <obj_property name="ObjectShortName">ap_done</obj_property>
                   </wvobject>
@@ -6506,22 +6506,22 @@
                <wvobject type="group" fp_name="grp_atan2_generic_float_s_fu_158_group">
                   <obj_property name="label">grp_atan2_generic_float_s_fu_158</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
-                  <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity">
+                  <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity">
                      <obj_property name="ElementShortName">grp_atan2_generic_float_Pipeline_1_fu_120_activity</obj_property>
                      <obj_property name="ObjectShortName">grp_atan2_generic_float_Pipeline_1_fu_120_activity</obj_property>
                   </wvobject>
                   <wvobject type="group" fp_name="grp_atan2_generic_float_s_fu_158_Handshake_group">
                      <obj_property name="label">Block-level handshake</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_generic_float_s_fu_158/ap_start">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_generic_float_s_fu_158/ap_start">
                         <obj_property name="ElementShortName">ap_start</obj_property>
                         <obj_property name="ObjectShortName">ap_start</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_generic_float_s_fu_158/ap_ready">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_generic_float_s_fu_158/ap_ready">
                         <obj_property name="ElementShortName">ap_ready</obj_property>
                         <obj_property name="ObjectShortName">ap_ready</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_generic_float_s_fu_158/ap_done">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_generic_float_s_fu_158/ap_done">
                         <obj_property name="ElementShortName">ap_done</obj_property>
                         <obj_property name="ObjectShortName">ap_done</obj_property>
                      </wvobject>
@@ -6532,15 +6532,15 @@
                      <wvobject type="group" fp_name="grp_atan2_generic_float_Pipeline_1_fu_120_Handshake_group">
                         <obj_property name="label">Block-level handshake</obj_property>
                         <obj_property name="DisplayName">label</obj_property>
-                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/ap_start">
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/ap_start">
                            <obj_property name="ElementShortName">ap_start</obj_property>
                            <obj_property name="ObjectShortName">ap_start</obj_property>
                         </wvobject>
-                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/ap_ready">
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/ap_ready">
                            <obj_property name="ElementShortName">ap_ready</obj_property>
                            <obj_property name="ObjectShortName">ap_ready</obj_property>
                         </wvobject>
-                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_193/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/ap_done">
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_207/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/ap_done">
                            <obj_property name="ElementShortName">ap_done</obj_property>
                            <obj_property name="ObjectShortName">ap_done</obj_property>
                         </wvobject>
@@ -6548,25 +6548,25 @@
                   </wvobject>
                </wvobject>
             </wvobject>
-            <wvobject type="group" fp_name="grp_atan2_cordic_float_s_fu_203_group">
-               <obj_property name="label">grp_atan2_cordic_float_s_fu_203</obj_property>
+            <wvobject type="group" fp_name="grp_atan2_cordic_float_s_fu_217_group">
+               <obj_property name="label">grp_atan2_cordic_float_s_fu_217</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity">
+               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_s_fu_158_activity">
                   <obj_property name="ElementShortName">grp_atan2_generic_float_s_fu_158_activity</obj_property>
                   <obj_property name="ObjectShortName">grp_atan2_generic_float_s_fu_158_activity</obj_property>
                </wvobject>
-               <wvobject type="group" fp_name="grp_atan2_cordic_float_s_fu_203_Handshake_group">
+               <wvobject type="group" fp_name="grp_atan2_cordic_float_s_fu_217_Handshake_group">
                   <obj_property name="label">Block-level handshake</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/ap_start">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/ap_start">
                      <obj_property name="ElementShortName">ap_start</obj_property>
                      <obj_property name="ObjectShortName">ap_start</obj_property>
                   </wvobject>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/ap_ready">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/ap_ready">
                      <obj_property name="ElementShortName">ap_ready</obj_property>
                      <obj_property name="ObjectShortName">ap_ready</obj_property>
                   </wvobject>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/ap_done">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/ap_done">
                      <obj_property name="ElementShortName">ap_done</obj_property>
                      <obj_property name="ObjectShortName">ap_done</obj_property>
                   </wvobject>
@@ -6574,22 +6574,22 @@
                <wvobject type="group" fp_name="grp_atan2_generic_float_s_fu_158_group">
                   <obj_property name="label">grp_atan2_generic_float_s_fu_158</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
-                  <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity">
+                  <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/grp_atan2_generic_float_Pipeline_1_fu_120_activity">
                      <obj_property name="ElementShortName">grp_atan2_generic_float_Pipeline_1_fu_120_activity</obj_property>
                      <obj_property name="ObjectShortName">grp_atan2_generic_float_Pipeline_1_fu_120_activity</obj_property>
                   </wvobject>
                   <wvobject type="group" fp_name="grp_atan2_generic_float_s_fu_158_Handshake_group">
                      <obj_property name="label">Block-level handshake</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_generic_float_s_fu_158/ap_start">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_generic_float_s_fu_158/ap_start">
                         <obj_property name="ElementShortName">ap_start</obj_property>
                         <obj_property name="ObjectShortName">ap_start</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_generic_float_s_fu_158/ap_ready">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_generic_float_s_fu_158/ap_ready">
                         <obj_property name="ElementShortName">ap_ready</obj_property>
                         <obj_property name="ObjectShortName">ap_ready</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_generic_float_s_fu_158/ap_done">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_generic_float_s_fu_158/ap_done">
                         <obj_property name="ElementShortName">ap_done</obj_property>
                         <obj_property name="ObjectShortName">ap_done</obj_property>
                      </wvobject>
@@ -6600,15 +6600,15 @@
                      <wvobject type="group" fp_name="grp_atan2_generic_float_Pipeline_1_fu_120_Handshake_group">
                         <obj_property name="label">Block-level handshake</obj_property>
                         <obj_property name="DisplayName">label</obj_property>
-                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/ap_start">
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/ap_start">
                            <obj_property name="ElementShortName">ap_start</obj_property>
                            <obj_property name="ObjectShortName">ap_start</obj_property>
                         </wvobject>
-                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/ap_ready">
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/ap_ready">
                            <obj_property name="ElementShortName">ap_ready</obj_property>
                            <obj_property name="ObjectShortName">ap_ready</obj_property>
                         </wvobject>
-                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_203/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/ap_done">
+                        <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_atan2_cordic_float_s_fu_217/grp_atan2_generic_float_s_fu_158/grp_atan2_generic_float_Pipeline_1_fu_120/ap_done">
                            <obj_property name="ElementShortName">ap_done</obj_property>
                            <obj_property name="ObjectShortName">ap_done</obj_property>
                         </wvobject>
@@ -6616,25 +6616,25 @@
                   </wvobject>
                </wvobject>
             </wvobject>
-            <wvobject type="group" fp_name="grp_generic_asin_float_s_fu_215_group">
-               <obj_property name="label">grp_generic_asin_float_s_fu_215</obj_property>
+            <wvobject type="group" fp_name="grp_generic_asin_float_s_fu_229_group">
+               <obj_property name="label">grp_generic_asin_float_s_fu_229</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_215/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity">
+               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_229/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity">
                   <obj_property name="ElementShortName">grp_generic_asin_float_Pipeline_1_fu_169_activity</obj_property>
                   <obj_property name="ObjectShortName">grp_generic_asin_float_Pipeline_1_fu_169_activity</obj_property>
                </wvobject>
-               <wvobject type="group" fp_name="grp_generic_asin_float_s_fu_215_Handshake_group">
+               <wvobject type="group" fp_name="grp_generic_asin_float_s_fu_229_Handshake_group">
                   <obj_property name="label">Block-level handshake</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_215/ap_start">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_229/ap_start">
                      <obj_property name="ElementShortName">ap_start</obj_property>
                      <obj_property name="ObjectShortName">ap_start</obj_property>
                   </wvobject>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_215/ap_ready">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_229/ap_ready">
                      <obj_property name="ElementShortName">ap_ready</obj_property>
                      <obj_property name="ObjectShortName">ap_ready</obj_property>
                   </wvobject>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_215/ap_done">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_229/ap_done">
                      <obj_property name="ElementShortName">ap_done</obj_property>
                      <obj_property name="ObjectShortName">ap_done</obj_property>
                   </wvobject>
@@ -6645,40 +6645,40 @@
                   <wvobject type="group" fp_name="grp_generic_asin_float_Pipeline_1_fu_169_Handshake_group">
                      <obj_property name="label">Block-level handshake</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_215/grp_generic_asin_float_Pipeline_1_fu_169/ap_start">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_229/grp_generic_asin_float_Pipeline_1_fu_169/ap_start">
                         <obj_property name="ElementShortName">ap_start</obj_property>
                         <obj_property name="ObjectShortName">ap_start</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_215/grp_generic_asin_float_Pipeline_1_fu_169/ap_ready">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_229/grp_generic_asin_float_Pipeline_1_fu_169/ap_ready">
                         <obj_property name="ElementShortName">ap_ready</obj_property>
                         <obj_property name="ObjectShortName">ap_ready</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_215/grp_generic_asin_float_Pipeline_1_fu_169/ap_done">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_229/grp_generic_asin_float_Pipeline_1_fu_169/ap_done">
                         <obj_property name="ElementShortName">ap_done</obj_property>
                         <obj_property name="ObjectShortName">ap_done</obj_property>
                      </wvobject>
                   </wvobject>
                </wvobject>
             </wvobject>
-            <wvobject type="group" fp_name="grp_generic_asin_float_s_fu_222_group">
-               <obj_property name="label">grp_generic_asin_float_s_fu_222</obj_property>
+            <wvobject type="group" fp_name="grp_generic_asin_float_s_fu_236_group">
+               <obj_property name="label">grp_generic_asin_float_s_fu_236</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_222/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity">
+               <wvobject type="protoinst" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_236/grp_generic_asin_float_Pipeline_1_fu_169/grp_generic_asin_float_Pipeline_1_fu_169_activity">
                   <obj_property name="ElementShortName">grp_generic_asin_float_Pipeline_1_fu_169_activity</obj_property>
                   <obj_property name="ObjectShortName">grp_generic_asin_float_Pipeline_1_fu_169_activity</obj_property>
                </wvobject>
-               <wvobject type="group" fp_name="grp_generic_asin_float_s_fu_222_Handshake_group">
+               <wvobject type="group" fp_name="grp_generic_asin_float_s_fu_236_Handshake_group">
                   <obj_property name="label">Block-level handshake</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_222/ap_start">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_236/ap_start">
                      <obj_property name="ElementShortName">ap_start</obj_property>
                      <obj_property name="ObjectShortName">ap_start</obj_property>
                   </wvobject>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_222/ap_ready">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_236/ap_ready">
                      <obj_property name="ElementShortName">ap_ready</obj_property>
                      <obj_property name="ObjectShortName">ap_ready</obj_property>
                   </wvobject>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_222/ap_done">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_236/ap_done">
                      <obj_property name="ElementShortName">ap_done</obj_property>
                      <obj_property name="ObjectShortName">ap_done</obj_property>
                   </wvobject>
@@ -6689,36 +6689,36 @@
                   <wvobject type="group" fp_name="grp_generic_asin_float_Pipeline_1_fu_169_Handshake_group">
                      <obj_property name="label">Block-level handshake</obj_property>
                      <obj_property name="DisplayName">label</obj_property>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_222/grp_generic_asin_float_Pipeline_1_fu_169/ap_start">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_236/grp_generic_asin_float_Pipeline_1_fu_169/ap_start">
                         <obj_property name="ElementShortName">ap_start</obj_property>
                         <obj_property name="ObjectShortName">ap_start</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_222/grp_generic_asin_float_Pipeline_1_fu_169/ap_ready">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_236/grp_generic_asin_float_Pipeline_1_fu_169/ap_ready">
                         <obj_property name="ElementShortName">ap_ready</obj_property>
                         <obj_property name="ObjectShortName">ap_ready</obj_property>
                      </wvobject>
-                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_222/grp_generic_asin_float_Pipeline_1_fu_169/ap_done">
+                     <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_generic_asin_float_s_fu_236/grp_generic_asin_float_Pipeline_1_fu_169/ap_done">
                         <obj_property name="ElementShortName">ap_done</obj_property>
                         <obj_property name="ObjectShortName">ap_done</obj_property>
                      </wvobject>
                   </wvobject>
                </wvobject>
             </wvobject>
-            <wvobject type="group" fp_name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_group">
-               <obj_property name="label">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229</obj_property>
+            <wvobject type="group" fp_name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243_group">
+               <obj_property name="label">grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243</obj_property>
                <obj_property name="DisplayName">label</obj_property>
-               <wvobject type="group" fp_name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229_Handshake_group">
+               <wvobject type="group" fp_name="grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243_Handshake_group">
                   <obj_property name="label">Block-level handshake</obj_property>
                   <obj_property name="DisplayName">label</obj_property>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229/ap_start">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243/ap_start">
                      <obj_property name="ElementShortName">ap_start</obj_property>
                      <obj_property name="ObjectShortName">ap_start</obj_property>
                   </wvobject>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229/ap_ready">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243/ap_ready">
                      <obj_property name="ElementShortName">ap_ready</obj_property>
                      <obj_property name="ObjectShortName">ap_ready</obj_property>
                   </wvobject>
-                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229/ap_done">
+                  <wvobject type="logic" fp_name="/apatb_top_top/AESL_inst_top/esprit_4_U0/retrieve_doas_3_U0/grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243/ap_done">
                      <obj_property name="ElementShortName">ap_done</obj_property>
                      <obj_property name="ObjectShortName">ap_done</obj_property>
                   </wvobject>

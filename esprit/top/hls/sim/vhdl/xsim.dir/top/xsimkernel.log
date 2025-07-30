@@ -1,4 +1,0 @@
-Running: xsim.dir/top/xsimk.exe -simmode gui -testplusarg UVM_VERBOSITY=UVM_LOW -testplusarg UVM_TESTNAME=top_test_lib -testplusarg UVM_TIMEOUT=20000000000000 -wdb top.wdb -simrunnum 0 -socket 55083
-Design successfully loaded
-Design Loading Memory Usage: 266204 KB (Peak: 266204 KB)
-Design Loading CPU Usage: 905 ms

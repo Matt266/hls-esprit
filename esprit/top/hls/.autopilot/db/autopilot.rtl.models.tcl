@@ -304,7 +304,7 @@ set SynModuleInfo {
       {MODELNAME top_sparsemux_11_4_55_1_1 RTLNAME top_sparsemux_11_4_55_1_1 BINDTYPE op TYPE sparsemux IMPL auto}
     }
   }
-  {SRCNAME retrieve_doas<3>_Pipeline_VITIS_LOOP_31_3 MODELNAME retrieve_doas_3_Pipeline_VITIS_LOOP_31_3 RTLNAME top_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3}
+  {SRCNAME retrieve_doas<3>_Pipeline_VITIS_LOOP_37_3 MODELNAME retrieve_doas_3_Pipeline_VITIS_LOOP_37_3 RTLNAME top_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3}
   {SRCNAME retrieve_doas<3> MODELNAME retrieve_doas_3_s RTLNAME top_retrieve_doas_3_s
     SUBMODULES {
       {MODELNAME top_retrieve_doas_3_s_Phasors_re_RAM_AUTO_1R1W RTLNAME top_retrieve_doas_3_s_Phasors_re_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}

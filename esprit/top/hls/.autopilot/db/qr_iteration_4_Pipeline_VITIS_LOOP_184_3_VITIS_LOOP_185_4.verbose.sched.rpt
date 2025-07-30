@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'qr_iteration_4_Pipeline_VITIS_LOOP_184_3_VITIS_LOOP_185_4'
 ================================================================
-* Date:           Thu Jul 17 07:44:00 2025
+* Date:           Wed Jul 30 17:33:16 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -115,7 +115,7 @@ Target clock period: 10.000ns, clock uncertainty: 2.700ns.
 The critical path consists of the following:
 	'store' operation 0 bit ('store_ln0') of constant 0 on local variable 'indvar_flatten6' [6]  (0.427 ns)
 	'load' operation 5 bit ('indvar_flatten6_load', ./qr_iteration.hpp:184->./esprit.hpp:51) on local variable 'indvar_flatten6' [9]  (0.000 ns)
-	'add' operation 5 bit ('add_ln184', ./qr_iteration.hpp:184->./esprit.hpp:51) [11]  (0.789 ns)
+	'icmp' operation 1 bit ('icmp_ln184', ./qr_iteration.hpp:184->./esprit.hpp:51) [10]  (0.789 ns)
 	'store' operation 0 bit ('store_ln184', ./qr_iteration.hpp:184->./esprit.hpp:51) of variable 'add_ln184', ./qr_iteration.hpp:184->./esprit.hpp:51 on local variable 'indvar_flatten6' [19]  (0.427 ns)
 
  <State 2>: 4.088ns

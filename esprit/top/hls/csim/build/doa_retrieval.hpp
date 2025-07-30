@@ -25,7 +25,13 @@ void retrieve_doas(float Delta, float f, float c, hls::stream<hls::x_complex<flo
     for(int i = 0; i < N; i++){
         #pragma HLS UNROLL
         float angle = hls::atan2f(Phasors[i].imag(), Phasors[i].real());
-        DoAs[i] = rad2deg*hls::asinf(angle/(k*Delta));
+        float temp = angle/(k*Delta);
+        if(temp > 1){
+            temp = 1;
+        } else if (temp < -1) {
+            temp = -1;
+        }
+        DoAs[i] = rad2deg*hls::asinf(temp);
     }
 
     for(int i = 0; i < N; i++){

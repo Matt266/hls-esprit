@@ -6,6 +6,7 @@
     "esprit\\doa_retrieval.hpp": "esprit",
     "esprit\\test_esprit_data.hpp": "esprit",
     "esprit\\test_esprit.hpp": "esprit",
+    "esprit\\test_measured.cpp": "esprit",
     "esprit\\least_squares.hpp": "esprit",
     "esprit\\test_ls.cpp": "esprit",
     "esprit\\test_evd.cpp": "esprit",

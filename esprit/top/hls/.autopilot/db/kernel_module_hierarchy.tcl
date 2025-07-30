@@ -288,36 +288,36 @@ set ModuleHierarchy {[{
 			{"Name" : "VITIS_LOOP_72_1","ID" : "173","Type" : "pipeline"},]},
 		{"Name" : "retrieve_doas_3_U0","ID" : "174","Type" : "sequential",
 			"SubInsts" : [
-			{"Name" : "grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185","ID" : "175","Type" : "sequential",
+			{"Name" : "grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199","ID" : "175","Type" : "sequential",
 				"SubLoops" : [
 				{"Name" : "VITIS_LOOP_18_1","ID" : "176","Type" : "pipeline"},]},
-			{"Name" : "grp_atan2_cordic_float_s_fu_193","ID" : "177","Type" : "sequential",
+			{"Name" : "grp_atan2_cordic_float_s_fu_207","ID" : "177","Type" : "sequential",
 				"SubInsts" : [
 				{"Name" : "grp_atan2_generic_float_s_fu_158","ID" : "178","Type" : "sequential",
 					"SubInsts" : [
 					{"Name" : "grp_atan2_generic_float_Pipeline_1_fu_120","ID" : "179","Type" : "sequential",
 						"SubLoops" : [
 						{"Name" : "Loop 1","ID" : "180","Type" : "pipeline"},]},]},]},
-			{"Name" : "grp_atan2_cordic_float_s_fu_203","ID" : "181","Type" : "sequential",
+			{"Name" : "grp_atan2_cordic_float_s_fu_217","ID" : "181","Type" : "sequential",
 				"SubInsts" : [
 				{"Name" : "grp_atan2_generic_float_s_fu_158","ID" : "182","Type" : "sequential",
 					"SubInsts" : [
 					{"Name" : "grp_atan2_generic_float_Pipeline_1_fu_120","ID" : "183","Type" : "sequential",
 						"SubLoops" : [
 						{"Name" : "Loop 1","ID" : "184","Type" : "pipeline"},]},]},]},
-			{"Name" : "grp_generic_asin_float_s_fu_215","ID" : "185","Type" : "sequential",
+			{"Name" : "grp_generic_asin_float_s_fu_229","ID" : "185","Type" : "sequential",
 				"SubInsts" : [
 				{"Name" : "grp_generic_asin_float_Pipeline_1_fu_169","ID" : "186","Type" : "sequential",
 					"SubLoops" : [
 					{"Name" : "Loop 1","ID" : "187","Type" : "pipeline"},]},]},
-			{"Name" : "grp_generic_asin_float_s_fu_222","ID" : "188","Type" : "sequential",
+			{"Name" : "grp_generic_asin_float_s_fu_236","ID" : "188","Type" : "sequential",
 				"SubInsts" : [
 				{"Name" : "grp_generic_asin_float_Pipeline_1_fu_169","ID" : "189","Type" : "sequential",
 					"SubLoops" : [
 					{"Name" : "Loop 1","ID" : "190","Type" : "pipeline"},]},]},
-			{"Name" : "grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229","ID" : "191","Type" : "sequential",
+			{"Name" : "grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243","ID" : "191","Type" : "sequential",
 				"SubLoops" : [
-				{"Name" : "VITIS_LOOP_31_3","ID" : "192","Type" : "pipeline"},]},]},]},
+				{"Name" : "VITIS_LOOP_37_3","ID" : "192","Type" : "pipeline"},]},]},]},
 	{"Name" : "entry_proc20_U0","ID" : "193","Type" : "sequential"},
 	{"Name" : "package_output_4_U0","ID" : "194","Type" : "sequential",
 		"SubInsts" : [

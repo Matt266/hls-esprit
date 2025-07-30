@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'unrolled_mdl_cost_impl_4_0_1_2_3_Pipeline_VITIS_LOOP_11_1'
 ================================================================
-* Date:           Thu Jul 17 07:44:12 2025
+* Date:           Wed Jul 30 17:33:32 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -136,7 +136,7 @@ Target clock period: 10.000ns, clock uncertainty: 2.700ns.
 The critical path consists of the following:
 	'store' operation 0 bit ('store_ln11', ./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73) of constant 0 on local variable 'i', ./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73 [12]  (0.427 ns)
 	'load' operation 3 bit ('i', ./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73) on local variable 'i', ./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73 [16]  (0.000 ns)
-	'icmp' operation 1 bit ('icmp_ln11', ./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73) [17]  (0.673 ns)
+	'add' operation 3 bit ('add_ln11', ./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73) [18]  (0.673 ns)
 	'store' operation 0 bit ('store_ln11', ./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73) of variable 'add_ln11', ./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73 on local variable 'i', ./mdl.hpp:11->./mdl.hpp:50->./mdl.hpp:73 [28]  (0.427 ns)
 
  <State 2>: 6.437ns

@@ -3977,11 +3977,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>124646</second>
+              <second>124743</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>104630</second>
+              <second>105012</second>
             </item>
             <item>
               <first>URAM</first>

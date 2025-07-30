@@ -234,7 +234,7 @@
     "Name": "esprit",
     "Version": "1.0",
     "DisplayName": "esprit",
-    "Revision": "2114174727",
+    "Revision": "2114194000",
     "Description": "ESPRIT DoA Estimator for Fixed-size ULAs",
     "Taxonomy": "\/VITIS_HLS_IP",
     "AutoFamilySupport": "",
@@ -278,7 +278,10 @@
       "..\/..\/test_welford_covariance.cpp",
       "..\/..\/test_welford_covariance.hpp",
       "..\/..\/test_ewma_covariance.cpp",
-      "..\/..\/test_ewma_covariance.hpp"
+      "..\/..\/test_ewma_covariance.hpp",
+      "..\/..\/test_measured_data.hpp",
+      "..\/..\/test_measured.hpp",
+      "..\/..\/test_measured.cpp"
     ],
     "Vhdl": [
       "impl\/vhdl\/top_atan2_cordic_float_s.vhd",
@@ -455,7 +458,7 @@
       "impl\/vhdl\/top_receive_input_Pipeline_VITIS_LOOP_84_2.vhd",
       "impl\/vhdl\/top_regslice_both.vhd",
       "impl\/vhdl\/top_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1.vhd",
-      "impl\/vhdl\/top_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3.vhd",
+      "impl\/vhdl\/top_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3.vhd",
       "impl\/vhdl\/top_retrieve_doas_3_s.vhd",
       "impl\/vhdl\/top_retrieve_doas_3_s_DoAs_RAM_AUTO_1R1W.vhd",
       "impl\/vhdl\/top_retrieve_doas_3_s_Phasors_re_RAM_AUTO_1R1W.vhd",
@@ -692,7 +695,7 @@
       "impl\/verilog\/top_receive_input_Pipeline_VITIS_LOOP_84_2.v",
       "impl\/verilog\/top_regslice_both.v",
       "impl\/verilog\/top_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1.v",
-      "impl\/verilog\/top_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3.v",
+      "impl\/verilog\/top_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3.v",
       "impl\/verilog\/top_retrieve_doas_3_s.v",
       "impl\/verilog\/top_retrieve_doas_3_s_DoAs_RAM_AUTO_1R1W.v",
       "impl\/verilog\/top_retrieve_doas_3_s_Phasors_re_RAM_AUTO_1R1W.v",
@@ -2129,16 +2132,16 @@
             {
               "ModuleName": "retrieve_doas_3_s",
               "InstanceName": "retrieve_doas_3_U0",
-              "BindInstances": "Phasors_re_U Phasors_im_U DoAs_U fmul_32ns_32ns_32_3_max_dsp_1_U1151 fdiv_32ns_32ns_32_9_no_dsp_1_U1153 fmul_32ns_32ns_32_3_max_dsp_1_U1151 fdiv_32ns_32ns_32_9_no_dsp_1_U1153 fmul_32ns_32ns_32_3_max_dsp_1_U1151 fdiv_32ns_32ns_32_9_no_dsp_1_U1154 fmul_32ns_32ns_32_3_max_dsp_1_U1152 fdiv_32ns_32ns_32_9_no_dsp_1_U1153 fmul_32ns_32ns_32_3_max_dsp_1_U1151",
+              "BindInstances": "Phasors_re_U Phasors_im_U DoAs_U fmul_32ns_32ns_32_3_max_dsp_1_U1151 fdiv_32ns_32ns_32_9_no_dsp_1_U1153 fmul_32ns_32ns_32_3_max_dsp_1_U1151 fdiv_32ns_32ns_32_9_no_dsp_1_U1153 icmp_ln29_fu_335_p2 icmp_ln29_1_fu_341_p2 or_ln29_3_fu_347_p2 fcmp_32ns_32ns_1_2_no_dsp_1_U1155 and_ln29_fu_353_p2 fcmp_32ns_32ns_1_2_no_dsp_1_U1156 and_ln31_fu_359_p2 select_ln29_fu_365_p3 or_ln29_fu_373_p2 temp_1_fu_379_p3 fmul_32ns_32ns_32_3_max_dsp_1_U1151 fdiv_32ns_32ns_32_9_no_dsp_1_U1154 icmp_ln29_2_fu_405_p2 icmp_ln29_3_fu_411_p2 or_ln29_4_fu_417_p2 fcmp_32ns_32ns_1_2_no_dsp_1_U1157 and_ln29_1_fu_423_p2 fcmp_32ns_32ns_1_2_no_dsp_1_U1158 and_ln31_1_fu_429_p2 select_ln29_2_fu_435_p3 or_ln29_1_fu_443_p2 temp_3_fu_449_p3 fmul_32ns_32ns_32_3_max_dsp_1_U1152 fdiv_32ns_32ns_32_9_no_dsp_1_U1153 icmp_ln29_4_fu_474_p2 icmp_ln29_5_fu_480_p2 or_ln29_5_fu_486_p2 fcmp_32ns_32ns_1_2_no_dsp_1_U1155 and_ln29_2_fu_492_p2 fcmp_32ns_32ns_1_2_no_dsp_1_U1156 and_ln31_2_fu_498_p2 select_ln29_4_fu_504_p3 or_ln29_2_fu_512_p2 temp_5_fu_518_p3 fmul_32ns_32ns_32_3_max_dsp_1_U1151",
               "Instances": [
                 {
                   "ModuleName": "retrieve_doas_3_Pipeline_VITIS_LOOP_18_1",
-                  "InstanceName": "grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185",
+                  "InstanceName": "grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199",
                   "BindInstances": "icmp_ln18_fu_88_p2 add_ln18_fu_94_p2"
                 },
                 {
                   "ModuleName": "atan2_cordic_float_s",
-                  "InstanceName": "grp_atan2_cordic_float_s_fu_193",
+                  "InstanceName": "grp_atan2_cordic_float_s_fu_207",
                   "BindInstances": "icmp_ln18_fu_230_p2 icmp_ln18_3_fu_236_p2 xor_ln18_fu_242_p2 and_ln18_fu_248_p2 icmp_ln18_4_fu_254_p2 icmp_ln18_5_fu_260_p2 xor_ln18_2_fu_266_p2 and_ln18_1_fu_272_p2 icmp_ln733_fu_278_p2 and_ln733_fu_284_p2 icmp_ln737_fu_290_p2 and_ln737_fu_296_p2 and_ln18_2_fu_310_p2 and_ln18_3_fu_316_p2 icmp_ln715_fu_356_p2 icmp_ln717_fu_362_p2 or_ln717_fu_374_p2 icmp_ln717_1_fu_368_p2 or_ln717_1_fu_378_p2 and_ln717_fu_382_p2 fcmp_32ns_32ns_1_2_no_dsp_1_U1140 and_ln717_1_fu_388_p2 fsub_32ns_32ns_32_4_full_dsp_1_U1139 fsub_32ns_32ns_32_4_full_dsp_1_U1139 xor_ln793_fu_406_p2 xor_ln797_fu_439_p2 select_ln780_fu_462_p3",
                   "Instances": [{
                       "ModuleName": "atan2_generic_float_s",
@@ -2153,7 +2156,7 @@
                 },
                 {
                   "ModuleName": "atan2_cordic_float_s",
-                  "InstanceName": "grp_atan2_cordic_float_s_fu_203",
+                  "InstanceName": "grp_atan2_cordic_float_s_fu_217",
                   "BindInstances": "icmp_ln18_fu_230_p2 icmp_ln18_3_fu_236_p2 xor_ln18_fu_242_p2 and_ln18_fu_248_p2 icmp_ln18_4_fu_254_p2 icmp_ln18_5_fu_260_p2 xor_ln18_2_fu_266_p2 and_ln18_1_fu_272_p2 icmp_ln733_fu_278_p2 and_ln733_fu_284_p2 icmp_ln737_fu_290_p2 and_ln737_fu_296_p2 and_ln18_2_fu_310_p2 and_ln18_3_fu_316_p2 icmp_ln715_fu_356_p2 icmp_ln717_fu_362_p2 or_ln717_fu_374_p2 icmp_ln717_1_fu_368_p2 or_ln717_1_fu_378_p2 and_ln717_fu_382_p2 fcmp_32ns_32ns_1_2_no_dsp_1_U1140 and_ln717_1_fu_388_p2 fsub_32ns_32ns_32_4_full_dsp_1_U1139 fsub_32ns_32ns_32_4_full_dsp_1_U1139 xor_ln793_fu_406_p2 xor_ln797_fu_439_p2 select_ln780_fu_462_p3",
                   "Instances": [{
                       "ModuleName": "atan2_generic_float_s",
@@ -2168,7 +2171,7 @@
                 },
                 {
                   "ModuleName": "generic_asin_float_s",
-                  "InstanceName": "grp_generic_asin_float_s_fu_215",
+                  "InstanceName": "grp_generic_asin_float_s_fu_229",
                   "BindInstances": "xor_ln67_fu_206_p2 inabs_1_fu_228_p3 icmp_ln80_fu_237_p2 icmp_ln83_fu_243_p2 fpext_32ns_64_2_no_dsp_1_U1145 add_ln99_fu_293_p2 sub_ln99_fu_315_p2 select_ln99_fu_321_p3 icmp_ln99_fu_329_p2 sub_ln99_1_fu_339_p2 select_ln99_1_fu_353_p3 icmp_ln99_1_fu_361_p2 icmp_ln99_2_fu_371_p2 icmp_ln99_3_fu_377_p2 shl_ln99_fu_387_p2 t_ph_fu_483_p8 ashr_ln99_fu_405_p2 t_ph_fu_483_p10 xor_ln99_fu_423_p2 and_ln99_fu_429_p2 or_ln99_fu_435_p2 xor_ln99_1_fu_441_p2 and_ln99_1_fu_447_p2 and_ln99_2_fu_453_p2 or_ln99_1_fu_459_p2 xor_ln99_2_fu_465_p2 sparsemux_11_4_55_1_1_U1146 icmp_ln102_fu_515_p2 sub_ln102_fu_529_p2 select_ln102_fu_535_p3 tmp_50_fu_565_p3 sub_ln102_1_fu_581_p2 add_ln102_fu_587_p2 icmp_ln102_1_fu_603_p2 sub_ln102_4_fu_613_p2 lshr_ln102_2_fu_623_p2 and_ln102_fu_629_p2 icmp_ln102_2_fu_635_p2 phi_ln102_fu_641_p2 xor_ln102_fu_655_p2 phi_ln102_1_fu_669_p2 or_ln102_fu_675_p2 icmp_ln102_3_fu_689_p2 add_ln102_1_fu_695_p2 lshr_ln102_fu_705_p2 sub_ln102_2_fu_711_p2 shl_ln102_fu_721_p2 cond49_i_i_in_fu_727_p3 add_ln102_2_fu_743_p2 select_ln102_1_fu_770_p3 icmp_ln84_fu_257_p2 select_ln84_fu_857_p3 xor_ln108_fu_828_p2 out_1_fu_850_p3",
                   "Instances": [{
                       "ModuleName": "generic_asin_float_Pipeline_1",
@@ -2178,7 +2181,7 @@
                 },
                 {
                   "ModuleName": "generic_asin_float_s",
-                  "InstanceName": "grp_generic_asin_float_s_fu_222",
+                  "InstanceName": "grp_generic_asin_float_s_fu_236",
                   "BindInstances": "xor_ln67_fu_206_p2 inabs_1_fu_228_p3 icmp_ln80_fu_237_p2 icmp_ln83_fu_243_p2 fpext_32ns_64_2_no_dsp_1_U1145 add_ln99_fu_293_p2 sub_ln99_fu_315_p2 select_ln99_fu_321_p3 icmp_ln99_fu_329_p2 sub_ln99_1_fu_339_p2 select_ln99_1_fu_353_p3 icmp_ln99_1_fu_361_p2 icmp_ln99_2_fu_371_p2 icmp_ln99_3_fu_377_p2 shl_ln99_fu_387_p2 t_ph_fu_483_p8 ashr_ln99_fu_405_p2 t_ph_fu_483_p10 xor_ln99_fu_423_p2 and_ln99_fu_429_p2 or_ln99_fu_435_p2 xor_ln99_1_fu_441_p2 and_ln99_1_fu_447_p2 and_ln99_2_fu_453_p2 or_ln99_1_fu_459_p2 xor_ln99_2_fu_465_p2 sparsemux_11_4_55_1_1_U1146 icmp_ln102_fu_515_p2 sub_ln102_fu_529_p2 select_ln102_fu_535_p3 tmp_50_fu_565_p3 sub_ln102_1_fu_581_p2 add_ln102_fu_587_p2 icmp_ln102_1_fu_603_p2 sub_ln102_4_fu_613_p2 lshr_ln102_2_fu_623_p2 and_ln102_fu_629_p2 icmp_ln102_2_fu_635_p2 phi_ln102_fu_641_p2 xor_ln102_fu_655_p2 phi_ln102_1_fu_669_p2 or_ln102_fu_675_p2 icmp_ln102_3_fu_689_p2 add_ln102_1_fu_695_p2 lshr_ln102_fu_705_p2 sub_ln102_2_fu_711_p2 shl_ln102_fu_721_p2 cond49_i_i_in_fu_727_p3 add_ln102_2_fu_743_p2 select_ln102_1_fu_770_p3 icmp_ln84_fu_257_p2 select_ln84_fu_857_p3 xor_ln108_fu_828_p2 out_1_fu_850_p3",
                   "Instances": [{
                       "ModuleName": "generic_asin_float_Pipeline_1",
@@ -2187,9 +2190,9 @@
                     }]
                 },
                 {
-                  "ModuleName": "retrieve_doas_3_Pipeline_VITIS_LOOP_31_3",
-                  "InstanceName": "grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229",
-                  "BindInstances": "icmp_ln31_fu_68_p2 add_ln31_fu_74_p2"
+                  "ModuleName": "retrieve_doas_3_Pipeline_VITIS_LOOP_37_3",
+                  "InstanceName": "grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243",
+                  "BindInstances": "icmp_ln37_fu_68_p2 add_ln37_fu_74_p2"
                 }
               ]
             }
@@ -2884,7 +2887,7 @@
         "isCombinational": "0",
         "isOneStateSeq": "0"
       },
-      "retrieve_doas_3_Pipeline_VITIS_LOOP_31_3": {
+      "retrieve_doas_3_Pipeline_VITIS_LOOP_37_3": {
         "FunctionProtocol": "ap_ctrl_hs",
         "isTaskLevelControl": "0",
         "isPipelined": "1",
@@ -6626,7 +6629,7 @@
           "UTIL_URAM": "0"
         }
       },
-      "retrieve_doas_3_Pipeline_VITIS_LOOP_31_3": {
+      "retrieve_doas_3_Pipeline_VITIS_LOOP_37_3": {
         "Latency": {
           "LatencyBest": "5",
           "LatencyAvg": "5",
@@ -6641,7 +6644,7 @@
           "Estimate": "2.515"
         },
         "Loops": [{
-            "Name": "VITIS_LOOP_31_3",
+            "Name": "VITIS_LOOP_37_3",
             "TripCount": "3",
             "Latency": "3",
             "PipelineII": "1",
@@ -6667,12 +6670,12 @@
       },
       "retrieve_doas_3_s": {
         "Latency": {
-          "LatencyBest": "51",
-          "LatencyAvg": "97",
-          "LatencyWorst": "293",
-          "PipelineIIMin": "51",
-          "PipelineIIMax": "293",
-          "PipelineII": "51 ~ 293",
+          "LatencyBest": "52",
+          "LatencyAvg": "98",
+          "LatencyWorst": "294",
+          "PipelineIIMin": "52",
+          "PipelineIIMax": "294",
+          "PipelineII": "52 ~ 294",
           "PipelineDepth": "",
           "PipelineType": "no"
         },
@@ -6688,10 +6691,10 @@
           "DSP": "10",
           "AVAIL_DSP": "4272",
           "UTIL_DSP": "~0",
-          "FF": "3635",
+          "FF": "3732",
           "AVAIL_FF": "850560",
           "UTIL_FF": "~0",
-          "LUT": "16175",
+          "LUT": "16557",
           "AVAIL_LUT": "425280",
           "UTIL_LUT": "3",
           "URAM": "0",
@@ -6752,10 +6755,10 @@
           "DSP": "685",
           "AVAIL_DSP": "4272",
           "UTIL_DSP": "16",
-          "FF": "124646",
+          "FF": "124743",
           "AVAIL_FF": "850560",
           "UTIL_FF": "14",
-          "LUT": "104630",
+          "LUT": "105012",
           "AVAIL_LUT": "425280",
           "UTIL_LUT": "24",
           "URAM": "0",
@@ -6894,10 +6897,10 @@
           "DSP": "685",
           "AVAIL_DSP": "4272",
           "UTIL_DSP": "16",
-          "FF": "127750",
+          "FF": "127847",
           "AVAIL_FF": "850560",
           "UTIL_FF": "15",
-          "LUT": "122717",
+          "LUT": "123099",
           "AVAIL_LUT": "425280",
           "UTIL_LUT": "28",
           "URAM": "0",
@@ -6910,7 +6913,7 @@
   "GenerateBdFiles": "0",
   "GenData": {
     "DataVersion": "0.2",
-    "Time": "2025-07-17 08:27:57 +0200",
+    "Time": "2025-07-30 17:40:48 +0200",
     "ToolName": "vitis_hls",
     "ToolVersion": "2024.1"
   }

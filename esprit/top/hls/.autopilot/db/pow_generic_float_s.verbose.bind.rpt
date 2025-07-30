@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'pow_generic_float_s'
 ================================================================
-* Date:           Thu Jul 17 07:44:14 2025
+* Date:           Wed Jul 30 17:33:34 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -395,8 +395,8 @@ ST_11 : Operation 294 [1/1] (0.67ns)   --->   "%icmp_ln628_1 = icmp_sgt  i3 %tmp
 ST_11 : Operation 295 [1/1] (0.28ns) (out node of the LUT)   --->   "%or_ln628 = or i1 %and_ln628, i1 %icmp_ln628_1" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:628]   --->   Operation 295 'or' 'or_ln628' <Predicate = true> <Delay = 0.28> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
 ST_11 : Operation 296 [1/1] (0.78ns)   --->   "%icmp_ln645 = icmp_slt  i10 %r_exp_2, i10 898" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:645]   --->   Operation 296 'icmp' 'icmp_ln645' <Predicate = true> <Delay = 0.78> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
 ST_11 : Operation 297 [1/1] (0.00ns)   --->   "%tmp_s = partselect i23 @_ssdm_op_PartSelect.i23.i44.i32.i32, i44 %add_ln616_1, i32 20, i32 42" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:656]   --->   Operation 297 'partselect' 'tmp_s' <Predicate = true> <Delay = 0.00>
-ST_11 : Operation 298 [1/1] (0.00ns)   --->   "%tmp_70 = partselect i23 @_ssdm_op_PartSelect.i23.i44.i32.i32, i44 %add_ln616_1, i32 19, i32 41" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:656]   --->   Operation 298 'partselect' 'tmp_70' <Predicate = true> <Delay = 0.00>
-ST_11 : Operation 299 [1/1] (0.33ns)   --->   "%out_sig = select i1 %tmp_98, i23 %tmp_s, i23 %tmp_70" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:622]   --->   Operation 299 'select' 'out_sig' <Predicate = true> <Delay = 0.33> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.33> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_11 : Operation 298 [1/1] (0.00ns)   --->   "%tmp_76 = partselect i23 @_ssdm_op_PartSelect.i23.i44.i32.i32, i44 %add_ln616_1, i32 19, i32 41" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:656]   --->   Operation 298 'partselect' 'tmp_76' <Predicate = true> <Delay = 0.00>
+ST_11 : Operation 299 [1/1] (0.33ns)   --->   "%out_sig = select i1 %tmp_98, i23 %tmp_s, i23 %tmp_76" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:622]   --->   Operation 299 'select' 'out_sig' <Predicate = true> <Delay = 0.33> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.33> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
 ST_11 : Operation 300 [1/1] (0.00ns)   --->   "%trunc_ln657 = trunc i10 %r_exp_2" [C:\scratch\2024.1\hls_product\545\2024.1\src\shared\hls\clib/hlsmath/include/FloatingPoint\hls_pow.h:657]   --->   Operation 300 'trunc' 'trunc_ln657' <Predicate = true> <Delay = 0.00>
 
 State 12 <SV = 11> <Delay = 2.44>
@@ -736,7 +736,7 @@ icmp_ln628_1                                                             (icmp  
 or_ln628                                                                 (or            ) [ 0100000000001]
 icmp_ln645                                                               (icmp          ) [ 0100000000001]
 tmp_s                                                                    (partselect    ) [ 0000000000000]
-tmp_70                                                                   (partselect    ) [ 0000000000000]
+tmp_76                                                                   (partselect    ) [ 0000000000000]
 out_sig                                                                  (select        ) [ 0100000000001]
 trunc_ln657                                                              (trunc         ) [ 0100000000001]
 specpipeline_ln293                                                       (specpipeline  ) [ 0000000000000]
@@ -5530,7 +5530,7 @@ ret_ln661                                                                (ret   
 </bind>
 </comp>
 
-<comp id="1984" class="1004" name="tmp_70_fu_1984">
+<comp id="1984" class="1004" name="tmp_76_fu_1984">
 <pin_list>
 <pin id="1985" dir="0" index="0" bw="23" slack="0"/>
 <pin id="1986" dir="0" index="1" bw="44" slack="0"/>
@@ -5540,7 +5540,7 @@ ret_ln661                                                                (ret   
 </pin_list>
 <bind>
 <opcode="partselect(1002) " fcode="partselect"/>
-<opset="tmp_70/11 "/>
+<opset="tmp_76/11 "/>
 </bind>
 </comp>
 
@@ -8327,7 +8327,7 @@ ret_ln661                                                                (ret   
 		or_ln628 : 12
 		icmp_ln645 : 10
 		tmp_s : 8
-		tmp_70 : 8
+		tmp_76 : 8
 		out_sig : 9
 		trunc_ln657 : 10
 	State 12
@@ -8538,7 +8538,7 @@ ret_ln661                                                                (ret   
 |          |      exp_Z1_hi_fu_1874     |    0    |    0    |    0    |
 |          |       tmp_99_fu_1946       |    0    |    0    |    0    |
 |          |        tmp_s_fu_1974       |    0    |    0    |    0    |
-|          |       tmp_70_fu_1984       |    0    |    0    |    0    |
+|          |       tmp_76_fu_1984       |    0    |    0    |    0    |
 |----------|----------------------------|---------|---------|---------|
 |          |        bs_sig_fu_457       |    0    |    0    |    0    |
 |          |     trunc_ln516_fu_539     |    0    |    0    |    0    |

@@ -482,7 +482,7 @@ attribute shreg_extract : string;
     signal and_ln628_fu_1942_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal icmp_ln628_1_fu_1956_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal tmp_s_fu_1974_p4 : STD_LOGIC_VECTOR (22 downto 0);
-    signal tmp_70_fu_1984_p4 : STD_LOGIC_VECTOR (22 downto 0);
+    signal tmp_76_fu_1984_p4 : STD_LOGIC_VECTOR (22 downto 0);
     signal t_fu_2006_p3 : STD_LOGIC_VECTOR (31 downto 0);
     signal t_13_fu_2017_p3 : STD_LOGIC_VECTOR (31 downto 0);
     signal t_14_fu_2028_p3 : STD_LOGIC_VECTOR (31 downto 0);
@@ -1471,7 +1471,7 @@ begin
     out_exp_fu_2039_p2 <= std_logic_vector(unsigned(trunc_ln657_reg_2558) + unsigned(ap_const_lv8_7F));
     out_sig_fu_1994_p3 <= 
         tmp_s_fu_1974_p4 when (tmp_98_fu_1922_p3(0) = '1') else 
-        tmp_70_fu_1984_p4;
+        tmp_76_fu_1984_p4;
     phi_ln_fu_1268_p7 <= "X";
     phi_ln_fu_1268_p8 <= (icmp_ln372_fu_1234_p2 & xor_ln373_fu_1254_p2);
     pow_reduce_anonymous_namespace_log0_lut_table_array_address0 <= zext_ln502_fu_487_p1(6 - 1 downto 0);
@@ -1621,7 +1621,7 @@ begin
     tmp_18_fu_573_p3 <= (trunc_ln516_fu_539_p1 & ap_const_lv13_0);
     tmp_30_fu_597_p3 <= (ap_const_lv1_1 & zext_ln42_1_fu_593_p1);
     tmp_31_fu_693_p4 <= sub_ln44_fu_651_p2(37 downto 3);
-    tmp_70_fu_1984_p4 <= add_ln616_1_fu_1916_p2(41 downto 19);
+    tmp_76_fu_1984_p4 <= add_ln616_1_fu_1916_p2(41 downto 19);
     tmp_90_fu_1240_p3 <= m_exp_fu_1149_p2(8 downto 8);
     tmp_94_fu_565_p3 <= b_frac1_fu_533_p2(24 downto 24);
     tmp_95_fu_1584_p3 <= sub_ln545_fu_1557_p2(7 downto 7);

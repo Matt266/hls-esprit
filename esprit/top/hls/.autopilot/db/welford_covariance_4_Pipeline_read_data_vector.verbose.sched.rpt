@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'welford_covariance_4_Pipeline_read_data_vector'
 ================================================================
-* Date:           Thu Jul 17 07:43:56 2025
+* Date:           Wed Jul 30 17:33:11 2025
 
 * Version:        2024.1 (Build 5069499 on May 21 2024)
 * Project:        top
@@ -171,13 +171,13 @@ Target clock period: 10.000ns, clock uncertainty: 2.700ns.
 The critical path consists of the following:
 	'store' operation 0 bit ('store_ln19', ./welford_covariance.hpp:19->./esprit.hpp:50) of constant 0 on local variable 'n', ./welford_covariance.hpp:19->./esprit.hpp:50 [44]  (0.427 ns)
 	'load' operation 3 bit ('n', ./welford_covariance.hpp:19->./esprit.hpp:50) on local variable 'n', ./welford_covariance.hpp:19->./esprit.hpp:50 [47]  (0.000 ns)
-	'add' operation 3 bit ('add_ln19', ./welford_covariance.hpp:19->./esprit.hpp:50) [49]  (0.673 ns)
+	'icmp' operation 1 bit ('icmp_ln19', ./welford_covariance.hpp:19->./esprit.hpp:50) [48]  (0.673 ns)
 	'store' operation 0 bit ('store_ln19', ./welford_covariance.hpp:19->./esprit.hpp:50) of variable 'add_ln19', ./welford_covariance.hpp:19->./esprit.hpp:50 on local variable 'n', ./welford_covariance.hpp:19->./esprit.hpp:50 [79]  (0.427 ns)
 
  <State 2>: 2.265ns
 The critical path consists of the following:
 	fifo read operation ('vectorXStrm_read', ./welford_covariance.hpp:21->./esprit.hpp:50) on port 'vectorXStrm' (./welford_covariance.hpp:21->./esprit.hpp:50) [56]  (1.838 ns)
-	'store' operation 0 bit ('store_ln21', ./welford_covariance.hpp:21->./esprit.hpp:50) of variable 'X.im', ./welford_covariance.hpp:21->./esprit.hpp:50 on local variable 'mux_case_1173378_i' [67]  (0.427 ns)
+	'store' operation 0 bit ('store_ln21', ./welford_covariance.hpp:21->./esprit.hpp:50) of variable 'X.im', ./welford_covariance.hpp:21->./esprit.hpp:50 on local variable 'mux_case_0172374_i' [71]  (0.427 ns)
 
 
 ============================================================

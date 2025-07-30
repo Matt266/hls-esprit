@@ -1179,7 +1179,7 @@ end
     assign proc_3_input_sync_blk[1] = 1'b0;
     assign proc_3_output_sync_blk[1] = 1'b0;
     assign proc_dep_vld_vec_3[1] = dl_detect_out ? proc_dep_vld_vec_3_reg[1] : (proc_3_data_FIFO_blk[1] | proc_3_data_PIPO_blk[1] | proc_3_start_FIFO_blk[1] | proc_3_TLF_FIFO_blk[1] | proc_3_input_sync_blk[1] | proc_3_output_sync_blk[1]);
-    assign proc_3_data_FIFO_blk[2] = 1'b0 | (~esprit_4_U0.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229.vectorDoAsStrm_blk_n);
+    assign proc_3_data_FIFO_blk[2] = 1'b0 | (~esprit_4_U0.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243.vectorDoAsStrm_blk_n);
     assign proc_3_data_PIPO_blk[2] = 1'b0;
     assign proc_3_start_FIFO_blk[2] = 1'b0;
     assign proc_3_TLF_FIFO_blk[2] = 1'b0 | (~numberSources_U.if_full_n & esprit_4_U0.ap_done & ap_done_reg_1 & ~numberSources_U.if_read);
@@ -2510,14 +2510,14 @@ end
     assign proc_24_input_sync_blk[0] = 1'b0;
     assign proc_24_output_sync_blk[0] = 1'b0;
     assign proc_dep_vld_vec_24[0] = dl_detect_out ? proc_dep_vld_vec_24_reg[0] : (proc_24_data_FIFO_blk[0] | proc_24_data_PIPO_blk[0] | proc_24_start_FIFO_blk[0] | proc_24_TLF_FIFO_blk[0] | proc_24_input_sync_blk[0] | proc_24_output_sync_blk[0]);
-    assign proc_24_data_FIFO_blk[1] = 1'b0 | (~esprit_4_U0.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185.matrixPhiStrm_blk_n);
+    assign proc_24_data_FIFO_blk[1] = 1'b0 | (~esprit_4_U0.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199.matrixPhiStrm_blk_n);
     assign proc_24_data_PIPO_blk[1] = 1'b0;
     assign proc_24_start_FIFO_blk[1] = 1'b0;
     assign proc_24_TLF_FIFO_blk[1] = 1'b0;
     assign proc_24_input_sync_blk[1] = 1'b0;
     assign proc_24_output_sync_blk[1] = 1'b0;
     assign proc_dep_vld_vec_24[1] = dl_detect_out ? proc_dep_vld_vec_24_reg[1] : (proc_24_data_FIFO_blk[1] | proc_24_data_PIPO_blk[1] | proc_24_start_FIFO_blk[1] | proc_24_TLF_FIFO_blk[1] | proc_24_input_sync_blk[1] | proc_24_output_sync_blk[1]);
-    assign proc_24_data_FIFO_blk[2] = 1'b0 | (~esprit_4_U0.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229.vectorDoAsStrm_blk_n);
+    assign proc_24_data_FIFO_blk[2] = 1'b0 | (~esprit_4_U0.retrieve_doas_3_U0.grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243.vectorDoAsStrm_blk_n);
     assign proc_24_data_PIPO_blk[2] = 1'b0;
     assign proc_24_start_FIFO_blk[2] = 1'b0;
     assign proc_24_TLF_FIFO_blk[2] = 1'b0;

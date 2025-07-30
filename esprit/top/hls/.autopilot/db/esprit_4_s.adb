@@ -5371,11 +5371,11 @@
             </item>
             <item>
               <first>FF</first>
-              <second>3635</second>
+              <second>3732</second>
             </item>
             <item>
               <first>LUT</first>
-              <second>16175</second>
+              <second>16557</second>
             </item>
             <item>
               <first>URAM</first>

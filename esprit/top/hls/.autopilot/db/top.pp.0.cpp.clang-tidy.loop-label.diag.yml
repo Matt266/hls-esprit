@@ -1590,21 +1590,21 @@ Diagnostics:
         Length:          0
         ReplacementText: 'VITIS_LOOP_25_2: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_31_3:  '
-    FileOffset:      31
+    Message:         'Added loop label VITIS_LOOP_37_3:  '
+    FileOffset:      37
     FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\doa_retrieval.hpp'
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2508430
+        Offset:          2508566
         Length:          0
-        ReplacementText: 'VITIS_LOOP_31_3: '
+        ReplacementText: 'VITIS_LOOP_37_3: '
   - DiagnosticName:  xilinx-label-all-loops
     Message:         'Added loop label VITIS_LOOP_11_1:  '
     FileOffset:      11
     FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\mdl.hpp'
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2508657
+        Offset:          2508793
         Length:          0
         ReplacementText: 'VITIS_LOOP_11_1: '
   - DiagnosticName:  xilinx-label-all-loops
@@ -1613,7 +1613,7 @@ Diagnostics:
     FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\mdl.hpp'
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2508850
+        Offset:          2508986
         Length:          0
         ReplacementText: 'VITIS_LOOP_21_1: '
   - DiagnosticName:  xilinx-label-all-loops
@@ -1622,7 +1622,7 @@ Diagnostics:
     FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\mdl.hpp'
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2509062
+        Offset:          2509198
         Length:          0
         ReplacementText: 'VITIS_LOOP_31_1: '
   - DiagnosticName:  xilinx-label-all-loops
@@ -1631,7 +1631,7 @@ Diagnostics:
     FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\mdl.hpp'
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2509393
+        Offset:          2509529
         Length:          0
         ReplacementText: 'VITIS_LOOP_45_1: '
   - DiagnosticName:  xilinx-label-all-loops
@@ -1640,7 +1640,7 @@ Diagnostics:
     FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\mdl.hpp'
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2510829
+        Offset:          2510965
         Length:          0
         ReplacementText: 'VITIS_LOOP_88_1: '
   - DiagnosticName:  xilinx-label-all-loops
@@ -1649,7 +1649,7 @@ Diagnostics:
     FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\esprit_utils.hpp'
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2511314
+        Offset:          2511450
         Length:          0
         ReplacementText: 'VITIS_LOOP_10_1: '
   - DiagnosticName:  xilinx-label-all-loops
@@ -1658,7 +1658,7 @@ Diagnostics:
     FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\esprit_utils.hpp'
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2511350
+        Offset:          2511486
         Length:          0
         ReplacementText: 'VITIS_LOOP_11_2: '
   - DiagnosticName:  xilinx-label-all-loops
@@ -1667,7 +1667,7 @@ Diagnostics:
     FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\esprit_utils.hpp'
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2511951
+        Offset:          2512087
         Length:          0
         ReplacementText: 'VITIS_LOOP_34_1: '
   - DiagnosticName:  xilinx-label-all-loops
@@ -1676,7 +1676,7 @@ Diagnostics:
     FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\esprit_utils.hpp'
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2511987
+        Offset:          2512123
         Length:          0
         ReplacementText: 'VITIS_LOOP_35_2: '
   - DiagnosticName:  xilinx-label-all-loops
@@ -1685,7 +1685,7 @@ Diagnostics:
     FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\esprit_utils.hpp'
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2512106
+        Offset:          2512242
         Length:          0
         ReplacementText: 'VITIS_LOOP_41_3: '
   - DiagnosticName:  xilinx-label-all-loops
@@ -1694,7 +1694,7 @@ Diagnostics:
     FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\esprit_utils.hpp'
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2512144
+        Offset:          2512280
         Length:          0
         ReplacementText: 'VITIS_LOOP_42_4: '
   - DiagnosticName:  xilinx-label-all-loops
@@ -1703,7 +1703,7 @@ Diagnostics:
     FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\esprit_utils.hpp'
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2512568
+        Offset:          2512704
         Length:          0
         ReplacementText: 'VITIS_LOOP_61_5: '
   - DiagnosticName:  xilinx-label-all-loops
@@ -1712,7 +1712,7 @@ Diagnostics:
     FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\esprit_utils.hpp'
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2512606
+        Offset:          2512742
         Length:          0
         ReplacementText: 'VITIS_LOOP_62_6: '
   - DiagnosticName:  xilinx-label-all-loops
@@ -1721,7 +1721,7 @@ Diagnostics:
     FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\esprit_utils.hpp'
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2512913
+        Offset:          2513049
         Length:          0
         ReplacementText: 'VITIS_LOOP_72_1: '
   - DiagnosticName:  xilinx-label-all-loops
@@ -1730,7 +1730,7 @@ Diagnostics:
     FilePath:        top.cpp
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2744510
+        Offset:          2744646
         Length:          0
         ReplacementText: 'VITIS_LOOP_25_1: '
   - DiagnosticName:  xilinx-label-all-loops
@@ -1739,7 +1739,7 @@ Diagnostics:
     FilePath:        top.cpp
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2744995
+        Offset:          2745131
         Length:          0
         ReplacementText: 'VITIS_LOOP_52_2: '
   - DiagnosticName:  xilinx-label-all-loops
@@ -1748,7 +1748,7 @@ Diagnostics:
     FilePath:        top.cpp
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2745722
+        Offset:          2745858
         Length:          0
         ReplacementText: 'VITIS_LOOP_73_1: '
   - DiagnosticName:  xilinx-label-all-loops
@@ -1757,7 +1757,7 @@ Diagnostics:
     FilePath:        top.cpp
     Replacements:    
       - FilePath:        'C:\Users\matt\OneDrive\Dokumente\__Master\Vitis_HLS\hls-esprit\esprit\top\hls\.autopilot\db\top.pp.0.cpp'
-        Offset:          2746636
+        Offset:          2746772
         Length:          0
         ReplacementText: 'VITIS_LOOP_84_2: '
 ...

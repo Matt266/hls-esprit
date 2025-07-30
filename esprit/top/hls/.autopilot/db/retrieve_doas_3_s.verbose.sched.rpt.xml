@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'retrieve_doas_3_s'" level="0">
-<item name = "Date">Thu Jul 17 07:44:56 2025
+<item name = "Date">Wed Jul 30 17:34:28 2025
 </item>
 <item name = "Version">2024.1 (Build 5069499 on May 21 2024)</item>
 <item name = "Project">top</item>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">51, 293, 0.510 us, 2.930 us, 51, 293, no</column>
+<column name="">52, 294, 0.520 us, 2.940 us, 52, 294, no</column>
 </table>
 </item>
 <item name = "Detail">

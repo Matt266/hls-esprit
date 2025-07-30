@@ -1060,10 +1060,10 @@ if.else.i:2 %icmp_ln717_1 = icmp_ne  i8 %fpsx_exp, i8 255
 
 <Node id="59" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-if.else.i:5 %tmp_86 = fcmp_ogt  i32 %a, i32 %b
+if.else.i:5 %tmp_92 = fcmp_ogt  i32 %a, i32 %b
 
 ]]></Node>
-<StgValue><ssdm name="tmp_86"/></StgValue>
+<StgValue><ssdm name="tmp_92"/></StgValue>
 </operation>
 
 <operation id="66" st_id="1" stage="1" lat="1">
@@ -1390,10 +1390,10 @@ if.else.i:4 %and_ln717 = and i1 %or_ln717, i1 %or_ln717_1
 
 <Node id="59" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-if.else.i:5 %tmp_86 = fcmp_ogt  i32 %a, i32 %b
+if.else.i:5 %tmp_92 = fcmp_ogt  i32 %a, i32 %b
 
 ]]></Node>
-<StgValue><ssdm name="tmp_86"/></StgValue>
+<StgValue><ssdm name="tmp_92"/></StgValue>
 </operation>
 
 <operation id="82" st_id="2" stage="1" lat="1">
@@ -1405,7 +1405,7 @@ if.else.i:5 %tmp_86 = fcmp_ogt  i32 %a, i32 %b
 
 <Node id="60" bw="1" op_0_bw="1" op_1_bw="1">
 <![CDATA[
-if.else.i:6 %and_ln717_1 = and i1 %and_ln717, i1 %tmp_86
+if.else.i:6 %and_ln717_1 = and i1 %and_ln717, i1 %tmp_92
 
 ]]></Node>
 <StgValue><ssdm name="and_ln717_1"/></StgValue>
@@ -2523,9 +2523,9 @@ if.then9:2 %br_ln734 = br void %UnifiedReturnBlock
 </dataflow>
 <dataflow id="271" from="StgValue_210" to="icmp_ln717_1" fromId="210" toId="64">
 </dataflow>
-<dataflow id="272" from="a" to="tmp_86" fromId="57" toId="65">
+<dataflow id="272" from="a" to="tmp_92" fromId="57" toId="65">
 </dataflow>
-<dataflow id="273" from="b" to="tmp_86" fromId="60" toId="65">
+<dataflow id="273" from="b" to="tmp_92" fromId="60" toId="65">
 </dataflow>
 <dataflow id="274" from="and_ln18_3" to="br_ln765" fromId="52" toId="66">
 </dataflow>
@@ -2561,13 +2561,13 @@ if.then9:2 %br_ln734 = br void %UnifiedReturnBlock
 </dataflow>
 <dataflow id="293" from="or_ln717_1" to="and_ln717" fromId="79" toId="80">
 </dataflow>
-<dataflow id="294" from="a" to="tmp_86" fromId="57" toId="81">
+<dataflow id="294" from="a" to="tmp_92" fromId="57" toId="81">
 </dataflow>
-<dataflow id="295" from="b" to="tmp_86" fromId="60" toId="81">
+<dataflow id="295" from="b" to="tmp_92" fromId="60" toId="81">
 </dataflow>
 <dataflow id="296" from="and_ln717" to="and_ln717_1" fromId="80" toId="82">
 </dataflow>
-<dataflow id="297" from="tmp_86" to="and_ln717_1" fromId="81" toId="82">
+<dataflow id="297" from="tmp_92" to="and_ln717_1" fromId="81" toId="82">
 </dataflow>
 <dataflow id="298" from="and_ln717_1" to="br_ln787" fromId="82" toId="83">
 </dataflow>

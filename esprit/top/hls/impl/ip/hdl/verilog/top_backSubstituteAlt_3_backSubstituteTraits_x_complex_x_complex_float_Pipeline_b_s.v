@@ -232,10 +232,10 @@ reg   [31:0] tmp5_im_30_reg_786_pp0_iter10_reg;
 reg   [31:0] tmp5_im_30_reg_786_pp0_iter11_reg;
 wire   [31:0] trunc_ln318_fu_536_p1;
 reg   [31:0] trunc_ln318_reg_792;
-reg   [31:0] tmp_84_reg_797;
+reg   [31:0] tmp_90_reg_797;
 wire   [31:0] trunc_ln330_fu_597_p1;
 reg   [31:0] trunc_ln330_reg_802;
-reg   [31:0] tmp_85_reg_807;
+reg   [31:0] tmp_91_reg_807;
 wire   [1:0] column_multiplier_im_address0;
 wire   [1:0] column_multiplier_im_address1;
 wire   [31:0] column_multiplier_im_q1;
@@ -817,8 +817,8 @@ always @ (posedge ap_clk) begin
         tmp5_re_30_reg_780_pp0_iter10_reg <= tmp5_re_30_reg_780_pp0_iter9_reg;
         tmp5_re_30_reg_780_pp0_iter11_reg <= tmp5_re_30_reg_780_pp0_iter10_reg;
         tmp5_re_30_reg_780_pp0_iter9_reg <= tmp5_re_30_reg_780;
-        tmp_84_reg_797 <= {{select_column_multiplier_fu_529_p3[63:32]}};
-        tmp_85_reg_807 <= {{subst_sum_fu_590_p3[63:32]}};
+        tmp_90_reg_797 <= {{select_column_multiplier_fu_529_p3[63:32]}};
+        tmp_91_reg_807 <= {{subst_sum_fu_590_p3[63:32]}};
         tmp_im_83_reg_743_pp0_iter2_reg <= tmp_im_83_reg_743;
         tmp_im_83_reg_743_pp0_iter3_reg <= tmp_im_83_reg_743_pp0_iter2_reg;
         tmp_im_83_reg_743_pp0_iter4_reg <= tmp_im_83_reg_743_pp0_iter3_reg;
@@ -1313,11 +1313,11 @@ assign bitcast_ln260_fu_439_p1 = row_sum_re_q1;
 
 assign bitcast_ln261_fu_461_p1 = row_sum_im_q1;
 
-assign bitcast_ln318_1_fu_555_p1 = tmp_84_reg_797;
+assign bitcast_ln318_1_fu_555_p1 = tmp_90_reg_797;
 
 assign bitcast_ln318_fu_550_p1 = trunc_ln318_reg_792;
 
-assign bitcast_ln330_1_fu_615_p1 = tmp_85_reg_807;
+assign bitcast_ln330_1_fu_615_p1 = tmp_91_reg_807;
 
 assign bitcast_ln330_fu_611_p1 = trunc_ln330_reg_802;
 

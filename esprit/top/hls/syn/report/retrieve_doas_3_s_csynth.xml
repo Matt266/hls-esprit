@@ -22,14 +22,14 @@
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>51</Best-caseLatency>
-<Average-caseLatency>97</Average-caseLatency>
-<Worst-caseLatency>293</Worst-caseLatency>
-<Best-caseRealTimeLatency>0.510 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>0.970 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>2.930 us</Worst-caseRealTimeLatency>
-<Interval-min>51</Interval-min>
-<Interval-max>293</Interval-max>
+<Best-caseLatency>52</Best-caseLatency>
+<Average-caseLatency>98</Average-caseLatency>
+<Worst-caseLatency>294</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.520 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.980 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>2.940 us</Worst-caseRealTimeLatency>
+<Interval-min>52</Interval-min>
+<Interval-max>294</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
@@ -42,8 +42,8 @@
 <Resources>
 <BRAM_18K>16</BRAM_18K>
 <DSP>10</DSP>
-<FF>3635</FF>
-<LUT>16175</LUT>
+<FF>3732</FF>
+<LUT>16557</LUT>
 <URAM>0</URAM>
 </Resources>
 <AvailableResources>

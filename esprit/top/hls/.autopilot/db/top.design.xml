@@ -617,16 +617,16 @@
 <ID>370</ID>
 <InstancesList>
 <Instance>
-<InstName>grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_185</InstName>
+<InstName>grp_retrieve_doas_3_Pipeline_VITIS_LOOP_18_1_fu_199</InstName>
 <ModuleName>retrieve_doas_3_Pipeline_VITIS_LOOP_18_1</ModuleName>
 <IsCompInst>true</IsCompInst>
-<ID>185</ID>
+<ID>199</ID>
 </Instance>
 <Instance>
-<InstName>grp_atan2_cordic_float_s_fu_193</InstName>
+<InstName>grp_atan2_cordic_float_s_fu_207</InstName>
 <ModuleName>atan2_cordic_float_s</ModuleName>
 <IsCompInst>true</IsCompInst>
-<ID>193</ID>
+<ID>207</ID>
 <InstancesList>
 <Instance>
 <InstName>grp_atan2_generic_float_s_fu_158</InstName>
@@ -645,10 +645,10 @@
 </InstancesList>
 </Instance>
 <Instance>
-<InstName>grp_atan2_cordic_float_s_fu_203</InstName>
+<InstName>grp_atan2_cordic_float_s_fu_217</InstName>
 <ModuleName>atan2_cordic_float_s</ModuleName>
 <IsCompInst>true</IsCompInst>
-<ID>203</ID>
+<ID>217</ID>
 <InstancesList>
 <Instance>
 <InstName>grp_atan2_generic_float_s_fu_158</InstName>
@@ -667,38 +667,38 @@
 </InstancesList>
 </Instance>
 <Instance>
-<InstName>grp_generic_asin_float_s_fu_215</InstName>
+<InstName>grp_generic_asin_float_s_fu_229</InstName>
 <ModuleName>generic_asin_float_s</ModuleName>
-<IsCompInst>true</IsCompInst>
-<ID>215</ID>
-<InstancesList>
-<Instance>
-<InstName>grp_generic_asin_float_Pipeline_1_fu_169</InstName>
-<ModuleName>generic_asin_float_Pipeline_1</ModuleName>
-<IsCompInst>true</IsCompInst>
-<ID>169</ID>
-</Instance>
-</InstancesList>
-</Instance>
-<Instance>
-<InstName>grp_generic_asin_float_s_fu_222</InstName>
-<ModuleName>generic_asin_float_s</ModuleName>
-<IsCompInst>true</IsCompInst>
-<ID>222</ID>
-<InstancesList>
-<Instance>
-<InstName>grp_generic_asin_float_Pipeline_1_fu_169</InstName>
-<ModuleName>generic_asin_float_Pipeline_1</ModuleName>
-<IsCompInst>true</IsCompInst>
-<ID>169</ID>
-</Instance>
-</InstancesList>
-</Instance>
-<Instance>
-<InstName>grp_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3_fu_229</InstName>
-<ModuleName>retrieve_doas_3_Pipeline_VITIS_LOOP_31_3</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>229</ID>
+<InstancesList>
+<Instance>
+<InstName>grp_generic_asin_float_Pipeline_1_fu_169</InstName>
+<ModuleName>generic_asin_float_Pipeline_1</ModuleName>
+<IsCompInst>true</IsCompInst>
+<ID>169</ID>
+</Instance>
+</InstancesList>
+</Instance>
+<Instance>
+<InstName>grp_generic_asin_float_s_fu_236</InstName>
+<ModuleName>generic_asin_float_s</ModuleName>
+<IsCompInst>true</IsCompInst>
+<ID>236</ID>
+<InstancesList>
+<Instance>
+<InstName>grp_generic_asin_float_Pipeline_1_fu_169</InstName>
+<ModuleName>generic_asin_float_Pipeline_1</ModuleName>
+<IsCompInst>true</IsCompInst>
+<ID>169</ID>
+</Instance>
+</InstancesList>
+</Instance>
+<Instance>
+<InstName>grp_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3_fu_243</InstName>
+<ModuleName>retrieve_doas_3_Pipeline_VITIS_LOOP_37_3</ModuleName>
+<IsCompInst>true</IsCompInst>
+<ID>243</ID>
 </Instance>
 </InstancesList>
 </Instance>
@@ -37354,9 +37354,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>retrieve_doas_3_Pipeline_VITIS_LOOP_31_3</Name>
+<Name>retrieve_doas_3_Pipeline_VITIS_LOOP_37_3</Name>
 <Loops>
-<VITIS_LOOP_31_3></VITIS_LOOP_31_3>
+<VITIS_LOOP_37_3></VITIS_LOOP_37_3>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -37375,8 +37375,8 @@
 <PipelineType>loop auto-rewind (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_31_3>
-<Name>VITIS_LOOP_31_3</Name>
+<VITIS_LOOP_37_3>
+<Name>VITIS_LOOP_37_3</Name>
 <Slack>7.30</Slack>
 <TripCount>3</TripCount>
 <Latency>3</Latency>
@@ -37386,19 +37386,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_31_3>
+</VITIS_LOOP_37_3>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>./doa_retrieval.hpp:31~./esprit.hpp:58</SourceLocation>
+<SourceLocation>./doa_retrieval.hpp:37~./esprit.hpp:58</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_31_3>
-<Name>VITIS_LOOP_31_3</Name>
+<VITIS_LOOP_37_3>
+<Name>VITIS_LOOP_37_3</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>./doa_retrieval.hpp:31~./esprit.hpp:58</SourceLocation>
-</VITIS_LOOP_31_3>
+<SourceLocation>./doa_retrieval.hpp:37~./esprit.hpp:58</SourceLocation>
+</VITIS_LOOP_37_3>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -37424,7 +37424,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>retrieve_doas&lt;3&gt;_Pipeline_VITIS_LOOP_31_3</Object>
+<Object>retrieve_doas&lt;3&gt;_Pipeline_VITIS_LOOP_37_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -37435,7 +37435,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>retrieve_doas&lt;3&gt;_Pipeline_VITIS_LOOP_31_3</Object>
+<Object>retrieve_doas&lt;3&gt;_Pipeline_VITIS_LOOP_37_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -37446,7 +37446,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>retrieve_doas&lt;3&gt;_Pipeline_VITIS_LOOP_31_3</Object>
+<Object>retrieve_doas&lt;3&gt;_Pipeline_VITIS_LOOP_37_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -37457,7 +37457,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>retrieve_doas&lt;3&gt;_Pipeline_VITIS_LOOP_31_3</Object>
+<Object>retrieve_doas&lt;3&gt;_Pipeline_VITIS_LOOP_37_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -37468,7 +37468,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>retrieve_doas&lt;3&gt;_Pipeline_VITIS_LOOP_31_3</Object>
+<Object>retrieve_doas&lt;3&gt;_Pipeline_VITIS_LOOP_37_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -37479,7 +37479,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>retrieve_doas&lt;3&gt;_Pipeline_VITIS_LOOP_31_3</Object>
+<Object>retrieve_doas&lt;3&gt;_Pipeline_VITIS_LOOP_37_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -37587,13 +37587,13 @@
 <EstimatedClockPeriod>7.202</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
-<Best-caseLatency>51</Best-caseLatency>
-<Average-caseLatency>97</Average-caseLatency>
-<Worst-caseLatency>293</Worst-caseLatency>
-<Best-caseRealTimeLatency>0.510 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>0.970 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>2.930 us</Worst-caseRealTimeLatency>
-<PipelineInitiationInterval>51 ~ 293</PipelineInitiationInterval>
+<Best-caseLatency>52</Best-caseLatency>
+<Average-caseLatency>98</Average-caseLatency>
+<Worst-caseLatency>294</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.520 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.980 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>2.940 us</Worst-caseRealTimeLatency>
+<PipelineInitiationInterval>52 ~ 294</PipelineInitiationInterval>
 <PipelineType>no</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfViolations>
@@ -37610,10 +37610,10 @@
 <DSP>10</DSP>
 <AVAIL_DSP>4272</AVAIL_DSP>
 <UTIL_DSP>~0</UTIL_DSP>
-<FF>3635</FF>
+<FF>3732</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>~0</UTIL_FF>
-<LUT>16175</LUT>
+<LUT>16557</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
 <UTIL_LUT>3</UTIL_LUT>
 <URAM>0</URAM>
@@ -38154,10 +38154,10 @@
 <DSP>685</DSP>
 <AVAIL_DSP>4272</AVAIL_DSP>
 <UTIL_DSP>16</UTIL_DSP>
-<FF>124646</FF>
+<FF>124743</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>14</UTIL_FF>
-<LUT>104630</LUT>
+<LUT>105012</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
 <UTIL_LUT>24</UTIL_LUT>
 <URAM>0</URAM>
@@ -39313,10 +39313,10 @@
 <DSP>685</DSP>
 <AVAIL_DSP>4272</AVAIL_DSP>
 <UTIL_DSP>16</UTIL_DSP>
-<FF>127750</FF>
+<FF>127847</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>15</UTIL_FF>
-<LUT>122717</LUT>
+<LUT>123099</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
 <UTIL_LUT>28</UTIL_LUT>
 <URAM>0</URAM>

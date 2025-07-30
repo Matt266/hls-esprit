@@ -1118,7 +1118,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>5c840d96</spirit:value>
+            <spirit:value>a3cbb107</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -1137,7 +1137,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>c53871fc</spirit:value>
+            <spirit:value>55b8e588</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -1156,7 +1156,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>c3680c71</spirit:value>
+            <spirit:value>8ed44a68</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -1175,7 +1175,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>053a4abd</spirit:value>
+            <spirit:value>dd267e86</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -2794,7 +2794,7 @@
         <spirit:fileType>verilogSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>hdl/verilog/top_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3.v</spirit:name>
+        <spirit:name>hdl/verilog/top_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3.v</spirit:name>
         <spirit:fileType>verilogSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
@@ -3992,7 +3992,7 @@
         <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>hdl/verilog/top_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3.v</spirit:name>
+        <spirit:name>hdl/verilog/top_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3.v</spirit:name>
         <spirit:fileType>verilogSource</spirit:fileType>
         <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
       </spirit:file>
@@ -4953,7 +4953,7 @@
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>hdl/vhdl/top_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3.vhd</spirit:name>
+        <spirit:name>hdl/vhdl/top_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
@@ -5107,7 +5107,7 @@
       <spirit:file>
         <spirit:name>hdl/vhdl/top.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
-        <spirit:userFileType>CHECKSUM_dfbaf6c3</spirit:userFileType>
+        <spirit:userFileType>CHECKSUM_a50b0dc2</spirit:userFileType>
       </spirit:file>
     </spirit:fileSet>
     <spirit:fileSet>
@@ -6058,7 +6058,7 @@
         <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>hdl/vhdl/top_retrieve_doas_3_Pipeline_VITIS_LOOP_31_3.vhd</spirit:name>
+        <spirit:name>hdl/vhdl/top_retrieve_doas_3_Pipeline_VITIS_LOOP_37_3.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
         <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
       </spirit:file>
@@ -6375,8 +6375,8 @@
       </xilinx:taxonomies>
       <xilinx:displayName>esprit</xilinx:displayName>
       <xilinx:definitionSource>HLS</xilinx:definitionSource>
-      <xilinx:coreRevision>2114174727</xilinx:coreRevision>
-      <xilinx:coreCreationDateTime>2025-07-17T06:28:54Z</xilinx:coreCreationDateTime>
+      <xilinx:coreRevision>2114194000</xilinx:coreRevision>
+      <xilinx:coreCreationDateTime>2025-07-30T15:41:50Z</xilinx:coreCreationDateTime>
       <xilinx:sdxKernelAttributes>
         <xilinx:sdx_kernel>true</xilinx:sdx_kernel>
         <xilinx:sdx_kernel_type>hls</xilinx:sdx_kernel_type>
@@ -6386,7 +6386,7 @@
       <xilinx:xilinxVersion>2024.1</xilinx:xilinxVersion>
       <xilinx:checksum xilinx:scope="busInterfaces" xilinx:value="4531071f"/>
       <xilinx:checksum xilinx:scope="memoryMaps" xilinx:value="5573230e"/>
-      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="9602b97e"/>
+      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="e13b7ebf"/>
       <xilinx:checksum xilinx:scope="ports" xilinx:value="cc3bcae9"/>
       <xilinx:checksum xilinx:scope="hdlParameters" xilinx:value="d824ec03"/>
       <xilinx:checksum xilinx:scope="parameters" xilinx:value="ca0e81ba"/>
