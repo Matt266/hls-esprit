@@ -1,16 +1,16 @@
-INFO: [vitis-run 60-1548] Creating build summary session with primary output C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top\top.hlsrun_package_summary, at 07/30/25 17:40:11
+INFO: [vitis-run 60-1548] Creating build summary session with primary output C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top\top.hlsrun_package_summary, at 07/31/25 08:38:13
 INFO: [vitis-run 82-31] Launching vitis_hls: vitis_hls -nolog -run package -work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top -config C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg -cmdlineconfig C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/config.cmdline
 
 ****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2024.1 (64-bit)
   **** SW Build 5069499 on May 21 2024
   **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
   **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
-  **** Start of session at: Wed Jul 30 17:40:13 2025
+  **** Start of session at: Thu Jul 31 08:38:16 2025
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 
 source C:/Xilinx/Vitis_HLS/2024.1/scripts/vitis_hls/hls.tcl -notrace
-INFO: [HLS 200-10] For user 'matt' on host 'laptop-matt' (Windows NT_amd64 version 10.0) on Wed Jul 30 17:40:14 +0200 2025
+INFO: [HLS 200-10] For user 'matt' on host 'laptop-matt' (Windows NT_amd64 version 10.0) on Thu Jul 31 08:38:20 +0200 2025
 INFO: [HLS 200-10] In directory 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit'
 INFO: [HLS 200-2005] Using work_dir C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top 
 INFO: [HLS 200-1611] Setting target device to 'xczu48dr-ffvg1517-2-e'
@@ -106,8 +106,9 @@ INFO: [HLS 200-1465] Applying ini 'csim.clean=1' from C:/Users/matt/OneDrive/Dok
 INFO: [HLS 200-1465] Applying ini 'csim.code_analyzer=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(13)
 INFO: [HLS 200-1465] Applying ini 'package.ip.description=ESPRIT DoA Estimator for Fixed-size ULAs' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(17)
 INFO: [HLS 200-1465] Applying ini 'package.ip.display_name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(18)
-INFO: [HLS 200-1465] Applying ini 'package.ip.library=othr' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19)
+INFO: [HLS 200-1465] Applying ini 'package.ip.library=hls' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(19)
 INFO: [HLS 200-1465] Applying ini 'package.ip.name=esprit' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(20)
+INFO: [HLS 200-1465] Applying ini 'package.ip.vendor=othr' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(61)
 INFO: [HLS 200-1465] Applying ini 'package.ip.version=1.0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(21)
 INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(5)
 INFO: [HLS 200-1465] Applying ini 'syn.debug.enable=0' from C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/hls_config.cfg(11)
@@ -120,7 +121,7 @@ INFO: [IMPL 213-8] Exporting RTL as a Vivado IP.
   **** SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
   **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
   **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
-  **** Start of session at: Wed Jul 30 17:40:52 2025
+  **** Start of session at: Thu Jul 31 08:39:30 2025
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 
@@ -146,7 +147,7 @@ impl/misc/top_fsub_32ns_32ns_32_4_full_dsp_1_ip.tcl
 impl/misc/top_sitofp_32ns_32_4_no_dsp_1_ip.tcl
 INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
 Current project path is 'C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/impl/ip/hdl/ip.tmp'
-create_project: Time (s): cpu = 00:00:09 ; elapsed = 00:00:14 . Memory (MB): peak = 615.746 ; gain = 200.988
+create_project: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 616.785 ; gain = 202.961
 INFO: Using COE_DIR=C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/impl/ip/hdl/verilog
 INFO: Generating top_dadd_64ns_64ns_64_5_full_dsp_1_ip via file impl/misc/top_dadd_64ns_64ns_64_5_full_dsp_1_ip.tcl
 INFO: [IP_Flow 19-234] Refreshing IP repositories
@@ -236,11 +237,11 @@ INFO: Add axi4stream interface outStrm
 INFO: Calling post_process_vitis to specialize IP
 INFO: Calling post_process_sysgen to specialize IP
 Generating sysgen info xml from json file
-ipx::update_checksums: Time (s): cpu = 00:00:00 ; elapsed = 00:00:08 . Memory (MB): peak = 710.391 ; gain = 0.000
+ipx::update_checksums: Time (s): cpu = 00:00:01 ; elapsed = 00:00:09 . Memory (MB): peak = 708.906 ; gain = 0.000
 INFO: Created IP C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/impl/ip/component.xml
-ipx::archive_core: Time (s): cpu = 00:00:01 ; elapsed = 00:00:11 . Memory (MB): peak = 710.391 ; gain = 0.000
-INFO: Created IP archive C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/impl/ip/xilinx_com_othr_esprit_1_0.zip
-INFO: [Common 17-206] Exiting Vivado at Wed Jul 30 17:42:01 2025...
+ipx::archive_core: Time (s): cpu = 00:00:00 ; elapsed = 00:00:14 . Memory (MB): peak = 708.906 ; gain = 0.000
+INFO: Created IP archive C:/Users/matt/OneDrive/Dokumente/__Master/Vitis_HLS/hls-esprit/esprit/top/hls/impl/ip/othr_hls_esprit_1_0.zip
+INFO: [Common 17-206] Exiting Vivado at Thu Jul 31 08:40:54 2025...
 INFO: [HLS 200-802] Generated output file top/top.zip
-INFO: [HLS 200-112] Total CPU user time: 28 seconds. Total CPU system time: 2 seconds. Total elapsed time: 108.537 seconds; peak allocated memory: 308.516 MB.
-INFO: [vitis-run 60-791] Total elapsed time: 0h 1m 53s
+INFO: [HLS 200-112] Total CPU user time: 40 seconds. Total CPU system time: 4 seconds. Total elapsed time: 158.428 seconds; peak allocated memory: 314.219 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 2m 44s

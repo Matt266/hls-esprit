@@ -205,8 +205,9 @@
       "config_csim -code_analyzer=0",
       "config_export -description {ESPRIT DoA Estimator for Fixed-size ULAs}",
       "config_export -display_name=esprit",
-      "config_export -library=othr",
+      "config_export -library=hls",
       "config_export -ipname=esprit",
+      "config_export -vendor=othr",
       "config_export -version=1.0",
       "config_export -format=ip_catalog",
       "config_export -flow=none",
@@ -229,16 +230,16 @@
   },
   "Xdc": {"OocClocks": ["create_clock -name ap_clk -period 10.000 [get_ports ap_clk]"]},
   "Ipx": {
-    "Vendor": "xilinx.com",
-    "Library": "othr",
+    "Vendor": "othr",
+    "Library": "hls",
     "Name": "esprit",
     "Version": "1.0",
     "DisplayName": "esprit",
-    "Revision": "2114194000",
+    "Revision": "2114194899",
     "Description": "ESPRIT DoA Estimator for Fixed-size ULAs",
     "Taxonomy": "\/VITIS_HLS_IP",
     "AutoFamilySupport": "",
-    "ZipFile": "xilinx_com_othr_esprit_1_0.zip"
+    "ZipFile": "othr_hls_esprit_1_0.zip"
   },
   "Files": {
     "CSource": [
@@ -6913,7 +6914,7 @@
   "GenerateBdFiles": "0",
   "GenData": {
     "DataVersion": "0.2",
-    "Time": "2025-07-30 17:40:48 +0200",
+    "Time": "2025-07-31 08:39:25 +0200",
     "ToolName": "vitis_hls",
     "ToolVersion": "2024.1"
   }

@@ -15313,3 +15313,28 @@
 07/30/25 17:42:02: SERVER: destructor for server bound to port 51376
 07/30/25 17:42:02: Server exiting with status 0.
 07/30/25 17:42:02: Closing log file.
+07/31/25 08:38:12: Running xcd server. This server was NOT built by gradle, but presumably rdi.
+07/31/25 08:38:12: Server was asked to start on port: '56155'
+07/31/25 08:38:12: Server is using token UUID: 'e397e1c1-32fc-4650-b3b7-c0d283b3e998'
+07/31/25 08:38:12: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+07/31/25 08:38:12: Attempting to start server on port '56155'
+07/31/25 08:38:12: Running Dispatch Server
+07/31/25 08:38:12: Version 2.2.0
+07/31/25 08:38:13: Dispatch Server: Accepted socket connection from client
+07/31/25 08:38:13: Starting Socket connection
+07/31/25 08:38:13: EXCHANGE_TOKEN received, server token: e397e1c1-32fc-4650-b3b7-c0d283b3e998, passed token: e397e1c1-32fc-4650-b3b7-c0d283b3e998
+07/31/25 08:38:13: DISPATCH_HANDLER: Adding handler from function makeHandler in library librdi_system_diagram failed with exception: Could not dynamically load librdi_system_diagram.dll
+07/31/25 08:38:13: SESSION_MGR: creating session with session uuid: 'c03b1376-edac-41ed-8970-9cf41c04bf30' and name 'vitis-run_compile_top'
+07/31/25 08:38:13: KERNEL_SVC: creating session with uuid: 'c03b1376-edac-41ed-8970-9cf41c04bf30' and name 'vitis-run_compile_top'
+07/31/25 08:38:13: GUIDANCE_SMGR: creating guidance session with uuid: 'c03b1376-edac-41ed-8970-9cf41c04bf30' and name 'vitis-run_compile_top'
+07/31/25 08:38:31: Dispatch Server: Accepted socket connection from client
+07/31/25 08:38:31: Starting Socket connection
+07/31/25 08:40:55: SESSION_MGR: closing session for UUID 'c03b1376-edac-41ed-8970-9cf41c04bf30' with name 'vitis-run_compile_top'
+07/31/25 08:40:55: KERNEL_SVC: closing session for UUID 'c03b1376-edac-41ed-8970-9cf41c04bf30' with name 'vitis-run_compile_top'
+07/31/25 08:40:55: GUIDANCE_SMGR: closing session for UUID 'c03b1376-edac-41ed-8970-9cf41c04bf30' with name 'vitis-run_compile_top'
+07/31/25 08:40:55: STOP_SERVER received, server token: e397e1c1-32fc-4650-b3b7-c0d283b3e998, passed token: e397e1c1-32fc-4650-b3b7-c0d283b3e998
+07/31/25 08:40:55: Socket received request to stop server.
+07/31/25 08:40:55: Dispatch Server: do_await_stop
+07/31/25 08:40:55: SERVER: destructor for server bound to port 56155
+07/31/25 08:40:55: Server exiting with status 0.
+07/31/25 08:40:55: Closing log file.

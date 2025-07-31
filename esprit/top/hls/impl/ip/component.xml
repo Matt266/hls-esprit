@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <spirit:component xmlns:xilinx="http://www.xilinx.com" xmlns:spirit="http://www.spiritconsortium.org/XMLSchema/SPIRIT/1685-2009" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-  <spirit:vendor>xilinx.com</spirit:vendor>
-  <spirit:library>othr</spirit:library>
+  <spirit:vendor>othr</spirit:vendor>
+  <spirit:library>hls</spirit:library>
   <spirit:name>esprit</spirit:name>
   <spirit:version>1.0</spirit:version>
   <spirit:busInterfaces>
@@ -6375,8 +6375,8 @@
       </xilinx:taxonomies>
       <xilinx:displayName>esprit</xilinx:displayName>
       <xilinx:definitionSource>HLS</xilinx:definitionSource>
-      <xilinx:coreRevision>2114194000</xilinx:coreRevision>
-      <xilinx:coreCreationDateTime>2025-07-30T15:41:50Z</xilinx:coreCreationDateTime>
+      <xilinx:coreRevision>2114194899</xilinx:coreRevision>
+      <xilinx:coreCreationDateTime>2025-07-31T06:40:39Z</xilinx:coreCreationDateTime>
       <xilinx:sdxKernelAttributes>
         <xilinx:sdx_kernel>true</xilinx:sdx_kernel>
         <xilinx:sdx_kernel_type>hls</xilinx:sdx_kernel_type>
