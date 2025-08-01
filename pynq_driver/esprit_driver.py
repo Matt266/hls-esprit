@@ -246,8 +246,8 @@ class ESPRIT(DefaultIP):
     frequency = __reg_property_float32(__FREQUENCY_OFFSET)
     c = __reg_property_float32(__C_OFFSET)
     num_snapshots = __reg_property_int(__NUM_SNAPSHOTS_OFFSET, __NUM_SNAPSHOTS_LEN)
-    vec_iters = __reg_property_int(__VEC_ITERS_OFFSET, __VEC_ITERS_LEN, __VEC_ITERS_DTYPE)
-    val_iters = __reg_property_int(__VAL_ITERS_OFFSET, __VAL_ITERS_LEN, __VAL_ITERS_DTYPE)
+    vec_iters = __reg_property_int(__VEC_ITERS_OFFSET, __VEC_ITERS_LEN)
+    val_iters = __reg_property_int(__VAL_ITERS_OFFSET, __VAL_ITERS_LEN)
     axis_packet_size = __reg_property_int(__AXIS_PACKET_SIZE_OFFSET, __AXIS_PACKET_SIZE_LEN)
 
     invert_channel = __reg_property_uint(__INVERT_CHANNEL_OFFSET, __INVERT_CHANNEL_LEN)
